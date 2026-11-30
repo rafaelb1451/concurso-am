@@ -108,9 +108,12 @@ export default function Planos({
   anonimo = false,
   onAssinar,
   onCheckoutUrl,
+  onAssinaturaAtualizada,
 }: {
   anonimo?: boolean
   onAssinar?: () => void
+  /** Mantém o selo do cabeçalho em dia depois de verificar/cancelar. */
+  onAssinaturaAtualizada?: (atual: AssinaturaAtual) => void
   /** Injeção usada nos testes para não navegar de verdade no jsdom. */
   onCheckoutUrl?: (url: string) => void
 } = {}) {
@@ -290,6 +293,7 @@ export default function Planos({
     try {
       const atual = await api.assinatura()
       setAssinatura(atual)
+      onAssinaturaAtualizada?.(atual)
       setMensagem(
         planoAtualEhPago(atual)
           ? `Pagamento confirmado! Seu plano ${nomeDoPlano(atual.plano)} está liberado.`
@@ -310,7 +314,9 @@ export default function Planos({
     try {
       await api.cancelarAssinatura()
       setMensagem('Renovação cancelada. O acesso continua até o fim do período pago.')
-      setAssinatura(await api.assinatura())
+      const atual = await api.assinatura()
+      setAssinatura(atual)
+      onAssinaturaAtualizada?.(atual)
     } catch (e) {
       setErro(e instanceof Error ? e.message : 'Não foi possível cancelar.')
     }

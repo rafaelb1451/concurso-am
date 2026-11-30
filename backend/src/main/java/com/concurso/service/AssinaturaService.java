@@ -96,10 +96,13 @@ public class AssinaturaService {
      */
     Optional<Assinatura> vigente(Long usuarioId) {
         java.util.List<Assinatura> todas = assinaturas.findByUsuarioIdOrderByCriadaEmDesc(usuarioId);
+        // Entre as que liberam, vale a que renova (ATIVA/EM_ATRASO) sobre a cancelada — numa troca
+        // Básico → Plus a antiga fica CANCELADA com período restante e não pode "vencer" a nova.
         Optional<Assinatura> liberando = todas.stream()
                 .filter(Assinatura::liberaPro)
-                .max(java.util.Comparator.comparing(
-                        a -> a.getPeriodoFim() == null ? Instant.EPOCH : a.getPeriodoFim()));
+                .max(java.util.Comparator
+                        .comparing((Assinatura a) -> a.getStatus() != StatusAssinatura.CANCELADA)
+                        .thenComparing(a -> a.getPeriodoFim() == null ? Instant.EPOCH : a.getPeriodoFim()));
         if (liberando.isPresent()) {
             return liberando;
         }
@@ -266,17 +269,53 @@ public class AssinaturaService {
 
     private void aplicar(Assinatura assinatura, PaymentGateway.EventoWebhook evento) {
         String tipo = evento.tipo();
+        // O id da assinatura recorrente so' existe depois que o cartao e' cobrado. Sem guarda-lo,
+        // "cancelar" nunca chegava ao Asaas e o cartao do aluno continuava sendo cobrado.
+        if (!evento.assinaturaId().isBlank()
+                && (assinatura.getGatewaySubscriptionId() == null
+                    || assinatura.getGatewaySubscriptionId().isBlank())) {
+            assinatura.setGatewaySubscriptionId(evento.assinaturaId());
+        }
         if (evento.pago()) {
             Instant agora = Instant.now();
+            boolean jaLiberava = assinatura.liberaPro() && assinatura.getPeriodoFim() != null;
+            // O periodo e' contado a partir do vencimento da cobranca, nao do instante do webhook:
+            // o Asaas manda PAYMENT_CONFIRMED, PAYMENT_RECEIVED (cartao: ~30 dias depois) e
+            // CHECKOUT_PAID para a MESMA cobranca. Contar de "agora" em cada um dava meses gratis.
+            Instant base = evento.vencimento();
+            if (base == null || base.isBefore(agora.minus(40, ChronoUnit.DAYS))
+                    || base.isAfter(agora.plus(40, ChronoUnit.DAYS))) {
+                base = agora;
+            }
+            Instant novoFim = fimDoPeriodo(base, assinatura.getPlanoId());
+            Instant fimAtual = assinatura.getPeriodoFim();
+            if (!jaLiberava || fimAtual == null || novoFim.isAfter(fimAtual)) {
+                assinatura.setPeriodoInicio(agora);
+                assinatura.setPeriodoFim(jaLiberava && fimAtual != null && fimAtual.isAfter(novoFim)
+                        ? fimAtual : novoFim);
+            }
+            boolean novaAtivacao = assinatura.getStatus() == StatusAssinatura.PENDENTE
+                    || !assinatura.getStatus().liberaPro();
             assinatura.setStatus(StatusAssinatura.ATIVA);
             assinatura.setCarenciaFim(null);
             assinatura.setCancelaNoFim(false);
-            assinatura.setPeriodoInicio(agora);
-            assinatura.setPeriodoFim(fimDoPeriodo(agora, assinatura.getPlanoId()));
+            if (novaAtivacao) {
+                substituirAnteriores(assinatura);
+            }
             return;
         }
         switch (tipo) {
             case "PAYMENT_OVERDUE" -> {
+                // Pix/cartao de um checkout que nunca foi pago venceu: nao ha' periodo pago para
+                // dar carencia. Antes isso virava EM_ATRASO e liberava 5 dias de PRO de graca.
+                if (assinatura.getStatus() == StatusAssinatura.PENDENTE
+                        || assinatura.getPeriodoFim() == null) {
+                    assinatura.setStatus(StatusAssinatura.EXPIRADA);
+                    return;
+                }
+                if (!assinatura.getStatus().liberaPro()) {
+                    return;
+                }
                 assinatura.setStatus(StatusAssinatura.EM_ATRASO);
                 Instant base = assinatura.getPeriodoFim() != null ? assinatura.getPeriodoFim() : Instant.now();
                 assinatura.setCarenciaFim(base.plus(DIAS_CARENCIA, ChronoUnit.DAYS));
@@ -298,6 +337,35 @@ public class AssinaturaService {
             default -> {
                 // eventos sem efeito de acesso (ex.: SUBSCRIPTION_CREATED)
             }
+        }
+    }
+
+    /**
+     * Troca de plano (ex.: Básico → Plus): quando a assinatura nova é paga, as anteriores que
+     * ainda liberavam acesso deixam de renovar. Sem isso o aluno era cobrado pelos dois planos
+     * todo mês. O acesso já pago das antigas é preservado até o fim do período.
+     */
+    private void substituirAnteriores(Assinatura nova) {
+        for (Assinatura antiga : assinaturas.findByUsuarioIdOrderByCriadaEmDesc(nova.getUsuarioId())) {
+            if (antiga == nova || (nova.getId() != null && nova.getId().equals(antiga.getId()))) {
+                continue;
+            }
+            if (antiga.getStatus() == StatusAssinatura.PENDENTE) {
+                // checkout abandonado: nunca sera' pago por este aluno
+                antiga.setStatus(StatusAssinatura.EXPIRADA);
+                assinaturas.save(antiga);
+                continue;
+            }
+            if (antiga.getStatus() != StatusAssinatura.ATIVA
+                    && antiga.getStatus() != StatusAssinatura.EM_ATRASO) {
+                continue;
+            }
+            gateway.cancelarAssinatura(antiga.getGatewaySubscriptionId());
+            antiga.setStatus(StatusAssinatura.CANCELADA);
+            antiga.setCancelaNoFim(true);
+            assinaturas.save(antiga);
+            log.info("Assinatura {} substituida pela {} do usuario {}.",
+                    antiga.getId(), nova.getId(), nova.getUsuarioId());
         }
     }
 

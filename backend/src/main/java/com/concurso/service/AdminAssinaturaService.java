@@ -5,6 +5,7 @@ import com.concurso.domain.EventoPagamento;
 import com.concurso.domain.Plano;
 import com.concurso.domain.StatusAssinatura;
 import com.concurso.domain.Usuario;
+import com.concurso.integration.payment.PaymentGateway;
 import com.concurso.repo.AssinaturaRepository;
 import com.concurso.repo.EventoPagamentoRepository;
 import com.concurso.repo.PlanoRepository;
@@ -40,10 +41,19 @@ public class AdminAssinaturaService {
     private final AssinaturaRepository assinaturas;
     private final EventoPagamentoRepository eventos;
     private final ObjectMapper mapper;
+    private final PaymentGateway gateway;
 
     public AdminAssinaturaService(UsuarioRepository usuarios, PlanoRepository planos,
                                   AssinaturaRepository assinaturas, EventoPagamentoRepository eventos,
                                   ObjectMapper mapper) {
+        this(usuarios, planos, assinaturas, eventos, mapper, null);
+    }
+
+    @org.springframework.beans.factory.annotation.Autowired
+    public AdminAssinaturaService(UsuarioRepository usuarios, PlanoRepository planos,
+                                  AssinaturaRepository assinaturas, EventoPagamentoRepository eventos,
+                                  ObjectMapper mapper, PaymentGateway gateway) {
+        this.gateway = gateway;
         this.usuarios = usuarios;
         this.planos = planos;
         this.assinaturas = assinaturas;
@@ -99,10 +109,23 @@ public class AdminAssinaturaService {
                 .or(() -> doUsuario.stream().findFirst())
                 .orElseThrow(() -> new IllegalArgumentException("Este usuario nao tem assinatura."));
 
-        assinatura.setStatus(StatusAssinatura.EXPIRADA);
-        assinatura.setCancelaNoFim(true);
-        assinatura.setPeriodoFim(Instant.now());
-        assinaturas.save(assinatura);
+        // Revoga TODAS as que liberam (ex.: paga + cortesia) e interrompe a cobrança recorrente:
+        // antes só uma era revogada — o aluno seguia com acesso pela outra e o cartão seguia cobrado.
+        java.util.List<Assinatura> alvo = new java.util.ArrayList<>(
+                doUsuario.stream().filter(Assinatura::liberaPro).toList());
+        if (!alvo.contains(assinatura)) {
+            alvo.add(assinatura);
+        }
+        Instant agora = Instant.now();
+        for (Assinatura a : alvo) {
+            if (gateway != null && gateway.id().equals(a.getGateway())) {
+                gateway.cancelarAssinatura(a.getGatewaySubscriptionId());
+            }
+            a.setStatus(StatusAssinatura.EXPIRADA);
+            a.setCancelaNoFim(true);
+            a.setPeriodoFim(agora);
+            assinaturas.save(a);
+        }
 
         registrar("REVOGACAO_MANUAL", usuario, adminId, Map.of("assinaturaId", String.valueOf(assinatura.getId())));
         log.info("Admin {} revogou o acesso de {}", adminId, usuario.getEmail());

@@ -96,6 +96,13 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
 - O seed só roda com a tabela vazia — reiniciar não duplica.
 - `tools/consolidar-seed.py` regenera o `seed-completo.json` a partir de `backend/lotes/*.json`.
   **Rodar de novo a cada lote novo.**
+- **Só o `seed-extra.json` chega a um banco já populado (produção):** o `SeedExtraLoader` roda em
+  todo boot e importa por hash de enunciado. Lote novo precisa ser anexado a ele também.
+  Questão que o `ImportService` recusa (dificuldade fora de 1–3, alternativa vazia, enunciado
+  curto) some em silêncio — só aparece como `WARN Seed extra:` no log.
+- `node tools/relatorio-dificuldade.mjs [lote.json]` mede as "pistas" que deixam a questão fácil
+  (alternativa correta mais longa, gabarito desequilibrado). Lote novo é reprovado acima de 25%.
+  Em 30/11 o `seed-completo` estava com 53% de "correta mais longa" (esperado ao acaso: ~20%).
 
 ## Banco e migrations
 

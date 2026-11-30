@@ -38,6 +38,19 @@ export default function App() {
   const [usuario, setUsuario] = useState<Usuario | null>(null)
   const [checandoSessao, setChecandoSessao] = useState(true)
   const [assinatura, setAssinatura] = useState<AssinaturaAtual | null>(null)
+  /**
+   * Retorno do checkout do Asaas (`/?assinatura=sucesso|cancelado`). Quem libera o plano é o
+   * webhook, que pode chegar alguns segundos depois do redirecionamento: por isso o app
+   * consulta a assinatura de novo até ela liberar (ou desistir com uma mensagem clara).
+   */
+  const [retornoPagamento, setRetornoPagamento] = useState<
+    'aguardando' | 'liberado' | 'demorando' | 'cancelado' | null
+  >(() => {
+    const valor = new URLSearchParams(window.location.search).get('assinatura')
+    if (valor === 'sucesso') return 'aguardando'
+    if (valor === 'cancelado') return 'cancelado'
+    return null
+  })
   const [paginaPublica, setPaginaPublica] = useState<PaginaPublica>('inicio')
   const [mostrarAuth, setMostrarAuth] = useState(false)
   /** Se o login foi aberto pelo botão "Assinar", volta direto para Planos. */
@@ -103,6 +116,47 @@ export default function App() {
       ativo = false
     }
   }, [usuario])
+
+  // Tira o ?assinatura= da barra de endereço (recarregar a página não repete o aviso).
+  useEffect(() => {
+    const url = new URL(window.location.href)
+    if (url.searchParams.has('assinatura')) {
+      url.searchParams.delete('assinatura')
+      window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
+    }
+  }, [])
+
+  // Depois do checkout: consulta a assinatura até o webhook liberar o plano (~2 min no máximo).
+  useEffect(() => {
+    if (!usuario || retornoPagamento !== 'aguardando') return
+    let ativo = true
+    let tentativas = 0
+    async function consultar() {
+      tentativas += 1
+      try {
+        const atual = await api.assinatura()
+        if (!ativo) return
+        setAssinatura(atual)
+        if (atual.liberaPro) {
+          setRetornoPagamento('liberado')
+          return
+        }
+      } catch {
+        // falha de rede pontual: tenta de novo no próximo ciclo
+      }
+      if (!ativo) return
+      if (tentativas >= 30) {
+        setRetornoPagamento('demorando')
+        return
+      }
+      timer = window.setTimeout(consultar, 4000)
+    }
+    let timer = window.setTimeout(consultar, 1500)
+    return () => {
+      ativo = false
+      window.clearTimeout(timer)
+    }
+  }, [usuario, retornoPagamento])
 
   // Abas e páginas públicas viram entradas no histórico: o "voltar" do navegador
   // percorre o que o usuário abriu e, na primeira entrada, volta à página inicial
@@ -461,6 +515,36 @@ export default function App() {
 
         {erro ? <ErrorBanner className="mb-4">{erro}</ErrorBanner> : null}
 
+        {retornoPagamento ? (
+          <div
+            role="status"
+            className={`qb-card mb-4 flex items-start justify-between gap-3 p-4 text-sm ${
+              retornoPagamento === 'liberado'
+                ? 'border-ok-300 bg-ok-50 text-ok-700'
+                : 'text-ink-800'
+            }`}
+          >
+            <p>
+              {retornoPagamento === 'aguardando'
+                ? 'Pagamento recebido pelo Asaas. Estamos aguardando a confirmação para liberar seu plano — isso costuma levar poucos segundos.'
+                : retornoPagamento === 'liberado'
+                  ? `Plano ${assinatura?.plano.nome ?? ''} liberado. Bons estudos!`
+                  : retornoPagamento === 'demorando'
+                    ? 'A confirmação do pagamento ainda não chegou. Pix e cartão podem levar alguns minutos; o plano é liberado automaticamente assim que o Asaas confirmar. Se passar de 1 hora, fale com o suporte.'
+                    : 'O pagamento foi cancelado e nada foi cobrado. Você pode tentar de novo na aba Planos.'}
+            </p>
+            {retornoPagamento !== 'aguardando' ? (
+              <button
+                type="button"
+                className="qb-btn-ghost shrink-0 px-2 py-1 text-xs"
+                onClick={() => setRetornoPagamento(null)}
+              >
+                Fechar
+              </button>
+            ) : null}
+          </div>
+        ) : null}
+
         <Suspense fallback={<LoadingState label="Abrindo seção…" />}>
           {aba === 'fixacao' ? (
             <Fixacao
@@ -505,7 +589,7 @@ export default function App() {
             />
           ) : null}
 
-          {aba === 'planos' ? <Planos /> : null}
+          {aba === 'planos' ? <Planos onAssinaturaAtualizada={setAssinatura} /> : null}
 
           {aba === 'admin' && usuario.admin ? <Admin /> : null}
 

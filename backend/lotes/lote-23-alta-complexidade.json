@@ -1,0 +1,970 @@
+[
+ {
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Inferência textual: relação de condição entre confiança, informação e investigação no texto-base",
+  "dificuldade": 3,
+  "enunciado": "Texto: \"Durante décadas, a segurança pública foi pensada como sinônimo de presença ostensiva: mais viaturas, mais efetivo nas ruas, mais operações. Os indicadores, porém, insistem em mostrar que a sensação de segurança cresce menos com o volume de policiamento do que com a confiança da população na polícia. Onde o cidadão acredita que será ouvido, ele informa; onde informa, a investigação avança; onde a investigação avança, o crime deixa de compensar. Não se trata de abandonar o policiamento ostensivo, mas de reconhecer que ele, sozinho, produz resultados mais visíveis do que duradouros.\"\n\nDe acordo com o texto, é correto inferir que",
+  "alternativas": [
+   "o policiamento ostensivo deve ser substituído por estratégias de investigação.",
+   "a confiança da população é condição que favorece a eficácia da investigação.",
+   "o aumento do efetivo nas ruas reduz a sensação de segurança da população.",
+   "os indicadores provam que o volume de policiamento é irrelevante para a segurança.",
+   "a investigação avança independentemente da colaboração do cidadão."
+  ],
+  "correta": 1,
+  "explicacao": "O encadeamento \"onde o cidadão acredita que será ouvido, ele informa; onde informa, a investigação avança\" apresenta a confiança como condição que favorece a investigação (B). A erra porque o texto diz expressamente que \"não se trata de abandonar o policiamento ostensivo\". C deforma a comparação: a sensação de segurança cresce MENOS com o volume de policiamento, o que não significa que diminua. D usa absolutismo (\"irrelevante\") que o texto não autoriza. E contraria a cadeia causal, que depende justamente da colaboração do cidadão.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Língua Portuguesa",
+  "assunto": "Coesão e referenciação",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Referenciação pronominal e valor semântico do conector \"mas\" na estrutura \"não... mas...\"",
+  "dificuldade": 3,
+  "enunciado": "Considere o período: \"Não se trata de abandonar o policiamento ostensivo, mas de reconhecer que ele, sozinho, produz resultados mais visíveis do que duradouros.\"\n\nO pronome \"ele\" e o conector \"mas\" estabelecem, respectivamente,",
+  "alternativas": [
+   "retomada de \"o cidadão\" e relação de adição entre as ideias.",
+   "retomada de \"o volume de policiamento\" e relação de concessão.",
+   "retomada de \"o crime\" e relação de explicação da ideia anterior.",
+   "retomada de \"o policiamento ostensivo\" e relação de oposição.",
+   "retomada de \"o policiamento ostensivo\" e relação de conclusão."
+  ],
+  "correta": 3,
+  "explicacao": "\"Ele\" retoma o termo mais próximo compatível, \"o policiamento ostensivo\", que é quem \"produz resultados\". Na construção \"não se trata de X, mas de Y\", o \"mas\" é adversativo: opõe-se à ideia negada e a retifica (D). E acerta o referente, mas atribui ao conector valor conclusivo, que seria expresso por \"portanto\" ou \"logo\". As demais erram o referente e o valor do conector.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Língua Portuguesa",
+  "assunto": "Concordância verbal",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Concordância com \"mais de um\", verbos impessoais (haver, fazer) e voz passiva sintética",
+  "dificuldade": 3,
+  "enunciado": "Assinale a frase que está de acordo com a norma-padrão quanto à concordância verbal.",
+  "alternativas": [
+   "Fazem dois anos que a delegacia funciona nesse endereço.",
+   "Devem haver recursos suficientes para a operação de sábado.",
+   "Mais de um policial se ofereceu para cobrir o plantão.",
+   "Houveram muitas denúncias anônimas durante o feriado.",
+   "Aluga-se salas comerciais nas proximidades do batalhão."
+  ],
+  "correta": 2,
+  "explicacao": "Com a expressão \"mais de um\", o verbo fica, em regra, no singular: \"Mais de um policial se ofereceu\" (C). \"Fazer\" indicando tempo decorrido é impessoal (\"Faz dois anos\"); \"haver\" no sentido de existir é impessoal e transmite a impessoalidade ao auxiliar (\"Deve haver\", \"Houve muitas denúncias\"). Em \"Alugam-se salas\" há voz passiva sintética, e o verbo concorda com o sujeito \"salas\".",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Língua Portuguesa",
+  "assunto": "Crase",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Crase: regência + artigo feminino; vedações diante de verbo, pronome de tratamento, palavra repetida e \"a partir\"",
+  "dificuldade": 3,
+  "enunciado": "Assinale a frase em que o acento indicativo de crase foi empregado corretamente.",
+  "alternativas": [
+   "O delegado encaminhou o relatório à Vossa Excelência.",
+   "A ocorrência passou a ser monitorada à partir das 22h.",
+   "Os agentes começaram à investigar o caso na segunda.",
+   "O depoimento foi tomado frente à frente com a vítima.",
+   "O suspeito foi conduzido à delegacia mais próxima."
+  ],
+  "correta": 4,
+  "explicacao": "\"Conduzir\" exige a preposição \"a\", e \"delegacia\" admite artigo feminino: a + a = à (E). Não há crase antes de pronome de tratamento iniciado por \"Vossa\", antes de verbo (\"começaram a investigar\"), na locução \"a partir de\" (\"partir\" é verbo) nem entre palavras repetidas (\"frente a frente\").",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Língua Portuguesa",
+  "assunto": "Pontuação",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Oração adjetiva restritiva x explicativa: efeito semântico das vírgulas",
+  "dificuldade": 3,
+  "enunciado": "Na frase \"Os policiais que participaram da operação foram elogiados pelo comandante\", a inserção de vírgulas isolando o trecho \"que participaram da operação\"",
+  "alternativas": [
+   "altera o sentido: passa a indicar que todos os policiais referidos participaram e foram elogiados.",
+   "mantém o sentido original, já que a oração continua a restringir o termo \"policiais\".",
+   "é obrigatória, porque toda oração adjetiva introduzida por \"que\" deve vir isolada por vírgulas.",
+   "torna a frase incorreta, pois a norma proíbe qualquer vírgula entre o sujeito e o seu verbo.",
+   "altera apenas a entonação da leitura, sem nenhum efeito sobre o sentido da frase."
+  ],
+  "correta": 0,
+  "explicacao": "Sem vírgulas, a oração é restritiva: só os policiais que participaram foram elogiados (havia outros). Com vírgulas, torna-se explicativa: o grupo inteiro participou e foi elogiado — o sentido muda (A). B descreve a restritiva, não a nova frase. C é falsa: as restritivas não levam vírgula. D é falsa: a vírgula que isola uma oração intercalada é admitida, ainda que fique entre sujeito e verbo. E ignora o efeito semântico.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Língua Portuguesa",
+  "assunto": "Regência",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Regência de assistir (ver), preferir, informar, obedecer e esquecer-se",
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase correta quanto à regência verbal, segundo a norma-padrão.",
+  "alternativas": [
+   "O agente assistiu o depoimento da testemunha pela câmera.",
+   "O comandante informou aos soldados a mudança da escala.",
+   "Prefiro mais o turno da manhã do que o turno da noite.",
+   "Os moradores obedeceram as ordens de evacuação da área.",
+   "Esqueci-me o número do boletim de ocorrência na viatura."
+  ],
+  "correta": 1,
+  "explicacao": "\"Informar\" admite objeto direto de coisa e indireto de pessoa: informou a mudança (OD) aos soldados (OI) — B. \"Assistir\" no sentido de ver exige \"a\" (assistiu ao depoimento); \"preferir\" rejeita \"mais\" e \"do que\" (prefiro uma coisa a outra); \"obedecer\" é transitivo indireto (obedeceram às ordens); \"esquecer-se\", pronominal, pede \"de\" (esqueci-me do número).",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Lógica proposicional",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Negação da condicional: ~(p → q) ≡ p ∧ ~q",
+  "dificuldade": 3,
+  "enunciado": "A negação lógica da proposição \"Se o suspeito estava armado, então a abordagem foi feita por dois policiais\" é:",
+  "alternativas": [
+   "Se o suspeito não estava armado, então a abordagem não foi feita por dois policiais.",
+   "O suspeito não estava armado e a abordagem foi feita por dois policiais.",
+   "O suspeito estava armado ou a abordagem não foi feita por dois policiais.",
+   "O suspeito estava armado e a abordagem não foi feita por dois policiais.",
+   "O suspeito não estava armado ou a abordagem foi feita por dois policiais."
+  ],
+  "correta": 3,
+  "explicacao": "A condicional p → q só é falsa quando p é verdadeira e q é falsa; logo, ~(p → q) ≡ p ∧ ~q: \"o suspeito estava armado E a abordagem não foi feita por dois policiais\" (D). A é a inversa (não equivale à negação). E (~p ∨ q) é equivalente à própria proposição original, não à sua negação. C troca o conectivo \"e\" por \"ou\".",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Lógica proposicional",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Negação de proposição categórica universal afirmativa: ~(todo A é B) ≡ algum A não é B",
+  "dificuldade": 3,
+  "enunciado": "A frase \"Não é verdade que todo policial do plantão é sargento\" é logicamente equivalente a:",
+  "alternativas": [
+   "Nenhum policial do plantão é sargento.",
+   "Todo policial do plantão não é sargento.",
+   "Algum sargento não é policial do plantão.",
+   "Algum policial do plantão é sargento.",
+   "Algum policial do plantão não é sargento."
+  ],
+  "correta": 4,
+  "explicacao": "Negar \"todo A é B\" é afirmar que existe pelo menos um A que não é B: \"algum policial do plantão não é sargento\" (E). \"Nenhum\" e \"todo... não é\" são afirmações muito mais fortes, que a negação não autoriza. C inverte os conjuntos. D não contradiz a frase original.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Probabilidade",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Probabilidade sem reposição: P(tipos diferentes) = 1 − P(mesmo tipo)",
+  "dificuldade": 3,
+  "enunciado": "Uma pasta contém 10 boletins de ocorrência: 4 de furto e 6 de roubo. Um investigador retira, ao acaso e sem reposição, dois boletins. A probabilidade de que os dois boletins sejam de tipos diferentes é",
+  "alternativas": [
+   "4/15",
+   "12/25",
+   "7/15",
+   "8/15",
+   "1/3"
+  ],
+  "correta": 3,
+  "explicacao": "P(furto, roubo) + P(roubo, furto) = (4/10)(6/9) + (6/10)(4/9) = 24/90 + 24/90 = 48/90 = 8/15 (D). Conferência: P(mesmo tipo) = (4·3 + 6·5)/90 = 42/90 = 7/15, e 1 − 7/15 = 8/15. 12/25 seria o resultado COM reposição (2 · 0,4 · 0,6 = 0,48); 7/15 é a probabilidade do evento complementar.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Análise combinatória",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Combinação com restrição \"pelo menos um\": total menos casos sem o elemento",
+  "dificuldade": 3,
+  "enunciado": "Uma delegacia dispõe de 5 investigadores e 4 escrivães. Deve-se formar uma equipe de 3 pessoas com pelo menos 1 escrivão. O número de equipes diferentes possíveis é",
+  "alternativas": [
+   "74",
+   "40",
+   "84",
+   "112",
+   "64"
+  ],
+  "correta": 0,
+  "explicacao": "Total de equipes de 3 entre 9 pessoas: C(9,3) = 84. Equipes sem nenhum escrivão: C(5,3) = 10. Logo, 84 − 10 = 74 (A). 40 conta apenas as equipes com exatamente 1 escrivão (4 · C(5,2)); 112 = 4 · C(8,2) conta a mesma equipe mais de uma vez; 84 ignora a restrição.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Porcentagem",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Variações percentuais sucessivas e taxa de recomposição",
+  "dificuldade": 3,
+  "enunciado": "Em um município, o número de ocorrências de furto caiu 25% de 2023 para 2024 e subiu 20% de 2024 para 2025. Para que, em 2026, o número volte a ser igual ao de 2023, ele deverá aumentar, em relação a 2025, aproximadamente",
+  "alternativas": [
+   "5,0%",
+   "10,0%",
+   "11,1%",
+   "15,0%",
+   "25,0%"
+  ],
+  "correta": 2,
+  "explicacao": "Partindo de 100 em 2023: 2024 = 75; 2025 = 75 · 1,2 = 90. Para voltar a 100: 100/90 ≈ 1,111, ou seja, aumento de aproximadamente 11,1% (C). 5% resulta da soma ingênua das taxas (−25% + 20%); 10% é a diferença absoluta (100 − 90) tomada como se fosse percentual sobre 100.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Raciocínio Lógico-Matemático",
+  "assunto": "Sequências",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Periodicidade: ciclo de 48 h e resto da divisão por 7",
+  "dificuldade": 3,
+  "enunciado": "Um policial cumpre escala de 12 horas de serviço por 36 horas de folga, de modo que cada plantão começa 48 horas depois do início do anterior. O primeiro plantão começou numa segunda-feira, às 7h. O 10º plantão começará numa",
+  "alternativas": [
+   "quarta-feira.",
+   "quinta-feira.",
+   "domingo.",
+   "sexta-feira.",
+   "sábado."
+  ],
+  "correta": 3,
+  "explicacao": "Do 1º ao 10º plantão há 9 intervalos de 48 h: 9 · 2 = 18 dias. Como 18 = 2 · 7 + 4, o 10º plantão começa 4 dias da semana depois de segunda-feira: sexta-feira (D). Quem conta 10 intervalos (20 dias, resto 6) chega a domingo — erro clássico de contagem de intervalos.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Noções de Informática",
+  "assunto": "Excel",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "MÉDIA ignora texto e células vazias em intervalos; CONT.VALORES conta células não vazias",
+  "dificuldade": 3,
+  "enunciado": "Numa planilha do Excel, as células A1, A2, A3, A4 e A5 contêm, respectivamente: 10, 20, o texto x, nada (célula vazia) e 40. Os resultados das fórmulas =MÉDIA(A1:A5) e =CONT.VALORES(A1:A5) são, respectivamente,",
+  "alternativas": [
+   "23,33 e 4",
+   "17,5 e 4",
+   "14 e 5",
+   "23,33 e 3",
+   "14 e 4"
+  ],
+  "correta": 0,
+  "explicacao": "Em intervalos, MÉDIA desconsidera textos e células vazias: (10 + 20 + 40)/3 ≈ 23,33. CONT.VALORES conta as células não vazias, inclusive a que contém texto: 4 (A). 14 dividiria a soma por 5 (tratando vazio e texto como zero); 17,5 dividiria por 4; 3 seria o resultado de CONT.NÚM.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Noções de Informática",
+  "assunto": "Excel",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Referências mistas ($A2, B$1) ao copiar fórmulas",
+  "dificuldade": 3,
+  "enunciado": "No Excel, a célula C2 contém a fórmula =$A2*B$1. Se essa célula for copiada e colada na célula D4, a fórmula resultante em D4 será",
+  "alternativas": [
+   "=$A2*C$1",
+   "=$A4*B$1",
+   "=$B4*C$3",
+   "=$A4*C$3",
+   "=$A4*C$1"
+  ],
+  "correta": 4,
+  "explicacao": "De C2 para D4 o deslocamento é de +1 coluna e +2 linhas. Em $A2, a coluna está travada e a linha é relativa: vira $A4. Em B$1, a coluna é relativa e a linha está travada: vira C$1. Resultado: =$A4*C$1 (E). As demais alternativas travam ou deslocam a parte errada da referência.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Noções de Informática",
+  "assunto": "Segurança da informação",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Ransomware: backup isolado (offline) e testado como principal medida de recuperação",
+  "dificuldade": 3,
+  "enunciado": "Os arquivos da pasta compartilhada de uma unidade policial foram criptografados, e uma mensagem na tela exige pagamento em criptomoeda para devolvê-los. Entre as medidas abaixo, a que MAIS reduz o impacto desse tipo de ataque, adotada previamente, é",
+  "alternativas": [
+   "espelhar a pasta compartilhada num serviço de nuvem com sincronização automática e contínua.",
+   "ativar a criptografia de disco nas estações, já que ela impede a ação desse tipo de malware.",
+   "manter cópias de segurança periódicas, isoladas da rede, e testar a restauração delas.",
+   "trocar a senha de todos os usuários da rede logo após o pagamento do resgate exigido.",
+   "ampliar o espaço do servidor de arquivos para que ele comporte os arquivos afetados."
+  ],
+  "correta": 2,
+  "explicacao": "O ataque descrito é de ransomware. A defesa que garante a recuperação é o backup periódico mantido isolado da rede (offline ou imutável) e com restauração testada (C). A sincronização contínua (A) replica os arquivos já criptografados para a nuvem — é justamente a armadilha. A criptografia de disco (B) protege contra furto do equipamento, não contra um programa que roda com as permissões do usuário. Pagar o resgate (D) não garante a devolução e não é medida preventiva.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Noções de Informática",
+  "assunto": "Correio eletrônico",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "IMAP mantém as mensagens e o estado no servidor; POP3 tende a baixar e remover; SMTP é de envio",
+  "dificuldade": 2,
+  "enunciado": "Um investigador lê o e-mail institucional por um programa cliente instalado no computador da delegacia e no notebook de casa. Ele quer que pastas, mensagens lidas e mensagens apagadas apareçam iguais nos dois equipamentos. O protocolo de recebimento adequado a essa necessidade é o",
+  "alternativas": [
+   "SMTP.",
+   "IMAP.",
+   "POP3.",
+   "FTP.",
+   "SNMP."
+  ],
+  "correta": 1,
+  "explicacao": "O IMAP trabalha com as mensagens no servidor e sincroniza pastas e estados (lida, apagada) entre todos os dispositivos (B). O POP3 foi concebido para baixar as mensagens para um único equipamento, normalmente removendo-as do servidor. SMTP é o protocolo de ENVIO; FTP transfere arquivos e SNMP gerencia equipamentos de rede.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Constitucional",
+  "assunto": "Direitos e garantias",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CF/88, art. 5º, XI — inviolabilidade de domicílio; ordem judicial cumprida durante o dia",
+  "dificuldade": 3,
+  "enunciado": "Às 23h, uma equipe policial chega a uma residência com mandado judicial de busca e apreensão. O morador não consente com o ingresso e não há situação de flagrante delito, desastre ou necessidade de socorro. À luz do art. 5º, XI, da Constituição Federal, os policiais",
+  "alternativas": [
+   "podem ingressar, porque a ordem judicial autoriza a entrada a qualquer hora.",
+   "podem ingressar, desde que acompanhados de duas testemunhas e do delegado.",
+   "não podem fazê-lo à noite: a ordem judicial só autoriza a entrada durante o dia.",
+   "não podem ingressar à noite em nenhuma hipótese, nem mesmo em flagrante delito.",
+   "podem ingressar, desde que comuniquem o fato ao juiz em até 24 horas depois."
+  ],
+  "correta": 2,
+  "explicacao": "Pelo art. 5º, XI, a casa é asilo inviolável, salvo flagrante delito, desastre, prestação de socorro ou, DURANTE O DIA, determinação judicial. Sem consentimento e sem as outras exceções, o mandado só pode ser cumprido de dia (C). A ignora a limitação temporal do mandado. D erra ao negar o ingresso em flagrante, que a Constituição admite a qualquer hora. B e E criam requisitos que não substituem a regra constitucional.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Constitucional",
+  "assunto": "Segurança pública",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CF/88, art. 144, § 4º (polícias civis: polícia judiciária e apuração de infrações penais, exceto as militares) e § 5º (polícias militares)",
+  "dificuldade": 3,
+  "enunciado": "Um soldado da Polícia Militar, em serviço, pratica fato definido como crime militar. Segundo o art. 144 da Constituição Federal, a apuração desse fato NÃO incumbe à polícia civil porque",
+  "alternativas": [
+   "a polícia civil apura apenas as infrações penais de competência da Justiça Federal.",
+   "toda infração praticada por agente público é apurada diretamente pelo Ministério Público.",
+   "a apuração caberia à Polícia Federal, por envolver integrante da segurança pública.",
+   "as atribuições de apuração da polícia civil excluem expressamente as infrações militares.",
+   "a polícia civil só atua mediante requisição do comandante da unidade a que o militar pertence."
+  ],
+  "correta": 3,
+  "explicacao": "O art. 144, § 4º, atribui às polícias civis, dirigidas por delegados de polícia de carreira e ressalvada a competência da União, as funções de polícia judiciária e a apuração de infrações penais, \"exceto as militares\" (D). A confunde com a Polícia Federal; B, C e E criam regras que a Constituição não prevê. Às polícias militares cabem a polícia ostensiva e a preservação da ordem pública (§ 5º).",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Constitucional",
+  "assunto": "Remédios constitucionais",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CF/88, art. 5º, LXXII, \"b\" — habeas data para retificação de dados",
+  "dificuldade": 2,
+  "enunciado": "Um cidadão descobre que o cadastro de uma entidade governamental registra, de forma equivocada, um antecedente que não lhe pertence. Ele não pretende fazê-lo por processo sigiloso, judicial ou administrativo, e quer a correção do registro. A ação constitucional própria para esse fim é o",
+  "alternativas": [
+   "habeas data.",
+   "mandado de injunção.",
+   "habeas corpus.",
+   "mandado de segurança.",
+   "ação popular."
+  ],
+  "correta": 0,
+  "explicacao": "O art. 5º, LXXII, concede habeas data (a) para assegurar o conhecimento de informações pessoais constantes de registros ou bancos de dados de entidades governamentais ou de caráter público e (b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo — exatamente o caso (A). O mandado de segurança é residual: só cabe quando o direito não é amparado por habeas corpus ou habeas data.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Constitucional",
+  "assunto": "Nacionalidade",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CF/88, art. 12, § 3º — cargos privativos de brasileiro nato",
+  "dificuldade": 3,
+  "enunciado": "De acordo com a Constituição Federal, um brasileiro naturalizado PODE ocupar o cargo de",
+  "alternativas": [
+   "Ministro do Supremo Tribunal Federal.",
+   "oficial das Forças Armadas.",
+   "Presidente do Senado Federal.",
+   "Ministro de Estado da Defesa.",
+   "Ministro do Superior Tribunal de Justiça."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 12, § 3º, reserva a brasileiros natos: Presidente e Vice-Presidente da República, Presidente da Câmara dos Deputados, Presidente do Senado Federal, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro de Estado da Defesa. Ministro do STJ não está na lista (E). Atenção à pegadinha: Ministro de Estado em geral pode ser naturalizado, mas o da Defesa não.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Constitucional",
+  "assunto": "Militares",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CF/88, art. 14, § 8º, aplicável aos militares dos Estados (art. 42, § 1º)",
+  "dificuldade": 3,
+  "enunciado": "Um policial militar do Amazonas, com 12 anos de serviço, decide candidatar-se a vereador. Segundo a Constituição Federal, ele",
+  "alternativas": [
+   "será agregado pela autoridade superior e, se eleito, passará para a inatividade no ato da diplomação.",
+   "deverá afastar-se definitivamente da atividade, por contar mais de cinco anos de efetivo serviço.",
+   "não poderá candidatar-se, porque o militar em serviço ativo é inalistável e inelegível.",
+   "será agregado e, se eleito, passará para a inatividade somente no ato da posse no cargo.",
+   "deverá transferir-se para a reserva remunerada antes do pedido de registro da candidatura."
+  ],
+  "correta": 0,
+  "explicacao": "Pelo art. 14, § 8º, o militar alistável é elegível: com menos de dez anos de serviço, deve afastar-se da atividade; com mais de dez anos, é agregado pela autoridade superior e, se eleito, passa automaticamente para a inatividade no ato da diplomação (A). B usa o marco de cinco anos do antigo Estatuto estadual, que não prevalece sobre a Constituição. D troca a diplomação pela posse. C confunde com os conscritos, que são inalistáveis durante o serviço militar obrigatório.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Prisões e medidas cautelares",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CPP, art. 302, I a IV — espécies de flagrante (próprio, impróprio e presumido)",
+  "dificuldade": 3,
+  "enunciado": "Uma vítima de roubo aciona a Polícia Militar. Cerca de 40 minutos depois, sem que tenha havido perseguição, policiais que patrulhavam a região encontram um homem com o celular e a carteira da vítima, que o reconhece. Considerando o art. 302 do CPP, a situação caracteriza",
+  "alternativas": [
+   "flagrante próprio, porque o agente acaba de cometer a infração.",
+   "flagrante impróprio, porque o agente foi perseguido logo após o fato.",
+   "flagrante presumido, porque foi encontrado, logo depois, com objetos do crime.",
+   "flagrante preparado, que torna a prisão ilegal e impõe o relaxamento.",
+   "ausência de flagrante, pois não houve perseguição ininterrupta do suspeito."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 302, IV, considera em flagrante quem é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor da infração — flagrante presumido ou ficto (C). Não houve perseguição, o que afasta o flagrante impróprio (inciso III); o agente não foi surpreendido cometendo ou acabando de cometer o crime (incisos I e II). A falta de perseguição não exclui o flagrante, porque o inciso IV não a exige.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Inquérito policial",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CPP, art. 17 — a autoridade policial não pode mandar arquivar autos de inquérito",
+  "dificuldade": 2,
+  "enunciado": "Concluídas as diligências de um inquérito, o delegado se convence de que o fato investigado não constitui crime. Nesse caso, segundo o CPP, a autoridade policial",
+  "alternativas": [
+   "deve encerrar o inquérito com relatório, pois não pode mandar arquivá-lo.",
+   "pode arquivar o inquérito somente se o investigado estiver solto.",
+   "pode determinar o arquivamento, por despacho fundamentado, comunicando a vítima.",
+   "deve devolver os autos ao investigado para defesa antes do arquivamento.",
+   "deve aguardar noventa dias e, sem prova nova, arquivá-lo de ofício."
+  ],
+  "correta": 0,
+  "explicacao": "O art. 17 do CPP é categórico: a autoridade policial não poderá mandar arquivar autos de inquérito. Ela conclui a investigação com minucioso relatório e remete os autos (art. 10, § 1º); a decisão sobre o arquivamento não é dela (A). As demais alternativas atribuem ao delegado um poder de arquivamento que a lei lhe nega, ainda que com condições aparentemente razoáveis.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Inquérito policial",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CPP, art. 10, caput e § 3º — prazos do inquérito (preso: 10 dias; solto: 30 dias, prorrogável pelo juiz)",
+  "dificuldade": 2,
+  "enunciado": "Nos termos do art. 10 do Código de Processo Penal, o inquérito deverá terminar no prazo de ______ se o indiciado estiver preso, contado o prazo da execução da prisão, e de ______ quando estiver solto. No segundo caso, sendo o fato de difícil elucidação, a autoridade poderá requerer ao juiz a devolução dos autos para novas diligências. As lacunas são preenchidas, respectivamente, por",
+  "alternativas": [
+   "15 dias e 30 dias",
+   "10 dias e 60 dias",
+   "30 dias e 90 dias",
+   "10 dias e 30 dias",
+   "5 dias e 15 dias"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 10 do CPP fixa 10 dias para o indiciado preso (contados da execução da prisão) e 30 dias para o solto (D). O § 3º permite, no caso do solto e de fato de difícil elucidação, que a autoridade requeira ao juiz a devolução dos autos para ulteriores diligências, no prazo que o juiz marcar. Prazos diferentes desses (15, 60, 90 dias) aparecem em leis especiais e são distratores comuns.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Teoria do crime",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CP, art. 25, caput e parágrafo único — legítima defesa de terceiro; agente de segurança pública e vítima refém",
+  "dificuldade": 3,
+  "enunciado": "Durante um roubo, o criminoso mantém uma refém com uma faca encostada no pescoço e começa a pressionar a lâmina. Um policial militar, usando moderadamente o meio necessário, atinge o criminoso com um disparo e salva a refém. A conduta do policial está amparada pelo(a)",
+  "alternativas": [
+   "estrito cumprimento do dever legal, por ser inerente à função policial.",
+   "estado de necessidade, porque havia perigo atual para a vida da refém.",
+   "exercício regular de direito, já que o porte de arma é autorizado ao policial.",
+   "inexigibilidade de conduta diversa, que exclui a culpabilidade do agente.",
+   "legítima defesa de terceiro, que a lei expressamente estende a esse caso."
+  ],
+  "correta": 4,
+  "explicacao": "Há injusta agressão atual a direito de outrem, repelida com uso moderado dos meios necessários: legítima defesa de terceiro (art. 25, caput). O parágrafo único, incluído pela Lei 13.964/2019, deixa expresso que se considera em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes (E). O estrito cumprimento do dever legal não autoriza, por si, atentar contra a vida; o estado de necessidade pressupõe perigo que não decorra de agressão humana injusta dirigida à vítima.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crimes contra o patrimônio",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CP, art. 157, § 1º — roubo impróprio",
+  "dificuldade": 3,
+  "enunciado": "Sem violência nem ameaça, Caio retira a carteira do bolso de um passageiro de ônibus. Ao descer, é seguro pelo braço pela vítima, que percebera a subtração, e a empurra violentamente contra a calçada para fugir com a carteira. Caio responderá por",
+  "alternativas": [
+   "furto simples, já que a subtração ocorreu sem violência.",
+   "furto qualificado pela destreza, em concurso com lesão corporal.",
+   "roubo impróprio, pela violência empregada após a subtração.",
+   "roubo próprio, porque houve violência contra a vítima.",
+   "extorsão, pois a vítima foi constrangida a deixá-lo ir."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 157, § 1º, pune com as penas do roubo quem, logo depois de subtraída a coisa, emprega violência contra pessoa ou grave ameaça a fim de assegurar a impunidade do crime ou a detenção da coisa — roubo impróprio (C). No roubo próprio (caput) a violência é meio para a subtração, vindo antes ou durante ela. Não é furto, porque a violência posterior, voltada a garantir a posse, transforma o crime. Na extorsão, a vítima é constrangida a fazer algo; aqui o agente subtrai.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Penal e Processual Penal",
+  "assunto": "Crimes contra a Administração Pública",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CP, art. 312, §§ 2º e 3º — peculato culposo e reparação do dano",
+  "dificuldade": 3,
+  "enunciado": "Por negligência, um servidor deixa aberto o depósito de bens apreendidos, e um colega se aproveita para subtrair um aparelho. O servidor negligente, processado por peculato culposo, repara integralmente o dano antes da sentença irrecorrível. Nesse caso,",
+  "alternativas": [
+   "a pena será reduzida de metade, por ter reparado o dano.",
+   "extingue-se a punibilidade, por causa da reparação.",
+   "a pena será reduzida de um a dois terços, por arrependimento posterior.",
+   "a reparação não produz efeito, porque o crime já se consumou.",
+   "cabe apenas perdão judicial, a critério do juiz."
+  ],
+  "correta": 1,
+  "explicacao": "No peculato culposo (art. 312, § 2º), a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta (§ 3º). Como a reparação foi anterior, extingue-se a punibilidade (B). A descreve a reparação POSTERIOR à sentença. C aplica a regra geral do arrependimento posterior (art. 16), afastada pela regra especial do § 3º.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Administrativo",
+  "assunto": "Atos administrativos",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 9.784/1999, arts. 53 e 54 — dever de anular e decadência de cinco anos para atos favoráveis, salvo má-fé",
+  "dificuldade": 3,
+  "enunciado": "Um órgão federal descobre que concedeu, há seis anos, uma vantagem pecuniária ilegal a um servidor, que a recebeu de boa-fé desde então. À luz da Lei 9.784/1999, a Administração",
+  "alternativas": [
+   "deve anular o ato, pois ato ilegal não gera direitos e pode ser anulado a qualquer tempo.",
+   "pode revogar o ato, por conveniência, com efeitos retroativos à data da concessão.",
+   "deve submeter o caso ao Judiciário, único competente para anular atos ilegais.",
+   "não pode mais anular o ato, pois decaiu em cinco anos o direito de fazê-lo.",
+   "pode anular o ato em até dez anos, desde que assegure o contraditório ao servidor."
+  ],
+  "correta": 3,
+  "explicacao": "A Administração deve anular seus atos ilegais (art. 53), mas o art. 54 estabelece que o direito de anular atos de que decorram efeitos favoráveis aos destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. Com boa-fé e seis anos decorridos, operou-se a decadência (D). A ignora o limite temporal; B confunde revogação (mérito, efeitos para o futuro) com anulação; C nega a autotutela.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Administrativo",
+  "assunto": "Poderes administrativos",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Abuso de poder: desvio de finalidade (desvio de poder) x excesso de poder",
+  "dificuldade": 3,
+  "enunciado": "Um chefe de unidade, competente para remover servidores no interesse do serviço, remove um subordinado para localidade distante apenas para puni-lo por uma discussão pessoal entre os dois. O vício do ato é",
+  "alternativas": [
+   "excesso de poder, porque o chefe ultrapassou os limites de sua competência.",
+   "vício de forma, porque a remoção deveria ter sido precedida de sindicância.",
+   "desvio de finalidade, porque a competência foi usada para fim diverso do legal.",
+   "usurpação de função, porque só o dirigente máximo do órgão poderia remover.",
+   "vício de objeto, porque a remoção não é ato previsto em lei para servidores."
+  ],
+  "correta": 2,
+  "explicacao": "O chefe tinha competência para remover, mas a usou para finalidade diversa do interesse público — punir. É desvio de finalidade, ou desvio de poder (C). Excesso de poder ocorre quando o agente vai além da competência que possui, o que não é o caso. Remoção não é sanção disciplinar, e usá-la como punição é a marca do desvio.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Administrativo",
+  "assunto": "Responsabilidade civil do Estado",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CF/88, art. 37, § 6º — responsabilidade objetiva do Estado e regresso contra o agente em caso de dolo ou culpa",
+  "dificuldade": 3,
+  "enunciado": "Durante uma perseguição, uma viatura da Polícia Militar colide com o carro de um particular, que nada tinha a ver com a ocorrência. Sobre a reparação do dano, é correto afirmar que o particular",
+  "alternativas": [
+   "pode escolher processar o Estado ou diretamente o policial que dirigia a viatura.",
+   "deve processar o Estado, que responde objetivamente, com regresso contra o policial se houver dolo ou culpa.",
+   "só será indenizado se provar que o policial agiu com culpa ou dolo na condução da viatura oficial.",
+   "não tem direito à indenização, porque a viatura estava em atividade de interesse público.",
+   "deve processar o policial, e o Estado só responde subsidiariamente, se ele não tiver patrimônio suficiente."
+  ],
+  "correta": 1,
+  "explicacao": "Pelo art. 37, § 6º, as pessoas jurídicas de direito público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, independentemente de culpa, assegurado o regresso contra o responsável nos casos de dolo ou culpa (B). O STF fixou que a ação deve ser proposta contra o Estado, sendo o agente parte ilegítima (tese da dupla garantia), o que afasta A e E. C exige culpa onde a responsabilidade é objetiva; D ignora que o interesse público não exclui o dever de indenizar.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": "STF, Tema 940 da repercussão geral (RE 1.027.633): a ação por danos causados por agente público deve ser ajuizada contra o Estado, sendo parte ilegítima o autor do ato, assegurado o regresso.",
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Administrativo",
+  "assunto": "Improbidade administrativa",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 8.429/1992, art. 1º, §§ 1º a 3º, e art. 10, com redação da Lei 14.230/2021 — exigência de dolo",
+  "dificuldade": 3,
+  "enunciado": "Por mera negligência na conferência de documentos, um servidor deixa de perceber uma irregularidade e o erário sofre prejuízo. Não houve intenção de causar o dano. Segundo a Lei de Improbidade Administrativa, na redação atual, essa conduta",
+  "alternativas": [
+   "configura improbidade por lesão ao erário, que admite a modalidade culposa.",
+   "configura improbidade por violação a princípios, dispensando a prova de dano.",
+   "configura improbidade por enriquecimento ilícito, por presunção legal.",
+   "não configura ato de improbidade, que exige conduta dolosa do agente.",
+   "configura improbidade apenas se o prejuízo superar o valor de alçada fixado na lei."
+  ],
+  "correta": 3,
+  "explicacao": "Desde a Lei 14.230/2021, só constituem improbidade as condutas DOLOSAS tipificadas nos arts. 9º, 10 e 11; a modalidade culposa do art. 10 deixou de existir, e o mero exercício da função ou a divergência interpretativa sem dolo não bastam (D). A reproduz a redação antiga do art. 10. A ausência de improbidade não impede a responsabilização por outras vias, como a disciplinar e a civil.",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Direito Administrativo",
+  "assunto": "Agentes públicos",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "CF/88, art. 41, § 1º, e art. 169, § 4º — hipóteses de perda do cargo pelo servidor estável",
+  "dificuldade": 3,
+  "enunciado": "Segundo a Constituição Federal, o servidor público estável NÃO perde o cargo em razão de",
+  "alternativas": [
+   "sentença judicial transitada em julgado.",
+   "processo administrativo em que lhe seja assegurada ampla defesa.",
+   "avaliação periódica de desempenho, na forma de lei complementar, com ampla defesa.",
+   "exoneração para adequar a despesa com pessoal, após as medidas prévias exigidas.",
+   "sentença condenatória de primeira instância, ainda sujeita a recurso."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 41, § 1º, prevê a perda do cargo do estável por sentença judicial TRANSITADA EM JULGADO, por processo administrativo com ampla defesa e por avaliação periódica de desempenho, na forma de lei complementar, com ampla defesa. O art. 169, § 4º, acrescenta a exoneração para cumprir o limite de despesa com pessoal, depois de reduzidos os cargos em comissão e exonerados os não estáveis. Sentença ainda recorrível não basta (E).",
+  "concursos": [
+   "PM-AM",
+   "PC-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Legislação Institucional",
+  "assunto": "Escala hierárquica",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 1.154/1975 (Estatuto dos Policiais Militares do AM), art. 14, §§ 1º a 3º",
+  "dificuldade": 3,
+  "enunciado": "De acordo com o Estatuto dos Policiais Militares do Amazonas (Lei nº 1.154/1975), é correto afirmar que",
+  "alternativas": [
+   "graduação é o grau hierárquico do oficial, conferido por ato do Governador do Estado.",
+   "posto é o grau hierárquico da praça, conferido pelo Comandante-Geral da Polícia Militar.",
+   "os alunos do Curso de Formação de Sargentos PM são denominados praças especiais.",
+   "graduação é o grau hierárquico da praça, conferido pelo Comandante-Geral da Corporação.",
+   "posto e graduação são conferidos, indistintamente, por ato do Secretário de Segurança."
+  ],
+  "correta": 3,
+  "explicacao": "O art. 14 dispõe: posto é o grau hierárquico do oficial, conferido por ato do Governador do Estado (§ 1º); graduação é o grau hierárquico da praça, conferido pelo Comandante-Geral da Polícia Militar (§ 2º) — D. A e B trocam os conceitos. Praças especiais são apenas os Aspirantes-a-Oficial PM e os Alunos-Oficiais PM (§ 3º), não os alunos do curso de sargentos.",
+  "concursos": [
+   "PM-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Legislação Institucional",
+  "assunto": "Hierarquia e disciplina",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 1.154/1975, art. 14 (quadro dos círculos) e art. 16, I e II — precedência das praças especiais",
+  "dificuldade": 3,
+  "enunciado": "Um Aluno-Oficial PM e um Subtenente PM participam da mesma solenidade. À luz do Estatuto dos Policiais Militares do Amazonas (Lei nº 1.154/1975),",
+  "alternativas": [
+   "o Subtenente é superior ao Aluno-Oficial, por pertencer ao último grau das praças.",
+   "o Aluno-Oficial é hierarquicamente superior ao Subtenente.",
+   "ambos têm o mesmo grau, e a precedência é definida pela antiguidade.",
+   "o Aluno-Oficial frequenta, de forma permanente, o Círculo de Oficiais.",
+   "a precedência entre eles é definida pela data de nascimento."
+  ],
+  "correta": 1,
+  "explicacao": "O art. 16 regula a precedência das praças especiais: os Aspirantes-a-Oficial PM são hierarquicamente superiores às demais praças (I) e os Alunos-Oficiais PM são hierarquicamente superiores aos Subtenentes PM (II) — B. Pelo quadro do art. 14, o Aluno-Oficial só tem acesso ao Círculo de Oficiais excepcionalmente ou em reuniões sociais (D). A data de nascimento é critério residual de desempate de antiguidade entre policiais do mesmo grau (art. 15), não o caso.",
+  "concursos": [
+   "PM-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Legislação Institucional",
+  "assunto": "Hierarquia e disciplina",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 1.154/1975, art. 50, §§ 1º a 3º — prazos e forma do recurso administrativo",
+  "dificuldade": 3,
+  "enunciado": "Sobre o direito do policial militar que se julgar prejudicado por ato administrativo ou disciplinar de superior hierárquico, o Estatuto dos Policiais Militares do Amazonas (Lei nº 1.154/1975) estabelece que",
+  "alternativas": [
+   "o direito de recorrer prescreve em 15 dias corridos em qualquer caso.",
+   "o pedido de reconsideração pode ser coletivo quando o ato atinge toda a tropa.",
+   "o policial da ativa precisa de autorização prévia do Comandante-Geral para ir ao Judiciário.",
+   "o prazo para recorrer, fora dos casos de Quadro de Acesso, é de 30 dias corridos.",
+   "o direito de recorrer de ato da composição de Quadro de Acesso prescreve em 15 dias corridos."
+  ],
+  "correta": 4,
+  "explicacao": "Pelo art. 50, § 1º, o direito de recorrer prescreve em 15 dias corridos, a contar do recebimento da comunicação oficial, quanto a ato que decorra da composição de Quadro de Acesso, e em 120 dias corridos nos demais casos — E. O § 2º proíbe pedido de reconsideração, queixa ou representação coletivos. O § 3º exige apenas que o policial da ativa PARTICIPE antecipadamente à autoridade a que estiver subordinado a iniciativa de ir ao Judiciário — não há autorização prévia.",
+  "concursos": [
+   "PM-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ },
+ {
+  "materia": "Legislação Institucional",
+  "assunto": "Licença e situações funcionais",
+  "origem": "AUTORAL",
+  "banca": "FGV",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 1.154/1975, art. 42, §§ 1º e 2º — afastamento do cargo por incompatibilidade ou incapacidade",
+  "dificuldade": 3,
+  "enunciado": "Um policial militar demonstra, por sua atuação, incompatibilidade com o cargo. Segundo o Estatuto dos Policiais Militares do Amazonas (Lei nº 1.154/1975),",
+  "alternativas": [
+   "somente o Governador do Estado pode determinar o seu afastamento imediato.",
+   "o afastamento depende de prévia condenação criminal transitada em julgado.",
+   "Comandantes, Chefes e Diretores também podem afastá-lo, conforme a regulamentação.",
+   "o afastado continua exercendo funções administrativas até a solução final do caso.",
+   "o afastamento só pode ocorrer depois de concluído o Conselho de Disciplina."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 42, § 1º, dá competência para o imediato afastamento do cargo ao Governador do Estado, ao Comandante-Geral e aos Comandantes, Chefes e Diretores, na conformidade da legislação ou regulamentação da Corporação (C). O § 2º determina que o afastado fique privado do exercício de QUALQUER função policial-militar até a solução final do processo, o que afasta D. A lei não condiciona o afastamento a condenação nem à conclusão de conselho.",
+  "concursos": [
+   "PM-AM"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-11-30"
+ }
+]
