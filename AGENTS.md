@@ -46,6 +46,13 @@ treino\tools\apache-maven-3.9.16\bin\mvn.cmd -s treino\tools\settings.xml -f con
 
 **Não há `mvnw`** — o Maven vem da pasta `treino/tools`.
 
+Na máquina Linux (desktop) o `mvn` do sistema usa o JDK 26 por padrão e falha com
+"release version 21 not supported" — apontar para o 21:
+
+```bash
+cd backend && JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 mvn test
+```
+
 ## Variáveis de ambiente
 
 | Variável | Onde | Para que serve |
