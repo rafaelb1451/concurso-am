@@ -74,7 +74,21 @@ public class EmailService {
                 appUrl + "/?alterar-email=" + token);
     }
 
+    /**
+     * Aviso de cobrança (pagamento confirmado, em atraso, acesso terminando). Chamado depois do
+     * commit; a falha de SMTP sobe como exceção e quem chama decide (o listener só registra).
+     */
+    public void avisoCobranca(String email, String nome, String assunto, String texto) {
+        enviar(email, assunto + " — QB Concurso", "Olá, " + nome + ".", texto, appUrl + "/?aba=planos",
+                "Mensagem automática sobre a sua assinatura do QB Concurso.");
+    }
+
     private void enviar(String to, String subject, String titulo, String texto, String link) {
+        enviar(to, subject, titulo, texto, link, "Se você não solicitou esta mensagem, ignore-a.");
+    }
+
+    private void enviar(String to, String subject, String titulo, String texto, String link,
+                        String rodape) {
         if (!configurado()) {
             log.info("SMTP não configurado; e-mail '{}' para {} não enviado. Link: {}", subject, to, link);
             return;
@@ -86,11 +100,11 @@ public class EmailService {
         String html = """
                 <!doctype html><html><body style="margin:0;background:#f7f6f3;font-family:Arial,sans-serif">
                 <div style="max-width:560px;margin:32px auto;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:28px">
-                <h1 style="font-size:20px;color:#223453;margin:0 0 16px">""" + subject + "</h1>" +
+                <h1 style="font-size:20px;color:#223453;margin:0 0 16px">""" + HtmlUtils.htmlEscape(subject) + "</h1>" +
                 "<p style=\"color:#292524\">" + tituloEscapado + "</p>" +
                 "<p style=\"color:#57534e\">" + textoEscapado + "</p>" +
                 "<p><a href=\"" + link + "\" style=\"display:inline-block;background:#2a4067;color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:bold\">Continuar</a></p>" +
-                "<p style=\"color:#78716c;font-size:12px\">Se você não solicitou esta mensagem, ignore-a.</p>" +
+                "<p style=\"color:#78716c;font-size:12px\">" + HtmlUtils.htmlEscape(rodape) + "</p>" +
                 "</div></body></html>";
 
         try {

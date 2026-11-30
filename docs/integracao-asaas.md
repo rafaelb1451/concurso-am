@@ -77,9 +77,33 @@ próprio) e Pix Recorrente.
 - A validação é comparar esse token em tempo constante; requisição sem token válido → **401**.
 - Idempotência: cada evento traz um `id`; guardar em `eventos_pagamento(gateway_event_id)` com
   restrição única e ignorar repetição.
-- Eventos esperados: `PAYMENT_CONFIRMED`, `PAYMENT_RECEIVED`, `PAYMENT_OVERDUE`,
-  `PAYMENT_REFUNDED`, `SUBSCRIPTION_CREATED`, `SUBSCRIPTION_UPDATED`,
-  `SUBSCRIPTION_DELETED`, `CHECKOUT_PAID`.
+- **Marcar no painel do Asaas** (Integrações → Webhooks) todos os eventos abaixo:
+
+| Evento | Efeito no app |
+|---|---|
+| `PAYMENT_CONFIRMED`, `PAYMENT_RECEIVED`, `CHECKOUT_PAID` | `ATIVA`; período = vencimento + 1 mês (cartão: +2 dias de folga para a renovação). Renovar pelo Pix antes do fim **soma** os dias restantes. E-mail "pagamento confirmado" na 1ª ativação |
+| `PAYMENT_OVERDUE` | pago antes → `EM_ATRASO` + 5 dias de carência + e-mail; checkout nunca pago → `EXPIRADA` |
+| `PAYMENT_REFUNDED`, `PAYMENT_CHARGEBACK_REQUESTED`, `PAYMENT_CHARGEBACK_DISPUTE` | corta o acesso na hora **e cancela a renovação no Asaas** |
+| `CHECKOUT_EXPIRED`, `CHECKOUT_CANCELED` | `PENDENTE` → `EXPIRADA` (nunca mexe em assinatura paga) |
+| `SUBSCRIPTION_DELETED`, `SUBSCRIPTION_INACTIVATED` | `CANCELADA` (acesso até o fim do período); `PENDENTE` → `EXPIRADA` |
+| `PAYMENT_EXPIRED` | `EXPIRADA` |
+| demais | só registrados em `eventos_pagamento` |
+
+- **Webhook nunca devolve erro para evento autêntico ilegível**: responde 200 e loga. O Asaas
+  reenvia evento com erro e, depois de 15 falhas seguidas, **pausa a fila inteira** — nenhum
+  pagamento seguinte liberaria acesso. Erro de banco continua 5xx (é transitório, o reenvio ajuda).
+  Se a fila pausar mesmo assim: painel do Asaas → Webhooks → reativar a fila.
+
+## Proteções de cobrança
+
+- **Cobrança dupla:** quem tem cartão renovando o mesmo plano recebe **409** ao abrir outro
+  checkout. Troca de plano, renovação por Pix e assinatura cancelada continuam permitidas.
+- **Troca de plano** (Básico → Plus): quando a nova é paga, a antiga para de renovar no Asaas.
+- **Exclusão de conta:** cancela a renovação no Asaas antes de apagar; sem confirmação → 502.
+- **Avisos por e-mail** (`AvisosCobrancaService`, depois do commit, falha de SMTP só loga):
+  pagamento confirmado, renovação recusada e, todo dia às 9h (Brasília), "seu acesso termina em
+  3 dias" para quem pagou por Pix ou cancelou a renovação (um aviso por período,
+  `assinaturas.aviso_renovacao_em`, migration V7). O link abre direto em Planos (`/?aba=planos`).
 
 ## Como testar localmente
 

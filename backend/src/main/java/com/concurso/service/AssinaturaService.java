@@ -35,6 +35,13 @@ public class AssinaturaService {
     /** Dias de acesso após uma falha de renovação antes de bloquear. */
     private static final int DIAS_CARENCIA = 5;
 
+    /**
+     * Folga no fim do período de assinatura recorrente (cartão). O Asaas cobra a renovação no
+     * vencimento e a confirmação pode levar horas: sem folga o aluno perdia o acesso nesse meio.
+     * Não acumula: cada renovação recalcula o fim a partir do próprio vencimento.
+     */
+    private static final int DIAS_FOLGA_RENOVACAO = 2;
+
     public enum ResultadoWebhook {
         PROCESSADO, DUPLICADO, IGNORADO
     }
@@ -45,17 +52,20 @@ public class AssinaturaService {
     private final EventoPagamentoRepository eventos;
     private final AssinaturaCertameRepository certames;
     private final String urlApp;
+    private final org.springframework.context.ApplicationEventPublisher eventosApp;
 
     public AssinaturaService(PaymentGateway gateway, PlanoRepository planos,
                             AssinaturaRepository assinaturas, EventoPagamentoRepository eventos,
                             AssinaturaCertameRepository certames,
-                            @Value("${concurso.app.url:http://localhost:5173}") String urlApp) {
+                            @Value("${concurso.app.url:http://localhost:5173}") String urlApp,
+                            org.springframework.context.ApplicationEventPublisher eventosApp) {
         this.gateway = gateway;
         this.planos = planos;
         this.assinaturas = assinaturas;
         this.eventos = eventos;
         this.certames = certames;
         this.urlApp = urlApp;
+        this.eventosApp = eventosApp;
     }
 
     public boolean pagamentoConfigurado() {
@@ -132,6 +142,7 @@ public class AssinaturaService {
         }
         // Validacao server-side ANTES de criar a cobranca: quantidade e formato dos certames.
         java.util.List<String> escolhidos = RegrasCertame.validar(plano, certamesPedidos);
+        exigirSemRecorrenciaDoMesmoPlano(usuarioId, planoId);
 
         String referencia = "usuario:" + usuarioId + ":plano:" + plano.getCodigo();
         PaymentGateway.CheckoutCriado checkout = gateway.criarCheckout(new PaymentGateway.DadosCheckout(
@@ -164,6 +175,26 @@ public class AssinaturaService {
     }
 
     /**
+     * Quem já tem cartão renovando o mesmo plano não abre outro checkout: o Asaas criaria uma
+     * segunda assinatura e o aluno pagaria duas vezes por mês. Troca de plano (Básico → Plus),
+     * renovação por Pix (sem recorrência) e assinatura já cancelada continuam permitidas.
+     */
+    private void exigirSemRecorrenciaDoMesmoPlano(Long usuarioId, Long planoId) {
+        boolean jaRenova = assinaturas.findByUsuarioIdOrderByCriadaEmDesc(usuarioId).stream()
+                .anyMatch(a -> planoId.equals(a.getPlanoId())
+                        && a.getStatus() == StatusAssinatura.ATIVA
+                        && !a.isCancelaNoFim()
+                        && a.liberaPro()
+                        && a.getGatewaySubscriptionId() != null
+                        && !a.getGatewaySubscriptionId().isBlank());
+        if (jaRenova) {
+            throw new AuthException(HttpStatus.CONFLICT,
+                    "Você já assina este plano com renovação automática no cartão. "
+                            + "Não é preciso pagar de novo.");
+        }
+    }
+
+    /**
      * Aplica um webhook do gateway.
      *
      * <p>Idempotência em duas camadas: consulta pelo id do evento e, se duas requisições
@@ -181,7 +212,17 @@ public class AssinaturaService {
         }
 
         String corpoBruto = requisicao.body();
-        PaymentGateway.EventoWebhook evento = gateway.traduzir(corpoBruto);
+        PaymentGateway.EventoWebhook evento;
+        try {
+            evento = gateway.traduzir(corpoBruto);
+        } catch (IllegalArgumentException e) {
+            // Veio do Asaas (token valido) mas nao entendemos. Responder erro faria o Asaas
+            // reenviar o mesmo evento para sempre e, apos 15 falhas, PAUSAR a fila inteira —
+            // nenhum pagamento seguinte liberaria acesso. Registra no log e confirma o recebimento.
+            log.error("Webhook do gateway ignorado (formato inesperado): {}",
+                    corpoBruto == null ? "" : corpoBruto.substring(0, Math.min(500, corpoBruto.length())));
+            return ResultadoWebhook.IGNORADO;
+        }
         if (eventos.findByGatewayAndGatewayEventId(gateway.id(), evento.id()).isPresent()) {
             log.info("Webhook {} repetido ({}); ignorando.", evento.tipo(), evento.id());
             return ResultadoWebhook.DUPLICADO;
@@ -287,20 +328,36 @@ public class AssinaturaService {
                     || base.isAfter(agora.plus(40, ChronoUnit.DAYS))) {
                 base = agora;
             }
+            boolean novaAtivacao = assinatura.getStatus() == StatusAssinatura.PENDENTE
+                    || !assinatura.getStatus().liberaPro();
+            if (novaAtivacao) {
+                // Renovou pelo Pix (ou reassinou) antes de acabar o período do mesmo plano:
+                // os dias que faltavam não se perdem, o novo período começa depois deles.
+                Instant restante = fimRestanteDoMesmoPlano(assinatura);
+                if (restante != null && restante.isAfter(base)) {
+                    base = restante;
+                }
+            }
             Instant novoFim = fimDoPeriodo(base, assinatura.getPlanoId());
+            if (!evento.assinaturaId().isBlank()) {
+                novoFim = novoFim.plus(DIAS_FOLGA_RENOVACAO, ChronoUnit.DAYS);
+            }
             Instant fimAtual = assinatura.getPeriodoFim();
             if (!jaLiberava || fimAtual == null || novoFim.isAfter(fimAtual)) {
                 assinatura.setPeriodoInicio(agora);
                 assinatura.setPeriodoFim(jaLiberava && fimAtual != null && fimAtual.isAfter(novoFim)
                         ? fimAtual : novoFim);
             }
-            boolean novaAtivacao = assinatura.getStatus() == StatusAssinatura.PENDENTE
-                    || !assinatura.getStatus().liberaPro();
+            boolean estavaEmAtraso = assinatura.getStatus() == StatusAssinatura.EM_ATRASO;
             assinatura.setStatus(StatusAssinatura.ATIVA);
             assinatura.setCarenciaFim(null);
             assinatura.setCancelaNoFim(false);
+            assinatura.setAvisoRenovacaoEm(null);
             if (novaAtivacao) {
                 substituirAnteriores(assinatura);
+            }
+            if (novaAtivacao || estavaEmAtraso) {
+                avisar(assinatura, AvisoCobranca.Tipo.PAGAMENTO_CONFIRMADO);
             }
             return;
         }
@@ -316,18 +373,39 @@ public class AssinaturaService {
                 if (!assinatura.getStatus().liberaPro()) {
                     return;
                 }
+                boolean primeiroAviso = assinatura.getStatus() != StatusAssinatura.EM_ATRASO;
                 assinatura.setStatus(StatusAssinatura.EM_ATRASO);
                 Instant base = assinatura.getPeriodoFim() != null ? assinatura.getPeriodoFim() : Instant.now();
                 assinatura.setCarenciaFim(base.plus(DIAS_CARENCIA, ChronoUnit.DAYS));
+                if (primeiroAviso) {
+                    avisar(assinatura, AvisoCobranca.Tipo.PAGAMENTO_EM_ATRASO);
+                }
             }
-            case "PAYMENT_REFUNDED" -> {
-                // estorno: corta o acesso na hora (nao espera o fim do periodo)
+            case "PAYMENT_REFUNDED", "PAYMENT_CHARGEBACK_REQUESTED", "PAYMENT_CHARGEBACK_DISPUTE" -> {
+                // Estorno ou contestacao no cartao: corta o acesso na hora e para a renovacao —
+                // sem isso o Asaas cobrava de novo no mes seguinte quem ja' pediu o dinheiro de volta.
+                if (assinatura.getStatus() == StatusAssinatura.PENDENTE) {
+                    assinatura.setStatus(StatusAssinatura.EXPIRADA);
+                    return;
+                }
+                gateway.cancelarAssinatura(assinatura.getGatewaySubscriptionId());
                 assinatura.setStatus(StatusAssinatura.EXPIRADA);
                 assinatura.setCancelaNoFim(true);
+                assinatura.setCarenciaFim(null);
                 assinatura.setPeriodoFim(Instant.now());
+                log.warn("Assinatura {} do usuario {} encerrada por {}.",
+                        assinatura.getId(), assinatura.getUsuarioId(), tipo);
+            }
+            case "CHECKOUT_EXPIRED", "CHECKOUT_CANCELED" -> {
+                // checkout abandonado: so' fecha a PENDENTE, nunca mexe em assinatura paga
+                if (assinatura.getStatus() == StatusAssinatura.PENDENTE) {
+                    assinatura.setStatus(StatusAssinatura.EXPIRADA);
+                }
             }
             case "SUBSCRIPTION_DELETED", "SUBSCRIPTION_INACTIVATED" -> {
-                assinatura.setStatus(StatusAssinatura.CANCELADA);
+                // PENDENTE nunca pagou: cancelar nao pode virar "acesso ate o fim do periodo"
+                assinatura.setStatus(assinatura.getStatus() == StatusAssinatura.PENDENTE
+                        ? StatusAssinatura.EXPIRADA : StatusAssinatura.CANCELADA);
                 assinatura.setCancelaNoFim(true);
             }
             case "PAYMENT_EXPIRED" -> {
@@ -367,6 +445,31 @@ public class AssinaturaService {
             log.info("Assinatura {} substituida pela {} do usuario {}.",
                     antiga.getId(), nova.getId(), nova.getUsuarioId());
         }
+    }
+
+    /** Maior fim de periodo ainda valido entre as OUTRAS assinaturas do mesmo plano. */
+    private Instant fimRestanteDoMesmoPlano(Assinatura nova) {
+        Instant maior = null;
+        for (Assinatura outra : assinaturas.findByUsuarioIdOrderByCriadaEmDesc(nova.getUsuarioId())) {
+            if (outra == nova || (nova.getId() != null && nova.getId().equals(outra.getId()))) {
+                continue;
+            }
+            if (!nova.getPlanoId().equals(outra.getPlanoId()) || !outra.liberaPro()
+                    || outra.getPeriodoFim() == null) {
+                continue;
+            }
+            if (maior == null || outra.getPeriodoFim().isAfter(maior)) {
+                maior = outra.getPeriodoFim();
+            }
+        }
+        return maior;
+    }
+
+    /** Publica o aviso; o e-mail sai depois do commit (falha de SMTP nao desfaz o pagamento). */
+    private void avisar(Assinatura assinatura, AvisoCobranca.Tipo tipo) {
+        String plano = planos.findById(assinatura.getPlanoId()).map(Plano::getNome).orElse("seu plano");
+        eventosApp.publishEvent(new AvisoCobranca(assinatura.getUsuarioId(), tipo, plano,
+                assinatura.getPeriodoFim()));
     }
 
     /** Fim do periodo pago: um mes ou um ano de calendario (Instant nao suporta meses). */

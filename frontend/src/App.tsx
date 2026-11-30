@@ -51,7 +51,11 @@ export default function App() {
     if (valor === 'cancelado') return 'cancelado'
     return null
   })
-  const [paginaPublica, setPaginaPublica] = useState<PaginaPublica>('inicio')
+  // Links dos e-mails de cobrança abrem direto em Planos (`/?aba=planos`).
+  const abaDaUrl = new URLSearchParams(window.location.search).get('aba')
+  const [paginaPublica, setPaginaPublica] = useState<PaginaPublica>(
+    abaDaUrl === 'planos' ? 'planos' : 'inicio',
+  )
   const [mostrarAuth, setMostrarAuth] = useState(false)
   /** Se o login foi aberto pelo botão "Assinar", volta direto para Planos. */
   const [intentAuth, setIntentAuth] = useState<'planos' | null>(null)
@@ -61,7 +65,9 @@ export default function App() {
   const [concursos, setConcursos] = useState<Concurso[]>([])
   const [banca, setBanca] = useState('TODAS')
   const [concurso, setConcurso] = useState('TODOS')
-  const [aba, setAba] = useState<Aba>('treino')
+  const [aba, setAba] = useState<Aba>(
+    abaDaUrl === 'planos' || abaDaUrl === 'conta' ? abaDaUrl : 'treino',
+  )
   const [maisAberto, setMaisAberto] = useState(false)
   const [carregando, setCarregando] = useState(false)
   const [erro, setErro] = useState<string | null>(null)
@@ -120,8 +126,9 @@ export default function App() {
   // Tira o ?assinatura= da barra de endereço (recarregar a página não repete o aviso).
   useEffect(() => {
     const url = new URL(window.location.href)
-    if (url.searchParams.has('assinatura')) {
+    if (url.searchParams.has('assinatura') || url.searchParams.has('aba')) {
       url.searchParams.delete('assinatura')
+      url.searchParams.delete('aba')
       window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
     }
   }, [])

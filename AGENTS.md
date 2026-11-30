@@ -125,7 +125,8 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
 
 - **Migrations em** `backend/src/main/resources/db/migration/`: `V1` (baseline real, pg_dump do
   schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
-  `V4` (acesso por certame), `V5` (preços dos planos) e `V6` (`questions.ativa`). A `V1` foi provada em banco vazio com
+  `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`) e `V7`
+  (`assinaturas.aviso_renovacao_em`). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),
@@ -232,6 +233,13 @@ foi removido — a implementação que sobrou é `AsaasGateway` (`@Component @Pr
   **cartão** (`RECURRENT` com `subscription`). Regras do Asaas que mordem: `RECURRENT` só aceita
   cartão, Pix exige chave Pix na conta e o `callback` do checkout precisa ser HTTPS público.
 
+Eventos tratados, proteções contra cobrança dupla e e-mails de cobrança: ver
+`docs/integracao-asaas.md` (tabela de eventos — **todos precisam estar marcados no painel do
+Asaas**). Resumo: estorno/chargeback cortam o acesso e cancelam a renovação; checkout do mesmo
+plano com cartão já renovando → 409; renovar por Pix soma os dias restantes; webhook autêntico
+ilegível responde 200 (erro pausaria a fila do Asaas); aviso diário "acesso termina em 3 dias"
+(migration `V7`, coluna `assinaturas.aviso_renovacao_em`).
+
 Endpoints: `GET /api/planos` (público) · `GET /api/assinatura` · `GET /api/assinatura/uso`
 · `POST /api/assinatura/checkout` · `POST /api/assinatura/cancelar` · `POST /api/webhooks/asaas`.
 
@@ -323,10 +331,10 @@ inciso, parágrafo, item do edital).
 ## Testes
 
 ```powershell
-# backend (156 testes)
+# backend (166 testes)
 treino\tools\apache-maven-3.9.16\bin\mvn.cmd -s treino\tools\settings.xml -f concurso-am\backend\pom.xml test
 
-# frontend (58 testes) — no sandbox do agente precisa de pool de threads
+# frontend (59 testes) — no sandbox do agente precisa de pool de threads
 cd concurso-am\frontend
 node node_modules\vitest\vitest.mjs run --pool=threads
 
@@ -389,6 +397,11 @@ python concurso-am\tools\teste-pagamento.py
 2. Frontend: `localStorage` guarda o token (considerar cookie HttpOnly quando houver domínio próprio).
 3. Testar o botão do Google no navegador com `http://localhost:5173` nas *Authorized JavaScript origins*.
 4. ~~Conta só-Google não pode definir senha~~ — feito (`POST /api/usuario/definir-senha`).
+
+## CI
+
+`.github/workflows/ci.yml`: a cada push/PR roda `mvn test` (Java 21) e, no frontend, `vitest`,
+`npm run build` (tsc + vite) e `npm audit --omit=dev --audit-level=high`.
 
 ## Git
 

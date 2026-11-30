@@ -66,6 +66,10 @@ public class Assinatura {
     @Column(name = "carencia_fim")
     private Instant carenciaFim;
 
+    /** Quando o aviso "seu acesso termina em breve" foi enviado (Pix não renova sozinho). */
+    @Column(name = "aviso_renovacao_em")
+    private Instant avisoRenovacaoEm;
+
     @Column(name = "criada_em", nullable = false)
     private Instant criadaEm = Instant.now();
 
@@ -135,6 +139,14 @@ public class Assinatura {
 
     public void setGatewayCheckoutId(String gatewayCheckoutId) {
         this.gatewayCheckoutId = gatewayCheckoutId;
+    }
+
+    public Instant getAvisoRenovacaoEm() {
+        return avisoRenovacaoEm;
+    }
+
+    public void setAvisoRenovacaoEm(Instant avisoRenovacaoEm) {
+        this.avisoRenovacaoEm = avisoRenovacaoEm;
     }
 
     public String getGatewaySubscriptionId() {

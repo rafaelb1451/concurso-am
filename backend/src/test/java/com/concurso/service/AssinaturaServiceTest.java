@@ -45,12 +45,14 @@ class AssinaturaServiceTest {
     @Mock private AssinaturaCertameRepository certames;
 
     private GatewayFake gateway;
+    private final java.util.List<Object> avisosPublicados = new java.util.ArrayList<>();
     private AssinaturaService service;
 
     @BeforeEach
     void setUp() {
         gateway = new GatewayFake();
-        service = new AssinaturaService(gateway, planos, assinaturas, eventos, certames, "https://qb.test");
+        service = new AssinaturaService(gateway, planos, assinaturas, eventos, certames, "https://qb.test",
+                avisosPublicados::add);
         Plano mensal = new Plano();
         mensal.setCodigo(Plano.BASICO);
         mensal.setNome("Básico");
@@ -326,10 +328,142 @@ class AssinaturaServiceTest {
         assertThat(service.assinaturaAtual(7L)).contains(nova);
     }
 
+    @Test
+    @DisplayName("webhook autentico mas ilegivel responde ok: erro pausaria a fila do Asaas")
+    void webhookIlegivelNaoTravaAFila() {
+        gateway.formatoInvalido = true;
+
+        assertThat(service.processarWebhook("ok", "{lixo"))
+                .isEqualTo(AssinaturaService.ResultadoWebhook.IGNORADO);
+        verify(assinaturas, never()).save(any());
+    }
+
+    @Test
+    @DisplayName("quem ja' renova o mesmo plano no cartao nao abre segundo checkout (cobranca dupla)")
+    void checkoutDuplicadoDoMesmoPlanoEhRecusado() {
+        when(assinaturas.findByUsuarioIdOrderByCriadaEmDesc(7L)).thenReturn(java.util.List.of(assinaturaAtiva()));
+
+        assertThatThrownBy(() -> service.iniciarCheckout(7L, 1L, java.util.List.of("PM-AM"),
+                new PaymentGateway.DadosCliente("Aluno", "aluno@teste.com", "24971563792",
+                        "11987654321", "01001000", "Rua Teste", "100", "Centro"), "CARTAO"))
+                .isInstanceOf(AuthException.class)
+                .extracting(e -> ((AuthException) e).getStatus())
+                .isEqualTo(HttpStatus.CONFLICT);
+        verify(assinaturas, never()).save(any());
+    }
+
+    @Test
+    @DisplayName("contestacao no cartao (chargeback) corta o acesso e para a renovacao")
+    void chargebackCortaAcessoECancelaRenovacao() {
+        Assinatura assinatura = assinaturaAtiva();
+        gateway.eventId = "evt-cb";
+        gateway.tipo = "PAYMENT_CHARGEBACK_REQUESTED";
+        gateway.pago = false;
+        when(eventos.findByGatewayAndGatewayEventId("fake", "evt-cb")).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewaySubscriptionId("fake", "sub_1"))
+                .thenReturn(Optional.of(assinatura));
+
+        service.processarWebhook("ok", "{}");
+
+        assertThat(assinatura.getStatus()).isEqualTo(StatusAssinatura.EXPIRADA);
+        assertThat(assinatura.liberaPro()).isFalse();
+        assertThat(gateway.canceladas).containsExactly("sub_1");
+    }
+
+    @Test
+    @DisplayName("estorno tambem para a renovacao no gateway")
+    void estornoCancelaRenovacao() {
+        Assinatura assinatura = assinaturaAtiva();
+        gateway.eventId = "evt-ref2";
+        gateway.tipo = "PAYMENT_REFUNDED";
+        gateway.pago = false;
+        when(eventos.findByGatewayAndGatewayEventId("fake", "evt-ref2")).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewaySubscriptionId("fake", "sub_1"))
+                .thenReturn(Optional.of(assinatura));
+
+        service.processarWebhook("ok", "{}");
+
+        assertThat(gateway.canceladas).containsExactly("sub_1");
+    }
+
+    @Test
+    @DisplayName("checkout expirado fecha a PENDENTE, mas nunca mexe em assinatura paga")
+    void checkoutExpiradoSoFechaPendente() {
+        Assinatura pendente = assinaturaAtiva();
+        pendente.setStatus(StatusAssinatura.PENDENTE);
+        Assinatura paga = assinaturaAtiva();
+        gateway.tipo = "CHECKOUT_EXPIRED";
+        gateway.pago = false;
+        when(eventos.findByGatewayAndGatewayEventId(eq("fake"), anyString())).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewaySubscriptionId("fake", "sub_1"))
+                .thenReturn(Optional.of(pendente), Optional.of(paga));
+
+        gateway.eventId = "evt-exp-1";
+        service.processarWebhook("ok", "{}");
+        gateway.eventId = "evt-exp-2";
+        service.processarWebhook("ok", "{}");
+
+        assertThat(pendente.getStatus()).isEqualTo(StatusAssinatura.EXPIRADA);
+        assertThat(paga.getStatus()).isEqualTo(StatusAssinatura.ATIVA);
+    }
+
+    @Test
+    @DisplayName("renovar pelo Pix antes do fim soma os dias que faltavam")
+    void renovacaoPixSomaDiasRestantes() {
+        Instant fimAntigo = Instant.now().plus(java.time.Duration.ofDays(10));
+        Assinatura antiga = assinaturaAtiva();
+        antiga.setGatewaySubscriptionId(null);
+        antiga.setPeriodoFim(fimAntigo);
+        Assinatura nova = assinaturaAtiva();
+        nova.setGatewaySubscriptionId(null);
+        nova.setGatewayCheckoutId("checkout_1");
+        nova.setStatus(StatusAssinatura.PENDENTE);
+        nova.setPeriodoFim(null);
+        gateway.assinaturaId = ""; // Pix avulso: sem assinatura recorrente
+        when(eventos.findByGatewayAndGatewayEventId("fake", "evt-1")).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewayCheckoutId("fake", "checkout_1")).thenReturn(Optional.of(nova));
+        when(assinaturas.findByUsuarioIdOrderByCriadaEmDesc(7L)).thenReturn(java.util.List.of(nova, antiga));
+
+        service.processarWebhook("ok", "{}");
+
+        assertThat(nova.getStatus()).isEqualTo(StatusAssinatura.ATIVA);
+        // um mes contado a partir do fim antigo, nao de hoje
+        assertThat(nova.getPeriodoFim()).isAfter(fimAntigo.plus(java.time.Duration.ofDays(27)));
+        assertThat(service.assinaturaAtual(7L)).contains(nova);
+    }
+
+    @Test
+    @DisplayName("ativacao e atraso publicam aviso por e-mail; renovacao mensal nao")
+    void avisosDeCobranca() {
+        Assinatura assinatura = assinaturaAtiva();
+        assinatura.setStatus(StatusAssinatura.PENDENTE);
+        assinatura.setPeriodoFim(null);
+        when(eventos.findByGatewayAndGatewayEventId(eq("fake"), anyString())).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewaySubscriptionId("fake", "sub_1"))
+                .thenReturn(Optional.of(assinatura));
+
+        gateway.eventId = "evt-a";
+        service.processarWebhook("ok", "{}");
+        gateway.eventId = "evt-b"; // PAYMENT_RECEIVED da mesma cobranca: sem novo aviso
+        gateway.tipo = "PAYMENT_RECEIVED";
+        service.processarWebhook("ok", "{}");
+        gateway.eventId = "evt-c";
+        gateway.tipo = "PAYMENT_OVERDUE";
+        gateway.pago = false;
+        service.processarWebhook("ok", "{}");
+        gateway.eventId = "evt-d"; // segundo OVERDUE (nova tentativa): sem repetir
+        service.processarWebhook("ok", "{}");
+
+        assertThat(avisosPublicados).extracting(a -> ((AvisoCobranca) a).tipo())
+                .containsExactly(AvisoCobranca.Tipo.PAGAMENTO_CONFIRMADO,
+                        AvisoCobranca.Tipo.PAGAMENTO_EM_ATRASO);
+    }
+
     /** Dublê do gateway: permite forçar respostas sem rede. */
     private static final class GatewayFake implements PaymentGateway {
 
         boolean tokenValido = true;
+        boolean formatoInvalido = false;
         boolean cancelamentoPedido = false;
         String tipo = "PAYMENT_CONFIRMED";
         boolean pago = true;
@@ -369,6 +503,9 @@ class AssinaturaServiceTest {
 
         @Override
         public EventoWebhook traduzir(String corpoBruto) {
+            if (formatoInvalido) {
+                throw new IllegalArgumentException("Webhook do Asaas em formato inesperado.");
+            }
             return new EventoWebhook(eventId, tipo, assinaturaId,
                     "checkout_1", referencia, vencimento, pago, valorCentavos, "BRL");
         }

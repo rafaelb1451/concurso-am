@@ -17,4 +17,9 @@ public interface AssinaturaRepository extends JpaRepository<Assinatura, Long> {
     Optional<Assinatura> findByGatewayAndGatewayCheckoutId(String gateway, String gatewayCheckoutId);
 
     void deleteByUsuarioId(Long usuarioId);
+
+    /** Candidatas ao aviso "seu acesso termina em breve" (ainda nao avisadas neste periodo). */
+    java.util.List<Assinatura> findByStatusInAndPeriodoFimBetweenAndAvisoRenovacaoEmIsNull(
+            java.util.Collection<com.concurso.domain.StatusAssinatura> status,
+            java.time.Instant de, java.time.Instant ate);
 }

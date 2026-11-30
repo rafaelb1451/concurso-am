@@ -161,3 +161,29 @@ describe('Planos — Básico × Plus', () => {
     expect(screen.getByRole('button', { name: 'Assinar' })).toBeEnabled()
   })
 })
+
+describe('Planos — renovação em atraso', () => {
+  it('avisa que o cartão falhou e até quando o acesso continua', async () => {
+    mockFetch((url) => {
+      if (url === '/api/planos') return jsonResponse([planoFree, planoBasico, planoPlus])
+      if (url === '/api/assinatura')
+        return jsonResponse({
+          ...assinaturaFree,
+          status: 'EM_ATRASO',
+          plano: planoBasico,
+          periodoFim: '2026-12-01T12:00:00Z',
+          carenciaFim: '2026-12-06T12:00:00Z',
+          liberaPro: true,
+          certames: ['PM-AM'],
+        })
+      if (url === '/api/assinatura/uso')
+        return jsonResponse({ ...usoFree, plano: planoBasico, ilimitado: true })
+      throw new Error(`rota não mockada: ${url}`)
+    })
+    render(<Planos />)
+
+    const alerta = await screen.findByRole('alert')
+    expect(alerta).toHaveTextContent('Não conseguimos cobrar a renovação no cartão')
+    expect(alerta).toHaveTextContent('06/12/2026')
+  })
+})

@@ -444,6 +444,18 @@ export default function Planos({
             </p>
           ) : null}
 
+          {assinatura?.status === 'EM_ATRASO' ? (
+            <p
+              role="alert"
+              className="mt-4 rounded-xl bg-accent-100 px-3.5 py-3 text-sm leading-relaxed text-accent-800"
+            >
+              Não conseguimos cobrar a renovação no cartão. Seu acesso continua
+              {assinatura.carenciaFim ? ` até ${formatarData(assinatura.carenciaFim)}` : ' por alguns dias'}
+              {' '}— o Asaas tenta de novo automaticamente. Se o cartão mudou, assine novamente abaixo:
+              a assinatura antiga é cancelada quando o novo pagamento for confirmado.
+            </p>
+          ) : null}
+
           {planoAtualPago && !assinatura?.cancelaNoFim ? (
             <button type="button" onClick={() => void cancelar()} className="qb-btn-ghost mt-4">
               Cancelar renovação
