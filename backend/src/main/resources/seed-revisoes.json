@@ -4774,6 +4774,10 @@
   "ativa": false
  },
  {
+  "hash": "06aa5ec8a963214fe5f907d9002c171d",
+  "ativa": false
+ },
+ {
   "hash": "f49b05fb5e6c0650c00dceb84c154592",
   "correta": 4,
   "explicacao": "Gabarito: E. Em “sou tão inteligente que às vezes não entendo uma palavra”, a oração introduzida por “que”, em correlação com “tão”, exprime a CONSEQUÊNCIA do que se afirmou antes: é oração subordinada adverbial consecutiva. Em E ocorre o mesmo: as ideias são “tão difíceis..., tão frágeis, que nunca são esquecidas”. Nas demais alternativas, as orações destacadas exprimem outras relações (explicação, finalidade, qualificação de um nome)."
@@ -6192,6 +6196,331 @@
   "hash": "ed89b88c6c85a53c8634f582b4c5f83c",
   "correta": 4,
   "explicacao": "Gabarito: E (V, V, V). O aprendizado de máquina tem sido usado para melhorar IDS baseados em comportamento (detecção de anomalias); o tráfego criptografado dificulta que o IDS de rede inspecione o conteúdo dos pacotes; e IPS baseados em assinatura podem gerar falsos positivos e bloquear tráfego legítimo. As três afirmativas são verdadeiras."
+ },
+ {
+  "hash": "565b8522fa9627251c478e8fe93f3018",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Em “Nosso objetivo é dominar o mundo, como a Microsoft”, “dominar o mundo” não é literal: é uma hipérbole (exagero) para indicar liderança de mercado, reforçada pela comparação com a empresa. Segundo a banca, as demais são máximas e opiniões expressas em linguagem denotativa, que afirmam juízos sobre trabalho, dinheiro, povo e patrimônio sem recurso figurado central."
+ },
+ {
+  "hash": "e4f71f40e6e4af416c5222a81f14854f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. “A riqueza é a felicidade na Terra” caracteriza um ser (a riqueza) por meio de verbo de ligação e atribuição de qualidade, sem ação nem sequência temporal: é descritivo. A, C e D dão ordens ou conselhos, com verbos no imperativo (texto injuntivo); E relata ações em sequência no passado (“trabalhei, economizei, fiquei rico”), o que é narração."
+ },
+ {
+  "hash": "ffe85dfb74fb143c9e00e850788e500e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No discurso indireto, o enunciador reproduz com suas palavras o que outro disse, por meio de verbo de dizer seguido de oração subordinada: “Já foi dito QUE dinheiro disponível é uma lâmpada de Aladim”. As demais são afirmações diretas do próprio enunciador, sem atribuição de fala a outro."
+ },
+ {
+  "hash": "29b72cdcd0659274e61c181aa1ba9d7d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. “Arranhada” indica um estado da mesa, resultante de uma ação sofrida (é particípio com valor adjetivo), e não uma característica permanente. “Feliz” e “alto” expressam qualidade ou característica; “importado” indica origem/procedência; e “presidencial” é adjetivo de relação (discurso do presidente)."
+ },
+ {
+  "hash": "1935ec548d348367bac85d147c872051",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Do fato de muita gente viver nas favelas não se pode deduzir que elas sejam lugares aprazíveis (agradáveis): a conclusão não decorre da premissa. Nas demais a inferência é plausível: ganhar o mundial sugere um time excelente (A); o ingresso das mulheres nas Forças Armadas, ascensão social (B); o ataque a supermercado de alimentos, crise social (D); e 40 graus no estádio, necessidade de mudar horários (E)."
+ },
+ {
+  "hash": "ab10c1144661540e20b7a5d724092034",
+  "correta": 0,
+  "explicacao": "Gabarito: A (a afirmativa inadequada). O gerente apenas colocou o cartaz na entrada: o emissor da mensagem é a loja, por meio da empresa de publicidade que a elaborou. Estão adequadas as demais: a mensagem é publicitária (B), o código combina palavras e imagens (C), os receptores visados são possíveis clientes (D) e os preços mais baixos são o argumento de venda (E)."
+ },
+ {
+  "hash": "8a4e4d1e0e4da1180dcb8c4703bb6513",
+  "correta": 1,
+  "explicacao": "Gabarito: B. “Abandonar” a esposa intensifica “separar-se”: além da separação, indica deixá-la desamparada. Nas demais a troca muda o sentido em vez de intensificar: “magra” e “abatida” indicam estados diferentes (A); “grudar” é mais forte que “unir-se” (C, a troca enfraquece); “pálida” e “apavorada” são aspectos distintos (D); e “escrever” é mais neutro que “rabiscar” (E)."
+ },
+ {
+  "hash": "85e0fa7df6c94d0aad2a00c1679daa8d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Em “Não se trata das importações, mas das exportações”, a precisão vem da OPOSIÇÃO entre termos de sentido contrário (correção/retificação), e não do uso de palavras de sentido próximo. As demais classificações estão corretas: enumeração das medidas (A), informação acidental intercalada (B), quantificação (C) e uso de nome próprio (D)."
+ },
+ {
+  "hash": "b90e8f93d0df03c71b0c03df4e527ff6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. “Quem vive sozinho” equivale exatamente a “o solitário”. Nas demais o substantivo altera o sentido: quem não escuta é o surdo, não necessariamente surdo-mudo (A); quem não se casou é solteiro, não viúvo (C); quem vive pedindo é o pedinte/mendigo, não o desempregado (D); e quem vive de herança é herdeiro/rentista, não preguiçoso (E)."
+ },
+ {
+  "hash": "a736807685d52f073d0ec67e04bbe692",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Documentos com indícios: 55% de 600 = 330. Destes, a banca considera que 30% envolvem fraude: 0,30 × 330 = 99. Um terço deles é de notas frias: 99 ÷ 3 = 33."
+ },
+ {
+  "hash": "a4642d59264dfa3068f6ee5b8c7a53e2",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Probabilidade de cada tipo ser procedente: roubo 0,44 × 0,90 = 0,396; fraude 0,36 × 0,70 = 0,252; tráfico 0,20 × 0,80 = 0,160. Total de procedentes: 0,808. Pelo teorema de Bayes, P(roubo | procedente) = 0,396 ÷ 0,808 ≈ 0,49, ou seja, cerca de 49%."
+ },
+ {
+  "hash": "10947a476b4b6632a6ef57216d8efb62",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Grandezas inversamente proporcionais têm produto constante: 3 policiais × 20 dias = 60 policial-dias. Com 4 policiais: 60 ÷ 4 = 15 dias. A conclusão seria antecipada em 20 − 15 = 5 dias."
+ },
+ {
+  "hash": "0c22d29ea749a8a0a8e7dd5f7434aee9",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Os intervalos entre os ataques crescem 2, 3, 4 dias (dias 1, 3, 6, 10): o próximo vem 5 dias depois, no dia 15. As distâncias crescem 1, 2, 3 km (5, 6, 8, 11): a próxima soma 4, ficando a 15 km. Como 1º de dezembro foi domingo, o dia 15 (14 dias depois) também é domingo."
+ },
+ {
+  "hash": "e14da4fd281b3c666c37aabf262d6cb5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O IPv6 foi projetado com suporte nativo a recursos como segurança (IPsec) e mobilidade, que no IPv4 são complementos opcionais. O IPv4 usa 32 bits, não 64 (A); o IPv6 reduz, mas não elimina por completo o uso de NAT (B); o cabeçalho do IPv6, embora maior, é simplificado e de tamanho fixo, favorecendo o roteamento (C); e o IPv6 (128 bits) oferece 2^96 vezes mais endereços que o IPv4, muito mais que o quádruplo (E)."
+ },
+ {
+  "hash": "3ca46d48b390727514fdb94818cf6cfb",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Redes cabeadas (Ethernet) costumam oferecer mais estabilidade, maior largura de banda, menor latência e mais segurança física; redes sem fio priorizam mobilidade e facilidade de implantação. O Wi-Fi tem latência maior (A), sofre interferências (C), opera em 2,4, 5 e 6 GHz (D) e não supera o cabo em banda e alcance (E). O padrão cabeado atual é o par trançado, não o coaxial (D)."
+ },
+ {
+  "hash": "c49e47682ac25d1a6c57af5e4d882f1f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Gráficos, filtros automáticos, tabelas dinâmicas e importação de CSV existem nos dois programas. Macros em Python são suportadas nativamente pelo LibreOffice Calc (que aceita Basic, Python e outras linguagens), mas as macros do Excel são programadas em VBA; logo, não é recurso nativo comum aos dois."
+ },
+ {
+  "hash": "fb2946ccbc10e7fad9ce18914d0a365d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O worm se replica sozinho e se propaga pela rede explorando vulnerabilidades, sem precisar de um programa hospedeiro ou da ação do usuário. O cavalo de Troia se disfarça de programa legítimo e depende de o usuário instalá-lo; não se autorreplica. A e E invertem as características; C descreve spyware e ransomware; e D generaliza indevidamente os danos."
+ },
+ {
+  "hash": "f327d4797898a1fb28f3d868b740b7b1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. É phishing: um e-mail fraudulento, com senso de urgência, levou João a uma página falsa idêntica à do banco, onde ele digitou as credenciais. Ransomware sequestra dados para pedir resgate (A); DoS torna serviços indisponíveis (C); spoofing é a falsificação da origem (pode ser um recurso usado no phishing, mas não classifica o ataque como um todo) (D); e não há indicação de programa malicioso instalado (E)."
+ },
+ {
+  "hash": "605f70b35daf8c78c00e4b5d58f4d776",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Para garantir confidencialidade na criptografia assimétrica, o remetente cifra a mensagem com a chave PÚBLICA do destinatário; só a chave privada correspondente, que apenas João possui, decifra. Cifrar com a chave privada da remetente (A) serve à autenticidade (assinatura), pois qualquer um com a chave pública dela decifraria. Maria não tem a chave privada de João (D), e a chave pública dela não permite a João decifrar (C)."
+ },
+ {
+  "hash": "ee22ff18a80f813dd8f699592368b2ad",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A GPLv3 (2007) acrescentou cláusulas contra a “tivoização” e o uso de DRM para restringir as liberdades do usuário, além de regras sobre patentes, temas não tratados pela GPLv2. A BSD é permissiva: não exige que derivados mantenham a mesma licença e admite uso em software proprietário (A, C, E). A compatibilidade da GPLv2 com a v3 só existe se o código adotar a cláusula “ou qualquer versão posterior” (D)."
+ },
+ {
+  "hash": "03bced1841c97a3715c3ca9c2f040a18",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo a Lei Complementar estadual 129/2013 (Lei Orgânica da Polícia Civil de Minas Gerais), a remoção por permuta de investigadores dentro dos limites de um mesmo Departamento de Polícia Civil é da competência da Superintendência de Investigação e Polícia Judiciária, à qual os Departamentos estão vinculados. As demais unidades têm atribuições diversas: inteligência, planejamento e gestão, correição e chefia adjunta."
+ },
+ {
+  "hash": "24c4b99bc9f8dad5a6b660ce2099f949",
+  "correta": 3,
+  "explicacao": "Gabarito: D (II e III). Segundo o Estatuto dos Servidores da Polícia Civil de Minas Gerais (Lei 5.406/1969), a pena de demissão é aplicada ao servidor que exerce atividade remunerada estando licenciado para tratamento de saúde (II) e ao que comete procedimento irregular de natureza grave (III). Pelo gabarito, a hipótese I não corresponde ao texto da lei, que adota outro parâmetro de faltas interpoladas para a demissão."
+ },
+ {
+  "hash": "57d6bfaf5bdd78d2c17ac097973c6034",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Segundo a Lei 5.406/1969 (MG), o motivo de força maior plenamente comprovado e justificado é causa justificante da transgressão. A confissão espontânea (A), o bom comportamento anterior (D) e a prestação de serviços relevantes (E) são circunstâncias atenuantes, que apenas reduzem a punição. Pelo gabarito, a hipótese de C não figura entre as justificantes previstas na lei."
+ },
+ {
+  "hash": "c0a8618968a65cd2fe40932aa96fad5a",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e III). A Lei Complementar estadual 129/2013 (MG) prevê o auxílio-natalidade nos termos de I (valor da remuneração, uma única percepção quando pai e mãe são da PCMG) e o translado ou remoção do servidor ferido, acidentado ou falecido em serviço (III). II está errada: a ajuda de custo é devida na remoção ou designação DE OFÍCIO que importe mudança de domicílio, e não na remoção a pedido."
+ },
+ {
+  "hash": "dc546aeadcf51bf91968da2027478430",
+  "correta": 2,
+  "explicacao": "Gabarito: C (somente III). Segundo a Lei Complementar estadual 129/2013 (MG), o policial afastado para estudo não pode exercer nenhuma de suas funções, nem outra, pública ou particular, diversa da que motivou o afastamento, sob pena de cassação do ato e retorno imediato (III). Pelo gabarito, I e II não reproduzem corretamente a lei quanto à autoridade, aos prazos do afastamento e ao período de permanência obrigatória após o curso."
+ },
+ {
+  "hash": "860537bbeee262fbfc1f1315d98244fe",
+  "correta": 0,
+  "explicacao": "Gabarito: A (a incorreta). Na revisão do processo disciplinar, em caso de morte do punido, o pedido pode ser feito pelo cônjuge ou por outros familiares indicados na lei; não há a vedação afirmada em A. As demais estão de acordo com a Lei 5.406/1969 (MG) e com a lógica geral da revisão: quem integrou a comissão do processo fica impedido (B); julgada procedente, a pena é reduzida ou cancelada (C); a revisão pode ocorrer a qualquer tempo e não pode agravar a pena (D); e a simples alegação de injustiça da penalidade não basta (E)."
+ },
+ {
+  "hash": "b8da1340535d8f590bb0ee550bc5dc9e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A Polícia Civil não tem personalidade jurídica própria: é órgão do Estado de Minas Gerais, integrante da Administração Direta, resultado da desconcentração, isto é, da distribuição interna de competências dentro da mesma pessoa jurídica. Não é autarquia (D, E), não integra a Administração Indireta (C), e descentralização pressupõe outra pessoa jurídica (B, E)."
+ },
+ {
+  "hash": "3bf741a44198a2c912d306b2b95390e9",
+  "correta": 1,
+  "explicacao": "Gabarito: B (F – F – F). 1ª falsa: o Estado responde direta e objetivamente pelo dano causado por seu agente (art. 37, § 6º, da Constituição), e não de forma subsidiária. 2ª falsa: a responsabilidade do agente é SUBJETIVA, apurada em regresso, mediante dolo ou culpa. 3ª falsa: sendo objetiva a responsabilidade do Estado, a vítima não precisa provar a culpa do agente, bastando a conduta, o dano e o nexo causal."
+ },
+ {
+  "hash": "58230a9451da95287b68daa1c14be1f4",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O inspetor de polícia aprovado em concurso e nomeado ocupa CARGO público efetivo, sob regime estatutário (legal), e é agente público de direito, investido regularmente. Emprego público é vínculo celetista, próprio de empresas estatais (A, B), e as carreiras policiais, por exercerem atividade típica de Estado, são estatutárias (D, E). Agente de fato é quem exerce a função com investidura irregular ou sem investidura."
+ },
+ {
+  "hash": "b68871b69d91e2ac68f8e389b0857c29",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e II). Receber vantagem econômica para facilitar contratação de serviços por preço superior ao de mercado é ato de improbidade que importa ENRIQUECIMENTO ILÍCITO (art. 9º, II, da Lei 8.429/1992) (I). O art. 17, § 18, assegura ao réu o direito de ser interrogado, e a recusa ou o silêncio não implicam confissão (II). III está errada: após a Lei 14.230/2021, não há remessa necessária (reexame obrigatório) nas sentenças da ação de improbidade (art. 17-C, § 3º)."
+ },
+ {
+  "hash": "b15d9c0b64f5620051b06677cc8d8cfa",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Editar decreto para detalhar e possibilitar a fiel execução da lei é manifestação do poder REGULAMENTAR. Punir servidor que descumpre os deveres funcionais é manifestação do poder DISCIPLINAR, que se exerce sobre quem tem vínculo especial com a Administração. O poder de polícia restringe direitos de particulares em geral, não pune servidores (B, C, E); e o decreto regulamentar não é ato de poder de polícia (D)."
+ },
+ {
+  "hash": "7f796e98f0fa164dad019fdff9c3d8ca",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). Todas reproduzem a Lei 8.429/1992 com a redação da Lei 14.230/2021: na apuração, é garantida ao investigado a manifestação por escrito e a juntada de documentos (art. 22, parágrafo único) (I); as provas produzidas perante os órgãos de controle e suas decisões devem ser consideradas pelo juiz, sem prejuízo da análise do dolo (art. 21, § 2º) (II); e as sanções aplicadas em outras esferas devem ser compensadas com as da Lei de Improbidade (art. 21, § 5º) (III)."
+ },
+ {
+  "hash": "f001551dab0bfcbecb6decb91a8c8df6",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Reduzir as desigualdades sociais e regionais é objetivo fundamental da República (art. 3º, III, da Constituição), e a própria Constituição admite incentivos regionais (art. 43 e art. 151, I). Uma política que destina mais recursos a regiões com menor desenvolvimento humano concretiza a igualdade material, ainda que trate as regiões de modo diferente. Não contraria o desenvolvimento nacional (A), não exige emenda (B), não é distinção arbitrária (C) nem há exigência de uniformidade (D)."
+ },
+ {
+  "hash": "c739cf81f064cf54eeeddb57222827f5",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 5º, VIII, da Constituição, ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou POLÍTICA, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa fixada em lei (escusa de consciência). Assim, Jonas pode recusar a atividade e cumprir a prestação alternativa. A recusa não é crime inafiançável (A); há hipótese de exceção (B); e o fundamento pode ser político, não só religioso (D, E)."
+ },
+ {
+  "hash": "9c92ee7691e791e1930741e8e0d8055f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na classificação dos fins do Estado (adotada, por exemplo, por Dalmo Dallari), os fins EXPANSIVOS são os das teorias que ampliam ao máximo a atuação estatal, como ocorre quando se busca o desenvolvimento material mesmo com sacrifício da liberdade individual (utilitaristas, ou éticas, nas versões totalitárias). Os fins limitados reduzem o Estado a mero vigilante da ordem; fins objetivos e subjetivos são outra classificação; “descritivos” e “dogmáticos” não designam categorias de fins do Estado."
+ },
+ {
+  "hash": "ae7f608e8892a798cdd195e7d1c6dbea",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A União só intervém nos Estados, no Distrito Federal e nos Municípios localizados em Território Federal (arts. 34 e 35 da Constituição). Nos Municípios situados em Estados, a intervenção cabe ao respectivo Estado, nas hipóteses do art. 35. Por isso, a União não pode intervir no Município Beta, qualquer que seja o interesse econômico envolvido; não há STF, provocação ou requerimento que mude isso (A, C, D, E)."
+ },
+ {
+  "hash": "85d5399c00a1b78acb8f0131022bb300",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 144, § 5º-A, da Constituição (EC 104/2019), às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais. Como o Secretário é a autoridade máxima desse órgão, pode determinar diretamente à polícia penal que reforce a segurança. A Polícia Militar não lhe é subordinada (A, D, E), e não é preciso pedir ao Governador (C)."
+ },
+ {
+  "hash": "f054431a3fad26e892673c75e16acb7d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O direito ao silêncio e a não autoincriminação (art. 5º, LXIII, da Constituição) impedem que o silêncio seja interpretado em prejuízo do investigado (art. 186, parágrafo único, do CPP). Lei que determine o contrário é inconstitucional, e a prova produzida com base nela é ilícita, inadmissível no processo (art. 5º, LVI). Não basta a previsão legal (B), a relevância não convalida prova ilícita (C), a disciplina diferenciada do crime organizado é admitida (D), e o silêncio é direito fundamental, não mero fato (E)."
+ },
+ {
+  "hash": "ee3a4226cff53263f37cbeed74c5abe0",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Solicitar vantagem a pretexto de influir em ato praticado por funcionário público no exercício da função (policiais civis) é tráfico de influência (art. 332 do Código Penal). A exploração de prestígio (art. 357) se refere especificamente a juiz, jurado, órgão do MP, funcionário de justiça, perito, tradutor, intérprete ou testemunha (B). Daniel não é funcionário público pedindo para si em razão da função (D, A) nem ofereceu vantagem a funcionário (E)."
+ },
+ {
+  "hash": "6387bbccf9cc1d88641ccd4083ae5fab",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Praticar ato libidinoso contra alguém, sem sua anuência, para satisfazer a própria lascívia é importunação sexual (art. 215-A do Código Penal). O Código não prevê aumento de pena por ocorrer em transporte coletivo (A). Não há assédio sexual, que exige relação de superioridade hierárquica ou ascendência no emprego (B, E), nem fraude (C)."
+ },
+ {
+  "hash": "506615ba2eac5d42c8e3ec14d3db4002",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Jonas subtraiu o celular mediante grave ameaça: é roubo. Pela Súmula 582 do STJ (teoria da amotio), o roubo se consuma com a inversão da posse, ainda que por breve tempo e seguida de perseguição e recuperação do bem — não é tentativa (B, D). O emprego de arma branca voltou a ser causa de aumento com a Lei 13.964/2019 (art. 157, § 2º, VII) (A, B). Não é extorsão, pois o agente subtraiu o bem, sem depender da colaboração da vítima (A, C)."
+ },
+ {
+  "hash": "73bf7724560761335949099581e07fc7",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Os socos causaram afastamento de uma semana: lesão corporal leve (simples), pois a lesão grave por incapacidade para as ocupações habituais exige mais de 30 dias (art. 129, § 1º, I, do Código Penal) (E); não há resultado gravíssimo (D). Como a vítima é policial civil no exercício da função (art. 144 da Constituição), incide o aumento de 1/3 a 2/3 do art. 129, § 12. Houve dolo de lesionar, não culpa (B)."
+ },
+ {
+  "hash": "1f0a270b8772a9b3f980e4d75cee8a0a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Dar causa à instauração de inquérito contra alguém, imputando-lhe crime de que o sabe inocente, é denunciação caluniosa (art. 339 do Código Penal). O tipo não tem forma qualificada pela natureza do crime imputado (A, B, C); prevê aumento quando o agente se serve de anonimato ou nome suposto e diminuição quando a imputação é de contravenção. A comunicação falsa de crime (art. 340) não aponta pessoa determinada (D). Não houve depoimento como testemunha (C)."
+ },
+ {
+  "hash": "2157530089b05c7ea4d90b1424ff883a",
+  "correta": 0,
+  "explicacao": "Gabarito: A (somente I). I reproduz o art. 304 do CPP. II está errada: a prisão e o local onde o preso se encontra devem ser comunicados IMEDIATAMENTE ao juiz, ao Ministério Público e à família ou pessoa indicada (art. 306, caput). III está errada: o auto de prisão em flagrante é encaminhado ao juiz em até 24 horas, e não 48, com cópia integral à Defensoria se o autuado não indicar advogado (art. 306, § 1º)."
+ },
+ {
+  "hash": "19f509cae13c9c1c0536c7a32d77a85e",
+  "correta": 2,
+  "explicacao": "Gabarito: C (a exceção). Pelo art. 6º, II, do CPP, a autoridade policial deve apreender os objetos relacionados ao fato após liberados pelos PERITOS CRIMINAIS, e não pelos investigadores. As demais correspondem ao art. 6º: dirigir-se ao local e preservá-lo até a chegada dos peritos (I) (B), colher todas as provas (III) (E), determinar exame de corpo de delito e outras perícias (VII) (D) e colher informações sobre os filhos da pessoa presa (X) (A)."
+ },
+ {
+  "hash": "bfdcd376e3d0fd1b06deb47fc5b51d53",
+  "correta": 4,
+  "explicacao": "Gabarito: E (F – V – V). 1ª falsa: arquivado o inquérito por falta de base para a denúncia, a autoridade policial pode fazer novas pesquisas se tiver notícia de outras provas (art. 18 do CPP; Súmula 524 do STF). 2ª verdadeira: o MP só pode requerer a devolução do inquérito para novas diligências imprescindíveis ao oferecimento da denúncia (art. 16). 3ª verdadeira: a autoridade policial não pode mandar arquivar autos de inquérito (art. 17)."
+ },
+ {
+  "hash": "627787603fa321970f6430d0545fb72d",
+  "correta": 3,
+  "explicacao": "Gabarito: D (II e III). II reproduz o art. 39, § 3º, do CPP, e III, o § 2º (a representação conterá todas as informações que possam servir à apuração do fato e da autoria). I está errada: se a representação trouxer elementos suficientes, o MP DISPENSARÁ o inquérito e oferecerá a denúncia em 15 dias (art. 39, § 5º); não pede que o inquérito seja concluído."
+ },
+ {
+  "hash": "59baa383d41de246f91724ac5c8991da",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). I reproduz o art. 155 do CPP (o juiz não pode fundamentar a decisão exclusivamente nos elementos da investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas). II reproduz o art. 157, caput (provas ilícitas, obtidas com violação a normas constitucionais ou legais, são inadmissíveis e desentranhadas). III reproduz o art. 157, § 3º (preclusa a decisão de desentranhamento, a prova é inutilizada, facultado às partes acompanhar o incidente)."
+ },
+ {
+  "hash": "bfb8cff1a659532269ba1c0d2a7e099d",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). O art. 10-A, § 1º, da Lei Maria da Penha estabelece como diretrizes da inquirição da mulher em situação de violência: salvaguarda de sua integridade física, psíquica e emocional (III); garantia de que, em nenhuma hipótese, terá contato direto com investigados ou suspeitos e pessoas a eles relacionadas (I); e não revitimização, evitando sucessivas inquirições sobre o mesmo fato nos âmbitos criminal, cível e administrativo, e questionamentos sobre a vida privada (II)."
+ },
+ {
+  "hash": "90b4a5cbe1bc822ca91464a2ccf79027",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 120 da LEP, os condenados em regime fechado ou semiaberto e os presos provisórios podem obter permissão de saída, mediante escolta, em caso de falecimento ou doença grave do cônjuge, companheira, ascendente, descendente ou irmão, ou para tratamento médico; a permissão é concedida pelo diretor do estabelecimento (parágrafo único). O regime fechado e a reincidência não a impedem (D, E). A saída temporária é outro instituto, para o semiaberto, sem escolta, concedida pelo juiz (B, C)."
+ },
+ {
+  "hash": "3bf93555e15aeb7538455a7cb1e490bf",
+  "correta": 2,
+  "explicacao": "Gabarito: C (F – V – F). 1ª falsa: o laudo de constatação é firmado por perito oficial ou, na falta deste, por UMA pessoa idônea (art. 50, § 1º, da Lei 11.343/2006), e não por duas. 2ª verdadeira: recebida a cópia do auto, o juiz, em 10 dias, certifica a regularidade do laudo e determina a destruição das drogas, guardada amostra para o laudo definitivo (§ 3º). 3ª falsa: a destruição é feita pelo delegado em até 15 dias, na presença do Ministério Público e da autoridade sanitária (§ 4º), não em 30 dias nem com o juiz."
+ },
+ {
+  "hash": "925772f3f328d4cbb888078cdd2af67a",
+  "correta": 2,
+  "explicacao": "Gabarito: C (I e III). I reproduz o art. 10, § 5º, da Lei 12.850/2013 (o delegado pode determinar aos agentes, e o MP pode requisitar, a qualquer tempo, relatório da infiltração). III reproduz o § 1º (na representação do delegado, o juiz ouve o MP antes de decidir). II está errada: a infiltração é autorizada por até 6 meses, sem prejuízo de eventuais renovações, desde que comprovada a necessidade (§ 3º); não há limite de uma única prorrogação."
+ },
+ {
+  "hash": "9c028ed5abc5f880b972db8f6f53f9fe",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Os direitos humanos são essenciais, por serem indispensáveis à vida digna (aspecto material) e por ocuparem posição de destaque no ordenamento (aspecto formal). São também irrenunciáveis (A), inalienáveis (B), imprescritíveis (D) e interdependentes — e não independentes uns dos outros (E). A possibilidade de indenização pela violação não os torna alienáveis (B)."
+ },
+ {
+  "hash": "7e66323fce1b72eb92e7bae0dbad6406",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância foi aprovada pelo rito do art. 5º, § 3º, da Constituição e promulgada pelo Decreto 10.932/2022, com status de emenda constitucional. O sistema é formado pela Comissão e pela Corte INTERAMERICANA (a Corte Internacional de Justiça é da ONU) (A). Sentenças da Corte IDH, como a do caso Favela Nova Brasília, não precisam de homologação pelo STJ (C). O instrumento fundamental da OEA é a Carta da OEA, e o principal tratado de direitos humanos é a Convenção Americana (D). Indivíduos peticionam à Comissão, que decide se leva o caso à Corte (E)."
+ },
+ {
+  "hash": "e97ed5b83bb148e1354f1e71ad71c9b6",
+  "correta": 0,
+  "explicacao": "Gabarito: A (F – V – F). 1ª falsa: para o STF (RE 466.343), só têm status de emenda os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º; os demais têm natureza supralegal. 2ª verdadeira: é o texto do art. 5º, § 3º, incluído pela EC 45/2004 (dois turnos, três quintos dos votos em cada Casa). 3ª falsa: os tratados precisam ser aprovados pelo Congresso (art. 49, I) antes da ratificação; o § 1º do art. 5º trata da aplicabilidade imediata dos direitos fundamentais."
+ },
+ {
+  "hash": "a2474acd26062d0277ede85ccc22d5ac",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 182 do CPP, o juiz não fica adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte (sistema liberatório). O laudo não é sempre sigiloso (A). A autoridade pode negar perícia requerida pelas partes quando não for necessária ao esclarecimento da verdade, salvo o exame de corpo de delito (art. 184) (B). Nos crimes que deixam vestígios, a confissão não supre o exame (art. 158) (D), e perícias podem ser feitas também na fase judicial (E)."
+ },
+ {
+  "hash": "5b16b90daf484b868dedf745e53a5eb6",
+  "correta": 3,
+  "explicacao": "Gabarito: D (3 – 1 – 5 – 2 – 4). Pelo art. 158-B do CPP: reconhecimento é distinguir um elemento como de potencial interesse para a prova (3); fixação é a descrição detalhada do vestígio como encontrado (1); processamento é o exame pericial propriamente dito, com manipulação do vestígio e elaboração do laudo (5); isolamento é evitar que se altere o estado das coisas, preservando o ambiente imediato, mediato e relacionado (2); e descarte é a liberação do vestígio, mediante autorização judicial quando pertinente (4)."
+ },
+ {
+  "hash": "cd27c0f9e436119b9ec39ffeb6cd081d",
+  "correta": 0,
+  "explicacao": "Gabarito: A (a incorreta). O DNA não é sempre a melhor opção: a escolha do método depende do estado dos restos, da existência de registros antemortem e de material de referência, do custo e do tempo. Impressões digitais e registros odontológicos costumam ser mais rápidos e igualmente confiáveis. Estão corretas: a odontologia legal compara dados ante e post mortem (B); crânio e pelve permitem estimar o sexo por métodos morfológicos (C); a necropapiloscopia começa pela classificação dos tipos fundamentais (D) e, na prática pericial brasileira, exige doze pontos coincidentes e nenhum excludente (E)."
+ },
+ {
+  "hash": "07a02d0d68d735e2c0c942c0537d2b07",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O anel (ou orla) de Fisch é a zona que contorna o orifício de ENTRADA do projétil, formada pelas orlas de escoriação (contusão) e de enxugo, acompanhadas de equimose. Ele existe em disparos a qualquer distância, porque resulta da ação do próprio projétil (A), não caracteriza orifício de saída (B) e não depende do cano encostado (D). Tatuagem, queimadura e esfumaçamento são efeitos secundários do tiro, que indicam curta distância (E)."
+ },
+ {
+  "hash": "0ebd7e4f9adb4da2347643678685cb23",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Na cronotanatognose, as primeiras horas após a morte formam o chamado período de incerteza, em que os sinais abióticos imediatos (parada respiratória e circulatória, perda da consciência) ainda não permitem certeza absoluta da morte; a banca o fixa nas seis primeiras horas. O resfriamento é progressivo, não o primeiro sinal (A); a putrefação começa, em geral, entre 18 e 24 horas, com a mancha verde abdominal (B); e a rigidez e a putrefação são sinais tardios ou consecutivos, não precoces (C, D)."
+ },
+ {
+  "hash": "8537e7c20b4b40e8f1752775218bbcc1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Cifra amarela designa os crimes praticados por funcionários públicos, especialmente com violência policial, que as vítimas deixam de denunciar por medo de represálias. Cifra negra é a criminalidade em geral não registrada ou não punida; cifra dourada, os crimes de colarinho branco das elites; cifra verde, os crimes ambientais não notificados; e cifra cinza, as ocorrências registradas que não chegam ao processo por acordo ou desistência."
+ },
+ {
+  "hash": "7aab8abef3f4ca21346ae1d7b20e6d9b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Escola Positiva (Lombroso, Ferri, Garofalo) adotou o paradigma etiológico: buscava as causas do crime no indivíduo e no meio. Lombroso era positivista, não clássico; a Escola Clássica teve expoentes como Beccaria e Carrara (A). A Criminologia Crítica estuda os processos de criminalização e o sistema penal, não o delinquente em si (B). A Criminologia Radical não rejeita a interdisciplinaridade (C). O atavismo é ideia lombrosiana, sem relação com o etiquetamento (D)."
+ },
+ {
+  "hash": "7f48426645f6f3d8e4fcdf06046f37a9",
+  "correta": 4,
+  "explicacao": "Gabarito: E (III e IV). III está correta: a política criminal atuarial usa cálculos estatísticos de risco para gerir e prevenir o delito. IV está correta: o Direito Penal Mínimo (garantismo) limita o poder punitivo pelos direitos fundamentais. I está errada: a Tolerância Zero ganhou notoriedade em Nova York, nos anos 1990, na gestão Giuliani/Bratton, inspirada na teoria das janelas quebradas — não na Colômbia. II está errada: o Direito Penal do Inimigo foi formulado por Günther Jakobs, não por Claus Roxin."
+ },
+ {
+  "hash": "f3ec5f8207cb93dd2c82801570f3336d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A prevenção terciária se dirige ao condenado, buscando evitar a reincidência por meio da ressocialização. Políticas de saúde, educação e saneamento, voltadas às causas sociais do crime, são prevenção PRIMÁRIA (A); o foco em grupos e locais de maior risco é prevenção SECUNDÁRIA (B). O modelo integrado combina diversas políticas, não só as criminais (D), e a prevenção primária e a secundária envolvem vários setores do Estado e da sociedade, não apenas a polícia (E)."
+ },
+ {
+  "hash": "77c9473f1dafede9fb796bcb3af5bc85",
+  "correta": 0,
+  "explicacao": "Gabarito: A (III – II – I). A Dogmática Penal estuda o conjunto de normas e princípios que definem os crimes e as sanções (III). A Política Criminal reúne as estratégias, medidas e programas do Estado para prevenir e reprimir o delito (II). A Criminologia é a ciência empírica e interdisciplinar que estuda o crime, o criminoso, a vítima e o controle social, buscando explicar a criminalidade (I)."
  },
  {
   "hash": "6bfba050e2bacc7756336ae4fe12e9bb",
