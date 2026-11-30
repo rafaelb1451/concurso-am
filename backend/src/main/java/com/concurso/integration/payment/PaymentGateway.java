@@ -31,7 +31,7 @@ public interface PaymentGateway {
 
     /**
      * Validacao completa do webhook. O padrao mantem o token; gateways com assinatura
-     * criptografica (Mercado Pago) sobrescrevem para validar o HMAC.
+     * criptografica (HMAC) sobrescrevem para validar a assinatura.
      */
     default boolean webhookValido(WebhookRequest request) {
         return webhookValido(request.token());

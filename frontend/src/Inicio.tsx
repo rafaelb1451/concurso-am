@@ -341,7 +341,7 @@ export default function Inicio({
             />
             <Pergunta
               pergunta="Como é o pagamento?"
-              resposta="Mercado Pago (Pix ou cartão); o acesso ao plano é liberado automaticamente após a confirmação."
+              resposta="Asaas (Pix ou cartão de crédito); o acesso ao plano é liberado automaticamente após a confirmação."
             />
           </div>
         </div>

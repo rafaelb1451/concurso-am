@@ -284,7 +284,7 @@ public class SeoController {
 
         return html("Planos e preços — QB Concurso",
                 "Plano gratuito com 20 questões por dia e planos PRO mensal e anual com "
-                        + "questões ilimitadas. Pagamento pelo Mercado Pago.",
+                        + "questões ilimitadas. Pagamento pelo Asaas.",
                 "/planos", jsonLd, corpo.toString());
     }
 
@@ -306,7 +306,7 @@ public class SeoController {
                         "Sim. O tutor responde dúvidas sobre a questão em estudo, com foco na letra "
                                 + "da lei, e fica disponível na área de fixação."},
                 new String[]{"Como funciona o pagamento?",
-                        "O pagamento é processado pelo Mercado Pago (Pix ou cartão). O acesso PRO é "
+                        "O pagamento é processado pelo Asaas (Pix ou cartão de crédito). O acesso PRO é "
                                 + "liberado automaticamente após a confirmação do pagamento."});
 
         StringBuilder corpo = new StringBuilder();
@@ -329,7 +329,7 @@ public class SeoController {
 
         return html("Perguntas frequentes — QB Concurso",
                 "Dúvidas sobre o QB Concurso: concursos atendidos, plano gratuito, tutor de IA "
-                        + "e pagamento pelo Mercado Pago.",
+                        + "e pagamento pelo Asaas.",
                 "/faq", jsonLd, corpo.toString());
     }
 

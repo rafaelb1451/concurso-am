@@ -55,9 +55,9 @@ treino\tools\apache-maven-3.9.16\bin\mvn.cmd -s treino\tools\settings.xml -f con
 | `VITE_GOOGLE_CLIENT_ID` | frontend (`.env.local`) | renderiza o botão do Google; sem ela o botão não aparece |
 | `RESEND_API_KEY` / `RESEND_FROM_EMAIL` | backend | e-mail transacional (verificação, reset, troca de e-mail) |
 | `CONCURSO_APP_URL` | backend | URL pública (links de e-mail e callbacks do checkout; precisa ser https) |
-| `MP_ACCESS_TOKEN` | backend | Access Token do Mercado Pago (Suas integrações → Credenciais) |
-| `MP_WEBHOOK_TOKEN` | backend | token do webhook (vai em `?token=` na URL); sem ele o webhook recusa tudo |
-| `MP_BASE_URL` | backend | padrão `https://api.mercadopago.com` |
+| `ASAAS_API_KEY` / `ASAAS_CHAVE_ARQUIVO` | backend | chave da API do Asaas (dev: `backend/segredos/asaas.key`) |
+| `ASAAS_BASE_URL` | backend | sandbox `https://api-sandbox.asaas.com/v3` ou produção `https://api.asaas.com/v3` |
+| `ASAAS_WEBHOOK_TOKEN` | backend | token que o Asaas manda no header `asaas-access-token`; sem ele o webhook recusa tudo |
 | `POSTGRES_*`, `DB_POOL_SIZE`, `DDL_AUTO`, `FLYWAY_ENABLED` | compose | banco de produção |
 
 `frontend/.env.example` é versionado; `frontend/.env.local` **não**.
@@ -180,32 +180,38 @@ Erro do provedor externo **nunca** volta para o cliente (vai para o log).
   FGV: texto-base curto, 5 alternativas, distratores plausíveis, pegadinha de absolutismo.
 - **Procedência sempre visível** (`PROVA` vs `AUTORAL`).
 - Questões de prova real devem vir de caderno oficial, com banca/ano/órgão atribuídos.
-- **Gateway de pagamento escolhido: Mercado Pago** (checkout hospedado via `preapproval`,
-  webhook com token). Pix e cartão na mesma assinatura recorrente. O Asaas ficou como
-  implementação alternativa (`AsaasGateway`), mas o bean ativo é o `MercadoPagoGateway`.
-- Planos previstos: **FREE** (limite diário) e **PRO** (ilimitado), mensal/anual.
+- **Gateway de pagamento: Asaas** (checkout hospedado, webhook com token). O Mercado Pago foi
+  **removido** do projeto: só existe `AsaasGateway`, bean `@Primary`. Formas de pagamento:
+  **Pix** (cobrança avulsa) e **cartão de crédito** (recorrente).
+- Planos: **FREE** (20 questões/dia) · **BASICO** R$ 29,90/mês (ilimitado, 1 certame) ·
+  **PLUS** R$ 59,90/mês (3 certames + tutor de IA com cota diária).
 - Contas de usuário: Cookie/JWT — decisão tomada foi **token Bearer em localStorage** (simples para
   SPA mesma origem). Se houver app mobile, reavaliar.
 
 ## Pagamento e assinatura (Fase 2)
 
-Gateway ativo: **Mercado Pago**, Checkout Pro (pagamento único de 1 mês ou 12 meses, Pix ou cartão).
-Sem renovação automática — o preapproval do MP só aceita cartão e travava no fluxo de pagamento.
+Gateway ativo: **Asaas**, checkout hospedado (o app nunca vê número de cartão). O Mercado Pago
+foi removido — a implementação que sobrou é `AsaasGateway` (`@Component @Primary`).
 
-- `POST /api/assinatura/checkout` cria a preferência e devolve o `init_point`. A assinatura nasce **PENDENTE**.
-- Só o **webhook** muda o estado: `payment` `approved` → `ATIVA` (1 mês ou 1 ano conforme o plano);
-  `refunded`/`charged_back`/`cancelled` → `CANCELADA`; demais sem efeito de acesso.
+- `POST /api/assinatura/checkout` cria a sessão de checkout e devolve a **URL hospedada** no
+  campo `url` (o Asaas manda em `link`; o gateway traduz). A assinatura nasce **PENDENTE**.
+- Só o **webhook** muda o estado: `PAYMENT_CONFIRMED`/`PAYMENT_RECEIVED` → `ATIVA`;
+  `PAYMENT_OVERDUE` → `EM_ATRASO` com carência; `SUBSCRIPTION_DELETED`/`PAYMENT_REFUNDED` →
+  `CANCELADA` (o acesso continua até o fim do período pago).
 - Idempotência por `(gateway, gateway_event_id)` único + consulta prévia.
-- Webhook: `POST /api/webhooks/mercadopago?token=<MP_WEBHOOK_TOKEN>` (rota pública).
-- Cancelamento: `PUT /preapproval/{id}` com `status=cancelled`.
+- Webhook: `POST /api/webhooks/asaas`, autenticado pelo header `asaas-access-token`
+  (comparação em tempo constante; sem token válido responde 401).
+- Formas de pagamento no código: **Pix** (`billingTypes: PIX`, `chargeTypes: DETACHED`) e
+  **cartão** (`RECURRENT` com `subscription`). Regras do Asaas que mordem: `RECURRENT` só aceita
+  cartão, Pix exige chave Pix na conta e o `callback` do checkout precisa ser HTTPS público.
 
 Endpoints: `GET /api/planos` (público) · `GET /api/assinatura` · `GET /api/assinatura/uso`
-· `POST /api/assinatura/checkout` · `POST /api/assinatura/cancelar` · `POST /api/webhooks/mercadopago`.
+· `POST /api/assinatura/checkout` · `POST /api/assinatura/cancelar` · `POST /api/webhooks/asaas`.
 
-Config: `MP_ACCESS_TOKEN`, `MP_WEBHOOK_TOKEN`, `MP_BASE_URL` (opcional), `CONCURSO_APP_URL`
-(https, usado no `back_url` do checkout).
+Config: `ASAAS_API_KEY` (ou `backend/segredos/asaas.key`), `ASAAS_BASE_URL`,
+`ASAAS_WEBHOOK_TOKEN`, `CONCURSO_APP_URL` (https, usado nos callbacks).
 
-Smoke test: `python tools/teste-pagamento.py` (precisa do backend no ar com o token do webhook).
+Smoke test: `python tools/teste-pagamento.py`.
 
 ## Limite do plano e tela de Planos
 
@@ -328,8 +334,8 @@ python concurso-am\tools\teste-pagamento.py
 | Contas: e-mail/senha, verificação, reset, LGPD, sessão | ✅ concluído |
 | Login com Google (ID token + identidade externa) | ✅ concluído, incluindo reautenticação para excluir conta e trocar e-mail (falta testar com token real no navegador) |
 | Postgres + Flyway | ✅ **validado localmente** (migration aplicada + Hibernate validate + seed); falta só o deploy |
-| Deploy Oracle | ⛔ **bloqueado**: SSH na porta 22 não conecta (VM recriada sem IP público / chave perdida); falta recriar a instância com IP público + chave própria + cloud-init |
-| Fase 2: planos, assinatura, webhook Asaas | ✅ backend + **tela de Planos**; falta registrar o webhook no painel do Asaas (exige domínio/HTTPS) |
+| Deploy Oracle | ✅ **no ar** em https://qbconcurso.com.br (domínio próprio, HTTPS, Postgres + Flyway) |
+| Fase 2: planos, assinatura, webhook Asaas | ✅ backend + tela de Planos + textos alinhados ao Asaas; falta validar o webhook no servidor (token/URL no painel) |
 | Área pública (landing + prática grátis sem conta) | ✅ 1 matéria / 10 questões, teto imposto no servidor |
 | Fase 3: limite FREE e cota de IA | 🔶 **limite FREE aplicado no responder (429)**; falta cota de IA por plano e rate limit por usuário |
 

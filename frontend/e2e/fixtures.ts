@@ -332,7 +332,7 @@ export async function instalarApiFake(page: Page, opcoes: { admin?: boolean } = 
       })
     }
     if (path === '/api/assinatura/checkout' && metodo === 'POST') {
-      return responderJson(route, { url: 'https://www.mercadopago.com.br/checkout/v1/redirect' })
+      return responderJson(route, { url: 'https://sandbox.asaas.com/000/checkoutSession/show/00000000-0000-0000-0000-000000000000' })
     }
     if (path === '/api/assinatura/cancelar' && metodo === 'POST') {
       return responderJson(route, { ok: true })

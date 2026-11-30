@@ -21,8 +21,8 @@ Requisitos: Ubuntu 22.04/24.04 com Docker; Security List da OCI liberando 80 e 4
 # na VM, como root (ou com sudo)
 DOMINIO=qbconcurso.com.br \
 POSTGRES_PASSWORD="$(openssl rand -base64 24)" \
-MP_ACCESS_TOKEN="APP_USR-..." \
-MP_WEBHOOK_SECRET="..." \
+ASAAS_API_KEY="$aact_..." \
+ASAAS_WEBHOOK_TOKEN="..." \
 SMTP_USERNAME="contato@qbconcurso.com.br" \
 SMTP_PASSWORD="..." \
 SMTP_FROM="contato@qbconcurso.com.br" \
@@ -35,7 +35,7 @@ O script:
 
 1. instala Docker e clona o repositório em `/root/concurso-am`;
 2. **se já existir `.env`, preserva** (só regrava com `FORCE_ENV=1`);
-3. exige `DOMINIO`, `POSTGRES_PASSWORD` e `MP_ACCESS_TOKEN`;
+3. exige `DOMINIO`, `POSTGRES_PASSWORD` e `ASAAS_API_KEY`;
 4. valida `SMTP_USERNAME` sem `SMTP_PASSWORD` (aborta);
 5. grava o `.env` com `chmod 600`;
 6. roda `docker compose up -d --build`.
@@ -52,7 +52,7 @@ Seed: 1004 questoes carregadas de seed-completo.json.
 ## 2. Atualizações (dia a dia)
 
 **Use sempre o `deploy.sh`.** Ele foi feito para não repetir o incidente em que um redeploy
-apagou `MP_ACCESS_TOKEN`/`SMTP_PASSWORD` e derrubou pagamento e cadastro.
+apagou `ASAAS_API_KEY`/`SMTP_PASSWORD` e derrubou pagamento e cadastro.
 
 ```bash
 cd /root/concurso-am
@@ -63,8 +63,8 @@ O que ele faz, em ordem:
 
 | Etapa | Garantia |
 |---|---|
-| Pré-checagem do `.env` | aborta se `DOMINIO`, `POSTGRES_PASSWORD` ou `MP_ACCESS_TOKEN` estiverem vazios |
-| Avisos | `MP_WEBHOOK_SECRET` vazio, `SMTP_PASSWORD` ausente, `CONCURSO_APP_URL` não-https |
+| Pré-checagem do `.env` | aborta se `DOMINIO`, `POSTGRES_PASSWORD` ou `ASAAS_API_KEY` estiverem vazios |
+| Avisos | `ASAAS_WEBHOOK_TOKEN` vazio, `SMTP_PASSWORD` ausente, `CONCURSO_APP_URL` não-https |
 | Backup do banco | `scripts/backup-postgres.sh` antes de trocar a imagem |
 | Rollback | guarda a imagem atual como `qb-concurso:rollback` |
 | Build | compila **antes** de recriar: o app antigo continua atendendo |
@@ -81,17 +81,17 @@ O que ele faz, em ordem:
 Confira sem expor segredo:
 
 ```bash
-awk -F= '/^(DOMINIO|POSTGRES_PASSWORD|MP_ACCESS_TOKEN|MP_WEBHOOK_SECRET|SMTP_USERNAME|SMTP_PASSWORD|CONCURSO_APP_URL)=/{printf "%-20s %s\n",$1,(length($2)>0?"preenchido":"VAZIO")}' .env
+awk -F= '/^(DOMINIO|POSTGRES_PASSWORD|ASAAS_API_KEY|ASAAS_WEBHOOK_TOKEN|SMTP_USERNAME|SMTP_PASSWORD|CONCURSO_APP_URL)=/{printf "%-20s %s\n",$1,(length($2)>0?"preenchido":"VAZIO")}' .env
 ```
 
 | Variável | Sem ela |
 |---|---|
 | `DOMINIO` | Caddy não emite certificado |
 | `POSTGRES_PASSWORD` | app não conecta no banco (502 em tudo) |
-| `MP_ACCESS_TOKEN` | checkout desabilitado: **ninguém compra** |
-| `MP_WEBHOOK_SECRET` | webhook recusado: pagamento aprovado **não libera o PRO** |
+| `ASAAS_API_KEY` | checkout desabilitado: **ninguém compra** |
+| `ASAAS_WEBHOOK_TOKEN` | webhook recusado: pagamento aprovado **não libera o PRO** |
 | `SMTP_PASSWORD` (com `SMTP_USERNAME`) | cadastro falha no envio do e-mail (503) |
-| `CONCURSO_APP_URL` (https) | Mercado Pago recusa `back_urls` |
+| `CONCURSO_APP_URL` (https) | O Asaas recusa callbacks http |
 
 Valores com `$`, `#` ou espaço precisam de aspas simples no `.env`. Senhas de
 `openssl rand -base64 24` não têm `$` e são seguras para o Compose.
@@ -105,14 +105,14 @@ docker compose ps                                  # db, app e caddy "healthy"
 curl -fsS https://qbconcurso.com.br/api/publico/materias >/dev/null && echo API-OK
 curl -fsS https://qbconcurso.com.br/robots.txt | head -3
 curl -fsS https://qbconcurso.com.br/sitemap.xml | grep -c "<loc>"
-docker compose logs --tail=60 app | grep -iE "smtp|mercado|started"
+docker compose logs --tail=60 app | grep -iE "smtp|asaas|started"
 ```
 
 Fluxo funcional mínimo:
 
 1. criar uma conta (não pode retornar 502);
 2. entrar e abrir **Planos** (o botão de assinatura precisa estar habilitado);
-3. iniciar checkout e confirmar que a página do Mercado Pago abre;
+3. iniciar checkout e confirmar que a página do Asaas abre;
 4. após pagar, o webhook precisa aparecer no log como `PROCESSADO` e o plano virar PRO.
 
 ---
@@ -161,8 +161,8 @@ Caddy responde 502 em tudo). Se precisar trocar, faça via `ALTER USER` dentro d
 |---|---|---|
 | **502 em todas as rotas** | app unhealthy / crash loop / banco fora | `docker compose ps`, `docker compose logs --tail=100 app`, `docker compose logs db`; se for pós-deploy, rollback |
 | **Cadastro retorna 502/503** | SMTP sem senha ou credencial inválida | conferir `SMTP_USERNAME`/`SMTP_PASSWORD`; log mostra `Falha ao enviar e-mail por SMTP` |
-| **"Pagamento indisponível"** | `MP_ACCESS_TOKEN` vazio | preencher e `docker compose up -d --force-recreate app` |
-| **Checkout abre mas não libera PRO** | `MP_WEBHOOK_SECRET` errado/ausente | conferir log `Webhook do Mercado Pago`; reconfigurar a assinatura secreta no painel do MP |
+| **"Pagamento indisponível"** | `ASAAS_API_KEY` vazio | preencher e `docker compose up -d --force-recreate app` |
+| **Checkout abre mas não libera PRO** | `ASAAS_WEBHOOK_TOKEN` errado/ausente | conferir log `Webhook do Asaas`; reconfigurar a token do webhook no painel do Asaas |
 | **Página quebrada ao cancelar pagamento** | `back_urls` antigo (`/assinatura/cancelado` → 404) | atualizar para um commit com `/?assinatura=cancelado` |
 | **Site lento/OOM** | VM pequena para build + JVM | `free -m`, `docker stats`; limitar `JAVA_TOOL_OPTIONS` ou fazer build fora da VM |
 

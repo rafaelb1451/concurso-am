@@ -328,7 +328,7 @@ export default function Planos({
             ? 'Compare Básico e Plus, escolha o certame e assine quando quiser responder sem limite.'
             : 'Compare Básico e Plus, veja seu escopo atual e escolha os certames do seu plano.'
         }
-        actions={<span className="qb-chip bg-ink-100 text-ink-700">Mercado Pago</span>}
+        actions={<span className="qb-chip bg-ink-100 text-ink-700">Asaas</span>}
       />
 
       {erro ? (
@@ -748,7 +748,7 @@ export default function Planos({
             </button>
           </div>
           <p id="checkout-ajuda" className="mt-2 text-[11px] leading-relaxed text-ink-500">
-            Pagamento processado pelo Mercado Pago. O acesso é liberado quando o pagamento é
+            Pagamento processado pelo Asaas. O acesso é liberado quando o pagamento é
             confirmado — pode levar alguns segundos.
           </p>
           {anonimo ? (
@@ -763,7 +763,7 @@ export default function Planos({
       {!anonimo && pagamentoConfigurado ? (
         <Card className="flex flex-col items-start gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs leading-relaxed text-ink-600">
-            Já pagou? A liberação acontece pelo webhook do Mercado Pago — às vezes leva alguns
+            Já pagou? A liberação acontece pelo webhook do Asaas — às vezes leva alguns
             segundos.
           </p>
           <button
@@ -781,7 +781,7 @@ export default function Planos({
         <p className="inline-flex items-start gap-1.5 text-left">
           <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           <span>
-            Pagamento processado pelo Mercado Pago. A liberação do plano acontece quando o pagamento
+            Pagamento processado pelo Asaas. A liberação do plano acontece quando o pagamento
             é confirmado — pode levar alguns segundos depois de você pagar.
           </span>
         </p>

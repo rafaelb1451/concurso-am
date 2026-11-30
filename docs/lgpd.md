@@ -33,7 +33,7 @@ A senha é armazenada apenas como **hash PBKDF2** (nunca em claro). Sessões gua
 
 - Coletamos apenas o mínimo necessário para a operação: nome, e-mail, senha e os dados de estudo.
 - Não coletamos dados sensíveis (art. 5º, II) nem dados de cartão — o pagamento acontece na página
-  hospedada do gateway (Mercado Pago/PagBank/Asaas) e o app não recebe número de cartão.
+  hospedada do gateway (Asaas) e o app não recebe número de cartão.
 - A trilha de auditoria guarda apenas `usuario_id`, `ip`, `recurso`, `concurso`, `permitido` e
   `motivo` — **sem conteúdo sensível** de estudo.
 - O cache do Tutor (`tutor_cache`) é **global e anônimo**: indexado pelo hash do conteúdo
