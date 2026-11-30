@@ -4766,6 +4766,14 @@
   "ativa": false
  },
  {
+  "hash": "0bbaa53e4f02460ef11507e6c39a1a5f",
+  "ativa": false
+ },
+ {
+  "hash": "47365b80458eaf119ceae2d131fb1e37",
+  "ativa": false
+ },
+ {
   "hash": "f49b05fb5e6c0650c00dceb84c154592",
   "correta": 4,
   "explicacao": "Gabarito: E. Em “sou tão inteligente que às vezes não entendo uma palavra”, a oração introduzida por “que”, em correlação com “tão”, exprime a CONSEQUÊNCIA do que se afirmou antes: é oração subordinada adverbial consecutiva. Em E ocorre o mesmo: as ideias são “tão difíceis..., tão frágeis, que nunca são esquecidas”. Nas demais alternativas, as orações destacadas exprimem outras relações (explicação, finalidade, qualificação de um nome)."
@@ -6184,6 +6192,541 @@
   "hash": "ed89b88c6c85a53c8634f582b4c5f83c",
   "correta": 4,
   "explicacao": "Gabarito: E (V, V, V). O aprendizado de máquina tem sido usado para melhorar IDS baseados em comportamento (detecção de anomalias); o tráfego criptografado dificulta que o IDS de rede inspecione o conteúdo dos pacotes; e IPS baseados em assinatura podem gerar falsos positivos e bloquear tráfego legítimo. As três afirmativas são verdadeiras."
+ },
+ {
+  "hash": "6bfba050e2bacc7756336ae4fe12e9bb",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O texto combina dois modos discursivos: o expositivo, ao apresentar como funciona o golpe do falso advogado e seus sinais, e o injuntivo (instrucional), na lista de dicas com verbos no imperativo (“Desconfie”, “Verifique”, “Não forneça”, “Denuncie”). Não descreve os envolvidos (A), não culpa as vítimas (B), não cria obrigações jurídicas para advogados (C) nem faz previsões sobre o crescimento das fraudes (E)."
+ },
+ {
+  "hash": "83ff8e099f26d88cc7d1d9236897a713",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A enumeração de verbos no infinitivo (“prestar”, “administrar”, “adotar”, “prover”) organiza em paralelo as competências da Secretaria, típica de textos normativos que dizem o que cabe ao órgão. Não se trata de ações já realizadas (A), de recomendações facultativas (C), de procedimentos desligados da declaração de competências (D) nem de uma sequência cronológica (E)."
+ },
+ {
+  "hash": "3168cfcc43ac225eec49e7fee33a7bc6",
+  "correta": 4,
+  "explicacao": "Gabarito: E. “Acarretar”, no sentido de causar, é transitivo direto: o correto é “acarretar um grande desastre”, e não “acarretar em”. A reescrita E (“provocar um grande desastre”) mantém o verbo transitivo direto. Nas demais a regência está errada: “implicar”, nesse sentido, também é transitivo direto, e “implicar em” é condenado pela norma-padrão (A); “resultar” pede a preposição “em” (B); “ocasionar com” (C) e “levar na ocorrência de” (D) são construções inadequadas."
+ },
+ {
+  "hash": "564ac7576bfe2f60a20ce0444dd238eb",
+  "correta": 1,
+  "explicacao": "Gabarito: B. “Devidos” se refere aos três substantivos coordenados: “o profissionalismo” (masculino), “a atenção” e “o cuidado” (feminino e masculino). Quando o adjetivo vem posposto a substantivos de gêneros diferentes, pode concordar com o conjunto, no masculino plural. Não há dois substantivos apenas masculinos (A), a concordância não foi feita só com o mais próximo, que exigiria o singular “devido” (C), e o adjetivo não se refere a “atendimento” (D) nem a “as vítimas” (E)."
+ },
+ {
+  "hash": "17d9fa259fa358d23c941d6262d032c0",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Em “favorável à adoção”, o adjetivo “favorável” pede a preposição “a”, e “adoção” é palavra feminina com artigo “a”: a crase é obrigatória. Nas demais a crase está errada: não há crase antes de palavra masculina plural (“condutores”, A), antes de verbo (“assumir”, B; “incentivar”, E) nem antes do pronome de tratamento “você” (C)."
+ },
+ {
+  "hash": "8e4526e8aff13af276321259e8f8c325",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As expressões entre vírgulas “curadora, artista e educadora” explicam quem é Naine Terena (aposto), e “juntamente com a equipe do MUPA” é uma expressão de companhia intercalada, que não forma sujeito composto. Por isso o núcleo do sujeito continua sendo “Naine Terena”, e o verbo fica no singular (“foi quem orientou”). Não há vários núcleos do sujeito (A, B), a expressão de companhia não se refere só a Naine como aposto (C) e “a equipe do MUPA” não é o sujeito (D)."
+ },
+ {
+  "hash": "2617272ce940b5224be5ab3cf5d6eed8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O trecho reúne campanhas, palestras, treinamentos e alternativas seguras de deslocamento: ações educativas e preventivas para enfrentar os riscos de beber e dirigir. O texto não as torna obrigatórias por lei (B), não garante que eliminem os acidentes (C), não impõe ordem cronológica (D) e não opõe recomendações institucionais a dados científicos (E)."
+ },
+ {
+  "hash": "f5383077cefdeff490b8848205331fb5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O uso da primeira pessoa do plural (“enfrentamos”, “fortalecermos”) inclui o enunciador e o leitor num esforço comum, construindo uma perspectiva coletiva no enfrentamento da criminalidade. Não restringe os problemas aos autores do Plano (A), não torna o documento informal (B), não oculta a instituição, que se identifica (C), e não apresenta as ações como já realizadas (E)."
+ },
+ {
+  "hash": "f4c806a3606735b8697f494b62f2e204",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O texto diz que, ao ocupar a biblioteca, o graffiti “não abandona sua relação com a rua” e “amplia seu campo de leitura”: mantém o vínculo com sua origem e ganha novos espaços de circulação e interpretação. As demais contrariam essa ideia, falando em deixar de pertencer à rua (A), mudar sua origem (B), substituir sua função (D) ou restringir seu público (E)."
+ },
+ {
+  "hash": "b7cef43321696de23cb00f1e548b19ec",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Para o autor, a língua real é o falante, e há tantas “línguas” no mesmo idioma quanto há escritores: a palavra designa as diferentes formas de uso do idioma, moldadas pela experiência dos falantes e pela expressão de cada escritor. Não se trata de códigos secretos (A), de variedades nacionais (B), de sistemas abstratos de regras (C) nem de outros idiomas (D)."
+ },
+ {
+  "hash": "8fc806148ec7e564e63f9b39531724cf",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o texto, ao entender a sorte como habilidade, o apostador acredita que precisa praticar com frequência para ter sucesso: “para aumentar o sucesso, é preciso colocar a sorte em uma prática rotineira”. Essa expectativa incentiva a repetição das apostas, abrindo caminho ao vício. O texto não diz que os resultados viram prova de capacidade intelectual (A), nem fala em abandono de outras atividades (B), em falta de tecnologia (C) ou em distinguir lazer de vício (E)."
+ },
+ {
+  "hash": "dc70e10e884421378ef25f33cc07d0e2",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O título afirma, no presente do indicativo, que a nova medição “amplia” o tamanho da Via Láctea — tom assertivo. No último parágrafo, “poderiam se estender” (futuro do pretérito) marca possibilidade, reforçando que se trata de estimativa, como o próprio texto destaca ao falar em inferir e estimar. O texto não rejeita a hipótese (A), não prevê expansão física da galáxia (C), não contesta os dados (D) nem adia a confirmação para outros estudos (E)."
+ },
+ {
+  "hash": "e94df2f16689eb984c10077ef1287810",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O trecho descreve o método da pesquisa: dois períodos comparados (sono atrasado e rotina normal), monitores de pulso para registrar sono e atividade e acompanhamento de peso e cintura. Ele detalha os procedimentos que sustentam os resultados resumidos antes. Não acrescenta conclusões (A), não traduz termos técnicos (C), não relativiza os resultados (D) nem faz recomendações (E)."
+ },
+ {
+  "hash": "37743e2a0eb5cb0a4afccadeafd3ae30",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Leminski usa termos da gramática (“objeto”, “sujeito”, “presente”, “pretérito perfeito”) em sentido figurado: fazer do verso um “objeto sujeito” remete à criação poética, e passar “do presente para o pretérito perfeito” representa a transformação do vivido em lembrança e saudade. O poema não explica conceitos gramaticais de modo objetivo (A), não separa as categorias (B), não atribui a saudade aos tempos verbais (D) nem defende reproduzir a realidade (E)."
+ },
+ {
+  "hash": "8883a403f82610fb69aacb142febe67d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O texto é construído com frases curtas, muitas vezes fragmentos sem verbo principal, iniciados por “E” ou “De”: “De ele mesmo soltar os livros por aí. E cuidar das edições. E gostar deste contato estreito com o leitor.” Não predominam períodos subordinados (B) ou complexos (E), nem estruturas passivas (C) ou interrogativas e exclamativas (D)."
+ },
+ {
+  "hash": "d975f6d746ae33cde4f224580d0880d5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A função conativa (apelativa) se centra no receptor, buscando influenciar seu comportamento. No horóscopo, ela aparece nos verbos no imperativo, dirigidos ao leitor, e nos recursos visuais que destacam esses apelos. Datas e símbolos não comprovam previsões (B), emojis de emoção do enunciador indicariam função emotiva (C), e o texto não é descritivo nem objetivo (D, E)."
+ },
+ {
+  "hash": "0d4e9ddb4f42c79bf8a74fd818849af0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O enunciado afirma que a personagem Zélia é construída com referências a outros textos e personagens amplamente conhecidos: esse diálogo entre textos é a intertextualidade. Ambiguidade é duplo sentido; discurso indireto livre mistura a voz do narrador à da personagem; polifonia é a presença de várias vozes no texto; e metalinguagem é a linguagem falando de si mesma."
+ },
+ {
+  "hash": "d621d089a503fb695cb405a08119e556",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Ao tratar os transplantes como questão de economia da saúde, o texto formula um problema de alocação de um recurso escasso, mas reconhece que a busca por eficiência é limitada por decisões familiares, normas éticas e legais. O autor não defende flexibilizar essas restrições nem criar um mercado de órgãos (B, E), não subordina tudo às famílias (A) e não diz que a coordenação institucional basta para acabar com as filas (D)."
+ },
+ {
+  "hash": "678d42494d05d4dade0c9f616178c4c8",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A personificação do tédio como “velho amigo” que se acomoda no banco de trás e a unidade inventada pelo pai (“dezesseis banhos”) dão à lembrança da viagem um tom afetivo e bem-humorado, ligado ao olhar das crianças. A cena continua realista (A), as crianças sabiam a resposta e queriam ouvi-la (B), o pai não está fugindo das perguntas (C) e não há oposição entre a visão adulta e a infantil (D)."
+ },
+ {
+  "hash": "c566a97d0683e6ff79f0051d19f84b42",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A ironia nasce do contraste entre a afirmação de que “é facílimo fazer palavra em alemão” (basta juntar uma frase inteira sem espaços) e o exemplo absurdamente longo, que dá “vertigem” e é comparado a uma hashtag. O texto não fala em intraduzibilidade (A), formalidade (D) ou história dos compostos (E), e a oposição entre “Fernweh” e a palavra longa não é o centro da ironia (C)."
+ },
+ {
+  "hash": "f5dd01673c27d10fc52638532d6e6cd3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O lote equivale a 6 equipamentos × 8 h = 48 equipamento-hora. Nas 2 primeiras horas, os seis fizeram 6 × 2 = 12, restando 36. Com quatro equipamentos, faltam 36 ÷ 4 = 9 horas. Tempo total desde o início: 2 + 9 = 11 horas."
+ },
+ {
+  "hash": "32f4c985c1cd7c18d74fc10fb54d1e1d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Sem restrição, há 5! = 120 filas. As filas com Ana e Bruno juntos: tratando-os como um bloco, há 4! = 24 arranjos, vezes 2 ordens internas (AB ou BA) = 48. Filas em que não ficam juntos: 120 − 48 = 72."
+ },
+ {
+  "hash": "11f4b7f698feb830ae8dbdda592f9e7b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Ninguém além de Aline pode ser o primeiro: Breno e Eduardo entram depois de Aline, Caio vem logo depois de Breno, e Denise não pode ser a primeira. Então Aline é a 1ª. Restam o bloco Breno-Caio, Denise e Eduardo, com Denise antes de Eduardo: (BC, D, E), (D, BC, E) e (D, E, BC). Em todas Denise não fica em último. São 3 ordenações."
+ },
+ {
+  "hash": "9508aaba49b89851a6a81c6f6f011849",
+  "correta": 0,
+  "explicacao": "Gabarito: A. “Se P, então Q” equivale à contrapositiva “se não Q, então não P”. Aqui P = “Carlos não estava de plantão ou a viatura estava em manutenção” e Q = “a operação foi adiada”. A negação de P, pela lei de De Morgan, é “Carlos estava de plantão E a viatura não estava em manutenção”. Logo: “Se a operação não foi adiada, então Carlos estava de plantão e a viatura não estava em manutenção”. B troca o “e” por “ou”; C é a recíproca; D é bicondicional; E é a inversa, que não equivale à original."
+ },
+ {
+  "hash": "b9e9826c0ea0a04364f2387d15c3e50b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A expansão cafeeira para o Norte do Paraná, no início do século XX, decorreu do esgotamento dos solos nas antigas áreas de café do Sudeste, como o Vale do Paraíba, o que levou à busca das férteis terras roxas da nova fronteira agrícola. Não resultou do declínio da mineração (B), da pecuária (C), da industrialização paulista (D) nem do esgotamento do litoral paranaense (E)."
+ },
+ {
+  "hash": "b2f9c9823da24150a3a829d4f7c55c7a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O Fandango Caiçara, registrado pelo Iphan como patrimônio imaterial, une música, dança e práticas de trabalho coletivo (mutirões) das comunidades caiçaras do litoral do Paraná e de São Paulo. A distorce a origem do barreado com um suposto ritual de purificação; B atribui as cavalhadas, de origem ibérica, à imigração italiana; C trata de bens arquitetônicos tombados, patrimônio material; e E erra o objetivo do tropeirismo, ligado sobretudo ao abastecimento da região mineradora e à feira de Sorocaba, não ao café."
+ },
+ {
+  "hash": "f80eccff0ecef28707a12d4fe04133a4",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As três afirmativas descrevem usos adequados de indicadores: o IDH pode ser comparado com as Mortes Violentas Intencionais (I); a renda, com os Crimes Violentos contra o Patrimônio (II); e indicadores de violência de gênero, com indicadores sociais, para revelar dimensões da vulnerabilidade (III). Em todos os casos a análise conjunta ajuda a compreender o território, sem afirmar relação de causa automática."
+ },
+ {
+  "hash": "bce297e9ae57de769a0cfb16736bfb44",
+  "correta": 3,
+  "explicacao": "Gabarito: D (a exceção). O planejamento de Curitiba nas gestões de Jaime Lerner apostou em eixos estruturais que integram transporte, moradia, comércio e serviços — uso misto ao longo dos corredores —, e não na separação rígida de funções em setores especializados, típica do urbanismo modernista. As demais são intervenções reais: canaletas exclusivas de ônibus (A), calçadão da Rua XV (B), sistema integrado de transporte (C) e marcos como a Ópera de Arame e as estações-tubo (E)."
+ },
+ {
+  "hash": "210561822c7ba79ebf31fcbcd091c4a4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O repair-bde.exe (BitLocker Repair Tool) é a ferramenta de linha de comando do Windows usada para tentar recuperar dados de um volume criptografado pelo BitLocker que está danificado ou não pode ser desbloqueado normalmente, usando a senha ou a chave de recuperação. O utilitário de gerenciamento é o manage-bde.exe; “manager-bde”, “restore-bde”, “unlock-bde” e “fix-bde” não existem."
+ },
+ {
+  "hash": "5bb91de03aafc09571c4f8ca3466787a",
+  "correta": 1,
+  "explicacao": "Gabarito: B (I e II). I está correta: a Taxa de Aceitação de Falsificação mede a probabilidade de o sistema aceitar uma amostra válida gravada (como a gravação da voz do dono). II está correta: a Taxa de Aceitação de Impostores mede a chance de aceitar uma entrada que tenta imitar uma amostra válida. III está errada: a Taxa de Verdadeiros Positivos mede com que frequência o modelo aceita CORRETAMENTE uma entrada legítima, e não uma aceitação errônea."
+ },
+ {
+  "hash": "ebf39ac190cfe01d24e0e7fa94a6bf9a",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No Word do Microsoft 365, a senha de abertura é definida em Arquivo > Informações > Proteger Documento > Criptografar com Senha: o arquivo fica criptografado e só abre com a senha. Restringir Edição (C) limita alterações, mas não impede a visualização. Os caminhos de A, D e E não existem com esses nomes."
+ },
+ {
+  "hash": "50343b8f6f492e96e698910f870e41ab",
+  "correta": 4,
+  "explicacao": "Gabarito: E (somente I). I está correta: cookies de sessão ficam na memória e são descartados quando o navegador é fechado. II está errada: cookies persistentes são gravados em disco com a validade definida pelo servidor; não há prazo máximo fixo de 365 dias. III está errada: não existe tipo de “cookie de segurança” sem validade usado para criptografia; o atributo Secure só determina que o cookie trafegue por conexão HTTPS."
+ },
+ {
+  "hash": "b3d00c679f3c9eac56db9d917d8b9021",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Fotos JPEG costumam carregar metadados no padrão EXIF: modelo da câmera, data e hora, configurações de captura e, às vezes, coordenadas de GPS — dados úteis para a perícia. O hash SHA-256 é calculado sobre o arquivo, não vem embutido nele (A); endereço IPv6 e MAC identificam interfaces de rede (C, E); e cache L3 é memória do processador (D)."
+ },
+ {
+  "hash": "51e69372dca04d8c7933f4f628e8d3f4",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e III). I está correta: amostra_A.jpg tem as classes digital e destaque; os seletores têm a mesma especificidade, e .destaque, declarada depois, sobrescreve só a cor da borda, que fica 1px sólida vermelha, com a sombra. III está correta: o seletor de classe .digital atinge todos os elementos cujo atributo class contém digital. II está errada: display: flex organiza os itens em LINHA por padrão (flex-direction: row), e justify-content: center os centraliza."
+ },
+ {
+  "hash": "72f25810872a04354e410c15193f6bb1",
+  "correta": 4,
+  "explicacao": "Gabarito: E (V – V – V). A VPN criptografa o tráfego entre o dispositivo e o servidor VPN, tornando-o ilegível para quem o interceptar (1ª). Os sites passam a ver o IP do servidor VPN, e não o do dispositivo, de modo parecido com um proxy (2ª). E ela cria um túnel seguro que reduz o risco de interceptação, útil no trabalho remoto e no envio de dados confidenciais (3ª)."
+ },
+ {
+  "hash": "32fcc9445c9de43f55501cb42c147230",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Phishing é o golpe em que o atacante se passa por pessoa ou instituição confiável, por e-mail ou mensagem, para obter dados ou induzir a vítima a uma ação. Tailgating é entrar em área restrita “na carona” de alguém autorizado; baiting usa uma isca (como um pendrive infectado); poisoning é envenenamento (por exemplo, de cache DNS); “provoking” não é técnica reconhecida."
+ },
+ {
+  "hash": "6feb1dc143a71c1b6df42fb523b84a0e",
+  "correta": 2,
+  "explicacao": "Gabarito: C (4 – 1 – 2 – 3). Aproveitar falhas de software ou sistemas para acesso não autorizado é exploração de vulnerabilidades (4). Divulgação não autorizada de dados pessoais é vazamento (1). Ações não intencionais, como enviar documento ao destinatário errado, são erros humanos (2). Sobrecarregar um servidor com tráfego de uma rede de bots para impedir o acesso legítimo é negação de serviço (3)."
+ },
+ {
+  "hash": "43c774507369172a4f3366dd8e43e1d5",
+  "correta": 0,
+  "explicacao": "Gabarito: A (somente I). I reproduz o núcleo do art. 154-A do Código Penal, incluído pela Lei 12.737/2012. II está errada: a Lei 14.155/2021 agravou a pena de detenção para RECLUSÃO (1 a 4 anos), e não o contrário. III está errada: o § 1º pune quem produz, oferece, distribui, vende ou difunde dispositivo ou programa com o intuito de permitir a prática da invasão, mas isso não equivale a criminalizar, sem qualquer condição, toda a cadeia de desenvolvimento de software."
+ },
+ {
+  "hash": "45f15d6ec89eff00725541659bfbb4cd",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pela LGPD, o agente de tratamento que causa dano por violar a legislação de proteção de dados (inclusive por falha de segurança) responde civilmente (art. 42) e se sujeita às sanções administrativas da ANPD (art. 52). Constatada só negligência, sem dolo, não há crime da empresa; a responsabilidade penal recai sobre quem usa os dados para aplicar o golpe. O dever de segurança continua após o tratamento (C), o operador também responde (D), e E descreve a lógica do furto, não da responsabilidade pelo vazamento."
+ },
+ {
+  "hash": "2b8e26efca7054864e87581847dc76fd",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O uso ético de IA na produção de documentos, pesquisas ou códigos exige transparência — declarar o apoio da ferramenta — e respeito aos direitos autorais, evitando plágio e falsificação de dados. Não se trata de proibir a tecnologia (A) ou restringi-la à rede interna (B). Integrar vieses (D) e coletar dados de forma irrestrita (E) contrariam a ética e a LGPD (princípios da finalidade e da necessidade)."
+ },
+ {
+  "hash": "1ade38161f5d33576d512f1f7b2876b6",
+  "correta": 3,
+  "explicacao": "Gabarito: D (V – V – F). A Lei 14.155/2021 criou a fraude eletrônica (art. 171, § 2º-A, do Código Penal), aplicável quando a fraude usa informações fornecidas pela vítima ou por terceiro induzido a erro por redes sociais, contatos telefônicos, e-mail fraudulento ou meio semelhante (1ª). A mesma lei agravou a invasão de dispositivo informático e o estelionato contra idoso ou vulnerável (2ª). A 3ª é falsa: a lei incluiu o § 4º no art. 70 do CPP, que fixa a competência pelo domicílio da vítima em certos estelionatos, e não pelo local de apreensão das evidências."
+ },
+ {
+  "hash": "def024d9ef1ca59452a74afe6c1e3cc3",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A verificação em duas etapas do Google admite vários segundos fatores: códigos por SMS ou ligação, o app Google Authenticator, chaves de segurança físicas e os avisos (prompts) do Google em dispositivos conectados. O SMS é justamente o método mais vulnerável a interceptação (A); há outras formas de recuperar a conta, como códigos alternativos (B); a verificação vale para os logins, não só na criação da conta (C); e chaves físicas não exigem app de terceiros (D)."
+ },
+ {
+  "hash": "e11b89f2bb78256bd3d8e2277202d55d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Smishing (SMS + phishing) é o phishing feito por mensagens de texto no celular. Whaling mira altos executivos; spear phishing é direcionado a uma pessoa ou grupo específico; angler phishing usa perfis falsos de atendimento em redes sociais; “messaging” não é o nome de um tipo de phishing."
+ },
+ {
+  "hash": "d1b28b3ddadd9514d453054b7a857d98",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e II). I está correta: a nuvem troca a compra de servidores pelo pagamento sob demanda, conforme o uso. II está correta: a elasticidade permite aumentar ou reduzir recursos rapidamente diante de picos de demanda. III está errada: a nuvem não elimina a necessidade de backup e de plano de recuperação de desastres, nem torna impossíveis a perda de dados ou ataques — a segurança é responsabilidade compartilhada com o cliente."
+ },
+ {
+  "hash": "be664e748c98c229b1c0f9c8a8babf72",
+  "correta": 1,
+  "explicacao": "Gabarito: B (2-1). O laço percorre [85, 42, 90, 0, 75]: 85 ≥ 70 → aprovadas = 1; 42 < 70 → rejeitadas = 1; 90 ≥ 70 → aprovadas = 2; ao encontrar 0, o break encerra o laço antes de examinar o 75. O console exibe “2-1”."
+ },
+ {
+  "hash": "97e31687046619cf95ea8a809e222de9",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e II). Botnets são usadas para negação de serviço distribuída (DDoS), com muitas requisições simultâneas que esgotam recursos (I), e para envio massivo de spam e phishing (II). III está errada: ataques de força bruta testam automaticamente muitas combinações de senha; não envolvem coação física sobre os proprietários dos dispositivos."
+ },
+ {
+  "hash": "7fd317df2d5d517013841650739efcae",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No Windows, o comando powercfg /a (ou /availablesleepstates) lista os estados de suspensão disponíveis no sistema — espera S1–S3, hibernação, espera moderna, inicialização rápida — e os motivos de indisponibilidade. “config”, “wincfg” e “chkpower” não são utilitários do Windows para isso, e “powershell /ms=test” não é comando válido."
+ },
+ {
+  "hash": "e1a98a8bb9506b33e4d688c0886d1ff1",
+  "correta": 1,
+  "explicacao": "Gabarito: B (somente II). II está correta: o art. 154-A do Código Penal pune a invasão com o fim de obter, adulterar ou destruir dados ou informações. I está errada: o tipo exige finalidade específica (obter, adulterar ou destruir dados, ou instalar vulnerabilidades para obter vantagem ilícita); não basta o acesso sem qualquer finalidade. III está errada: o malware não é punido só na instalação de vulnerabilidades; o § 1º pune também produzir, oferecer, distribuir, vender ou difundir programa destinado a permitir a invasão."
+ },
+ {
+  "hash": "dd16581f562cf5816d23de6303f6a5b2",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Marco Civil da Internet (Lei 12.965/2014) fixa princípios, garantias, direitos e deveres para o uso da internet no Brasil (inclusive neutralidade de rede e guarda de registros), enquanto a LGPD (Lei 13.709/2018) disciplina em detalhe o tratamento de dados pessoais. Neutralidade de rede é tema do MCI, não da LGPD (D); a segurança é princípio expresso da LGPD (art. 6º, VII) (E); e B e C distorcem o alcance das leis, inclusive reduzindo os direitos do titular, que vão além do acesso."
+ },
+ {
+  "hash": "13e877e322c0dc03d5b5077e408de085",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Lei 13.431/2017 define a violência institucional como a praticada por instituição pública ou conveniada, inclusive quando gera revitimização (art. 4º, IV). A revitimização causada pelas instâncias formais de controle — repetir depoimentos, expor a vítima, tratamento inadequado — é a vitimização SECUNDÁRIA. A primária decorre do próprio crime; a terciária, do abandono e do estigma social posterior; “vicária” e “preterdolosa” são termos de outros contextos."
+ },
+ {
+  "hash": "ee5194c149aa0a6863157be3a3129a61",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A deep web é todo conteúdo não indexado pelos buscadores comuns; a dark web é uma parte dela, deliberadamente oculta e acessível só por redes ou ferramentas específicas, como o Tor (endereços .onion). Ou seja, o fórum integra a dark web, que também faz parte da deep web — as categorias não se excluem (B) e C inverte os conceitos. Não é surface web (D), e estar na dark web não torna, por si só, todo o conteúdo ilícito (A)."
+ },
+ {
+  "hash": "38dac766c11ce70b130386c107431a85",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A ferida torácica, de bordas invertidas com orlas de escoriação e enxugo, é de ENTRADA; as duas dorsais, evertidas e sem orla, são saídas, explicadas pelos trajetos secundários (fragmentação) — logo, uma só entrada pode gerar duas saídas (D, E erram). As manchas na parede e a faixa de arrasto no piso sustentam a hipótese de sangramento junto à parede e deslocamento do corpo, mas não a provam isoladamente (B exagera). O luminol é teste presuntivo: não data a mancha nem diz se o sangue é humano ou de quem (A, B). Projéteis encapsulados em tecido fibroso indicam eventos antigos."
+ },
+ {
+  "hash": "ae517ddf29aa8e88008dda6da41b96f8",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na documentoscopia, a luz infravermelha explora as diferentes respostas espectrais das tintas: uma tinta pode ficar transparente ao infravermelho e revelar a anotação encoberta, o que nem sempre ocorre (E erra ao dizer “invariavelmente”). Já as marcas de pressão (sulcos) são evidenciadas pela luz rasante (oblíqua), que cria sombras nos relevos do papel. A, B, C e E trocam as funções da luz ultravioleta, transmitida e rasante."
+ },
+ {
+  "hash": "8cf83ae43d61fd07fb049b151453c34f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Dados obtidos licitamente em fontes abertas (OSINT) podem orientar a investigação, mas precisam ser validados, ter a origem registrada e, quanto aos vestígios digitais apreendidos, seguir a cadeia de custódia (arts. 158-A e seguintes do CPP). OSINT não dispensa a perícia (A); metadados invisíveis ao usuário podem, sim, embasar inferências (C); o hash garante a integridade das cópias, mas não substitui a documentação das etapas (D); e logs não identificam diretamente a pessoa sem correlação com outros elementos (E)."
+ },
+ {
+  "hash": "28ea5f8bf494630578690601b0613579",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As quatro afirmativas estão corretas: a Criminologia é ciência empírica e interdisciplinar que estuda delito, delinquente, vítima e controle social (I); a Escola Clássica, iluminista, via o crime como ente jurídico fruto do livre-arbítrio e a pena como resposta proporcional (II); a Escola de Chicago ligou a criminalidade à desorganização social e ao enfraquecimento do controle informal no espaço urbano (III); e o Labelling Approach (etiquetamento) desloca a análise para a reação social e os processos seletivos de rotulação (IV)."
+ },
+ {
+  "hash": "5cb49781783494355cd71534a56bdcff",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No sistema de Vucetich, os polegares são representados por letras (A arco, I presilha interna, E presilha externa, V verticilo) e os demais dedos por números (1, 2, 3, 4, na mesma ordem); 0 indica dedo ausente ou amputado e X, cicatriz ou impressão inclassificável. A mão direita forma a série (numerador): I4310; a esquerda, a seção (denominador): E1243. A coincidência da fórmula apenas classifica e agrupa as fichas; a identificação exige o confronto das minúcias (E erra). B inverte as mãos; C e D erram a notação."
+ },
+ {
+  "hash": "ae6a8fe6acb779c7793aafea43adef4c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Devem ser feitos o exame de corpo de delito em ambos, a coleta de possível saliva na marca (o DNA masculino é distinguível do material da vítima, o que torna B errada), o exame odontolegal da marca e da dentição dos DOIS — o antebraço é acessível à boca da própria mulher, hipótese levantada pelo marido (A erra) — e a coleta de material sob as unhas da mulher. Marcas de mordida na pele têm valor comparativo limitado, e os achados devem ser interpretados em conjunto: DNA do marido sob as unhas não demonstra, sozinho, a dinâmica alegada (C), e não há ordem obrigatória entre os exames (E)."
+ },
+ {
+  "hash": "e3943f6ede23f14c9cfbdc336444511f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A alcoolemia estimada (cerca de 0,66 g/L) é baixa para justificar agitação e agressividade intensas; houve recuperação em horas, amnésia do episódio, relato de crise semelhante após pouca bebida e ausência de outras substâncias ou de doença psiquiátrica. É o quadro da embriaguez patológica (forma excitomotora): reação desproporcional a pequenas doses de álcool. Não há elementos de transtorno bipolar (A) ou de outra substância (B); alcoolismo não se define por um episódio agressivo (D); e o sangue é matriz adequada para a estimativa (E)."
+ },
+ {
+  "hash": "51c6f65161c3cfd3099c233d25ae6b48",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Após a morte, as células perdem integridade e liberam potássio, elevando sua concentração no sangue cadavérico e no humor vítreo; por isso a dosagem post mortem tem pouco valor para provar a administração de cloreto de potássio (A, E). Tem mais valor a dosagem em amostra não hemolisada colhida em vida, interpretada com a evolução clínica. A triagem toxicológica comum não identifica o potássio como agente exógeno, pois é um íon do próprio organismo (D)."
+ },
+ {
+  "hash": "4a6d2041ea60528a20704b6427d9c9fb",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O teste de recuperabilidade (CPC 01) mostrou valor recuperável de R$ 67.000 para terrenos registrados por R$ 70.000: a perda de R$ 3.000 é reconhecida no resultado, com débito em despesa operacional (perda por desvalorização) e crédito em conta redutora do Ativo Imobilizado (perdas estimadas por redução ao valor recuperável). Não é despesa financeira (B), e o débito não vai para investimentos, imobilizado ou passivo."
+ },
+ {
+  "hash": "368699bbf8a9a933e8a432a7c42893c4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Lucro bruto = receita de vendas − custo das mercadorias vendidas. 1º trimestre: receita 200 × R$ 5.000 = R$ 1.000.000; custo R$ 600.000. 2º trimestre: receita 100 × R$ 6.000 = R$ 600.000; custo 100 × R$ 3.500 (R$ 1.050.000 ÷ 300) = R$ 350.000. Lucro bruto = R$ 1.600.000 − R$ 950.000 = R$ 650.000. A provisão para garantia e as comissões são despesas operacionais, deduzidas depois do lucro bruto."
+ },
+ {
+  "hash": "4b160681c66d200cfb1d616c41a2294b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo CPC 25, só a obrigação com saída de recursos PROVÁVEL e estimativa confiável é reconhecida como provisão no passivo: R$ 150.000. A saída possível (R$ 130.000) é passivo contingente, apenas divulgado em nota explicativa; a remota (R$ 180.000) nem é divulgada."
+ },
+ {
+  "hash": "6e939ce6ae95f5b4dc755ed388168adb",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 179, II, da Lei 6.404/1976, vão para o realizável a longo prazo os créditos com vencimento após o exercício seguinte e, independentemente do prazo, os créditos com sociedades coligadas ou controladas que não sejam negócios usuais da empresa. Assim: coligada (R$ 500.000) + controlada (R$ 700.000) + sociedade externa com vencimento em 30/03/2027, após o exercício seguinte (R$ 800.000) = R$ 2.000.000. O empréstimo de R$ 600.000 à sociedade sem influência significativa, vencível em 2026, é circulante."
+ },
+ {
+  "hash": "f667836c2a30bbcc7f083a9f7058961c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Com vida útil de 5 anos pela linha reta, a taxa correta é 20% ao ano: depreciação de R$ 2.800. A entidade usou 50% (R$ 7.000), reconhecendo R$ 4.200 a mais de despesa. A depreciação acumulada maior reduz o ativo, e a despesa maior reduz o lucro e o patrimônio líquido: ambos ficam subavaliados. O passivo não é afetado."
+ },
+ {
+  "hash": "4b29dcdc42bba07db595d0e78d34fb75",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Com 21 dados, a mediana é o 11º valor (3). Q1 é a mediana dos 10 primeiros (média do 5º e do 6º: 1) e Q3, a dos 10 últimos (média do 16º e do 17º: 5). D = Q3 − Q1 = 4. O intervalo é (1 − 6; 5 + 6) = (−5; 11). Só o valor 12 fica fora: 1 outlier."
+ },
+ {
+  "hash": "2f3b78559047474cf265cae9be7f7e0e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na amostragem estratificada, a população é dividida em estratos internamente homogêneos e sorteia-se aleatoriamente dentro de cada um (proporcional quando o tamanho da amostra de cada estrato acompanha seu peso na população). Na amostragem por conglomerados, os grupos são heterogêneos e sorteiam-se grupos inteiros; a sistemática escolhe elementos em intervalos fixos; a aleatória simples sorteia na população toda; e a por quotas não é probabilística."
+ },
+ {
+  "hash": "db9dd8a43a139208b072e442a50f133e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Extinto o cargo, o servidor estável fica em disponibilidade, com remuneração proporcional, até seu adequado aproveitamento em outro cargo (art. 41, § 3º, da Constituição). O aproveitamento em cargo equivalente é obrigatório para a Administração e para o servidor, que não pode optar por continuar em disponibilidade (D, E). Reintegração pressupõe demissão invalidada (B), e readmissão não é forma de provimento prevista (A)."
+ },
+ {
+  "hash": "ef935eab7a452aa363c94441e0aad788",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo a Lei Complementar estadual 259/2023 (carreiras da Polícia Civil do Paraná), a promoção depende, além dos requisitos funcionais, da comprovação de disponibilidade orçamentária e financeira. Promoção é a passagem para a classe ou nível seguinte dentro da MESMA carreira, e não para outra carreira (A) nem diretamente para o último nível (B). As alternativas D e E, segundo o gabarito, não correspondem à autoridade e ao interstício previstos na lei."
+ },
+ {
+  "hash": "98a07020d22fba037b68883021afa02c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 7º da Lei 12.037/2009, em caso de não oferecimento da denúncia, de sua rejeição ou de absolvição, o indiciado ou réu pode requerer, após o arquivamento definitivo do inquérito ou o trânsito em julgado da sentença, a retirada da identificação fotográfica do inquérito ou processo, desde que apresente provas de sua identificação civil. A lei não exige prova de que ele não foi o autor (B), não condiciona o pedido à ausência de outras investigações (C) e prevê a condição da identificação civil, ausente em E."
+ },
+ {
+  "hash": "3343cb8c95a2296ea3843b22ede2bc25",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o Código Disciplinar da Polícia Civil do Paraná, nas inspeções e correições os agentes da Corregedoria-Geral devem ter acesso franqueado à unidade, sem depender de agendamento prévio com a chefia, de horário fora do expediente ou de apresentação de portaria, e sem necessidade de acompanhamento de ocupante de cargo de chefia ou assessoramento. Exigir agendamento ou condicionar o acesso (A, B, C, E) esvaziaria a finalidade da verificação, que muitas vezes parte de notícia anônima."
+ },
+ {
+  "hash": "b88b6070381c92b740fef945ce64f0fc",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Segundo a Lei estadual 23.213/2026 (Paraná), na criação de cargos da Polícia Civil cabe ao Delegado-Geral propor ao Conselho Superior de Polícia o encaminhamento de mensagem ao Governador, que detém a iniciativa privativa das leis sobre criação de cargos na administração direta (art. 61, § 1º, II, “a”, da Constituição, por simetria). O Delegado-Geral não envia projeto diretamente à Assembleia (A), e as demais alternativas atribuem a iniciativa a órgãos ou trâmites diversos dos previstos na lei."
+ },
+ {
+  "hash": "12b2691faffae3afe548b06785c42c75",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A subtração, sem violência ou grave ameaça, de coisa alheia móvel é furto (art. 155 do Código Penal). Segundo a banca, o fato de o objeto ser arma de fogo de uso restrito não está entre as qualificadoras nem entre as causas de aumento do furto — o § 7º do art. 155 trata de substâncias explosivas e acessórios para sua fabricação, e o uso de arma de fogo de uso restrito é majorante do ROUBO (art. 157, § 2º-B), quando empregada como meio da violência. Também não houve repouso noturno, rompimento de obstáculo, fraude ou concurso de pessoas."
+ },
+ {
+  "hash": "3561ad288f9263e08dd0c81f3ee3e348",
+  "correta": 4,
+  "explicacao": "Gabarito: E (F – F – F). Corrupção passiva não é crime hediondo; por isso não incide a vedação de livramento condicional ao reincidente específico em crime hediondo (art. 83, V, do Código Penal), e João poderá obter o benefício preenchidos os requisitos (1ª falsa). A fração de 70% era prevista para o reincidente em crime hediondo ou equiparado COM RESULTADO MORTE, o que não é o caso — e o art. 112 da LEP foi reformulado pela Lei 15.402/2026 (2ª falsa). A progressão é decidida pelo juiz da execução, não pelo diretor do estabelecimento (3ª falsa)."
+ },
+ {
+  "hash": "74588b3ad8a21ebeba9e173159e21efc",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo o gabarito, o vicaricídio — homicídio praticado contra filho, parente ou pessoa próxima da mulher para causar-lhe sofrimento, tipificado em 2026 — integra o rol de crimes hediondos da Lei 8.072/1990. As demais não são hediondas: o roubo é hediondo só nas hipóteses de restrição da liberdade da vítima, emprego de arma de fogo ou lesão grave/morte, não pelo transporte de valores (A); contra policial, a lei inclui a lesão GRAVÍSSIMA ou seguida de morte, não a lesão grave (B); e abolição violenta do Estado Democrático de Direito (C) e importunação sexual (D) não estão no rol."
+ },
+ {
+  "hash": "e2b0faff2848d24f43cb5c3e2c81da7e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo o gabarito, a Lei Maria da Penha, ao prever a monitoração eletrônica imediata do agressor diante de risco iminente à vida da mulher, atribui a medida à autoridade judicial ou, supletivamente, ao Delegado de Polícia, quando o Município não for sede de comarca. Diferentemente do afastamento do lar (art. 12-C), que admite também o policial quando não houver delegado disponível, aqui a lei não estende a providência ao policial nem ao Ministério Público (A, B, C, D)."
+ },
+ {
+  "hash": "b73e3fe84ac2a671f93e6a130e704532",
+  "correta": 4,
+  "explicacao": "Gabarito: E (V – F – V). Segundo a Lei 15.358/2026, nas hipóteses de urgência ou de risco de ineficácia da medida, o Ministério Público se manifesta e o juiz decide no prazo simultâneo de 24 horas, facultando-se à parte manifestar-se depois da decisão (1ª verdadeira); e, indeferida a representação do delegado sem recurso do Ministério Público, o delegado pode, em 48 horas, submeter a matéria à revisão da instância superior do órgão ministerial (3ª verdadeira). A 2ª é falsa: o excesso de prazo na conclusão do inquérito não gera relaxamento automático da prisão; deve ser analisado conforme a razoabilidade e as circunstâncias do caso."
+ },
+ {
+  "hash": "6f3ed41d67cc6286fc7420812eb28b8f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 4º, § 16, da Lei 12.850/2013 (redação da Lei 13.964/2019) proíbe decretar ou proferir, com fundamento APENAS nas declarações do colaborador: medidas cautelares reais ou pessoais, o recebimento de denúncia ou queixa e a sentença condenatória. Logo, as cautelares diversas contra Heitor, a preventiva de José e o recebimento da denúncia contra Sandro são todas inadequadas."
+ },
+ {
+  "hash": "81e8e48062f64a4bac46b5fdf65349af",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O STF (ADPFs 492 e 493 e ADI 4.986) decidiu que a competência privativa da União para legislar sobre sistemas de consórcios e sorteios (art. 22, XX) não impede os Estados de explorar o serviço público de loterias, nas modalidades previstas em lei federal. A exploração não é exclusiva da União (A, E). Os Estados não podem criar modalidades novas (C), e lei estadual sobre sistemas de sorteios, inclusive bingos e loterias, é inconstitucional (Súmula Vinculante 2) (D)."
+ },
+ {
+  "hash": "b0ee2140d31afbe07090723dd557d607",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Leis sobre o regime jurídico dos servidores públicos — como a carga horária dos Agentes de Polícia Judiciária — são de iniciativa privativa do Chefe do Executivo (art. 61, § 1º, II, “c”, da Constituição), regra de observância obrigatória pelos Estados, por simetria (E erra). O projeto de deputado tem vício formal de iniciativa, que não é sanado pela sanção do Governador (B; a antiga Súmula 5 do STF está superada). A iniciativa reservada independe de haver aumento de despesa (D)."
+ },
+ {
+  "hash": "a0ec70986228784271b8e539d6083c9f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Emendas constitucionais podem ser objeto de ADI se violarem cláusulas pétreas ou o processo legislativo do art. 60. Leis anteriores à Constituição não sofrem controle por ADI (questão de recepção, via ADPF) (A); leis municipais são impugnadas por ADPF ou em ADI estadual perante o TJ (B); súmulas não são atos normativos impugnáveis por ADI (C); e projetos de lei não podem ser objeto de controle abstrato, só de controle preventivo por mandado de segurança de parlamentar (D)."
+ },
+ {
+  "hash": "5d36fbcae3d05b6dc6fca13e8ad46aa0",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 74, V, da Lei 14.133/2021 prevê INEXIGIBILIDADE de licitação para aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha, com avaliação prévia, certificação de inexistência de imóveis públicos vagos e adequados e justificativa da singularidade. Não é caso de dispensa (C), de licitação dispensada (D) nem de licitação obrigatória (A, E)."
+ },
+ {
+  "hash": "a57c0f190b796c52ecb68bd861d4679f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa é competência EXCLUSIVA do Congresso Nacional (art. 49, V, da Constituição), exercida por decreto legislativo. A Câmara dos Deputados não pode fazê-lo sozinha, nem o Senado isoladamente; o STF controla atos por outras vias, mas não “susta” atos normativos com base nesse dispositivo."
+ },
+ {
+  "hash": "59a139dd091d5accf523236540d66253",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 17-B da Lei 8.429/1992 (redação da Lei 14.230/2021), o Ministério Público pode celebrar acordo de não persecução civil desde que dele advenham, ao menos, o integral ressarcimento do dano e a reversão à pessoa jurídica lesada da vantagem indevida obtida, ainda que oriunda de agentes privados. C exclui indevidamente a vantagem de agentes privados; A, D e E descrevem resultados típicos da colaboração premiada ou do acordo de leniência, não os exigidos pelo ANPC."
+ },
+ {
+  "hash": "8bff6224157b24c581cd4df33407a3b5",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A proibição da tortura é absoluta e inderrogável: a Convenção da ONU contra a Tortura (art. 2º, 2) dispõe que nenhuma circunstância excepcional — guerra, instabilidade política interna ou outra emergência pública — pode ser invocada para justificá-la, e a Convenção Americana a inclui entre os direitos que não podem ser suspensos. A Constituição (art. 5º, III e XLIII) a veda e a torna inafiançável. Não há ponderação, autorização judicial ou finalidade que a legitime (A, B, D, E)."
+ },
+ {
+  "hash": "e5007d5466fd31e9fdc2f3bc4b11d897",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O caso Maria da Penha foi decidido pela COMISSÃO Interamericana (Relatório 54/2001), e não pela Corte (B, E). A Comissão responsabilizou o Brasil por omissão, negligência e tolerância diante da violência doméstica, aplicando a Convenção Americana e a Convenção de Belém do Pará: o Estado responde também por atos de particulares quando falha no dever de devida diligência para prevenir, investigar e punir (A, D erram). O caso influenciou a edição da Lei 11.340/2006."
+ },
+ {
+  "hash": "ca3e6571013c44ab17f13167d393780c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A Agenda 2030, adotada pela Assembleia Geral da ONU em 2015, tem 17 Objetivos de Desenvolvimento Sustentável e 169 metas, integrados e indivisíveis, que articulam as dimensões social, econômica, ambiental e institucional, com o lema de “não deixar ninguém para trás”. Os ODS não substituem tratados de direitos humanos (B), não são só ambientais (C), aplicam-se a todos os países (D) e não são juridicamente vinculantes nem preveem sanções (E)."
+ },
+ {
+  "hash": "ec1b7b679d21512bb0932fb3fbafb732",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Cada célula tem centenas a milhares de mitocôndrias, e cada uma carrega várias cópias do DNA mitocondrial; por isso há muito mais material disponível do que de DNA nuclear (duas cópias por célula), o que ajuda em amostras degradadas, como ossos, dentes e cabelos sem bulbo. O mtDNA é dupla fita circular (A, C), contém timina, não uracila (D), e é idêntico em toda a linhagem materna — justamente por isso NÃO individualiza a pessoa (E)."
+ },
+ {
+  "hash": "92b331adea88c1b377cd07d2b547b740",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na anáfase, os centrômeros se separam e as cromátides-irmãs migram para polos opostos da célula, garantindo que cada célula-filha receba um conjunto completo e idêntico de cromossomos. Na prófase os cromossomos se condensam; na metáfase alinham-se no equador; na telófase formam-se os novos núcleos; e a intérfase não é fase da mitose, mas o período entre divisões, quando o DNA é duplicado."
+ },
+ {
+  "hash": "f251c5b9e2c36f8cbb488fbd2f6f0f4a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Corantes lipofílicos como o Sudan Black se ligam a lipídios. As membranas celulares são formadas por uma bicamada de fosfolipídios, ricas portanto em lipídios. Ribossomos são RNA e proteínas; cromossomos, DNA e proteínas; enzimas lisossomais e microtúbulos são proteicos."
+ },
+ {
+  "hash": "b2802f131520f76a7a22741e949bb060",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na osmose, o SOLVENTE (água) atravessa a membrana semipermeável do meio menos concentrado (hipotônico) para o mais concentrado (hipertônico), tendendo a igualar as concentrações. B inverte o sentido; C, D e E descrevem movimento de solutos, que é difusão, e não osmose."
+ },
+ {
+  "hash": "c11cd4d5aeffc46c54166d556526e501",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A prega palmar transversal única (antigamente chamada “prega simiesca”) é o achado dermatoglífico clássico da Síndrome de Down (trissomia do 21), ao lado do trirrádio axial em posição distal (t'') e de maior frequência de presilhas ulnares. A síndrome não causa ausência de deltas (B) nem de cristas (C); o trirrádio desloca-se para posição DISTAL, não proximal (D)."
+ },
+ {
+  "hash": "111d418683e64cebae4b6d18ba8396b1",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O homem não é hemofílico: XHY. A mulher não é hemofílica, mas recebeu o Xh do pai hemofílico: é portadora, XHXh. Uma criança XhXhY (Klinefelter e hemofílica) precisa receber dois Xh da mãe: isso ocorre por não disjunção das cromátides na meiose II da ovogênese, formando óvulo XhXh, fecundado por espermatozoide Y. Logo, é possível. A, B, C e E erram os genótipos dos pais ou da criança."
+ },
+ {
+  "hash": "fc8fd28363a6aed8fb0322a9e2a0583a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As cristas epidérmicas começam a se formar por volta da 10ª semana de gestação e estão definitivamente estabelecidas por volta da 19ª semana (alguns autores falam em 17ª a 24ª); a partir daí só crescem em tamanho, mantendo o desenho — base dos princípios da perenidade e da imutabilidade. Não surgem após o nascimento (B) nem mudam de forma na puberdade (D), e não se formam na 3ª ou na 28ª semana (A, C)."
+ },
+ {
+  "hash": "126ed7cb7d5f8aa4614163182b895791",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na herança autossômica dominante, a mãe afetada tem ao menos um alelo dominante (A_). Como o pai é aa e um dos filhos é normal (aa), esse filho recebeu um alelo “a” da mãe: ela é heterozigota (Aa). Assim, metade de seus gametas leva o alelo da adermatoglifia (50%)."
+ },
+ {
+  "hash": "7fac249941e1d8e93d2e290c0d4ff7f9",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No cruzamento Dd × Dd, a chance de um filho sem a condição (dd) é 1/4, e com DEH (D_), 3/4. Para três filhos na ordem “sem, sem, com”, multiplicam-se as probabilidades independentes: (1/4) × (1/4) × (3/4) = (1/4)² × (3/4). Como a ordem foi fixada, não se multiplica pelo número de arranjos."
+ },
+ {
+  "hash": "201c9be8f1644a3aa402baf6407ce878",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Balanceando: Ca3(PO4)2 + 3 H2SO4 + 6 H2O → 2 H3PO4 + 3 CaSO4·2H2O. Confere: 3 Ca, 2 P e 3 S de cada lado; a água dos 3 sulfatos di-hidratados exige 6 H2O. Soma dos coeficientes: 1 + 3 + 6 + 2 + 3 = 15."
+ },
+ {
+  "hash": "22272647b3a22f975c8ba0951c05af95",
+  "correta": 3,
+  "explicacao": "Gabarito: D. K = [isopentano]/[pentano] = 1,60/0,80 = 2. Ao adicionar 1,20 mol de pentano em 1 L, temos 2,00 mol/L de pentano e 1,60 de isopentano; o sistema converte x de pentano em isopentano: (1,60 + x)/(2,00 − x) = 2 → 1,60 + x = 4,00 − 2x → x = 0,80. Novas concentrações: pentano 1,20 mol/L e isopentano 2,40 mol/L (a razão volta a ser 2)."
+ },
+ {
+  "hash": "157a61791dd2386c822aef913340a6af",
+  "correta": 0,
+  "explicacao": "Gabarito: A (I e II). I está correta: a fluorescência é emissão espontânea em transição entre estados de mesma multiplicidade de spin (em geral singleto-singleto); quando a multiplicidade muda, tem-se a fosforescência. II está correta: a emissão ocorre em nanossegundos, após relaxação vibracional não radiativa até o nível vibracional mais baixo do estado excitado. III está errada: o tipo mais simples de fluorescência ocorre em GASES atômicos diluídos, e não em líquidos. (O início do enunciado traz um resto de texto da questão anterior do caderno.)"
+ },
+ {
+  "hash": "74c0433389156d0feb91ed254fc3e7ae",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Em um sistema afocal, o foco imagem da primeira lente coincide com o foco objeto da segunda: d = f1 + f2. A convergente de +2 di tem f1 = 1/2 m = 50 cm. Com d = 25 cm: f2 = 25 − 50 = −25 cm = −0,25 m. Vergência: V2 = 1/f2 = −4 di."
+ },
+ {
+  "hash": "02e88620c0cf3c44bc5d9fd748f51e86",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Câmeras térmicas captam a radiação infravermelha emitida pelos corpos, que depende da temperatura, e mostram suas diferenças. Imagens térmicas não usam ondas de rádio (A); radares de velocidade usam micro-ondas ou laser, não ultravioleta (B); a revelação de digitais por fluorescência usa luz UV ou fontes de luz forense, não micro-ondas (C); e controles remotos usam infravermelho, não raios X (D)."
+ },
+ {
+  "hash": "86c4d9d5e0beafeec271777a0fd5d986",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Biometria é o reconhecimento de pessoas por características físicas ou comportamentais. No caso, o sistema compara o rosto capturado com a imagem armazenada no passaporte (verificação 1:1) para confirmar a identidade. Não identifica quem não tem cadastro (B), não depende só dos dados impressos ou da leitura do documento (C, D), e nenhum sistema biométrico tem 100% de precisão em qualquer condição (E)."
+ },
+ {
+  "hash": "d73351e7a6bb2c54c681b5bf16e9cb79",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O descumprimento de decisão que defere medida protetiva de urgência é o crime do art. 24-A da Lei Maria da Penha, que não tem forma qualificada. Segundo o gabarito, a violação, sem autorização judicial, do dispositivo de monitoração eletrônica para descumprir a medida constitui causa de aumento de pena prevista na própria lei (incluída por alteração legislativa recente). Por isso o crime é simples, com uma causa de aumento."
+ },
+ {
+  "hash": "4b169bb1c3082b22fd5d9e49aadd00bc",
+  "correta": 4,
+  "explicacao": "Gabarito: E. João é primário e o prejuízo (R$ 600,00) é de pequeno valor (até um salário mínimo, segundo a jurisprudência): é estelionato simples com o privilégio do art. 171, § 1º, do Código Penal. Não há qualificadora. Quanto à ação penal, o gabarito oficial a considera pública incondicionada — atenção: na redação dada pela Lei 13.964/2019, o § 5º do art. 171 exigia representação, salvo se a vítima fosse a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz; confira a redação vigente do dispositivo."
+ },
+ {
+  "hash": "c7173822efd5e9477a96392588238b19",
+  "correta": 2,
+  "explicacao": "Gabarito: C. João tinha 20 anos na data do fato (junho de 2025): incide a atenuante da menoridade relativa (menor de 21 anos, art. 65, I, do Código Penal), aplicada na SEGUNDA fase da dosimetria. Quanto à confissão, a banca seguiu o entendimento de que, não tendo sido usada pelo juiz para formar seu convencimento, ela não gera a atenuante do art. 65, III, “d”. Resulta uma só atenuante. Atenuantes nunca incidem na terceira fase, própria das causas de aumento e diminuição (B, D)."
+ },
+ {
+  "hash": "61ed56dc4909584a58f2e34ee46fc385",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e II). I reproduz o art. 12, caput, da Lei 12.850/2013: o pedido de infiltração é distribuído sigilosamente, sem informações que indiquem a operação ou identifiquem o agente. II reproduz o § 1º: as informações vão diretamente ao juiz, que decide em 24 horas, após manifestação do MP quando houver representação do delegado. III está errada: os autos da infiltração acompanham a denúncia e ficam à disposição da defesa, mas deve ser assegurada a preservação da IDENTIDADE do agente (art. 12, § 2º)."
+ },
+ {
+  "hash": "08d733a76db53ffe8464d3d9eb3ff535",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 158-B do CPP, a FIXAÇÃO é a descrição detalhada do vestígio conforme se encontra no local do crime ou no corpo de delito (com fotografias, filmagens ou croqui), e o PROCESSAMENTO é o exame pericial em si, com a manipulação do vestígio segundo a metodologia adequada às suas características biológicas, físicas e químicas. O reconhecimento é o ato de distinguir um elemento como de potencial interesse para a prova."
+ },
+ {
+  "hash": "2c98fbd7dc1ae560f7520985ddf3cb01",
+  "correta": 2,
+  "explicacao": "Gabarito: C (a exceção). O CPP, após alteração recente, passou a enumerar circunstâncias que recomendam converter o flagrante em preventiva, como perigo para a investigação, a instrução ou a prova (A), prévia liberação em audiência de custódia por outra infração, salvo absolvição (B), prática da infração na pendência de inquérito ou ação penal (D) e indícios de reiteração delitiva (E). Segundo o gabarito, a alternativa C não corresponde ao texto legal, ao acrescentar a infração “em detrimento de bens públicos”."
  },
  {
   "hash": "01b302c51e4e0a8467ebfc24458847bc",
