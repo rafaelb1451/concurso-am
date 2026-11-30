@@ -70,9 +70,6 @@ VITE_GOOGLE_CLIENT_ID=${GOOGLE_CLIENT_ID}
 CONCURSO_APP_URL=https://${DOMINIO}
 SEO_BASE_URL=${SEO_BASE_URL}
 DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
-ASAAS_API_KEY=
-ASAAS_BASE_URL=https://api-sandbox.asaas.com/v3
-ASAAS_WEBHOOK_TOKEN=
 ENV
   chmod 600 .env
 fi
@@ -84,4 +81,4 @@ docker compose ps
 echo
 echo "Valide:"
 echo "  curl -fsS https://\$(grep -E '^DOMINIO=' .env | cut -d= -f2-)/api/publico/materias >/dev/null && echo OK"
-echo "  docker compose logs --tail=40 app | grep -iE 'smtp|mercado|started'"
+echo "  docker compose logs --tail=40 app | grep -iE 'smtp|asaas|started'"

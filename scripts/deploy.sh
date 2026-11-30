@@ -50,7 +50,7 @@ fi
 url="$(valor CONCURSO_APP_URL)"
 case "$url" in
   https://*) : ;;
-  *) echo "AVISO: CONCURSO_APP_URL não é https ('$url') — o Mercado Pago recusa back_urls." ;;
+  *) echo "AVISO: CONCURSO_APP_URL não é https ('$url') — o Asaas recusa callbacks http." ;;
 esac
 
 # ------------------------------------------------------------------ backup
