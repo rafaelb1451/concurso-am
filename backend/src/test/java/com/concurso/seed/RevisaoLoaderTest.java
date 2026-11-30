@@ -15,6 +15,7 @@ import java.util.List;
 import java.util.Set;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /**
  * Revisões chegam a um banco já populado, sem duplicar, sem mudar gabarito e sem reaplicar.
@@ -51,6 +52,28 @@ class RevisaoLoaderTest {
     }
 
     @Test
+    void revisaoSoDeComentarioPreencheAExplicacaoSemTocarAlternativas() {
+        Question q = questions.saveAndFlush(questao());
+        List<String> antes = new ArrayList<>(q.getAlternativas());
+        RevisaoLoader loader = loader();
+
+        RevisaoLoader.Resultado errado = loader.aplicar(List.of(
+                new RevisaoLoader.Revisao(q.getHash(), null, q.getCorreta() + 1, "Comentário da letra errada.")));
+        assertEquals(0, errado.aplicadas(), "comentário com gabarito divergente é recusado");
+        assertEquals(1, errado.recusadas());
+
+        RevisaoLoader.Resultado ok = loader.aplicar(List.of(
+                new RevisaoLoader.Revisao(q.getHash(), null, q.getCorreta(), "Comentário novo da prova.")));
+        questions.flush();
+        assertEquals(1, ok.aplicadas());
+        Question salva = questions.findById(q.getId()).orElseThrow();
+        assertEquals("Comentário novo da prova.", salva.getExplicacao());
+        assertEquals(antes, new ArrayList<>(salva.getAlternativas()));
+        assertEquals(1, loader.aplicar(List.of(
+                new RevisaoLoader.Revisao(q.getHash(), null, q.getCorreta(), "Comentário novo da prova."))).jaAplicadas());
+    }
+
+    @Test
     void recusaRevisaoQueMudaOGabaritoOuAQuantidade() {
         Question q = questions.saveAndFlush(questao());
         RevisaoLoader loader = loader();
@@ -77,8 +100,12 @@ class RevisaoLoaderTest {
             assertEquals(32, rev.hash().length(), "hash com 32 hex");
             if (rev.alternativas() != null) {
                 assertEquals(5, rev.alternativas().size(), "revisões do banco principal têm 5 alternativas");
+            } else if (rev.explicacao() != null) {
+                // comentário de prova oficial: precisa do gabarito (o loader confere com o banco)
+                assertTrue(rev.correta() != null && rev.explicacao().startsWith("Gabarito: "),
+                        "comentário sem gabarito ou fora do padrão: " + rev.hash());
             } else {
-                assertEquals(Boolean.FALSE, rev.ativa(), "sem alternativas, a revisão só pode desativar");
+                assertEquals(Boolean.FALSE, rev.ativa(), "sem alternativas nem comentário, a revisão só pode desativar");
             }
         }
     }

@@ -125,6 +125,29 @@ if (comando === 'listar') {
     const h = hashDe(questao(id).enunciado)
     if (!saida.some((r) => r.hash === h)) saida.push({ hash: h, ativa: false })
   }
+  // comentários das provas oficiais (backend/comentarios/*.json), chave = hash
+  const { questoesDoBanco, comentariosEscritos } = await import('./comentarios.mjs')
+  const banco = questoesDoBanco()
+  let comentarios = 0
+  for (const [h, item] of comentariosEscritos()) {
+    const q = banco.get(h)
+    const letra = /^Gabarito:\s*([A-E])\b/.exec(item.e ?? '')
+    if (!q) { console.log(`✗ ${item.arquivo} ${h}: questão não está no banco`); erros++; continue }
+    if (item.c !== q.correta) { console.log(`✗ ${item.arquivo} ${h}: c=${item.c}, banco=${q.correta}`); erros++; continue }
+    if (!letra || 'ABCDE'.indexOf(letra[1]) !== q.correta) {
+      console.log(`✗ ${item.arquivo} ${h}: o comentário deve começar com "Gabarito: ${'ABCDE'[q.correta]}."`); erros++; continue
+    }
+    if ((item.e ?? '').length < 120) { console.log(`✗ ${item.arquivo} ${h}: comentário curto demais`); erros++; continue }
+    const existente = saida.find((r) => r.hash === h)
+    if (existente) {
+      if (existente.ativa === false) { console.log(`✗ ${item.arquivo} ${h}: questão desativada`); erros++; continue }
+      existente.explicacao = item.e.trim()
+    } else {
+      saida.push({ hash: h, correta: q.correta, explicacao: item.e.trim() })
+    }
+    comentarios++
+  }
+  console.log(`comentários de prova: ${comentarios}`)
   writeFileSync(join(res, 'seed-revisoes.json'), JSON.stringify(saida, null, 1) + '\n')
   console.log(`revisões: ${saida.filter((r) => r.alternativas).length} · desativadas: ${saida.filter((r) => r.ativa === false).length} · ainda com a correta levemente mais longa: ${aindaMaisLonga} · erros: ${erros}`)
   process.exit(erros ? 1 : 0)

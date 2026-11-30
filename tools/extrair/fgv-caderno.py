@@ -229,8 +229,13 @@ def main():
         print(f'ATENÇÃO: {len(qs)} blocos (A)–(E) encontrados, esperado {a.total}', file=sys.stderr)
         sys.exit(1)
     saida, fora = [], {'anulada': [], 'imagem': []}
+    todas = []  # inclusive anuladas e com figura: usado por conferir-gabarito.mjs
     for n, q in enumerate(qs, start=1):
         r = gab.get(n)
+        todas.append({'n': n, 'status': 'anulada' if r in (None, '*') else 'ok',
+                      'enunciado': (q['texto_base'] + ' ' if q['texto_base'] else '') + q['enun'],
+                      'alternativas': [q['opcoes'].get(x, '') for x in LETRAS],
+                      'correta': LETRAS.index(r) if r not in (None, '*') else -1})
         if r is None or r == '*':
             fora['anulada'].append(n)
             continue
@@ -254,6 +259,8 @@ def main():
         })
     with open(a.saida, 'w', encoding='utf-8') as fh:
         json.dump(saida, fh, ensure_ascii=False, indent=2)
+    with open(re.sub(r'\.json$', '', a.saida) + '.todas.json', 'w', encoding='utf-8') as fh:
+        json.dump(todas, fh, ensure_ascii=False, indent=2)
     por_materia = {}
     for q in saida:
         por_materia[q['materia']] = por_materia.get(q['materia'], 0) + 1

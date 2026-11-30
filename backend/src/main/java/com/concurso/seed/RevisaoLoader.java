@@ -124,6 +124,30 @@ public class RevisaoLoader implements ApplicationRunner {
                 }
                 continue;
             }
+            if (rev.alternativas() == null && rev.explicacao() != null && !rev.explicacao().isBlank()) {
+                // revisão só de comentário: o gabarito informado (se houver) precisa bater com o
+                // do banco, senão o comentário explicaria a alternativa errada
+                if (rev.correta() != null && !rev.correta().equals(q.getCorreta())) {
+                    log.warn("Comentário recusado para a questão {} ({}): gabarito diferente do banco",
+                            q.getId(), rev.hash());
+                    recusadas++;
+                    continue;
+                }
+                boolean mudaExplicacao = !rev.explicacao().equals(q.getExplicacao());
+                if (!mudaExplicacao && !mudaAtiva) {
+                    jaAplicadas++;
+                    continue;
+                }
+                if (mudaExplicacao) {
+                    q.setExplicacao(rev.explicacao());
+                }
+                if (mudaAtiva) {
+                    q.setAtiva(rev.ativa());
+                }
+                paraSalvar.add(q);
+                aplicadas++;
+                continue;
+            }
             String problema = problema(rev, q);
             if (problema != null) {
                 log.warn("Revisão recusada para a questão {} ({}): {}", q.getId(), rev.hash(), problema);
