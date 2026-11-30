@@ -109,6 +109,12 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   `node tools/corrigir-colagem.mjs gravar` (palavras coladas pela extração) e
   `node tools/classificar-provas.mjs gravar` (matéria/assunto por palavra-chave + órgão/cargo/ano).
   O `RevisaoLoaderTest` importa os dois seeds e falha se qualquer questão for recusada.
+- **Caderno novo no Linux** (sem PyMuPDF; usa `pdftotext`/`pdfinfo` do poppler):
+  `tools/extrair/fgv-caderno.py` (caderno + gabarito -> lote; recorta as duas colunas por página,
+  confere o número impresso com a ordem e escolhe a seção do gabarito pelo tipo) e
+  `node tools/extrair/anexar-lote.mjs lote.json` (anexa sem duplicar e **sem reordenar** — as
+  revisões referenciam questões do seed-extra pelo índice). Exemplo completo:
+  `tools/extrair/policia-2026-11.sh`. PDFs baixados ficam fora do repositório.
 - `tools/consolidar-seed.py` regenera o `seed-completo.json` a partir de `backend/lotes/*.json`.
   **Rodar de novo a cada lote novo.**
 - **Só o `seed-extra.json` chega a um banco já populado (produção):** o `SeedExtraLoader` roda em

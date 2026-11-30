@@ -75,7 +75,8 @@ function partir(w, minimo) {
   if (/^[A-ZÀ-Ö]+$/.test(w)) return w
   const p = segmentar(w)
   // "antijuridicidade" não é "anti juridicidade": prefixo solto no começo invalida a separação
-  if (!p || PREFIXOS.test(p.split(' ')[0])) return w
+  // nem advérbio em -mente ("argumentativa mente")
+  if (!p || PREFIXOS.test(p.split(' ')[0]) || /^mente$/i.test(p.split(' ').at(-1))) return w
   return p
 }
 
@@ -99,6 +100,9 @@ let trechos = 0
 const exemplos = []
 for (const q of extra) {
   if (q.origem !== 'PROVA') continue
+  // só questão ainda não importada (sem assunto): mudar o enunciado de uma que já está no banco
+  // muda o hash e a faria entrar de novo como questão nova
+  if ((q.assunto ?? '').trim()) continue
   // mudar o enunciado muda o hash: duplicata do seed-completo viraria questão nova
   if (hashesCompleto.has(hashDe(q.enunciado))) continue
   let mudou = false
