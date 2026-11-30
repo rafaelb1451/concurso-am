@@ -285,6 +285,16 @@ public final class Dtos {
     ) {
     }
 
+    /** Conta so'-Google define senha local: prova de identidade e' um ID token novo do Google. */
+    public record DefinirSenhaRequest(
+            @jakarta.validation.constraints.NotBlank(message = "confirme com o Google")
+            String credential,
+            @jakarta.validation.constraints.NotBlank(message = "senha vazia")
+            @jakarta.validation.constraints.Size(min = 10, max = 100, message = "senha entre 10 e 100 caracteres")
+            String novaSenha
+    ) {
+    }
+
     // ---------- evolucao e tempo de estudo ----------
 
     public record EvolucaoPonto(String dia, long respondidas, long acertos, double percentual) {

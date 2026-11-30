@@ -46,12 +46,18 @@ A senha é armazenada apenas como **hash PBKDF2** (nunca em claro). Sessões gua
 - Não há retenção por prazo fixo automático; a retenção cessa com o exercício do direito ao
   esquecimento (seção 5).
 
-## 5. Direito ao esquecimento — `DELETE /api/conta`
+## 5. Direito ao esquecimento — `POST /api/usuario/excluir` (ou `DELETE /api/conta`)
 
 O titular pode apagar a própria conta a qualquer momento, de forma autônoma:
 
-- Endpoint autenticado: **`DELETE /api/conta`** → retorna `{ "ok": true }`.
-- Na interface: **Conta e privacidade → "Excluir minha conta"** (com confirmação textual).
+- Endpoint autenticado: **`POST /api/usuario/excluir`** (ou `DELETE /api/conta`, mesmo fluxo), com
+  corpo `{ "senha": "..." }` — ou `{ "credential": "<ID token novo do Google>" }` para conta sem
+  senha local → retorna `{ "ok": true }`. Sem confirmação válida: **401**/**403** e nada é apagado.
+- Na interface: **Conta e privacidade → "Excluir minha conta"** (senha ou Google + confirmação textual).
+
+Antes de apagar, a **renovação automática** das assinaturas `ATIVA`/`EM_ATRASO` é cancelada no
+gateway (Asaas). Se o gateway não confirmar, a exclusão é abortada com **502** e nada é apagado —
+sem a conta, ninguém mais conseguiria cancelar a cobrança no cartão.
 
 A exclusão remove **tudo**:
 
@@ -70,10 +76,10 @@ A exclusão também invalida a sessão (logout). Após a exclusão, as rotas aut
 
 ### Observações
 
-- O endpoint é **simples** (sem senha): o usuário já está autenticado. Um admin pode excluir a
-  própria conta normalmente.
-- O endpoint legado `POST /api/usuario/excluir` (que exige senha ou credencial Google) continua
-  existindo por compatibilidade; o `DELETE /api/conta` é o caminho canônico de exclusão completa.
+- **Estar logado não basta**: a sessão pode estar num dispositivo esquecido, então a exclusão exige
+  senha ou ID token novo do Google. Um admin pode excluir a própria conta normalmente.
+- Os dois endpoints usam o mesmo `ExclusaoContaService` (até 30/11/2026 o `POST` apagava só parte
+  dos dados e o `DELETE` não pedia confirmação).
 
 ## 6. Direito de acesso (portabilidade)
 
@@ -90,7 +96,7 @@ O titular pode baixar uma cópia dos próprios dados:
 - As perguntas ao Tutor são enviadas ao provedor de IA (DeepSeek) para gerar a resposta; o cache de
   respostas é **anônimo** (sem vínculo com o usuário).
 - O uso é contabilizado por usuário/dia (`tutor_uso`) apenas para aplicar a cota do plano.
-- O titular pode pedir a exclusão dos dados (inclusive do uso do Tutor) via `DELETE /api/conta`.
+- O titular pode pedir a exclusão dos dados (inclusive do uso do Tutor) via exclusão da conta (seção 5).
 
 ## 8. Segurança
 

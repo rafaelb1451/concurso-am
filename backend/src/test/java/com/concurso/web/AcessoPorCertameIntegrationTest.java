@@ -394,7 +394,12 @@ class AcessoPorCertameIntegrationTest {
         evento.setUsuarioId(usuario.getId());
         eventos.save(evento);
 
-        HttpResponse<String> exclusao = chamar("DELETE", "/api/conta", null);
+        // Estar logado não basta: sem senha a exclusão é recusada e nada some.
+        HttpResponse<String> semSenha = chamar("DELETE", "/api/conta", null);
+        assertEquals(401, semSenha.statusCode(), semSenha.body());
+        assertTrue(usuarios.findById(usuario.getId()).isPresent(), "sem confirmação nada pode sumir");
+
+        HttpResponse<String> exclusao = chamar("DELETE", "/api/conta", "{\"senha\":\"Test123456\"}");
         assertEquals(200, exclusao.statusCode(), exclusao.body());
         assertTrue(mapper.readTree(exclusao.body()).get("ok").asBoolean(), exclusao.body());
 

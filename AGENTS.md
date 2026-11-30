@@ -168,6 +168,13 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
 - `GET /api/usuario` devolve `temSenha` para o frontend decidir qual confirmação pedir.
 - Ao excluir a conta, `identidades_externas` também é apagado (senão o `sub` do Google ficaria
   órfão e nunca mais poderia ser usado).
+- **Exclusão de conta tem um caminho só**: `POST /api/usuario/excluir` e `DELETE /api/conta`
+  confirmam a identidade (`AuthService.confirmarIdentidade`) e chamam o `ExclusaoContaService`,
+  que **antes** cancela no Asaas a renovação das assinaturas `ATIVA`/`EM_ATRASO`
+  (`cancelarAssinaturaOuFalhar`). Gateway não confirmou → 502 e nada é apagado.
+- Conta só-Google pode **criar uma senha**: `POST /api/usuario/definir-senha`
+  `{credential, novaSenha}` (409 se a conta já tem senha). Na tela de Conta há **um** botão do
+  Google só: o GIS tem callback global, e vários botões entregariam o token ao último inicializado.
 
 ## API
 
@@ -182,6 +189,7 @@ Contas:
 · `GET /api/usuario` · `POST /api/verificar-email` · `POST /api/reenviar-verificacao`
 · `POST /api/solicitar-reset` · `POST /api/resetar-senha` · `POST /api/usuario/alterar-email`
 · `POST /api/usuario/confirmar-email` · `GET /api/usuario/dados` (LGPD) · `POST /api/usuario/excluir`
+· `DELETE /api/conta` (mesmo fluxo) · `POST /api/usuario/definir-senha`
 
 ## Tutor (aba Fixação)
 
@@ -315,10 +323,10 @@ inciso, parágrafo, item do edital).
 ## Testes
 
 ```powershell
-# backend (140 testes)
+# backend (156 testes)
 treino\tools\apache-maven-3.9.16\bin\mvn.cmd -s treino\tools\settings.xml -f concurso-am\backend\pom.xml test
 
-# frontend (56 testes) — no sandbox do agente precisa de pool de threads
+# frontend (58 testes) — no sandbox do agente precisa de pool de threads
 cd concurso-am\frontend
 node node_modules\vitest\vitest.mjs run --pool=threads
 
@@ -370,17 +378,17 @@ python concurso-am\tools\teste-pagamento.py
 | Fase 2: planos, assinatura, webhook Asaas | ✅ backend + tela de Planos + textos alinhados ao Asaas; falta validar o webhook no servidor (token/URL no painel) |
 | Área pública (landing + prática grátis sem conta) | ✅ 1 matéria / 10 questões, teto imposto no servidor |
 | Auditoria e diagnóstico | ✅ `docs/auditoria.md` + `/api/publico/status` + validação do `.env` no deploy (30/11) |
-| Fase 3: limite FREE e cota de IA | 🔶 **limite FREE aplicado no responder (429)**; falta cota de IA por plano e rate limit por usuário |
+| Fase 3: limite FREE e cota de IA | ✅ limite FREE no responder (429), tutor só no Plus com cota diária (`tutor_uso`), rate limit por usuário/IP nas rotas sensíveis |
 
 **Para retomar:** `git log --oneline -8` mostra o ponto; rodar backend + frontend conforme acima;
 `python tools/teste-contas.py` valida o básico em segundos.
 
 **Pendências pequenas conhecidas:**
-1. `RateLimiter` é global por processo — precisa ser por usuário antes de virar multiusuário.
+1. `RateLimiter` é em memória (chave por usuário/IP): com mais de uma instância precisa de um
+   limite distribuído.
 2. Frontend: `localStorage` guarda o token (considerar cookie HttpOnly quando houver domínio próprio).
 3. Testar o botão do Google no navegador com `http://localhost:5173` nas *Authorized JavaScript origins*.
-4. Conta só-Google não pode **definir uma senha** ainda (só existe troca por e-mail/senha).
-   Caminho natural: `POST /api/usuario/definir-senha` confirmando com credencial do Google.
+4. ~~Conta só-Google não pode definir senha~~ — feito (`POST /api/usuario/definir-senha`).
 
 ## Git
 

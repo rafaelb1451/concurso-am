@@ -176,5 +176,5 @@ GROUP BY recurso, permitido
 ORDER BY recurso, permitido;
 ```
 
-> Lembrete LGPD: a exclusão da conta (`DELETE /api/conta`) apaga também a trilha de auditoria do
+> Lembrete LGPD: a exclusão da conta (`POST /api/usuario/excluir` ou `DELETE /api/conta`) apaga também a trilha de auditoria do
 > usuário (`acessos_auditoria.deleteByUsuarioId`). Veja `docs/lgpd.md`.

@@ -115,3 +115,44 @@ describe('ContaSeguranca — troca de certames', () => {
     expect(screen.queryByRole('button', { name: 'Trocar certames' })).not.toBeInTheDocument()
   })
 })
+
+describe('ContaSeguranca — excluir conta', () => {
+  it('exige a senha atual e envia para a rota que confirma a identidade', async () => {
+    const user = userEvent.setup()
+    const onSair = vi.fn()
+    vi.spyOn(window, 'confirm').mockReturnValue(true)
+    const fetchMock = mockFetch((url) => {
+      if (url === '/api/usuario/excluir') return jsonResponse({ ok: true })
+      throw new Error(`rota não mockada: ${url}`)
+    })
+
+    render(<ContaSeguranca usuario={usuario} onSair={onSair} assinatura={assinatura} />)
+
+    const botao = screen.getByRole('button', { name: 'Excluir minha conta' })
+    expect(botao).toBeDisabled()
+
+    await user.type(screen.getAllByPlaceholderText('Senha atual')[1], 'SenhaForte123')
+    expect(botao).toBeEnabled()
+    await user.click(botao)
+
+    await waitFor(() =>
+      expect(fetchMock).toHaveBeenCalledWith(
+        '/api/usuario/excluir',
+        expect.objectContaining({
+          method: 'POST',
+          body: JSON.stringify({ senha: 'SenhaForte123' }),
+        }),
+      ),
+    )
+    await waitFor(() => expect(onSair).toHaveBeenCalled())
+    expect(localStorage.getItem('qb_token')).toBeNull()
+  })
+
+  it('conta só-Google sem o Google configurado não consegue excluir sem confirmação', () => {
+    render(
+      <ContaSeguranca usuario={{ ...usuario, temSenha: false }} onSair={vi.fn()} assinatura={assinatura} />,
+    )
+    expect(screen.getByRole('button', { name: 'Excluir minha conta' })).toBeDisabled()
+    expect(screen.queryByRole('button', { name: 'Criar senha' })).not.toBeInTheDocument()
+  })
+})

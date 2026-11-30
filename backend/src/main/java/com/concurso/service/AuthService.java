@@ -241,18 +241,40 @@ public class AuthService {
         usuario.setEmailVerificadoEm(Instant.now());
     }
 
-    @Transactional
-    public void excluirConta(Long usuarioId, String senha, String credential) {
+    /**
+     * Confirma a identidade antes de uma ação irreversível (ex.: excluir a conta). A exclusão em si
+     * fica no {@link ExclusaoContaService}, que é o único caminho que apaga a conta.
+     */
+    @Transactional(readOnly = true)
+    public void confirmarIdentidade(Long usuarioId, String senha, String credential) {
         Usuario usuario = usuarios.findById(usuarioId)
                 .orElseThrow(() -> new IllegalStateException("Usuário não encontrado."));
         confirmarIdentidade(usuario, senha, credential);
-        sessoes.deleteByUsuarioId(usuarioId);
-        tokens.deleteByUsuarioId(usuarioId);
-        attempts.deleteByUsuarioId(usuarioId);
-        estudos.deleteByUsuarioId(usuarioId);
-        // sem isto o vinculo com o Google ficaria orfao e o sub nunca mais poderia ser usado
-        identidades.deleteByUsuarioId(usuarioId);
-        usuarios.delete(usuario);
+    }
+
+    /**
+     * Conta criada só com Google define uma senha local (passa a entrar também por e-mail/senha).
+     * Exige um ID token novo do Google desta conta: a sessão sozinha não basta, senão quem achasse
+     * um dispositivo logado criaria uma senha e manteria acesso permanente.
+     */
+    @Transactional
+    public void definirSenha(Long usuarioId, String credential, String novaSenha) {
+        Usuario usuario = usuarios.findById(usuarioId)
+                .orElseThrow(() -> new IllegalStateException("Usuário não encontrado."));
+        if (usuario.getSenhaHash() != null) {
+            throw new AuthException(org.springframework.http.HttpStatus.CONFLICT,
+                    "Esta conta já tem senha. Para trocá-la, use \"Esqueci minha senha\".");
+        }
+        if (!politicaSenhaValida(novaSenha)) {
+            throw new IllegalArgumentException(
+                    "Use pelo menos 10 caracteres, incluindo uma letra maiúscula, uma minúscula e um número.");
+        }
+        confirmarIdentidade(usuario, null, credential);
+        usuario.setSenhaHash(SenhaHash.gerar(novaSenha));
+        usuario.setSenhaAlteradaEm(Instant.now());
+        usuario.setTentativasFalhas(0);
+        usuario.setBloqueadoAte(null);
+        usuarios.save(usuario);
     }
 
     /** Resolve o usuario de um token valido; vazio quando ausente/expirado. */

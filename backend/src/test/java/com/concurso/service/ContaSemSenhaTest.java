@@ -82,7 +82,7 @@ class ContaSemSenhaTest {
     @Test
     @DisplayName("conta Google sem credencial nao consegue excluir a conta")
     void excluirExigeCredencialQuandoNaoTemSenha() {
-        assertThatThrownBy(() -> service.excluirConta(7L, null, null))
+        assertThatThrownBy(() -> service.confirmarIdentidade(7L, null, null))
                 .isInstanceOf(AuthException.class)
                 .hasMessageContaining("Google")
                 .extracting(e -> ((AuthException) e).getStatus())
@@ -99,7 +99,7 @@ class ContaSemSenhaTest {
         when(identidades.findByUsuarioId(7L))
                 .thenReturn(List.of(identidade(7L, "sub-dono-da-conta")));
 
-        assertThatThrownBy(() -> service.excluirConta(7L, null, "token-invasor"))
+        assertThatThrownBy(() -> service.confirmarIdentidade(7L, null, "token-invasor"))
                 .isInstanceOf(AuthException.class)
                 .hasMessageContaining("nao e' a desta conta")
                 .extracting(e -> ((AuthException) e).getStatus())
@@ -116,13 +116,9 @@ class ContaSemSenhaTest {
         when(identidades.findByUsuarioId(7L))
                 .thenReturn(List.of(identidade(7L, "sub-dono-da-conta")));
 
-        service.excluirConta(7L, null, "token-dono");
+        service.confirmarIdentidade(7L, null, "token-dono");
 
-        verify(usuarios).delete(contaGoogle);
-        verify(sessoes).deleteByUsuarioId(7L);
-        verify(tokens).deleteByUsuarioId(7L);
-        verify(attempts).deleteByUsuarioId(7L);
-        verify(estudos).deleteByUsuarioId(7L);
+        verify(google).verificar("token-dono");
     }
 
     @Test
@@ -143,7 +139,7 @@ class ContaSemSenhaTest {
     @DisplayName("conta com senha continua exigindo a senha correta")
     void contaComSenhaNaoAceitaCaminhoDoGoogle() {
         // sem senha (e mesmo com credencial) deve recusar: a conta tem senha local
-        assertThatThrownBy(() -> service.excluirConta(8L, null, "token-dono"))
+        assertThatThrownBy(() -> service.confirmarIdentidade(8L, null, "token-dono"))
                 .isInstanceOf(AuthException.class)
                 .hasMessageContaining("Senha atual invalida")
                 .extracting(e -> ((AuthException) e).getStatus())
@@ -156,9 +152,67 @@ class ContaSemSenhaTest {
     @Test
     @DisplayName("conta com senha correta exclui normalmente")
     void contaComSenhaCorretaExclui() {
-        service.excluirConta(8L, "SenhaForte123", null);
+        service.confirmarIdentidade(8L, "SenhaForte123", null);
 
-        verify(usuarios).delete(contaComSenha);
-        verify(identidades).deleteByUsuarioId(8L == 0L ? 0L : 8L);
+        verify(google, never()).verificar(any());
+    }
+
+    @Test
+    @DisplayName("conta Google define senha com credencial da propria conta")
+    void definirSenhaComCredencialDaPropriaConta() {
+        when(google.verificar("token-dono"))
+                .thenReturn(new GoogleTokenVerifier.ContaGoogle("sub-dono-da-conta", "aluno@gmail.com", "Aluno", true));
+        when(identidades.findByUsuarioId(7L))
+                .thenReturn(List.of(identidade(7L, "sub-dono-da-conta")));
+
+        service.definirSenha(7L, "token-dono", "NovaSenha2026");
+
+        org.assertj.core.api.Assertions.assertThat(SenhaHash.confere("NovaSenha2026", contaGoogle.getSenhaHash()))
+                .isTrue();
+        org.assertj.core.api.Assertions.assertThat(contaGoogle.getSenhaAlteradaEm()).isNotNull();
+        verify(usuarios).save(contaGoogle);
+    }
+
+    @Test
+    @DisplayName("definir senha recusa credencial de outra conta Google")
+    void definirSenhaRecusaOutraConta() {
+        when(google.verificar("token-invasor"))
+                .thenReturn(new GoogleTokenVerifier.ContaGoogle("outro-sub", "outro@gmail.com", "Outro", true));
+        when(identidades.findByUsuarioId(7L))
+                .thenReturn(List.of(identidade(7L, "sub-dono-da-conta")));
+
+        assertThatThrownBy(() -> service.definirSenha(7L, "token-invasor", "NovaSenha2026"))
+                .isInstanceOf(AuthException.class)
+                .extracting(e -> ((AuthException) e).getStatus())
+                .isEqualTo(HttpStatus.FORBIDDEN);
+        org.assertj.core.api.Assertions.assertThat(contaGoogle.getSenhaHash()).isNull();
+    }
+
+    @Test
+    @DisplayName("definir senha sem credencial e' recusado")
+    void definirSenhaSemCredencial() {
+        assertThatThrownBy(() -> service.definirSenha(7L, null, "NovaSenha2026"))
+                .isInstanceOf(AuthException.class)
+                .extracting(e -> ((AuthException) e).getStatus())
+                .isEqualTo(HttpStatus.UNAUTHORIZED);
+        org.assertj.core.api.Assertions.assertThat(contaGoogle.getSenhaHash()).isNull();
+    }
+
+    @Test
+    @DisplayName("definir senha recusa senha fraca antes de chamar o Google")
+    void definirSenhaRecusaSenhaFraca() {
+        assertThatThrownBy(() -> service.definirSenha(7L, "token-dono", "fraca"))
+                .isInstanceOf(IllegalArgumentException.class);
+        verify(google, never()).verificar(any());
+    }
+
+    @Test
+    @DisplayName("conta que ja' tem senha nao usa o definir-senha (409)")
+    void definirSenhaRecusaContaComSenha() {
+        assertThatThrownBy(() -> service.definirSenha(8L, "token-dono", "NovaSenha2026"))
+                .isInstanceOf(AuthException.class)
+                .extracting(e -> ((AuthException) e).getStatus())
+                .isEqualTo(HttpStatus.CONFLICT);
+        verify(google, never()).verificar(any());
     }
 }

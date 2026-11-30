@@ -44,7 +44,10 @@ export default function ContaSeguranca({
 }) {
   const [novoEmail, setNovoEmail] = useState('')
   const [senhaEmail, setSenhaEmail] = useState('')
-  const [credEmail, setCredEmail] = useState<string | null>(null)
+  // Conta só-Google: um único ID token confirma a identidade para a próxima ação sensível.
+  // (O Google Identity Services tem um callback global: vários botões na mesma página
+  // entregariam a credencial só ao último inicializado — por isso um botão só.)
+  const [credGoogle, setCredGoogle] = useState<string | null>(null)
   const [mensagem, setMensagem] = useState<string | null>(null)
   const [erro, setErro] = useState<string | null>(null)
 
@@ -86,8 +89,17 @@ export default function ContaSeguranca({
     }
   }, [trocando, concursos.length, tentativaConcursos])
 
-  const temSenha = usuario.temSenha
-  const confirmacaoEmail = temSenha ? senhaEmail : (credEmail ?? '')
+  // Exclusão da conta: mesma confirmação de identidade da troca de e-mail.
+  const [senhaExcluir, setSenhaExcluir] = useState('')
+  const [excluindo, setExcluindo] = useState(false)
+
+  // Conta só-Google: definir uma senha local (confirmada com o Google).
+  const [temSenha, setTemSenha] = useState(usuario.temSenha)
+  const [novaSenha, setNovaSenha] = useState('')
+  const [definindo, setDefinindo] = useState(false)
+
+  const confirmacaoEmail = temSenha ? senhaEmail : (credGoogle ?? '')
+  const confirmacaoExcluir = temSenha ? senhaExcluir : (credGoogle ?? '')
 
   async function alterarEmail() {
     setErro(null)
@@ -96,14 +108,15 @@ export default function ContaSeguranca({
       await api.alterarEmail(
         temSenha ? senhaEmail : null,
         novoEmail,
-        temSenha ? undefined : (credEmail ?? undefined),
+        temSenha ? undefined : (credGoogle ?? undefined),
       )
       setMensagem('Link de confirmação enviado ao novo e-mail.')
       setSenhaEmail('')
       setNovoEmail('')
-      setCredEmail(null)
     } catch (e) {
       setErro(e instanceof Error ? e.message : 'Não foi possível solicitar a alteração.')
+    } finally {
+      setCredGoogle(null)
     }
   }
 
@@ -135,12 +148,37 @@ export default function ContaSeguranca({
       return
     }
     setErro(null)
+    setExcluindo(true)
     try {
-      await api.excluirConta()
+      await api.excluirConta(
+        temSenha ? senhaExcluir : null,
+        temSenha ? undefined : (credGoogle ?? undefined),
+      )
       localStorage.removeItem('qb_token')
       onSair()
     } catch (e) {
+      setCredGoogle(null)
       setErro(e instanceof Error ? e.message : 'Não foi possível excluir a conta.')
+    } finally {
+      setExcluindo(false)
+    }
+  }
+
+  async function definirSenha() {
+    if (!credGoogle) return
+    setErro(null)
+    setMensagem(null)
+    setDefinindo(true)
+    try {
+      await api.definirSenha(credGoogle, novaSenha)
+      setTemSenha(true)
+      setNovaSenha('')
+      setMensagem('Senha criada. Agora você também pode entrar com e-mail e senha.')
+    } catch (e) {
+      setErro(e instanceof Error ? e.message : 'Não foi possível definir a senha.')
+    } finally {
+      setCredGoogle(null)
+      setDefinindo(false)
     }
   }
 
@@ -192,8 +230,6 @@ export default function ContaSeguranca({
   function confirmacao(
     valor: string,
     aoDigitar: (v: string) => void,
-    aoConfirmarGoogle: (credential: string) => void,
-    confirmado: boolean,
     variante: 'normal' | 'perigo',
   ) {
     if (temSenha) {
@@ -223,7 +259,7 @@ export default function ContaSeguranca({
         </p>
       )
     }
-    if (confirmado) {
+    if (credGoogle) {
       return (
         <p className="flex items-center gap-1.5 text-xs font-semibold text-ok-700">
           <ShieldCheck className="h-4 w-4" aria-hidden="true" />
@@ -232,12 +268,9 @@ export default function ContaSeguranca({
       )
     }
     return (
-      <div className="min-w-0">
-        <GoogleBotao onCredencial={aoConfirmarGoogle} />
-        <p className="mt-1 text-xs leading-relaxed text-ink-500">
-          Confirme com o Google para continuar — esta conta não tem senha local.
-        </p>
-      </div>
+      <p className="text-xs leading-relaxed text-ink-500">
+        Confirme sua identidade com o Google no quadro “Dados de acesso” para continuar.
+      </p>
     )
   }
 
@@ -290,6 +323,24 @@ export default function ContaSeguranca({
             {usuario.emailVerificado ? 'e-mail confirmado' : 'e-mail não confirmado'}
           </span>
         </div>
+        {!temSenha && googleConfigurado() ? (
+          <div className="mt-4 border-t border-ink-100 pt-4">
+            {credGoogle ? (
+              <p className="flex items-center gap-1.5 text-xs font-semibold text-ok-700">
+                <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+                Identidade confirmada. Vale para a próxima ação abaixo.
+              </p>
+            ) : (
+              <>
+                <GoogleBotao onCredencial={setCredGoogle} />
+                <p className="mt-1 text-xs leading-relaxed text-ink-500">
+                  Esta conta não tem senha: confirme com o Google antes de criar senha, trocar o
+                  e-mail ou excluir a conta.
+                </p>
+              </>
+            )}
+          </div>
+        ) : null}
       </Card>
 
       <Card padded>
@@ -457,13 +508,51 @@ export default function ContaSeguranca({
         ) : null}
       </Card>
 
+      {!temSenha && googleConfigurado() ? (
+        <Card padded>
+          <h3 className="flex items-center gap-1.5 text-sm font-bold text-ink-900">
+            <KeyRound className="h-4 w-4 text-brand-700" aria-hidden="true" />
+            Criar uma senha
+          </h3>
+          <p className="mt-1 text-xs leading-relaxed text-ink-500">
+            Opcional: com uma senha você também entra por e-mail, sem depender do Google. Use pelo
+            menos 10 caracteres, com letra maiúscula, minúscula e número.
+          </p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            <div className="min-w-0">
+              <label htmlFor="conta-nova-senha" className="sr-only">
+                Nova senha
+              </label>
+              <input
+                id="conta-nova-senha"
+                type="password"
+                value={novaSenha}
+                onChange={(e) => setNovaSenha(e.target.value)}
+                placeholder="Nova senha"
+                autoComplete="new-password"
+                className="qb-input"
+              />
+            </div>
+            {confirmacao('', () => {}, 'normal')}
+          </div>
+          <button
+            type="button"
+            onClick={() => void definirSenha()}
+            disabled={!credGoogle || novaSenha.length < 10 || definindo}
+            className="qb-btn mt-3 w-full disabled:opacity-50 sm:w-auto"
+          >
+            {definindo ? 'Salvando…' : 'Criar senha'}
+          </button>
+        </Card>
+      ) : null}
+
       <Card padded>
         <h3 className="text-sm font-bold text-ink-900">Alterar e-mail</h3>
         <p className="mt-1 text-xs leading-relaxed text-ink-500">
           Enviamos um link de confirmação para o novo endereço antes de trocar.
         </p>
         <div className="mt-3 grid gap-3 sm:grid-cols-2">
-          {confirmacao(senhaEmail, setSenhaEmail, setCredEmail, Boolean(credEmail), 'normal')}
+          {confirmacao(senhaEmail, setSenhaEmail, 'normal')}
           <div className="min-w-0">
             <label htmlFor="conta-novo-email" className="sr-only">
               Novo e-mail
@@ -507,16 +596,19 @@ export default function ContaSeguranca({
           Excluir conta
         </h3>
         <p className="mt-1 text-sm leading-relaxed text-ink-700">
-          Apaga permanentemente perfil, respostas, sessões de estudo, assinaturas e tokens. Esta
-          ação não pode ser desfeita.
+          Apaga permanentemente perfil, respostas, sessões de estudo, assinaturas e tokens. A
+          renovação automática de uma assinatura ativa é cancelada antes. Esta ação não pode ser
+          desfeita.
         </p>
         <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:items-center">
+          {confirmacao(senhaExcluir, setSenhaExcluir, 'perigo')}
           <button
             type="button"
             onClick={() => void excluir()}
-            className="qb-btn-danger w-full sm:w-auto"
+            disabled={!confirmacaoExcluir || excluindo}
+            className="qb-btn-danger w-full disabled:opacity-50 sm:w-auto"
           >
-            Excluir minha conta
+            {excluindo ? 'Excluindo…' : 'Excluir minha conta'}
           </button>
         </div>
       </div>

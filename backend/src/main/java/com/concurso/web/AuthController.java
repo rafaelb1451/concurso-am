@@ -134,30 +134,39 @@ public class AuthController {
         return dados.exportar(usuarioId);
     }
 
+    /**
+     * Direito ao esquecimento (LGPD). Exige confirmar a identidade (senha, ou ID token novo do
+     * Google para conta sem senha): estar logado não basta, a sessão pode estar num dispositivo
+     * esquecido. Apaga tudo pelo {@link ExclusaoContaService}, que antes cancela a cobrança
+     * recorrente no gateway.
+     */
     @PostMapping("/usuario/excluir")
     public Map<String, Object> excluir(
-            @Valid @RequestBody Dtos.ConfirmarSenhaRequest request,
-            @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId,
-            @RequestHeader(value = "Authorization", required = false) String authorization) {
+            @RequestBody(required = false) Dtos.ConfirmarSenhaRequest request,
+            @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
         limiter.exigir("excluir-conta:" + usuarioId, 3);
-        auth.excluirConta(usuarioId, request.senha(), request.credential());
-        auth.logout(extrairToken(authorization));
+        Dtos.ConfirmarSenhaRequest confirmacao =
+                request == null ? new Dtos.ConfirmarSenhaRequest(null, null) : request;
+        auth.confirmarIdentidade(usuarioId, confirmacao.senha(), confirmacao.credential());
+        exclusao.excluir(usuarioId); // apaga também todas as sessões
         return Map.of("ok", true);
     }
 
-    /**
-     * Direito ao esquecimento (LGPD): apaga a conta do usuário logado e todos os dados.
-     *
-     * <p>Diferente de {@code POST /api/usuario/excluir} (que exige senha/credencial), este endpoint
-     * é simples — o usuário já está autenticado — e remove também assinaturas, certames, auditoria,
-     * uso do Tutor e eventos de pagamento. A exclusão apaga as sessões (logout) e o {@code TokenConta}.
-     * Um admin pode excluir a própria conta normalmente.</p>
-     */
+    /** Mesmo fluxo de {@code POST /api/usuario/excluir}, no verbo REST (corpo com senha/credential). */
     @DeleteMapping("/conta")
     public Map<String, Object> excluirConta(
+            @RequestBody(required = false) Dtos.ConfirmarSenhaRequest request,
             @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
-        limiter.exigir("excluir-conta:" + usuarioId, 3);
-        exclusao.excluir(usuarioId);
+        return excluir(request, usuarioId);
+    }
+
+    /** Conta só-Google define uma senha local, confirmando com um ID token novo do Google. */
+    @PostMapping("/usuario/definir-senha")
+    public Map<String, Object> definirSenha(
+            @Valid @RequestBody Dtos.DefinirSenhaRequest request,
+            @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
+        limiter.exigir("definir-senha:" + usuarioId, 5);
+        auth.definirSenha(usuarioId, request.credential(), request.novaSenha());
         return Map.of("ok", true);
     }
 

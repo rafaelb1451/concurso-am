@@ -167,6 +167,36 @@ public class AsaasGateway implements PaymentGateway {
         }
     }
 
+    @Override
+    public void cancelarAssinaturaOuFalhar(String gatewaySubscriptionId) {
+        if (gatewaySubscriptionId == null || gatewaySubscriptionId.isBlank()) {
+            return;
+        }
+        if (!configurado()) {
+            throw new IllegalStateException(
+                    "Gateway de pagamento sem chave: a cobranca recorrente nao pode ser cancelada agora.");
+        }
+        try {
+            chamar("DELETE", "/subscriptions/" + gatewaySubscriptionId, null);
+        } catch (RespostaRecusada e) {
+            if (e.status != 404) {
+                throw e;
+            }
+            // o Asaas ja' nao conhece a assinatura: nada mais sera' cobrado
+            log.info("Assinatura {} ja' nao existe no Asaas.", gatewaySubscriptionId);
+        }
+    }
+
+    /** Resposta 4xx/5xx do Asaas, com o status para quem precisa distinguir (ex.: 404). */
+    static final class RespostaRecusada extends IllegalStateException {
+        final int status;
+
+        RespostaRecusada(int status) {
+            super("O gateway de pagamento recusou a operacao.");
+            this.status = status;
+        }
+    }
+
     // ---------------------------------------------------------------- webhook
 
     @Override
@@ -244,7 +274,7 @@ public class AsaasGateway implements PaymentGateway {
             if (resp.statusCode() >= 400) {
                 log.warn("Asaas {} {} respondeu {}: {}", metodo, caminho, resp.statusCode(),
                         resumir(resp.body()));
-                throw new IllegalStateException("O gateway de pagamento recusou a operacao.");
+                throw new RespostaRecusada(resp.statusCode());
             }
             return resp.body().isBlank() ? mapper.createObjectNode() : mapper.readTree(resp.body());
         } catch (IllegalStateException e) {

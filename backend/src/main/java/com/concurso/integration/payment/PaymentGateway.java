@@ -22,6 +22,16 @@ public interface PaymentGateway {
     /** Cancela a renovação no gateway. O acesso local continua até o fim do período pago. */
     void cancelarAssinatura(String gatewaySubscriptionId);
 
+    /**
+     * Como {@link #cancelarAssinatura}, mas lança {@link IllegalStateException} quando o gateway não
+     * confirma o cancelamento. Usado antes de apagar a conta: depois da exclusão não sobra ninguém
+     * para cancelar a cobrança recorrente, então "tentar e seguir" deixaria o cartão sendo cobrado.
+     * Assinatura que o gateway já não conhece (404) conta como cancelada.
+     */
+    default void cancelarAssinaturaOuFalhar(String gatewaySubscriptionId) {
+        cancelarAssinatura(gatewaySubscriptionId);
+    }
+
     /** Dados de autenticacao que chegam no webhook (token, assinatura e headers). */
     record WebhookRequest(String token, String signature, String requestId, String body) {
     }
