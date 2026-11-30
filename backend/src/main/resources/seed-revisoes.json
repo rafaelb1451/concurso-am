@@ -6198,6 +6198,406 @@
   "explicacao": "Gabarito: E (V, V, V). O aprendizado de máquina tem sido usado para melhorar IDS baseados em comportamento (detecção de anomalias); o tráfego criptografado dificulta que o IDS de rede inspecione o conteúdo dos pacotes; e IPS baseados em assinatura podem gerar falsos positivos e bloquear tráfego legítimo. As três afirmativas são verdadeiras."
  },
  {
+  "hash": "c8e509b7a132e6ba54e99b236ac8dc26",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF (Tema 1.237) fixou que o Estado é responsável, na esfera cível, por morte ou ferimento decorrente de operações de segurança pública, nos termos da teoria do risco administrativo, e que a perícia inconclusiva sobre a origem do disparo não afasta, por si só, essa responsabilidade (D); cabe ao ESTADO provar eventuais excludentes (B). A responsabilidade é objetiva, sem necessidade de provar dolo ou culpa dos agentes (C), mas não segue o risco integral, que não admite excludentes (A)."
+ },
+ {
+  "hash": "0fd4db99839a2fc50ad0ac72996a7645",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O STF entende que o prazo decadencial de 5 anos do art. 54 da Lei 9.784/1999 não alcança atos que afrontam diretamente a Constituição, que podem ser anulados a qualquer tempo. O excesso de prazo no PAD não gera nulidade sem prova de prejuízo (A). Ato ilegal é ANULADO, não revogado, e a anulação que afeta direitos exige contraditório (C). O Judiciário controla a legalidade do PAD, mas não o mérito administrativo (D). E provas declaradas ilícitas pelo Judiciário não podem ser aproveitadas em processo administrativo (E)."
+ },
+ {
+  "hash": "8a7003a4e1112b0c7ce5fba2eeff940a",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Segundo a Lei Complementar estadual 129/2013 (Lei Orgânica da PCMG), a Academia de Polícia Civil está entre os órgãos de administração da instituição. As demais alternativas apontam unidades que, segundo o gabarito, se enquadram em outras categorias da estrutura orgânica (órgãos de execução ou unidades técnicas e de apoio), como as Delegacias Regionais e os postos de perícia e médico-legais."
+ },
+ {
+  "hash": "5cab90716cdf3123f1fce16327083cd3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A parte passiva no mandado de segurança é a pessoa jurídica de direito público a que pertence a autoridade coatora, e é ela quem tem legitimidade para recorrer (embora o art. 14, § 2º, da Lei 12.016/2009 também estenda o direito de recorrer à autoridade). Não cabe MS contra ato do qual caiba recurso administrativo COM efeito suspensivo (A). O STF admite a desistência a qualquer tempo, mesmo após a sentença (C). Os juros de mora contam da notificação da autoridade no MS anterior (D). O STF declarou inconstitucional o art. 22, § 2º (ADI 4.296) (E)."
+ },
+ {
+  "hash": "85bd8c12797ca1ff19809d3f5d6615eb",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF decidiu que a presença de símbolos religiosos em prédios públicos, com o objetivo de manifestar a tradição cultural da sociedade brasileira, não viola a laicidade, a não discriminação nem a impessoalidade. As demais contrariam a jurisprudência do STF: a gestante tem direito à remarcação do teste físico (A); o servidor não pode receber menos que o salário mínimo, mesmo em jornada reduzida (B); as sanções administrativas pela recusa ao bafômetro são constitucionais (C); e não se pode barrar a posse de candidato que teve doença grave sem sintoma incapacitante (D)."
+ },
+ {
+  "hash": "3eb943b5ce859e2fa35a770f7ecb4b1f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Para o STJ, o princípio constitucional da culpabilidade exige culpa em sentido amplo para qualquer sanção estatal, inclusive a disciplinar. Se a servidora agiu em surto psicótico, totalmente incapaz de entender o caráter ilícito do fato, como reconhecido na absolvição imprópria, não cabe punição administrativa. As instâncias são relativamente independentes (B), sanções de esferas diferentes podem se cumular (A), e o ilícito administrativo também pressupõe culpabilidade (D); a conclusão penal sobre a inimputabilidade repercute na esfera administrativa (C)."
+ },
+ {
+  "hash": "6cb76f5c1a3c923ac7d15818fce6bdd9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O STF considera inconstitucional norma que afasta o servidor processado criminalmente com supressão de vencimentos ou vantagens antes de condenação definitiva: viola o devido processo legal e a presunção de não culpabilidade (art. 5º, LIV e LVII, da Constituição), além da irredutibilidade de vencimentos. O afastamento cautelar pode ser possível, mas sem supressão remuneratória; não há interpretação conforme que salve a supressão nas hipóteses de C, D e E."
+ },
+ {
+  "hash": "91221e6ada0bb76a1e6479d035e66b98",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O STF (Tema 217) declarou constitucional a taxa de renovação de licença de funcionamento e localização, desde que o poder de polícia seja efetivamente exercido, o que se presume com a existência de órgão e estrutura competentes. O STF (Tema 532) admite delegar atividades de polícia a estatais de direito privado prestadoras de serviço público, sob certas condições (A). A prescrição da execução da multa conta do término do processo administrativo (Súmula 467 do STJ) (B). C distorce as causas de interrupção, e o poder de polícia pode ser discricionário quanto ao momento e à sanção (E)."
+ },
+ {
+  "hash": "19e4fd8bf2b26be5c0711c17c1f9dde7",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 40, § 22, da Constituição (EC 103/2019) veda a instituição de novos regimes próprios e prevê lei complementar federal com normas gerais de organização, funcionamento e responsabilidade na gestão dos existentes. As regras de cálculo dos proventos são fixadas em lei do respectivo ente (§ 3º), não em lei nacional (A). É vedado criar requisitos diferenciados fora das exceções do texto, que não incluem magistrados (B). Idade e tempo diferenciados para policiais e agentes penitenciários são definidos em lei complementar DO ENTE (§ 4º-B) (C). E é vedado haver mais de um RPPS e mais de um gestor em cada ente (§ 20) (D)."
+ },
+ {
+  "hash": "2db54b86afdad4ddccca8cb8a710bc52",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Lei 5.406/1969 (MG) inclui entre as transgressões fomentar discussões ou antagonismo entre integrantes das diferentes carreiras ou corporações policiais, a qualquer pretexto. Segundo o gabarito, as demais contrariam a lei: a demissão não é aplicada pelo Corregedor-Geral (A); o espírito de camaradagem e cooperação é princípio da disciplina sem a exceção da folga (B); os antecedentes do transgressor influem na classificação das faltas (C); e deixar de pagar dívidas legítimas ou assumir compromissos superiores às possibilidades financeiras, comprometendo o nome da instituição, é transgressão (E)."
+ },
+ {
+  "hash": "4108255fd06207a1bcc77ebbb1576662",
+  "correta": 2,
+  "explicacao": "Gabarito: C (somente III). Segundo a Lei 5.406/1969 (MG), o processo administrativo deve ter início em até oito dias contados do ato que determinou sua instauração (III). Pelo gabarito, I e II não reproduzem corretamente a lei: a ampla defesa não está condicionada às ressalvas descritas em I nos termos ali postos, e a lei não determina a indicação da Defensoria Pública na falta de advogado — prevê outra forma de defesa dativa (II)."
+ },
+ {
+  "hash": "5aa669061714dcb96acc268de55441dd",
+  "correta": 3,
+  "explicacao": "Gabarito: D (II e III). A Lei 5.406/1969 (MG) veda ao policial quebrar o sigilo de assuntos policiais em prejuízo das investigações (II) e recusar-se a aceitar encargos do cargo ou função para os quais for designado (III). I está errada: a vedação à crítica pública de autoridades e atos da Administração RESSALVA justamente o trabalho de cunho doutrinário, com sentido de colaboração e cooperação."
+ },
+ {
+  "hash": "ed196cd497117d7fbb5815769b7a5927",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e III). I e III reproduzem a Lei Complementar estadual 129/2013 (MG): a PCMG tem autonomia administrativa e financeira, com as atribuições enumeradas, e a investigação criminal tem caráter técnico-jurídico-científico, produzindo conhecimentos e indicadores em articulação com o sistema de defesa social. Pelo gabarito, II está errada: as atividades de planejamento, orçamento, administração financeira e contabilidade não se subordinam, administrativa e tecnicamente, apenas ao Chefe da PCMG, mas também aos órgãos centrais dos respectivos sistemas do Estado."
+ },
+ {
+  "hash": "91e161496635de2b484abadc1d4511d8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo a Lei Complementar estadual 129/2013 (MG), compete à Corregedoria-Geral de Polícia Civil, órgão de correição, avocar inquéritos e procedimentos para fins de correição, podendo conduzi-los até a conclusão. Conselho Superior, Chefia, Chefia Adjunta e Câmara Disciplinar têm outras atribuições, de deliberação, direção ou julgamento disciplinar."
+ },
+ {
+  "hash": "25381b9e175e73080eea2d96f77191ff",
+  "correta": 3,
+  "explicacao": "Gabarito: D (V – V – V). Segundo a Lei Complementar estadual 129/2013 (MG), a remoção de delegado por conveniência da disciplina exige sindicância ou processo com ampla defesa, processado pela Corregedoria, e aprovação da proposta pela maioria simples do Órgão Especial do Conselho Superior (1ª); o policial que comprovar não ter sido o autor da infração tem direito à revisão do ato, com os auxílios, se pedir o retorno à unidade de origem (2ª); e a remoção disciplinar não gera direito a auxílio ou indenização (3ª)."
+ },
+ {
+  "hash": "be5d0754ae0ada7f17a2ba089a36ef5f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A emenda à Constituição Estadual (poder decorrente reformador) se submete às normas da Constituição da República de observância obrigatória pelos Estados — princípios sensíveis, estabelecidos e extensíveis —, ainda que a Constituição Estadual não as tenha reproduzido expressamente; o Tribunal de Justiça pode usá-las como parâmetro em ADI estadual (normas de reprodução obrigatória). Os limites não se resumem aos princípios sensíveis (C) nem às normas editadas pelo próprio Estado (B, E), e não há total sobreposição com os limites do poder reformador federal (A)."
+ },
+ {
+  "hash": "080d6585895d448c631349292ea7e0d0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 25, § 3º, da Constituição permite ao Estado, por lei complementar, instituir regiões metropolitanas, aglomerações urbanas e microrregiões de municípios limítrofes para integrar funções públicas de interesse comum, como o saneamento. O STF (ADI 1.842) decidiu que a participação dos municípios é compulsória e que a gestão deve ser compartilhada: o Estado participa, mas não pode concentrar o poder decisório (maioria dos votos). Não se exige adesão voluntária (B, C), não se trata de competência sobre águas (A), e o interesse comum afasta a exclusividade municipal (D)."
+ },
+ {
+  "hash": "780057d3f02a00e3cf1922f950c32d3e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo a banca, João é brasileiro nato pelo critério do jus soli (art. 12, I, “a”, da Constituição): a exceção para filhos de estrangeiros a serviço de seu país não se aplicou, porque o pai, italiano, servia à Espanha, e não a seu próprio país. Sendo brasileiro nato, João não pode ser extraditado em nenhuma hipótese (art. 5º, LI), qualquer que seja o crime (A). Não depende de naturalização (B), de registro em repartição (D) ou de opção (E)."
+ },
+ {
+  "hash": "afb9740cfa45e54d51cbeaa337d246e5",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Mesmo dependendo de regulamentação para produzir todos os efeitos, as normas de eficácia limitada têm eficácia negativa imediata: revogam (ou impedem a recepção de) normas infraconstitucionais anteriores incompatíveis e condicionam a legislação futura. Assim, a norma infraconstitucional anterior foi revogada pela EC X (A, C, D). Normas de eficácia limitada e contida também produzem efeitos (E)."
+ },
+ {
+  "hash": "79deeee2bb7f51aa1a36513fd34cfebe",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF (Tema 979) entende que, no processo eleitoral, é ilícita a gravação ambiental clandestina feita por um dos interlocutores sem autorização judicial e com violação da privacidade, ressalvado o registro de fato ocorrido em local público sem controle de acesso. Como a conversa ocorreu na rua, durante evento público, a gravação pode ser usada como prova. O local importa (D), não é preciso consentimento de todos (B) e o uso não se limita ao processo penal (C)."
+ },
+ {
+  "hash": "07ec3972cd42c2e9676bacc505dd462f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O Estado tem competência para instituir taxas (art. 145, II, da Constituição), e leis sobre matéria tributária não são de iniciativa privativa do Chefe do Executivo (STF, Tema 682). Por isso, os parlamentares podiam apresentar emenda, que guarda pertinência temática com o projeto (trata da mesma taxa) (C). A derrubada do veto é regular. A competência tributária não é privativa da União (A), e não há vício de iniciativa (B). O poder de emenda, porém, tem limites constitucionais (D)."
+ },
+ {
+  "hash": "287d3f2c0590cdc0927cca611d706ce0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Ao afirmar que o sentido atribuído ao texto varia conforme as circunstâncias de sua aplicação, o delegado adota uma visão dinâmica e construtiva da interpretação, que se distancia do cognitivismo puro e do originalismo, segundo os quais o intérprete apenas descobre um significado fixo, definido na origem. A erra ao negar a participação do intérprete na construção da norma; C remete à vontade do constituinte (originalismo); e D erra, pois a concepção de programa e âmbito da norma (Müller) é compatível com a ideia do delegado."
+ },
+ {
+  "hash": "f99d18735c42795614f2a2a4d3273912",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 142, § 3º, III, da Constituição, aplicável aos militares estaduais (art. 42, § 1º) e reproduzido na Constituição de Minas Gerais, o militar da ativa que aceita cargo, emprego ou função pública civil temporária, não eletiva, inclusive na administração indireta, fica agregado ao respectivo quadro e só pode ser promovido por antiguidade; depois de dois anos de afastamento, contínuos ou não, é transferido para a reserva. Não há vedação (A), nem transferência ou exoneração imediata (C, E)."
+ },
+ {
+  "hash": "3f1cc8c6151944992b5f001693bd8753",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Há, sim, uma hipótese: nos crimes políticos, a sentença do juiz federal de primeira instância é impugnada por RECURSO ORDINÁRIO diretamente ao STF (art. 102, II, “b”, da Constituição). Fora disso, o caminho seria apelação ao tribunal de segundo grau e, depois, recurso extraordinário, que exige decisão de única ou última instância (C, D). A apelação não vai ao STF (B), e o controle difuso não exige ADI (E)."
+ },
+ {
+  "hash": "891d4c582728e1ecfa14745fe1554247",
+  "correta": 2,
+  "explicacao": "Gabarito: C (somente III). Políticas de ação afirmativa buscam a igualdade material e, por isso, podem se afastar da igualdade formal, tratando de modo desigual grupos historicamente excluídos (III). I está errada: elas devem ser temporárias, mantidas enquanto persistir a desigualdade que as justifica. II está errada: as ações afirmativas são justamente uma forma de discriminação positiva (ou reversa), admitida pelo STF (ADPF 186, ADC 41)."
+ },
+ {
+  "hash": "8507d989902fc204d5410267ff1d249c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O voto reconhece o nascituro como pessoa, titular de direitos desde a concepção — doação, curatela, alimentos gravídicos e proteção penal da vida —: é a teoria concepcionista, adotada pelo STJ nesse julgado (REsp 1.415.727). A teoria natalista vincula a personalidade ao nascimento com vida (B, E); a da personalidade condicional a submete ao nascimento como condição suspensiva (C); e a de sujeitos de direito sem personalidade não reconhece o nascituro como pessoa (D)."
+ },
+ {
+  "hash": "35113aed76ea38cdefc08af175e8283f",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Ao xingar João publicamente de omisso e “péssimo pai”, Gerônimo violou sua honra e imagem, direitos da personalidade (arts. 11 e seguintes e 186 do Código Civil), gerando dano moral. O fato de a repercussão ter depois beneficiado João não apaga a ofensa (B). A liberdade de expressão não abrange ofensas (C), o dano decorre do próprio xingamento, e não só da divulgação pelo terceiro (D), e não houve agressão a repelir (E)."
+ },
+ {
+  "hash": "57c1c56fde44bc1a9dcef9e2663a9e1a",
+  "correta": 2,
+  "explicacao": "Gabarito: C (somente III). O Estatuto da Pessoa Idosa considera idosa a pessoa com 60 anos ou mais, e a reserva de vagas (art. 41) vale a partir dessa idade: Pablo, com 62, também faz jus (I errada). Entre idosos, porém, o art. 3º, § 2º, assegura prioridade especial aos maiores de 80 anos, atendidas suas necessidades sempre preferencialmente em relação aos demais idosos: João Marcos, com 82, tem preferência, mesmo chegando depois (III certa; II errada)."
+ },
+ {
+  "hash": "f39d0c77889fa6cd55a197262863fb87",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Coisa alheia MÓVEL não abrange a árvore plantada no quintal: tudo o que se incorpora natural ou artificialmente ao solo é bem imóvel (art. 79 do Código Civil). Os materiais provenientes de demolição readquirem a qualidade de móveis (art. 84) (A). O veículo, ainda que integre herança não partilhada, é coisa móvel (B). Direitos pessoais de caráter patrimonial, como o crédito, são móveis (art. 83, III), mesmo garantidos por hipoteca (C). E E foi considerada passível de ser objeto do crime pela banca."
+ },
+ {
+  "hash": "2020fbd618d70e219e2b01fb153eda15",
+  "correta": 2,
+  "explicacao": "Gabarito: C. As objeções citadas no voto — incapacidade de a pessoa jurídica agir, ser culpável e sofrer pena — partem da teoria da ficção jurídica (Savigny), segundo a qual a pessoa jurídica é criação artificial da lei, sem vontade própria. O Código Civil não a adotou: prevalece a teoria da realidade técnica, que reconhece a pessoa jurídica como realidade jurídica criada pelo Direito para atender a interesses humanos (art. 45). Por isso erram A, B, D e E."
+ },
+ {
+  "hash": "faa94fe8e4cee09893dbdecb98eef906",
+  "correta": 2,
+  "explicacao": "Gabarito: C (V – F – F). 1ª verdadeira: o roubo prevê multa cumulativa, paga ao fundo penitenciário e calculada em dias-multa, de 10 a 360 (art. 49 do Código Penal). 2ª falsa: a gravidade abstrata do crime não justifica regime mais severo que o permitido pela pena (Súmulas 718 e 719 do STF e 440 do STJ). 3ª falsa: ser menor de 21 anos na data do fato é ATENUANTE (art. 65, I), aplicada na segunda fase da dosimetria, não na terceira."
+ },
+ {
+  "hash": "78c3789775a61be3b7230c62bf8d522d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O dano ao estabelecimento de João, com prejuízo considerável para a vítima, é qualificado (art. 163, parágrafo único, IV, do Código Penal), e nessa hipótese, como no dano simples, a ação penal é PRIVADA, mediante queixa (art. 167). O dano ao patrimônio do Município é qualificado (inciso III) e de ação pública incondicionada. Por isso erram A e C (que tratam ambos como incondicionados), B (que fala em representação) e E (que trata o primeiro como dano simples)."
+ },
+ {
+  "hash": "b0ee32446c67c20086faea7b5b7bc33d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Auxiliar o autor de crime punido com reclusão a subtrair-se à ação da autoridade pública é favorecimento PESSOAL (art. 348 do Código Penal). Se quem presta o auxílio é ascendente, descendente, cônjuge ou irmão do criminoso, fica isento de pena (§ 2º). Favorecimento real é assegurar o proveito do crime (art. 349) (B, D), e tergiversação é crime do advogado (C)."
+ },
+ {
+  "hash": "e013a7bbd5b04dbacd0ef2dee99d66fb",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A debilidade permanente de membro qualifica a lesão como grave (art. 129, § 1º, III, do Código Penal). Por ter sido praticada contra autoridade ou agente do art. 144 da Constituição (delegado de polícia) no exercício da função, incide a causa de aumento de 1/3 a 2/3 do § 12. A condição da vítima é causa de aumento, não qualificadora (C, D), e a debilidade é qualificadora, não aumento (A, E)."
+ },
+ {
+  "hash": "81b05561d4854871b50ae85a5d6e3363",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Três furtos da mesma espécie, nas mesmas condições de tempo, lugar e modo de execução (mesma rua, escalada, repouso noturno), configuram crime continuado (art. 71 do Código Penal): aplica-se a pena de um só dos crimes, se idênticas, ou a mais grave, aumentada de 1/6 a 2/3. Pelo critério do número de infrações (Súmula 659 do STJ), com três crimes o aumento é de 1/5. Não é concurso formal, pois houve várias condutas (D, E)."
+ },
+ {
+  "hash": "6267ce78df161647742786a5f525ee0c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Tirar proveito da prostituição alheia, participando de seus lucros, é rufianismo (art. 230 do Código Penal), que é qualificado quando a vítima é menor de 18 e maior de 14 anos (§ 1º). Não há casa de prostituição, que exige manter estabelecimento para exploração sexual (A, D), nem importunação sexual (C)."
+ },
+ {
+  "hash": "34617aa9a160149b2e342fdda26121ee",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). Com a Lei 13.964/2019, aplicável a fatos de 2021 e 2022, o tempo de cumprimento das penas privativas de liberdade não pode ser superior a 40 anos (art. 75, caput, do Código Penal) (I); penas cuja soma ultrapasse esse limite são unificadas para atendê-lo (§ 1º) (II); e, sobrevindo condenação por fato posterior ao início do cumprimento, faz-se nova unificação, desprezando-se o período já cumprido (§ 2º) (III)."
+ },
+ {
+  "hash": "1a9634db0c106fd1b5e5c520b5bafa17",
+  "correta": 2,
+  "explicacao": "Gabarito: C (I e III). I reproduz o art. 97, § 1º, do Código Penal (prazo indeterminado, enquanto não cessar a periculosidade, com mínimo de 1 a 3 anos). III reproduz o § 3º (desinternação ou liberação sempre condicional, restabelecendo-se a situação anterior se, antes de um ano, o agente praticar fato indicativo de periculosidade). II está errada: a perícia é feita ao fim do prazo mínimo e repetida de ANO EM ANO, ou a qualquer tempo, se o juiz determinar (§ 2º) — não semestralmente."
+ },
+ {
+  "hash": "433bbf90d9c5fad36a5c59834dea46d2",
+  "correta": 0,
+  "explicacao": "Gabarito: A (F – V – V). 1ª falsa: Caio é funcionário público e agiu prevalecendo-se do cargo; a falsidade ideológica tem a pena aumentada de um sexto (art. 299, parágrafo único, do Código Penal), não sendo a modalidade simples. 2ª verdadeira: o testamento particular equipara-se a documento público (art. 297, § 2º). 3ª verdadeira: o cartão de crédito ou débito equipara-se a documento particular (art. 298, parágrafo único)."
+ },
+ {
+  "hash": "75823e445b486028f1e00b621bbf454a",
+  "correta": 1,
+  "explicacao": "Gabarito: B (somente II). II reproduz o art. 79 do Código Penal. I está errada: no sursis especial (art. 78, § 2º), as condições que substituem a prestação de serviços ou a limitação de fim de semana são aplicadas CUMULATIVAMENTE, e não de forma alternativa. III está errada: a revogação é obrigatória só na condenação irrecorrível por crime DOLOSO (art. 81, I); a condenação por crime culposo ou contravenção (a pena privativa ou restritiva) gera revogação facultativa (§ 1º)."
+ },
+ {
+  "hash": "c9f144a2fb4b4fb58664844cd37e2f9d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O funcionário que concorre culposamente para o crime de outrem (aqui, o peculato doloso de João) comete peculato culposo (art. 312, § 2º, do Código Penal). No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta (§ 3º). Não há corrupção ativa ou passiva (A, B, C), e E troca as consequências."
+ },
+ {
+  "hash": "3017339a8c8eb84706f91c075a27892c",
+  "correta": 4,
+  "explicacao": "Gabarito: E (a incorreta). O art. 42 da Lei 11.343/2006 manda o juiz considerar, com preponderância sobre o art. 59 do Código Penal, a natureza e a quantidade da substância, a PERSONALIDADE e a CONDUTA SOCIAL do agente — não os antecedentes e as consequências do crime. As demais reproduzem a lei: isenção de pena pela dependência ou caso fortuito (art. 45) (A), colaboração premiada (art. 41) (B), encaminhamento para tratamento (art. 47) (C) e multas cumulativas, aumentáveis até o décuplo (art. 43, parágrafo único) (D)."
+ },
+ {
+  "hash": "88439428a2d14c6b52f48624a38f3615",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 7º da Lei Maria da Penha, causar dano emocional e diminuição da autoestima mediante constrangimento e manipulação é violência PSICOLÓGICA (inciso II), e reter documentos pessoais é violência PATRIMONIAL (inciso IV, que abrange retenção, subtração ou destruição de objetos, documentos e bens). Violência moral é calúnia, difamação ou injúria; física é a ofensa à integridade corporal."
+ },
+ {
+  "hash": "113afdc19b404c18092e9ba1f9b51165",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). O art. 298 do Código de Trânsito lista agravantes dos crimes de trânsito, entre elas: cometer a infração com dano potencial para duas ou mais pessoas ou com grande risco de grave dano patrimonial a terceiros (inciso I); sem possuir Permissão para Dirigir ou Carteira de Habilitação (inciso III); e sobre faixa de trânsito destinada a pedestres (inciso VII)."
+ },
+ {
+  "hash": "9f2f8cd51bfa498001cd95ecc72e4d2b",
+  "correta": 2,
+  "explicacao": "Gabarito: C (somente III). III reproduz o art. 22, § 3º, da Lei 9.605/1998 (proibição de contratar com o Poder Público e dele obter benefícios por até 10 anos). I e II trocam os conceitos: a SUSPENSÃO de atividades se aplica quando não forem obedecidas as disposições legais ou regulamentares de proteção ambiental (§ 1º); a INTERDIÇÃO, quando o estabelecimento funciona sem autorização, em desacordo com ela ou com violação de disposição legal (§ 2º)."
+ },
+ {
+  "hash": "dd5ec9b3653aaef6475c8c0c51d0ec08",
+  "correta": 2,
+  "explicacao": "Gabarito: C (V – V – F). 1ª verdadeira: é o art. 6º, X, do CPP (informações sobre filhos da pessoa presa). 2ª verdadeira: é o art. 7º (reprodução simulada, desde que não contrarie a moralidade ou a ordem pública). 3ª falsa: nos crimes de ação privada, os autos do inquérito são remetidos ao JUÍZO competente, onde aguardam a iniciativa do ofendido, ou são entregues ao requerente, mediante traslado (art. 19) — não permanecem na delegacia."
+ },
+ {
+  "hash": "42cd0f1a2b5e71a4cbb2d471c586f7cc",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A prisão temporária só cabe para os crimes do rol do art. 1º, III, da Lei 7.960/1989, que inclui roubo, extorsão, associação criminosa (antiga quadrilha ou bando) e tráfico de drogas, além dos hediondos e equiparados (art. 2º, § 4º, da Lei 8.072/1990). O incêndio simples (art. 250 do Código Penal) não está no rol, embora estejam outros crimes de perigo comum, como a epidemia e o envenenamento qualificados pela morte."
+ },
+ {
+  "hash": "ca0b216ccc5637560cec8c50b2d45891",
+  "correta": 0,
+  "explicacao": "Gabarito: A (V – F – V). 1ª verdadeira: reproduz o art. 326 do CPP (critérios para o valor da fiança). 2ª falsa: o afiançado não pode mudar de residência sem permissão nem ausentar-se por mais de OITO dias sem comunicar onde será encontrado (art. 328) — e não quinze. 3ª verdadeira: reproduz o art. 327 (dever de comparecer aos atos do inquérito, da instrução e ao julgamento, sob pena de quebra da fiança)."
+ },
+ {
+  "hash": "db707c894f308345893b81cb6a482f40",
+  "correta": 0,
+  "explicacao": "Gabarito: A (somente I). I reproduz o art. 120, caput, do CPP. II está errada: se duvidoso o direito do reclamante, o pedido é autuado em apartado com prazo de CINCO dias para a prova, e só o juiz criminal decide (art. 120, § 1º). III está errada: sobre o pedido de restituição será sempre ouvido o MINISTÉRIO PÚBLICO (§ 3º); a lei não exige a oitiva da autoridade policial."
+ },
+ {
+  "hash": "0ce38a507c2436d6f30ab54e5fa2e899",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 318 do CPP, a preventiva pode ser substituída por domiciliar para quem for maior de 80 anos (E); extremamente debilitado por doença grave (D); imprescindível aos cuidados especiais de pessoa menor de SEIS anos ou com deficiência; gestante; mulher com filho de até 12 anos incompletos (C); e homem único responsável pelos cuidados de filho de até 12 anos incompletos (A). B está errada ao falar em pessoa menor de doze anos."
+ },
+ {
+  "hash": "7ee85e6bd26cb1b0ceb355ee42dfa97b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Delegados de polícia não têm foro por prerrogativa de função (o STF declarou inconstitucionais previsões estaduais nesse sentido): Carlos é julgado em primeira instância. Membros do Ministério Público da União que oficiam perante tribunais são julgados pelo STJ nos crimes comuns (art. 105, I, “a”, da Constituição). Juízes estaduais são julgados pelo Tribunal de Justiça a que se vinculam (art. 96, III)."
+ },
+ {
+  "hash": "f9cbe17d69121b5512ed3e6a8b60ef8e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Da decisão que relaxa a prisão em flagrante cabe recurso em sentido estrito (art. 581, V, do CPP). Embargos infringentes e de nulidade atacam acórdão não unânime de segundo grau (A); agravo em execução é para decisões do juiz da execução (C); apelação cabe contra sentenças e decisões definitivas (D); e “recurso inominado” é termo dos Juizados Especiais Cíveis (E)."
+ },
+ {
+  "hash": "34f997440aabc87a55a7b97255b788a2",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). As três afirmativas reproduzem a Lei 9.099/1995: a autoridade policial lavra o termo circunstanciado e o encaminha imediatamente ao Juizado, com autor e vítima, requisitando os exames periciais necessários (art. 69, caput) (I); ao autor que for encaminhado ao Juizado ou assumir o compromisso de comparecer não se impõe flagrante nem se exige fiança (art. 69, parágrafo único) (II); e, não sendo possível a audiência preliminar imediata, designa-se data próxima, intimando-se quem faltar (arts. 70 e 71) (III)."
+ },
+ {
+  "hash": "d51bfc5c47c39a2e76668e1191310f43",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 229 do CPP, a acareação é admitida entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e ofendido, e entre ofendidos, sempre que divergirem em declarações sobre fatos ou circunstâncias relevantes. Os acareados são reperguntados para explicarem os pontos de divergência, reduzindo-se a termo o ato (parágrafo único). O juiz não descarta automaticamente as declarações (B), e o fato de o acusado não prestar compromisso não impede o ato (C, D, E)."
+ },
+ {
+  "hash": "709e141f095dee40942b9da908b7c799",
+  "correta": 3,
+  "explicacao": "Gabarito: D (II e III). II reproduz o art. 28-A, § 4º, do CPP (audiência de homologação para verificar a voluntariedade, ouvindo o investigado com seu defensor, e a legalidade). III reproduz o § 9º (a vítima é intimada da homologação e do descumprimento). I está errada: se o juiz considerar as condições inadequadas, insuficientes ou abusivas, devolve os autos ao MINISTÉRIO PÚBLICO para que reformule a proposta, com concordância do investigado e do defensor (§ 5º); a remessa ao órgão superior é a via do investigado diante da recusa do MP (§ 14)."
+ },
+ {
+  "hash": "3867f55a8f77d68843e48666aa2e52e8",
+  "correta": 1,
+  "explicacao": "Gabarito: B (V – F – V). 1ª verdadeira: é o conceito do art. 8º da Lei 12.850/2013. 2ª falsa: o retardamento da intervenção é previamente COMUNICADO ao juiz competente, que, se for o caso, estabelece seus limites e comunica o MP (art. 8º, § 1º); não depende de autorização judicial. 3ª verdadeira: com transposição de fronteiras, o retardamento só pode ocorrer com a cooperação das autoridades dos países do provável itinerário ou destino do investigado (art. 9º)."
+ },
+ {
+  "hash": "22d911b4da8ebdc2a493868a937f8fd8",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Roubo com emprego de arma de fogo de uso restrito é crime hediondo (art. 1º, II, “b”, da Lei 8.072/1990). Na redação do art. 112 da LEP dada pela Lei 13.964/2019, vigente na data do crime e da prova, o condenado primário por crime hediondo ou equiparado progride após cumprir 40% da pena (inciso V); 50% era a fração do hediondo com resultado morte, se primário (VI, “a”), e 60% e 70%, a dos reincidentes. Atenção: a Lei 15.402/2026 reescreveu o art. 112, com novas frações; confira a regra vigente e a eventual retroatividade mais benéfica."
+ },
+ {
+  "hash": "c0c89bd45466d1d19880053e4a06e2d9",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). O art. 11 da Lei Maria da Penha determina que, no atendimento à mulher em situação de violência, a autoridade policial deve, entre outras providências: encaminhar a ofendida ao hospital ou posto de saúde e ao IML (inciso II) (III); fornecer transporte para ela e seus dependentes para abrigo ou local seguro, quando houver risco de vida (inciso III) (II); e acompanhá-la para assegurar a retirada de seus pertences do local da ocorrência ou do domicílio familiar, se necessário (inciso IV) (I)."
+ },
+ {
+  "hash": "db0111811e7eac09e95ae9ef634be0f8",
+  "correta": 0,
+  "explicacao": "Gabarito: A (a incorreta). Pelo art. 25, § 1º, da Lei 9.605/1998 (redação da Lei 13.052/2014), os animais apreendidos serão PRIORITARIAMENTE libertados em seu hábitat ou, sendo isso inviável ou não recomendável por questões sanitárias, entregues a jardins zoológicos, fundações ou entidades assemelhadas. A inverte a ordem. As demais reproduzem o art. 25: produtos perecíveis e madeiras são avaliados e doados (B); produtos não perecíveis da fauna são destruídos ou doados (C); instrumentos são vendidos, garantida a descaracterização por reciclagem (D); e produtos e instrumentos são apreendidos com lavratura de autos (E)."
+ },
+ {
+  "hash": "1240821e4e06e671c2441f672c15df1a",
+  "correta": 1,
+  "explicacao": "Gabarito: B (somente II). II reproduz o art. 62 da Lei 11.343/2006 (uso dos bens apreendidos pelos órgãos de polícia judiciária, militar e rodoviária, com autorização judicial, ouvido o MP e com prévia avaliação). Segundo o gabarito, I erra o prazo da comunicação ao juízo, que deve ser imediata, e III erra o destinatário: o juízo cientifica o órgão gestor do Funad (e não o Ministério Público) para avaliar, em 10 dias, o interesse público na utilização dos bens."
+ },
+ {
+  "hash": "a3561cb8406f4a84f2c607e3c0ca1e37",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 37 da Convenção Americana, os membros da Comissão são eleitos por quatro anos e só podem ser reeleitos uma vez, expirando ao cabo de dois anos o mandato de três dos membros designados na primeira eleição. A Comissão tem SETE membros (art. 34) (C); não pode haver dois nacionais do mesmo Estado (art. 37.2) (B); cada governo pode propor até TRÊS candidatos (art. 36.2) (E); e as vagas não decorrentes da expiração do mandato são preenchidas pelo Conselho Permanente da OEA (art. 38) (A)."
+ },
+ {
+  "hash": "ac3738a142c31aa2eab67245e2328417",
+  "correta": 4,
+  "explicacao": "Gabarito: E (a incorreta). O art. 11.2 da Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW) prevê: proibir a demissão por gravidez ou licença-maternidade e a discriminação pelo estado civil (A); implantar licença-maternidade remunerada sem perda do emprego e benefícios (B); estimular serviços sociais de apoio, especialmente creches (C); e dar proteção especial à gestante em trabalhos prejudiciais (D). A Convenção não menciona uma “licença de lactação” após a licença-maternidade."
+ },
+ {
+  "hash": "32f39acb6f1a360f25f781b1d4b04ebd",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 52 da Convenção Americana sobre Direitos Humanos, a Corte Interamericana compõe-se de SETE juízes, nacionais dos Estados-membros da OEA, eleitos a título pessoal entre juristas da mais alta autoridade moral e reconhecida competência em direitos humanos, que reúnam as condições para as mais elevadas funções judiciais conforme a lei do Estado de que sejam nacionais ou do Estado que os propuser. As demais erram o número de juízes."
+ },
+ {
+  "hash": "6eda1c597af77ca0cf66df21b37501d8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O caso Amrhein e outros foi julgado pela Corte Interamericana contra a Costa Rica (2018), não contra o Brasil. Escher (interceptação telefônica de trabalhadores rurais), Ximenes Lopes (morte em clínica psiquiátrica — a primeira condenação do Brasil), Nogueira de Carvalho (morte de advogado defensor de direitos humanos) e Herzog (morte do jornalista Vladimir Herzog na ditadura) são casos brasileiros."
+ },
+ {
+  "hash": "f4230366a86ade55b04bf9a06eaff2a9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 2º da Lei 9.474/1997, os efeitos da condição de refugiado se estendem ao cônjuge, ascendentes, descendentes e demais membros do grupo familiar que dependam economicamente do refugiado, desde que se encontrem no território nacional. As demais são causas de EXCLUSÃO do art. 3º: já ter proteção de outro organismo da ONU que não o ACNUR (B); ter direitos e obrigações de nacional brasileiro (C); ter cometido crimes contra a paz, de guerra, contra a humanidade, hediondos, terrorismo ou tráfico (D); ou atos contrários aos fins e princípios da ONU (E)."
+ },
+ {
+  "hash": "3ca26bec3e419ec890e7c3e99012a58f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Agenda 2030 (“Transformando Nosso Mundo”), adotada em 2015 pela Assembleia Geral da ONU, é um plano de ação global com 17 Objetivos de Desenvolvimento Sustentável e 169 metas, voltado à erradicação da pobreza e à promoção de vida digna para todos, dentro dos limites do planeta. Não tem 20 ou 10 objetivos (A, E), não é restrita à África, às Américas ou à Amazônia, nem é compromisso do G20 ou só do Brasil (B, D)."
+ },
+ {
+  "hash": "1b7855116affe7ae2e22d1cac0f7fe13",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O Programa Nacional de Direitos Humanos (PNDH-3, Decreto 7.037/2009) tem seis eixos orientadores: Interação democrática entre Estado e sociedade civil; Desenvolvimento e direitos humanos; Universalizar direitos em um contexto de desigualdades; Segurança pública, acesso à justiça e combate à violência; Educação e cultura em direitos humanos; e Direito à memória e à verdade. “Promoção integral da saúde pública” não é eixo do programa."
+ },
+ {
+  "hash": "0fc08230dc125c637a7c32bfa56a351b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 109, § 5º, da Constituição (EC 45/2004) permite ao Procurador-Geral da República, nas hipóteses de grave violação de direitos humanos e para assegurar o cumprimento de obrigações de tratados, suscitar perante o STJ o incidente de deslocamento de competência para a Justiça Federal. A descreve o mandado de segurança, não a ação civil pública; B, o habeas data, não o mandado de injunção; C exige três quintos, não maioria; e E descreve o habeas corpus, não o mandado de segurança."
+ },
+ {
+  "hash": "ffbc6139b15882af8d91c758293791fc",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Foram aprovados pelo rito do art. 5º, § 3º, da Constituição, com status de emenda: a Convenção sobre os Direitos das Pessoas com Deficiência e seu Protocolo Facultativo (Decreto 6.949/2009), o Tratado de Marraqueche (Decreto 9.522/2018) e, depois, a Convenção Interamericana contra o Racismo (Decreto 10.932/2022). A Convenção Americana, as convenções contra a tortura e sobre a criança, a Convenção de Belém do Pará e os Pactos de 1966 têm status supralegal (A, C, D, E)."
+ },
+ {
+  "hash": "b26ba49f33c40550481153f1ba31115c",
+  "correta": 2,
+  "explicacao": "Gabarito: C (a incorreta). A Convenção sobre os Direitos das Pessoas com Deficiência proíbe a discriminação baseada na deficiência, mas determina que as medidas específicas necessárias para acelerar ou alcançar a igualdade de fato NÃO serão consideradas discriminatórias (art. 5.4). As demais estão de acordo com a Convenção: proteção e empoderamento das mulheres com deficiência (art. 6) (A); princípios da dignidade, autonomia e independência (art. 3) (B); dever de revogar normas e práticas discriminatórias (art. 4) (D); e igual proteção legal contra a discriminação (art. 5.2) (E)."
+ },
+ {
+  "hash": "8b70194d9730a93c4aae12a2c3ee5efb",
+  "correta": 3,
+  "explicacao": "Gabarito: D (3 – 4 – 5 – 1 – 2). A arcada dentária permite a identificação comparativa com registros odontológicos (3). Ossos longos como o fêmur e os do pé servem à estimativa de estatura (4). Unhas e cabelos acumulam substâncias e servem a estudos toxicológicos (5). A extremidade esternal do quarto arco costal é usada na estimativa da idade (1). O processo mastoide, maior e mais robusto no homem, ajuda a determinar o sexo (2)."
+ },
+ {
+  "hash": "334654415742b19c14b3e1fc60545c79",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Body packer é quem transporta drogas em cápsulas ingeridas (estômago e intestino); body pusher (ou stuffer, em algumas classificações) é quem as introduz em cavidades naturais, como ânus e vagina — por isso A e D invertem os conceitos. Em ambos os casos, o rompimento de uma cápsula pode causar intoxicação maciça e morte por overdose. Envenenamento e intoxicação são energias de ordem química, e nem a intoxicação é sempre intencional nem o envenenamento costuma ser acidental (B, C)."
+ },
+ {
+  "hash": "d600f693cb814811b0788aed4dd590f3",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). A battered child syndrome (síndrome da criança espancada), também chamada síndrome de Silverman (Kempe e Silverman), abrange formas de violência contra a criança, como agressões, negligência, abandono e abuso sexual (I), e tem como marca radiológica fraturas em diferentes estágios de consolidação, indicando agressões repetidas (II). A síndrome do bebê sacudido (shaken baby) provoca lesões cerebrais, com hemorragias por ruptura de pequenos vasos (III)."
+ },
+ {
+  "hash": "bf4cb5bd064433ffd0e046ea96c9b424",
+  "correta": 3,
+  "explicacao": "Gabarito: D (F – F – V). 1ª falsa: o sinal (figuras) de Lichtenberg é o desenho arboriforme na pele causado pelo RAIO (fulminação), não a marca de saída da corrente. 2ª falsa: fulminação é a ação da eletricidade natural (raio); a vítima presa a fio de alta tensão sofre eletroplessão, pela eletricidade industrial. 3ª verdadeira: a marca elétrica de Jellinek é a lesão típica do ponto de entrada da corrente elétrica industrial."
+ },
+ {
+  "hash": "38fbaea0738e999761384b64a3963ccb",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Se o agressor tem azoospermia (ausência de espermatozoides no sêmen, como após vasectomia), a pesquisa de espermatozoides será negativa, embora tenha havido ejaculação; por isso se usam marcadores como PSA e fosfatase ácida, presentes no líquido seminal (A erra). Espermatozoides podem ser encontrados por vários dias, não só 24 horas (C), o material para DNA pode ser colhido além de 48 horas e em outros locais (pele, roupas, outras cavidades) (B, E)."
+ },
+ {
+  "hash": "95a06bdf7b5c336208ab1f62ce01ee71",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Luigi Ferrajoli formulou a teoria do garantismo penal (“Direito e Razão”); Günther Jakobs elaborou o Direito Penal do Inimigo, que distingue o tratamento do cidadão e do inimigo; e Louk Hulsman é um dos principais nomes do abolicionismo penal, ao lado de Nils Christie e Thomas Mathiesen."
+ },
+ {
+  "hash": "3d2009264c06664b16812e3b4bd281a0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Vitimização terciária é a estigmatização e o abandono impostos à vítima pelo meio social (família, comunidade) após o crime. A vitimização primária decorre do próprio crime; a secundária, do sistema de justiça (D descreve a secundária). Na síndrome de Estocolmo, a vítima desenvolve afeto pelo agressor (B a atribui à de Londres); na síndrome de Londres, a vítima adota postura de confronto e desobediência; e a síndrome da mulher de Potifar é a falsa acusação de crime sexual por quem foi rejeitada (A, C trocam os conceitos)."
+ },
+ {
+  "hash": "0cb0209f6df62da07436f68d7d8b3f86",
+  "correta": 3,
+  "explicacao": "Gabarito: D (V – F – V). 1ª verdadeira: para a Escola Clássica, o crime é um ente jurídico, violação do direito. 2ª falsa: Cesare Beccaria é o principal nome da Escola Clássica; os positivistas são Lombroso, Ferri e Garofalo. 3ª verdadeira: a Criminologia Crítica incorporou as contribuições do labelling approach (etiquetamento), somando-lhes a análise das estruturas econômicas e de poder."
+ },
+ {
+  "hash": "e1ba2482f7c503c06e0b233a82d7d038",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Criminologia Queer questiona a heteronormatividade e a cisnormatividade presentes no sistema penal e nos próprios estudos criminológicos, analisando a violência contra a população LGBTQIA+ e a criminalização de suas identidades. A Criminologia Feminista foca o gênero e a mulher; a Cultural, os significados culturais do crime; a Radical, as relações de classe; e a Racial, o racismo no sistema penal."
+ },
+ {
+  "hash": "7f62fa8265566a36f856005823d28912",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A Criminologia Clínica aplica conhecimentos e métodos médico-psicológicos ao estudo individual do condenado, para diagnóstico, prognóstico e tratamento, visando à prevenção da reincidência (como no exame criminológico). B descreve o objeto da Criminologia em geral; C, a criminologia voltada ao racismo; D, a criminologia da reação social; e E, ideias de Lombroso e da Escola Positiva."
+ },
+ {
   "hash": "565b8522fa9627251c478e8fe93f3018",
   "correta": 1,
   "explicacao": "Gabarito: B. Em “Nosso objetivo é dominar o mundo, como a Microsoft”, “dominar o mundo” não é literal: é uma hipérbole (exagero) para indicar liderança de mercado, reforçada pela comparação com a empresa. Segundo a banca, as demais são máximas e opiniões expressas em linguagem denotativa, que afirmam juízos sobre trabalho, dinheiro, povo e patrimônio sem recurso figurado central."
