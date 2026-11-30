@@ -6624,6 +6624,486 @@
   "explicacao": "Gabarito: A. A Agenda 2030, adotada pela Assembleia Geral da ONU em 2015, tem 17 Objetivos de Desenvolvimento Sustentável e 169 metas, integrados e indivisíveis, que articulam as dimensões social, econômica, ambiental e institucional, com o lema de “não deixar ninguém para trás”. Os ODS não substituem tratados de direitos humanos (B), não são só ambientais (C), aplicam-se a todos os países (D) e não são juridicamente vinculantes nem preveem sanções (E)."
  },
  {
+  "hash": "1c092ecea60c12e01043619ccfed05ca",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 30 do Código Penal, as circunstâncias e condições de caráter pessoal não se comunicam, SALVO quando elementares do crime. No infanticídio (art. 123), ser a mãe e agir sob influência do estado puerperal são elementares do tipo: comunicam-se ao terceiro que delas tem conhecimento. Assim, Cláudio, que executou a asfixia ciente da condição de Marta, responde por infanticídio em coautoria com ela. A e E negam a comunicabilidade; B ignora o tipo especial; e em D Cláudio não é mero partícipe, pois executou o núcleo do tipo."
+ },
+ {
+  "hash": "80546fd91ae59700aab994f0501b0aa9",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Para o STF (HC 84.412), a insignificância, que exclui a tipicidade material, exige: mínima ofensividade da conduta, nenhuma periculosidade social da ação, reduzido grau de reprovabilidade do comportamento e inexpressividade da lesão jurídica. Não é aplicação automática pelo valor (B): a reincidência, segundo STF e STJ, não impede por si só o reconhecimento, mas deve ser sopesada no caso concreto. A insignificância não é causa de exclusão da ilicitude (A); a adequação social não se aplica a furto (D); e a fragmentariedade significa justamente que o Direito Penal tutela só as lesões mais graves (E)."
+ },
+ {
+  "hash": "e9fe8ff5ca31685a12e46d8f6fc0fd1f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo princípio da legalidade (art. 5º, XXXIX, da Constituição e art. 1º do Código Penal), não há crime sem lei anterior que o defina. A analogia in malam partem é vedada no Direito Penal: se a conduta (interferência eletromagnética) não corresponde ao tipo (invasão de sistema informático), não pode ser enquadrada nele, mesmo diante de lacuna (A, B). Interpretação extensiva que amplie o tipo em prejuízo do réu esbarra no mesmo limite (C), e os costumes não criam crimes (E)."
+ },
+ {
+  "hash": "5b41e97e730fa232605e6c68606f1cdb",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O peculato-apropriação (art. 312 do Código Penal) contém todos os elementos da apropriação indébita (art. 168) mais elementos especializantes: o agente é funcionário público e tem a posse do bem em razão do cargo. Pelo princípio da especialidade, aplica-se só o peculato. Há uma única conduta e um único crime: não há concurso material ou formal (A, C), consunção (D) ou subsidiariedade (E)."
+ },
+ {
+  "hash": "0633ca09b261c0465b0bd95e5da6a17e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O rompimento da porta foi o meio para a subtração e já é a qualificadora do furto (art. 155, § 4º, I, do Código Penal). Pelo princípio da consunção, o dano, crime-meio, é absorvido pelo furto qualificado; puni-lo de novo seria bis in idem. Não há concurso material ou formal (A, D) nem crimes autônomos (E), e a especialidade não leva a aplicar só o dano (C)."
+ },
+ {
+  "hash": "07fdaef1c637b8e536666f5a12e77d4d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O perigo para a vida ou saúde de outrem (art. 132 do Código Penal) é expressamente subsidiário: aplica-se “se o fato não constitui crime mais grave”. Como os disparos visaram apenas João, com dolo de matar, e não houve risco concreto a terceiros, prevalece a tentativa de homicídio, sem dupla imputação (A, C, E). O crime menos grave jamais absorve o mais grave (B)."
+ },
+ {
+  "hash": "95a74ad8820c4cca82fa78207aa11722",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 33 da Lei 11.343/2006 é tipo misto alternativo (de conteúdo variado): praticar vários verbos (adquirir, transportar, ter em depósito) no mesmo contexto fático e em relação à mesma droga configura um único crime. Não há concurso material ou formal (A, B), e a questão não é de especialidade ou consunção (C, D), mas de alternatividade."
+ },
+ {
+  "hash": "37c5eb02ecf0116169a5b647b044c3eb",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A lei penal mais benéfica retroage (art. 5º, XL, da Constituição e art. 2º, parágrafo único, do Código Penal) e tem ultratividade: a lei intermediária mais favorável aplica-se mesmo que revogada depois por lei mais severa, que não pode retroagir. Assim, aplica-se a segunda lei (2 a 6 anos). Não se aplica a lei do tempo da sentença (A, D), não é vedada a retroatividade benéfica (B), e a combinação de leis (lex tertia) é rejeitada pela jurisprudência (Súmula 501 do STJ) (E)."
+ },
+ {
+  "hash": "c7f21dc9c2f64b4c36a1bc21ba2aa8e0",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Ter em depósito droga é crime permanente: a consumação se prolonga enquanto dura a conduta. Pela Súmula 711 do STF, a lei penal mais grave aplica-se ao crime continuado ou permanente se sua vigência é anterior à cessação da continuidade ou da permanência. Como a permanência só cessou em março de 2026, aplica-se a lei nova, mais severa (A, D erram). Não há atipicidade (C), e a lei penal não segue a regra do tempus regit actum processual (E)."
+ },
+ {
+  "hash": "edc31541649f5d90b2f7cf67eee2482d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Crime praticado no estrangeiro por brasileiro sujeita-se à lei brasileira por extraterritorialidade CONDICIONADA (art. 7º, II, “b”, do Código Penal — personalidade ativa), desde que presentes, cumulativamente, as condições do § 2º: entrar o agente no território nacional; ser o fato punível também no país em que foi praticado; estar o crime entre os que a lei brasileira autoriza a extradição; não ter sido absolvido nem cumprido pena no exterior; e não ter sido perdoado nem extinta a punibilidade. Não é hipótese incondicionada (B, D), e o princípio do pavilhão se refere a embarcações e aeronaves (D)."
+ },
+ {
+  "hash": "ef91fab9fadd5d0fcafbdcb3c4b09857",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pela teoria da imputação objetiva, só se imputa o resultado a quem criou ou incrementou um risco juridicamente proibido que se realizou no resultado. Marcos agiu no estrito cumprimento do dever legal, de forma técnica, sem lesão e sem poder prever a cardiopatia: não criou risco proibido, e a conduta é atípica. Não há homicídio culposo por mera causalidade física (A), nem preterdolo (D). A cardiopatia é causa preexistente RELATIVAMENTE independente, e não superveniente (B) ou absolutamente independente (E)."
+ },
+ {
+  "hash": "410fe63b984f13523edb977bd874692f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 13, § 1º, do Código Penal, a causa superveniente relativamente independente que, por si só, produz o resultado exclui a imputação dele; o agente responde pelos atos já praticados. O incêndio no hospital, causado por curto-circuito, não é desdobramento natural do ferimento (diferente de uma infecção hospitalar ou erro cirúrgico): rompe o nexo quanto à morte, e Tício responde por homicídio tentado. A aplica a equivalência pura, afastada pelo § 1º; C trata o incêndio como previsível; B fala em causa absolutamente independente, mas a vítima só estava no hospital por causa do disparo."
+ },
+ {
+  "hash": "340c2ca32025173bbfb447f941e55a37",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na ação penal privada vigora a indivisibilidade (art. 48 do CPP): a queixa contra um dos autores obriga ao processo de todos. A omissão deliberada de Tício caracteriza renúncia tácita, e a renúncia em relação a um dos autores se estende a todos (art. 49 do CPP), extinguindo a punibilidade de ambos (art. 107, V, do Código Penal). O MP não pode aditar a queixa para incluir querelado (A) nem oferecer denúncia (E); a indivisibilidade vale para a ação privada propriamente dita (C); e o perdão concedido a um aproveita a todos que o aceitarem (D)."
+ },
+ {
+  "hash": "f97b117580571f7a061cbd1e65723e3c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Ricardo cometeu corrupção passiva (art. 317 do Código Penal) e, depois, praticou novos atos para ocultar e dissimular a origem dos valores — compra simulada de quadros com notas falsas e revenda no exterior: é lavagem de dinheiro (Lei 9.613/1998), admitida a autolavagem pelo autor do crime antecedente, em concurso material. A ocultação não é mero exaurimento (A) nem há consunção (E). Amanda agiu com dolo, e não existe lavagem culposa (B). A lavagem é autônoma e não depende de condenação prévia pelo crime antecedente (art. 2º, II) (D)."
+ },
+ {
+  "hash": "075e73159468307856902d63266b5c57",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo o gabarito, a conduta corresponde ao crime de domínio social estruturado, introduzido na legislação de combate às organizações criminosas ultraviolentas: associar-se para, com violência ou grave ameaça armada, impor controle territorial ou social sobre comunidades — com barricadas, cobrança de “taxas” e coação de moradores. O tipo não exige número mínimo de quatro integrantes, próprio da organização criminosa comum (A), nem crime hediondo (B), não exige expulsar as forças de segurança por certo tempo (C), e não se cumula com a organização criminosa comum pelo mesmo fato (D)."
+ },
+ {
+  "hash": "2bc335faecf5e26583abe0e8aab8456f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) exige, cumulativamente, primariedade, bons antecedentes, não dedicação a atividades criminosas e não integração em organização criminosa. A dedicação a atividades criminosas pode ser demonstrada por outros elementos concretos — aqui, transportes mensais remunerados por cerca de um ano, comprovados por interceptações —, sem necessidade de condenação definitiva (D, E). A ausência de vínculo com organização não basta (A), e os requisitos são cumulativos, não exemplificativos (B)."
+ },
+ {
+  "hash": "0369b975f473c11b75823dbd24ab95cb",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O crime de poluição do art. 54 da Lei 9.605/1998 (“causar poluição de qualquer natureza em níveis tais que resultem ou possam resultar em danos à saúde humana”) é, segundo o STJ, formal e de perigo abstrato: basta a potencialidade do dano, e a materialidade pode ser provada por outros meios, dispensando perícia específica. Por isso A, C e D estão erradas. Também não prevalece a contravenção de perturbação do sossego, pois a conduta se ajusta ao crime ambiental, mais amplo e grave (E)."
+ },
+ {
+  "hash": "f57ed25fbc270418edff24a4e60c48e3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 122, § 7º, do Código Penal, se a instigação ao suicídio ou à automutilação resulta em morte e a vítima é menor de 14 anos (ou não tem discernimento, ou não pode oferecer resistência), o agente responde por HOMICÍDIO (art. 121). Luana tinha 13 anos: Thiago responde por homicídio, qualificado por ser a vítima menor de 14 anos (art. 121, § 2º, IX, incluído pela Lei 14.344/2022). Não se aplica o art. 122 com aumento pela internet (A, E), e houve dolo, não culpa (C)."
+ },
+ {
+  "hash": "f4bf1f85e0fe61f9231bc6505c4aceb9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Genivaldo já tinha o dolo de se apoderar do carro ANTES de obter a posse, e a conseguiu enganando a locadora com documentos falsos: é estelionato (art. 171 do Código Penal), em que a vítima entrega o bem por estar em erro. Na apropriação indébita, o dolo surge depois de a posse ser legitimamente obtida (B, D). No furto mediante fraude, a fraude serve para burlar a vigilância e subtrair, sem entrega voluntária (C). E há crime, não mero ilícito civil (E)."
+ },
+ {
+  "hash": "d40e8e80c80dae399cc993c9e701e8b8",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O crime de frustração do caráter competitivo de licitação (art. 337-F do Código Penal, incluído pela Lei 14.133/2021) consiste em frustrar ou fraudar, mediante ajuste, combinação ou qualquer expediente, o caráter competitivo do certame, com o intuito de obter vantagem. É crime FORMAL: consuma-se com a fraude, independentemente da homologação, do contrato ou da vantagem efetivamente obtida (B). Todas as empresas que participaram do conluio respondem (A). Há tipo penal específico, o que afasta a atipicidade (C) e o estelionato (D)."
+ },
+ {
+  "hash": "ff692759e7bc1bf273769cfc88e80e1b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF (Tema 1.068) fixou que a soberania dos veredictos do Tribunal do Júri autoriza a execução imediata da pena imposta pelo conselho de sentença, independentemente do total da pena, ainda que caiba apelação. Fora do Júri, a presunção de inocência impede a execução antes do trânsito em julgado (ADCs 43, 44 e 54) (A). Algemas são exceção, inclusive no Júri (Súmula Vinculante 11 e art. 474, § 3º, do CPP) (B); o ônus da acusação não se inverte por despacho (C); e a garantia vale para todos os acusados (D)."
+ },
+ {
+  "hash": "c448ac90b6497d3af78e768ee33b8076",
+  "correta": 0,
+  "explicacao": "Gabarito: A (I e II). I está correta: a prisão temporária é decretada pelo juiz, por representação da autoridade policial ou requerimento do MP, por 5 dias prorrogáveis por mais 5 (art. 2º da Lei 7.960/1989), e por 30 dias prorrogáveis por igual período nos crimes hediondos e equiparados (art. 2º, § 4º, da Lei 8.072/1990). II reproduz o art. 2º, § 7º, da Lei 7.960/1989. III está errada: o crime deve estar no rol do art. 1º, III, da Lei 7.960 (não basta pena de reclusão), e garantia da ordem pública e da ordem econômica são fundamentos da prisão PREVENTIVA, não da temporária."
+ },
+ {
+  "hash": "2588aa6d85dea61b426a52a3b20f64d6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A autoridade policial NÃO pode mandar arquivar autos de inquérito (art. 17 do CPP), mesmo que conclua pela atipicidade ou pela insignificância. Deve concluir a investigação com relatório e remeter os autos ao juiz ou, onde houver tramitação direta, ao Ministério Público, a quem cabe decidir sobre o arquivamento. O arquivamento não é feito pelo Secretário de Segurança (C), não há acautelamento até a prescrição (D), e o desindiciamento não é a providência indicada (E)."
+ },
+ {
+  "hash": "46010d7eea9b0f82d8dfa6eba32dc3a2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 226 do CPP, quem fará o reconhecimento descreve antes a pessoa, e o suspeito é colocado, se possível, ao lado de outras pessoas semelhantes. Para o STJ (HC 598.886) e a Resolução CNJ 484/2022, o procedimento é de observância obrigatória, inclusive em juízo (E erra), e o reconhecimento fotográfico é admitido se seguir as mesmas cautelas, não sendo vedado (B). A exibição de álbuns de suspeitos sem esses cuidados (A) e a show-up de foto única (D) são inválidas por induzirem a vítima."
+ },
+ {
+  "hash": "598e771f13b9cd1d6866477dcc651279",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 2º, § 6º, da Lei 12.830/2013, o indiciamento é privativo do delegado de polícia e se dá por ato fundamentado, mediante análise técnico-jurídica do fato, indicando autoria, materialidade e circunstâncias. O inquérito é inquisitivo, sem contraditório obrigatório nas oitivas (A). A denúncia anônima pode embasar diligências preliminares que levem à instauração (B). O advogado tem acesso aos elementos já documentados (Súmula Vinculante 14), sem esperar o fim da investigação (C). E o ANPP é proposto pelo Ministério Público, não pelo delegado (E)."
+ },
+ {
+  "hash": "d871b14758d40837900b1d8ab5c4fc4e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo a banca, prints de conversas de WhatsApp apresentados pelo próprio interlocutor são prova documental válida — não se trata de interceptação, que dependeria de ordem judicial (D) —, desde que corroborados por outros elementos, como o depoimento de quem os entregou. Por serem facilmente manipuláveis, não gozam de presunção de autenticidade nem transferem à defesa o ônus de provar a falsidade (C), e sua força isolada é limitada (E). B exige o arquivo original como condição de validade, o que a banca não adotou. (O início do enunciado traz um resto de texto da questão anterior do caderno.)"
+ },
+ {
+  "hash": "dd63976b5132e03dd1ea78bdb3047d08",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 482, parágrafo único, do CPP, os quesitos são redigidos pelo juiz presidente com base na pronúncia ou nas decisões posteriores que julgaram admissível a acusação, no interrogatório e nas alegações das partes. O protesto por novo júri foi extinto em 2008 (A). Os jurados votam sem discutir a causa entre si — vigora a incomunicabilidade (B). A acusação fica limitada à pronúncia (art. 476), sem acrescentar qualificadora (C). Na desclassificação para crime não doloso contra a vida, o próprio juiz presidente profere a sentença (art. 492, § 1º) (E)."
+ },
+ {
+  "hash": "c4c585aa54fc82b7b3fae04abc8fd6d5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Embora intimado como testemunha, Tício era, na prática, investigado, e foi advertido do dever de dizer a verdade sem ser informado do direito ao silêncio e de não se autoincriminar (art. 5º, LXIII, da Constituição). Suas declarações são ilícitas, e a busca na casa de Caio, obtida exclusivamente a partir delas, é ilícita por derivação (teoria dos frutos da árvore envenenada, art. 157, § 1º, do CPP), ainda que autorizada pelo juiz (B, C, E). O juiz das garantias é competente para deferir busca e apreensão na investigação (D)."
+ },
+ {
+  "hash": "4d9da74a0ca3e638efd8cdc36e36f678",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Aborto com resultado morte é crime doloso contra a vida, da competência do Tribunal do Júri, fixada pelo lugar da consumação (art. 70 do CPP): município DELTA. O foro do prefeito no Tribunal de Justiça (art. 29, X, da Constituição), segundo o STF (AP 937), só alcança crimes cometidos durante o mandato E relacionados às funções do cargo — o que não é o caso de um aborto da namorada. Assim, prefeito e médico são julgados pelo Júri de DELTA (A, B, C erram). Não há vara de gênero competente para crime doloso contra a vida (D)."
+ },
+ {
+  "hash": "04ce19159c23b204924c423dfd439052",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 212 do CPP, as perguntas são feitas pelas partes diretamente à testemunha; o juiz indefere as impertinentes e pode complementar a inquirição sobre pontos não esclarecidos. Se surge elementar não contida na denúncia, cabe ao MP aditá-la (mutatio libelli, art. 384), não ao juiz corrigi-la de ofício (A). Após a Lei 13.964/2019, o juiz não decreta cautelares pessoais de ofício (arts. 282, § 2º, e 311) (B). O juiz pode determinar diligências para dirimir dúvida relevante (art. 156, II) (D). E, com o juiz das garantias, quem atua na investigação não julga a ação penal, não havendo prevenção nesse sentido (E)."
+ },
+ {
+  "hash": "b3d34a5ecefaa44d18f121dda2bf2f59",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 10 do CPP, o inquérito deve terminar em 10 dias se o indiciado estiver preso e em 30 dias se estiver solto; nesse caso, quando o fato for de difícil elucidação, a autoridade pode requerer ao juiz a devolução dos autos para novas diligências, no prazo que ele fixar (§ 3º). Como João está solto e não há regra especial para o estelionato, aplica-se o prazo de 30 dias, sem prorrogação fixa “por igual período” (C)."
+ },
+ {
+  "hash": "4abe14b016dd4ece4ef5d0e13e88920c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Três dias depois do roubo, sem perseguição, Tício não está em flagrante de roubo: não há flagrante próprio, impróprio (perseguição logo após) nem presumido (encontrado logo depois com objetos do crime) (A, B, D). Mas conduzir veículo produto de crime pode configurar receptação (art. 180 do Código Penal), crime permanente na modalidade “conduzir” ou “ocultar”; se o delegado entender haver indícios de que ele sabia da origem ilícita, lavra o flagrante por receptação. O delegado lavra o auto; a audiência de custódia vem depois (E)."
+ },
+ {
+  "hash": "a61060797345ae4aad7198558670a15f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 4º, § 6º, da Lei 12.850/2013 admite acordo firmado entre o delegado, o investigado e seu defensor, com a manifestação do Ministério Público, e o STF (ADI 5.508) reconheceu essa legitimidade do delegado. As negociações não ocorrem em audiência judicial; o juiz não participa delas (A). O colaborador renuncia ao direito ao silêncio nos depoimentos e presta compromisso de dizer a verdade (§ 14) (C). Na homologação, o juiz DEVE ouvir sigilosamente o colaborador, com seu defensor (§ 7º) (D). E nenhuma cautelar, recebimento de denúncia ou condenação pode se basear só nas declarações do colaborador (§ 16) (E)."
+ },
+ {
+  "hash": "0f3b0d12ee5756ba39a668964590b612",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Sem recurso da acusação, a apelação da defesa devolve ao tribunal o conhecimento da causa em tudo o que possa beneficiar o réu: ele pode absolver, reduzir a pena ou reconhecer nulidade favorável de ofício, sem se limitar ao pedido (B). É vedada a reformatio in pejus: o tribunal não pode agravar a pena em recurso exclusivo da defesa (art. 617 do CPP) (C). A exigência de recolhimento à prisão para apelar foi abolida, e a fuga não gera deserção (Súmula 347 do STJ) (D). Cabe, sim, apelação da sentença condenatória (art. 593, I) (E)."
+ },
+ {
+  "hash": "d3d9ed7124f9e764101ca48e9874be86",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Quando os vestígios desaparecem, o exame de corpo de delito pode ser feito de forma indireta, com base em prontuários e relatórios médicos do atendimento no dia dos fatos, e a prova testemunhal pode suprir a falta (art. 167 do CPP). A materialidade continua demonstrável (A). O médico da clínica não é nomeado perito retroativamente (B). Nos crimes que deixam vestígios, a confissão não supre o exame (art. 158) (D), e a palavra da vítima, embora tenha especial relevância nos crimes sexuais, não dispensa a busca de prova técnica possível (C)."
+ },
+ {
+  "hash": "aec553e8c85e5b130117f81e5fe59f39",
+  "correta": 2,
+  "explicacao": "Gabarito: C (I e II). Pela Lei 13.431/2017, a criança ou o adolescente será resguardado de qualquer contato, ainda que visual, com o suposto autor ou com quem represente ameaça (art. 9º) (I), e o depoimento especial é a oitiva perante autoridade policial ou judiciária, conduzida por profissionais especializados (art. 8º) (II). III está errada: o depoimento especial deve ser tomado, sempre que possível, uma única vez, em produção antecipada de prova judicial (art. 11), justamente para evitar a revitimização da repetição."
+ },
+ {
+  "hash": "ea7fb6dd659d4ff08e9f5e88463236a8",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Um inquérito aberto há cinco anos, com poucas diligências e sem conclusão, viola o direito à razoável duração do processo (art. 5º, LXXVIII, da Constituição), e cabe habeas corpus para trancá-lo mesmo sem prisão, pois a investigação ameaça a liberdade de locomoção (A). Contra ato do delegado, antes da denúncia, o HC é julgado pelo juiz das garantias (art. 3º-B, XII, do CPP), não pelo Tribunal de Justiça (C). O juiz da instrução não atua na fase investigatória (D), e o controle externo não autoriza o MP a avocar o inquérito (E)."
+ },
+ {
+  "hash": "8da1f886a5a2242e462f1ca9b39bca10",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Da decisão que não recebe (rejeita) a denúncia ou a queixa cabe recurso em sentido estrito (art. 581, I, do CPP). Apelação caberia nos Juizados Especiais Criminais (art. 82 da Lei 9.099/1995), o que não é o caso de uso de documento falso (B). Não há agravo para isso (C), a decisão é recorrível (D), e o promotor não pode simplesmente ignorá-la, embora possa oferecer nova denúncia se surgirem novas provas (E)."
+ },
+ {
+  "hash": "fe9b181d38fda345f6966bc1f7b4f8c9",
+  "correta": 2,
+  "explicacao": "Gabarito: C (a exceção). A preventiva exige fundamentação concreta: a gravidade ABSTRATA do delito não justifica a prisão (art. 313, § 2º, e art. 315, § 2º, do CPP; jurisprudência consolidada do STF e do STJ). São fundamentos válidos o risco de fuga (garantia da aplicação da lei penal, A), o risco à investigação ou instrução (conveniência da instrução, B) e o risco à ordem pública demonstrado pela reiteração delitiva (D) ou pela participação em organização criminosa (E)."
+ },
+ {
+  "hash": "81691d7e5123f3608385fc7b15722806",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A busca foi regularmente autorizada para outro crime, e o material pedopornográfico foi encontrado por acaso: é o encontro fortuito de provas (serendipidade), válido quando não há desvio de finalidade. Mesmo que o crime descoberto seja da Justiça Federal (publicação na internet com potencial transnacional — STF, Tema 393), a medida foi deferida pelo juiz aparentemente competente para o fato investigado, o que preserva sua validade. O delegado pode representar por busca (B), e o material não precisa ter relação com o objeto original (D)."
+ },
+ {
+  "hash": "5e9c62a007d944c9cf61a4c080b88bf3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Para o STJ, o espelhamento do WhatsApp Web sem autorização judicial é ilegal: permite acompanhar em tempo real conversas futuras e até enviar mensagens e apagar dados, equiparando-se a uma interceptação sem ordem judicial. Já a extração pericial de dados armazenados no celular apreendido (dados estáticos) é válida quando precedida de autorização judicial. A apreensão não autoriza o acesso irrestrito (B, C), e os regimes jurídicos são diferentes (E). A erra ao tratar ambas como ilícitas, quando a segunda teve autorização."
+ },
+ {
+  "hash": "d063bbcf32d7a8bcebfbea001abc34d3",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STF (Tema 280) só admite o ingresso em domicílio sem mandado quando amparado em fundadas razões, devidamente justificadas a posteriori, que indiquem flagrante no interior. O STJ exige elementos objetivos e concretos: denúncia anônima isolada e “atitude suspeita” não bastam. A apreensão posterior da droga não convalida a entrada ilegal (A, B, D). O ônus de provar a legalidade e o eventual consentimento é do Estado, não do morador (E)."
+ },
+ {
+  "hash": "6465e750b710c87ff617cc4b2bef51f6",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 37 da Lei 11.343/2006 pune quem colabora como informante com grupo ou organização destinada ao tráfico, e é subsidiário. Para o STJ, quando o “olheiro” atua de forma integrada e contínua, junto do vendedor, garantindo a segurança da venda, ele participa diretamente do tráfico como coautor ou partícipe do art. 33. A falta de droga em seu poder não afasta a responsabilidade (A), e o olheiro não é sempre enquadrado no art. 37 (B, C, E)."
+ },
+ {
+  "hash": "dd9476b6857ced2830b71f8fc58f07dc",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo a Lei 15.358/2026, as medidas assecuratórias podem alcançar bens registrados em nome do investigado, do acusado ou de interpostas pessoas, e o juiz pode decretar o perdimento extraordinário, independentemente de condenação penal, quando estiver clara a origem ilícita do bem. Por isso erram B e E, que exigem condenação definitiva para o perdimento ou a alienação antecipada. O delegado pode representar por medidas patrimoniais (A), e a mera alegação de boa-fé do terceiro não impede automaticamente o bloqueio, devendo ser examinada no procedimento próprio (D)."
+ },
+ {
+  "hash": "4cb5b2c7b3795e9f029759eee3260536",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 4º da Lei 9.613/1998, o juiz, a requerimento do Ministério Público ou mediante representação do delegado de polícia, ouvido o MP em 24 horas, havendo indícios suficientes de infração penal, pode decretar medidas assecuratórias de bens, direitos ou valores do investigado ou de interpostas pessoas. O delegado tem legitimidade para representar (D), mas não decreta diretamente o sequestro (A). E o processo por lavagem independe do processo e do julgamento da infração antecedente (art. 2º, II), dispensando condenação prévia ou conclusão do outro inquérito (B, E)."
+ },
+ {
+  "hash": "0ca7d4c547570f3e9abc9447ae969181",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 1º, § 5º, da Lei 9.455/1997 dispõe que a condenação por tortura acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada. Para o STF e o STJ, é efeito automático da condenação, que dispensa fundamentação específica na sentença e independe da quantidade de pena. Não se aplica a regra geral do art. 92 do Código Penal, que exige declaração motivada e pena superior a 4 anos em certos casos (C, D), nem é necessário PAD (B)."
+ },
+ {
+  "hash": "cb7cbeb70a89b58979159f7d1a3924b4",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Para o STF e o STJ, é válida a prova de crime diverso obtida fortuitamente em interceptação regularmente autorizada (serendipidade), ainda que sem conexão com o crime investigado, desde que não haja desvio de finalidade. A prova pode embasar a instauração de nova investigação e o indiciamento. Não se exige conexão (B, D) nem nova decisão homologatória (C), e a lei não veda o compartilhamento (E)."
+ },
+ {
+  "hash": "346615afec54c206e44572eb8096bd6d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 2º da Lei 12.850/2013 pune quem promove, constitui, financia ou integra organização criminosa. Segundo a banca, quem, mesmo de fora da estrutura, dá impulso ao grupo — divulgando-o, exaltando seus feitos e atraindo novos membros — o “promove”. Não é integrante (A), pois não faz parte da estrutura nem recebe ordens; não financia, pois não custeia as atividades do grupo (D); e a conduta não é atípica nem mera apologia ou ato preparatório (C, E)."
+ },
+ {
+  "hash": "5e764280c749ea0ea9190fe965fb6280",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na lesão corporal resultante de violência doméstica contra a mulher, a ação penal é pública INCONDICIONADA, qualquer que seja a extensão da lesão (STF, ADI 4.424; Súmula 542 do STJ; art. 41 da Lei Maria da Penha, que afasta a Lei 9.099/1995). A reconciliação ou o desinteresse da vítima não impedem a investigação nem a ação. Não há representação a renunciar, nem audiência do art. 16 (A, D); a ação não é privada (B); e não se aplica a insignificância (Súmula 589 do STJ) (E)."
+ },
+ {
+  "hash": "2207cc7ac21e2a669712c6387d2cd831",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O ANPP (art. 28-A do CPP) é negócio jurídico pré-processual e poder-dever do Ministério Público, que avalia se o acordo é necessário e suficiente para reprovação e prevenção do crime; não é direito subjetivo do investigado (A). Diante da recusa, o investigado pode requerer a remessa dos autos ao órgão superior do MP (art. 28-A, § 14). O juiz não pode impor nem formular o acordo (B, E), mas a recusa não é imune a controle (D)."
+ },
+ {
+  "hash": "7f56b4dbce5aee7b41f3da36b0bd4c85",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o STF e o STJ, o “racha” em via urbana movimentada, a 130–150 km/h onde o limite era 60 km/h, com manobras arriscadas e sem tentativa de frenagem, pode revelar que o agente assumiu o risco de matar: dolo eventual, homicídio doloso (art. 121 do Código Penal), com competência do Tribunal do Júri. O CTB não impede a imputação dolosa (B), e seus crimes culposos ou qualificados pelo resultado (art. 302, art. 308, § 2º) pressupõem ausência de dolo quanto à morte (C, E). O racha é absorvido pelo homicídio doloso, sem concurso (D)."
+ },
+ {
+  "hash": "76dd2cf71c4e83a9d1f9488582b76739",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 2º da Lei 13.260/2016, terrorismo exige, além dos atos listados (como incendiar meio de transporte), a motivação de xenofobia, discriminação ou preconceito de raça, cor, etnia e religião e a finalidade de provocar terror social ou generalizado. A lei brasileira não inclui a motivação política (A, C), e o § 2º exclui condutas em manifestações políticas e movimentos sociais com propósitos reivindicatórios. O fato pode configurar outros crimes, como incêndio, mas D generaliza ao dizer que a lei é inaplicável a qualquer ato em manifestação. Não se trata de tentativa (E)."
+ },
+ {
+  "hash": "1bc751a46d4a02b86cf86c463a76159a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 232-A do Código Penal (incluído pela Lei 13.445/2017) pune promover, por qualquer meio, a entrada ilegal de estrangeiro em território nacional “com o fim de obter vantagem econômica”. Sem essa finalidade especial — o brasileiro agiu por amizade e razões humanitárias, sem receber nada —, a conduta é atípica. A finalidade é elementar (A), não há modalidade culposa (B) nem perdão judicial previsto (D), e a entrada irregular do estrangeiro pode gerar consequências administrativas a ele, mas a questão pergunta sobre o crime (E)."
+ },
+ {
+  "hash": "da7555178894fa1d5cd03bb7da298c24",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Lei 13.964/2019 incluiu no art. 1º da Lei 8.072/1990 o furto qualificado pelo emprego de explosivo ou de artefato análogo que cause perigo comum (art. 155, § 4º-A, do Código Penal) — inciso IX. Assim, o crime de Tício, praticado em 2025, é hediondo por expressa previsão legal. O dispositivo não foi vetado (E), não se trata de analogia (B) e o perigo comum já integra a qualificadora (C)."
+ },
+ {
+  "hash": "b022076b58592055d15e698f9adcecc7",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Para o STJ, a quebra da cadeia de custódia (arts. 158-A a 158-F do CPP) não gera nulidade automática: o juiz avalia, com os demais elementos, se a irregularidade compromete a confiabilidade da prova. Falhas pontuais são sopesadas; violações graves, que ponham em dúvida a integridade e a autenticidade do vestígio — como lacre rompido e registro incompleto —, podem levar à inadmissibilidade. Não é toda irregularidade que anula (A), nem é mera irregularidade sem consequência (B); C e D distorcem os efeitos."
+ },
+ {
+  "hash": "72d2217bf2e24b45fc0bef4e87a21231",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Lei 14.155/2021 incluiu o § 4º no art. 70 do CPP: no estelionato praticado mediante depósito, emissão de cheque sem fundos ou com pagamento frustrado, ou mediante transferência de valores, a competência é definida pelo local do DOMICÍLIO DA VÍTIMA (e, havendo várias vítimas, pela prevenção). A vítima mora em Maringá: a investigação deve ser instaurada lá. Não prevalece o lugar da conduta (A) nem o do crédito na conta (C), e o uso da internet ou do PIX não atrai, por si só, a Justiça Federal (B)."
+ },
+ {
+  "hash": "f3535f37a28145423a400404e9ff7e43",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O STF (ADI 5.508) reconheceu a legitimidade do delegado de polícia para negociar e firmar acordo de colaboração premiada no inquérito, nos termos do art. 4º, §§ 2º e 6º, da Lei 12.850/2013, com manifestação do Ministério Público, que não tem poder de veto vinculante; a homologação é do juiz. Não há ilegitimidade (A), o MP deve ser ouvido (C), o juiz não participa das negociações (D, art. 4º, § 6º), e o delegado não concede diretamente perdão ou imunidade (E): os benefícios dependem da homologação e da sentença."
+ },
+ {
+  "hash": "da4b634303ddbe4a140cc7a708c207bf",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Para o STJ, o descumprimento de medida cautelar não configura desobediência (art. 330 do Código Penal), porque a lei prevê consequência processual própria — substituição ou cumulação de medidas e até a preventiva (art. 282, § 4º, do CPP). Quanto ao dano, a banca adotou o entendimento de que romper a tornozeleira apenas para fugir da fiscalização, sem a intenção específica de causar prejuízo ao patrimônio (animus nocendi), não configura o crime. Sem infração penal, não se lavra flagrante; o fato é comunicado ao juízo, que decidirá sobre a cautelar. O delegado não arquiva ocorrências (E)."
+ },
+ {
+  "hash": "9e4be910a1f6ae5e9b818def223788dc",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 136 da Constituição, o Presidente da República, ouvidos o Conselho da República e o Conselho de Defesa Nacional, pode decretar estado de defesa para preservar ou restabelecer a ordem pública ameaçada por calamidades de grandes proporções na natureza (causa correta), com possíveis restrições ao sigilo de correspondência e de comunicação telegráfica e telefônica (§ 1º, I), submetendo o decreto ao Congresso, que decide por maioria absoluta (§ 4º). O único erro é o prazo: o estado de defesa dura no máximo 30 dias, prorrogável uma vez por igual período (§ 2º)."
+ },
+ {
+  "hash": "47c8ef7efb19c6a705df8a355420f400",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A norma de eficácia contida tem aplicabilidade direta e imediata, produzindo todos os seus efeitos desde a entrada em vigor, ainda que possa ser restringida depois pela lei; não depende de regulamentação (C, D). A lei federal anterior, incompatível com a nova norma constitucional, não é recepcionada — fica revogada —, e a questão não se resolve por controle concentrado de constitucionalidade (B) nem por ponderação caso a caso (E)."
+ },
+ {
+  "hash": "97b92a39a1bab23258d46ce4bf6e3a0c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. É brasileiro nato quem nasce no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de SEU país (art. 12, I, “a”, da Constituição). Os pais eram canadense e argelina, mas serviam à embaixada da Espanha, e não ao Canadá ou à Argélia: a exceção não se aplica, e João é brasileiro nato. A aquisição voluntária da nacionalidade panamenha não o fez perder a brasileira: após a EC 131/2023, a perda só ocorre por cancelamento judicial de naturalização ou por pedido expresso (art. 12, § 4º) (D)."
+ },
+ {
+  "hash": "e67d7b9661e02fe02c68c15525ab4abe",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Leis que disponham sobre aumento de remuneração de servidores da administração direta são de iniciativa privativa do Chefe do Executivo (art. 61, § 1º, II, “a”, da Constituição), regra de observância obrigatória pelos Estados. O projeto apresentado por parlamentares tem vício formal subjetivo de iniciativa, não sanado pela sanção. Lei estadual pode ser objeto de ADI no STF tendo a Constituição da República como parâmetro (E). Não há vício material por recompor a inflação (D), nem omissão inconstitucional por não abranger outras categorias (C)."
+ },
+ {
+  "hash": "6e4592447517f1272d0f904aa617557f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Após o STF declarar inconstitucional a lei cearense sobre vaquejada (ADI 4.983), a EC 96/2017 incluiu o § 7º no art. 225 da Constituição: não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais registradas como bem de natureza imaterial do patrimônio cultural brasileiro, regulamentadas por lei específica que assegure o bem-estar dos animais. Daí a constitucionalidade condicionada aos cuidados com os animais. Não se exige plebiscito ou referendo (A)."
+ },
+ {
+  "hash": "59f6e9560e96ea7ea9de655734a3b098",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A gratuidade do ensino público em estabelecimentos oficiais (art. 206, IV, da Constituição) alcança o ensino regular. O STF (Tema 535, RE 597.854) decidiu que universidades públicas podem cobrar por cursos de especialização lato sensu, e o mesmo raciocínio vale para cursos de extensão, que não integram o ensino regular. A Súmula Vinculante 12 (que proíbe taxa de matrícula) refere-se ao ensino regular, não a esses cursos (B, C). A licitude não depende de não ser universidade ou de não receber recursos públicos (D, E)."
+ },
+ {
+  "hash": "f2254193441626a38e27986b2d6ef8a2",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Fixar requisitos de escolaridade, impedimentos e sanções para o exercício da atividade de despachante é legislar sobre condições para o exercício de profissões, competência PRIVATIVA da União (art. 22, XVI, da Constituição), que pode ser delegada aos Estados por lei complementar para questões específicas (art. 22, parágrafo único). Sem essa delegação, a lei estadual é inconstitucional, como decidiu o STF em casos de despachantes. Não é competência residual, comum ou concorrente (C, D, E)."
+ },
+ {
+  "hash": "7c8ccb801d3a74213f2b22c1d8a8b2a8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 125, § 1º, da Constituição da República, a competência dos tribunais estaduais é definida na Constituição do Estado, cabendo à lei de organização judiciária apenas sua iniciativa e detalhamento. Assim, a competência originária do TJ para julgar mandado de segurança contra determinada autoridade estadual deve ser buscada na Constituição Estadual, não no regimento interno (C) ou na lei de organização judiciária (B). A Constituição da República não a fixa diretamente (E), e a natureza cível da ação não impede a competência originária (D)."
+ },
+ {
+  "hash": "3e1dbb4875e73b93011826fafb6a0c6c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Deixar de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada é hipótese de intervenção estadual no Município prevista no art. 35, I, da Constituição da República e reproduzida na Constituição do Paraná. Nessa hipótese, a intervenção é espontânea: o Governador a decreta de ofício, sem depender de provocação do Tribunal de Contas ou da Câmara (C, E) nem de representação interventiva do MP, exigida para outras hipóteses (art. 35, IV) (D)."
+ },
+ {
+  "hash": "ed5b273c349c5a1e851a969cc614519d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 37, § 12, da Constituição da República faculta aos Estados fixar, por emenda à Constituição Estadual, um limite remuneratório único — o subsídio dos desembargadores do Tribunal de Justiça — em vez dos subtetos por Poder previstos no art. 37, XI. Segundo o gabarito, a Constituição do Paraná adotou o limite único, observadas as exceções previstas nas Constituições. Por isso erram B e D, e E aponta o subsídio do Governador, que é o subteto do Executivo no modelo plural, e não o limite único."
+ },
+ {
+  "hash": "461624e4c8f53ebb5065a054b0c99994",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Ato praticado em desconformidade com a lei, com vício insanável, deve ser ANULADO, e a Administração pode fazê-lo de ofício (autotutela, Súmula 473 do STF; art. 53 da Lei 9.784/1999), observados limites como o prazo decadencial de 5 anos para atos favoráveis ao destinatário de boa-fé (art. 54) e o contraditório. Revogação é por conveniência e oportunidade, em ato válido (B); cassação decorre de descumprimento posterior de condições (C); convalidação só cabe em vícios sanáveis (D); e contraposição é extinção por ato posterior de efeitos opostos (E)."
+ },
+ {
+  "hash": "a81fe3568ad1c8622a3ff03f9151b44a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 20 da LINDB (Lei 13.655/2018) proíbe decidir com base em valores jurídicos abstratos sem considerar as consequências práticas da decisão, e exige que a motivação demonstre a necessidade e a adequação da medida, inclusive diante das possíveis alternativas. O art. 21 exige indicar as consequências jurídicas e administrativas da invalidação de contrato. Isso vale para as esferas administrativa, controladora e judicial (B). A Administração pode invalidar contratos (D), mas a LINDB não autoriza manter qualquer ilegalidade (E)."
+ },
+ {
+  "hash": "5ff9c20a2c9ea02cab62ed8cc76e8f23",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 73 da Lei 14.133/2021 dispõe que, na contratação direta indevida ocorrida com dolo, fraude ou erro grosseiro, o contratado e o agente público responsável respondem SOLIDARIAMENTE pelo dano causado ao erário, sem prejuízo de outras sanções cabíveis. Não há responsabilidade subsidiária (A) nem exclusiva do agente (B), e não se exige enriquecimento ilícito (C). A nulidade não afasta automaticamente o dever de indenizar o contratado de boa-fé pelo que executou (art. 149) (D)."
+ },
+ {
+  "hash": "366a7b3f8f8536fe22d02ae5e48522a7",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Fiscalizar estabelecimentos e aplicar medidas por descumprimento de exigências de segurança coletiva é exercício do poder de polícia: a atividade estatal que condiciona ou restringe direitos, atividades e liberdades em benefício do interesse público, nos limites da lei (art. 78 do CTN). O poder disciplinar alcança quem tem vínculo especial com a Administração (A); o hierárquico pressupõe subordinação interna (C); o regulamentar é a edição de normas para executar a lei, que precisa de fundamento legal (D); e a Administração não exerce função jurisdicional (E)."
+ },
+ {
+  "hash": "62d193078dbafd0a0a7f6cf464d253f3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Distribuir competências entre órgãos de uma mesma pessoa jurídica é desconcentração (os órgãos não têm personalidade própria). Criar, por lei específica, uma autarquia com personalidade jurídica própria para desempenhar atividade administrativa é descentralização (por serviços ou outorga, art. 37, XIX, da Constituição). As demais alternativas invertem ou nomeiam mal os institutos."
+ },
+ {
+  "hash": "98dfb4c4c885589f04182c7584567c8a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 37, § 6º, da Constituição, as pessoas jurídicas de direito público respondem objetivamente pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa. O terceiro não precisa provar dolo ou culpa (A); a responsabilidade do agente é subjetiva e se dá em regresso (B, C); e, segundo o STF (Tema 940), a vítima deve acionar o Estado, não o agente diretamente, sem litisconsórcio necessário (D)."
+ },
+ {
+  "hash": "dec635a5a498cfc3ca15df47bec29966",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 1º, § 2º, da Lei 13.869/2019 dispõe que a divergência na interpretação da lei ou na avaliação de fatos e provas não configura abuso de autoridade (o chamado crime de hermenêutica é vedado). Além disso, o § 1º exige, para todos os crimes da lei, a finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou agir por mero capricho ou satisfação pessoal. Não há responsabilidade objetiva (C), não basta a rejeição judicial (A, E), e o sujeito ativo é qualquer agente público, mesmo sem vínculo efetivo (art. 2º) (D)."
+ },
+ {
+  "hash": "edabeb4fe2498ecfea68370bd6a39478",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 22 da LINDB determina que, na interpretação de normas sobre gestão pública, sejam considerados os obstáculos e as dificuldades reais do gestor e as exigências das políticas públicas a seu cargo (caput), e que, na decisão sobre a regularidade da conduta, sejam consideradas as circunstâncias práticas que impuseram, limitaram ou condicionaram a ação do agente (§ 1º). A regra vale também para os órgãos de controle (A, B). Isso não os impede de examinar decisões emergenciais (C), nem exclui automaticamente a responsabilização (D)."
+ },
+ {
+  "hash": "58595be1897aa82928b30a706379b496",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 18 da Lei 14.133/2021, a fase preparatória do processo licitatório é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual, sempre que elaborado, e com as leis orçamentárias, além de abordar todas as considerações técnicas, mercadológicas e de gestão que possam interferir na contratação (incluindo estudo técnico preliminar, riscos e justificativa da necessidade). Ela integra o processo, não é facultativa (B), não começa após o edital (C), não se limita ao valor estimado (D), e a dotação orçamentária não dispensa a motivação (E)."
+ },
+ {
+  "hash": "6bbb2d457970cbbab6297f5452aa8dc9",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Após a Lei 14.230/2021, só há improbidade por conduta DOLOSA tipificada nos arts. 9º, 10 e 11 da Lei 8.429/1992 (art. 1º, § 1º); dolo é a vontade livre e consciente de alcançar o resultado ilícito tipificado, não bastando a voluntariedade do agente (§ 2º), e o mero exercício da função sem comprovação de ato doloso com fim ilícito afasta a responsabilidade (§ 3º). A culpa grave deixou de bastar, inclusive para o art. 10 (B); nem toda ilegalidade é improbidade (A, C). A falta de dolo não impede responsabilização em outras esferas, como a disciplinar (E)."
+ },
+ {
+  "hash": "35607f9578ce86ed4c91e41fec39e33d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo a estrutura da Polícia Civil do Paraná, cabe ao Departamento Estadual de Combate ao Narcotráfico, entre outras atividades, planejar, orientar e coordenar as atividades das unidades subordinadas nas investigações de tráfico de drogas. Pelo gabarito, as demais alternativas atribuem ao departamento competências que a norma não prevê nesses termos, como avocar inquéritos por conveniência (D), concentrar investigações pelo perfil do investigado (A) ou limitar sua atuação à capital (E)."
+ },
+ {
+  "hash": "a2728a12b867e5232fa03f3c77b9b876",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Reintegração é o retorno do servidor ao cargo quando invalidada sua demissão, por decisão administrativa ou judicial, com ressarcimento dos vencimentos e vantagens (art. 41, § 2º, da Constituição e Estatuto dos Funcionários Civis do Paraná). Reversão é o retorno do aposentado; aproveitamento, o do servidor em disponibilidade; readmissão não é forma de provimento admitida; e nomeação é o provimento originário."
+ },
+ {
+  "hash": "02379e654d87f7c769ad5ad90e2fc8ef",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Segundo o Código Disciplinar da Polícia Civil do Paraná, é vedado ao servidor manter sob sua chefia imediata cônjuge ou parente, salvo quando se tratar de unidade policial única na localidade. Por isso Maria pode trabalhar sob a chefia imediata de João nessa hipótese excepcional. A vedação não depende do tipo de cargo (A), do cargo de Delegado-Geral (C) ou da falta de interessados (E), e trabalhar na mesma unidade não é, em si, proibido (D)."
+ },
+ {
+  "hash": "6e5a9140bf1dd94cccb8bb2e4c0ddb3f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo a Lei Complementar estadual 259/2023 (Paraná), pode ser instituído exame toxicológico para os servidores aptos ao desenvolvimento na carreira, observada a disponibilidade orçamentária e financeira, e a recusa em realizá-lo equivale ao resultado positivo confirmado em prova e contraprova. Pelo gabarito, as demais alternativas não correspondem ao regime da lei: o exame não é vedado em tese (B), e as consequências não são as descritas em A, D e E."
+ },
+ {
+  "hash": "e3d94b70768e285a22127e120c7799aa",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Faltar ao serviço 60 dias, interpoladamente, durante 12 meses, sem causa justificada, configura inassiduidade habitual, punida com DEMISSÃO no Estatuto dos Funcionários Civis do Paraná (Lei 6.174/1970), a mesma solução do regime federal (art. 132, III, da Lei 8.112/1990). Não se trata de falta leve, sujeita a advertência ou repreensão, nem de suspensão ou multa. (O enunciado menciona Santa Catarina, mas cita a lei paranaense.)"
+ },
+ {
+  "hash": "ba7554fa7c9ef5f01a5dfc46b3bcaf71",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 7º, § 4º, da LGPD, é dispensada a exigência do consentimento para os dados tornados manifestamente públicos pelo titular, resguardados os direitos do titular e os princípios da lei (finalidade, adequação, necessidade, boa-fé etc.). Esses dados continuam sujeitos à LGPD (A), e o consentimento não era exigido para nenhuma modalidade de tratamento (B, C, D), mas o uso deve respeitar os direitos de Joana."
+ },
+ {
+  "hash": "3537aeebc6d35b22df21c4871d867efe",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo a Lei Complementar estadual 259/2023 (Paraná), a promoção por capacitação só é admitida em alguns níveis da carreira e exige dois anos de efetivo exercício em cada nível, além dos cursos correlatos com a área de atuação. Pelo gabarito, não vale para todos os níveis (B), e a lei não impõe os limites de A, C e D (carga mínima de 60 horas, exclusividade de pós-graduação ou de cursos da Escola Superior)."
+ },
+ {
+  "hash": "efc45b6ecca64f1c55d7e021d7426975",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo a estrutura organizacional da Polícia Civil do Paraná, o Departamento de Controle Interno é órgão de nível de assessoramento; o Departamento de Planejamento, Administração e Finanças, de nível instrumental (apoio administrativo); e o Instituto de Identificação, de nível de execução (atividade-fim). As demais combinações misturam órgãos de direção, assessoramento e execução fora da classificação legal."
+ },
+ {
+  "hash": "4914102c03906e570ec8f4bdded66976",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o Estatuto dos Funcionários Civis do Paraná (Lei 6.174/1970), o servidor efetivo nomeado para cargo de Secretário de Estado pode optar por receber o subsídio do cargo efetivo acrescido de 70% do subsídio do cargo de Secretário. Não há soma integral dos dois subsídios (A, E), não se exige escolha excludente (B) e não há a condição de tempo de cargo descrita em C. A acumulação de exercícios não ocorre, pois ele se afasta do cargo efetivo."
+ },
+ {
+  "hash": "b205f2d64bcabc39ffd9ec5ac6756d79",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Convenção sobre os Direitos das Pessoas com Deficiência, com status de emenda constitucional (art. 5º, § 3º), reconhece a capacidade legal em igualdade de condições (art. 12) e garante acesso efetivo à justiça, com adaptações processuais, “inclusive na fase de investigação e em outras etapas preliminares” (art. 13). O Estatuto da Pessoa com Deficiência (Lei 13.146/2015) segue a mesma linha. Não há presunção de incapacidade (A, E), as adaptações valem também na investigação (B), e a proteção não autoriza excluir a vítima do procedimento (D)."
+ },
+ {
+  "hash": "b3294795b9baffef065344b9f9d799b7",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No julgamento da ADO 26 e do MI 4.733 (2019), o STF reconheceu a mora inconstitucional do Congresso Nacional e determinou que, até a edição de lei específica, as condutas homofóbicas e transfóbicas sejam enquadradas nos tipos da Lei 7.716/1989, por configurarem racismo em sua dimensão social. A tese da defesa é improcedente: o STF não se limitou a comunicar o Congresso (C), não restringiu a aplicação à injúria (D) nem à transfobia (E)."
+ },
+ {
+  "hash": "a77f931a84eacdc8362fbcd46c93f1cf",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Agenda 2030 (Resolução 70/1 da Assembleia Geral da ONU) afirma que as metas dos ODS são globais e aspiracionais, cabendo a cada governo definir suas metas nacionais, guiado pelo nível global de ambição e pelas circunstâncias nacionais, sem perder o caráter integrado e indivisível dos objetivos e reconhecendo que cada país tem a responsabilidade primária por seu desenvolvimento. Os ODS são universais para todos os países (A), não impedem priorizar um objetivo (C), não são parâmetros jurídicos de controle de convencionalidade (D) e não criam regra vinculante de alocação orçamentária (E)."
+ },
+ {
+  "hash": "c6ec141572358f18435ed00d04324ef3",
+  "correta": 2,
+  "explicacao": "Gabarito: C (II e III). II está correta: para a Corte Interamericana, todas as autoridades públicas, no âmbito de suas competências, devem exercer controle de convencionalidade. III está correta: o STF (RE 466.343) atribui natureza supralegal aos tratados de direitos humanos não aprovados pelo rito do art. 5º, § 3º, servindo de parâmetro para a legislação infraconstitucional. I está errada, pois o controle não é só jurisdicional; IV está errada, pois o delegado não declara a nulidade de lei com eficácia geral e vinculante."
+ },
+ {
+  "hash": "2fc2abef439da74c2d3e4b16901378b2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelos Princípios Básicos da ONU sobre o Uso da Força e de Armas de Fogo e pela jurisprudência da Corte Interamericana, a força letal só é admitida quando estritamente necessária e proporcional, diante de ameaça concreta e iminente à vida ou à integridade física. A fuga, a periculosidade atribuída ou a mera suspeita de que a pessoa esteja armada não bastam, isoladamente, para justificar o disparo (A, B). Os tratados e seus intérpretes fixam parâmetros para o uso da força (D), mas não exigem esgotar todos os meios não violentos diante de ameaça letal atual (E)."
+ },
+ {
+  "hash": "5d2833e973bad51cd8590eb94ac0f52c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O Protocolo de Istambul (ONU, 1999, revisado em 2022) é o manual para investigação e documentação eficazes da tortura e de outros tratamentos cruéis em pessoas vivas, inclusive quando não há lesões visíveis (privação de sono, ameaças, simulações de execução). O delegado deve garantir atendimento médico e psicológico e requisitar a perícia segundo esse protocolo. O Protocolo de Minnesota trata de mortes potencialmente ilícitas (B); as Regras de Bangkok tratam de mulheres presas (A). Não se deve limitar a perícia ao prontuário (C) nem aguardar o juiz para requisitá-la (E)."
+ },
+ {
+  "hash": "f828aef4b18901106bf10e24145e16d7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A recusa da vítima ao exame sexológico deve ser respeitada e documentada; não há exame compulsório (A). O prontuário pode embasar perícia indireta. O feto deve ir ao IML para exame necroscópico e coleta de material para análise genética, que pode identificar o genitor e ser confrontada com suspeitos, observados os requisitos técnicos. Não se trata de morte natural para o SVO (D), e a análise genética não dispensa as demais providências (B, E)."
+ },
+ {
+  "hash": "22eade7433b1d9a520a06776e41ffdf0",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Registros policiais medem a criminalidade REGISTRADA, que depende da disposição e do acesso das vítimas e das práticas de atendimento. O atendimento hostil relatado indica vitimização secundária (causada pelas instâncias formais de controle), que desestimula o registro e aumenta a cifra oculta. A estabilidade dos feminicídios é um alerta de que a violência pode não ter caído. Por isso, os dados administrativos devem ser confrontados com pesquisas de vitimização e outras fontes, como saúde. As demais tratam os registros como medida objetiva da violência real ou descartam fontes relevantes."
+ },
+ {
+  "hash": "1f472659fb1b8f6c9e04753f5ff82a9d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A identificação odontolegal comparativa confronta registros antemortem e achados post mortem que devem ser INDEPENDENTES. Se o prontuário “antemortem” foi forjado a partir do odontograma do próprio cadáver, a concordância será artificial e pode levar os peritos a uma falsa identificação positiva, se desconhecerem a fraude. A objetividade dos achados cadavéricos não protege contra a manipulação documental (A, B); radiografias não são exigência legal absoluta (C); e muitas coincidências não são, por si só, sinal de fraude (D)."
+ },
+ {
   "hash": "ec1b7b679d21512bb0932fb3fbafb732",
   "correta": 1,
   "explicacao": "Gabarito: B. Cada célula tem centenas a milhares de mitocôndrias, e cada uma carrega várias cópias do DNA mitocondrial; por isso há muito mais material disponível do que de DNA nuclear (duas cópias por célula), o que ajuda em amostras degradadas, como ossos, dentes e cabelos sem bulbo. O mtDNA é dupla fita circular (A, C), contém timina, não uracila (D), e é idêntico em toda a linhagem materna — justamente por isso NÃO individualiza a pessoa (E)."
