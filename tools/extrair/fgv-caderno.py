@@ -30,7 +30,8 @@ MATERIA_INICIO = re.compile(
     r'[ÉE]tica|Hist[óo]ria|Geografia|F[íi]sica|Qu[íi]mica|Biologia|Administra[çc][ãa]o|Arquivologia|'
     r'Estatuto|Lei Org|Seguran[çc]a|Tecnologia|Criminal[íi]stica|Psicologia|Sociologia)')
 AGRUPADORES = re.compile(r'^Conhecimentos (Gerais|Espec[íi]ficos|B[áa]sicos|Comuns)$', re.I)
-OPCAO = re.compile(r'^\(([A-E])\)\s*(.*)$')
+OPCAO = re.compile(r'^\(?([A-E])\)\s*(.*)$')  # aceita o erro de digitação "A)" do caderno
+LETRAS = 'ABCDE'  # trocado por --alternativas (PM-SP usa 4: A–D)
 DEPENDE_DE_IMAGEM = re.compile(
     r'(figura|imagem|gr[áa]fico|tabela|quadro|charge|tirinha|cartum|cartaz|an[úu]ncio|propaganda|foto|ilustra[çc][ãa]o|planilha a seguir|'
     r'mapa a seguir|esquema a seguir|diagrama a seguir)', re.I)
@@ -97,6 +98,7 @@ def titulo(l):
 def eh_lixo(l, rodapes):
     return (not l or re.fullmatch(r'\d{1,3}', l) or re.fullmatch(r'P[ÁA]GINA \d+', l, re.I)
             or (len(l) < 90 and re.search(r'P[áa]gina \d+', l, re.I))
+            or re.match(r'^[A-Z]{2,5}\d{3} - ', l)
             or l in rodapes or l.startswith('\f'))
 
 
@@ -111,7 +113,7 @@ def questoes(texto, rodapes):
 
     def fecha():
         nonlocal atual
-        if atual and len(atual['opcoes']) == 5:
+        if atual and len(atual['opcoes']) == len(LETRAS):
             out.append(atual)
         atual = None
 
@@ -135,8 +137,9 @@ def questoes(texto, rodapes):
                 i += 1
             fecha()
             comecou = True
-            if not AGRUPADORES.match(nome):
-                materia, texto_base, buf = nome, None, []
+            # "Conhecimentos Específicos" sem subtítulo (PM-SP): a matéria fica genérica e o
+            # classificador decide questão a questão
+            materia, texto_base, buf = nome, None, []
             i += 1
             continue
         if not comecou:
@@ -145,6 +148,9 @@ def questoes(texto, rodapes):
         m = OPCAO.match(l)
         if m:
             letra, resto = m.groups()
+            if letra not in LETRAS:
+                i += 1
+                continue
             if letra == 'A':
                 fecha()
                 # conferência: o número impresso antes do enunciado tem de ser o da ordem; números de
@@ -152,7 +158,7 @@ def questoes(texto, rodapes):
                 impressos = [int(x) for x in buf if re.fullmatch(r'\d{1,3}', x)]
                 esperado = len(out) + 1
                 if esperado not in impressos and any(esperado < n <= esperado + 3 for n in impressos):
-                    divergencias.append((esperado, impressos[-1]))
+                    divergencias.append((esperado, impressos[-1], ' '.join(buf)[-120:]))
                 # texto-base: o que vem antes do número da 1ª pergunta do bloco, se for longo
                 k = max((j for j, x in enumerate(buf) if x == str(esperado)), default=-1)
                 pre = ' '.join(x for x in buf[:k] if not eh_lixo(x, rodapes)) if k > 0 else ''
@@ -174,18 +180,19 @@ def questoes(texto, rodapes):
             anterior = atual['opcoes'][ult]
             # ';' só encerra se a linha seguinte começar outra frase (enumerações dentro da opção)
             terminou = (re.search(r'[.?!”"]$', anterior) or (anterior.endswith(';') and l[:1].isupper())) \
-                and (ult == 'E' or l[:1].isupper())
-            if ult != 'E' or not terminou:
-                if not terminou:
-                    atual['opcoes'][ult] = anterior + ' ' + l
-                    i += 1
-                    continue
+                and (ult == LETRAS[-1] or l[:1].isupper())
+            if ult != LETRAS[-1] or not terminou:
+                # entre (A) e (E) toda linha é continuação da opção, mesmo depois de ponto final
+                atual['opcoes'][ult] = anterior + ' ' + l
+                i += 1
+                continue
             # (E) terminou: a linha já é da próxima questão
             fecha()
             buf.append(l)
-        elif atual and eh_lixo(l, rodapes) and atual['ultima'] == 'E':
-            # linha em branco/rodapé encerra a (E)
+        elif atual and eh_lixo(l, rodapes) and atual['ultima'] == LETRAS[-1]:
+            # linha em branco/rodapé encerra a (E); o número da próxima questão vai para o buffer
             fecha()
+            buf.append(l)
         elif not atual:
             buf.append(l)
         i += 1
@@ -204,8 +211,11 @@ def main():
     ap.add_argument('--concurso', required=True)
     ap.add_argument('--total', type=int, help='quantidade de questões (padrão: a do gabarito)')
     ap.add_argument('--rodape', action='append', default=[], help='linha de rodapé/cabeçalho a descartar')
+    ap.add_argument('--alternativas', type=int, default=5, choices=(4, 5))
     ap.add_argument('--saida', required=True)
     a = ap.parse_args()
+    global LETRAS
+    LETRAS = 'ABCDE'[:a.alternativas]
 
     txt = caderno_texto(a.caderno)
     rodapes = set(a.rodape) | {'FGV CONHECIMENTO', 'FGV'}
@@ -225,7 +235,7 @@ def main():
             fora['anulada'].append(n)
             continue
         enun = q['enun']
-        if any(not q['opcoes'][x].strip() for x in 'ABCDE') or len(enun.strip()) < 15:
+        if any(not q['opcoes'][x].strip() for x in LETRAS) or len(enun.strip()) < 15:
             fora['imagem'].append(n)  # alternativa/enunciado vazio: era fórmula ou imagem no PDF
             continue
         if DEPENDE_DE_IMAGEM.search(enun + ' ' + ' '.join(q['opcoes'].values())) and \
@@ -239,8 +249,8 @@ def main():
             'ano': a.ano, 'orgao': a.orgao, 'cargo': a.cargo,
             'fundamento': f'Prova oficial {a.orgao} {a.ano} (FGV) — {a.cargo}',
             'dificuldade': 2, 'enunciado': enun.strip(),
-            'alternativas': [q['opcoes'][x].strip() for x in 'ABCDE'],
-            'correta': 'ABCDE'.index(r), 'explicacao': '', 'concursos': [a.concurso],
+            'alternativas': [q['opcoes'][x].strip() for x in LETRAS],
+            'correta': LETRAS.index(r), 'explicacao': '', 'concursos': [a.concurso],
         })
     with open(a.saida, 'w', encoding='utf-8') as fh:
         json.dump(saida, fh, ensure_ascii=False, indent=2)

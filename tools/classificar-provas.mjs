@@ -112,6 +112,16 @@ const MATERIA = {
   'Lei Orgânica da Polícia Civil do Estado de Minas Gerais': 'Legislação Institucional',
   'Conhecimentos Regionais (Piauí)': 'História e Geografia do Piauí',
   'Biologia': 'Biologia',
+  'Raciocínio Lógico': 'Raciocínio Lógico-Matemático',
+  'Direito Penal e Legislação Penal Extravagante': null,
+  'Direito Processual Penal e Legislação Processual Penal Extravagante': 'Direito Processual Penal',
+  'Legislação Penal e Processual Penal Extravagante': 'Legislação Penal Especial',
+  'Lei Orgânica da PCMG': 'Legislação Institucional',
+  'Direito Administrativo e Gestão Pública': 'Direito Administrativo',
+  'Geografia': 'Geografia',
+  'História': 'História',
+  'Língua Estrangeira - Inglês': 'Inglês',
+  'Sociologia': 'Sociologia',
   'Química': 'Química',
   'Física': 'Física',
   'Geografia e História de Rondônia': 'História e Geografia de Rondônia',
@@ -288,6 +298,10 @@ const REGRAS = [
   R('História e Geografia do Tocantins', 'História e Geografia do Tocantins', /.*/),
   R('História e Geografia do Piauí', 'História e Geografia do Piauí', /.*/),
   R('Biologia', 'Biologia', /.*/),
+  R('Geografia', 'Geografia', /.*/),
+  R('História', 'História', /.*/),
+  R('Inglês', 'Inglês', /.*/),
+  R('Sociologia', 'Sociologia', /.*/),
   R('Química', 'Química', /.*/),
   R('Física', 'Física', /.*/),
 ]
@@ -300,6 +314,7 @@ const COMPOSTA = {
   'Raciocínio Lógico Matemático, Estatístico e Contábil': ['Contabilidade', 'Matemática Financeira e Estatística', 'Raciocínio Lógico-Matemático'],
   'Direito Penal (incluindo Legislação Penal Extravagante)': ['Legislação Penal Especial', 'Direito Penal'],
   'Direito Penal e Leis Especiais': ['Legislação Penal Especial', 'Direito Penal'],
+  'Direito Penal e Legislação Penal Extravagante': ['Legislação Penal Especial', 'Direito Penal'],
   'Direito Civil e Processual Civil': ['Direito Processual Civil', 'Direito Civil'],
   'Direito Civil e Empresarial': ['Direito Empresarial', 'Direito Civil'],
   'Direito Tributário e Financeiro': ['Direito Financeiro', 'Direito Tributário'],
@@ -308,6 +323,7 @@ const COMPOSTA = {
 
 /** Pistas de matéria para cadernos que só dizem "Conhecimentos Gerais", "Noções de Direito"... */
 const PISTAS = [
+  ['Legislação Institucional', /Diretriz PM|Procedimento Operacional Padr|NORSOP|PMESP|Pol[íi]cia Militar do Estado de S[ãa]o Paulo|I-\d+-PM|Regulamento Disciplinar/i],
   ['Legislação Penal Especial', /11\.343|11\.340|13\.869|10\.826|8\.072|12\.850|9\.455|9\.613|9\.099|abuso de autoridade|lei de drogas|maria da penha|desarmamento|hediondo|organiza[çc][ãa]o criminosa/i],
   ['Direito Processual Penal', /inqu[ée]rito|pris[ãa]o (em flagrante|preventiva|tempor)|flagrante|a[çc][ãa]o penal|den[úu]ncia|C[óo]digo de Processo Penal|\bCPP\b|audi[êe]ncia de cust/i],
   ['Direito Penal', /C[óo]digo Penal|\bcrime\b|furto|roubo|homic[íi]dio|peculato|concuss|leg[íi]tima defesa|pena de/i],
