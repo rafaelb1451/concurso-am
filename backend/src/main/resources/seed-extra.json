@@ -44840,30 +44840,6 @@
   },
   {
     "materia": "Raciocínio Lógico-Matemático",
-    "assunto": "Sequências e padrões",
-    "origem": "PROVA",
-    "banca": "FGV",
-    "fundamento": "Prova oficial CBM-AM 2021 (FGV) — Soldado Bombeiro Militar",
-    "dificuldade": 2,
-    "enunciado": "No plano cartesiano, a partir da origem, foi construído o caminho representado abaixo, mantendo o padrão do desenho. O comprimento da parte do caminho desde o início até o ponto (49, 1) é",
-    "alternativas": [
-      "166.",
-      "168.",
-      "170.",
-      "172.",
-      "174."
-    ],
-    "correta": 4,
-    "explicacao": "",
-    "concursos": [
-      "CBM-AM"
-    ],
-    "orgao": "CBM-AM",
-    "cargo": "Soldado Bombeiro Militar",
-    "ano": 2021
-  },
-  {
-    "materia": "Raciocínio Lógico-Matemático",
     "assunto": "Lógica proposicional",
     "origem": "PROVA",
     "banca": "FGV",
@@ -44950,30 +44926,6 @@
       "707."
     ],
     "correta": 0,
-    "explicacao": "",
-    "concursos": [
-      "CBM-AM"
-    ],
-    "orgao": "CBM-AM",
-    "cargo": "Soldado Bombeiro Militar",
-    "ano": 2021
-  },
-  {
-    "materia": "Raciocínio Lógico-Matemático",
-    "assunto": "Problemas aritméticos",
-    "origem": "PROVA",
-    "banca": "FGV",
-    "fundamento": "Prova oficial CBM-AM 2021 (FGV) — Soldado Bombeiro Militar",
-    "dificuldade": 2,
-    "enunciado": ". O número mínimo de aprendizes nessa Unidade Estudantil é",
-    "alternativas": [
-      "76.",
-      "77.",
-      "78.",
-      "79.",
-      "80."
-    ],
-    "correta": 3,
     "explicacao": "",
     "concursos": [
       "CBM-AM"
