@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Deploy do zero numa VM Ubuntu 24.04 (executado como root via Run Command da OCI).
+# Deploy do zero numa VM Ubuntu 24.04. Rode como root, com acesso SSH (sudo -i).
+# ATENCAO: o Run Command da OCI NAO suporta imagem Ubuntu (so Oracle Linux/CentOS/Windows),
+# entao este script precisa de shell na VM.
 #
 # Regra de ouro: NUNCA sobrescreve um .env existente. Se o .env já existe, ele é
 # preservado e o script só atualiza código e containers. Para regravar de propósito:
@@ -73,6 +75,49 @@ DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
 ENV
   chmod 600 .env
 fi
+
+
+# ------------------------------------------------------------------ validacao do .env
+# O bug que zerou o Asaas uma vez: a mesma chave escrita duas vezes no heredoc e a
+# ultima ocorrencia (vazia) vencia. Aqui a gente falha antes de subir.
+for chave in DOMINIO POSTGRES_PASSWORD ASAAS_API_KEY; do
+  grep -q "^$chave=." .env || { echo "ERRO: $chave vazio no .env" >&2; exit 1; }
+done
+
+duplicadas=$(grep -c -E '^(ASAAS_API_KEY|ASAAS_BASE_URL|ASAAS_WEBHOOK_TOKEN)=' .env || true)
+if [ "${duplicadas:-0}" -gt 3 ]; then
+  echo "ERRO: variaveis ASAAS_* aparecem duplicadas no .env (a ultima ocorrencia vence)." >&2
+  echo "      Deixe apenas uma ocorrencia de cada e rode de novo." >&2
+  exit 1
+fi
+
+base=$(grep -E '^ASAAS_BASE_URL=' .env | tail -1 | cut -d= -f2-)
+chave=$(grep -E '^ASAAS_API_KEY=' .env | tail -1 | cut -d= -f2-)
+token=$(grep -E '^ASAAS_WEBHOOK_TOKEN=' .env | tail -1 | cut -d= -f2-)
+
+case "$base" in
+  *sandbox*)
+    case "$chave" in
+      *hmlg*) : ;;
+      *) echo "AVISO: base de sandbox com chave que nao parece de sandbox (nao tem 'hmlg')." ;;
+    esac ;;
+  *)
+    case "$chave" in
+      *hmlg*)
+        echo "ERRO: chave de sandbox com ASAAS_BASE_URL de producao (vai dar invalid_environment)." >&2
+        echo "      Use ASAAS_BASE_URL=https://api-sandbox.asaas.com/v3 ou troque a chave." >&2
+        exit 1 ;;
+    esac ;;
+esac
+
+[ -n "$token" ] || echo "AVISO: ASAAS_WEBHOOK_TOKEN vazio - o webhook vai responder 401 e nao libera acesso."
+
+if [ -n "$(grep -E '^SMTP_USERNAME=.' .env | cut -d= -f2-)" ] \
+   && [ -z "$(grep -E '^SMTP_PASSWORD=.' .env | cut -d= -f2-)" ]; then
+  echo "AVISO: SMTP_USERNAME sem SMTP_PASSWORD - o cadastro vai falhar no envio (503)."
+fi
+
+echo "== .env validado (asaas base: ${base:-vazio}, chave: $([ -n "$chave" ] && echo presente || echo VAZIA), token webhook: $([ -n "$token" ] && echo presente || echo VAZIO))"
 
 docker compose up -d --build
 echo "=== DEPLOY CONCLUIDO ==="

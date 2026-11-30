@@ -34,10 +34,24 @@ public class PublicoController {
 
     private final QuestionRepository questoes;
     private final RateLimiter limiter;
+    private final com.concurso.service.DiagnosticoService diagnostico;
 
-    public PublicoController(QuestionRepository questoes, RateLimiter limiter) {
+    public PublicoController(QuestionRepository questoes, RateLimiter limiter,
+                             com.concurso.service.DiagnosticoService diagnostico) {
         this.questoes = questoes;
         this.limiter = limiter;
+        this.diagnostico = diagnostico;
+    }
+
+    /**
+     * Status de prontidao da aplicacao (publico, sem segredo).
+     *
+     * <p>Serve para o deploy e para o suporte: mostra em um GET se banco, e-mail, pagamento e
+     * webhook estao realmente configurados, e qual incoerencia existe se houver.</p>
+     */
+    @GetMapping("/status")
+    public java.util.Map<String, Object> status() {
+        return diagnostico.resumoJson();
     }
 
     /** Matérias disponíveis para a prática gratuita, com a quantidade de questões. */

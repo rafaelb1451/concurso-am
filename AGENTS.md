@@ -53,7 +53,7 @@ treino\tools\apache-maven-3.9.16\bin\mvn.cmd -s treino\tools\settings.xml -f con
 | `DEEPSEEK_API_KEY` | backend | chave do tutor (alternativa: `backend/segredos/deepseek.key`) |
 | `GOOGLE_CLIENT_ID` | backend | audience do login Google; sem ela `/api/google` responde 503 |
 | `VITE_GOOGLE_CLIENT_ID` | frontend (`.env.local`) | renderiza o botão do Google; sem ela o botão não aparece |
-| `RESEND_API_KEY` / `RESEND_FROM_EMAIL` | backend | e-mail transacional (verificação, reset, troca de e-mail) |
+| `SMTP_HOST` / `SMTP_PORT` / `SMTP_USERNAME` / `SMTP_PASSWORD` / `SMTP_FROM` | backend | e-mail transacional (UOL). Sem SMTP completo a conta nasce verificada |
 | `CONCURSO_APP_URL` | backend | URL pública (links de e-mail e callbacks do checkout; precisa ser https) |
 | `ASAAS_API_KEY` / `ASAAS_CHAVE_ARQUIVO` | backend | chave da API do Asaas (dev: `backend/segredos/asaas.key`) |
 | `ASAAS_BASE_URL` | backend | sandbox `https://api-sandbox.asaas.com/v3` ou produção `https://api.asaas.com/v3` |
@@ -105,9 +105,10 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
 | dev com Postgres | serviço `db` do compose, via `docker-compose.dev.yml` | Flyway + `validate` |
 | produção | PostgreSQL 16 | Flyway + `validate` |
 
-- **Migrations em** `backend/src/main/resources/db/migration/`. A `V1__schema_inicial.sql` é o
-  baseline real (pg_dump do schema validado no Postgres 16) e já está provada: aplicada num banco
-  vazio, o Hibernate validou sem divergência e o seed carregou as 1.004 questões.
+- **Migrations em** `backend/src/main/resources/db/migration/`: `V1` (baseline real, pg_dump do
+  schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
+  `V4` (acesso por certame) e `V5` (preços dos planos). A `V1` foi provada em banco vazio com
+  `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),
   `findEvolucaoDiaria` (`CAST(criada_em AS DATE)`) e `countByConcurso`.
@@ -213,6 +214,19 @@ Config: `ASAAS_API_KEY` (ou `backend/segredos/asaas.key`), `ASAAS_BASE_URL`,
 
 Smoke test: `python tools/teste-pagamento.py`.
 
+**Diagnóstico de prontidão** (foi criado para o incidente de 30/11, quando a VM subiu com
+`ASAAS_API_KEY` vazia e ninguém percebeu):
+
+- `GET /api/publico/status` — público, sem segredo: informa `ok` (banco), `questoes`,
+  `emailConfigurado`, `pagamentoConfigurado`, `ambientePagamento` (sandbox/producao),
+  `chavePagamentoPresente`, `tokenWebhookPresente`, `loginGoogleConfigurado` e um campo
+  `alerta` explicando a incoerência (ex.: chave de sandbox com base de produção).
+- No boot, uma linha `DIAGNOSTICO banco=… email=… pagamento=… webhookToken=…` vai para o log.
+- Testes: `StatusPublicoIntegrationTest` garante que responde sem login e **não vaza segredo**.
+
+**Auditoria completa:** `docs/auditoria.md` (inventário, segurança por severidade, riscos e
+prioridades P0/P1/P2).
+
 ## Limite do plano e tela de Planos
 
 - `POST /api/questoes/{id}/responder` chama `AcessoService.exigirDireitoDeResponder`: conta FREE
@@ -283,10 +297,10 @@ inciso, parágrafo, item do edital).
 ## Testes
 
 ```powershell
-# backend (76 testes)
+# backend (140 testes)
 treino\tools\apache-maven-3.9.16\bin\mvn.cmd -s treino\tools\settings.xml -f concurso-am\backend\pom.xml test
 
-# frontend (19 testes) — no sandbox do agente precisa de pool de threads
+# frontend (56 testes) — no sandbox do agente precisa de pool de threads
 cd concurso-am\frontend
 node node_modules\vitest\vitest.mjs run --pool=threads
 
@@ -337,6 +351,7 @@ python concurso-am\tools\teste-pagamento.py
 | Deploy Oracle | ✅ **no ar** em https://qbconcurso.com.br (domínio próprio, HTTPS, Postgres + Flyway) |
 | Fase 2: planos, assinatura, webhook Asaas | ✅ backend + tela de Planos + textos alinhados ao Asaas; falta validar o webhook no servidor (token/URL no painel) |
 | Área pública (landing + prática grátis sem conta) | ✅ 1 matéria / 10 questões, teto imposto no servidor |
+| Auditoria e diagnóstico | ✅ `docs/auditoria.md` + `/api/publico/status` + validação do `.env` no deploy (30/11) |
 | Fase 3: limite FREE e cota de IA | 🔶 **limite FREE aplicado no responder (429)**; falta cota de IA por plano e rate limit por usuário |
 
 **Para retomar:** `git log --oneline -8` mostra o ponto; rodar backend + frontend conforme acima;

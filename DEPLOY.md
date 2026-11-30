@@ -187,3 +187,98 @@ Caddy responde 502 em tudo). Se precisar trocar, faça via `ALTER USER` dentro d
   Nesse caso, faça o build em outra máquina e publique a imagem em um registry.
 - Sem CI/CD: o deploy é `git pull` + `docker compose build` na VM.
 - Backup é manual (ou agendado no cron); não há PITR.
+
+---
+
+## Deploy em máquina nova (runbook)
+
+Serve para uma VM Ubuntu nova (Oracle, Hetzner, qualquer provedor com Docker).
+
+### 1. Requisitos na máquina
+
+```bash
+sudo apt update && sudo apt install -y docker.io docker-compose-v2 git curl
+sudo systemctl enable --now docker
+```
+
+Portas **80** e **443** abertas (no Security List da OCI, além do firewall da VM).
+A porta 22 só é necessária para o deploy inicial — o app não depende dela.
+
+### 2. Código
+
+```bash
+sudo -i
+cd /root
+git clone https://github.com/rafaelb1451/concurso-am.git concurso-am
+cd concurso-am
+```
+
+### 3. Variáveis (`.env` gerado pelo script)
+
+O `deploy-fresh.sh` **recusa subir** se faltar `DOMINIO`, `POSTGRES_PASSWORD` ou `ASAAS_API_KEY`,
+e agora também valida que as chaves do Asaas não estão duplicadas e que sandbox×produção é coerente.
+
+```bash
+export DOMINIO=qbconcurso.com.br
+export POSTGRES_PASSWORD="$(openssl rand -base64 24)"
+export ASAAS_API_KEY='$aact_...'                              # sandbox ou produção
+export ASAAS_BASE_URL=https://api-sandbox.asaas.com/v3         # PRODUÇÃO: https://api.asaas.com/v3
+export ASAAS_WEBHOOK_TOKEN="$(openssl rand -hex 24)"           # o MESMO vai no painel do Asaas
+export SMTP_HOST=smtp.suite.uol
+export SMTP_USERNAME=contato@qbconcurso.com.br
+export SMTP_PASSWORD='...'
+export SMTP_FROM='QB Concurso <contato@qbconcurso.com.br>'
+export GOOGLE_CLIENT_ID=...apps.googleusercontent.com
+export DEEPSEEK_API_KEY=...
+```
+
+> ⚠️ A chave do Asaas de **sandbox** contém `hmlg` no valor. Se `ASAAS_BASE_URL` apontar para
+> produção com essa chave, o checkout falha com `invalid_environment` — o script aborta nesse caso.
+
+### 4. Subir
+
+```bash
+cd /root/concurso-am
+sudo -E ./scripts/deploy-fresh.sh
+```
+
+O script instala Docker se preciso, clona/atualiza o código, grava o `.env` (preserva se já existe),
+valida e sobe. Acompanhe:
+
+```bash
+docker compose logs -f app
+```
+
+Procure estas linhas:
+
+```
+DIAGNOSTICO banco=ok(…) email=configurado|inativo pagamento=configurado(sandbox|producao) webhookToken=sim
+Successfully applied N migrations
+Seed: … questoes carregadas
+```
+
+### 5. Validar
+
+```bash
+curl -fsS https://SEU-DOMINIO/api/publico/status | python3 -m json.tool
+```
+
+Espere `"ok": true`, `"pagamentoConfigurado": true` e **sem** campo `alerta`. Se houver `alerta`,
+ele diz exatamente o que corrigir.
+
+### 6. Webhook no painel do Asaas
+
+- URL: `https://SEU-DOMINIO/api/webhooks/asaas`
+- Token: o mesmo `ASAAS_WEBHOOK_TOKEN`
+- Eventos: `PAYMENT_CONFIRMED`, `PAYMENT_RECEIVED`, `PAYMENT_OVERDUE`, `PAYMENT_REFUNDED`,
+  `SUBSCRIPTION_CREATED/UPDATED/DELETED`
+
+### 7. Atualizações seguintes
+
+```bash
+cd /root/concurso-am && sudo ./scripts/deploy.sh
+```
+
+`deploy.sh` faz backup do banco, guarda a imagem anterior, builda antes de recriar o container,
+espera o healthcheck e faz rollback automático se não subir.
+

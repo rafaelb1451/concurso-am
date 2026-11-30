@@ -51,6 +51,9 @@ services:
       SMTP_FROM: ${SMTP_FROM:-}
       SMTP_STARTTLS: ${SMTP_STARTTLS:-true}
       SMTP_SSL: ${SMTP_SSL:-false}
+      SMTP_AUTH: ${SMTP_AUTH:-true}
+      # canonical/sitemap/JSON-LD usam esta URL
+      SEO_BASE_URL: ${SEO_BASE_URL:-https://${DOMINIO}}
       CONCURSO_APP_URL: ${CONCURSO_APP_URL:-http://localhost:8080}
       SPRING_PROFILES_ACTIVE: prod
       # conexao com o Postgres (credenciais vindas do .env)
