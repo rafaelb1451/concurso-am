@@ -1,0 +1,247 @@
+[
+ {
+  "id": "e194",
+  "alt": {
+   "0": "exercer, como função típica, a fiscalização da ordem jurídica em todos os processos em que houver interesse público ou social relevante",
+   "2": "promover, privativamente, a ação penal pública e a ação civil pública para a proteção do patrimônio público e social e do meio ambiente",
+   "3": "patrocinar apenas ações individuais de natureza cível em favor dos necessitados, vedada a propositura de ações coletivas, pois a legitimidade para a tutela de direitos difusos e coletivos é exclusiva do Ministério Público",
+   "4": "representar judicialmente a Fazenda Pública estadual e prestar consultoria jurídica aos órgãos do Poder Executivo, sempre que o resultado da demanda puder beneficiar grupo de pessoas necessitadas"
+  }
+ },
+ {
+  "id": "e259",
+  "alt": {
+   "0": "apenas os crimes previstos no CPM, permanecendo os tipos da legislação penal extravagante, mesmo quando praticados por militar em serviço contra civil, sob a competência da Justiça comum",
+   "2": "os crimes da legislação penal comum somente quando praticados em tempo de guerra, mantida para o tempo de paz a lista fechada dos tipos previstos no CPM",
+   "3": "apenas os crimes previstos no CPM, pois a alteração se limitou a transferir à Justiça Militar o julgamento dos crimes dolosos contra a vida de civil",
+   "4": "os crimes da legislação penal comum praticados por militar da reserva ou reformado, em qualquer lugar, ainda que sem relação com a função militar"
+  }
+ },
+ {
+  "id": "e274",
+  "alt": {
+   "1": "obras e serviços comuns de engenharia de valor inferior ao limite legal, contratados diretamente com profissionais ou empresas de comprovada experiência técnica no objeto pretendido",
+   "2": "bens padronizados de uso comum, como material de escritório, quando houver mais de um fornecedor apto a atender ao objeto no mercado local",
+   "3": "serviços contínuos de limpeza e conservação, desde que prestados por empresa de notória especialização sediada no mesmo ente federativo",
+   "4": "serviços de publicidade e divulgação de natureza predominantemente intelectual, prestados por empresas ou profissionais de notória especialização no ramo da comunicação"
+  }
+ },
+ {
+  "id": "e258",
+  "alt": {
+   "0": "é ente federativo dotado de soberania, podendo organizar-se por Constituição própria sem observar os princípios estabelecidos na Constituição Federal",
+   "2": "é autarquia territorial da União, dotada apenas de autonomia administrativa, cabendo ao Congresso Nacional organizar o seu Poder Judiciário e definir, por lei federal, a estrutura do seu Poder Executivo e da sua Assembleia",
+   "3": "é pessoa jurídica de direito público externo, dotada de autonomia política, administrativa e financeira, podendo celebrar tratados internacionais em nome próprio, sem participação da União",
+   "4": "integra a União de forma hierarquicamente subordinada, organizando apenas os Poderes Executivo e Legislativo, pois o Poder Judiciário estadual é organizado e mantido pela União"
+  }
+ },
+ {
+  "id": "e127",
+  "alt": {
+   "0": "por motivo de conveniência ou oportunidade, porque deles não se originam direitos, ressalvada a apreciação judicial",
+   "1": "quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos, ressalvada a apreciação judicial",
+   "2": "quando eivados de vícios que os tornam ilegais, desde que haja prévia autorização judicial em cada caso concreto examinado",
+   "3": "somente enquanto não produzirem efeitos, pois depois disso a anulação depende de ação judicial própria",
+   "4": "quando inconvenientes ou inoportunos, respeitados os direitos adquiridos e afastada a apreciação judicial"
+  }
+ },
+ {
+  "id": "e254",
+  "alt": {
+   "1": "a ordenação da autoridade apenas pela antiguidade de serviço, independentemente de posto ou graduação, e a observância das ordens do superior imediato, ainda que contrárias às leis e regulamentos",
+   "2": "a ordenação da autoridade feita exclusivamente pelo tempo de serviço e o acatamento das normas e regulamentos, salvo quando contrários à conveniência do serviço policial-militar",
+   "3": "a sequência de comando vinculada diretamente ao Exército Brasileiro e a obediência às leis e regulamentos apenas durante o horário de serviço",
+   "4": "a ordenação da autoridade por postos para praças e graduações para oficiais e a rigorosa observância e acatamento integral das leis, regulamentos e normas"
+  }
+ },
+ {
+  "id": "e123",
+  "alt": {
+   "0": "dentre membros estáveis da carreira, indicados em lista tríplice formada pelos próprios Defensores Públicos, para mandato de dois anos",
+   "2": "dentre advogados com mais de dez anos de atividade, indicados em lista sêxtupla elaborada pela Ordem dos Advogados do Brasil",
+   "3": "dentre servidores efetivos da Defensoria, indicados pelo Defensor Público-Geral, para mandato de dois anos, permitida uma recondução",
+   "4": "dentre cidadãos de reputação ilibada, nomeados livremente pelo Governador após aprovação do nome pela Assembleia Legislativa"
+  }
+ },
+ {
+  "id": "e207",
+  "alt": {
+   "0": "nos crimes militares definidos em lei e nas ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil",
+   "1": "nos crimes militares definidos em lei, inclusive nos dolosos contra a vida de civil, cabendo ao Conselho de Justiça decidir sobre a perda do posto dos oficiais",
+   "2": "nos crimes militares e comuns praticados em serviço e nas ações contra atos disciplinares, cabendo ao comandante-geral decidir sobre a perda da graduação",
+   "3": "nos crimes militares definidos em lei, excluídas as ações contra atos disciplinares, que cabem à Justiça comum, ressalvada a competência do júri",
+   "4": "nos crimes militares e nos crimes praticados por civis contra as instituições militares estaduais, ressalvada a competência do júri quando a vítima for civil"
+  }
+ },
+ {
+  "id": "e243",
+  "alt": {
+   "0": "aplicam-se ao servidor público as regras do regime geral sobre aposentadoria especial, mas somente após regulamentação por decreto de cada ente",
+   "2": "é vedada ao servidor estatutário até a edição de lei complementar específica, não cabendo a aplicação das regras do regime geral por analogia, nem mesmo no que couber ao caso concreto",
+   "3": "aplicam-se ao servidor público, no que couber, as regras do regime geral sobre aposentadoria por idade, independentemente da edição de lei complementar específica",
+   "4": "cabe ao servidor impetrar mandado de injunção individual, sendo vedada a aplicação genérica das regras do regime geral pela Administração"
+  }
+ },
+ {
+  "id": "e271",
+  "alt": {
+   "1": "exercer qualquer atividade de magistério, ainda que haja compatibilidade de horários com as atribuições institucionais do cargo de Defensor Público",
+   "2": "participar de sociedade comercial em qualquer condição, inclusive como simples cotista ou acionista, sem poderes de gerência ou de administração",
+   "3": "exercer atividade político-partidária em qualquer hipótese, ainda que o membro não esteja atuando junto à Justiça Eleitoral",
+   "4": "comunicar-se pessoal e reservadamente com seus assistidos presos, sem prévia autorização do diretor do estabelecimento prisional em que eles se encontrem recolhidos"
+  }
+ },
+ {
+  "id": "e191",
+  "alt": {
+   "0": "é lícita em qualquer crime permanente, como o tráfico, bastando que o flagrante seja confirmado depois do ingresso dos policiais",
+   "2": "é lícita quando amparada em denúncia anônima, ainda que não haja outras diligências que indiquem flagrante no interior da casa",
+   "3": "só é lícita durante o dia, ainda que haja fundadas razões indicando situação de flagrante delito no interior da casa",
+   "4": "depende sempre de prévia autorização judicial, ainda que obtida por telefone, mesmo diante de situação de flagrante delito no interior da casa"
+  }
+ },
+ {
+  "id": "e281",
+  "alt": {
+   "1": "assegurada a seus integrantes a vitaliciedade desde a posse e permitido o exercício da advocacia privada em causas não conflitantes",
+   "2": "assegurada a seus integrantes a inamovibilidade e permitido o exercício da advocacia fora das atribuições, desde que sem conflito de interesses",
+   "3": "vedada a inamovibilidade de seus integrantes e permitido o exercício da advocacia apenas em causas de natureza trabalhista",
+   "4": "assegurada a vitaliciedade após dois anos de exercício e vedada a inamovibilidade, salvo por decisão do Conselho Superior"
+  }
+ },
+ {
+  "id": "e245",
+  "alt": {
+   "0": "facultativo para os servidores efetivos e custeado exclusivamente pelo Município, sem contribuição dos aposentados e pensionistas",
+   "2": "contributivo, custeado apenas pelos servidores ativos, vedada a contribuição do ente e dispensada a exigência de equilíbrio atuarial",
+   "3": "assistencial e não contributivo, financiado por transferências voluntárias da União e do Estado, sem exigência de preservação do equilíbrio financeiro e atuarial",
+   "4": "complementar e privado, gerido por entidade aberta de previdência, com adesão facultativa e contribuição apenas dos servidores ativos"
+  }
+ },
+ {
+  "id": "e239",
+  "alt": {
+   "0": "sem limite de valor para os benefícios do regime próprio, cabendo ao regime complementar apenas a cobertura dos benefícios de risco",
+   "2": "apenas se houver déficit atuarial, caso em que o valor dos benefícios do regime próprio fica limitado à média das contribuições vertidas",
+   "3": "por decreto do Chefe do Executivo, com adesão obrigatória de todos os servidores, inclusive dos que ingressaram no serviço público antes da instituição do regime complementar",
+   "4": "observado o limite do subsídio dos Ministros do STF para os benefícios do RPPS, vedada a instituição do regime complementar pelos Municípios"
+  }
+ },
+ {
+  "id": "e213",
+  "alt": {
+   "0": "procedimento judicial de instrução, presidido pelo juiz-auditor, com contraditório pleno e finalidade de produzir prova definitiva para a sentença",
+   "2": "processo administrativo disciplinar destinado a apurar transgressões militares, cuja conclusão vincula o Ministério Público Militar quanto ao oferecimento da denúncia",
+   "3": "apuração sumária de transgressão disciplinar e de sua autoria, com caráter definitivo, dispensando a ação penal quando concluir pela autoria",
+   "4": "fase obrigatória da ação penal militar, sem a qual o Ministério Público não pode oferecer denúncia, ainda que já disponha de elementos suficientes"
+  }
+ },
+ {
+  "id": "e237",
+  "alt": {
+   "1": "em qualquer cargo vago do mesmo ente federativo, com proventos integrais, dispensadas as avaliações periódicas após a concessão do benefício",
+   "2": "no cargo em que estiver investido, ainda que suscetível de readaptação, sendo facultativa, a critério da Administração, a realização de avaliações periódicas para verificar a continuidade das condições que ensejaram a concessão",
+   "3": "somente após dois anos de readaptação frustrada em outro cargo, sendo os proventos sempre integrais e vedada a reversão do aposentado ao serviço",
+   "4": "no cargo em que estiver investido, quando insuscetível de readaptação, sendo vedada, após a concessão, qualquer avaliação periódica para verificar a continuidade das condições que ensejaram a aposentadoria"
+  }
+ },
+ {
+  "id": "e261",
+  "alt": {
+   "0": "apenas a demonstração do resultado lesivo, pois a responsabilidade do agente público é objetiva, dispensada a análise de dolo ou de finalidade",
+   "2": "culpa, na modalidade de negligência ou imprudência, sendo suficiente para a configuração do crime a divergência na interpretação da lei ou na avaliação de fatos e provas",
+   "3": "prévia condenação do agente em processo administrativo disciplinar, sem a qual não se instaura a ação penal por abuso de autoridade",
+   "4": "dolo genérico, bastando a vontade livre e consciente de praticar a conduta descrita no tipo, independentemente de qualquer finalidade específica do agente público"
+  }
+ },
+ {
+  "id": "e176",
+  "alt": {
+   "0": "dolo ou culpa grave nos casos de lesão ao erário, mantida a modalidade culposa para os atos que causem prejuízo ao patrimônio público",
+   "2": "mera voluntariedade do agente, sendo suficientes o exercício da função pública e o resultado lesivo, independentemente de intenção",
+   "3": "dolo eventual ou culpa consciente, desde que a conduta tenha sido praticada no exercício de função pública e cause enriquecimento ilícito",
+   "4": "condenação criminal prévia, transitada em julgado pelo mesmo fato, sem a qual não se admite a ação de improbidade administrativa"
+  }
+ },
+ {
+  "id": "e333",
+  "alt": {
+   "1": "matéria tributária de modo geral, inclusive a concessão de isenções e a criação de novos tributos de competência estadual.",
+   "2": "organização e funcionamento da Assembleia Legislativa, inclusive a criação de cargos de seus serviços administrativos.",
+   "3": "organização do Ministério Público estadual, afastada a iniciativa concorrente do Procurador-Geral de Justiça.",
+   "4": "fixação do subsídio dos Deputados Estaduais, por meio de lei de iniciativa do Governador sancionada pela Assembleia."
+  }
+ },
+ {
+  "id": "e268",
+  "alt": {
+   "1": "o ajuizamento de ações individuais em favor dos necessitados, vedada a atuação extrajudicial por meio de mediação ou conciliação",
+   "2": "a representação judicial e extrajudicial do Estado, por meio de seus procuradores, inclusive em litígios com os assistidos",
+   "3": "a fiscalização da ordem jurídica nos processos em que haja interesse de incapazes, por meio de pareceres e manifestações",
+   "4": "o julgamento administrativo de conflitos entre particulares, com decisões vinculantes dispensada a homologação judicial"
+  }
+ },
+ {
+  "id": "e314",
+  "alt": {
+   "0": "índice de indeterminação do sujeito, com o verbo no plural por atração ao objeto direto 'novas unidades'.",
+   "2": "pronome reflexivo, pois o sujeito 'novas unidades' pratica e sofre simultaneamente a ação verbal.",
+   "3": "parte integrante do verbo pronominal, com o sujeito 'novas unidades' na posição de agente da ação.",
+   "4": "partícula expletiva, sem função sintática, podendo ser retirada sem alterar a concordância do verbo."
+  }
+ },
+ {
+  "id": "e347",
+  "alt": {
+   "0": "transferência de matrícula entre municípios, faltas justificadas por atestado médico e baixo rendimento em avaliações externas.",
+   "2": "maus-tratos envolvendo alunos, qualquer falta injustificada, ainda que isolada, e reprovação do estudante em uma única disciplina no ano letivo.",
+   "3": "indisciplina reiterada em sala de aula, uso de celular durante as aulas e discordância dos pais quanto ao projeto pedagógico.",
+   "4": "evasão escolar, independentemente do esgotamento dos recursos escolares, e matrícula tardia após o início do ano letivo."
+  }
+ },
+ {
+  "id": "e121",
+  "alt": {
+   "0": "requerer ao juiz da causa autorização para deixar o patrocínio, aguardando a decisão judicial",
+   "2": "comunicar o fato ao Ministério Público, que passará a patrocinar a causa do necessitado",
+   "3": "submeter o caso ao Conselho Superior, mantendo o patrocínio até a deliberação do colegiado",
+   "4": "deixar o patrocínio sem comunicação a qualquer órgão, por força da independência funcional"
+  }
+ },
+ {
+  "id": "e318",
+  "alt": {
+   "1": "aproveitamento racional e adequado; utilização adequada dos recursos naturais; e exploração que favoreça o bem-estar dos proprietários, dispensada a observância da legislação trabalhista quando houver produtividade.",
+   "2": "produtividade mínima fixada pelo INCRA; regularidade no Cadastro Ambiental Rural; e pagamento do ITR, sendo suficiente o atendimento de qualquer um desses requisitos, segundo critérios e graus de exigência estabelecidos em lei federal.",
+   "3": "exploração econômica com grau de utilização da terra superior a 80%, ainda que haja degradação ambiental compensada em outra área, e observância das normas trabalhistas apenas em relação aos empregados com carteira de trabalho assinada pelo proprietário.",
+   "4": "aproveitamento racional e adequado ou preservação do meio ambiente, bastando o atendimento de um deles, e exploração que favoreça exclusivamente o bem-estar dos trabalhadores rurais, segundo critérios fixados em lei."
+  }
+ },
+ {
+  "id": "e114",
+  "alt": {
+   "0": "permanente, integrante do Poder Executivo e subordinada ao Governador, incumbida da representação judicial do Estado e da defesa dos necessitados",
+   "2": "temporária, essencial à função jurisdicional do Estado, incumbida apenas da defesa judicial dos necessitados, vedada qualquer atuação extrajudicial",
+   "3": "permanente, integrante do Poder Judiciário, incumbida da fiscalização da ordem jurídica e da defesa dos interesses sociais e individuais indisponíveis",
+   "4": "permanente, essencial à função jurisdicional do Estado, incumbida da defesa dos necessitados apenas em primeiro grau de jurisdição e somente em causas individuais"
+  }
+ },
+ {
+  "id": "e267",
+  "alt": {
+   "1": "julgar administrativamente os conflitos entre particulares, por meio de decisões com força de título executivo judicial",
+   "2": "exercer o controle externo da atividade policial e requisitar a instauração de inquérito policial militar",
+   "3": "promover, privativamente, a ação penal pública nos crimes praticados contra pessoas hipossuficientes",
+   "4": "fiscalizar o exercício da advocacia privada e aplicar sanções disciplinares aos advogados inscritos"
+  }
+ },
+ {
+  "id": "e144",
+  "alt": {
+   "0": "20 dias, prorrogáveis por mais 20 dias pelo juiz-auditor, a pedido do encarregado",
+   "1": "20 dias, improrrogáveis, contados da data da instauração do inquérito",
+   "3": "30 dias, prorrogáveis por mais 30 dias pela autoridade militar superior",
+   "4": "40 dias, improrrogáveis, contados da data em que se instaurar o inquérito"
+  }
+ }
+]

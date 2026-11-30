@@ -101,13 +101,15 @@ class RevisaoLoaderTest {
     }
 
     @Test
-    void arquivoRealAplicaSobreOSeedCompletoSemMudarGabarito() throws Exception {
-        // importa o banco principal de verdade e aplica as revisões publicadas
-        QuestionPayload[] seed;
-        try (var in = new DefaultResourceLoader().getResource("classpath:seed-completo.json").getInputStream()) {
-            seed = new ObjectMapper().readValue(in, QuestionPayload[].class);
+    void arquivoRealAplicaSobreOsSeedsSemMudarGabarito() throws Exception {
+        // importa os dois seeds de verdade, na ordem do boot, e aplica as revisões publicadas
+        for (String arquivo : List.of("classpath:seed-completo.json", "classpath:seed-extra.json")) {
+            QuestionPayload[] seed;
+            try (var in = new DefaultResourceLoader().getResource(arquivo).getInputStream()) {
+                seed = new ObjectMapper().readValue(in, QuestionPayload[].class);
+            }
+            new com.concurso.service.ImportService(questions).importar(List.of(seed));
         }
-        new com.concurso.service.ImportService(questions).importar(List.of(seed));
         java.util.Map<Long, Integer> gabaritoAntes = new java.util.HashMap<>();
         questions.findAll().forEach(q -> gabaritoAntes.put(q.getId(), q.getCorreta()));
 
@@ -118,10 +120,8 @@ class RevisaoLoaderTest {
         RevisaoLoader.Resultado r = loader().aplicar(List.of(itens));
         questions.flush();
 
-        long revisoesDeAlternativas = java.util.Arrays.stream(itens).filter(i -> i.alternativas() != null).count();
-        // as revisões de alternativas são todas do seed-completo; as desativações são do seed-extra,
-        // que não foi importado aqui (por isso entram como "recusadas": hash ausente neste banco)
-        assertEquals(revisoesDeAlternativas, r.aplicadas(), "toda revisão de alternativas deve casar com o banco");
+        // toda revisão (alternativas e desativações) precisa casar com uma questão do banco
+        assertEquals(itens.length, r.aplicadas(), "toda revisão deve casar com o banco");
         questions.findAll().forEach(q ->
                 assertEquals(gabaritoAntes.get(q.getId()), q.getCorreta(), "revisão não pode mudar gabarito"));
         assertEquals(0, loader().aplicar(List.of(itens)).aplicadas(), "reaplicar não muda nada");
