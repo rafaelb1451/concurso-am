@@ -174,7 +174,7 @@ public class SimuladoService {
         }
 
         List<Question> elegiveis = new ArrayList<>();
-        for (Question q : questions.findAll()) {
+        for (Question q : questions.findByAtivaTrue()) {
             boolean doConcurso = "TODOS".equals(alvo)
                     ? escopo.isEmpty() || q.getConcursos().stream()
                             .map(Concursos::normalizar)

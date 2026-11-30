@@ -1,0 +1,295 @@
+[
+ {
+  "id": "c853",
+  "alt": {
+   "0": "órgão de direção setorial encarregado da administração de recursos humanos, de logística e de finanças da corporação.",
+   "1": "órgão de assessoramento do Alto Comando, sem competência para expedir diretrizes e ordens aos demais órgãos.",
+   "2": "órgão de execução responsável pela coordenação dos grandes comandos de policiamento da capital e do interior.",
+   "3": "órgão consultivo de funcionamento eventual, instituído pelo Comandante-Geral por prazo mínimo de seis meses.",
+   "4": "órgão de direção geral que estuda, planeja, coordena, fiscaliza e controla as atividades administrativas."
+  }
+ },
+ {
+  "id": "c457",
+  "alt": {
+   "0": "é ato privado do militar, que a requer e a obtém segundo sua conveniência, dispensada a existência de vaga no posto superior.",
+   "1": "é ato judicial, praticado pelo juiz auditor militar competente para homologar a progressão na carreira.",
+   "2": "é simples elogio individual, publicado em boletim, sem repercussão na situação funcional do militar.",
+   "3": "é ato administrativo da autoridade competente, sujeito a requisitos legais e com efeitos na situação funcional.",
+   "4": "é ato insuscetível de controle pela própria Administração, que não pode revê-lo depois de publicado."
+  }
+ },
+ {
+  "id": "c752",
+  "alt": {
+   "0": "a terremotos frequentes na região, causados pela proximidade da cordilheira dos Andes.",
+   "1": "à ação do vento sobre as margens arenosas durante a estação seca.",
+   "2": "à erupção de vulcões submersos ao longo da calha do rio Amazonas.",
+   "3": "à erosão das margens pela correnteza e pela variação do nível do rio.",
+   "4": "ao crescimento da vegetação aquática, que empurra o barranco para dentro do rio."
+  }
+ },
+ {
+  "id": "c997",
+  "alt": {
+   "0": "O interior concentra a maior parte do PIB estadual, graças à agropecuária e à pesca comercial.",
+   "1": "A agropecuária é o setor de maior peso no PIB estadual, superando a indústria e os serviços somados.",
+   "2": "A indústria amazonense é irrelevante e não tem participação significativa na formação do PIB estadual.",
+   "3": "O PIB concentra-se em Manaus, em serviços e indústria; o interior depende mais do setor público e do extrativismo.",
+   "4": "O estado não possui setor de serviços expressivo, pois o comércio local depende integralmente das importações vindas de Belém."
+  }
+ },
+ {
+  "id": "c785",
+  "alt": {
+   "0": "selecionar cada título e alterar a fonte manualmente, um a um, para preservar a formatação",
+   "1": "usar o Pincel de Formatação no primeiro título e depois clicar nos demais, que herdam toda a formatação",
+   "2": "usar Localizar e Substituir com a opção de diferenciar maiúsculas e minúsculas para trocar a fonte",
+   "3": "modificar o estilo \"Título 1\", pois todos os parágrafos com esse estilo são atualizados de uma vez",
+   "4": "salvar o documento como .dotx, pois o modelo redefine automaticamente os estilos já aplicados"
+  }
+ },
+ {
+  "id": "c352",
+  "alt": {
+   "0": "seja primário e de bons antecedentes, ainda que integre organização criminosa, desde que não seja o seu líder ou financiador",
+   "1": "confesse espontaneamente o crime e colabore com a identificação dos demais envolvidos",
+   "2": "tenha menos de 21 anos na data do fato ou mais de 70 anos na data da sentença",
+   "3": "seja primário, tenha bons antecedentes, não se dedique a atividades criminosas nem integre organização criminosa",
+   "4": "seja usuário de drogas, comprovadamente, e aceite submeter-se a tratamento de desintoxicação"
+  }
+ },
+ {
+  "id": "c631",
+  "alt": {
+   "1": "A Defensoria Pública presta assistência jurídica somente aos necessitados que comprovem renda familiar inferior a três salários mínimos, vedada a atuação coletiva.",
+   "2": "A Defensoria Pública é instituição permanente, essencial à função jurisdicional, que presta orientação jurídica e defesa integral e gratuita aos necessitados.",
+   "3": "A Defensoria Pública exerce a representação judicial da União e a consultoria jurídica do Poder Executivo, como a AGU."
+  }
+ },
+ {
+  "id": "c295",
+  "alt": {
+   "0": "proíbe trabalho noturno, perigoso ou insalubre a menores de 18 anos e qualquer trabalho a menores de 16, salvo aprendiz a partir de 14.",
+   "1": "permite qualquer trabalho a partir dos quatorze anos, desde que autorizado pelos pais e compatível com a frequência escolar.",
+   "2": "proíbe qualquer trabalho a menores de dezoito anos, sem exceção, inclusive na condição de aprendiz ou de estagiário.",
+   "3": "permite o trabalho noturno a maiores de dezesseis anos, ainda que em atividade insalubre, desde que haja adicional de remuneração e exame médico.",
+   "4": "veda a condição de aprendiz aos maiores de dezesseis anos, que devem ser contratados como empregados comuns."
+  }
+ },
+ {
+  "id": "c974",
+  "alt": {
+   "0": "uma cadeia de crédito em mercadorias entre aviadores, seringalistas e seringueiros, que endividava o trabalhador.",
+   "1": "um imposto cobrado pelo governo estadual sobre cada quilo de borracha exportado pelo porto de Manaus para a Europa e os EUA.",
+   "2": "um seguro contra as cheias dos rios, contratado pelos seringalistas junto às casas exportadoras.",
+   "3": "uma técnica de defumação do látex usada para coagular e conservar a borracha nas colocações.",
+   "4": "um sistema de transporte fluvial que levava a borracha dos seringais até o porto de Manaus."
+  }
+ },
+ {
+  "id": "c430",
+  "alt": {
+   "0": "não pode alterar o contrato, pois a autonomia da vontade e a imutabilidade contratual são absolutas",
+   "1": "pode modificá-lo unilateralmente para adequá-lo ao interesse público, respeitados os direitos do contratado",
+   "2": "só pode alterá-lo com a concordância do contratado, inclusive quanto às cláusulas que definem o objeto e o preço",
+   "3": "pode extingui-lo unilateralmente apenas por decisão judicial, após o devido processo contraditório",
+   "4": "pode ocupar definitivamente os bens do contratado, independentemente de indenização ou de processo"
+  }
+ },
+ {
+  "id": "c590",
+  "alt": {
+   "0": "devem ser aplicadas sempre de forma isolada, nunca cumulativamente, para não agravar a situação do réu",
+   "1": "só podem ser aplicadas depois do recebimento da denúncia, vedada sua imposição durante o inquérito",
+   "2": "devem atender à necessidade e à adequação ao caso, podendo ser aplicadas isolada ou cumulativamente",
+   "3": "substituem obrigatoriamente a prisão preventiva em todos os casos, ainda que inadequadas ao caso",
+   "4": "podem ser decretadas de ofício pelo juiz em qualquer fase da investigação, sem requerimento das partes"
+  }
+ },
+ {
+  "id": "c23",
+  "alt": {
+   "0": "servidores públicos civis, regidos pelo estatuto geral do Estado",
+   "2": "agentes políticos federais, vinculados ao Ministério da Defesa",
+   "3": "empregados públicos celetistas, contratados pelo Estado",
+   "4": "integrantes das Forças Armadas, subordinados ao Exército"
+  }
+ },
+ {
+  "id": "c377",
+  "alt": {
+   "0": "funcional",
+   "1": "por clientela",
+   "2": "por produto",
+   "3": "territorial",
+   "4": "por processo"
+  }
+ },
+ {
+  "id": "c406",
+  "alt": {
+   "0": "legalidade, pois o ato contrariou norma expressa que proíbe contratar empresa de pessoa próxima ao dirigente",
+   "1": "publicidade, pois o contrato não foi divulgado no portal oficial antes de sua assinatura",
+   "2": "hierarquia, pois o agente deveria submeter a escolha do fornecedor à autoridade superior",
+   "3": "continuidade do serviço público, pois a contratação direta interrompe o serviço em curso",
+   "4": "moralidade, pois a Administração deve agir com probidade e boa-fé, ainda que o ato seja formalmente legal"
+  }
+ },
+ {
+  "id": "c727",
+  "alt": {
+   "0": "autorizar, com aval da Coroa, guerra a povos considerados hostis e a escravização dos vencidos.",
+   "1": "proibir qualquer tipo de guerra entre povos indígenas, garantindo a paz nas aldeias missionárias.",
+   "2": "assegurar aos indígenas o direito de permanecer em suas terras, sem nenhum contato com os colonos.",
+   "3": "declarar guerra aos colonos que escravizassem indígenas, punindo-os com a perda das terras.",
+   "4": "autorizar a guerra apenas contra invasores europeus, nunca contra os povos indígenas da região."
+  }
+ },
+ {
+  "id": "c586",
+  "alt": {
+   "0": "o oferecimento da denúncia pelo Ministério Público já interrompe a prescrição da pretensão punitiva estatal",
+   "1": "a decisão de pronúncia não interrompe a prescrição, por não ser decisão condenatória",
+   "2": "apenas a sentença condenatória transitada em julgado interrompe a prescrição da pretensão punitiva",
+   "3": "a reincidência não está prevista em lei como causa interruptiva da prescrição em nenhuma hipótese",
+   "4": "o recebimento da denúncia, a pronúncia e a sentença condenatória recorrível interrompem a prescrição"
+  }
+ },
+ {
+  "id": "c788",
+  "alt": {
+   "0": "a remoção dos favoritos salvos, das senhas e das extensões instaladas no navegador",
+   "1": "o cancelamento da conta de e-mail configurada no cliente de e-mail do computador",
+   "2": "a exclusão dos arquivos baixados na pasta Downloads e do histórico de impressão",
+   "3": "a alteração automática da senha do roteador da rede e do Wi-Fi da repartição",
+   "4": "a perda das preferências e da sessão dos sites, sem apagar favoritos nem downloads"
+  }
+ },
+ {
+  "id": "c535",
+  "alt": {
+   "0": "financiar a extração de petróleo na foz do rio Amazonas e no litoral do Amapá.",
+   "1": "promover o desenvolvimento da Amazônia Ocidental com um polo comercial, industrial e agropecuário.",
+   "2": "substituir a província do Amazonas por um território federal administrado pela União.",
+   "3": "proteger o mercado europeu da concorrência dos produtos asiáticos de borracha e juta.",
+   "4": "proibir a entrada de produtos importados no Brasil e incentivar a substituição de importações pela indústria nacional."
+  }
+ },
+ {
+  "id": "c572",
+  "alt": {
+   "0": "não há crime, pois a receptação depende da identificação do autor do crime anterior",
+   "1": "há crime, mas somente se o autor do furto for antes processado e condenado em definitivo pelo furto",
+   "2": "há receptação dolosa, punível ainda que desconhecido o autor do crime de que proveio a coisa",
+   "3": "não há crime, pois a receptação exige o emprego de violência ou grave ameaça",
+   "4": "há crime apenas se Jorge tiver participado do furto, como coautor ou partícipe"
+  }
+ },
+ {
+  "id": "c797",
+  "alt": {
+   "0": "o Word converteu o arquivo automaticamente para PDF quando a extensão foi alterada",
+   "1": "o arquivo passou a ser um PDF, pois o Windows reescreve o conteúdo conforme a extensão",
+   "2": "o arquivo continua sendo do Word; mudar a extensão não converte o formato do conteúdo",
+   "3": "o arquivo ficou corrompido e não pode mais ser aberto por nenhum programa",
+   "4": "o Windows bloqueia a renomeação de extensões de arquivos do Office por segurança"
+  }
+ },
+ {
+  "id": "c575",
+  "alt": {
+   "0": "peculato-apropriação, pois o servidor tinha a posse do veículo em razão do cargo que ocupava",
+   "1": "peculato-furto, pois subtraiu o bem valendo-se da facilidade que a função lhe dava",
+   "2": "furto simples, pois a qualidade de funcionário público é irrelevante nesse caso",
+   "3": "concussão, pois o servidor exigiu vantagem indevida em razão da função pública",
+   "4": "apropriação indébita, pois o veículo estava sob a guarda da repartição"
+  }
+ },
+ {
+  "id": "c327",
+  "alt": {
+   "0": "houver nexo causal natural entre a sua inércia e a morte, exatamente como ocorre nos crimes comissivos",
+   "1": "ele tiver o dever de agir, como quem assumiu a responsabilidade de impedir o resultado",
+   "2": "a vítima não tiver parentes presentes que pudessem prestar socorro no momento",
+   "3": "o agente tiver agido com dolo eventual, pois a omissão culposa nunca é punível",
+   "4": "o fato tiver sido praticado em local público, sob a vigilância do poder público"
+  }
+ },
+ {
+  "id": "c640",
+  "alt": {
+   "0": "A ordem econômica é fundada apenas na livre iniciativa, sem qualquer referência à valorização do trabalho humano.",
+   "1": "A ordem econômica, fundada na valorização do trabalho e na livre iniciativa, visa assegurar a todos existência digna."
+  }
+ },
+ {
+  "id": "c569",
+  "alt": {
+   "0": "furto mediante fraude, pois a vítima foi enganada quanto à identidade e às reais intenções dos agentes",
+   "1": "extorsão, pois a vítima foi constrangida a agir para que os agentes obtivessem a vantagem",
+   "2": "roubo, pois houve subtração de coisa móvel alheia mediante grave ameaça à vítima",
+   "3": "estelionato, pois houve induzimento da vítima em erro para obter a vantagem",
+   "4": "latrocínio tentado, pois houve ameaça de morte para obter o dinheiro"
+  }
+ },
+ {
+  "id": "c562",
+  "alt": {
+   "0": "a densa malha rodoviária estadual, que complementa os rios em todo o interior.",
+   "1": "a grande extensão do território, com muitos rios navegáveis e poucas rodovias.",
+   "2": "a presença de ferrovias ligando Manaus a Boa Vista e a Porto Velho.",
+   "3": "a navegação aérea como único meio de transporte regular no interior do estado.",
+   "4": "a proibição de navegação de barcos particulares nos rios federais."
+  }
+ },
+ {
+  "id": "c523",
+  "alt": {
+   "0": "Balanço patrimonial, livro diário, livro razão, balancete de verificação e demonstração do resultado do exercício.",
+   "1": "Livro razão, balanço patrimonial e demonstração dos fluxos de caixa do período.",
+   "2": "Balanço patrimonial, DRE, demonstração dos fluxos de caixa e das mutações do patrimônio líquido.",
+   "3": "Livro diário, balancete de verificação e demonstração do resultado abrangente.",
+   "4": "Demonstração do valor adicionado, livro caixa e balanço patrimonial do exercício."
+  }
+ },
+ {
+  "id": "c739",
+  "alt": {
+   "0": "proibir a importação de produtos industrializados no Brasil, protegendo a indústria nacional.",
+   "1": "substituir a economia extrativista do interior pela mineração em larga escala.",
+   "2": "criar um polo comercial, industrial e agropecuário que gerasse emprego e renda na Amazônia.",
+   "3": "transferir para Manaus a capital federal e os principais órgãos da União.",
+   "4": "restringir a presença de empresas estrangeiras na região, reservando-a ao capital nacional."
+  }
+ },
+ {
+  "id": "c790",
+  "alt": {
+   "0": "O TCP é orientado à conexão e confirma a entrega; o UDP não garante entrega e é usado em voz e vídeo",
+   "2": "O UDP é orientado à conexão e confirma a entrega, e o TCP é usado apenas em redes locais",
+   "3": "O TCP é inseguro porque não criptografa, por isso foi substituído pelo UDP em todos os sites",
+   "4": "Ambos operam na camada de aplicação da pilha TCP/IP, junto com o HTTP e o DNS"
+  }
+ },
+ {
+  "id": "c883",
+  "alt": {
+   "0": "a violação dos preceitos da ética é sempre punida com a mesma gravidade, independentemente do grau hierárquico e da antiguidade do infrator.",
+   "1": "no concurso de crime militar e de transgressão disciplinar aplicam-se cumulativamente as duas penas, somadas.",
+   "2": "a violação da ética policial-militar só é punível quando praticada em serviço ou em razão dele, nunca na folga.",
+   "3": "a responsabilidade do policial-militar é apenas disciplinar, excluídas as esferas penal, civil e pecuniária.",
+   "4": "a violação da ética é mais grave quanto mais alto o grau do infrator; com crime militar e transgressão, só se aplica a pena do crime."
+  }
+ },
+ {
+  "id": "c589",
+  "alt": {
+   "0": "pode ser aplicada a qualquer crime, desde que o agente seja inimputável, ainda que não haja risco de reiteração da conduta",
+   "1": "só pode ser aplicada após sentença de absolvição imprópria, como antecipação da medida de segurança",
+   "2": "substitui a internação definitiva prevista na Lei de Execução Penal, dispensando nova perícia",
+   "3": "depende de requerimento exclusivo da defesa, vedada a iniciativa do Ministério Público ou do ofendido",
+   "4": "exige crime com violência ou grave ameaça, perícia de inimputabilidade ou semi-imputabilidade e risco de reiteração"
+  }
+ }
+]

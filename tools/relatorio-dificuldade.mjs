@@ -10,7 +10,8 @@
 //
 // Use também para validar um lote novo ANTES de consolidar: o lote deve ter < 25% de
 // "correta mais longa" e gabarito equilibrado.
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -22,8 +23,38 @@ const padrao = [
 const arquivos = process.argv.length > 2 ? process.argv.slice(2) : padrao
 let falhou = false
 
+// Sem argumentos, mede o banco como o aluno o vê: com as revisões do seed-revisoes.json
+// aplicadas (RevisaoLoader) e sem as questões tiradas de circulação (ativa = false).
+const revisoes = new Map()
+const foraDeCirculacao = new Set()
+const arquivoRevisoes = join(raiz, 'backend/src/main/resources/seed-revisoes.json')
+if (process.argv.length <= 2 && existsSync(arquivoRevisoes)) {
+  for (const r of JSON.parse(readFileSync(arquivoRevisoes, 'utf8'))) {
+    if (r.ativa === false) foraDeCirculacao.add(r.hash)
+    else if (r.alternativas) revisoes.set(r.hash, r.alternativas)
+  }
+}
+
+function hashDe(enunciado) {
+  const t = enunciado.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+    .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim()
+  return createHash('sha256').update(t, 'utf8').digest().subarray(0, 16).toString('hex')
+}
+
 for (const arquivo of arquivos) {
-  const questoes = JSON.parse(readFileSync(arquivo, 'utf8'))
+  const questoes = []
+  for (const q of JSON.parse(readFileSync(arquivo, 'utf8'))) {
+    if (!revisoes.size && !foraDeCirculacao.size) {
+      questoes.push(q)
+      continue
+    }
+    const h = hashDe(q.enunciado)
+    if (foraDeCirculacao.has(h)) continue
+    questoes.push(revisoes.has(h) ? { ...q, alternativas: revisoes.get(h) } : q)
+  }
+  if (revisoes.size || foraDeCirculacao.size) {
+    console.log(`\n(revisões aplicadas: ${revisoes.size}; fora de circulação: ${foraDeCirculacao.size})`)
+  }
   let mais = 0
   let muito = 0
   const gabarito = [0, 0, 0, 0, 0]

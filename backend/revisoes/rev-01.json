@@ -1,0 +1,279 @@
+[
+ {
+  "id": "c587",
+  "alt": {
+   "0": "4 anos, pois a reincidência não altera o prazo da pretensão executória",
+   "1": "8 anos, pois a reincidência dobra o prazo previsto para a pena aplicada",
+   "2": "5 anos e 4 meses, com o aumento de um terço pela reincidência",
+   "3": "2 anos e 8 meses, pois o prazo se reduz em um terço após o trânsito",
+   "4": "6 anos, pois a reincidência aumenta o prazo prescricional pela metade"
+  }
+ },
+ {
+  "id": "c309",
+  "alt": {
+   "1": "o servidor estável não pode perder o cargo em nenhuma hipótese, salvo por sentença penal condenatória transitada em julgado por crime funcional.",
+   "2": "a estabilidade vem após três anos de efetivo exercício, e o estável só perde o cargo nas hipóteses previstas na Constituição.",
+   "3": "a perda do cargo por avaliação periódica de desempenho independe de lei complementar e dispensa a ampla defesa do servidor.",
+   "4": "a estabilidade abrange também os ocupantes de cargo em comissão, após três anos de efetivo exercício na mesma função."
+  }
+ },
+ {
+  "id": "c599",
+  "alt": {
+   "0": "é de 5 dias, improrrogável, inclusive nos crimes hediondos e equiparados",
+   "1": "é de 10 dias, prorrogável por igual período, e de 60 dias nos crimes hediondos",
+   "2": "é de 5 dias, prorrogável por igual período; nos hediondos, 30 dias, prorrogável por igual período",
+   "3": "é de 30 dias em todos os crimes, prorrogável por igual período em caso de extrema e comprovada necessidade",
+   "4": "não há prazo legal fixo, cabendo ao juiz defini-lo conforme a complexidade da investigação"
+  }
+ },
+ {
+  "id": "c351",
+  "alt": {
+   "0": "valor de mercado da droga e à renda declarada do agente, exclusivamente, para aferir sua capacidade de compra",
+   "1": "natureza e quantidade da droga, local e condições da ação, circunstâncias sociais e pessoais, conduta e antecedentes",
+   "2": "confissão do agente, que é indispensável para afastar a presunção de tráfico prevista na lei",
+   "3": "reincidência do agente, que é o único critério previsto em lei, sendo irrelevantes a quantidade e a natureza da droga",
+   "4": "quantidade apreendida, presumindo-se o tráfico sempre que a droga ultrapassar 10 gramas"
+  }
+ },
+ {
+  "id": "c613",
+  "alt": {
+   "0": "é vedada, pois a Constituição assegura a autonomia municipal em qualquer hipótese, admitindo apenas sanções financeiras.",
+   "1": "depende de autorização prévia do Congresso Nacional, por decreto legislativo, por envolver ente da Federação.",
+   "2": "depende de decisão do Supremo Tribunal Federal, em ação direta de inconstitucionalidade proposta pelo Procurador-Geral.",
+   "3": "pode ser decretada apenas pelo Congresso Nacional, por meio de resolução, após parecer do Tribunal de Contas da União.",
+   "4": "é possível, pois ambas as situações estão entre as hipóteses constitucionais de intervenção do Estado no Município."
+  }
+ },
+ {
+  "id": "c602",
+  "alt": {
+   "0": "será fixado em quantia certa prevista em lei, independentemente da pena máxima cominada ao crime",
+   "1": "varia de 1 a 50 salários mínimos em qualquer caso, qualquer que seja a pena máxima cominada",
+   "2": "varia de 10 a 200 salários mínimos se a pena máxima não passa de 4 anos, e de 1 a 100 nos demais casos",
+   "3": "varia de 1 a 100 salários mínimos se a pena máxima não passa de 4 anos, e de 10 a 200 se passa",
+   "4": "não pode ultrapassar 10 salários mínimos, ainda que a situação econômica do preso permita valor maior"
+  }
+ },
+ {
+  "id": "c595",
+  "alt": {
+   "0": "as partes não podem indicar assistente técnico, pois a perícia é ato exclusivo dos peritos oficiais do Estado",
+   "1": "o assistente técnico acompanha os exames desde o início, podendo intervir antes da conclusão do laudo pelos peritos oficiais",
+   "2": "apenas o Ministério Público pode formular quesitos, cabendo à defesa somente impugnar o laudo já concluído",
+   "3": "os peritos oficiais são obrigados a responder a quesitos formulados por qualquer pessoa interessada no caso",
+   "4": "as partes e o ofendido podem formular quesitos e indicar assistente técnico, que atua após a conclusão dos exames oficiais"
+  }
+ },
+ {
+  "id": "c318",
+  "alt": {
+   "0": "integra a estrutura do Poder Judiciário e se subordina administrativamente ao Conselho Nacional de Justiça.",
+   "1": "tem como princípios institucionais a hierarquia, a disciplina e a subordinação técnica ao chefe do Poder Executivo.",
+   "2": "é instituição permanente, essencial à função jurisdicional, regida pela unidade, indivisibilidade e independência funcional.",
+   "3": "exerce a representação judicial e a consultoria jurídica das entidades públicas, nos moldes da advocacia pública estadual e da AGU.",
+   "4": "pode ter suas funções exercidas por qualquer cidadão aprovado em concurso público, ainda que estranho à carreira."
+  }
+ },
+ {
+  "id": "c314",
+  "alt": {
+   "0": "subordinam-se diretamente ao Presidente da República, por serem forças auxiliares e reserva do Exército em tempo de paz.",
+   "1": "têm as patentes dos oficiais conferidas pelo Comandante-Geral de cada corporação, após aprovação da Assembleia Legislativa.",
+   "2": "não se sujeitam às regras constitucionais sobre acumulação de cargos, por serem regidos exclusivamente por estatuto próprio.",
+   "3": "são considerados servidores públicos civis para todos os efeitos, inclusive quanto ao direito de greve, de sindicalização e de filiação partidária.",
+   "4": "são militares dos Estados, organizados com base na hierarquia e na disciplina, com patentes de oficiais conferidas pelo Governador."
+  }
+ },
+ {
+  "id": "c320",
+  "alt": {
+   "0": "o Procurador-Geral da República, o Conselho Federal da OAB e partido político com representação no Congresso Nacional.",
+   "1": "qualquer cidadão maior e capaz, desde que em pleno gozo de seus direitos políticos, como ocorre na ação popular.",
+   "2": "o Ministério Público dos Estados, o Defensor Público-Geral e as seccionais estaduais da Ordem dos Advogados do Brasil.",
+   "3": "o Advogado-Geral da União, o Defensor Público-Geral da União e as centrais sindicais de âmbito nacional.",
+   "4": "as Mesas das Câmaras Municipais e os Prefeitos, quanto a leis federais que afetem diretamente o Município."
+  }
+ },
+ {
+  "id": "c591",
+  "alt": {
+   "0": "relaxar a prisão ilegal, convertê-la em preventiva se cabível e insuficientes outras cautelares, ou conceder liberdade provisória",
+   "1": "converter automaticamente a prisão em flagrante em preventiva, cabendo à defesa requerer depois a liberdade provisória ao tribunal competente",
+   "2": "relaxar a prisão apenas se o preso for primário e tiver residência fixa, mantendo-a nos demais casos até a denúncia",
+   "3": "decretar a prisão temporária para aprofundar as investigações, ainda que não haja representação da autoridade policial",
+   "4": "conceder fiança em qualquer hipótese, inclusive nos crimes inafiançáveis, quando o preso comprovar bons antecedentes"
+  }
+ },
+ {
+  "id": "c1003",
+  "alt": {
+   "0": "na bacia do rio Madeira, no sul do estado, na divisa com Rondônia.",
+   "1": "na serra do Imeri, na fronteira com a Venezuela, junto ao Pico da Neblina, ponto mais alto do país.",
+   "2": "no médio Solimões, em área de várzea vizinha à reserva Mamirauá.",
+   "3": "na fronteira com a Colômbia, na região de Tabatinga, no alto Solimões.",
+   "4": "na bacia do rio Negro, e integra sítio do Patrimônio Natural Mundial da UNESCO."
+  }
+ },
+ {
+  "id": "c865",
+  "alt": {
+   "1": "a rigorosa observância e o acatamento integral das leis, regulamentos e normas que fundamentam o organismo policial-militar.",
+   "3": "a soma de autoridade, deveres e responsabilidades de que o policial-militar é investido legalmente no exercício do cargo.",
+   "4": "o direito de aplicar sanções disciplinares aos subordinados que descumprirem ordens legais de seus superiores hierárquicos imediatos."
+  }
+ },
+ {
+  "id": "c754",
+  "alt": {
+   "0": "As de proteção integral admitem só o uso indireto dos recursos; as de uso sustentável permitem o uso direto regulado.",
+   "1": "Todas as unidades de conservação do estado pertencem ao grupo de proteção integral, vedada qualquer presença humana.",
+   "2": "As reservas extrativistas são unidades de proteção integral e não admitem moradores nem uso dos recursos naturais.",
+   "3": "O Sistema Nacional de Unidades de Conservação não se aplica à Amazônia, que é regida por legislação ambiental própria.",
+   "4": "As unidades de conservação federais e estaduais só podem ser criadas na Amazônia Legal por meio de lei complementar."
+  }
+ },
+ {
+  "id": "c623",
+  "alt": {
+   "4": "são atos do Presidente que atentem contra a Constituição, como contra a probidade e a lei orçamentária, definidos em lei especial."
+  }
+ },
+ {
+  "id": "c762",
+  "alt": {
+   "0": "administrar a Zona Franca de Manaus e conceder os incentivos fiscais às indústrias do Polo Industrial de Manaus.",
+   "1": "monitorar a Amazônia com radares, sensoriamento remoto e vigilância, apoiando a proteção do território.",
+   "2": "gerenciar as terras indígenas da região e conduzir os processos administrativos de demarcação.",
+   "3": "fiscalizar o cumprimento da legislação trabalhista nos seringais e nas áreas de garimpo da região.",
+   "4": "controlar a navegação fluvial e a cobrança de pedágio nas hidrovias dos rios Negro e Solimões."
+  }
+ },
+ {
+  "id": "c456",
+  "alt": {
+   "0": "exige que o militar seja o mais antigo do quadro, desde que tenha concluído o curso de aperfeiçoamento.",
+   "1": "considera o mérito do militar, como desempenho, cursos e conceito, e pode alcançar quem não é o mais antigo.",
+   "2": "é decidida por sorteio entre os concorrentes que preencham os requisitos mínimos de tempo de serviço.",
+   "3": "só é admitida quando não houver militar habilitado à promoção por bravura no mesmo quadro e posto.",
+   "4": "não depende da existência de vaga no posto superior, podendo ocorrer a qualquer tempo por ato do Governador."
+  }
+ },
+ {
+  "id": "c558",
+  "alt": {
+   "0": "à coleta de castanha-do-brasil e ao extrativismo de borracha nas reservas extrativistas.",
+   "1": "à atividade pesqueira nos rios de água branca e à criação de peixes em tanques escavados.",
+   "2": "à criação de unidades de conservação e de terras indígenas na calha do rio Negro.",
+   "3": "à expansão agropecuária e à abertura de estradas na porção sul do estado.",
+   "4": "ao turismo de base comunitária no rio Negro e às pousadas de selva da região de Manaus."
+  }
+ },
+ {
+  "id": "c321",
+  "alt": {
+   "0": "só pode ser aprovada por unanimidade dos Ministros do Supremo Tribunal Federal, após provocação do Procurador-Geral.",
+   "4": "pode ser aprovada pelo STF, de ofício ou por provocação, por dois terços dos membros, após reiteradas decisões constitucionais."
+  }
+ },
+ {
+  "id": "c641",
+  "alt": {
+   "2": "só é permitida quando necessária à segurança nacional ou a relevante interesse coletivo, conforme definidos em lei.",
+   "3": "depende de autorização do Congresso Nacional, caso a caso, por decreto legislativo aprovado por maioria absoluta."
+  }
+ },
+ {
+  "id": "c947",
+  "alt": {
+   "0": "lançado como despesa no resultado de 2025, exercício em que o erro foi identificado pela empresa.",
+   "1": "lançado como receita no resultado de 2025, para compensar o erro cometido no exercício anterior.",
+   "2": "ajustado no patrimônio líquido, como ajuste de exercícios anteriores, sem afetar o resultado de 2025.",
+   "3": "mantido sem registro, pois o exercício de 2024 já foi encerrado e as demonstrações já foram publicadas e aprovadas.",
+   "4": "reclassificado como despesa antecipada no ativo de 2025, a ser apropriada nos meses seguintes."
+  }
+ },
+ {
+  "id": "c635",
+  "alt": {
+   "0": "deixar de aplicar a lei apenas a partir da decisão, por maioria simples de seus membros, sem justificativa específica.",
+   "1": "por dois terços de seus membros, restringir os efeitos da declaração ou fixar outro momento para sua eficácia.",
+   "3": "atribuir necessariamente efeitos retroativos à decisão, vedada a modulação em controle concentrado."
+  }
+ },
+ {
+  "id": "c288",
+  "alt": {
+   "0": "pode ser proposta por qualquer pessoa residente no Município, inclusive estrangeiro, sem exigência de cidadania.",
+   "1": "o cidadão é parte legítima, e o autor fica isento de custas e do ônus da sucumbência, salvo comprovada má-fé.",
+   "2": "é da competência exclusiva do Ministério Público, cabendo ao cidadão apenas representar ao promotor de justiça.",
+   "3": "exige o pagamento antecipado de custas, que só serão devolvidas ao autor se a ação for julgada procedente.",
+   "4": "destina-se apenas a reparar danos individuais sofridos pelo autor, e não a anular atos lesivos ao patrimônio público."
+  }
+ },
+ {
+  "id": "c600",
+  "alt": {
+   "0": "pode ser decretada de ofício pelo juiz, desde que haja fundadas razões de autoria em crime grave e urgência",
+   "1": "tem cabimento em qualquer fase da persecução, inclusive durante a instrução e após a sentença",
+   "2": "dispensa fundamentação detalhada, por se tratar de medida urgente e de curta duração",
+   "3": "pode ser decretada diretamente pela autoridade policial, com comunicação ao juiz em 24 horas",
+   "4": "só cabe na fase de inquérito, mediante representação da autoridade policial ou requerimento do MP"
+  }
+ },
+ {
+  "id": "c479",
+  "alt": {
+   "0": "é órgão de execução responsável pelo planejamento e pelo comando direto das operações policiais de grande porte.",
+   "1": "é órgão julgador de recursos disciplinares, em última instância, contra atos do Subcomandante-Geral, do Chefe do Estado Maior e dos diretores.",
+   "2": "é órgão consultivo do Alto Comando, integrado pelo Comandante-Geral, pelo Subcomandante, pelo Chefe do Estado Maior e pelos coronéis da ativa.",
+   "3": "é composto exclusivamente por praças do quadro de subtenentes, com mandato fixo de dois anos, vedada a recondução.",
+   "4": "funciona como órgão permanente de fiscalização financeira e orçamentária da corporação, vinculado diretamente ao Tribunal de Contas do Estado."
+  }
+ },
+ {
+  "id": "c310",
+  "alt": {
+   "1": "o Estado não responde por danos causados por seus agentes, que respondem pessoalmente e com seu patrimônio perante a vítima.",
+   "2": "a responsabilidade do Estado depende de prévia ação de regresso contra o agente, que deve ser condenado antes da indenização à vítima.",
+   "3": "a responsabilidade objetiva alcança apenas os danos causados por atos administrativos formalmente praticados e publicados.",
+   "4": "o Estado responde objetivamente pelos danos que seus agentes, nessa qualidade, causarem, com regresso em caso de dolo ou culpa."
+  }
+ },
+ {
+  "id": "c603",
+  "alt": {
+   "0": "são inafiançáveis, entre outros, o racismo, a tortura, o tráfico de drogas, o terrorismo e os crimes hediondos",
+   "1": "todos os crimes hediondos admitem fiança, por força da presunção de inocência, desde que o réu seja primário",
+   "2": "apenas o tráfico de drogas é inafiançável entre os crimes citados na Constituição, por ser equiparado a hediondo",
+   "3": "o racismo é afiançável, mas imprescritível, assim como a ação de grupos armados contra a ordem constitucional",
+   "4": "a fiança é vedada apenas nos crimes cometidos com violência ou grave ameaça à pessoa, conforme a Constituição"
+  }
+ },
+ {
+  "id": "c733",
+  "alt": {
+   "0": "ligar Manaus a Belém, acompanhando a margem do Amazonas, para acelerar o escoamento da borracha.",
+   "1": "ligar Rio Branco a Porto Velho, integrando o vale do Acre recém-incorporado ao território brasileiro.",
+   "2": "contornar as cachoeiras do alto rio Negro e alcançar a Venezuela, abrindo nova rota para o Caribe.",
+   "3": "ligar Porto Velho a Guajará-Mirim, contornando as cachoeiras do Madeira, em acordo com a Bolívia.",
+   "4": "ligar Manaus a Boa Vista, para o transporte de minérios e de gado do lavrado de Roraima."
+  }
+ },
+ {
+  "id": "c439",
+  "alt": {
+   "0": "da legalidade estrita e da impessoalidade",
+   "1": "do contraditório e da ampla defesa"
+  }
+ },
+ {
+  "id": "c643",
+  "alt": {
+   "4": "a assistência social é prestada a quem dela necessitar, independentemente de contribuição à seguridade social."
+  }
+ }
+]

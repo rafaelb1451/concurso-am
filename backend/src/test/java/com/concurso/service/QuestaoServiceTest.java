@@ -63,7 +63,7 @@ class QuestaoServiceTest {
         for (long id = 1; id <= 60; id++) {
             muitas.add(question(id));
         }
-        when(questions.findAll()).thenReturn(muitas);
+        when(questions.findByAtivaTrue()).thenReturn(muitas);
 
         assertEquals(50, service.listar(null, null, null, null, 100).size());
         assertEquals(1, service.listar(null, null, null, null, 0).size());
@@ -91,7 +91,7 @@ class QuestaoServiceTest {
         fgv.setBanca("FGV");
         Question cebraspe = question(2L);
         cebraspe.setBanca("CEBRASPE");
-        when(questions.findAll()).thenReturn(List.of(fgv, cebraspe));
+        when(questions.findByAtivaTrue()).thenReturn(List.of(fgv, cebraspe));
 
         assertEquals(2, service.listar(null, null, null, "   ", 10).size());
     }
@@ -140,7 +140,7 @@ class QuestaoServiceTest {
                 concursoCount("CREA-AM", 40L),
                 concursoCount("PM-AM", 30L),
                 concursoCount("PC-AM", 20L)));
-        when(questions.count()).thenReturn(90L);
+        when(questions.countByAtivaTrue()).thenReturn(90L);
 
         List<Dtos.ConcursoView> concursos = service.concursos();
 

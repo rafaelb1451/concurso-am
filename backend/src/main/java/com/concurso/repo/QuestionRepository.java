@@ -10,16 +10,27 @@ import java.util.List;
 
 public interface QuestionRepository extends JpaRepository<Question, Long> {
 
-    List<Question> findByMateriaOrderByIdAsc(String materia);
+    // Todas as consultas que SERVEM questoes ao aluno ignoram as inativas (ativa = false): sao
+    // questoes tiradas de circulacao pela revisao de qualidade, mantidas so' pelo historico.
 
-    List<Question> findByMateriaAndAssuntoOrderByIdAsc(String materia, String assunto);
+    @Query("select q from Question q where q.materia = :materia and q.ativa = true order by q.id")
+    List<Question> findByMateriaOrderByIdAsc(@Param("materia") String materia);
 
-    List<Question> findByAssuntoOrderByIdAsc(String assunto);
+    @Query("select q from Question q where q.materia = :materia and q.assunto = :assunto and q.ativa = true order by q.id")
+    List<Question> findByMateriaAndAssuntoOrderByIdAsc(@Param("materia") String materia,
+                                                       @Param("assunto") String assunto);
+
+    @Query("select q from Question q where q.assunto = :assunto and q.ativa = true order by q.id")
+    List<Question> findByAssuntoOrderByIdAsc(@Param("assunto") String assunto);
+
+    List<Question> findByAtivaTrue();
+
+    long countByAtivaTrue();
 
     @Query(value = """
             SELECT COUNT(DISTINCT q.id)
             FROM questions q
-            WHERE EXISTS (
+            WHERE q.ativa = TRUE AND EXISTS (
                 SELECT 1
                 FROM question_concursos qc
                 WHERE qc.question_id = q.id AND qc.concurso = :concurso
@@ -31,7 +42,7 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
     @Query(value = """
             SELECT COUNT(DISTINCT q.id)
             FROM questions q
-            WHERE EXISTS (
+            WHERE q.ativa = TRUE AND EXISTS (
                 SELECT 1
                 FROM question_concursos qc
                 WHERE qc.question_id = q.id AND qc.concurso IN (:escopos)
@@ -55,6 +66,7 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
     @Query(value = """
             SELECT qc.concurso AS concurso, COUNT(DISTINCT qc.question_id) AS total
             FROM question_concursos qc
+            JOIN questions q ON q.id = qc.question_id AND q.ativa = TRUE
             GROUP BY qc.concurso
             ORDER BY COUNT(DISTINCT qc.question_id) DESC, qc.concurso
             """, nativeQuery = true)
@@ -64,6 +76,7 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
     @Query(value = """
             SELECT qc.concurso AS concurso, COUNT(DISTINCT qc.question_id) AS total
             FROM question_concursos qc
+            JOIN questions q ON q.id = qc.question_id AND q.ativa = TRUE
             WHERE qc.concurso IN (:escopos)
             GROUP BY qc.concurso
             ORDER BY COUNT(DISTINCT qc.question_id) DESC, qc.concurso
@@ -74,7 +87,7 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
     @Query(value = """
             SELECT TRIM(q.banca) AS banca, COUNT(*) AS questoes
             FROM questions q
-            WHERE q.banca IS NOT NULL AND TRIM(q.banca) <> ''
+            WHERE q.ativa = TRUE AND q.banca IS NOT NULL AND TRIM(q.banca) <> ''
             GROUP BY TRIM(q.banca)
             ORDER BY COUNT(*) DESC, TRIM(q.banca)
             """, nativeQuery = true)
@@ -84,7 +97,7 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
     @Query(value = """
             SELECT TRIM(q.banca) AS banca, COUNT(*) AS questoes
             FROM questions q
-            WHERE q.banca IS NOT NULL AND TRIM(q.banca) <> ''
+            WHERE q.ativa = TRUE AND q.banca IS NOT NULL AND TRIM(q.banca) <> ''
               AND EXISTS (
                   SELECT 1
                   FROM question_concursos qc
@@ -98,7 +111,7 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
     @Query(value = """
             SELECT q.materia AS materia, q.assunto AS assunto, COUNT(*) AS total
             FROM questions q
-            WHERE (:concurso IS NULL OR :concurso = '' OR UPPER(:concurso) = 'TODOS'
+            WHERE q.ativa = TRUE AND (:concurso IS NULL OR :concurso = '' OR UPPER(:concurso) = 'TODOS'
                 OR EXISTS (
                     SELECT 1
                     FROM question_concursos qc
@@ -115,7 +128,7 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
     @Query(value = """
             SELECT q.materia AS materia, q.assunto AS assunto, COUNT(*) AS total
             FROM questions q
-            WHERE EXISTS (
+            WHERE q.ativa = TRUE AND EXISTS (
                 SELECT 1
                 FROM question_concursos qc
                 WHERE qc.question_id = q.id AND qc.concurso IN (:escopos)

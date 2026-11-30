@@ -1,0 +1,288 @@
+[
+ {
+  "id": "c866",
+  "alt": {
+   "0": "apenas durante o serviço ativo, ainda que fora das instalações da Corporação.",
+   "1": "somente entre policiais militares do mesmo círculo hierárquico e da mesma unidade de lotação.",
+   "2": "em todas as circunstâncias da vida, entre militares da ativa, da reserva e reformados.",
+   "3": "apenas em situações de emprego operacional da tropa ou em solenidades oficiais.",
+   "4": "somente entre oficiais, dada a natureza da autoridade de comando que exercem."
+  }
+ },
+ {
+  "id": "c691",
+  "alt": {
+   "0": "é vedada em qualquer hipótese, pois a competência administrativa é sempre indisponível e irrenunciável",
+   "1": "é admissível, excepcionalmente e por motivo relevante justificado, havendo subordinação hierárquica",
+   "2": "pode ocorrer ainda que não exista relação de subordinação entre as autoridades envolvidas",
+   "3": "depende sempre de autorização judicial prévia, por implicar restrição de competência legal",
+   "4": "implica renúncia definitiva do subordinado à competência avocada, que não pode ser devolvida"
+  }
+ },
+ {
+  "id": "c801",
+  "alt": {
+   "0": "Cada usuário tem um par de chaves: a pública é divulgada e a privada é mantida em segredo",
+   "1": "Utiliza uma única chave secreta, compartilhada entre emissor e receptor da mensagem",
+   "2": "Dispensa certificados digitais, pois a chave pública, por si só, garante a identidade do titular",
+   "3": "Só funciona em redes locais, pois exige que os computadores estejam no mesmo domínio",
+   "4": "Tem por objetivo compactar os dados antes do envio, reduzindo o tamanho das mensagens"
+  }
+ },
+ {
+  "id": "c302",
+  "alt": {
+   "0": "aplica-se imediatamente às eleições de outubro, pois entra em vigor na data de sua publicação no Diário Oficial da União.",
+   "1": "só se aplica após dois anos contados da publicação, conforme o princípio da anterioridade eleitoral.",
+   "2": "não se aplica a nenhuma eleição futura, em razão do princípio da irretroatividade das leis.",
+   "3": "não se aplica às eleições de outubro: a lei eleitoral não vale para pleito que ocorra até um ano de sua vigência.",
+   "4": "aplica-se às eleições de outubro desde que aprovada por maioria absoluta em cada Casa do Congresso Nacional."
+  }
+ },
+ {
+  "id": "c987",
+  "alt": {
+   "0": "trata-se de uma cheia histórica, que superou a marca anterior de mais de 29 metros registrada em 2021.",
+   "1": "o monitoramento do rio Negro em Manaus começou apenas em 2020, com o uso de satélites e sensores.",
+   "2": "foi o primeiro registro de seca no Amazonas, que antes desconhecia eventos climáticos extremos.",
+   "3": "a série histórica começou em 1902, e o evento refletiu uma seca severa, com impactos na navegação.",
+   "4": "o fenômeno ocorreu apenas na bacia do rio Madeira, sem afetar o nível do rio Negro em Manaus."
+  }
+ },
+ {
+  "id": "c265",
+  "alt": {
+   "0": "Ele impede que o provedor de internet e os sites visitados registrem a atividade, garantindo anonimato total ao usuário.",
+   "1": "Não guarda histórico, cookies e formulários ao fechar, mas não oculta a atividade do provedor, dos sites ou da rede."
+  }
+ },
+ {
+  "id": "c979",
+  "alt": {
+   "0": "predomínio de oligarquias ligadas à borracha, que se alternavam no governo e apoiavam o governo federal.",
+   "1": "eleições diretas e livres, com ampla participação popular e partidos programáticos nacionais.",
+   "2": "governo exercido por interventores federais nomeados pelo presidente da República, sem autonomia estadual.",
+   "3": "domínio político de partidos operários organizados nos seringais e nos portos do estado.",
+   "4": "subordinação do estado a um território federal, administrado por militares nomeados pela União."
+  }
+ },
+ {
+  "id": "c496",
+  "alt": {
+   "0": "Débitos ficam à esquerda e créditos à direita, e o saldo pode ser devedor ou credor.",
+   "1": "Créditos são lançados no lado esquerdo e débitos no lado direito, por convenção universal.",
+   "2": "O saldo de qualquer conta é sempre credor, pois o razonete parte do passivo.",
+   "3": "O razonete tem quatro colunas e, por isso, substitui o balanço patrimonial.",
+   "4": "O razonete é um livro obrigatório de escrituração, exigido pela legislação comercial."
+  }
+ },
+ {
+  "id": "c267",
+  "alt": {
+   "0": "É uma versão do HTTP sem criptografia, usada apenas em sites de governo e bancos.",
+   "1": "O cadeado exibido no navegador garante que o site é idôneo e que o responsável não aplicará nenhum golpe.",
+   "2": "Usa criptografia e, por padrão, a porta 443; o cadeado indica conexão cifrada, não idoneidade.",
+   "3": "Utiliza, por padrão, a porta 21, a mesma utilizada pelo FTP para transferir arquivos.",
+   "4": "Dispensa certificado digital, pois a criptografia é opcional em qualquer conexão HTTPS segura."
+  }
+ },
+ {
+  "id": "c695",
+  "alt": {
+   "0": "terá sempre personalidade jurídica de direito privado, qualquer que seja a forma de sua constituição",
+   "1": "pode ter personalidade de direito público, como associação pública, ou de direito privado",
+   "2": "é órgão da administração direta de cada um dos entes consorciados, sem personalidade própria",
+   "3": "depende de autorização prévia do Congresso Nacional, por envolver mais de um ente federado",
+   "4": "com personalidade de direito público, não integra a administração indireta dos entes consorciados"
+  }
+ },
+ {
+  "id": "c663",
+  "alt": {
+   "0": "uma ordem que o comando deveria ter dado à equipe antes do temporal.",
+   "1": "um fato efetivamente ocorrido no passado, apresentado pelo autor como certo e comprovado.",
+   "2": "uma hipótese não realizada no passado, com consequência também não realizada.",
+   "3": "uma possibilidade futura, ainda em aberto, que depende da previsão do tempo.",
+   "4": "uma obrigação legal do comando, que não foi cumprida no dia do temporal."
+  }
+ },
+ {
+  "id": "c934",
+  "alt": {
+   "0": "o pagamento em dinheiro nunca pode ser reconhecido como despesa, mas apenas como redução do ativo circulante.",
+   "1": "as despesas devem ser reconhecidas pelo pagamento, e as receitas, pelo recebimento efetivo.",
+   "2": "a despesa deve ser apropriada aos meses em que a cobertura é consumida, e não ao do pagamento.",
+   "3": "o prêmio de seguro deve ser sempre classificado no ativo não circulante, como investimento.",
+   "4": "a despesa só pode ser apropriada no encerramento do exercício social, em lançamento único."
+  }
+ },
+ {
+  "id": "c335",
+  "alt": {
+   "0": "todos respondem pelo crime mais grave, por força da teoria monista e da unidade do crime",
+   "1": "aplica-se a ele a pena do crime menos grave, aumentada até metade se o resultado mais grave era previsível",
+   "2": "aplica-se a ele a pena do crime menos grave, sem qualquer aumento, ainda que o resultado fosse previsível",
+   "3": "a pena do crime menos grave é reduzida de um a dois terços, por se tratar de participação de menor importância",
+   "4": "ele não responde por crime algum, pois agiu sem dolo em relação ao resultado efetivamente produzido"
+  }
+ },
+ {
+  "id": "c907",
+  "alt": {
+   "0": "priorizar a hierarquia funcional, mantendo as metas setoriais isoladas de cada departamento e de cada chefia",
+   "1": "focar o fluxo transversal e o resultado entregue ao cliente, não só as funções departamentais",
+   "2": "eliminar a necessidade de indicadores, pois o processo bem mapeado é autoajustável",
+   "3": "transferir toda a responsabilidade pelo processo ao setor de atendimento ao cidadão",
+   "4": "reduzir a integração entre as áreas para evitar conflitos de competência e retrabalho"
+  }
+ },
+ {
+  "id": "c322",
+  "alt": {
+   "1": "os tribunais só podem declarar a inconstitucionalidade pelo voto da maioria absoluta de seus membros ou do órgão especial."
+  }
+ },
+ {
+  "id": "c786",
+  "alt": {
+   "0": "Trata-se de autenticação de dois fatores apenas se o código for enviado por e-mail, único segundo fator reconhecido",
+   "1": "A medida equivale a uma senha mais longa, pois o código também é algo que o usuário sabe",
+   "2": "É autenticação de dois fatores: combina algo que o usuário sabe com algo que ele possui.",
+   "3": "Elimina a necessidade de senha e de políticas de bloqueio após tentativas malsucedidas",
+   "4": "Só é eficaz contra vírus, pois não interfere em ataques que usam senhas vazadas"
+  }
+ },
+ {
+  "id": "c743",
+  "alt": {
+   "0": "devolveu ao estado a área que havia sido desmembrada em 1943 para formar o território do Rio Branco.",
+   "1": "criou um novo território federal no sul do estado, na região do rio Madeira.",
+   "2": "ampliou o território amazonense com áreas do antigo território de Roraima.",
+   "3": "extinguiu o estado do Amazonas, que foi anexado ao Pará como região administrativa.",
+   "4": "consolidou a separação da área desmembrada em 1943, que passou a ser o estado de Roraima."
+  }
+ },
+ {
+  "id": "c296",
+  "alt": {
+   "0": "é brasileira naturalizada, pois seus pais são estrangeiros e residem no país há cinco anos.",
+   "1": "não é brasileira, pois o Brasil adota exclusivamente o critério do jus sanguinis.",
+   "2": "só será brasileira nata se seus pais estiverem a serviço de organismo internacional.",
+   "3": "é brasileira nata, pois nasceu no Brasil e os pais não estavam a serviço de seu país.",
+   "4": "só será brasileira se, aos dezoito anos, optar expressamente pela nacionalidade."
+  }
+ },
+ {
+  "id": "c292",
+  "alt": {
+   "0": "não pode impetrar, pois o mandado de segurança coletivo exige autorização expressa de cada associado.",
+   "1": "pode impetrar: dispensa-se autorização especial, bastando um ano de funcionamento e pertinência temática.",
+   "2": "não pode impetrar, pois somente partidos políticos e sindicatos têm legitimidade para o mandado coletivo.",
+   "3": "pode impetrar, mas apenas em defesa da totalidade dos associados, nunca de apenas parte deles.",
+   "4": "não pode impetrar, pois o mandado de segurança coletivo depende de prévia autorização do Ministério Público."
+  }
+ },
+ {
+  "id": "c707",
+  "alt": {
+   "0": "a Administração não pode alterar unilateralmente o projeto, dependendo sempre do acordo da contratada",
+   "1": "a rescisão unilateral é vedada, exigindo-se sempre decisão judicial para romper o contrato administrativo celebrado",
+   "2": "a fiscalização da execução é faculdade exclusiva da empresa contratada, que decide sobre o cumprimento",
+   "3": "as cláusulas exorbitantes existem apenas nos contratos de concessão e permissão de serviço público",
+   "4": "pode alterar o projeto unilateralmente, nos limites legais, rescindir por descumprimento e aplicar sanções"
+  }
+ },
+ {
+  "id": "c741",
+  "alt": {
+   "0": "foi transformada em território federal, administrado por militares nomeados pela União.",
+   "1": "foi extinta e sua área foi dividida entre o Pará e o recém-criado território de Roraima.",
+   "2": "voltou à condição de capitania subordinada a Portugal, como no período colonial.",
+   "3": "tornou-se estado da federação, com autonomia para eleger governadores e se organizar.",
+   "4": "perdeu o direito de ter representantes no Congresso Nacional até a década de 1930."
+  }
+ },
+ {
+  "id": "c639",
+  "alt": {
+   "0": "é admitida para despesas imprevisíveis e urgentes, como as de calamidade pública, por medida provisória."
+  }
+ },
+ {
+  "id": "c607",
+  "alt": {
+   "2": "organizar o transporte coletivo, mas a competência para fixar as tarifas do serviço municipal é privativa da União.",
+   "4": "organizar e prestar, diretamente ou por concessão ou permissão, o transporte coletivo, serviço de interesse local."
+  }
+ },
+ {
+  "id": "c967",
+  "alt": {
+   "0": "Empregava predominantemente mão de obra africana escravizada, trazida diretamente da África para os seringais do interior.",
+   "1": "Baseava-se em plantações regulares de cacau, cravo e canela em grandes propriedades monocultoras.",
+   "2": "Destinava-se quase toda ao mercado interno do sul da colônia, sem alcance no comércio externo.",
+   "3": "Consistia na coleta de produtos nativos da floresta por mão de obra indígena, sem cultivo sistemático.",
+   "4": "Utilizava técnicas industriais de beneficiamento e transporte ferroviário até o porto de Belém."
+  }
+ },
+ {
+  "id": "c448",
+  "alt": {
+   "0": "são forças auxiliares e reserva do Exército e se subordinam, com as polícias civis, aos Governadores.",
+   "1": "são órgãos federais de segurança pública, subordinados ao Ministério da Justiça e Segurança Pública.",
+   "2": "são forças auxiliares do Exército e, em tempo de paz, se subordinam diretamente ao Comandante do Exército.",
+   "3": "têm autonomia plena e não mantêm qualquer relação de cooperação ou de reserva com as Forças Armadas.",
+   "4": "são instituições civis, às quais não se aplicam o regime disciplinar e a hierarquia militar."
+  }
+ },
+ {
+  "id": "c435",
+  "alt": {
+   "0": "pode revogar o ato discricionário e substituir o mérito administrativo, pois exerce controle amplo sobre a Administração",
+   "1": "não pode apreciar o ato, porque o ato discricionário é imune a qualquer tipo de controle judicial",
+   "2": "só pode anular o ato se houver pedido do Ministério Público, titular da defesa do interesse público",
+   "3": "pode anular o ato por ilegalidade, mas não revogá-lo por conveniência, pois o mérito não é sindicável",
+   "4": "pode declarar o ato inexistente, pois discricionariedade equivale a arbitrariedade administrativa"
+  }
+ },
+ {
+  "id": "c876",
+  "alt": {
+   "0": "antiguidade e merecimento, apenas, como nas promoções de oficiais.",
+   "1": "antiguidade, merecimento, bravura e post mortem, conforme o Estatuto dos Policiais Militares de 1975.",
+   "2": "antiguidade; bravura; especial à graduação ou ao posto imediato; e post mortem.",
+   "3": "bravura, merecimento e ressarcimento de preterição, nas datas fixadas em lei.",
+   "4": "antiguidade, bravura, merecimento e especial, vedada a promoção post mortem."
+  }
+ },
+ {
+  "id": "c527",
+  "alt": {
+   "0": "descer o rio em canoas para escoar a borracha e as drogas do sertão até o porto de Belém.",
+   "1": "levar indígenas do interior para aldeamentos e missões, muitas vezes à força.",
+   "2": "descongestionar os portos e transferir a sede da capitania para o interior.",
+   "3": "abater árvores ribeirinhas para abrir roças de subsistência nas várzeas.",
+   "4": "reduzir gradualmente os tributos pagos pelos colonos à Coroa portuguesa."
+  }
+ },
+ {
+  "id": "c858",
+  "alt": {
+   "0": "julgar apenas os recursos disciplinares, cabendo os demais recursos ao Governador do Estado.",
+   "1": "delegar obrigatoriamente o julgamento do recurso ao Chefe do Estado Maior Geral.",
+   "2": "encaminhar o recurso ao Conselho Consultivo Superior, que decide em caráter terminativo.",
+   "3": "declarar-se impedido, por se tratar de ato de órgão de mesmo nível hierárquico.",
+   "4": "julgar os recursos contra atos do Subcomandante, do Chefe do Estado Maior e desse Diretor."
+  }
+ },
+ {
+  "id": "c972",
+  "alt": {
+   "0": "grandes comerciantes portugueses do porto de Belém, contrários à independência do Brasil e ao governo regencial.",
+   "1": "oficiais do Exército imperial favoráveis à centralização política no Rio de Janeiro.",
+   "2": "senhores de engenho do baixo Amazonas prejudicados pela cobrança de impostos imperiais.",
+   "3": "ribeirinhos pobres — indígenas, mestiços, negros e pequenos lavradores — que viviam em cabanas.",
+   "4": "imigrantes europeus recém-chegados para trabalhar nos seringais e nas casas aviadoras."
+  }
+ }
+]

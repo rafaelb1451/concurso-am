@@ -58,7 +58,7 @@ class SimuladoServiceTest {
         for (long id = 1; id <= 10; id++) {
             banco.add(question(id, "Língua Portuguesa", "PM-AM", null));
         }
-        when(questions.findAll()).thenReturn(banco);
+        when(questions.findByAtivaTrue()).thenReturn(banco);
 
         Dtos.SimuladoView simulado = service.montar("PM-AM", null, null);
 
@@ -74,7 +74,7 @@ class SimuladoServiceTest {
             Question q = question(id, "Língua Portuguesa", "PM-AM", id <= 4 ? "FGV" : "CEBRASPE");
             banco.add(q);
         }
-        when(questions.findAll()).thenReturn(banco);
+        when(questions.findByAtivaTrue()).thenReturn(banco);
 
         Dtos.SimuladoView fgv = service.montar("PM-AM", "FGV", null);
 
@@ -93,7 +93,7 @@ class SimuladoServiceTest {
                 banco.add(question(id++, materia, "PM-AM", "FGV"));
             }
         }
-        when(questions.findAll()).thenReturn(banco);
+        when(questions.findByAtivaTrue()).thenReturn(banco);
 
         Dtos.SimuladoView simulado = service.montar("PM-AM", null, 20);
 
@@ -108,7 +108,7 @@ class SimuladoServiceTest {
         for (long id = 1; id <= 10; id++) {
             banco.add(question(id, "Legislação Institucional", "CREA-AM", "CREA-AM"));
         }
-        when(questions.findAll()).thenReturn(banco);
+        when(questions.findByAtivaTrue()).thenReturn(banco);
         when(questions.findConcursoCounts()).thenReturn(List.of(concursoCount("CREA-AM", 10)));
 
         Dtos.SimuladoView simulado = service.montar("crea-am", "CREA-AM", 5);
@@ -128,7 +128,7 @@ class SimuladoServiceTest {
         for (long id = 11; id <= 15; id++) {
             banco.add(question(id, "Língua Portuguesa", "PC-AM", "CEBRASPE"));
         }
-        when(questions.findAll()).thenReturn(banco);
+        when(questions.findByAtivaTrue()).thenReturn(banco);
 
         Dtos.SimuladoView simulado = service.montar("TODOS", "FGV", 5);
 
@@ -144,7 +144,7 @@ class SimuladoServiceTest {
         for (long id = 1; id <= 60; id++) {
             banco.add(question(id, "Língua Portuguesa", "PM-AM", "FGV"));
         }
-        when(questions.findAll()).thenReturn(banco);
+        when(questions.findByAtivaTrue()).thenReturn(banco);
 
         Dtos.SimuladoView simulado = service.montar("TODOS", null, 999);
 
@@ -158,7 +158,7 @@ class SimuladoServiceTest {
         for (long id = 1; id <= 5; id++) {
             banco.add(question(id, "Legislação Institucional", "CREA-AM", "CREA-AM"));
         }
-        when(questions.findAll()).thenReturn(banco);
+        when(questions.findByAtivaTrue()).thenReturn(banco);
         when(questions.findConcursoCounts()).thenReturn(List.of(concursoCount("CREA-AM", 5)));
 
         Dtos.SimuladoView simulado = service.montar("CREA-AM", "FGV", 5);

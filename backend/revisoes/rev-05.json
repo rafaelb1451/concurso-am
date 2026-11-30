@@ -1,0 +1,277 @@
+[
+ {
+  "id": "c597",
+  "alt": {
+   "0": "compete ao Tribunal de Justiça julgar originariamente juízes estaduais e promotores nos crimes comuns",
+   "1": "compete ao Superior Tribunal de Justiça processar e julgar, originariamente, os juízes estaduais nos crimes comuns",
+   "2": "compete ao Supremo Tribunal Federal processar e julgar os governadores nos crimes comuns",
+   "3": "compete ao Tribunal Regional Federal processar e julgar juízes estaduais nos crimes de responsabilidade",
+   "4": "membros do Ministério Público estadual não têm foro por prerrogativa de função em nenhum crime"
+  }
+ },
+ {
+  "id": "c905",
+  "alt": {
+   "0": "não programadas e programadas, respectivamente",
+   "1": "programadas nos dois casos, pois ambas seguem normas internas",
+   "2": "estratégicas e operacionais, conforme o nível hierárquico de quem decide",
+   "3": "individuais e coletivas, independentemente do grau de estruturação",
+   "4": "programadas e não programadas, respectivamente"
+  }
+ },
+ {
+  "id": "c555",
+  "alt": {
+   "0": "agricultura de exportação de soja no vale do rio Negro, base da balança comercial do estado.",
+   "1": "turismo internacional como principal fonte de renda, à frente da indústria e do comércio.",
+   "2": "pecuária extensiva de gado de corte como atividade dominante em todas as regiões do estado.",
+   "3": "extração de petróleo como base da arrecadação estadual e principal fonte de empregos.",
+   "4": "indústria concentrada em Manaus, ligada à Zona Franca, e atividades primárias no interior."
+  }
+ },
+ {
+  "id": "c287",
+  "alt": {
+   "4": "o preso deve ser informado de seus direitos, inclusive o de calar, e a prisão comunicada ao juiz e à família."
+  }
+ },
+ {
+  "id": "c688",
+  "alt": {
+   "0": "deve anular o ato, pois o vício de incompetência é insanável em qualquer hipótese, mesmo sem prejuízo",
+   "1": "pode convalidar o ato, pois o vício de competência é sanável e não houve prejuízo a ninguém",
+   "2": "deve revogar o ato, exclusivamente por razões de conveniência e oportunidade administrativas",
+   "3": "deve manter o ato intacto, pois o vício de competência nunca afeta a validade do ato",
+   "4": "não pode adotar providência alguma, pois a autotutela depende de provocação do Poder Judiciário"
+  }
+ },
+ {
+  "id": "c276",
+  "alt": {
+   "0": "solicitar duas senhas diferentes, ambas criadas e memorizadas pelo próprio usuário, a cada acesso",
+   "1": "exigir a troca de senha a cada dois acessos, impedindo a reutilização das anteriores",
+   "2": "registrar cada acesso em dois logs distintos no servidor, para auditoria posterior",
+   "3": "combinar dois fatores de naturezas distintas, como a senha e um código gerado no celular",
+   "4": "dispensar o uso de senha, pois o token substitui qualquer credencial e dispensa o PIN"
+  }
+ },
+ {
+  "id": "c422",
+  "alt": {
+   "0": "a sociedade de economia mista é pessoa de direito privado, sob a forma de S.A., com maioria do voto do ente público",
+   "1": "ambas são pessoas jurídicas de direito público, criadas diretamente por lei específica",
+   "2": "a empresa pública pode ter capital social majoritariamente privado, desde que o controle acionário permaneça com o Estado",
+   "3": "a empresa pública não se submete a regime de licitações, por ser entidade de direito privado",
+   "4": "ambas gozam de imunidade tributária recíproca em relação aos impostos sobre seu patrimônio e renda"
+  }
+ },
+ {
+  "id": "c764",
+  "alt": {
+   "0": "o segundo argumento deveria indicar apenas a coluna A, e não o intervalo A2:B100 com as duas colunas",
+   "1": "a função PROCV localiza apenas texto, e as matrículas digitadas são números",
+   "2": "o 4º argumento foi omitido e o Excel assume correspondência aproximada; é preciso informar FALSO",
+   "3": "o índice 2 retorna a segunda linha da matriz de pesquisa, e não a segunda coluna",
+   "4": "o PROCV exige que a coluna de retorno venha antes da coluna de pesquisa na matriz"
+  }
+ },
+ {
+  "id": "c969",
+  "alt": {
+   "0": "embora declarasse os indígenas livres, manteve na prática o trabalho compulsório e a tutela.",
+   "1": "garantiu a autonomia plena dos povos indígenas e o fim de qualquer forma de trabalho obrigatório.",
+   "2": "foi revogado pela Lei Áurea, que extinguiu também o trabalho indígena compulsório no Brasil.",
+   "3": "permaneceu em vigor até a Proclamação da República, quando foi substituído pelo SPI.",
+   "4": "extinguiu o uso da língua portuguesa na Amazônia, reforçando a língua geral nas vilas."
+  }
+ },
+ {
+  "id": "c446",
+  "alt": {
+   "0": "as faixas de soldo correspondentes a cada posto ou graduação, fixadas na lei de remuneração.",
+   "1": "os âmbitos de convivência entre policiais da mesma categoria, para desenvolver a camaradagem.",
+   "2": "as unidades operacionais responsáveis pelo policiamento de cada área da capital e do interior.",
+   "3": "as comissões permanentes de promoção e de mérito, compostas por oficiais de cada quadro.",
+   "4": "as escalas de serviço que definem o rodízio dos turnos de policiamento em cada unidade."
+  },
+  "explicacao": "Pelo art. 13 do Estatuto (Lei 1.154/1975), \"círculos hierárquicos são âmbitos de convivência entre os policiais-militares da mesma categoria e tem a finalidade de desenvolver o espírito de camaradagem em ambiente de estima e confiança, sem prejuízo do respeito mútuo\" (letra B). Trata-se de instituto de convivência, e não de remuneração (A), de divisão territorial do policiamento (C), de comissão de promoção (D) ou de escala de serviço (E)."
+ },
+ {
+  "id": "c459",
+  "alt": {
+   "0": "o cumprimento do tempo mínimo gera direito subjetivo à promoção imediata, ainda que não exista vaga na graduação superior.",
+   "1": "o tempo mínimo de permanência só é exigido dos oficiais, e não das praças da corporação.",
+   "2": "o interstício é condição para concorrer, mas a promoção depende também de vaga e das demais condições.",
+   "3": "sem vaga, os militares são promovidos provisoriamente e perdem a promoção no ano seguinte.",
+   "4": "o interstício é contado da data do requerimento do militar, e não do efetivo exercício na graduação."
+  }
+ },
+ {
+  "id": "c574",
+  "alt": {
+   "0": "dano simples, punido com detenção de um a seis meses ou multa, ficando absorvidas as lesões leves",
+   "1": "furto, pois houve subtração de coisa alheia móvel com destruição de obstáculo",
+   "2": "exercício arbitrário das próprias razões, por se tratar de desavença pessoal",
+   "3": "crime impossível, pois o veículo não foi subtraído nem retirado do local",
+   "4": "dano qualificado pela violência à pessoa, sem prejuízo da pena correspondente à violência"
+  }
+ },
+ {
+  "id": "c848",
+  "alt": {
+   "0": "Oficiais Superiores do posto de Tenente-Coronel PM, de qualquer quadro, indistintamente e sem exceção para a saúde.",
+   "1": "Coronéis PM da ativa ou da reserva remunerada, de qualquer quadro, inclusive o de saúde.",
+   "2": "Oficiais do posto de Major PM, com Curso Superior de Polícia ou curso equivalente.",
+   "3": "Coronéis PM e Tenentes-Coronéis PM do QOPM, alternadamente, conforme o regulamento interno.",
+   "4": "Coronéis PM da ativa do QOPM, salvo a Diretoria de Saúde, que admite oficial do topo do Quadro de Saúde."
+  }
+ },
+ {
+  "id": "c1002",
+  "alt": {
+   "0": "todas as unidades de conservação permitem a exploração mineral e a ocupação humana permanente sem restrições.",
+   "1": "as unidades de proteção integral são as únicas que admitem o uso direto dos recursos naturais.",
+   "2": "o SNUC extinguiu as reservas extrativistas e as reservas de desenvolvimento sustentável.",
+   "3": "as de proteção integral admitem só uso indireto; as de uso sustentável, como RESEX e RDS, admitem uso direto.",
+   "4": "as unidades de conservação só podem ser criadas pela União, vedada a criação pelos estados e municípios."
+  }
+ },
+ {
+  "id": "c571",
+  "alt": {
+   "0": "furto qualificado pelo rompimento de obstáculo e pelo concurso de pessoas",
+   "1": "furto simples, pois não houve violência ou grave ameaça contra os moradores",
+   "2": "roubo, pois o arrombamento da porta é forma de violência contra a coisa",
+   "3": "dano qualificado, pois houve destruição de coisa alheia com uso de força",
+   "4": "apropriação indébita, pois o bem estava em poder da vítima e foi retirado"
+  }
+ },
+ {
+  "id": "c750",
+  "alt": {
+   "0": "o aumento da navegabilidade dos rios, facilitando o transporte de cargas pesadas da capital até o interior.",
+   "1": "a redução do risco de incêndios florestais, pela queda da temperatura e da evaporação.",
+   "2": "o isolamento de comunidades ribeirinhas, a interrupção do transporte fluvial e a mortandade de peixes.",
+   "3": "a elevação do nível das águas subterrâneas em Manaus, pela infiltração do rio Negro.",
+   "4": "a melhora da qualidade da água, pela menor turbidez e maior oxigenação dos rios."
+  }
+ },
+ {
+  "id": "c358",
+  "alt": {
+   "0": "é ilegal, pois o crime se iniciou há três dias e o flagrante exige atualidade e imediatidade do fato",
+   "1": "só seria válida se houvesse mandado judicial prévio, por se tratar de domicílio",
+   "2": "é válida, pois nos crimes permanentes o flagrante dura enquanto não cessar a permanência",
+   "3": "é válida apenas se a vítima tivesse oferecido resistência à privação da liberdade",
+   "4": "configura flagrante preparado, vedado pelo ordenamento por induzir a prática do crime"
+  }
+ },
+ {
+  "id": "c612",
+  "alt": {
+   "3": "para assegurar princípios constitucionais, entre eles a aplicação do mínimo da receita no ensino."
+  }
+ },
+ {
+  "id": "c415",
+  "alt": {
+   "0": "é possível a qualquer tempo, pois a autotutela sobre atos ilegais não se sujeita a prazo",
+   "1": "é possível, pois o prazo decadencial só começa a correr da data em que o vício é descoberto",
+   "2": "é possível apenas se o servidor concordar expressamente com a anulação do ato",
+   "3": "é possível, pois o prazo de decadência para anular atos administrativos é de dez anos",
+   "4": "não é mais possível: o direito de anular ato favorável decai em cinco anos, salvo má-fé"
+  }
+ },
+ {
+  "id": "c728",
+  "alt": {
+   "0": "desceu o rio Amazonas desde os Andes até o Atlântico, como Orellana fizera um século antes.",
+   "1": "descobriu o canal do Casiquiare, abrindo o caminho fluvial entre o rio Negro e o Orinoco.",
+   "2": "subiu o Amazonas de Belém a Quito e, na volta, reforçou a presença portuguesa no vale.",
+   "3": "fundou o Forte de São José da Barra do Rio Negro, núcleo que deu origem a Manaus.",
+   "4": "assinou com a Espanha o Tratado de Madri, que fixou os limites da bacia amazônica."
+  }
+ },
+ {
+  "id": "c634",
+  "alt": {
+   "0": "tem eficácia contra todos e efeito vinculante para o Judiciário e para a administração de todas as esferas.",
+   "1": "produz efeitos apenas entre as partes do processo, sem eficácia geral, como no controle difuso.",
+   "3": "produz eficácia contra todos, mas não vincula a administração pública municipal, que tem autonomia própria."
+  }
+ },
+ {
+  "id": "c1000",
+  "alt": {
+   "0": "o aumento da navegabilidade dos rios, facilitando o transporte de cargas da capital ao interior.",
+   "1": "o isolamento de comunidades ribeirinhas, com falta de alimentos e combustíveis, e a mortandade de peixes.",
+   "2": "a redução da temperatura da água dos lagos, que elevou o oxigênio dissolvido e favoreceu a reprodução dos peixes.",
+   "3": "a diminuição do risco de queimadas, pela menor umidade do ar e da vegetação.",
+   "4": "o fim dos eventos de cheia no estado, que deixaram de ocorrer desde então."
+  }
+ },
+ {
+  "id": "c307",
+  "alt": {
+   "3": "depende de concurso de provas ou de provas e títulos, válido por até dois anos, prorrogável uma vez."
+  }
+ },
+ {
+  "id": "c638",
+  "alt": {
+   "4": "A LOA compreende o orçamento fiscal, o de investimento das empresas estatais e o da seguridade social."
+  }
+ },
+ {
+  "id": "c629",
+  "alt": {
+   "0": "reclamação ao STF, que, se procedente, anulará o ato e determinará que outro seja praticado."
+  }
+ },
+ {
+  "id": "c294",
+  "alt": {
+   "2": "inclui, entre outros, educação, saúde, alimentação, trabalho, moradia, transporte, lazer e segurança."
+  }
+ },
+ {
+  "id": "c1001",
+  "alt": {
+   "0": "a ausência de igarapés no sítio urbano, o que elimina os riscos de alagamento na cidade.",
+   "1": "a universalização do saneamento básico, que eliminou a poluição dos cursos d'água urbanos.",
+   "2": "a poluição dos igarapés por esgoto e a ocupação de várzeas, que agrava os alagamentos.",
+   "3": "a poluição restrita aos rios do interior do estado, sem atingir os igarapés de Manaus.",
+   "4": "a inexistência de problemas de lixo ou de drenagem urbana na capital do estado."
+  }
+ },
+ {
+  "id": "c554",
+  "alt": {
+   "0": "à decadência da borracha no século XIX, que levou seringueiros para a capital.",
+   "1": "à industrialização incentivada pela Zona Franca de Manaus e à atração de migrantes.",
+   "2": "à transferência da capital federal para Manaus, com seus servidores e órgãos.",
+   "3": "ao êxodo rural provocado pela proibição da pesca comercial nos rios do interior.",
+   "4": "à criação de universidades federais no interior, que atraíram estudantes de todo o país."
+  }
+ },
+ {
+  "id": "c585",
+  "alt": {
+   "0": "2 anos, metade do prazo de 4 anos, por ser o agente menor de 21 anos",
+   "1": "4 anos, pois a idade do agente ao tempo do crime é irrelevante para a prescrição",
+   "2": "8 anos, pois a pena máxima é dobrada para fins de prescrição",
+   "3": "6 anos, prazo mínimo previsto no Código Penal para a prescrição",
+   "4": "1 ano, metade do prazo, contado da pena máxima de 2 anos"
+  }
+ },
+ {
+  "id": "c973",
+  "alt": {
+   "0": "O movimento venceu e garantiu a autonomia definitiva do Grão-Pará em relação ao governo imperial.",
+   "1": "A repressão foi limitada e não produziu impacto demográfico relevante na província do Grão-Pará.",
+   "2": "O conflito restringiu-se às elites locais, sem participação popular e praticamente sem mortes.",
+   "3": "A pacificação ocorreu por meio de acordo que indenizou os revoltosos e anistiou todos os líderes.",
+   "4": "A repressão foi violenta e deixou milhares de mortos, com forte impacto demográfico no Grão-Pará."
+  }
+ }
+]

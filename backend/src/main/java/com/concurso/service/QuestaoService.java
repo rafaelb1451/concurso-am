@@ -170,7 +170,7 @@ public class QuestaoService {
         }
         List<Dtos.ConcursoView> saida = new ArrayList<>();
         porCodigo.forEach((codigo, total) -> saida.add(new Dtos.ConcursoView(codigo, total)));
-        saida.add(new Dtos.ConcursoView("TODOS", questions.count()));
+        saida.add(new Dtos.ConcursoView("TODOS", questions.countByAtivaTrue()));
         return saida;
     }
 
@@ -235,7 +235,7 @@ public class QuestaoService {
         if (assunto != null && !assunto.isBlank()) {
             return questions.findByAssuntoOrderByIdAsc(assunto);
         }
-        return questions.findAll();
+        return questions.findByAtivaTrue();
     }
 
     private static boolean atendeConcurso(Question q, String concurso, boolean todos,

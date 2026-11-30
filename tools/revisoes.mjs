@@ -1,0 +1,134 @@
+// Revisão de alternativas de questões já existentes (ver RevisaoLoader no backend).
+//
+//   node tools/revisoes.mjs listar [quantidade] [pular]   piores "correta mais longa" ainda não revisadas
+//   node tools/revisoes.mjs montar                         valida backend/revisoes/*.json e gera
+//                                                          backend/src/main/resources/seed-revisoes.json
+//
+// Arquivo de trabalho (backend/revisoes/rev-NN.json): array de
+//   { "id": "c123", "alt": { "2": "novo texto da alternativa C", "4": "..." } }
+// "id" = c<índice no seed-completo> ou e<índice no seed-extra>; "alt" traz SÓ as alternativas
+// alteradas (índice 0–4). O gabarito nunca muda: o loader recusa revisão que mexa na ordem.
+import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
+const res = join(raiz, 'backend/src/main/resources')
+const dirRev = join(raiz, 'backend/revisoes')
+const seeds = {
+  c: JSON.parse(readFileSync(join(res, 'seed-completo.json'), 'utf8')),
+  e: JSON.parse(readFileSync(join(res, 'seed-extra.json'), 'utf8')),
+}
+
+/** Mesma normalização de QuestionPayload.hashDe (Java). */
+export function hashDe(enunciado) {
+  const t = enunciado
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+  return createHash('sha256').update(t, 'utf8').digest().subarray(0, 16).toString('hex')
+}
+
+function questao(id) {
+  const q = seeds[id[0]]?.[Number(id.slice(1))]
+  if (!q) throw new Error(`id inexistente: ${id}`)
+  return q
+}
+
+function razao(alts, correta) {
+  const t = alts.map((a) => a.length)
+  return t[correta] / Math.max(...t.filter((_, i) => i !== correta))
+}
+
+/** ids tirados de circulação (backend/revisoes/desativar.json). */
+function desativados() {
+  const f = join(dirRev, 'desativar.json')
+  return existsSync(f) ? new Set(JSON.parse(readFileSync(f, 'utf8')).ids) : new Set()
+}
+
+function carregarTrabalho() {
+  const mapa = new Map()
+  if (!existsSync(dirRev)) return mapa
+  for (const nome of readdirSync(dirRev).filter((n) => /^rev-.*.json$/.test(n)).sort()) {
+    for (const item of JSON.parse(readFileSync(join(dirRev, nome), 'utf8'))) {
+      mapa.set(item.id, { ...item, arquivo: nome })
+    }
+  }
+  return mapa
+}
+
+const [, , comando, a1, a2] = process.argv
+
+if (comando === 'listar') {
+  const qtd = Number(a1 ?? 30)
+  const pular = Number(a2 ?? 0)
+  const feitos = carregarTrabalho()
+  const fora = desativados()
+  const candidatos = []
+  const so = process.argv[5]
+  for (const [k, lista] of Object.entries(seeds)) {
+    if (so && k !== so) continue
+    lista.forEach((q, i) => {
+      const id = `${k}${i}`
+      if (q.origem !== 'AUTORAL' || q.alternativas?.length !== 5 || feitos.has(id) || fora.has(id)) return
+      const r = razao(q.alternativas, q.correta)
+      if (r > 1) candidatos.push({ id, q, r })
+    })
+  }
+  candidatos.sort((x, y) => y.r - x.r)
+  console.log(`pendentes com correta mais longa: ${candidatos.length}`)
+  for (const { id, q, r } of candidatos.slice(pular, pular + qtd)) {
+    console.log(`\n${id} [${r.toFixed(2)}x] ${q.materia} / ${q.assunto} — correta ${'ABCDE'[q.correta]}`)
+    console.log(`Q: ${q.enunciado.replace(/\s+/g, ' ').slice(0, 260)}`)
+    q.alternativas.forEach((a, i) => console.log(`${i}${i === q.correta ? '*' : ' '} ${a}`))
+  }
+} else if (comando === 'montar') {
+  const saida = []
+  let erros = 0
+  let aindaMaisLonga = 0
+  for (const [id, item] of carregarTrabalho()) {
+    const q = questao(id)
+    const alts = [...q.alternativas]
+    for (const [k, texto] of Object.entries(item.alt ?? {})) {
+      const i = Number(k)
+      if (!(i >= 0 && i < alts.length) || !texto?.trim()) {
+        console.log(`✗ ${item.arquivo} ${id}: alternativa ${k} inválida`)
+        erros++
+        continue
+      }
+      alts[i] = texto.trim()
+    }
+    if (new Set(alts).size !== alts.length) {
+      console.log(`✗ ${item.arquivo} ${id}: alternativas repetidas`)
+      erros++
+    }
+    const r = razao(alts, q.correta)
+    if (r > 1) aindaMaisLonga++
+    if (r >= 1.25) {
+      console.log(`✗ ${item.arquivo} ${id}: correta ainda ${r.toFixed(2)}x maior que o maior distrator`)
+      erros++
+    }
+    const rev = { hash: hashDe(q.enunciado), alternativas: alts, correta: q.correta }
+    if (item.explicacao) rev.explicacao = item.explicacao.trim()
+    saida.push(rev)
+  }
+  const fora = desativados()
+  for (const id of fora) {
+    if (carregarTrabalho().has(id)) {
+      console.log(`✗ ${id}: está em desativar.json e também foi revisada`)
+      erros++
+    }
+    const h = hashDe(questao(id).enunciado)
+    if (!saida.some((r) => r.hash === h)) saida.push({ hash: h, ativa: false })
+  }
+  writeFileSync(join(res, 'seed-revisoes.json'), JSON.stringify(saida, null, 1) + '\n')
+  console.log(`revisões: ${saida.filter((r) => r.alternativas).length} · desativadas: ${saida.filter((r) => r.ativa === false).length} · ainda com a correta levemente mais longa: ${aindaMaisLonga} · erros: ${erros}`)
+  process.exit(erros ? 1 : 0)
+} else {
+  console.log('uso: node tools/revisoes.mjs listar [qtd] [pular] | montar')
+  process.exit(2)
+}

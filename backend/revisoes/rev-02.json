@@ -1,0 +1,294 @@
+[
+ {
+  "id": "c363",
+  "alt": {
+   "0": "domicílio ou residência do réu, salvo se ele tiver mais de uma residência conhecida",
+   "1": "local da prisão em flagrante, ainda que a infração tenha se consumado em outra comarca",
+   "2": "local em que foi instaurado o inquérito policial, por prevenção da autoridade",
+   "3": "lugar da consumação da infração ou, na tentativa, do último ato de execução",
+   "4": "domicílio da vítima, quando ela for a autora da notícia do crime"
+  }
+ },
+ {
+  "id": "c746",
+  "alt": {
+   "0": "a floresta cresce apenas sobre solos de várzea, férteis e renovados anualmente pelas cheias dos rios.",
+   "1": "os solos são jovens, formados por sedimentos andinos recentes e ricos em cálcio e potássio.",
+   "2": "a floresta retira todos os nutrientes do subsolo profundo por meio de raízes muito longas.",
+   "3": "o clima seco e frio impede a decomposição da matéria orgânica que cai da floresta.",
+   "4": "os solos são antigos, ácidos e lixiviados, e os nutrientes ficam retidos na biomassa da floresta."
+  }
+ },
+ {
+  "id": "c632",
+  "alt": {
+   "0": "a Advocacia-Geral da União tem por chefe o Procurador-Geral da República, nomeado após aprovação pelo Senado Federal.",
+   "2": "os Procuradores dos Estados ingressam por livre nomeação do Governador, sem concurso público, entre advogados de notório saber.",
+   "3": "a AGU representa a União judicial e extrajudicialmente e é chefiada pelo Advogado-Geral, de livre nomeação do Presidente.",
+   "4": "a execução da dívida ativa de natureza tributária da União cabe às Procuradorias-Gerais dos Estados, por delegação."
+  }
+ },
+ {
+  "id": "c992",
+  "alt": {
+   "0": "O estado não possui mineração industrial, apenas garimpo artesanal de ouro nos rios.",
+   "1": "A mineração responde pela maior parte do PIB estadual, à frente da indústria de Manaus.",
+   "2": "A principal mina do estado fica no sul do Amazonas, na divisa com Rondônia, e produz ferro.",
+   "3": "A mina de Pitinga, em Presidente Figueiredo, produz estanho, nióbio e tântalo.",
+   "4": "Todo o petróleo e o gás natural do país são produzidos no Amazonas, na província de Urucu."
+  }
+ },
+ {
+  "id": "c429",
+  "alt": {
+   "0": "qualquer empresa que ofereça o menor preço de mercado, desde que comprovada a economicidade por pesquisa prévia junto a três fornecedores",
+   "1": "serviços de publicidade e divulgação, quando prestados por profissional ou empresa de notória especialização",
+   "2": "fornecedor exclusivo e serviços técnicos especializados de natureza intelectual com profissional de notória especialização",
+   "3": "bens comuns de uso rotineiro, desde que o valor da compra seja inferior ao limite legal de dispensa",
+   "4": "obras de engenharia de grande vulto, quando houver urgência que impeça a conclusão do procedimento licitatório"
+  }
+ },
+ {
+  "id": "c557",
+  "alt": {
+   "0": "a faixa de fronteira ao norte das calhas dos rios Solimões e Amazonas.",
+   "1": "o litoral atlântico do Nordeste, para conter a erosão costeira e ocupar a faixa de praia.",
+   "2": "a bacia do rio Paraná, na fronteira com o Paraguai, para combater o contrabando.",
+   "3": "o Pantanal mato-grossense, para o combate a incêndios e a proteção da fauna.",
+   "4": "a Serra do Imeri, exclusivamente para a proteção de povos indígenas isolados."
+  }
+ },
+ {
+  "id": "c630",
+  "alt": {
+   "1": "promover o inquérito civil e a ação civil pública para proteger o meio ambiente e outros interesses difusos e coletivos.",
+   "2": "exercer a consultoria jurídica dos órgãos da administração pública, substituindo a Advocacia-Geral da União nessa função.",
+   "3": "defender judicialmente apenas os interesses individuais disponíveis das partes que o procurem, mediante convênio.",
+   "4": "exercer exclusivamente a promoção da ação penal pública, vedada qualquer atuação na esfera civil ou ambiental."
+  }
+ },
+ {
+  "id": "c475",
+  "alt": {
+   "0": "pelo Conselho Consultivo Superior, órgão máximo de julgamento disciplinar da corporação, em sessão plenária.",
+   "1": "pela Corregedoria-Geral da União, por se tratar de matéria disciplinar militar sujeita ao controle federal.",
+   "2": "pelo Chefe do Estado Maior Geral, a quem cabe a revisão dos atos disciplinares praticados pelos diretores e comandantes.",
+   "3": "pelo Comandante-Geral, que julga os recursos contra atos desse Diretor, do Subcomandante e do Chefe do Estado Maior.",
+   "4": "pelo Secretário de Segurança Pública, em única instância, por se tratar de ato de diretoria setorial."
+  }
+ },
+ {
+  "id": "c601",
+  "alt": {
+   "0": "a autoridade policial pode conceder fiança em qualquer infração afiançável, independentemente da pena cominada",
+   "1": "o delegado só concede fiança se a pena máxima não passar de 4 anos; acima disso, cabe ao juiz, em 48 horas",
+   "2": "a autoridade policial só pode conceder fiança nos crimes punidos com detenção, cabendo ao juiz os de reclusão",
+   "3": "a fiança concedida pelo delegado depende de homologação judicial em 72 horas, sob pena de perder o efeito",
+   "4": "nos crimes com pena máxima superior a 4 anos, a fiança é vedada em qualquer hipótese, inclusive pelo juiz"
+  }
+ },
+ {
+  "id": "c642",
+  "alt": {
+   "3": "A seguridade social integra ações dos Poderes Públicos e da sociedade relativas à saúde, à previdência e à assistência social."
+  }
+ },
+ {
+  "id": "c431",
+  "alt": {
+   "0": "prospera, pois o prejuízo ao erário gera responsabilidade objetiva por improbidade administrativa",
+   "1": "prospera, pois a culpa grave continua suficiente para a condenação por lesão ao erário",
+   "2": "prospera apenas se houver dano efetivo ao erário, sendo dispensável a prova do dolo",
+   "3": "não prospera apenas se o agente devolver o valor, pois o dolo é presumido na lesão ao erário",
+   "4": "não prospera, pois a improbidade exige dolo, não bastando a mera voluntariedade do agente"
+  }
+ },
+ {
+  "id": "c862",
+  "alt": {
+   "1": "pelos Diretores Setoriais e pelos comandantes de grandes comandos, sob a presidência do Chefe do Estado Maior Geral, com mandato anual.",
+   "2": "pelo Comandante-Geral e pelo Subcomandante-Geral, apenas, com mandato de dois anos, vedada a recondução.",
+   "3": "pelo Comandante-Geral, Subcomandante, Chefe do Estado Maior e Coronéis QOPM da ativa, facultada a participação de convidados.",
+   "4": "por Tenentes-Coronéis do QOPM designados pelo Comandante-Geral, em substituição aos Coronéis da ativa."
+  }
+ },
+ {
+  "id": "c796",
+  "alt": {
+   "0": "smishing, modalidade de phishing por SMS que usa engenharia social para obter dados",
+   "1": "ransomware, pois o link criptografa os arquivos do celular no momento em que é exibido",
+   "2": "spam, que é qualquer mensagem indesejada em massa e não envolve tentativa de fraude",
+   "3": "pharming, que consiste em instalar um programa espião no aparelho por conexão USB",
+   "4": "ataque de força bruta, que testa combinações de senhas até acertar a credencial"
+  }
+ },
+ {
+  "id": "c433",
+  "alt": {
+   "0": "é impossível, pois a Lei 8.429/1992 alcança apenas agentes públicos, servidores ou não, no exercício da função",
+   "1": "é possível apenas se o empresário for antes condenado na esfera criminal pelo crime licitatório correspondente",
+   "2": "é possível, pois a lei alcança quem, mesmo sem ser agente público, induza ou concorra dolosamente para o ato",
+   "3": "é possível ainda que o empresário tenha agido com culpa, pois a lei não distingue a conduta do particular",
+   "4": "depende de o empresário ter vínculo de emprego ou contrato vigente com a Administração lesada"
+  }
+ },
+ {
+  "id": "c468",
+  "alt": {
+   "0": "os grandes comandos são as menores frações da corporação, com atuação restrita a um bairro ou localidade.",
+   "1": "os grandes comandos coordenam comandos intermediários e unidades; estes coordenam regiões com unidades subordinadas.",
+   "2": "os comandos intermediários são órgãos de direção setorial, com funções de administração de pessoal, de logística e de finanças.",
+   "3": "grandes comandos e comandos intermediários são órgãos de apoio, sem atribuição operacional sobre unidades.",
+   "4": "ambos exercem apenas funções consultivas junto ao Comandante-Geral, sem comando direto sobre tropas."
+  }
+ },
+ {
+  "id": "c293",
+  "alt": {
+   "1": "somente o habeas corpus é gratuito, estando os demais remédios constitucionais sujeitos ao pagamento de custas.",
+   "2": "o mandado de injunção é gratuito, mas o habeas data depende do pagamento de custas e de advogado.",
+   "3": "a ação popular é gratuita em qualquer hipótese, ainda que comprovada a má-fé do autor da ação.",
+   "4": "são gratuitos o habeas corpus e o habeas data; a Constituição não garante gratuidade ao mandado de segurança."
+  }
+ },
+ {
+  "id": "c998",
+  "alt": {
+   "0": "ela tem apenas 50 km de largura no Amazonas e abrange somente os municípios da calha do rio Negro.",
+   "1": "nela é proibida qualquer atividade econômica, inclusive a agropecuária, a pesca e o extrativismo tradicional.",
+   "2": "ela foi extinta pela Constituição de 1988, que transferiu aos Estados o controle das fronteiras.",
+   "3": "todos os municípios amazonenses estão fora da faixa de fronteira, que se limita a Roraima e ao Acre.",
+   "4": "ela abrange municípios na divisa com Venezuela, Colômbia e Peru e tem restrições à aquisição de terras."
+  }
+ },
+ {
+  "id": "c477",
+  "alt": {
+   "0": "é órgão de execução, responsável pelo policiamento ostensivo de áreas específicas da capital, da região metropolitana e do interior.",
+   "1": "é órgão consultivo eventual, reunido apenas por convocação do Governador em situações de crise.",
+   "2": "é chefiado por oficial do posto de tenente-coronel PM, da ativa, escolhido pelo Secretário de Segurança.",
+   "3": "é órgão de direção geral responsável por estudar, planejar, coordenar e controlar as atividades da corporação.",
+   "4": "substitui o Comandante-Geral em seus impedimentos eventuais, por meio de seu chefe, em caráter permanente."
+  }
+ },
+ {
+  "id": "c312",
+  "alt": {
+   "0": "às polícias civis cabem a polícia ostensiva e a preservação da ordem pública, em cooperação com as guardas municipais.",
+   "1": "às polícias militares incumbe a apuração das infrações penais comuns, ressalvada a competência da Polícia Federal.",
+   "2": "às polícias civis, dirigidas por delegados de carreira, cabem a polícia judiciária e a apuração de infrações não militares.",
+   "3": "as polícias civis exercem, com exclusividade, a polícia judiciária da União nos Estados em que não houver Polícia Federal.",
+   "4": "a polícia judiciária é atribuição exclusiva da Polícia Federal em todo o território nacional, inclusive nos crimes estaduais."
+  }
+ },
+ {
+  "id": "c870",
+  "alt": {
+   "0": "é privativa dos oficiais, sendo vedado o acesso de praças a qualquer grau hierárquico superior.",
+   "1": "é privativa do pessoal da ativa, segue a sequência de graus hierárquicos, e a de Oficial é privativa de brasileiro nato.",
+   "2": "pode ser exercida por brasileiros naturalizados em todos os quadros, inclusive na carreira de Oficial.",
+   "3": "pode ser iniciada na inatividade, mediante promoção do policial da reserva remunerada ao primeiro posto do Quadro de Oficiais.",
+   "4": "admite ingresso direto em posto de oficial superior, mediante concurso público de provas e títulos."
+  }
+ },
+ {
+  "id": "c573",
+  "alt": {
+   "0": "furto qualificado pelo abuso de confiança, pois o cliente confiou ao advogado o dinheiro",
+   "1": "estelionato, pois o advogado induziu o cliente em erro para obter a vantagem indevida",
+   "2": "apropriação indébita simples, sem causa de aumento, por se tratar de relação particular",
+   "3": "apropriação indébita, com aumento de um terço por ter recebido a coisa em razão da profissão",
+   "4": "peculato, pois o advogado exerce função essencial à justiça e havia confiança entre as partes"
+  }
+ },
+ {
+  "id": "c624",
+  "alt": {
+   "0": "perante o STF, ficando suspenso se recebida a denúncia, e cessando o afastamento após 180 dias sem julgamento.",
+   "1": "perante o Senado Federal, ficando suspenso de suas funções somente após a sentença condenatória definitiva.",
+   "2": "perante o Supremo Tribunal Federal, sem qualquer afastamento do cargo até a decisão final do processo.",
+   "3": "perante o Senado Federal, sob a presidência do Presidente do STF, com afastamento imediato por 180 dias.",
+   "4": "perante o Tribunal de Justiça do Estado de seu domicílio, com afastamento imediato do cargo pelo prazo da instrução."
+  }
+ },
+ {
+  "id": "c758",
+  "alt": {
+   "0": "ser formado por indústrias extrativistas de madeira e de minérios instaladas no interior do estado, longe da capital.",
+   "1": "produzir exclusivamente para exportação, sem atender ao mercado interno brasileiro.",
+   "2": "não contar com incentivos fiscais, dependendo apenas de capital privado e de crédito bancário.",
+   "3": "concentrar-se na produção de bens de capital, siderurgia pesada e petroquímica de base.",
+   "4": "concentrar indústrias de bens duráveis, como eletroeletrônicos e motocicletas, com incentivos fiscais."
+  }
+ },
+ {
+  "id": "c355",
+  "alt": {
+   "0": "de ofício, por requisição do juiz ou do MP, ou a requerimento do ofendido",
+   "1": "apenas por requisição do Ministério Público, titular exclusivo da ação penal",
+   "2": "apenas a requerimento escrito do ofendido ou de seu representante legal",
+   "3": "somente após o oferecimento da denúncia, para complementar a prova",
+   "4": "apenas por determinação do juiz, vedada a iniciativa da autoridade policial"
+  }
+ },
+ {
+  "id": "c738",
+  "alt": {
+   "0": "um crescimento econômico sustentado, graças à rápida diversificação industrial da capital.",
+   "1": "a criação imediata da Zona Franca de Manaus, ainda nos anos 1920, para substituir a borracha.",
+   "2": "o aumento da arrecadação estadual e a ampliação das obras públicas, como a construção do Teatro Amazonas.",
+   "3": "crise econômica e social prolongada, só revertida décadas depois com novas políticas de desenvolvimento.",
+   "4": "a transferência da capital do estado para Belém, centro exportador da borracha amazônica."
+  }
+ },
+ {
+  "id": "c729",
+  "alt": {
+   "0": "foi instituída pela Coroa espanhola durante a União Ibérica, como posto avançado no rio Negro.",
+   "1": "subordinada ao Grão-Pará e Maranhão, teve sede inicial em Mariuá, atual Barcelos.",
+   "2": "tinha capital em Manaus desde a fundação e autonomia completa em relação ao Grão-Pará.",
+   "3": "só foi criada no século XIX, junto com a Província do Amazonas, após a Cabanagem.",
+   "4": "correspondia a todo o vale do rio Madeira e à fronteira com a Bolívia, com sede em Borba."
+  }
+ },
+ {
+  "id": "c303",
+  "alt": {
+   "0": "a União é soberana, e os Estados, o Distrito Federal e os Municípios são apenas autônomos.",
+   "1": "a soberania é da República Federativa do Brasil; União, Estados, DF e Municípios são autônomos.",
+   "2": "os Municípios integram a Federação como entes soberanos, com Constituição própria.",
+   "3": "o Distrito Federal é autônomo, mas não integra a organização político-administrativa da República Federativa.",
+   "4": "os Territórios Federais são entes autônomos da Federação, com representação no Senado."
+  }
+ },
+ {
+  "id": "c959",
+  "alt": {
+   "0": "reconhecer provisão para os dois processos e reconhecer o ativo contingente no balanço.",
+   "1": "não reconhecer nem divulgar nenhum dos três itens, por serem todos incertos.",
+   "2": "não provisionar nenhum processo, divulgar o de perda possível e divulgar, sem reconhecer, o ativo provável.",
+   "3": "reconhecer provisão para o processo de perda possível e também reconhecer no ativo o direito contingente provável.",
+   "4": "reconhecer provisão para o processo remoto, por prudência, e não divulgar os demais itens."
+  }
+ },
+ {
+  "id": "c304",
+  "alt": {
+   "0": "depende de lei complementar federal específica e de plebiscito de âmbito nacional sobre a criação.",
+   "1": "far-se-á por decreto do Governador do Estado, ouvida a Assembleia Legislativa e a Câmara de Vereadores.",
+   "2": "far-se-á por lei estadual, no período fixado em lei complementar federal, após estudos de viabilidade e plebiscito local.",
+   "3": "depende apenas de lei ordinária estadual aprovada pela Assembleia, dispensadas a consulta prévia e a divulgação de estudos de viabilidade.",
+   "4": "é vedada pela Constituição, que não admite o desmembramento de Municípios já instalados."
+  }
+ },
+ {
+  "id": "c963",
+  "alt": {
+   "0": "autoriza a constituição de provisões ocultas para reduzir o lucro em anos de resultado elevado.",
+   "1": "determina que os ativos sejam sempre avaliados pelo menor valor possível, mesmo sem base objetiva para essa redução.",
+   "2": "exige que as receitas sejam reconhecidas somente depois de todas as despesas do período.",
+   "3": "é a cautela em julgamentos sob incerteza, sem superavaliar ativos e receitas nem subavaliar passivos e despesas.",
+   "4": "é sinônimo do regime de caixa, pois só reconhece receitas efetivamente recebidas."
+  }
+ }
+]

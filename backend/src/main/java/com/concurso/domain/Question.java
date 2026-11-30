@@ -114,6 +114,13 @@ public class Question {
     @Column(length = 40)
     private String hash;
 
+    /**
+     * Questao em circulacao? {@code false} tira a questao das listagens, do simulado e da pratica
+     * sem apaga-la: as tentativas antigas continuam apontando para ela (historico do aluno).
+     */
+    @Column(nullable = false, columnDefinition = "BOOLEAN DEFAULT TRUE")
+    private boolean ativa = true;
+
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
@@ -158,6 +165,9 @@ public class Question {
 
     public java.util.Set<String> getConcursos() { return concursos; }
     public void setConcursos(java.util.Set<String> concursos) { this.concursos = concursos; }
+
+    public boolean isAtiva() { return ativa; }
+    public void setAtiva(boolean ativa) { this.ativa = ativa; }
 
     public String getHash() { return hash; }
     public void setHash(String hash) { this.hash = hash; }

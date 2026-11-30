@@ -1,0 +1,170 @@
+[
+ {"id": "c851", "alt": {
+  "0": "companhias independentes do Comando de Policiamento Metropolitano, deslocadas da capital em rodízio.",
+  "1": "batalhões de polícia comunitária criados por decreto do Governador em cada sede de município.",
+  "2": "grupos policiais militares (GPM) ou destacamentos, com efetivo compatível com a localidade.",
+  "3": "frações do Batalhão de Guardas ou do Regimento de Policiamento Montado, em caráter permanente.",
+  "4": "pelotões independentes do Comando de Policiamento Ambiental, por se tratar de área de floresta."}},
+ {"id": "c432", "alt": {
+  "0": "exige dolo e deve corresponder a uma das condutas descritas na lei",
+  "1": "independe de dolo, bastando a violação objetiva do dever funcional pelo agente",
+  "2": "exige apenas culpa leve, pois a lei não exige intenção nesse tipo de ato",
+  "3": "exige dano efetivo ao erário como condição indispensável para sua configuração",
+  "4": "exige prévia condenação criminal transitada em julgado pelo mesmo fato"}},
+ {"id": "c977", "alt": {
+  "0": "A ZFM é administrada pelo BNDES e restringe-se ao polo comercial de produtos importados instalado no centro de Manaus.",
+  "1": "A ZFM foi criada pela Constituição de 1988 e não possui incentivos fiscais federais, apenas estaduais.",
+  "2": "A ZFM possui apenas o polo industrial, sendo vedada por lei a criação dos polos comercial e agropecuário.",
+  "3": "A ZFM tem polos comercial, industrial e agropecuário e é administrada pela SUFRAMA, autarquia criada em 1967.",
+  "4": "O polo agropecuário é o mais expressivo da ZFM, respondendo pela maior parte de seu faturamento anual."}},
+ {"id": "c957", "alt": {
+  "0": "divulgar em nota explicativa, sem lançamento contábil, até o trânsito em julgado.",
+  "1": "registrar um ativo contingente de R$ 50.000,00, compensando-o com o passivo correspondente.",
+  "2": "apenas divulgar o processo, pois a obrigação só existe depois de encerrada a ação.",
+  "3": "reconhecer provisão de R$ 50.000,00 no passivo, com despesa no resultado, e divulgá-la.",
+  "4": "registrar a provisão somente quando houver sentença definitiva desfavorável à empresa."}},
+ {"id": "c661", "alt": {
+  "0": "coesão lexical por hiperônimo, pois “militares” abrange “soldados”.",
+  "1": "coesão por elipse, pois o sujeito da segunda oração está oculto.",
+  "2": "coesão referencial por catáfora, pois o termo antecipa um elemento posterior.",
+  "3": "coesão lexical por sinônimo exato, pois os termos têm o mesmo significado.",
+  "4": "coesão sequencial por conectivo adversativo, que opõe as duas orações."}},
+ {"id": "c592", "alt": {
+  "0": "a prisão deve ser comunicada apenas ao juiz, sendo vedada a comunicação à família antes da audiência de custódia",
+  "1": "a nota de culpa deve ser entregue ao preso em até 48 horas, junto com a cópia do auto de prisão",
+  "2": "a nota de culpa dispensa assinatura da autoridade, bastando a do condutor e a das testemunhas",
+  "3": "a prisão será comunicada de imediato ao juiz, ao MP e à família, e a nota de culpa entregue em 24 horas",
+  "4": "o preso somente terá acesso a advogado depois de ouvido pelo juiz na audiência de custódia"}},
+ {"id": "c767", "alt": {
+  "0": "cookie de sessão inválido; apagar os favoritos e o histórico de downloads do navegador",
+  "1": "cache do navegador com a versão antiga; limpar o cache de imagens e arquivos",
+  "2": "extensão maliciosa instalada; desinstalar o antivírus, que bloqueia a nova página",
+  "3": "bloqueio de pop-ups ativado; reduzir o nível de segurança do site no navegador",
+  "4": "certificado digital vencido; renová-lo pelo Windows Update e reiniciar o computador"}},
+ {"id": "c958", "alt": {
+  "0": "são sempre reconhecidos no passivo, pelo valor máximo que a empresa poderia vir a perder.",
+  "1": "devem ser reconhecidos quando a possibilidade de perda for remota, por prudência.",
+  "2": "não são divulgados em nenhuma hipótese, para não prejudicar a defesa da empresa.",
+  "3": "são reconhecidos apenas se a empresa tiver prejuízo no exercício em que surgirem.",
+  "4": "se a saída de recursos for possível, mas não provável, apenas são divulgados em nota."}},
+ {"id": "c655", "alt": {
+  "0": "conativa ou apelativa",
+  "2": "fática ou de contato",
+  "3": "poética",
+  "4": "referencial ou denotativa"}},
+ {"id": "c730", "alt": {
+  "0": "abolir o tráfico de africanos escravizados para a região e substituí-lo pelo trabalho livre de imigrantes.",
+  "1": "transferir a capital da colônia de Salvador para Belém, centro do comércio das drogas.",
+  "2": "monopolizar o comércio e a navegação, estimulando a lavoura e a entrada de africanos escravizados.",
+  "3": "criar a Província do Amazonas e definir Barcelos como sua primeira capital.",
+  "4": "proibir o comércio das drogas do sertão com a Europa, reservando-as ao consumo interno."}},
+ {"id": "c405", "alt": {
+  "0": "é válida, pois se trata de prestação de contas à população sobre a aplicação dos recursos públicos",
+  "1": "é válida, desde que conste também, com o mesmo destaque, o nome do órgão responsável pela obra",
+  "2": "é vedada, pois a publicidade oficial não pode conter nomes, símbolos ou imagens de promoção pessoal",
+  "3": "é vedada apenas se houver gasto adicional de recursos públicos com a inclusão da fotografia",
+  "4": "é válida, pois a impessoalidade alcança somente os atos administrativos, não a publicidade institucional"}},
+ {"id": "c416", "alt": {
+  "0": "é sempre possível, pois a competência administrativa é renunciável e disponível pelo seu titular",
+  "1": "não pode alcançar atos normativos, decisão de recursos nem matérias de competência exclusiva",
+  "2": "é vedada em qualquer hipótese, pois a competência administrativa é sempre improrrogável e indelegável",
+  "3": "só é admitida por lei em sentido formal e apenas para a prática de atos vinculados",
+  "4": "pode ser feita de forma verbal e sem prazo, pois transfere definitivamente a titularidade da competência"}},
+ {"id": "c903", "alt": {
+  "0": "a comunicação informal não interfere no clima organizacional e pode ser simplesmente ignorada",
+  "1": "os canais informais devem ser eliminados por ordem do comando para garantir que só a mensagem oficial circule",
+  "2": "a comunicação formal é dispensável quando existe uma rede informal ativa e confiável na unidade",
+  "3": "a rede informal existe em toda organização e deve ser acompanhada, não suprimida, com canais formais ágeis",
+  "4": "a comunicação oficial deve ser sempre transmitida apenas por escrito, vedada a comunicação verbal"}},
+ {"id": "c284", "alt": {
+  "0": "é permitido a qualquer hora, pois a denúncia anônima especificada autoriza a busca domiciliar.",
+  "1": "é ilegal: fora de flagrante, desastre ou socorro, só com ordem judicial e durante o dia.",
+  "2": "é permitido desde que os policiais estejam acompanhados de representante do Ministério Público.",
+  "3": "é ilegal em qualquer hipótese, pois o ingresso na casa alheia exige sempre a autorização do morador.",
+  "4": "é permitido porque a suposta posse de armas configura flagrante delito permanente."}},
+ {"id": "c311", "alt": {
+  "0": "é dever do Estado, direito e responsabilidade de todos, exercida pelos órgãos previstos na Constituição."}},
+ {"id": "c789", "alt": {
+  "0": "aplicar preenchimento vermelho manualmente nas células que hoje estão atrasadas",
+  "1": "usar a função SE para escrever a palavra \"vermelho\" em uma coluna auxiliar ao lado dos prazos",
+  "2": "a Formatação Condicional, cujas regras são reavaliadas sempre que os valores mudam",
+  "3": "proteger a planilha com senha, pois isso impede alterações nos prazos já lançados",
+  "4": "congelar os painéis e classificar a coluna de prazos em ordem decrescente de atraso"}},
+ {"id": "c760", "alt": {
+  "0": "no alto rio Negro e no Vale do Javari, em áreas de terras indígenas demarcadas.",
+  "1": "nas várzeas próximas a Manaus, com agricultura irrigada e mecanizada de grande escala.",
+  "2": "no sul do estado, em municípios como Humaitá, Apuí e Manicoré, ao longo de rodovias.",
+  "3": "no extremo norte do estado, nos campos naturais da divisa com Roraima e a Venezuela.",
+  "4": "na calha do rio Solimões, em áreas de floresta de igapó periodicamente alagadas."}},
+ {"id": "c988", "alt": {
+  "0": "o El Niño é o resfriamento anômalo do Pacífico e provoca aumento generalizado das chuvas no Amazonas.",
+  "1": "a La Niña é o aquecimento anômalo do Pacífico e provoca secas severas no norte da Amazônia brasileira.",
+  "2": "ambos os fenômenos ocorrem exclusivamente no oceano Atlântico e não afetam o regime de chuvas do Amazonas.",
+  "3": "o El Niño provoca friagem no Amazonas, mas não altera o volume de chuvas da estação chuvosa.",
+  "4": "o El Niño, aquecimento anômalo do Pacífico equatorial, tende a reduzir as chuvas no norte da Amazônia."}},
+ {"id": "c313", "alt": {
+  "0": "as polícias militares subordinam-se ao Presidente da República, por serem forças auxiliares e reserva do Exército.",
+  "3": "PMs e bombeiros militares, reserva do Exército, subordinam-se, com as polícias civis, aos Governadores."}},
+ {"id": "c860", "alt": {
+  "0": "tem honras de Secretário de Estado, mas precedência apenas sobre os Coronéis do QOPM da ativa e da reserva.",
+  "1": "tem honras, prerrogativas e remuneração de Secretário de Estado e precede todos os policiais militares.",
+  "2": "tem precedência sobre os demais policiais militares somente quando em serviço e fardado.",
+  "3": "percebe remuneração equivalente à de Secretário Executivo, como o Subcomandante-Geral.",
+  "4": "não goza de prerrogativas especiais, prevalecendo a antiguidade no posto de Coronel PM."}},
+ {"id": "c980", "alt": {
+  "0": "a manutenção das eleições estaduais diretas e da autonomia das oligarquias locais.",
+  "1": "a substituição dos governadores por interventores federais nomeados por Vargas.",
+  "2": "a restauração da monarquia e a recriação da província do Amazonas sob o Império.",
+  "3": "a criação imediata da Zona Franca de Manaus, como compensação política ao estado.",
+  "4": "o retorno do Amazonas à condição de território federal administrado pela União."}},
+ {"id": "c386", "alt": {
+  "0": "excesso de canais informais concorrendo com a circular",
+  "1": "linguagem rebuscada e excessivamente técnica no texto",
+  "2": "feedback, que confirmaria a compreensão da mensagem",
+  "3": "comunicação descendente, do chefe para a equipe",
+  "4": "registro formal da norma em boletim interno"}},
+ {"id": "c514", "alt": {
+  "0": "O terreno não se deprecia; o edifício, os veículos e os computadores, sim.",
+  "1": "Todos os bens são depreciáveis, inclusive o terreno, pela mesma taxa anual.",
+  "2": "Apenas o edifício é depreciável, pois os demais são bens móveis de uso rápido.",
+  "3": "Os veículos e os computadores não são depreciados, pois são substituídos com frequência.",
+  "4": "Nenhum dos bens é depreciável, pois todos estão em uso próprio da empresa."}},
+ {"id": "c861", "alt": {
+  "0": "permanece no cargo de Comandante-Geral até completar os 30 anos de efetivo serviço exigidos para a reserva.",
+  "1": "é reformado de imediato, com remuneração proporcional ao tempo de serviço já prestado.",
+  "2": "é agregado, desligado do serviço ativo e adido à Diretoria de Pessoal para o processo de reserva.",
+  "3": "perde o direito à reserva remunerada e é licenciado do serviço ativo a pedido.",
+  "4": "retorna ao posto anterior ao de Coronel PM até completar o tempo de serviço exigido para a reserva."}},
+ {"id": "c285", "alt": {
+  "2": "inválida, pois a interceptação depende de ordem judicial, na forma da lei, para investigação criminal."}},
+ {"id": "c912", "alt": {
+  "0": "é uma lei federal que impõe sanções administrativas aos gestores públicos que descumprirem os seus requisitos",
+  "1": "é norma de requisitos para sistema de gestão da qualidade, sem natureza legal nem garantia de falha zero",
+  "2": "aplica-se apenas à indústria, sendo vedada a certificação de organizações de serviços públicos",
+  "3": "substitui a avaliação de desempenho e dispensa a adoção de indicadores internos de qualidade",
+  "4": "certifica a qualidade do produto final entregue, e não o sistema de gestão que o produz"}},
+ {"id": "c968", "alt": {
+  "0": "a restauração da escravidão legal dos indígenas, abolida pela legislação do século XVII.",
+  "1": "a entrega da administração dos aldeamentos aos jesuítas, que passaram a dirigir as vilas com poderes temporais.",
+  "2": "a proibição do emprego de indígenas em obras públicas e em serviços prestados ao Estado.",
+  "3": "a extinção das vilas de índios e o retorno das populações aldeadas à vida nômade nas matas.",
+  "4": "a imposição da língua portuguesa, com restrição à língua geral, e vilas de índios sob diretores leigos."}},
+ {"id": "c291", "alt": {
+  "0": "não há prazo, podendo o mandado de segurança ser impetrado enquanto durar a ilegalidade.",
+  "1": "o prazo é de dois anos, contados da ciência do ato impugnado pelo servidor.",
+  "2": "o prazo é de cinco anos, por se tratar de direito líquido e certo contra a Administração.",
+  "3": "o direito se extingue em 120 dias da ciência do ato, prazo já superado no caso.",
+  "4": "o prazo é de 120 dias, mas só começa a correr da notificação formal do superior hierárquico."}},
+ {"id": "c756", "alt": {
+  "0": "ampla oferta de saneamento básico em todos os bairros e ausência de áreas de risco.",
+  "1": "ocupação de várzeas e igarapés, com palafitas, alagamentos e déficit de saneamento.",
+  "2": "desconcentração da população para o interior, com esvaziamento progressivo da capital.",
+  "3": "crescimento uniforme e planejado, sem periferização nem ocupações irregulares.",
+  "4": "redução da população urbana e retorno das famílias ao campo e às comunidades ribeirinhas."}},
+ {"id": "c995", "alt": {
+  "0": "à decadência da borracha, que levou os trabalhadores dos seringais a buscar emprego e moradia na capital.",
+  "1": "à instalação do Polo Industrial de Manaus, que atraiu migrantes do interior e de outros estados.",
+  "2": "ao fluxo de soldados da borracha, recrutados no Nordeste durante a Segunda Guerra Mundial.",
+  "3": "à criação do Território Federal do Rio Branco, em 1943, que transferiu população para Manaus.",
+  "4": "à transferência da capital federal para Manaus na década de 1960, com seus órgãos públicos."}}
+]

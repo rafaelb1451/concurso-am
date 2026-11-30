@@ -1,0 +1,291 @@
+[
+ {
+  "id": "c775",
+  "alt": {
+   "0": "ransomware, cuja principal defesa é manter backups íntegros fora do alcance da rede",
+   "1": "phishing, pois toda fraude eletrônica que exige pagamento é classificada como phishing",
+   "2": "worm, pois qualquer programa que cifra arquivos se autorreplica pela Internet",
+   "3": "keylogger, que registra as teclas digitadas e, por isso, consegue cifrar os arquivos",
+   "4": "spam, que consiste no envio massivo de mensagens com anexos criptografados"
+  }
+ },
+ {
+  "id": "c872",
+  "alt": {
+   "0": "6 meses, a ser gozada de uma só vez ou parcelada, vedada a acumulação de períodos.",
+   "1": "2 meses, podendo o militar acumular até 3 quinquênios não gozados.",
+   "2": "3 meses, sem remuneração e sem cômputo do período de licença como tempo de serviço.",
+   "3": "3 meses, com todos os direitos e vantagens, podendo acumular 2 quinquênios.",
+   "4": "1 mês por ano de serviço, vedada a acumulação e a conversão em tempo dobrado."
+  }
+ },
+ {
+  "id": "c802",
+  "alt": {
+   "0": "é uma imagem digitalizada das ocorrências, sem dados editáveis nem texto pesquisável",
+   "1": "é um formato binário proprietário que só o Excel consegue abrir, e obrigatoriamente com macros",
+   "2": "é texto com valores separados por delimitador, legível no Excel e em editores de texto",
+   "3": "é um arquivo compactado que precisa ser descompactado antes da leitura dos dados",
+   "4": "contém apenas as fórmulas do Excel, sem os valores calculados pelo sistema"
+  }
+ },
+ {
+  "id": "c531",
+  "alt": {
+   "0": "foi liderada pela elite provincial, que pretendia separar o Pará do Império sem participação popular.",
+   "1": "foi um movimento republicano e abolicionista organizado e liderado por oficiais do Exército.",
+   "2": "ocorreu no Amazonas já como província autônoma, em protesto contra o fim da borracha.",
+   "3": "teve ampla participação de indígenas, mestiços, escravizados e pobres, com pautas sociais.",
+   "4": "foi uma revolta de comerciantes portugueses contra os ingleses pelo controle do comércio."
+  }
+ },
+ {
+  "id": "c716",
+  "alt": {
+   "0": "servidão administrativa, que dispensa qualquer indenização ao proprietário do imóvel",
+   "1": "ocupação temporária, que gera apenas indenização pelo aluguel correspondente ao período de uso do imóvel",
+   "2": "desapropriação indireta, que gera direito à indenização pelo esvaziamento econômico do bem",
+   "3": "tombamento, que preserva o bem e não interfere no uso da propriedade pelo particular",
+   "4": "limitação administrativa genérica, que atinge a todos e não gera direito a indenização"
+  }
+ },
+ {
+  "id": "c347",
+  "alt": {
+   "0": "não responde por crime, pois houve consentimento válido da ofendida, já maior de 12 anos de idade",
+   "1": "responde por estupro simples, com pena reduzida em razão do consentimento da vítima",
+   "2": "responde por corrupção de menores, pois induziu a adolescente à prática sexual",
+   "3": "responde por estupro de vulnerável; o consentimento e a experiência anterior são irrelevantes",
+   "4": "responde por ato libidinoso diverso, punido com pena menor por ter havido consentimento"
+  }
+ },
+ {
+  "id": "c13",
+  "alt": {
+   "0": "a insatisfação das elites locais com a abertura dos portos às nações amigas",
+   "1": "a miséria e a exclusão da população pobre, somadas a disputas entre grupos políticos locais",
+   "2": "a defesa do retorno do domínio holandês sobre a Amazônia e o litoral norte",
+   "3": "a reação dos proprietários de terras à Lei Áurea e à abolição da escravidão no Império brasileiro",
+   "4": "o apoio da Inglaterra à independência do Pará e à criação de uma república"
+  }
+ },
+ {
+  "id": "c469",
+  "alt": {
+   "0": "órgãos de direção setorial, que administram áreas como pessoal, saúde, logística e finanças.",
+   "1": "órgãos de execução, por comandarem diretamente o policiamento ostensivo em suas áreas.",
+   "2": "órgãos de apoio, por realizarem exclusivamente atividades de logística e manutenção.",
+   "3": "comissões permanentes de promoção e de mérito, presididas pelo Chefe do Estado Maior.",
+   "4": "órgãos de assessoramento, subordinados diretamente ao Estado Maior Geral e ao Subcomandante."
+  }
+ },
+ {
+  "id": "c982",
+  "alt": {
+   "0": "é dividido em territórios federais, criados em 1943 e ainda hoje existentes no seu interior.",
+   "1": "possui menos de 20 municípios, todos concentrados na calha do rio Amazonas.",
+   "2": "teve todos os seus municípios criados após a promulgação da Constituição de 1988.",
+   "3": "conta com 62 municípios e ocupa cerca de 18% do território brasileiro.",
+   "4": "possui mais de 100 municípios, a maioria com população superior a 100 mil habitantes."
+  }
+ },
+ {
+  "id": "c783",
+  "alt": {
+   "0": "dados de religião só podem ser tratados por empresas privadas, e não por órgãos públicos",
+   "1": "religião é dado sensível e sua coleta é desnecessária à finalidade declarada",
+   "2": "a LGPD proíbe qualquer cadastro de visitantes em órgãos públicos, por envolver dados",
+   "3": "a coleta seria válida bastando que o visitante assinasse termo de confidencialidade",
+   "4": "estatísticas são sempre anonimizadas e, por isso, exigem autorização judicial prévia"
+  }
+ },
+ {
+  "id": "c970",
+  "alt": {
+   "0": "foi decidida por laudo arbitral do rei da Itália, em 1904, no mesmo processo que resolveu a Questão do Pirara.",
+   "1": "foi fixada por tratado do século XIX, pelo divisor de águas entre as bacias do Amazonas e do Orinoco.",
+   "2": "resultou do Tratado de Petrópolis, de 1903, que também incorporou o território do Acre ao Brasil.",
+   "3": "foi estabelecida apenas em 1988, com a transformação dos antigos territórios federais em estados.",
+   "4": "acompanha integralmente o leito do rio Negro, desde a sua foz em Manaus até a nascente."
+  }
+ },
+ {
+  "id": "c22",
+  "alt": {
+   "0": "aplica sanções penais aos infratores da lei, inclusive a pena de prisão",
+   "1": "limita ou disciplina direitos e liberdades em benefício do interesse público",
+   "2": "julga os recursos administrativos interpostos pelos cidadãos contra o Estado",
+   "3": "elabora as leis de ordem pública que regulam o exercício das liberdades",
+   "4": "presta serviços de segurança privada contratada por particulares e empresas"
+  }
+ },
+ {
+  "id": "c751",
+  "alt": {
+   "0": "à entrada de massas de ar polar, típicas do inverno austral, que trazem frentes frias.",
+   "1": "ao deslocamento da Zona de Convergência Intertropical para o sul e à umidade abundante.",
+   "2": "à atuação de massas de ar secas vindas do Atlântico Norte durante o primeiro semestre.",
+   "3": "à baixa evapotranspiração da floresta no verão, que concentra o vapor sobre os rios.",
+   "4": "à presença de montanhas elevadas em todo o estado, que retêm a umidade vinda do oceano Atlântico."
+  }
+ },
+ {
+  "id": "c665",
+  "alt": {
+   "0": "é forma do presente do subjuntivo usada sem nenhum valor de ordem ou pedido.",
+   "1": "é imperativo afirmativo da 2ª pessoa do singular (tu), precedido de negação.",
+   "2": "é imperativo negativo de 3ª pessoa (você), formado do presente do subjuntivo.",
+   "3": "é imperativo negativo da 1ª pessoa do plural (nós), usado para incluir o leitor.",
+   "4": "é infinitivo pessoal flexionado, com valor de conselho dirigido ao leitor."
+  }
+ },
+ {
+  "id": "c385",
+  "alt": {
+   "0": "correta, pois a participação da equipe sempre aumenta o desempenho em qualquer tarefa",
+   "1": "inadequada, pois nenhum estilo é universalmente superior; a eficácia depende da situação",
+   "2": "correta, desde que o líder democrático também tenha carisma e autoridade técnica",
+   "3": "inadequada, pois o estilo autocrático é sempre superior em organizações hierarquizadas",
+   "4": "inadequada, pois o estilo de liderança não exerce influência sobre os resultados da equipe"
+  }
+ },
+ {
+  "id": "c452",
+  "alt": {
+   "0": "Subtenente, primeiro-sargento, segundo-sargento, terceiro-sargento, segundo-tenente, cabo e soldado.",
+   "1": "Cabo, soldado, terceiro-sargento, primeiro-tenente e subtenente.",
+   "2": "Major, subtenente, primeiro-sargento, terceiro-sargento, cabo e soldado.",
+   "3": "Primeiro-tenente, segundo-tenente, subtenente, sargento, cabo e soldado.",
+   "4": "Subtenente, primeiro-sargento, segundo-sargento, terceiro-sargento, cabo e soldado."
+  }
+ },
+ {
+  "id": "c281",
+  "alt": {
+   "0": "Um documento PDF seguro, pois a extensão .pdf aparece no nome e o Windows confere o tipo.",
+   "1": "Um executável: a extensão real é .exe, e o \".pdf\" no nome só serve para enganar.",
+   "2": "Um arquivo de imagem, que será aberto pelo visualizador de fotos do Windows.",
+   "3": "Um arquivo compactado, que só representa risco depois de ser descompactado.",
+   "4": "Um arquivo de texto que o Word abre em modo protegido, sem nenhum risco."
+  }
+ },
+ {
+  "id": "c361",
+  "alt": {
+   "0": "somente a prova obtida com violação direta à Constituição é inadmissível no processo",
+   "1": "são inadmissíveis as ilícitas e as derivadas, salvo sem nexo causal ou com fonte independente",
+   "2": "a prova ilícita é admissível se o réu for primário e a prova for a única disponível",
+   "3": "a prova derivada da ilícita é sempre admissível, pois tem origem diversa da original",
+   "4": "a prova ilícita pode ser usada livremente no inquérito, vedado apenas o seu uso para fundamentar a sentença"
+  }
+ },
+ {
+  "id": "c800",
+  "alt": {
+   "0": "extranet, pois qualquer cidadão pode acessá-la mediante cadastro e senha",
+   "1": "intranet, rede privada que usa as tecnologias da Internet, com acesso restrito",
+   "2": "Internet, pois todo portal que utiliza o protocolo HTTP é público",
+   "3": "DNS, pois o nome do portal é resolvido por um servidor interno do órgão",
+   "4": "VPN, pois toda rede interna de um órgão é, por definição, uma conexão criptografada e pública"
+  }
+ },
+ {
+  "id": "c755",
+  "alt": {
+   "0": "o estado possui pequena extensão de terras indígenas, concentradas no sul, junto à BR-319.",
+   "1": "todas as terras indígenas do estado já foram homologadas e não há processos em andamento.",
+   "2": "reúne a maior extensão de terras indígenas do país, como no alto rio Negro e no Javari.",
+   "3": "as terras indígenas do estado localizam-se apenas em áreas urbanas e periurbanas.",
+   "4": "a demarcação de terras indígenas foi proibida pela Constituição de 1988 em áreas de fronteira."
+  }
+ },
+ {
+  "id": "c266",
+  "alt": {
+   "0": "São programas maliciosos que se instalam no computador e só podem ser removidos por antivírus atualizado.",
+   "1": "Só podem ser apagados reinstalando o navegador, pois ficam gravados na pasta do sistema.",
+   "2": "Impedem o funcionamento do protocolo HTTPS e, por isso, devem ser bloqueados nos sites oficiais.",
+   "3": "São pequenos dados gravados pelo site no navegador, para sessão e preferências, e podem ser apagados.",
+   "4": "São arquivos executáveis com extensão .exe armazenados na pasta Windows pelo navegador."
+  }
+ },
+ {
+  "id": "c582",
+  "alt": {
+   "0": "estupro, pois houve constrangimento da vítima, ainda que sem violência física",
+   "1": "assédio sexual, pois o agente se valeu da superioridade hierárquica no trabalho",
+   "2": "importunação sexual, pois houve ato libidinoso sem anuência da vítima",
+   "3": "ato obsceno, por se tratar de proposta de natureza sexual no local de trabalho e em horário de expediente",
+   "4": "fato atípico, pois não houve violência nem grave ameaça contra a subordinada"
+  }
+ },
+ {
+  "id": "c747",
+  "alt": {
+   "0": "águas escuras e ácidas, com baixa carga de sedimentos e pouca formação de várzeas férteis.",
+   "1": "águas barrentas, com muitos sedimentos vindos dos Andes, que formam extensas várzeas.",
+   "2": "águas transparentes e frias, típicas de rios de planalto com fundo rochoso.",
+   "3": "forte salinidade em todo o curso, por influência direta da maré atlântica.",
+   "4": "ausência quase total de peixes, em razão da turbidez e da correnteza das águas."
+  }
+ },
+ {
+  "id": "c745",
+  "alt": {
+   "0": "resulta da ação humana pré-colonial e indica antigos assentamentos indígenas.",
+   "1": "origina-se de atividade vulcânica recente, que depositou cinzas ricas em minerais.",
+   "2": "forma-se apenas pela queima da floresta nas últimas décadas, para abrir pastagens.",
+   "3": "é um solo de várzea depositado anualmente pelas cheias dos rios de água branca.",
+   "4": "ocorre apenas em áreas de garimpo, pela contaminação do solo por mercúrio."
+  }
+ },
+ {
+  "id": "c476",
+  "alt": {
+   "0": "é o substituto imediato do Comandante-Geral e o auxilia na supervisão das atividades operacionais.",
+   "1": "é o substituto eventual do Comandante-Geral, cabendo ao Chefe do Estado Maior a substituição imediata.",
+   "2": "exerce também a chefia do Estado Maior Geral, acumulando as duas funções de direção geral.",
+   "3": "é cargo privativo de oficial do posto de major PM, de livre indicação do Governador do Estado.",
+   "4": "é órgão de execução, comandando diretamente as unidades operacionais da capital e do interior."
+  }
+ },
+ {
+  "id": "c609",
+  "alt": {
+   "1": "O DF não pode ser dividido em Municípios e rege-se por lei orgânica aprovada por dois terços da Câmara Legislativa.",
+   "2": "O Distrito Federal é regido por lei orgânica aprovada por maioria absoluta da Câmara Legislativa e sancionada pelo Governador."
+  }
+ },
+ {
+  "id": "c541",
+  "alt": {
+   "0": "de um forte erguido junto à foz do rio Negro para assegurar a posse da região.",
+   "1": "de uma missão jesuíta fundada no rio Madeira, transferida depois para o rio Negro.",
+   "2": "de um entreposto holandês para o comércio de especiarias e de drogas do sertão.",
+   "3": "de uma vila criada pela Coroa espanhola durante a União Ibérica, depois tomada.",
+   "4": "de um quilombo formado por escravizados fugidos das fazendas do Maranhão."
+  }
+ },
+ {
+  "id": "c616",
+  "alt": {
+   "0": "sustar atos normativos do Executivo que exorbitem do poder regulamentar e resolver definitivamente sobre tratados."
+  }
+ },
+ {
+  "id": "c715",
+  "alt": {
+   "4": "exige justa e prévia indenização em dinheiro, ressalvadas as exceções previstas na Constituição"
+  }
+ },
+ {
+  "id": "c761",
+  "alt": {
+   "0": "é a única rodovia federal do estado, inteiramente pavimentada e em bom estado de conservação.",
+   "1": "liga Manaus a Boa Vista e à Venezuela, sendo a principal saída para o Caribe.",
+   "2": "substituiu o transporte fluvial no escoamento da produção do Polo Industrial.",
+   "3": "é a principal ligação rodoviária com o Centro-Sul, embora o trecho central seja precário.",
+   "4": "liga Manaus a Belém, passando pelo interior do Pará e pela ilha de Marajó."
+  }
+ }
+]

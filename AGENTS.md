@@ -102,7 +102,18 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   curto) some em silêncio — só aparece como `WARN Seed extra:` no log.
 - `node tools/relatorio-dificuldade.mjs [lote.json]` mede as "pistas" que deixam a questão fácil
   (alternativa correta mais longa, gabarito desequilibrado). Lote novo é reprovado acima de 25%.
-  Em 30/11 o `seed-completo` estava com 53% de "correta mais longa" (esperado ao acaso: ~20%).
+  Em 30/11 o `seed-completo` estava com 53% de "correta mais longa" (esperado ao acaso: ~20%);
+  depois das revisões, 29%. Sem argumentos, o relatório mede o banco **com as revisões aplicadas**.
+- **Revisar questão que já existe** (os seeds só inserem): `backend/revisoes/rev-NN.json` traz só
+  as alternativas alteradas (`{"id": "c123", "alt": {"2": "..."}}`, `c` = seed-completo,
+  `e` = seed-extra) e, opcionalmente, `explicacao`. `node tools/revisoes.mjs listar 30 0 c` mostra as
+  piores; `node tools/revisoes.mjs montar` valida e gera `seed-revisoes.json`, que o `RevisaoLoader`
+  aplica em todo boot. **A revisão nunca muda o gabarito nem a ordem** (as tentativas guardam o
+  índice escolhido); o loader recusa e loga.
+- **Tirar questão de circulação sem apagar**: coluna `questions.ativa` (V6). Listagens, simulado,
+  prática grátis, contagens e SEO ignoram `ativa = false`; o histórico de tentativas continua
+  válido. A lista fica em `backend/revisoes/desativar.json` (hoje: 293 questões geradas por modelo
+  automático no seed-extra — 77 enunciados distintos — com distratores de outro assunto).
 
 ## Banco e migrations
 
@@ -114,7 +125,7 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
 
 - **Migrations em** `backend/src/main/resources/db/migration/`: `V1` (baseline real, pg_dump do
   schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
-  `V4` (acesso por certame) e `V5` (preços dos planos). A `V1` foi provada em banco vazio com
+  `V4` (acesso por certame), `V5` (preços dos planos) e `V6` (`questions.ativa`). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),
