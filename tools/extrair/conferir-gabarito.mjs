@@ -8,9 +8,12 @@
 // usado antes era outro. Com --gravar, corrige o índice `correta` no seed-extra quando o texto
 // oficial está entre as alternativas da questão. Só mexe no seed-extra (seed-completo está em
 // produção e o RevisaoLoader não aceita trocar gabarito).
-import { readFileSync, writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { createHash } from 'node:crypto'
+const hashDe = (t) => createHash('sha256').update(t.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+  .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim(), 'utf8').digest().subarray(0, 16).toString('hex')
 
 const res = join(dirname(fileURLToPath(import.meta.url)), '../../backend/src/main/resources')
 const [, , arqNovo, filtro, flag] = process.argv
@@ -34,8 +37,9 @@ const assinatura = (q) => palavras(q.enunciado)
 const assinaturaAlt = (q) => palavras(q.alternativas.join(' '))
 const novosSig = novo.map((n) => ({ n, s: assinatura(n), a: assinaturaAlt(n) }))
 
-let textos = 0, iguais = 0, corrigidas = 0, semPar = 0, semAlternativa = 0, anuladas = 0
+let enunciados = 0, textos = 0, iguais = 0, corrigidas = 0, semPar = 0, semAlternativa = 0, anuladas = 0
 const remover = new Set()
+const trocas = []
 const checar = (q, onde) => {
   const s = assinatura(q)
   let melhor = null, nota = 0
@@ -74,6 +78,16 @@ const checar = (q, onde) => {
       if (gravar && onde === 'extra') q.alternativas = novas
     }
   }
+  // enunciado truncado pela extração antiga (começo perdido: "para seu irmão Gilson e as 48..."):
+  // adota o da extração nova; o hash muda, então registra o par antigo→novo para os comentários
+  // só quando o enunciado do banco começa no meio de uma frase (minúscula): o resto é ruído de cabeçalho
+  if (melhor.enun && /^[a-zà-ú]/.test(q.enunciado.trim()) && !bruto(q.enunciado).includes(bruto(melhor.enun).slice(0, 50))) {
+    const usarTexto = melhor.texto_base && /\btexto\b|“/.test(melhor.enun)
+    const novo = (usarTexto ? melhor.texto_base + '\n\n' : '') + melhor.enun.trim()
+    enunciados++
+    console.log(`ENUNCIADO REFEITO [${onde}]: ${q.enunciado.slice(0, 70)} → ${melhor.enun.slice(0, 70)}`)
+    if (gravar && onde === 'extra') { trocas.push([hashDe(q.enunciado), hashDe(novo)]); q.enunciado = novo }
+  }
   const idxFinal = mesmas ? melhor.correta : idx
   if (idxFinal === q.correta) { iguais++; return }
   if (mesmas) {
@@ -89,8 +103,19 @@ const checar = (q, onde) => {
 }
 for (const q of completo) if (q.origem === 'PROVA' && (q.fundamento ?? '').includes(filtro)) checar(q, 'completo')
 for (const q of extra) if (q.origem === 'PROVA' && (q.fundamento ?? '').includes(filtro)) checar(q, 'extra')
-console.log(`${filtro}: iguais ${iguais} · gabarito corrigido ${corrigidas} · anuladas ${anuladas} · alternativas limpas ${textos} · sem par ${semPar} · sem alternativa ${semAlternativa}`)
+console.log(`${filtro}: iguais ${iguais} · gabarito corrigido ${corrigidas} · anuladas ${anuladas} · alternativas limpas ${textos} · enunciados refeitos ${enunciados} · sem par ${semPar} · sem alternativa ${semAlternativa}`)
 if (gravar) {
   // só remove dentro do bloco de provas (nenhuma revisão aponta para essas posições)
   writeFileSync(join(res, 'seed-extra.json'), JSON.stringify(extra.filter((q) => !remover.has(q)), null, 2))
+  // comentários já escritos seguem a questão quando o enunciado (e o hash) muda
+  const dirC = join(res, '../../../comentarios')
+  if (trocas.length && existsSync(dirC)) {
+    const mapa = new Map(trocas)
+    for (const nome of readdirSync(dirC).filter((n) => n.endsWith('.json'))) {
+      const itens = JSON.parse(readFileSync(join(dirC, nome), 'utf8'))
+      let mudou = false
+      for (const it of itens) if (mapa.has(it.h)) { it.h = mapa.get(it.h); mudou = true }
+      if (mudou) writeFileSync(join(dirC, nome), JSON.stringify(itens, null, 1) + '\n')
+    }
+  }
 }

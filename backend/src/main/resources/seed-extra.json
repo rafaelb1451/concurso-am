@@ -33397,30 +33397,6 @@
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Escrivão de Polícia",
     "dificuldade": 2,
-    "enunciado": "para seu irmão Gilson e as 48 restantes ele deu para sua irmã Glória. O número de miniaturas que Gilson recebeu foi",
-    "alternativas": [
-      "12.",
-      "16.",
-      "18.",
-      "24.",
-      "48."
-    ],
-    "correta": 3,
-    "explicacao": "",
-    "concursos": [
-      "PC-AM"
-    ],
-    "orgao": "PC-AM",
-    "cargo": "Escrivão de Polícia",
-    "ano": 2022
-  },
-  {
-    "materia": "Raciocínio Lógico-Matemático",
-    "assunto": "Problemas aritméticos",
-    "origem": "PROVA",
-    "banca": "FGV",
-    "fundamento": "Prova oficial PC-AM 2022 (FGV) — Escrivão de Polícia",
-    "dificuldade": 2,
     "enunciado": "Em um grupo de 64 policiais civis e militares, 24 são civis. Metade dos policiais militares é casada e há um total de 36 policiais solteiros. Nesse grupo, o número de policiais civis casados é igual a",
     "alternativas": [
       "8.",
@@ -38647,8 +38623,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Tanatologia",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38695,8 +38671,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Antropologia e identificação",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38719,8 +38695,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Traumatologia forense",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38743,8 +38719,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38767,8 +38743,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38791,8 +38767,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38815,8 +38791,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38839,8 +38815,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38863,8 +38839,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38887,8 +38863,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38911,8 +38887,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38935,8 +38911,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38959,8 +38935,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -38983,8 +38959,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39007,8 +38983,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39031,8 +39007,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39055,8 +39031,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39079,8 +39055,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39103,8 +39079,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39127,8 +39103,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39151,8 +39127,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39199,8 +39175,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39223,8 +39199,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39247,8 +39223,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39271,8 +39247,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39295,8 +39271,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39319,8 +39295,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39343,8 +39319,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39367,8 +39343,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39391,8 +39367,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39415,8 +39391,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39463,8 +39439,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39487,8 +39463,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39511,8 +39487,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -39535,8 +39511,8 @@
     "ano": 2022
   },
   {
-    "materia": "Medicina Legal",
-    "assunto": "Perícia e documentos médico-legais",
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
     "origem": "PROVA",
     "banca": "FGV",
     "fundamento": "Prova oficial PC-AM 2022 (FGV) — Perito Criminal (Processamento de Dados)",
@@ -63194,29 +63170,6 @@
     "cargo": "Analista da Procuradoria (Administrador)"
   },
   {
-    "materia": "Direito Processual Penal",
-    "assunto": "Ação penal",
-    "origem": "PROVA",
-    "banca": "FGV",
-    "fundamento": "Prova oficial PGE-RO (FGV) — Analista da Procuradoria (Administrador)",
-    "dificuldade": 2,
-    "enunciado": "e acordo com a ei Complementar n 620/2011 do Estado de Rond nia, compete rocuradoria eral do Estado:",
-    "alternativas": [
-      "representar a azenda ública perante os ribunais de Contas da União e do Estado;",
-      "promover, privativamente, a ação penal pública, na forma da lei, nos crimes de competência da Justiça Estadual;",
-      "defender judicialmente os direitos e interesses das populações indígenas;",
-      "exercer o controle externo da atividade policial, no âmbito estadual;",
-      "promover a defesa judicial e extrajudicial dos direitos individuais, de forma integral e gratuita, dos necessitados."
-    ],
-    "correta": 0,
-    "explicacao": "",
-    "concursos": [
-      "PGE-RO"
-    ],
-    "orgao": "PGE-RO",
-    "cargo": "Analista da Procuradoria (Administrador)"
-  },
-  {
     "materia": "Legislação Estadual",
     "assunto": "Legislação estadual do certame",
     "origem": "PROVA",
@@ -80958,7 +80911,7 @@
     "cargo": "Cabo PM",
     "fundamento": "Prova oficial PM-SP 2022 (FGV) — Cabo PM",
     "dificuldade": 2,
-    "enunciado": "caso a autoridade visitante seja o Comandante-Geral da PM. O uniforme é o símbolo da autoridade e seu uso correto é fator primordial na apresentação individual e coletiva do policial militar, contribuindo para o fortalecimento da disciplina e para a boa imagem da Instituição. De acordo com os Regulamentos de Uniformes da Polícia Militar R-5-PM, é correto afirmar que",
+    "enunciado": "O uniforme é o símbolo da autoridade e seu uso correto é fator primordial na apresentação individual e coletiva do policial militar, contribuindo para o fortalecimento da disciplina e para a boa imagem da Instituição. De acordo com os Regulamentos de Uniformes da Polícia Militar R-5-PM, é correto afirmar que",
     "alternativas": [
       "os uniformes da Polícia Militar classificam-se em três categorias apenas: formais, operacionais básicos e específicos.",
       "a posse do uniforme SM-1 [Social (Passeio Completo) Masculino - 1] será obrigatória para os Oficiais e facultada para as Praças.",
@@ -86249,7 +86202,7 @@
     "cargo": "Cadete BM (CFO)",
     "fundamento": "Prova oficial CBM-RJ 2022 (FGV) — Cadete BM (CFO)",
     "dificuldade": 2,
-    "enunciado": "cB Cadete BM do 1º ano do Curso de Formação de Oficiais O – CBMERJ Um calorímetro de capacidade térmica desprezível contém 300g de gelo a 0oC. Nele são injetados 30g de vapor d’água a 100oC. O calor de fusão do gelo é 80cal/g, o calor de condensação do vapor d’água é 540cal/g e o calor específico da água (líquida) é 1,0cal/goC. Quando se restabelece o equilíbrio térmico, a massa de água (líquida) contida no calorímetro é",
+    "enunciado": "Um calorímetro de capacidade térmica desprezível contém 300g de gelo a 0oC. Nele são injetados 30g de vapor d’água a 100oC. O calor de fusão do gelo é 80cal/g, o calor de condensação do vapor d’água é 540cal/g e o calor específico da água (líquida) é 1,0cal/goC. Quando se restabelece o equilíbrio térmico, a massa de água (líquida) contida no calorímetro é",
     "alternativas": [
       "210g.",
       "240g.",
@@ -87401,7 +87354,7 @@
     "cargo": "Cadete BM (CFO)",
     "fundamento": "Prova oficial CBM-RJ 2022 (FGV) — Cadete BM (CFO)",
     "dificuldade": 2,
-    "enunciado": "https://www.cbmerj.rj.gov.br/images/2022/09/CartaServicosCida dao-CSC.pdf A Constituição de 1988 caracterizou a organização dos Corpos de Bombeiros como forças militares auxiliares e de segurança pública. Assim, enquanto órgão estatal, compete ao Corpo de Bombeiros o respeito e o desenvolvimento dos direitos humanos. Assinale a opção que estabelece uma relação coerente entre o princípio constitucional da valorização da dignidade da pessoa humana, entendida como um direito humano fundamental, e a atuação dos bombeiros em suas atribuições institucionais.",
+    "enunciado": "A Constituição de 1988 caracterizou a organização dos Corpos de Bombeiros como forças militares auxiliares e de segurança pública. Assim, enquanto órgão estatal, compete ao Corpo de Bombeiros o respeito e o desenvolvimento dos direitos humanos. Assinale a opção que estabelece uma relação coerente entre o princípio constitucional da valorização da dignidade da pessoa humana, entendida como um direito humano fundamental, e a atuação dos bombeiros em suas atribuições institucionais.",
     "alternativas": [
       "Gerenciam emergências, priorizando a segurança e a proteção dos bens patrimoniais.",
       "Garantem a lei e a ordem, fazendo respeitar o cumprimento da lei, em situações extremas.",

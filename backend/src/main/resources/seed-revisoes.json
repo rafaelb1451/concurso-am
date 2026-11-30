@@ -4766,6 +4766,1146 @@
   "ativa": false
  },
  {
+  "hash": "2842723c031fbd8852c3026f6945cd9e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Constituição elaborada por quem detém o poder e depois submetida a referendo popular, só para ratificar o projeto, é chamada cesarista (ou bonapartista). Por conciliar correntes políticas opostas, é compromissória; por direcionar políticas públicas para efetivar direitos sociais, é dirigente; por exigir procedimento qualificado só para parte de suas normas (as materialmente constitucionais), é semirrígida; e por seu conteúdo extenso, analítica. As demais erram ao menos uma dessas classificações (de garantia, ortodoxa, pragmática, outorgada, rígida, flexível, sintética)."
+ },
+ {
+  "hash": "2793a9f806117a9e99b7b15e2bc0082c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A ação direta de inconstitucionalidade por omissão (art. 103, § 2º, da Constituição) combate a omissão de qualquer Poder ou órgão — inclusive estadual — em adotar medida necessária para tornar efetiva norma constitucional. Mas só há omissão inconstitucional quando existe um DEVER de legislar imposto pela Constituição; se o legislador apenas pode, a seu critério, disciplinar a matéria, não há omissão a ser declarada. A ADO não se limita a normas de eficácia contida (A) nem a autoridades da União (C), e não depende de normas gerais (B) ou de delegação (D)."
+ },
+ {
+  "hash": "6217411fa274d1803110c6036e1c431c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A tese descrita separa texto e norma: a norma é o resultado da interpretação, que considera a realidade e o caso concreto. Daí decorre que mudanças no contexto sociopolítico podem alterar o sentido atribuído ao texto sem mudar sua redação — a chamada mutação constitucional (alteração não formal). O originalismo (A) prende-se à vontade do constituinte; o formalismo (B) privilegia o texto; a tópica pura (D) trata o texto como mero ponto de vista; e o realismo (E) não preserva a vontade constituinte."
+ },
+ {
+  "hash": "83472aced7a8160bf75c4aab3111492e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 60, I, da Constituição, a proposta de emenda deve ser apresentada por, no mínimo, um terço dos membros da Câmara ou do Senado; no Senado (81 membros) são necessários 27 — vinte Senadores não bastam: há vício FORMAL. Não há limite circunstancial violado, pois calamidade natural não é intervenção federal, estado de defesa ou estado de sítio; nem temporal, porque a proposta rejeitada só não pode ser reapresentada na MESMA sessão legislativa (art. 60, § 5º), e a rejeição foi no ano anterior; nem material, porque a estrutura da segurança pública não é cláusula pétrea."
+ },
+ {
+  "hash": "a2bb71935cf3a0cf3ebe1d16ae1de93a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A ADPF admite como objeto lei municipal, inclusive anterior à Constituição de 1988, e entidade de classe de âmbito nacional é legitimada (mesmos legitimados da ADI) — por isso A e B estão erradas. A decisão tem eficácia contra todos e efeito vinculante para os demais órgãos do Poder Público, alcançando a lei em tese (C errada). Esse efeito, porém, não alcança o Poder Legislativo na sua função de legislar: ele pode aprovar nova lei de mesmo teor, que poderá ser novamente impugnada (por isso E está errada)."
+ },
+ {
+  "hash": "d803412ff0bf08f4bdec21754e0500e5",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Havendo controvérsia atual sobre interpretação de norma constitucional entre órgãos judiciários, com grave insegurança jurídica e multiplicação de processos, o caminho é a súmula vinculante (art. 103-A da Constituição). Pela Lei 11.417/2006, o Município pode propor, incidentalmente, a edição de súmula vinculante no processo em que é parte. ADPF e reclamação não se ajustam ao caso (não há precedente vinculante descumprido), o incidente de deslocamento trata de graves violações de direitos humanos, e o recurso extraordinário resolveria apenas aquele processo."
+ },
+ {
+  "hash": "bfb9282282a7cff949cf0d069b10e786",
+  "correta": 2,
+  "explicacao": "Gabarito: C (são válidas as medidas I e III). O STF entende que o servidor não tem direito adquirido a regime jurídico: a lei pode suprimir garantias e reorganizar a remuneração, desde que preserve o valor nominal total (irredutibilidade de vencimentos) — por isso I e III são compatíveis com a Constituição. A medida II é inconstitucional: o acesso a cargo de outra carreira, de nível superior, sem concurso público, é forma de provimento derivado vedada pela Súmula Vinculante 43 e pelo art. 37, II, da Constituição."
+ },
+ {
+  "hash": "75041a5503a508d351d8ce7f91956226",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 12, I, “a”, da Constituição, é brasileiro nato quem nasce no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país — e os pais de Mathew trabalhavam para empresa privada. A nacionalidade brasileira é condição de elegibilidade (art. 14, § 3º, I), e a idade mínima para Deputado Federal é 21 anos (art. 14, § 3º, VI, “c”), que Mathew já tem. O cargo de Deputado Federal não é privativo de brasileiro nato; privativo é o de Presidente da Câmara."
+ },
+ {
+  "hash": "f92a2021f561e3255a7a1c497cba7ded",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 13, parágrafo único, da Lei 13.300/2016, o mandado de injunção coletivo não induz litispendência em relação aos individuais, mas os efeitos da coisa julgada coletiva não beneficiarão o impetrante que não requerer a desistência da demanda individual no prazo de 30 dias a contar da ciência comprovada da impetração coletiva. Não há suspensão automática do processo individual (B, D), nem continência (C) ou litispendência (E)."
+ },
+ {
+  "hash": "671be803351510fd492541320426535a",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Fixar requisitos de escolaridade e habilitação e o modo de exercer a atividade de despachante é legislar sobre condições para o exercício de profissão, matéria de competência PRIVATIVA da União (art. 22, XVI, da Constituição). Por isso a lei estadual é inconstitucional por vício de competência, e não por exigir lei complementar (B) ou apenas por atingir Municípios (C). Não se trata de simples organização administrativa do Estado (D), e a proporcionalidade dos requisitos não supre o vício (E)."
+ },
+ {
+  "hash": "30aa0f05eeab9e13afb32bfd4e1afd34",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, II e III). Segundo o STF, os cargos em comissão só se justificam para funções de direção, chefia e assessoramento (art. 37, V, da Constituição), que pressupõem relação de confiança: não servem para suprir vacância de cargos efetivos (I) nem para atividades meramente técnicas, burocráticas ou operacionais (II), e seu número deve ser proporcional à necessidade e ao número de servidores efetivos do ente (III). O argumento IV não corresponde à orientação do STF e por isso fica de fora."
+ },
+ {
+  "hash": "063675fd483bac3e5b4b71f3c44738f7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 53, § 2º, da Constituição, desde a expedição do diploma, Deputados e Senadores não podem ser presos, salvo em flagrante de crime INAFIANÇÁVEL; os autos são remetidos em 24 horas à Casa respectiva, que, pelo voto da maioria de seus membros, resolve sobre a prisão. Desde a EC 35/2001, o processo penal não depende de licença prévia da Casa, que pode apenas sustar o andamento da ação (art. 53, § 3º). Por isso estão erradas as alternativas que exigem autorização para processar ou admitem prisão por qualquer infração."
+ },
+ {
+  "hash": "bd8c05b95027731a7bc42b21bd9bb8b0",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O CNJ apenas indeferiu o pedido, sem rever ou substituir a punição aplicada pelo Tribunal de Justiça. O STF entende que essa deliberação negativa do CNJ não atrai a competência do Supremo, porque o ato que continua a produzir efeitos é o do Tribunal de origem. Assim, a ação para anular a sanção deve ser proposta na Justiça do próprio Estado Alfa. As decisões do CNJ podem, sim, ser revistas judicialmente (E), sem autorização prévia (C)."
+ },
+ {
+  "hash": "31383adcfed1545000dfaa8ece56a9dc",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 220, § 6º, da Constituição determina que a publicação de veículo impresso de comunicação INDEPENDE de licença de autoridade, e o § 2º veda toda e qualquer censura de natureza política, ideológica e artística. Assim, os dois requisitos da lei municipal são inconstitucionais: o I, porque exige licença; o II, porque a verificação prévia de “moralidade” de cada exemplar é censura prévia, que nem contraditório nem audiência pública tornariam válida."
+ },
+ {
+  "hash": "bac6ab4806067ef4340639891591a506",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na leitura do garantismo positivo, o Estado não deve apenas abster-se de punir excessivamente (proibição de excesso), mas também proteger de forma suficiente os direitos fundamentais, inclusive por meio do Direito Penal — é a proibição de proteção deficiente. As demais distorcem princípios garantistas: a legalidade orienta, sim, a atividade do juiz (A); a culpabilidade pelo fato é usada para criticar, e não justificar, a reincidência (B); a materialidade não exige resultado naturalístico (C); e a lesividade refere-se à necessidade de lesão ou perigo a bem jurídico, não à “efetividade sem validade” (E)."
+ },
+ {
+  "hash": "17f72e33eb735e6439a1f93de559a640",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A suspensão condicional do processo (art. 89 da Lei 9.099/1995) se aplica aos crimes com pena mínima igual ou inferior a um ano, “abrangidos ou não por esta Lei” — não se restringe às infrações de menor potencial ofensivo. A composição civil dos danos e a transação penal são próprias das infrações de menor potencial ofensivo; o acordo de não persecução penal exige pena mínima inferior a 4 anos e crime sem violência ou grave ameaça; e o sursis é suspensão da pena aplicada, não instituto do modelo consensual."
+ },
+ {
+  "hash": "085eefe272b6bbec8582667c432c4184",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Bem jurídico coletivo aparente é aquele que, apesar de rotulado como coletivo, é na verdade a soma de bens individuais. A incolumidade pública protege a vida, a integridade física e o patrimônio de um número indeterminado de pessoas — bens individuais. Meio ambiente, administração da justiça, ordem econômica e relações de consumo são bens coletivos genuínos, indivisíveis e não redutíveis a interesses individuais."
+ },
+ {
+  "hash": "ba168acc83079b9d902c5673d53ab481",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Nos delitos de posse, distingue-se a posse de objetos que PROVÊM de um crime anterior (o material de pornografia infantil resulta do abuso sexual da criança) da posse de objetos perigosos (armas) e da posse de instrumentos para cometer crimes futuros (programa de computador para fraude, chaves falsas). Por isso só a alternativa A corresponde ao grupo pedido."
+ },
+ {
+  "hash": "6216381c6b8b21f14d3b748673bee143",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A jurisprudência costuma afastar o princípio da insignificância quando o furto revela maior reprovabilidade da conduta — como nas qualificadoras da escalada, do rompimento de obstáculo e do concurso de pessoas, ou na majorante do repouso noturno. A clandestinidade (subtrair às escondidas) é o modo comum de praticar o furto simples e, por si só, não afasta a aplicação do princípio."
+ },
+ {
+  "hash": "7e3cfc77346da6e4954c86dc10eb7568",
+  "correta": 0,
+  "explicacao": "Gabarito: A. STF e STJ admitem a insignificância no descaminho quando o tributo iludido não ultrapassa o patamar usado pela Fazenda para não executar seus créditos (R$ 20.000,00). No contrabando ela é, em regra, afastada, porque o bem protegido inclui saúde e segurança públicas; nos crimes contra a fé pública (uso de documento falso, supressão de documento) e no roubo (violência ou grave ameaça), também não se aplica."
+ },
+ {
+  "hash": "fef22ae96083c8fac694440c76428402",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O descaminho (art. 334 do Código Penal) é crime FORMAL: consuma-se com a entrada ou saída da mercadoria sem o pagamento do imposto, independentemente da constituição definitiva do crédito tributário (a Súmula Vinculante 24 não se aplica a ele). Por isso, segundo o STJ, o pagamento posterior do tributo não extingue a punibilidade. As alternativas que o tratam como crime material ou que exigem o lançamento definitivo estão erradas."
+ },
+ {
+  "hash": "0ebbcb11b00889e615317443e8e5adae",
+  "correta": 1,
+  "explicacao": "Gabarito: B. É o crime de denunciação caluniosa (art. 339 do Código Penal): dar causa à instauração de investigação policial, processo judicial, inquérito civil ou ação de improbidade contra alguém, imputando-lhe crime de que o sabe inocente. Maria imputou falsamente a João uma tentativa de homicídio, sabendo-o inocente, e provocou a investigação — o crime está consumado. O tipo não abrange qualquer fato (D), e o fato de se terem investigado outros fatos não afasta a tipicidade, a ilicitude ou a culpabilidade (A, C, E)."
+ },
+ {
+  "hash": "409d5f4c3720798442dc89cc6834364e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A corrupção passiva (art. 317 do Código Penal) exige que o funcionário solicite, receba ou aceite promessa de VANTAGEM INDEVIDA. No caso, a investigação exauriente não identificou vantagem ilícita, direta ou indireta: houve uma composição política interna da Câmara (indicação para cargos em troca de apoio na eleição da Mesa), conduta que, embora criticável, não se ajusta a nenhum tipo penal. Prevaricação, tráfico de influência e advocacia administrativa também exigem elementos que não estão presentes."
+ },
+ {
+  "hash": "1d3753f4ab7aefaa868744203289c787",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No HC 176.473/PR, o STF fixou que, nos termos do art. 117, IV, do Código Penal, o acórdão condenatório SEMPRE interrompe a prescrição, inclusive quando confirmatório da sentença de primeiro grau, seja mantendo, reduzindo ou aumentando a pena. Por isso estão erradas as alternativas que condicionam a interrupção ao aumento ou à não diminuição da pena, ou que negam a interrupção ao acórdão confirmatório."
+ },
+ {
+  "hash": "0b34335c652bf74a08d87b4e85014186",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei 12.015/2009 fundiu os antigos crimes de estupro e de atentado violento ao pudor em um único tipo (art. 213 do Código Penal), que passou a ser tipo misto alternativo. Assim, a conjunção carnal e outros atos libidinosos praticados contra a mesma vítima, no mesmo contexto, configuram crime único — e não concurso de crimes ou continuidade delitiva. A pluralidade de atos pode ser considerada na fixação da pena-base."
+ },
+ {
+  "hash": "5b23fe039cdabbb40025fa243ae8cb31",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 170 do Código Penal manda aplicar à apropriação indébita o disposto no art. 155, § 2º: sendo primário o agente e de pequeno valor a coisa (parâmetro jurisprudencial de até um salário mínimo), o juiz pode substituir a reclusão por detenção, diminuir a pena de um a dois terços ou aplicar só multa. Para o STJ, preenchidos os requisitos, o reconhecimento da forma privilegiada é direito subjetivo do réu. Pequeno valor não se confunde com insignificância (E)."
+ },
+ {
+  "hash": "df71397f6dce9954c347c5100dc8ba33",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Exigir, para si ou para outrem, vantagem indevida em razão da função é concussão (art. 316 do Código Penal), crime funcional que se consuma com a simples exigência — aqui reiterada contra as servidoras nomeadas pelo agente. Não é extorsão (C), porque o meio é o temor da autoridade do cargo, e não violência ou grave ameaça; não é peculato (E) nem apropriação indébita (A), pois os valores não estavam na posse do agente em razão do cargo."
+ },
+ {
+  "hash": "5a36454ad408137bc6e41d75142c5472",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No art. 299 do Código Penal, a expressão “declaração que dele devia constar” é elemento normativo do tipo; se o dever de declarar decorre de lei, o tipo passa a depender dessa outra norma (lei penal em branco). B está errada, pois “omitir declaração” é modalidade omissiva do crime. C erra porque, na inserção indireta (“fazer inserir”), o terceiro que redige o documento pode estar de boa-fé. E erra porque o tipo exige o especial fim de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante."
+ },
+ {
+  "hash": "d7ed0075cdb8536d1ef1f39364195f8d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 288-A do Código Penal pune constituir, organizar, integrar, manter ou custear milícia particular, grupo ou esquadrão “com a finalidade de praticar qualquer dos crimes previstos neste Código” — há, portanto, especial fim de agir. A doutrina exige estabilidade e permanência do grupo (B) e, em regra, número mínimo de integrantes, não bastando duas pessoas (C). Custear é financiar, conduta própria, e não forma de induzimento (E)."
+ },
+ {
+  "hash": "b0dd98dc19f26b74694e24739a35052b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pela exigência de contemporaneidade (arts. 312, § 2º, e 315, § 1º, do Código de Processo Penal), a prisão preventiva deve se basear em fatos novos ou contemporâneos que mostrem um perigo ATUAL — análise prospectiva do risco. A fuga do investigado é exemplo de fundamento cautelar que se projeta para o futuro (risco à aplicação da lei penal). A contemporaneidade diz respeito aos motivos da prisão, não apenas à data do crime: não é critério aritmético (B), a distância temporal do fato não a impede por si só (D), e não basta medir o tempo entre o fato e o decreto (E)."
+ },
+ {
+  "hash": "897cd0e1f13d1027b4a1e5e1aaabb7b7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Ao dar interpretação conforme à Lei 7.960/1989 (ADIs 3.360 e 4.109), o STF exigiu, entre outros requisitos, que a prisão temporária seja justificada em fatos novos ou contemporâneos (art. 312, § 2º, do CPP). As demais contrariam a decisão: a imprescindibilidade é para as investigações do inquérito policial, não para qualquer investigação (A); o rol de crimes é taxativo, sem interpretação extensiva (B); a adequação é à gravidade CONCRETA do crime (D); e a temporária só cabe quando insuficientes as cautelares diversas, não cumulada com elas (E)."
+ },
+ {
+  "hash": "1db3060110275fe554bdde71aa8ea2ac",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A jurisprudência admite que, ao receber a denúncia, o juiz afaste qualificadoras ou causas de aumento manifestamente improcedentes, sem precisar rejeitar toda a acusação. O Código de Processo Penal não prevê emenda da inicial com prazo, sob pena de rejeição (A), e não obriga o juiz a rejeitar ou receber integralmente a peça diante de qualquer incongruência (C, D, E): o que for viável pode ser recebido."
+ },
+ {
+  "hash": "b7e30b8830e1b230dd56654338317c2b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Para a prisão preventiva e para as cautelares diversas exigem-se prova da existência do crime e INDÍCIOS SUFICIENTES de autoria (art. 312 do CPP), e não provas sólidas e conclusivas — estas são exigidas para a condenação. A erra porque, segundo o STJ, a conversão do flagrante em preventiva cria novo título e supera a alegação de nulidade pela falta de audiência de custódia. C e E erram: a preventiva não pode decorrer automaticamente da gravidade abstrata nem ser antecipação de pena (art. 313, § 2º). D inverte o art. 282, § 6º: deve-se demonstrar que as cautelares diversas são INSUFICIENTES."
+ },
+ {
+  "hash": "02956a789cbd726f8a4569a7a5fa8273",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Para pedir efeito suspensivo ao recurso em sentido estrito contra a soltura, a jurisprudência admite o uso de ação cautelar (inominada). O mandado de segurança não serve para isso: a Súmula 604 do STJ diz que ele não se presta a atribuir efeito suspensivo a recurso criminal interposto pelo Ministério Público. Agravo regimental e correição parcial têm outras finalidades, e o poder geral de cautela não é um instrumento processual a ser manejado pela parte."
+ },
+ {
+  "hash": "98bf677df269f671cd68bffab4d1c1c2",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 126 do Código de Processo Penal exige, para o sequestro de bens, a existência de INDÍCIOS VEEMENTES da proveniência ilícita dos bens — expressão mais forte que “indícios suficientes” ou “fundadas razões”. A doutrina acrescenta a demonstração do nexo entre os bens e o crime e a probabilidade (não mera possibilidade) de terem sido adquiridos com seus proventos. As demais alternativas trocam esses termos."
+ },
+ {
+  "hash": "7a7fb152cbd97ca2e79396f6c41f78c0",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No processo penal, o prazo em dobro é prerrogativa da Defensoria Pública e de quem exerce cargo equivalente em serviço de assistência judiciária organizado e mantido pelo Estado (Lei 1.060/1950, art. 5º, § 5º). Segundo o STJ, o defensor dativo nomeado e os núcleos de prática jurídica não têm essa prerrogativa no processo penal. O Ministério Público não tem prazo em dobro no processo penal."
+ },
+ {
+  "hash": "2874b5a20bcfcd85ce3acac5d84fd76a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O recebimento do aditamento que inclui novos coautores interrompe a prescrição e, pelo art. 117, § 1º, do Código Penal, a interrupção produz efeitos relativamente a todos os autores do crime — exceto nas causas dos incisos V e VI (início ou continuação do cumprimento da pena e reincidência), que são pessoais. Por isso B e C erram ao excluir o réu original, A esquece a ressalva, e E erra ao negar efeito interruptivo ao aditamento."
+ },
+ {
+  "hash": "43081e3fb2756ceb597f3145cf44ce83",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O sequestro especial do Decreto-Lei 3.240/1941 destina-se aos crimes que causam prejuízo à Fazenda Pública (crimes contra a Administração Pública) e, além dos indícios veementes de responsabilidade, pressupõe a demonstração do enriquecimento ilícito dos agentes e a indicação dos bens a serem sequestrados. Não se aplica aos crimes contra o patrimônio em geral (B, D), e a medida recai sobre bens, não sobre “valores” (D, E)."
+ },
+ {
+  "hash": "26fda7e707a952109fd860b3d602e270",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF (ADPFs 395 e 444) declarou incompatível com a Constituição a condução coercitiva de investigados ou réus para interrogatório, mas a medida continua válida para testemunhas, peritos e outros (por isso A e C estão erradas). O colaborador premiado, porém, assume no acordo o dever de colaborar e de dizer a verdade, renunciando ao silêncio quanto aos fatos (Lei 12.850/2013, art. 4º, § 14). Assim, pode ser conduzido coercitivamente se esse dever constar do acordo — não por um dever genérico (D)."
+ },
+ {
+  "hash": "52a74245b6049e068c46696c4b60b7c5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No processo penal brasileiro não existe revisão criminal contra o réu (pro societate): a sentença definitiva, mesmo que equivocada, faz coisa julgada e impede novo processo sobre o mesmo fato, em respeito à vedação do bis in idem. Se João já foi definitivamente condenado por receptação pelo mesmo veículo e mercadorias, não pode ser processado depois pelo roubo desses bens. Nem prova nova (D) nem “ação rescisória” (E) autorizam isso."
+ },
+ {
+  "hash": "0d9837c0e16750156f43459bc85f79cf",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A partir do HC 598.886/SC, o STJ passou a exigir a observância do art. 226 do CPP no reconhecimento e entende que o reconhecimento fotográfico feito na investigação serve apenas como etapa preliminar, devendo ser confirmado por reconhecimento pessoal com as formalidades legais. Por isso não basta, para condenar, o reconhecimento por fotos de rede social (A) ou sua simples confirmação por testemunhas em juízo (B). As alternativas C e D, como redigidas, não foram consideradas corretas pela banca."
+ },
+ {
+  "hash": "866190bbb501274d3fee8a420f9b06aa",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo a jurisprudência, a longa pena a cumprir, por si só, não é fundamento idôneo para negar benefícios da execução, pois não diz nada sobre o mérito (comportamento) do condenado. Os benefícios exigem requisitos objetivos E subjetivos, cumulativamente (A, B); o comportamento pode ser aferido pelo juiz com base em atestado e outros elementos, sem necessidade de comissão técnica (C); e a gravidade abstrata do crime também não justifica a negativa (E)."
+ },
+ {
+  "hash": "3c86598bb5c55170d4420376372d67e1",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 118, I, da Lei de Execução Penal determina que a execução “ficará sujeita à forma regressiva” quando o condenado praticar fato definido como crime doloso ou falta grave. Reconhecida a falta grave em procedimento regular, a regressão é consequência legal, e não uma faculdade do juiz — por isso as alternativas que tratam a regressão como discricionária ou admitem manter o regime estão erradas."
+ },
+ {
+  "hash": "5d4c7a15c2b15813d88748041c5cad04",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 117 da Lei de Execução Penal só admite o recolhimento em residência particular para o condenado em regime ABERTO, e ainda exige uma das situações previstas (maior de 70 anos, doença grave, filho menor ou com deficiência, gestante). A jurisprudência admite prisão domiciliar em outras hipóteses (como falta de vaga em estabelecimento adequado), mas isso não é o pressuposto do art. 117; o risco de Covid-19 e a permissão de saída também não são."
+ },
+ {
+  "hash": "e51ac945496b9bd98393a3c4af78cd40",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No homicídio culposo na direção de veículo, o limite de velocidade é apenas um parâmetro para avaliar a violação do dever de cuidado; a eventual alteração posterior da sinalização não muda o fim de proteção do tipo (proteger a vida no trânsito) nem torna lícita a conduta imprudente. Por isso não há abolitio criminis (B, C, D). E também não se trata simplesmente de “tempus regit actum” (E): o fundamento é a ausência de mudança na norma penal."
+ },
+ {
+  "hash": "6405ed692d9380cc6e6b8b527b7ed8ee",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O sequestro recai sobre bens móveis e imóveis adquiridos com os proventos do crime, ainda que já transferidos a terceiros (art. 125 do CPP), e a Lei 9.613/1998 permite medidas assecuratórias sobre bens do investigado ou em nome de interpostas pessoas. As demais confundem os institutos: o arresto e a hipoteca legal atingem bens LÍCITOS do acusado, como garantia de reparação e de pagamento de despesas; já o sequestro atinge bens de origem ilícita, sujeitos a perdimento."
+ },
+ {
+  "hash": "4d3ef9e0944ef593a0a3d6a4eb4f668d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 4º da Lei 9.613/1998 autoriza o juiz a decretar medidas assecuratórias de bens, direitos ou valores do investigado ou acusado, ou de interpostas pessoas, quando houver INDÍCIOS SUFICIENTES de infração penal. “Indícios veementes” é o padrão do sequestro do art. 126 do CPP, e “fundadas razões”, “indícios fortes” e “prova cabal” não são os termos da Lei de Lavagem."
+ },
+ {
+  "hash": "d96ab96ca14d0de7d4894eedbd927942",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o STF, à luz da Súmula Vinculante 14, o delatado tem direito de acesso aos elementos de prova já documentados que lhe digam respeito e estejam ligados aos fatos que lhe são imputados — e não a todos os depoimentos do acordo, que podem envolver outros fatos e pessoas ainda sob investigação (A, B, E). O acesso não depende de seleção discricionária do juiz (D)."
+ },
+ {
+  "hash": "67bebb626ae709b31d739f3d00be4d3a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Para o STJ, o crime de organização criminosa (art. 2º da Lei 12.850/2013) é autônomo em relação aos crimes praticados pelo grupo: não há conexão obrigatória entre eles, e as ações penais podem tramitar em juízos distintos, ao mesmo tempo, sem nulidade. Por isso não há separação obrigatória (A), nem vedação de tramitação conjunta (B), nem reunião obrigatória (C, E) — a reunião dos processos é possível, mas não necessária."
+ },
+ {
+  "hash": "31313f401c0e1b300f89dfda1081e5c6",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Crime contra a ordem tributária é julgado, em regra, no lugar em que se consumou (art. 70 do CPP), que é onde ocorreu a supressão ou redução do tributo — no caso, a filial em Careiro da Várzea/AM, que tem vara única. Vereador não tem foro por prerrogativa de função no Tribunal de Justiça; a sede da empresa no Rio de Janeiro e o processo de recuperação judicial não alteram a competência penal."
+ },
+ {
+  "hash": "b0e0b68e8e5155e9d934fb89eb603ed3",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Armazenar material de pornografia infantojuvenil (art. 241-B do ECA) e compartilhá-lo (art. 241-A) são condutas autônomas, praticadas em momentos distintos e com potencial lesivo próprio. Por isso o STJ reconhece concurso material entre elas, sem consunção (A, B). Não houve uma só ação (concurso formal, D) nem crimes da mesma espécie em continuidade (E)."
+ },
+ {
+  "hash": "dcc6747f71a365283963b4496354e541",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O porte ou transporte ilegal de munição de uso restrito (art. 16 do Estatuto do Desarmamento) é crime comum, que pode ser praticado por qualquer pessoa e admite coautoria e participação. Carlos e Eduardo, que contrataram o transporte e definiram o destino da munição, respondem como coautores ou partícipes, conforme sua contribuição; não há restrição a uma só forma de concurso."
+ },
+ {
+  "hash": "3f4c28d1a14ad126df4fd7d5cc82f63e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O juiz pode indeferir provas irrelevantes, impertinentes ou protelatórias (art. 400, § 1º, do CPP). A perícia de dependência química só se justifica quando há dúvida razoável sobre a imputabilidade do acusado; sem nenhum elemento que indique dependência, o indeferimento fundamentado não é cerceamento de defesa. O direito à prova não é absoluto (A, B), e o exame de dependência não é prova obrigatória da materialidade do tráfico (C) — esta se comprova pelo laudo toxicológico da droga."
+ },
+ {
+  "hash": "02cc0a56c4bad84de93d520e46062860",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A jurisprudência admite o princípio da insignificância nos crimes tributários estaduais quando o valor do tributo fica abaixo do mínimo que a lei do respectivo Estado fixa para a execução fiscal, desde que não haja reiteração criminosa. No caso, o débito (R$ 11.670,00) está abaixo desse patamar e foi apurado em uma única autuação, sem habitualidade — logo, a conduta é atípica. A erra porque a insignificância também se aplica a tributos estaduais; B, C e E contrariam os dados do caso."
+ },
+ {
+  "hash": "173bef0927a1402cfa89cc9609577fd1",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Para o STJ, manter em casa arma de fogo de uso permitido com o certificado de registro VENCIDO é mera irregularidade administrativa, e não o crime de posse irregular, pois o Estado já conhece a arma e seu dono. O jardim integra a residência, então circular armado nele não configura porte (A, C, D). A consequência é a apreensão da arma e a aplicação das sanções administrativas, como a multa."
+ },
+ {
+  "hash": "83c0acbcbbf390852ca614f1c0b08802",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O colaborador continua titular do direito ao silêncio — a renúncia prevista no art. 4º, § 14, da Lei 12.850/2013 não impede que ele se cale, mas o silêncio pode significar descumprimento do acordo. Cabe ao juízo que o homologou avaliar se os benefícios devem ser revistos ou cassados. Os depoimentos já prestados e o acordo não se tornam nulos (C, D); B nega o direito ao silêncio; A ignora as consequências no acordo."
+ },
+ {
+  "hash": "ddd1467137551ef68f72a2c09ed4f709",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Lei Maria da Penha (art. 5º, III) alcança a violência praticada em qualquer relação íntima de afeto na qual o agressor conviva OU TENHA CONVIVIDO com a ofendida, independentemente de coabitação. As ofensas foram dirigidas à ex-esposa por causa da relação que tiveram (filhos e pensão), menosprezando-a como mulher — violência psicológica e moral. O tempo decorrido (A) e a ausência de lesão física (E) não afastam a lei, e não basta ser agressão de homem contra mulher (D): é preciso o contexto doméstico, familiar ou íntimo, presente aqui."
+ },
+ {
+  "hash": "9861139deddc4b587f604b908cc5015a",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O STF entende que, recebida a denúncia, o delatado tem direito de acesso aos atos de homologação e aos termos do acordo de colaboração que lhe digam respeito, porque a colaboração é meio de obtenção de prova e dela resultam elementos de prova usados contra ele — o que atrai a Súmula Vinculante 14 e a garantia do contraditório. As demais negam esse caráter ou o confundem com “objeto” ou “análise” da prova."
+ },
+ {
+  "hash": "592c77edac1104c27a22c005f8755134",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O STJ admite a fundamentação per relationem (por referência) nas decisões de interceptação telefônica e de prorrogação: o juiz pode remeter aos fundamentos de decisões anteriores ou incorporar as razões da representação policial ou do parecer do Ministério Público, sem vício de fundamentação, desde que o faça expressamente. Por isso B está errada; C e D erram ao dispensar a incorporação na decisão; E cria exigência que a jurisprudência não faz."
+ },
+ {
+  "hash": "3842810995cf473a9e1d672dece4de04",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Revelar fato sigiloso conhecido em razão das atribuições, beneficiando terceiro, é ato de improbidade que atenta contra os princípios da Administração (art. 11 da Lei 8.429/1992). Com a Lei 14.230/2021, as sanções desse tipo (art. 12, III) passaram a ser apenas multa civil de até 24 vezes a remuneração e proibição de contratar com o poder público ou de receber benefícios por até 4 anos — sem perda da função pública nem suspensão dos direitos políticos. Por isso todas as alternativas que preveem perda da função estão erradas."
+ },
+ {
+  "hash": "12e1e02da7b6651f6b40d6ccf301ca5a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 37, XIII, da Constituição proíbe a vinculação ou equiparação de quaisquer espécies remuneratórias para efeito de remuneração de pessoal. O STF considera inconstitucional lei estadual que atrela a remuneração de carreira estadual a um percentual do subsídio dos Ministros do STF, porque cria reajuste automático e vincula servidores de Poderes e entes federativos diferentes. O problema não é o percentual (A, B), e a lei não se salva por norma estadual (D) ou pela iniciativa (E)."
+ },
+ {
+  "hash": "0278b1af4396460638894a329fb398cd",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No Tema 445 da repercussão geral, o STF fixou que, em atenção aos princípios da segurança jurídica e da confiança legítima, os Tribunais de Contas têm prazo de cinco anos para julgar a legalidade do ato de concessão inicial de aposentadoria, reforma ou pensão, contado da chegada do processo à Corte de Contas; decorrido esse prazo, o ato considera-se definitivamente registrado. O processo chegou ao TCE em junho de 2015, então o prazo já se esgotou. Não há imprescritibilidade (A, B), nem prazos de um ou três anos (C, D)."
+ },
+ {
+  "hash": "1982939da94c2c4faa18450bd65d3691",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 51 da Lei 14.133/2021, a locação de imóveis deve ser precedida de licitação e de avaliação prévia do bem, de seu estado de conservação, dos custos de adaptações e do prazo de amortização dos investimentos necessários. A exceção é a inexigibilidade do art. 74, V, quando as características de instalações e de localização tornem necessária a escolha de determinado imóvel — hipótese expressamente afastada no enunciado (por isso A está errada). Não há dispensa específica (B), e leilão e autorização legislativa (C, E) se referem à alienação de bens, não à locação."
+ },
+ {
+  "hash": "f0a0a7c870901724e775e0507381d00e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na linha do regime dos estatutos de servidores (como o art. 174 da Lei 8.112/1990), o Estatuto dos Policiais Civis do Amazonas admite a revisão do processo disciplinar a qualquer tempo, a pedido ou de ofício, quando se aduzirem fatos novos ou circunstâncias capazes de justificar a inocência do punido ou a inadequação da pena. Não há prazo de cinco anos (E); a simples alegação de injustiça não basta (C); e o pedido pode ser feito por familiares em caso de falecimento, ausência ou incapacidade do servidor (A)."
+ },
+ {
+  "hash": "6551ef5cf482c8c9b3c9902cd846683e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A paridade (reajuste igual ao dos ativos) e a integralidade (proventos iguais à última remuneração) foram extintas pela EC 41/2003, ressalvadas as regras de transição; hoje o art. 40, § 8º, da Constituição assegura o reajustamento dos benefícios para preservar, em caráter permanente, o seu valor real, conforme critérios da lei. O STF declara inconstitucionais leis estaduais que concedem paridade e integralidade fora das regras de transição. B, C e D citam textos constitucionais revogados; A erra ao dizer que a Constituição ainda prevê a paridade."
+ },
+ {
+  "hash": "fbd69b8d0c325eb989cd06fe7315c25c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 25, § 1º, da Lei 9.605/1998, os animais apreendidos serão prioritariamente libertados em seu habitat ou, sendo isso inviável ou não recomendável por questões sanitárias, entregues a jardins zoológicos, fundações ou entidades assemelhadas, sob responsabilidade de técnicos habilitados. Na ADPF 640, o STF declarou INCONSTITUCIONAL a interpretação que autorizava o abate imediato de animais apreendidos em situação de maus-tratos. Por isso as alternativas que admitem o abate estão erradas."
+ },
+ {
+  "hash": "bc94459e0603ef04ad7ae84ad8d98eb7",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Causar poluição que resulte em danos à saúde humana é crime ambiental (art. 54 da Lei 9.605/1998). Na forma qualificada do § 2º, III — poluição hídrica que torne necessária a interrupção do abastecimento público de água de uma comunidade —, a pena é de reclusão de 1 a 5 anos. Não é crime de menor potencial ofensivo (C, D), e a pena de detenção de seis meses a três anos (A) é a da forma culposa."
+ },
+ {
+  "hash": "f67eaff7e70556c278862536141e73a0",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 17 da Lei 9.985/2000 (SNUC), a Floresta Nacional é área com cobertura florestal de espécies predominantemente nativas, com o objetivo básico de uso múltiplo sustentável dos recursos florestais e pesquisa científica, com ênfase em métodos de exploração sustentável. Estação Ecológica, Reserva Biológica e Parque Nacional são unidades de PROTEÇÃO INTEGRAL; a Área de Proteção Ambiental é de uso sustentável, mas com outra definição."
+ },
+ {
+  "hash": "f290a47f0b721f276d6433376d25c266",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O dever de preservar o meio ambiente “para as presentes e futuras gerações” (art. 225 da Constituição) expressa o princípio da solidariedade intergeracional (ou equidade intergeracional). Poluidor-pagador e usuário-pagador tratam de quem arca com os custos ambientais; prevenção cuida de riscos conhecidos; precaução, de riscos incertos."
+ },
+ {
+  "hash": "12539944734e82dc2b2fa4e8bbc34347",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Para o STJ, a responsabilidade por dano ambiental é objetiva e informada pela teoria do RISCO INTEGRAL: não admite excludentes como caso fortuito ou força maior, bastando o nexo causal entre a atividade e o dano — o nexo é o “fator aglutinante” que integra o risco ao ato. A licença ambiental e o cumprimento das condicionantes não afastam o dever de reparar (A); não se exige dolo ou culpa (B, E); e não se aplica a teoria do risco administrativo (C), que admite excludentes."
+ },
+ {
+  "hash": "9c6091f2c24411558ec1ae06a6c8dddd",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o STJ, o infrator não tem direito subjetivo a ser nomeado fiel depositário do veículo apreendido em infração ambiental; a Administração pode fazê-lo, mas deve decidir em juízo fundamentado de conveniência e oportunidade, diante das circunstâncias do caso. Não há vedação legal absoluta (A), nem exigência de prévia decisão judicial (B), e não existe direito do infrator à nomeação, com ou sem caução (D, E)."
+ },
+ {
+  "hash": "5216fff49eb2e021ca7c72413359a502",
+  "correta": 2,
+  "explicacao": "Gabarito: C (I, II e III). O art. 198, § 3º, do Código Tributário Nacional permite divulgar, sem quebra do sigilo fiscal, informações relativas a representações fiscais para fins penais, inscrições na Dívida Ativa da Fazenda Pública, parcelamento ou moratória e — incluído pela LC 187/2021 — incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica. Todas as três informações podem, portanto, ser publicadas."
+ },
+ {
+  "hash": "8c374b23d13c4b8fe2ea6f608f6bb726",
+  "correta": 0,
+  "explicacao": "Gabarito: A (I e II). Pelo art. 23, § 3º, da Lei de Responsabilidade Fiscal, não alcançada a redução da despesa com pessoal no prazo, e enquanto perdurar o excesso, o ente não pode receber transferências voluntárias (I) nem obter garantia, direta ou indireta, de outro ente (II), além de não poder contratar operações de crédito — ressalvadas as destinadas ao refinanciamento da dívida mobiliária e as que visem à redução das despesas com pessoal. O item III, como redigido, não corresponde a essa vedação."
+ },
+ {
+  "hash": "7da16ed2567e4db8e3ba64b9cbfa16e5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 150, VI, “c”, da Constituição garante imunidade de impostos sobre o patrimônio, a renda e os serviços das entidades sindicais dos TRABALHADORES, relacionados às suas finalidades essenciais. O sindicato de delegados é sindicato de trabalhadores, logo não paga o ITBI — imposto MUNICIPAL (art. 156, II) — na compra da sede, nem o IPTU sobre ela. A e E erram também a competência, pois IPTU e ITBI são municipais."
+ },
+ {
+  "hash": "917778cf941a12e56e78554e22b7534b",
+  "correta": 4,
+  "explicacao": "Gabarito: E (só III). I está errada: plano plurianual, diretrizes orçamentárias e orçamento anual são todos de iniciativa do Poder Executivo (art. 165 da Constituição). II está errada porque o princípio da exclusividade (art. 165, § 8º) admite na lei orçamentária a autorização para abertura de créditos suplementares e para contratação de operações de crédito, inclusive por antecipação de receita. A afirmativa III é a única correta."
+ },
+ {
+  "hash": "a758df7014722c07d04d417ae910c24f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Quando o sujeito passivo omite dolosamente suas operações (fraude, sonegação), o fisco deve constituir o crédito por lançamento de OFÍCIO (art. 149, V e VII, do Código Tributário Nacional). O lançamento por homologação pressupõe que o contribuinte apure e pague — o que não ocorreu; o lançamento por declaração depende de declaração do contribuinte. Não há exigência de notificação prévia ao lançamento (D, E)."
+ },
+ {
+  "hash": "ee22da97df9ad2ed4cb271b6f97c14f1",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Um método de identificação deve atender aos requisitos de unicidade, imutabilidade, perenidade, praticabilidade e classificabilidade. Praticabilidade é a facilidade de obter e registrar os caracteres, sem processo complexo. As demais definições estão erradas: perenidade é a permanência dos caracteres ao longo da vida (A); unicidade é a individualidade do conjunto de caracteres (B); imutabilidade é não se alterarem com o tempo (C); classificabilidade é permitir arquivar e localizar registros (E)."
+ },
+ {
+  "hash": "5807ee2b15502799af9dabd05e5f469d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 28, I, do Código Penal, a emoção e a paixão não excluem a imputabilidade; mas cometer o crime sob a influência de violenta emoção, provocada por ato injusto da vítima, é circunstância atenuante (art. 65, III, “c”). As demais erram: a surdo-mudez não desqualifica o testemunho nem gera inimputabilidade automática (A); a epilepsia não torna o agente inimputável em qualquer caso (B); a dependência só isenta de pena se, ao tempo do fato, o agente era inteiramente incapaz de entender ou de se determinar (C); e os portadores de transtorno de personalidade são, em regra, imputáveis (D)."
+ },
+ {
+  "hash": "ac68d6aadb815bbedaaeab415aecbb6b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A ferida corto-contusa é produzida por instrumentos que têm gume e massa, agindo por pressão e deslizamento (machado, facão, foice): combina o corte com o esmagamento. As demais erram: a ferida contusa tem bordas IRREGULARES, com pontes de tecido no fundo (A); a perfuro-contusa não é exclusiva de projéteis (C); a perfuro-cortante, como a de faca, sangra (D); e a ferida cortante tem extensão MAIOR que a profundidade (E)."
+ },
+ {
+  "hash": "911a8fe6d8eecb8afa047aace2830812",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A rigidez cadavérica segue a lei de Nysten: começa pelo miocárdio e pelo diafragma, depois atinge a face, a nuca/região cervical, os membros superiores, o tronco e, por último, os membros inferiores; e se desfaz na mesma ordem em que se instalou (B e C erram). A circulação póstuma de Brouardel aparece na fase gasosa (enfisematosa) da putrefação (D), e a fácies hipocrática é sinal da agonia, não da fase coliquativa (E)."
+ },
+ {
+  "hash": "69b5bc2c697456aa8c15d2a241329678",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Carúnculas mirtiformes são os restos do hímen, em forma de pequenos tubérculos, que ficam após o parto vaginal. A erra porque as roturas himenais cicatrizadas não se confundem com entalhes, que são reentrâncias congênitas de bordas regulares, presentes em qualquer tipo de hímen, e não sinal de violência (C, D). E está errada porque o estupro não depende de lesão himenal: abrange qualquer ato libidinoso mediante violência ou grave ameaça."
+ },
+ {
+  "hash": "1140a4db0987f04d7d2e5bc3bf6027d6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A ferida no tórax sem reação vital (sem sangramento significativo nem sinais de reação dos tecidos) indica que foi produzida DEPOIS da morte. Ninguém se fere após morto, então a cena sugere manipulação do cadáver para simular suicídio — indício de homicídio. Carta impressa não comprova autoria (A); lesão de hesitação seria feita em vida, com reação vital (C); e não houve hemorragia que explicasse a morte (D)."
+ },
+ {
+  "hash": "ab53f296c109155d28441157dc67bf17",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 158-B do Código de Processo Penal, incluído pelo Pacote Anticrime, define as etapas da cadeia de custódia: reconhecimento (distinguir um elemento como de potencial interesse para a produção da prova pericial), isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. O reconhecimento vem antes do isolamento (A); não é a identificação da vítima (B); a fixação é a descrição detalhada do vestígio no local do crime (D); e o rastreamento acompanha todo o percurso do vestígio, não só após o transporte (E)."
+ },
+ {
+  "hash": "a4b228f50c5b51df27f794ae3bea1d8f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 6º, I, do Código de Processo Penal determina que, logo que tiver conhecimento da infração, a autoridade policial deve dirigir-se ao local, providenciando para que não se alterem o estado e a conservação das coisas até a chegada dos peritos — ou seja, preservar o local. Apreender objetos, ouvir o ofendido ou o indiciado e prender suspeitos são providências posteriores, que não podem comprometer a preservação dos vestígios."
+ },
+ {
+  "hash": "2cd8316bc95f739b690d1057ccae48c5",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 160, parágrafo único, do Código de Processo Penal, o laudo pericial será elaborado no prazo máximo de 10 dias, podendo esse prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos. B omite a prorrogação, e D nega que haja prazo legal. Instruir o laudo com fotografias, desenhos ou esquemas é faculdade, não obrigação (A). E erra porque, desde a Lei 11.690/2008, o exame é feito por um perito oficial (art. 159)."
+ },
+ {
+  "hash": "cb46691805c88c63e3106307c0c5e715",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Corpo de delito é o conjunto de vestígios materiais deixados pelo crime, que pode estar em pessoas ou em coisas — não é o corpo da vítima (A) nem o exame dele (C). Pelo art. 158 do Código de Processo Penal, quando a infração deixar vestígios, o exame de corpo de delito é indispensável e não pode ser suprido pela confissão (B). As partes podem formular quesitos e indicar assistente técnico, mas a determinação do exame cabe à autoridade policial ou judicial (E)."
+ },
+ {
+  "hash": "9505e75ce444da493d24daecfb40fa7b",
+  "correta": 2,
+  "explicacao": "Gabarito: C (II e III). II está correta: a criminologia crítica lê a realidade carcerária brasileira como herança da escravidão e da criminologia positivista racista. III está correta: policiais negros também sofrem violência institucional, outra face do racismo estrutural. I está errada porque a seletividade racial também aparece na criminalização PRIMÁRIA (na escolha do que é crime), não apenas na secundária. IV está errada porque a fragilidade do reconhecimento fotográfico, que atinge desproporcionalmente pessoas negras, é justamente indicativo de racismo estrutural."
+ },
+ {
+  "hash": "dfd1b0387d6ab9d43c07e555eaf1acd0",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Howard Becker, em Outsiders, cruza o comportamento (obediente ou transgressor) com a reação social (rotulado ou não) e obtém quatro tipos: comportamento apropriado, desviante puro, falsamente acusado e desviante secreto. As demais contrariam o labeling approach: quem viola a mesma regra não forma categoria homogênea (A); a teoria não busca as causas do desvio, mas os processos de rotulação (B); Becker sustenta que as regras não são universalmente aceitas (C); e a “carreira desviante” é conceito central na sua obra (E)."
+ },
+ {
+  "hash": "472b71fac0e5d0a9466d2bf078303ea5",
+  "correta": 2,
+  "explicacao": "Gabarito: C (só III). III está correta: a teoria da pena sistematizada no século XVIII pelos ilustrados (como Beccaria) buscava limitar o poder punitivo do Estado. I está errada porque a criminologia como disciplina científica nasce com a Escola Positiva, no século XIX. II está errada porque o racionalismo iluminista se opunha ao arbítrio do Antigo Regime, e o pensamento ilustrado era, ele próprio, utilitarista. IV está errada: o determinismo (o criminoso como ser diferente) é marca da Escola Positiva, de Lombroso, e não da Escola Clássica."
+ },
+ {
+  "hash": "e4154393df5630dd7a7026bda06876f1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A prisionalização (conceito de Donald Clemmer) é o processo pelo qual o preso assimila a cultura e os códigos da prisão, inclusive padrões de comportamento violentos, afastando-se dos valores do mundo externo — o que dificulta a reintegração. As demais negam efeitos amplamente reconhecidos: as violações de direitos comprometem a ressocialização (A), a subcultura carcerária reforça a estigmatização do egresso (C), os efeitos do cárcere acompanham o egresso (D) e a violência favorece, e não freia, as carreiras criminosas (E)."
+ },
+ {
+  "hash": "6a3d06117955969984a3db4e7f5633b4",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Para a criminologia crítica (Alessandro Baratta, entre outros), a seletividade do sistema penal começa na criminalização PRIMÁRIA: o legislador escolhe proteger certos bens e interesses (sobretudo patrimoniais) com mais intensidade do que outros, de modo que o Direito Penal não protege todos igualmente. As demais afirmam a homogeneidade, a racionalidade ou a idoneidade do Direito Penal (A, C, D) ou o isolam dos demais mecanismos de exclusão social (E), o que a corrente crítica rejeita."
+ },
+ {
+  "hash": "83daae033396661d0947cbd8b7164157",
+  "correta": 4,
+  "explicacao": "Gabarito: E (só III). I está errada: a DUDH foi adotada por resolução da Assembleia Geral da ONU e não é tratado internacional. II está errada: embora seja documento distinto, a DUDH contribuiu para a formação de normas costumeiras e de jus cogens, influenciando-as. III está correta: a Declaração consagra a unidade (indivisibilidade) dos direitos humanos, reunindo direitos civis e políticos (liberdades) e direitos econômicos, sociais e culturais (prestacionais)."
+ },
+ {
+  "hash": "4ae74b39dc4181a781a433791a7ea250",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Convenção contra a Tortura afirma expressamente que suas disposições não serão interpretadas de modo a restringir qualquer instrumento internacional ou lei nacional que contenha dispositivos de alcance mais amplo. Ou seja, prevalece a norma mais protetiva à pessoa (princípio pro homine), seja ela interna ou internacional. A tese do agente, que afasta a lei nacional mais ampla, contraria a própria Convenção — e não se resolve pela preeminência de uma ordem sobre a outra (C, D) nem depende de a norma interna ser constitucional (E)."
+ },
+ {
+  "hash": "d69108dc5125246801b3df74b6315498",
+  "correta": 1,
+  "explicacao": "Gabarito: B (I e III). A Recomendação 12/2020 do CNDH orienta que os Estados regulamentem o uso de armamentos menos letais no sistema prisional (I) e que todo emprego desses instrumentos seja registrado de forma circunstanciada e motivada, mesmo sem lesões ou mortes (III). Os regulamentos devem ser públicos e transparentes, e não de acesso restrito (II); e não se aconselha o uso indiscriminado, “em todas as circunstâncias”, de bombas de efeito moral e de luz e som em galerias fechadas (IV), que expõe pessoas a riscos graves."
+ },
+ {
+  "hash": "53b3bb42424cdf9a63097a4152d94c04",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As Diretrizes Nacionais de Promoção e Defesa dos Direitos Humanos dos Profissionais de Segurança Pública (Portaria Interministerial SEDH/MJ 2/2010) estimulam a liberdade de expressão desses profissionais, inclusive pela internet, sobre suas condições de trabalho, e valorizam sua participação nos debates democráticos e na formulação das políticas públicas de segurança. As declarações de João estão, portanto, inteiramente de acordo com as Diretrizes."
+ },
+ {
+  "hash": "62818dedb7370a2613385074668ea7ab",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo quadro da prova, o primeiro gol anotado foi do time X. Restam 4 gols, e X precisa terminar com mais gols que Y em 5: ter 3, 4 ou 5 gols, ou seja, marcar pelo menos 2 dos 4 gols restantes. Número de maneiras: C(4,2) + C(4,3) + C(4,4) = 6 + 4 + 1 = 11."
+ },
+ {
+  "hash": "2b39fa1ed415598e83411b46df76cc32",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Em “uma fila de ônibus buzinava” há metonímia: são os ônibus (ou seus motoristas) que buzinam, e não a fila — não se compara um elemento a outro. Nas demais há comparação implícita (metáfora): o sol visto como “disco luminoso” (A), o goleiro como “paredão” (B), a quantidade de galhos como “montanha” (C) e a noite que “caiu” como algo que desce (E)."
+ },
+ {
+  "hash": "776e9b726d52f53869fb47416fa5246d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. “Flagrante delícia” reaproveita a expressão fixa “flagrante delito”, trocando uma palavra para criar um sentido novo e bem-humorado, adequado a um gastrônomo. As outras alternativas apenas repetem imagens desgastadas, sem reformulação: “ouro negro” para petróleo, “precioso líquido” para água, “pleno verão” e “força descomunal”."
+ },
+ {
+  "hash": "5dfe54ba9baa3600281f71412da272fc",
+  "correta": 2,
+  "explicacao": "Gabarito: C. “Os livros estão empilhados nos balcões” tem sentido apenas literal. Nas demais há duplo sentido: “metem a mão na massa” (a massa do pão e o trabalho pesado) em A; páginas “em branco” (sem texto e esquecidas) em B; “tudo é doce” (os doces e o que é agradável) em D; vinho “seco” (não adocicado e sem umidade) em E."
+ },
+ {
+  "hash": "b7426c7f7077dd9344b7b648259fcde9",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O hiperônimo é o termo de sentido mais geral que inclui o definido. “Personagem do futebol” abrange adequadamente o jogador. Nas outras o termo geral está mal escolhido: caderno é “material escolar”, não “utensílio” (palavra mais ligada a objetos de uso doméstico); martelo é uma “ferramenta”, e não um simples “objeto”; cachorro não é réptil; e grafiteiro não é escultor."
+ },
+ {
+  "hash": "34bdee36cc44f6dc00bc76614b489242",
+  "correta": 4,
+  "explicacao": "Gabarito: E. “Sítio” é o equivalente português de “site” (endereço na internet), usado por exemplo em Portugal. Nas demais a substituição muda o sentido: shopping (centro comercial) não é uma loja; marketing (mercadologia) não é economia; shampoo (xampu) não é sabonete bactericida; game (jogo eletrônico) não é jogo de cartas."
+ },
+ {
+  "hash": "d2712c973f604d010375a83ea8740957",
+  "correta": 1,
+  "explicacao": "Gabarito: B. As três frases do original são paralelas: cada personagem faz uma coisa diferente ao mesmo tempo, sem oposição entre elas. “Enquanto” (simultaneidade/contraste leve) e “e” (adição) mantêm essa relação. As outras introduzem ideias que o texto não tem: oposição (“mas”, “contudo”) e concessão (“embora”, “ainda que”)."
+ },
+ {
+  "hash": "f641717e7312476b4d2037f2a265c0b3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na fábula, a explicação de que o cão “pensou que se tratava de um outro cão, com um pedaço de carne muito maior” serve para justificar a ação seguinte: ele abandonou o próprio pedaço por ganância. Não traz informação externa ao enredo (A), não busca efeito de realidade (B), não cria suspense (C) e não é o trecho que caracteriza o cão como ganancioso — isso é dito expressamente adiante (E)."
+ },
+ {
+  "hash": "4e6158228af70f5bb6fec4ab4615100f",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O raciocínio parte da observação de casos particulares (o exame das jabuticabeiras do terreno) para chegar a uma conclusão geral (a necessidade de contratar um agrônomo para o controle de pragas): é um raciocínio indutivo, do particular para o geral. Não há decomposição do todo em partes (B), nem analogia (E); e a conclusão nasce do exame feito, não de experiências pessoais anteriores (D)."
+ },
+ {
+  "hash": "f259bf439b5a0b73a19f3f1e5b942f09",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A grafia correta é “através”, com S. As demais estão corretas: “seção” (divisão, setor de trabalho), “adolescência”, “despercebidas” (sem ser notadas — diferente de “desapercebidas”, desprevenidas) e “facínoras”."
+ },
+ {
+  "hash": "02f0861a316610ff4cb92c18a205766f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A frase diz que a sabedoria aumenta na mesma medida em que o mau humor diminui: as duas grandezas variam em sentidos opostos — relação inversa. A diz o contrário (mais saber, mais mau humor); D fala em relação direta; B e C misturam as direções e não traduzem a ideia central da frase."
+ },
+ {
+  "hash": "875e6ccd2c54ce65b67be0b604116d8e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Uma condicional “Se P, então Q” só é falsa quando P é verdadeira e Q é falsa. Logo, “a camisa é azul” é verdadeira e “a calça não é branca ou o boné é preto” é falsa. Uma disjunção só é falsa quando as duas partes são falsas: então a calça É branca e o boné NÃO é preto. Conclusão: camisa azul, calça branca, boné não preto."
+ },
+ {
+  "hash": "4e59997950f136bb4a2a7b90426a26fe",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Dos 64 policiais, 24 são civis, logo 40 são militares. Metade dos militares é casada: 20 casados e 20 solteiros. Como há 36 solteiros no total, os civis solteiros são 36 − 20 = 16. Portanto, os civis casados são 24 − 16 = 8."
+ },
+ {
+  "hash": "c86f7947ac75a977c5e450a645bfa8c9",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Sem a floresta, a superfície passa a aquecer mais o ar próximo do solo, há menos evapotranspiração — logo, menos umidade e menos chuva — e a estação seca tende a se prolongar. As demais trazem efeitos invertidos: diminuição do calor absorvido e aumento da convergência de umidade (A), diminuição de temperatura (B), aumento da evapotranspiração (C)."
+ },
+ {
+  "hash": "bb7feea9055de79751bd9701ffbbd9c7",
+  "correta": 2,
+  "explicacao": "Gabarito: C (a exceção). O aumento dos deslocamentos diários periferia-centro-periferia é uma CONSEQUÊNCIA do crescimento e da expansão urbana de Manaus, e não uma causa do aumento populacional. As causas foram a migração (A), atraída pelos empregos industriais da Zona Franca (B), pela diversificação dos serviços (D) e pela renda mais alta dos trabalhadores do polo industrial (E)."
+ },
+ {
+  "hash": "8b5dc4359f7a1df9770e1e1af3f62173",
+  "correta": 4,
+  "explicacao": "Gabarito: E (V – V – V). O Diretório dos Índios (1757), da política pombalina, buscava “civilizar” os indígenas pela educação, pelo trabalho e pelo uso da língua portuguesa, tornando-os súditos do rei; transformou antigas aldeias missionárias em vilas, para povoar e defender as fronteiras; e tirou dos missionários o poder temporal sobre os indígenas, entregando-o a diretores seculares."
+ },
+ {
+  "hash": "7af60daa47bc8908e372097d6c88890b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No início do século XX a borracha chegou a responder por grande parte das exportações brasileiras, o que dava peso econômico e político à região — e esse interesse está ligado à negociação do Barão do Rio Branco que levou à incorporação do Acre (Tratado de Petrópolis, 1903). As demais erram fatos: a queda após 1910 veio da concorrência asiática (A); o café, não a borracha, era o primeiro produto da pauta (B); a vulcanização é de 1839 (C); a borracha sintética só ganhou peso na Segunda Guerra Mundial (E)."
+ },
+ {
+  "hash": "00fdb006822e1a5cefdbaf699ee4ba1e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Teatro Amazonas era espaço de sociabilidade da elite da borracha: frequentá-lo servia para estreitar laços, exibir poder e prestígio e projetar Manaus como cidade civilizada e cosmopolita. A modernização da “Paris dos Trópicos” não integrou todos os setores sociais — ao contrário, excluiu os pobres, indígenas e caboclos (B, D); C e E acrescentam características e simbologias que não explicam o papel cultural do teatro pedido no enunciado."
+ },
+ {
+  "hash": "01ee1d02b1fd8db280923f28ec72be09",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Com “Usar caracteres curinga”, o ? representa exatamente um caractere qualquer. A busca “?á” encontra um caractere seguido de “á”: “Lá” (duas vezes), “lá” em “acolá” e “há” — quatro ocorrências. “*ato” acharia todas as palavras terminadas em “ato”; “[!pato]” procura um único caractere que não seja p, a, t ou o; “q?e” acha só “que”; “pato” aparece mais de quatro vezes."
+ },
+ {
+  "hash": "f92196ae5d12a8255e79b3bcda3c5abc",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Só II está correta: no Word é possível marcar “Repetir Linhas de Cabeçalho” para que a primeira linha se repita em cada página. I está errada, pois é possível mesclar células de linhas diferentes (mesclagem vertical). III está errada, porque o Word admite tabelas aninhadas em vários níveis — pode-se inserir tabela dentro de célula de uma tabela que já está dentro de outra."
+ },
+ {
+  "hash": "307dd024eac0ac60cd6527cd14f17e3a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A interseção de W2:AB9 com Y4:AZ5 é Y4:AB5 (colunas Y a AB, linhas 4 a 5). Cruzando com AA5:AD10 (colunas AA a AD, linhas 5 a 10), restam as colunas AA e AB na linha 5: AA5:AB5."
+ },
+ {
+  "hash": "e90233ebab2e97a1bd8dabbdebacee1c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. B2 contém =A1+A1 = 2. Colada em outras células, a fórmula usa sempre a célula uma linha acima e uma coluna à esquerda, multiplicada por 2. Na diagonal que sai de B2, os valores dobram: C3 = 4, D4 = 8, E5 = 16, F6 = 32, G7 = 64, H8 = 128, I9 = 256 e J10 = 512. As células fora da diagonal apontam para células vazias e valem 0."
+ },
+ {
+  "hash": "e985630a0dc001a22d08f609cfc87582",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Google, Bing, Yahoo!, DuckDuckGo e Ecosia são mecanismos de pesquisa (máquinas de busca). No Chrome, em Configurações, escolhe-se o “Mecanismo de pesquisa” usado na barra de endereços. Não se trata de aparência, e-mail, pop-ups ou de definir o navegador padrão do sistema."
+ },
+ {
+  "hash": "3b7c9bd3dad9bbbef5f4bcf93c6a88cd",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Organização é um grupo estruturado de pessoas que se reúnem, de forma coordenada, para alcançar objetivos comuns. Coordenação é uma atividade de integrar esforços; eficiência é usar bem os recursos; processo é um conjunto de atividades encadeadas; recurso é aquilo que a organização utiliza (pessoas, dinheiro, materiais)."
+ },
+ {
+  "hash": "bdaabba49e86cea7ac46fc059ec17268",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Nos papéis gerenciais de Mintzberg, o “solucionador de conflitos” (ou de distúrbios) é o papel decisório de quem lida com crises, disputas e problemas inesperados — exatamente o que o supervisor descreve. Disseminador e porta-voz são papéis informacionais; empreendedor é o papel decisório de iniciar mudanças; símbolo (figura de proa) é papel interpessoal de representação."
+ },
+ {
+  "hash": "affb20a56445e7cc66fce0afb0c62ab5",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Definir objetivos e as estratégias para alcançá-los é a essência da função de planejamento, a primeira do processo administrativo (planejar, organizar, dirigir e controlar). Organizar é estruturar recursos e tarefas; dirigir é conduzir e motivar pessoas; controlar (ou monitorar) é acompanhar e comparar resultados com o planejado."
+ },
+ {
+  "hash": "58d7b1d7bb51a8828e947455e7284a36",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A área que determina e garante o suprimento de insumos e materiais nas quantidades e prazos que a produção precisa é a gestão de estoques (administração de materiais). Finanças cuida dos recursos financeiros; recursos humanos, das pessoas; marketing, da relação com o mercado; distribuição, da entrega do produto ao cliente."
+ },
+ {
+  "hash": "b522c4f9b3657a3baf698a4929ce8c6e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No nível operacional o administrador supervisiona diretamente a execução das tarefas: é a supervisão de primeira linha. Definir objetivos estratégicos, diretrizes corporativas e controles globais de desempenho é papel do nível estratégico (alta direção); desenhar a estrutura organizacional também cabe aos níveis mais altos."
+ },
+ {
+  "hash": "d67d7100aea71c592d81e3ca432a1f6b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Agrupar as unidades por tipo de atividade especializada — pessoas, materiais, finanças, marketing — é a departamentalização funcional. Por cliente, agrupa-se conforme o público atendido; por produto, conforme o que é produzido; por projeto, conforme empreendimentos temporários; por território, conforme a localização geográfica."
+ },
+ {
+  "hash": "45eb574c43eece3759b28b8913bd84e3",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Controlar é comparar o desempenho alcançado com o esperado (padrões, metas) e corrigir desvios — atividade típica do controle tático, exercido pela gerência de nível médio. Definir planos e metas é planejamento; manualizar processos e montar equipes com atribuições são tarefas de organização; executar uma atividade da produção é operação, não controle."
+ },
+ {
+  "hash": "f2bab0f983f01fce2231f36871aaea7b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O supervisor usou um mecanismo de recompensa PREVISTO NAS POLÍTICAS da empresa: é controle formal, baseado em regras, normas e sistemas oficiais de recompensa e punição. O autocontrole parte do próprio indivíduo; o controle social decorre das normas e pressões do grupo; “excepcional” e “técnico” não descrevem esse tipo de mecanismo."
+ },
+ {
+  "hash": "55ead515f690581ff2cc36809ae34224",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Motivação é o conjunto de forças internas que determinam a direção, a intensidade e a persistência do comportamento de uma pessoa — é a definição clássica do conceito. Coerção é o uso de pressão ou força; feedback é o retorno sobre o desempenho; legitimidade e reciprocidade não descrevem forças internas que impulsionam o comportamento."
+ },
+ {
+  "hash": "43f3b84a080a00f2e14bfaec40d2825c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O e-mail é um canal escrito e formal: registra a informação, permite consultá-la depois e uniformiza o que é enviado a todos — por isso ajuda a evitar desencontros de informação no trabalho remoto. Ele é pobre para transmitir emoções (A), não dá retorno tão rápido quanto a conversa direta (C), não reduz o volume de informações (D) e não é o melhor meio para resolver situações ambíguas e complexas (E), que pedem canais mais ricos, como reuniões."
+ },
+ {
+  "hash": "156d26fc663c63fcbcc7d83317f132a0",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pela Lei 8.159/1991, a gestão e o recolhimento dos documentos dos órgãos públicos cabem às instituições arquivísticas de cada esfera de governo. Os documentos produzidos pela Polícia Civil, órgão do Poder Executivo estadual, ficam sob a competência do Arquivo Público do Estado do Amazonas. O Arquivo Nacional atua na esfera federal; o CONARQ é órgão que define a política nacional de arquivos, não a instituição de custódia; o arquivo setorial da própria polícia não é a instituição arquivística pública."
+ },
+ {
+  "hash": "471f498bd5614a7e34b099e8e6588657",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na literatura arquivística, o protocolo é responsável pelo recebimento, classificação, registro, distribuição, controle da tramitação e expedição dos documentos. As demais alternativas misturam outros conceitos: as fases do ciclo de vida dos documentos (corrente, intermediária e permanente), as etapas da gestão (produção, utilização e destinação) e termos sem sentido técnico (“estoque”, “morto”, “vivo”)."
+ },
+ {
+  "hash": "d543729014f119eae83d205752705a4b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No modelo da Unesco, os níveis de aplicação de um programa de gestão de documentos são mínimo, mínimo ampliado, intermediário e máximo. O nível MÍNIMO é aquele em que a instituição tem ao menos programas de retenção e eliminação e procedimentos para recolher à instituição arquivística pública os documentos de valor permanente; os níveis seguintes acrescentam outros elementos (gestão de formulários, correspondência, sistemas de informação etc.)."
+ },
+ {
+  "hash": "5ab2b5503d9b82d693a05f8d9426e0c9",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A gestão de documentos tem três fases: produção, utilização e destinação. A UTILIZAÇÃO abrange as atividades de protocolo (recebimento, classificação, registro, distribuição, tramitação), a organização e o arquivamento, a elaboração de instrumentos de recuperação e a gestão dos arquivos correntes e intermediários. A destinação trata da avaliação, eliminação, transferência e recolhimento; “4ª” e “5ª” fases não existem nesse modelo."
+ },
+ {
+  "hash": "2347e68628d68dc61f6936c0e65a7996",
+  "correta": 3,
+  "explicacao": "Gabarito: D (II e III). I está errada porque a classificação arquivística considera principalmente as funções e atividades que geraram o documento, e não “apenas” o seu conteúdo. II está correta: classificar reúne os documentos de uma mesma atividade e facilita a recuperação e as tarefas de avaliação, eliminação, transferência, recolhimento e acesso. III está correta: o ideal é classificar já no recebimento e registro, ou seja, no protocolo."
+ },
+ {
+  "hash": "f71451d6e51abe23c981a33499115aa3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Valor secundário é o que o documento tem para outros usuários e finalidades diferentes daquelas para as quais foi produzido (pesquisa, história, cultura) — é o que justifica a guarda permanente. Valor primário é o que o documento tem para a própria entidade produtora, para fins administrativos, legais ou fiscais. “Terciário” não é categoria da teoria arquivística, e “valor de prova” e “corrente” não correspondem a essa definição."
+ },
+ {
+  "hash": "f7357228c1507009c751c4d61ce2bd9e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Entre as funções arquivísticas de Rousseau e Couture, a descrição — elaborar instrumentos de pesquisa (guias, inventários, catálogos) — é atividade típica dos arquivos permanentes, que guardam documentos de valor histórico para consulta. Produção/criação e classificação estão ligadas à fase corrente, e a avaliação se concentra nas fases corrente e intermediária, ao definir prazos e destinação."
+ },
+ {
+  "hash": "1d8d5f57f2ee5601d884d92028a53714",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O princípio da proveniência (respeito aos fundos), formulado na França no século XIX, determina que os documentos de um produtor (entidade, pessoa ou família) não devem ser misturados aos de outros produtores. A ordem original é princípio diferente: manter a organização interna dada pelo produtor. Gestão, avaliação e classificação são processos, não esse princípio."
+ },
+ {
+  "hash": "3838e26a8f6a3058d409946d125d7725",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O CONARQ recomenda, para registros magnéticos, temperatura de 18 °C ± 1 °C e umidade relativa de 40% ± 5%. As outras faixas correspondem a outros suportes ou não são recomendadas: 12 °C e 35% (fotografias em preto e branco) e 5 °C e 35% (fotografias coloridas) são condições mais frias; 22 °C e 60% ou 30 °C e 55% aceleram a deterioração."
+ },
+ {
+  "hash": "61914f5a8c93a5b491b36ccbbdd3b248",
+  "correta": 2,
+  "explicacao": "Gabarito: C (I e III). Devem ser de guarda permanente os documentos sobre a origem, os direitos e os objetivos do órgão (I) e aqueles cujas características extrínsecas tenham valor artístico ou cultural (III). Documentos de interesse apenas corrente, sem valor administrativo, legal ou fiscal (II), não justificam guarda permanente: depois de cumprido o prazo, são candidatos à eliminação."
+ },
+ {
+  "hash": "93bbb915df8b79b1e6611d31013b8e3d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Ao preencher todos os requisitos da Lei XX enquanto ela estava em vigor, João adquiriu o direito, ainda que não o tenha exercido. A Constituição protege o direito adquirido contra a lei nova (art. 5º, XXXVI), então sua situação continua regida pela Lei XX. Não importa a falta de requerimento (C), não é preciso cláusula de ultratividade (E), a lei nova não pode retroagir para prejudicar o direito adquirido (A), e não se combinam as duas leis (D)."
+ },
+ {
+  "hash": "bda8147dca394e859cfc10f973a50c23",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A escolha do imóvel para sediar uma escola é desapropriação por utilidade pública, que, pelo art. 5º, XXIV, da Constituição, exige justa e PRÉVIA indenização em dinheiro. Não é preciso contrato de compra e venda (B), a indenização não fica para o fim do processo (C) e o valor não é fixado pelo proprietário (D) nem depende de acordo (E) — em caso de divergência, é fixado em juízo."
+ },
+ {
+  "hash": "673d3d3b2fe941357a56ac98ce73045b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A licença para construir é ato vinculado: preenchidos os requisitos legais, a Administração é obrigada a concedê-la, sem juízo de conveniência. O indeferimento violou direito líquido e certo de Maria, comprovável por documentos, contra ato de autoridade — hipótese do mandado de segurança (art. 5º, LXIX, da Constituição). A reclamação preserva competência e decisões dos tribunais; a ação popular defende o patrimônio público e a moralidade; “ordem de legalidade” e “petição constitucional” não são ações cabíveis aqui."
+ },
+ {
+  "hash": "d093ee82c3c63bb29d784f015178d3e2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Cidadania, em sentido estrito, é a capacidade eleitoral ativa, adquirida com o alistamento eleitoral. Pelo art. 14, § 2º, da Constituição, não podem se alistar como eleitores os estrangeiros e, durante o serviço militar obrigatório, os conscritos — logo, estes não a possuem nesse período. A erra porque a cidadania não vem do nascimento nem da naturalização, mas do alistamento; B e E erram quanto aos estrangeiros e aos naturalizados; D erra porque os analfabetos podem se alistar (o voto é facultativo para eles)."
+ },
+ {
+  "hash": "494c8d7d42d40af2694705d0c11957d8",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 18, § 3º, da Constituição, os Estados podem desmembrar-se para formar novos Estados mediante aprovação da população diretamente interessada, por plebiscito, e do Congresso Nacional, por lei complementar. Não basta lei estadual (A, C, E), porque a criação de Estado é matéria da União, e não é necessária emenda constitucional (D, E)."
+ },
+ {
+  "hash": "5ef3ba30f24b7b3fd03cd3acac7cbc98",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Terras devolutas são terras públicas sem destinação pública específica e que nunca integraram o patrimônio de particular. Pelo art. 20, II, da Constituição, pertencem à União as indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei; as demais, em regra, são dos Estados (art. 26, IV). Terrenos de marinha, plataforma continental e terras dominicais são categorias diferentes."
+ },
+ {
+  "hash": "742c7f37e65ec5c272bf09217f99633d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 37, § 9º, da Constituição, o teto remuneratório aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos da União, dos Estados, do Distrito Federal ou dos Municípios para pagamento de despesas de PESSOAL ou de CUSTEIO em geral. Fora dessa hipótese, essas empresas não se submetem ao teto. Por isso A e B erram por generalizar, e C e E erram ao incluir despesas de capital."
+ },
+ {
+  "hash": "26868a02e07aa326a94bab341d53d12a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 84, XXIV, da Constituição, compete ao Presidente da República prestar, anualmente, ao Congresso Nacional, dentro de sessenta dias após a abertura da sessão legislativa, as contas referentes ao exercício anterior. O Tribunal de Contas da União apenas emite parecer prévio sobre essas contas (art. 71, I), cujo julgamento cabe ao Congresso. Se o prazo não for cumprido, a Câmara dos Deputados procede à tomada de contas."
+ },
+ {
+  "hash": "9ecb2bb7624000f7bf06faaf7134dce7",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 225, § 1º, III, da Constituição, os espaços territoriais especialmente protegidos (como as unidades de conservação) podem ser criados por ato do Poder Público, mas sua alteração e supressão só são permitidas por meio de LEI. Assim, não basta decreto, ainda que pela simetria das formas (E). Não se exige mera consulta à Assembleia (B) nem autorização da União (D), e a área não fica protegida perpetuamente (C)."
+ },
+ {
+  "hash": "63aca858b423dce55374de41e151901c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 24, XIV, da Constituição atribui à União, aos Estados e ao Distrito Federal competência CONCORRENTE para legislar sobre proteção e integração social das pessoas com deficiência — o que abrange medidas preventivas. Não é competência privativa da União (B, C) nem dos Municípios (D), e a Constituição autoriza ações afirmativas para concretizar a igualdade material, sem limitar o tratamento diferenciado às hipóteses expressas (E)."
+ },
+ {
+  "hash": "e0568ea7bf09b0e34eb29ebbf752d531",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Paulo atirou porque supôs, por erro sobre a situação de fato, estar sendo atacado por um ladrão: imaginou uma situação que, se existisse, tornaria legítima sua reação. É a legítima defesa putativa, descriminante putativa por erro de tipo — o chamado erro de tipo permissivo (art. 20, § 1º, do Código Penal). Ele não queria atingir uma pessoa e acabou atingindo outra (A), não errou a pontaria (B) nem produziu resultado diferente do querido (D), e ninguém o induziu ao erro (E)."
+ },
+ {
+  "hash": "cd4e18e9683346cc0699a2ea56d24755",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O cão foi usado por Leandro como INSTRUMENTO de uma agressão humana injusta contra Jonas, que se defendeu atingindo o animal: é legítima defesa (art. 25 do Código Penal). Se o animal tivesse atacado por conta própria, sem ser atiçado, a hipótese seria de estado de necessidade (B), porque não há agressão humana. Não há exercício de direito, cumprimento de dever ou coação."
+ },
+ {
+  "hash": "adeeda709d1150b1c3a89e39c4d08346",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O cheque, como título transmissível por endosso, é equiparado a documento público para fins penais (art. 297, § 2º, do Código Penal). Falsificar folhas de cheque configura, portanto, falsificação de documento público, e não de documento particular (A). Não houve inserção de declaração falsa em documento verdadeiro (falsidade ideológica, C), nem uso dos cheques (D)."
+ },
+ {
+  "hash": "a7ae065b065d21c543dfb4149de695ea",
+  "correta": 1,
+  "explicacao": "Gabarito: B (o que não é proibido). O art. 2º da Lei 8.072/1990 torna os crimes hediondos e equiparados insuscetíveis de anistia, graça e indulto e de fiança. A proibição de liberdade provisória, que constava da redação original, foi retirada pela Lei 11.464/2007; hoje ela é possível, desde que sem fiança e se ausentes os requisitos da prisão preventiva."
+ },
+ {
+  "hash": "b7b097e6039db878c122689997f76027",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O crime do art. 303 do Código de Trânsito exige que o agente esteja na DIREÇÃO de veículo automotor; Fábio era passageiro e abriu a porta sem cuidado, então responde pela lesão corporal culposa do Código Penal (art. 129, § 6º). A qualificadora da incapacidade por mais de 30 dias (art. 129, § 1º, I) só se aplica à lesão dolosa (B). Não há dolo eventual de matar (D)."
+ },
+ {
+  "hash": "42350a74892fef83c34ab75948fcb266",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 122 do Código Penal, com a redação da Lei 13.968/2019, se a vítima é menor de 14 anos (ou sem discernimento), o agente responde por HOMICÍDIO, caso ocorra a morte (§ 7º), e por LESÃO CORPORAL GRAVÍSSIMA, caso resulte lesão gravíssima (§ 6º). André (13 anos) morreu e Matheus (12 anos) ficou paraplégico. Por isso não se aplica o crime de induzimento ou auxílio ao suicídio (B a E)."
+ },
+ {
+  "hash": "79c449a207c0ed6b7c07724720d786c1",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pena aplicada de 1 ano prescreve em 4 anos (art. 109, V, do Código Penal); mesmo que o prazo fosse reduzido pela metade em razão da idade (art. 115), seria de 2 anos. Entre os marcos interruptivos — recebimento da denúncia (05/01/2019), sentença condenatória (08/11/2020) e início do cumprimento da pena (30/01/2021) — nunca se passou esse tempo. Logo, não houve prescrição de nenhuma espécie. A receptação não é crime imprescritível (E)."
+ },
+ {
+  "hash": "086054c3746a9b877d6790d804c11574",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No critério trifásico do art. 68 do Código Penal: na 1ª fase, as circunstâncias judiciais do art. 59 (entre elas os antecedentes); na 2ª, as agravantes e atenuantes (entre elas a reincidência); na 3ª, as causas de aumento e de diminuição. As demais alternativas trocam a ordem das fases ou colocam reincidência e antecedentes em fases erradas."
+ },
+ {
+  "hash": "5099ff9bb36b8ec766a38606111edafe",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Coação física irresistível, estados de inconsciência e atos reflexos eliminam a própria CONDUTA (não há vontade dirigida), excluindo o fato típico. Já a coação moral irresistível e a obediência hierárquica excluem a CULPABILIDADE, e o estrito cumprimento do dever legal e o exercício regular de direito excluem a ILICITUDE — por isso as demais alternativas misturam categorias."
+ },
+ {
+  "hash": "e2c67f50a33417ec95989c6262b2a17d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Desde a Lei 13.964/2019, o estelionato é de ação pública condicionada à representação (art. 171, § 5º, do Código Penal), salvo se a vítima for a Administração Pública, criança ou adolescente, pessoa com deficiência mental, maior de 70 anos ou incapaz. Maria tinha 77 anos na data do fato, então a ação é pública incondicionada e a autoridade policial pode instaurar o inquérito de ofício. C e D erram ao generalizar; A e E erram quanto à natureza da ação."
+ },
+ {
+  "hash": "10b116a40260971fdb45db0646ba1a99",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 51 da Lei 11.343/2006, o inquérito por tráfico de drogas deve ser concluído em 30 dias se o indiciado estiver preso e em 90 dias se estiver solto, prazos que o juiz pode duplicar, ouvido o Ministério Público, mediante pedido justificado da autoridade policial. Como Luan está em liberdade, o prazo é de 90 dias."
+ },
+ {
+  "hash": "60b085804fbb8ffd039e78b1264b5d35",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 5º da Lei 9.296/1996, a interceptação não pode exceder 15 dias, renovável por igual tempo uma vez comprovada a indispensabilidade do meio de prova. A erra porque o juiz decide em 24 horas; B, porque o Ministério Público também pode requerer a medida na investigação (art. 3º); C, porque a renovação é possível; D, porque a interceptação não é admitida quando o fato for punido, no máximo, com detenção (art. 2º, III)."
+ },
+ {
+  "hash": "a3d5ce06685e7c84796beb541b923bd1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 243 do Código de Processo Penal exige que o mandado de busca indique, o mais precisamente possível, a casa e o nome do proprietário ou morador, e mencione o motivo e os fins da diligência — não se admite mandado genérico (E). A busca domiciliar por mandado é feita de dia (A); o mandado deve ser mostrado e lido ao morador ANTES de entrar (C); e o auto circunstanciado é assinado por duas testemunhas presenciais (D)."
+ },
+ {
+  "hash": "ac8ff561c28d5d02518c490096ed1e92",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Com a Lei 13.964/2019, o art. 312 do Código de Processo Penal passou a exigir, para a preventiva, prova da existência do crime, indício suficiente de autoria e PERIGO GERADO PELO ESTADO DE LIBERDADE DO IMPUTADO. O juiz não pode decretá-la de ofício (A, art. 311); ela só cabe em crimes dolosos (B, art. 313); não pode ser antecipação de pena nem se basear na gravidade abstrata (D, art. 313, § 2º); e pode ser decretada na fase de investigação (E)."
+ },
+ {
+  "hash": "6dc6e62afe503412ff62a2508420049a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Órgãos públicos são centros de competência criados dentro de uma pessoa jurídica (desconcentração), para especializar e distribuir funções; não têm personalidade jurídica própria. Autarquias, fundações e demais entidades da administração indireta são pessoas jurídicas distintas, criadas por descentralização — por isso não se encaixam na definição."
+ },
+ {
+  "hash": "077aeb4a6036821a4abb0ef398f00be8",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 37, § 1º, da Constituição determina que a publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos tenha caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores. Folhetos com nome, foto e elogios dos policiais violam essa regra, seja qual for a origem do dinheiro."
+ },
+ {
+  "hash": "587cff8af785c44a268d67027c0064dc",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei 9.784/1999 admite, em regra, a delegação de competência (art. 12), mas o art. 13 proíbe delegar a edição de atos de caráter normativo, a decisão de recursos administrativos e as matérias de competência exclusiva. Por isso a delegação pretendida é ilegal. A delegação também não implica renúncia de competência (C), e não é vedada “em qualquer caso” (D)."
+ },
+ {
+  "hash": "f500de9ac9a1b0c71510e28933993b59",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O poder disciplinar permite à Administração apurar infrações e aplicar sanções a servidores e a quem tem VÍNCULO ESPECIAL com ela, como as empresas contratadas. As sanções contratuais decorrem desse vínculo. O poder de polícia atinge particulares em geral, sem vínculo específico; o hierárquico organiza a relação interna entre órgãos e agentes; o regulamentar é o de editar normas complementares à lei; “poder de perícia” não existe."
+ },
+ {
+  "hash": "b628b07bdae0c372a7473e813d8a4d60",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 99, II, do Código Civil, bens de uso especial são os edifícios ou terrenos destinados a serviço ou estabelecimento da Administração — como uma delegacia. Bens de uso comum do povo são os de uso geral, como ruas e praças (B); dominicais são os que não têm destinação pública específica (C); “desafetado” e “uso extraordinário” não correspondem à situação."
+ },
+ {
+  "hash": "6e104aa589773f4e37c9407b39022ed0",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelos arts. 70 e 71 da Constituição, aplicados aos Estados por simetria (art. 75), o controle externo — fiscalização contábil, financeira, orçamentária, operacional e patrimonial — é exercido pelo Poder Legislativo com o auxílio do Tribunal de Contas. No Amazonas, pela Assembleia Legislativa com o auxílio do TCE-AM. A Controladoria faz controle INTERNO; Ministério Público e Defensoria não exercem esse controle."
+ },
+ {
+  "hash": "629f2905cb17b54f40e0cde0f8f9ec77",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Receber vantagem econômica para fazer declaração falsa sobre quantidade ou qualidade de bens fornecidos à Administração é ato de improbidade que importa ENRIQUECIMENTO ILÍCITO (art. 9º da Lei 8.429/1992). As sanções do art. 12, I, incluem perda da função pública, suspensão dos direitos políticos até 14 anos e multa civil equivalente ao valor do acréscimo patrimonial. A punição penal ou pela Lei Anticorrupção não afasta a improbidade (A, B), e a Constituição proíbe a CASSAÇÃO de direitos políticos (C)."
+ },
+ {
+  "hash": "4a86aec4975342d7ff9d0c773c0461b3",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 37, § 6º, da Constituição, o Estado responde objetivamente pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa — e Maria agiu com dolo. A ação é proposta contra o Estado Gama, porque a Polícia Civil é órgão sem personalidade jurídica (A, B). A vítima não aciona diretamente a servidora, segundo o entendimento do STF (tese da dupla garantia), e a responsabilidade do Estado não é subjetiva (D)."
+ },
+ {
+  "hash": "e9e6cdcf211cb01592a44de27f78eeee",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O texto destaca a dependência do conhecimento indígena sobre a floresta e seus ciclos naturais para estruturar a produção extrativista — traço central da coleta das drogas do sertão (cacau, cravo, salsaparrilha, baunilha), nos séculos XVII e XVIII, feita com mão de obra e saberes indígenas. No século XVI não havia economia amazônica autônoma (A); a borracha (C) já se apoiou sobretudo no migrante nordestino; e D e E tratam de períodos e processos diferentes."
+ },
+ {
+  "hash": "71afa5d0aaf8981fff6aab4e2ebdaa54",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A extorsão mediante sequestro (art. 159 do Código Penal) é crime formal: consuma-se com a privação da liberdade da vítima COM O FIM de obter vantagem como condição ou preço do resgate, ainda que o pedido nem chegue a ser feito ou o resgate não seja pago. Paulo já tinha levado o rapaz ao cativeiro com essa finalidade, então o crime está consumado. Não é mero cárcere privado (A, B), porque havia o fim de obter resgate, nem tentativa (C)."
+ },
+ {
+  "hash": "4bc34312fee6c658ba6a81ffb976d668",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O ataque espontâneo de um animal não é “agressão injusta”, que pressupõe conduta humana; trata-se de perigo atual, e quem o afasta sacrificando o animal age em estado de necessidade (art. 24 do Código Penal). Só haveria legítima defesa se alguém tivesse atiçado o cão contra Sérgio, usando-o como instrumento. Não há exercício de direito, cumprimento de dever ou coação."
+ },
+ {
+  "hash": "804cb9fd2f8445ad1c647ab6af19b00a",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Ao forjar o flagrante e propor “resolver” a situação mediante vantagem, o policial solicitou vantagem indevida em razão da função: é corrupção passiva (art. 317 do Código Penal). O crime é FORMAL e se consuma com a simples solicitação, ainda que o pagamento não ocorra. Corrupção ativa (C, E) é o crime de quem oferece ou promete a vantagem ao funcionário; e não se trata de tentativa (B) nem de crime material (D)."
+ },
+ {
+  "hash": "2e4e7cc3558fb8e2c43d8bfa77155986",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 302, § 3º, do Código de Trânsito prevê homicídio culposo na direção de veículo automotor QUALIFICADO quando o condutor está sob influência de álcool ou de outra substância psicoativa que determine dependência (reclusão de 5 a 8 anos). A embriaguez, por si só, não transforma o crime em doloso (A, D), e o fato é regido pelo Código de Trânsito, não pelo Código Penal (B). Também não é simples agravante (E), mas qualificadora."
+ },
+ {
+  "hash": "fa4f97f9c9d3b547a7f7b4338a747d4e",
+  "correta": 2,
+  "explicacao": "Gabarito: C (a que não é causa interruptiva). O art. 117 do Código Penal lista como causas interruptivas: recebimento da denúncia ou queixa, pronúncia, decisão confirmatória da pronúncia, sentença ou acórdão condenatórios recorríveis, início ou continuação do cumprimento da pena e reincidência. O acordo de não persecução penal tem outra disciplina: enquanto não cumprido, a prescrição fica SUSPENSA (art. 116, IV); cumprido, extingue-se a punibilidade."
+ },
+ {
+  "hash": "8d3df9af6e567a8191d4b513de81ea3d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 51 da Lei 11.343/2006, o inquérito por tráfico de drogas deve ser concluído em 30 dias se o indiciado estiver preso e em 90 dias se estiver solto; ambos os prazos podem ser duplicados pelo juiz, ouvido o Ministério Público, mediante pedido justificado da autoridade policial. Como Everton está preso, o prazo é de 30 dias, duplicável."
+ },
+ {
+  "hash": "88ab0f94a6b51aa2df7869634c72b345",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 158-B, III, do Código de Processo Penal, fixação é a descrição detalhada do vestígio conforme se encontra no local de crime ou no corpo de delito, com sua posição na área de exames, ilustrada por fotografias, filmagens ou croqui. Reconhecimento é distinguir o elemento de interesse; coleta é recolher o vestígio; processamento é o exame pericial; armazenamento é a guarda do material."
+ },
+ {
+  "hash": "4947378bff66a988b36708769eeafaf8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 13-A do Código de Processo Penal permite que o membro do Ministério Público ou o delegado de polícia requisite, de órgãos públicos ou de empresas privadas, dados e informações cadastrais da vítima ou de suspeitos nos crimes de sequestro e cárcere privado, redução a condição análoga à de escravo, TRÁFICO DE PESSOAS, extorsão com restrição da liberdade, extorsão mediante sequestro e no art. 239 do ECA. A requisição deve ser atendida em 24 horas e independe de autorização judicial. Por isso estão erradas as alternativas com outros prazos, com exigência de autorização ou que excluem o tráfico de pessoas."
+ },
+ {
+  "hash": "272420988afb98f699a56fb4d3b70bc4",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Bens adquiridos com os proventos da infração estão sujeitos a SEQUESTRO (art. 125 do Código de Processo Penal), que pode ser decretado em qualquer fase, inclusive no inquérito, mediante representação da autoridade policial (art. 127). Arresto e hipoteca legal recaem sobre bens LÍCITOS do acusado, para garantir a reparação do dano (C, E); a busca e apreensão serve a coisas obtidas por meios criminosos ou ligadas à prova (B); e a autoridade policial tem legitimidade para representar (D)."
+ },
+ {
+  "hash": "686a849b89bde118f344b103c3025711",
+  "correta": 4,
+  "explicacao": "Gabarito: E (a incorreta). O princípio da insignificância exclui a tipicidade MATERIAL, e não a formal: a conduta se ajusta à descrição legal (tipicidade formal), mas a lesão ao bem jurídico é irrelevante. As demais estão corretas: a legalidade exige lei em sentido estrito para criar crimes (A); a lesividade exige lesão ou perigo de lesão a bem jurídico (B); a intranscendência está no art. 5º, XLV, da Constituição (C); e a adequação social afasta a tipicidade material de condutas socialmente aceitas (D)."
+ },
+ {
+  "hash": "1fd41d5312daad667c4966bf822ebcea",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Marcos e Leila nunca tiveram relação íntima de afeto, convivência familiar ou doméstica, de modo que não se aplica a forma de violência doméstica do art. 129, § 9º, do Código Penal nem a Lei Maria da Penha (A, C). O tapa no rosto configura lesão corporal leve (art. 129, caput), e a perseguição reiterada, por mensagens, ligações e abordagens, configura o crime de perseguição (art. 147-A), em concurso — não mero constrangimento ilegal (E)."
+ },
+ {
+  "hash": "cf7f21839107105fef5e4e8432ebb330",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A morte do bebê não decorreu da execução do plano: Sônia sequer chegou a iniciar o ato de atirá-lo; caiu na escada molhada por descuido. Responde, então, por homicídio culposo, pela imprudência. Beatriz não responde por crime algum: pelo art. 31 do Código Penal, o ajuste e o auxílio não são puníveis se o crime não chega, pelo menos, a ser tentado — e a participação dela não tem relação com a queda culposa. Por isso não há infanticídio (A, B, C) nem homicídio doloso (D)."
+ },
+ {
+  "hash": "46895f06e72034190fef4d18bb13359a",
+  "correta": 0,
+  "explicacao": "Gabarito: A (a incorreta). Crime plurissubsistente é aquele cuja conduta se divide em vários atos (o que permite a tentativa); o crime que exige pelo menos duas pessoas é o plurissubjetivo (de concurso necessário), como a associação criminosa. As demais definições estão corretas: omissivo próprio (B), habitual (C), permanente (D) e de mão própria (E)."
+ },
+ {
+  "hash": "1f1afef886a9e29de23a1c44698bbd80",
+  "correta": 1,
+  "explicacao": "Gabarito: B (a incorreta). Pelo art. 126, § 1º, I, da Lei de Execução Penal, a remição pelo estudo é de 1 dia de pena a cada 12 horas de frequência escolar divididas, no mínimo, em TRÊS dias — e não em dois. As demais alternativas foram consideradas corretas pela banca: trabalho externo no regime fechado em obras públicas, com cautelas contra a fuga (art. 36); remição pelo trabalho na razão de 1 dia a cada 3 dias trabalhados; trabalho externo e frequência a curso no semiaberto; e remuneração do trabalho do preso, com benefícios da Previdência Social."
+ },
+ {
+  "hash": "56b51bdbf41f33bedba6ebfa1e40d358",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pela cláusula de desempenho (art. 17, § 3º, da Constituição, redação da EC 97/2017), só têm direito a recursos do fundo partidário e a acesso gratuito ao rádio e à TV os partidos que atingirem os requisitos de votação ou de eleição de deputados. E o § 5º assegura ao eleito por partido que não os preencheu o mandato, facultando-lhe filiar-se, SEM PERDA DO MANDATO, a outro partido que os tenha atingido. Por isso as informações estão parcialmente certas: Joana não perderá o mandato. Ter representante no Congresso não garante automaticamente os recursos ou o tempo de propaganda (D, E)."
+ },
+ {
+  "hash": "2105b0c618852c7ce09eb630294aa43b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Dar prioridade de atendimento a filiados de um partido viola a impessoalidade e a moralidade administrativa. Qualquer cidadão (eleitor) tem legitimidade para propor ação popular que vise anular ato lesivo à moralidade administrativa (art. 5º, LXXIII, da Constituição). A ação civil pública não pode ser ajuizada por cidadão individualmente (B), a reclamação constitucional não se aplica (C), e Ana tem legitimidade (D)."
+ },
+ {
+  "hash": "8a7338f6296c73043f8f7e8f15059d15",
+  "correta": 1,
+  "explicacao": "Gabarito: B (3 e 4). Pelo art. 5º, XLV, da Constituição, nenhuma pena passará da pessoa do condenado, mas a obrigação de reparar o dano e a decretação do perdimento de bens podem ser estendidas aos sucessores, até o limite do valor do patrimônio transferido. A prestação de serviços à comunidade (1) e a multa (2) são penas e se extinguem com a morte do condenado (art. 107, I, do Código Penal)."
+ },
+ {
+  "hash": "0ce9f68b567ba841f3488f63a946bf7c",
+  "correta": 4,
+  "explicacao": "Gabarito: E (1, 2 e 3). Pelo art. 37, § 13, da Constituição (incluído pela EC 103/2019), o servidor titular de cargo efetivo que sofrer limitação em sua capacidade física ou mental pode ser readaptado para cargo com atribuições compatíveis, desde que possua a habilitação e o nível de escolaridade exigidos, mantida a remuneração do cargo de origem. A conclusão 4, como formulada, não corresponde ao regime constitucional."
+ },
+ {
+  "hash": "8f5cd4a90542988073c025c4bee6cf9a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Cabe ao Ministério Público promover o inquérito civil e a ação civil pública para a proteção de interesses difusos e coletivos (art. 129, III, da Constituição), mas essa legitimação NÃO é exclusiva: o § 1º do art. 129 diz que ela não impede a de terceiros (outros legitimados, como Defensoria, entes públicos e associações). Não se exige individualizar os titulares, justamente porque os interesses são transindividuais."
+ },
+ {
+  "hash": "e08a2ddf8bb32060bb8531a5f36d4d89",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O espectro equimótico de Legrand du Saulle é a sequência de cores que a equimose assume com o tempo (vermelho, violáceo, azulado, esverdeado e amarelado), resultado da degradação da hemoglobina em pigmentos como biliverdina, bilirrubina e hemossiderina. Serve para estimar a idade da lesão. Não se refere ao simples depósito de sangue nos tecidos (A), à putrefação (C, D) nem a manchas na esclera (E)."
+ },
+ {
+  "hash": "c41f60124b760760e111fb6b50f363aa",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A banca considerou que a diferença fundamental entre enforcamento e estrangulamento se revela no trajeto do sulco: no enforcamento (força do próprio peso do corpo), o sulco é oblíquo e ascendente, interrompido na altura do nó; no estrangulamento (laço tracionado por força externa), é horizontal e contínuo. B erra ao vincular a direção do sulco à posição em relação ao hioide; A e C generalizam a causa jurídica (o estrangulamento pode ser suicida, embora raro); E erra porque a ação do peso do corpo é justamente o que caracteriza o enforcamento, ainda que os pés toquem o solo."
+ },
+ {
+  "hash": "0332e9acafcab311684e7a3792b8d1c4",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Os requisitos de um método de identificação dividem-se em biológicos — unicidade (o conjunto de caracteres é exclusivo da pessoa), imutabilidade (não muda com o tempo) e perenidade (persiste ao longo da vida) — e técnicos — praticabilidade (facilidade de obtenção e registro) e classificabilidade (possibilidade de arquivar e pesquisar). Por isso B chama a imutabilidade de requisito técnico e C chama a classificabilidade de biológico, ambos errados; D inverte a classificação; A distorce a unicidade."
+ },
+ {
+  "hash": "acace8b0cfbd0ab49e5d28f4856dbc81",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Esgorjamento é a ferida corto-contusa (ou cortante) localizada na face anterior ou lateral do pescoço; degola é a localizada na face posterior (nuca); decapitação é a separação completa da cabeça do corpo. Por isso A, B e D trocam as regiões, e C confunde degola com decapitação."
+ },
+ {
+  "hash": "62ee8283c06082ca7644277f1800767d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A busca binária, em lista ordenada, compara o valor procurado com o elemento do meio e descarta metade da lista a cada passo; no pior caso, são necessárias cerca de log2 N comparações. Sua complexidade é O(log N). O(N) é a da busca sequencial; O(N log N) é típica de bons algoritmos de ordenação; O(N/2) equivale a O(N); e O(N²) é de algoritmos quadráticos."
+ },
+ {
+  "hash": "01ff75db3dad4bb1fed5e14e3ef8372a",
+  "correta": 3,
+  "explicacao": "Gabarito: D (três afirmativas corretas). No RAID 10 com 8 discos de 1 TB em 4 pares espelhados (RAID 1) combinados em faixas (RAID 0): I está correta — metade do espaço é usado pelo espelhamento, restando 4 TB; II está errada — se os dois discos do MESMO par falham, os dados daquele par se perdem; III está correta — falhas em pares diferentes são suportadas, pois cada par ainda tem uma cópia; IV está correta — em certas situações é possível tolerar a falha de vários discos (até um por par)."
+ },
+ {
+  "hash": "cd05f4a8677121c922f722be04f10bf8",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e II). I está correta: a SAN (Storage Area Network) costuma exigir investimento maior (rede dedicada, switches e equipamentos específicos). II está correta: o NAS (Network Attached Storage) é mais simples de instalar e configurar, ligado à rede comum. III está errada: no NAS, o sistema de arquivos é gerenciado pelo próprio dispositivo NAS, que entrega arquivos pela rede; é na SAN que os servidores recebem blocos de disco e gerenciam o sistema de arquivos."
+ },
+ {
+  "hash": "022aec465157ba4e8224adefffdf5814",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O cmdlet Get-WmiObject consulta as classes WMI do Windows; por exemplo, Get-WmiObject Win32_ComputerSystem mostra o fabricante e o modelo do equipamento, que, em máquinas virtuais, aparecem como “Virtual Machine”, “VMware” etc. Get-Command lista comandos; Get-InstalledModule lista módulos do PowerShell instalados; “get-vhistory” e “get-machinev” não são cmdlets padrão."
+ },
+ {
+  "hash": "c455d2727ed983cc2b57d6865cdad460",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo texto de apoio da prova, T1 tem 12 linhas (chave primária A1) e T2 tem 10 linhas, com A2 sendo chave estrangeira que referencia T1. No LEFT JOIN, todas as linhas da tabela à esquerda (T1) aparecem uma vez — as 10 que casam com T2 e as 2 restantes com A2 nulo —, totalizando 12 linhas."
+ },
+ {
+  "hash": "b1c65b2ed75cda68e787f58b5db35fe6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo texto de apoio, T1 tem 12 linhas e T2 tem 10, e cada A2 existe em T1. O produto cartesiano T1 × T2 tem 12 × 10 = 120 combinações; o filtro t1.A1 <> t2.A2 elimina apenas os pares iguais, que são 10 (um para cada valor de T2). Resultado: 120 − 10 = 110 linhas."
+ },
+ {
+  "hash": "bb8d99bf08fd167c2a2ecf259a7d024e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. range(0, len(L), 2) gera os índices 0, 2, 4, 6 e 8 (a lista tem 9 elementos). Os elementos nessas posições são L[0] = 0, L[2] = 1, L[4] = 3, L[6] = 8 e L[8] = 21, impressos um por linha: 0, 1, 3, 8, 21. E esquece o último índice; A usa os índices ímpares."
+ },
+ {
+  "hash": "b551015bec2ad0313b6b7d41a61d5da4",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No PHP, $_GET e $_POST são variáveis superglobais predefinidas, que guardam os dados recebidos pela URL e pelo corpo da requisição, respectivamente (outras: $_REQUEST, $_SESSION, $_COOKIE, $_SERVER, $_FILES). As demais alternativas não são variáveis predefinidas do PHP; em E aparecem tags HTML."
+ },
+ {
+  "hash": "adddfb4f41ce8f1fe49ebf2fbb3f44f0",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Em XML Schema, um atributo é declarado com o elemento xs:attribute e seus atributos name e type escritos como pares nome=\"valor\": <xs:attribute name=\"origem\" type=\"xs:string\"/>. A sugestão II usa sintaxe inválida (texto entre aspas no lugar de atributos), e a III, além disso, escreve “atribute” e usa “nome” e “tipo”, que não existem."
+ },
+ {
+  "hash": "5043ae736c5c3572ea02dc0928a04d8b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O método map chama a função para cada elemento passando (valor, índice, array). Assim, xpto recebe x = valor e y = índice: 1×0 = 0, 2×1 = 2, 3×2 = 6, 4×3 = 12 e 5×4 = 20. O alert exibe o array como 0,2,6,12,20."
+ },
+ {
+  "hash": "5e609908302c53d83769dd26bdadcc25",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A pilha (stack) segue a lógica LIFO — o último a entrar é o primeiro a sair —, e suas operações características são PUSH (empilhar no topo) e POP (desempilhar do topo). INSERT e REMOVE são operações genéricas; INPUT/OUTPUT e READ/READLN referem-se a entrada e saída de dados; IMPORT/EXPORT não são operações de pilha."
+ },
+ {
+  "hash": "367a947285130f5b7e7e964f5986f2c4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O atributo alt da tag <img> define o texto alternativo, exibido no lugar da imagem quando ela não pode ser carregada e lido por leitores de tela, o que é essencial para acessibilidade. Não é legenda (A), não aplica efeitos (B), não posiciona a imagem (C) e não aponta para outro arquivo (E)."
+ },
+ {
+  "hash": "6da6ca39cab11c78a95c0de5ab12fc1c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. a[0] = 4 >> 2 desloca os bits duas posições à direita: 4 / 4 = 1. a[1] = ++a[1] + 1: o pré-incremento faz a[1] = 65 e soma 1, resultando 66. a[2] = 32 % 3 = 2 (resto da divisão). O laço imprime 1, 66 e 2."
+ },
+ {
+  "hash": "c8f00473b7eef2395bcd0a9c9f005c85",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No CSS, * é o seletor universal (todos os elementos da página); h1 é seletor de tipo (todos os elementos <h1>); #xpto é seletor de id (o elemento com id=\"xpto\" — o # faz parte do seletor, não do valor do id). Classe seria indicada por ponto (.h1), e name não é usado em seletores simples."
+ },
+ {
+  "hash": "7d21541a617673520aa464489c184f54",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I, III e IV). No JSON, os dados são pares nome/valor (\"nome\": valor), os objetos ficam entre chaves { } e os arrays entre colchetes [ ]. A afirmativa II está errada: os dados são separados por vírgulas, e não por barras verticais."
+ },
+ {
+  "hash": "73a8285af13ba4f14bb8bc14e2c27ac2",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Dividir um número binário (inteiro sem sinal) por 2 equivale a deslocar todos os bits uma posição à direita, descartando o bit menos significativo. 0111001100010110 deslocado fica 0011100110001011."
+ },
+ {
+  "hash": "ec0cfd1d63c820c9500e49a379c69cc4",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O número de threads indica quantos fluxos de execução o processador consegue tratar ao mesmo tempo; mais threads permitem manter mais processos e tarefas ativos simultaneamente, o que beneficia servidores com muitas requisições paralelas. Não reduz custos (A), não aumenta a memória física (B), não acelera especificamente operações de ponto flutuante (D) e não diminui a dissipação de calor (E)."
+ },
+ {
+  "hash": "cf2ef32724dea0b6079886ae5e3796b9",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Autopsy, interface gráfica do The Sleuth Kit, analisa imagens de disco e sistemas de arquivos como ext3 e permite localizar e recuperar arquivos apagados. As demais têm outros fins: ExifTool lê metadados de arquivos; ssdeep calcula hashes difusos (fuzzy hashing) para comparar arquivos parecidos; FLOSS extrai strings ofuscadas de malware; SiLK analisa fluxos de rede."
+ },
+ {
+  "hash": "2a2d9e57d864ca1c93e54645170509cb",
+  "correta": 4,
+  "explicacao": "Gabarito: E (I e III). I está correta: o UDF (Universal Disk Format) é o sistema de arquivos usado em DVDs e outras mídias ópticas. III está correta: o XFS aloca inodes dinamicamente, conforme a necessidade, em vez de fixá-los na formatação (mkfs). II está errada porque o ext2 NÃO tem journaling; os modos journal, ordered e writeback são do ext3 (e do ext4)."
+ },
+ {
+  "hash": "e3a0f60e62b041b75422be7bf214a82c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No modo ECB (Electronic Codebook), cada bloco é cifrado de forma independente com a mesma chave: blocos iguais de texto claro geram blocos iguais de texto cifrado, preservando padrões dos dados originais — por isso não é semanticamente seguro — e o modo não oferece proteção de integridade. CBC, CFB, OFB e CTR usam vetor de inicialização ou contador justamente para evitar que blocos iguais produzam a mesma saída."
+ },
+ {
+  "hash": "79c561178e5ab074b700eb946f8ed7d6",
+  "correta": 0,
+  "explicacao": "Gabarito: A (só I). I está correta: o ataque de reinstalação de chaves (KRACK) explora o handshake do WPA2. II está errada: as redes 802.11 usam CSMA/CA (prevenção de colisão), e não CSMA/CD, que é do Ethernet cabeado. III está errada: deve-se preferir WPA2 com AES (CCMP), mais seguro e rápido que o TKIP, que é legado."
+ },
+ {
+  "hash": "5c2771a8d5eeba311cb6384c5a865e23",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O MD5 é uma função de hash hoje considerada insegura: é rápida de calcular e tem colisões práticas conhecidas (dois conteúdos diferentes com o mesmo hash). SHA-3 e Whirlpool continuam considerados seguros. Blowfish e DES não são funções de hash, e sim algoritmos de criptografia simétrica."
+ },
+ {
+  "hash": "ae9da9250943641a2c8ba1e47a445506",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Declaração de Aplicabilidade (Statement of Applicability), exigida pela ISO/IEC 27001, lista os controles necessários ao SGSI — os aplicados e os excluídos, com a justificativa —, ligando a avaliação de riscos ao tratamento. Política de segurança, política de controle de acesso, relatório de riscos e procedimento de incidentes são outros documentos, com finalidades diferentes."
+ },
+ {
+  "hash": "69ad5478f468c9a07b7842788085649c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O EAP-TLS usa certificados digitais tanto no servidor quanto no cliente (autenticação mútua), sendo considerado o método EAP mais seguro para redes sem fio corporativas. PEAP e EAP-FAST criam túnel, mas autenticam o usuário normalmente por senha; EAP-PSK depende de chave pré-compartilhada; e o EAP-MD5 é fraco (sem autenticação mútua e vulnerável a ataques de dicionário)."
+ },
+ {
+  "hash": "710503ee2add8b462a435d4141b1d837",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A LGPD (Lei 13.709/2018, arts. 5º, XVII, e 38) prevê o Relatório de Impacto à Proteção de Dados Pessoais (RIPD): documentação do controlador que descreve os processos de tratamento que podem gerar riscos às liberdades civis e aos direitos fundamentais, com as medidas, salvaguardas e mecanismos de mitigação de risco. Os demais documentos citados não têm essa definição legal."
+ },
+ {
+  "hash": "ffba31ab1da415beb14d0d68ec142752",
+  "correta": 2,
+  "explicacao": "Gabarito: C (só III). III está correta: o Diffie-Hellman pode ser usado nas formas anônima, estática e efêmera, e a efêmera (chaves novas a cada sessão) é a mais segura, pois oferece sigilo futuro (forward secrecy). I está errada: sem autenticação das partes, o Diffie-Hellman é vulnerável ao ataque man-in-the-middle. II está errada: ele serve para estabelecer uma chave secreta compartilhada, e não para assinatura digital."
+ },
+ {
+  "hash": "f714da32c1715905192d758d506fd626",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Shellbags são chaves do Registro do Windows, no perfil do usuário, que guardam preferências de exibição das pastas abertas no Explorador — e, com isso, evidências de quais pastas o usuário acessou, inclusive já apagadas ou em mídias removíveis. O SAM guarda contas e hashes de senhas; NTFS é o sistema de arquivos; Active Directory é o serviço de diretório; DLLs são bibliotecas."
+ },
+ {
+  "hash": "24ea9907f8a64098846e36b17344e3b9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. As chamadas SetWindowsHookEx e CreateRemoteThread (geralmente com LoadLibrary) são clássicas da injeção de DLL: o malware força outro processo a carregar uma biblioteca maliciosa, executando código no espaço de memória dele (e podendo interceptar APIs). Cross site scripting, CSRF e injeção SQL são ataques a aplicações web, e sniffing é captura de tráfego de rede."
+ },
+ {
+  "hash": "f55805cba772f40dfc20697dbc289c3d",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e II). Segundo a banca, I está correta: a DHT distribui a localização das fontes entre os próprios pares, sem servidor central, o que dificulta o rastreamento. II está correta: o eMule usa a rede Kad, baseada no algoritmo Kademlia, uma DHT. III está errada: a DHT indexa os arquivos por hash do conteúdo, e não os prende a um nome."
+ },
+ {
+  "hash": "09453766cd7d5e1ad937121a0943219a",
+  "correta": 2,
+  "explicacao": "Gabarito: C (V, F, V). A primeira é verdadeira: a modelagem de ameaças é uma das práticas do Security Development Lifecycle (SDL) da Microsoft. A segunda é falsa: a análise estática (SAST) examina o código-fonte sem executar a aplicação; quem exige a aplicação em funcionamento é a análise dinâmica (DAST). A terceira é verdadeira: corrigir vulnerabilidades encontradas tarde (com a aplicação pronta) custa mais do que corrigi-las no início do ciclo."
+ },
+ {
+  "hash": "d143ffccb99074cd5234eb264788a507",
+  "correta": 3,
+  "explicacao": "Gabarito: D (I e II). A ISO/IEC 27701, extensão da 27001/27002 para privacidade, determina que, onde a 27001 diz “segurança da informação”, se leia “segurança da informação e privacidade” (I) e recomenda que a organização tenha um ponto de contato para o cliente em relação ao tratamento de dados pessoais (II). III está errada: um evento de segurança não implica necessariamente um incidente — só os eventos que comprometem a informação ou os dados pessoais são incidentes."
+ },
+ {
+  "hash": "a87a4350e394129c0db88d6cf6b77c5b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A partir do Windows Vista, cada arquivo enviado à Lixeira gera, dentro de C:\\$Recycle.Bin\\<SID do usuário>, um par de arquivos: o $R..., com o conteúdo, e o $I..., com os metadados — caminho original, tamanho e data/hora da exclusão. O arquivo INFO2 (B) era usado no Windows XP; NTUSER.DAT e o Registro não guardam esses metadados da Lixeira; “C:\\Windows\\RECYCLE” não existe."
+ },
+ {
+  "hash": "5cc2a6b5484bd6508e68f40d8cf8af2c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O clickjacking carrega a página legítima, invisível, dentro de um frame de outro site para enganar o usuário a clicar. O cabeçalho HTTP X-Frame-Options: DENY (ou a diretiva frame-ancestors do Content-Security-Policy) impede que a página seja exibida em frames de outros domínios. Tokens aleatórios protegem contra CSRF (A); a opção Secure em cookies evita envio por HTTP (C); filtrar entradas previne injeção SQL (D); evitar HTTP inseguro é proteção de transporte (E)."
+ },
+ {
+  "hash": "ed89b88c6c85a53c8634f582b4c5f83c",
+  "correta": 4,
+  "explicacao": "Gabarito: E (V, V, V). O aprendizado de máquina tem sido usado para melhorar IDS baseados em comportamento (detecção de anomalias); o tráfego criptografado dificulta que o IDS de rede inspecione o conteúdo dos pacotes; e IPS baseados em assinatura podem gerar falsos positivos e bloquear tráfego legítimo. As três afirmativas são verdadeiras."
+ },
+ {
   "hash": "45835f8d3f761c1553943a898a84a6e4",
   "correta": 1,
   "explicacao": "Gabarito: B. Na frase “mas, procurando, os homens encontram pouco a pouco o melhor”, o gerúndio expressa a condição para que o resultado aconteça: os homens encontram o melhor SE procurarem. Por isso a forma desenvolvida equivalente é a oração condicional “se procurarem”. “Quando procuram” daria valor de tempo, “já que procuram” de causa, “embora procurem” de concessão e “após procurarem” de tempo posterior — nenhum deles corresponde ao sentido do trecho."
@@ -4939,5 +6079,200 @@
   "hash": "d2dbc0e6504eecad15be66b331f8e1ae",
   "correta": 2,
   "explicacao": "Gabarito: C. Pelo art. 103-A da Constituição, a súmula vinculante tem efeito vinculante em relação aos demais órgãos do Poder Judiciário e à administração pública direta e indireta — não alcança o Poder Legislativo em sua função típica de legislar, para não engessar a evolução do direito. Assim, a Câmara Municipal pode aprovar a lei (que poderá, depois, ser questionada). B e D estão erradas por estenderem a vinculação ao Legislativo; A erra ao dizer que só o Congresso está sujeito; E erra porque leis municipais podem, sim, ser controladas pelo STF (por exemplo, em ADPF ou recurso extraordinário)."
+ },
+ {
+  "hash": "aad58b392364a4e40433ca57689d8132",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pela Lei do Mandado de Injunção (Lei 13.300/2016, art. 8º), reconhecida a mora legislativa, o juiz primeiro determina prazo razoável para que o impetrado edite a norma; só se esse prazo não for cumprido é que se estabelecem as condições para o exercício do direito. Essa etapa só é dispensada quando o impetrado já descumpriu prazo fixado em mandado de injunção anterior — e o caso diz que este é o primeiro. Por isso A está errada, e C, D e E descrevem providências que a lei não prevê."
+ },
+ {
+  "hash": "504b0824cbecd492c6527a583f1ead96",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A Lei de Acesso à Informação (Lei 12.527/2011, art. 8º) obriga os órgãos públicos a divulgar, por iniciativa própria e na internet, informações sobre procedimentos licitatórios, editais, resultados e contratos celebrados. Só os Municípios com até 10 mil habitantes ficam dispensados da divulgação obrigatória na internet — não é o caso de um Município de um milhão de habitantes. Não há a restrição de B, a justificativa de sigilo de C, a limitação de D nem a ideia de fornecer apenas a quem pedir (E): a transparência ativa é a regra."
+ },
+ {
+  "hash": "a579dfaf3ca85b3e5c9e53647ccf9bf0",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 37, V, da Constituição diz que as funções de confiança são exercidas EXCLUSIVAMENTE por servidores ocupantes de cargo efetivo. Já os cargos em comissão podem ser ocupados por pessoas de fora, devendo a lei apenas reservar um percentual mínimo a servidores de carreira; ambos se destinam a direção, chefia e assessoramento. Por isso B, C e D estão erradas, e E fala em “ascensão interna”, forma de provimento incompatível com a exigência de concurso público."
+ },
+ {
+  "hash": "d883122eb1f951e6d9b571b2413dc680",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 208, I, da Constituição, a educação básica é obrigatória e gratuita dos 4 aos 17 anos de idade — o que inclui o ensino médio; e, pelo art. 211, § 3º, os Estados e o Distrito Federal atuam prioritariamente no ensino fundamental e médio. Antônia ainda tem 16 anos, logo a frequência é obrigatória e a oferta deve ser gratuita, sem restrição de turno. As demais erram a idade-limite (16 anos), dizem que é facultativa ou atribuem a prioridade do ensino médio ao Município, que atua prioritariamente no ensino fundamental e na educação infantil."
+ },
+ {
+  "hash": "96b921dc8ae12fc18a6822c2cd1f7262",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 53, § 3º, da Constituição, recebida a denúncia contra Senador ou Deputado por crime ocorrido após a diplomação, o STF dá ciência à Casa respectiva, que, por iniciativa de partido político nela representado e pelo voto da maioria de seus membros, pode sustar o andamento da ação; e, pelo § 5º, a sustação suspende a prescrição enquanto durar o mandato. Não existe mais licença prévia da Casa para processar o parlamentar (B e C) nem impedimento de julgamento durante o mandato (D); e a Casa pode, sim, intervir (A está errada)."
+ },
+ {
+  "hash": "7e218e5dfe90548ac5bff422cb814e29",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 102, I, “a”, da Constituição, a ação declaratória de constitucionalidade só pode ter por objeto lei ou ato normativo FEDERAL. Lei estadual pode ser objeto de ADI, mas não de ADC no STF. Por isso não cabe a ação, nem no Tribunal de Justiça (A) nem no STF (B). O tempo de vigência (D) e o ajuizamento anterior de ADI (C) não são o motivo do descabimento."
+ },
+ {
+  "hash": "e7c458f6ba7db38b4e1ab00f5e7b7dee",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 142, § 3º, IV, da Constituição proíbe ao militar a sindicalização e a greve, e o art. 42, § 1º, estende essa regra aos militares dos Estados (policiais e bombeiros militares). A proibição é absoluta: não depende de autorização do Comandante-Geral (E) nem permite uma das condutas e proíbe a outra (C e D)."
+ },
+ {
+  "hash": "5b6d79c1c33c536493fdb4d0518f60a2",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Autoexecutoriedade é o atributo que permite à Administração executar diretamente suas decisões, com meios próprios e sem precisar de ordem judicial — como guinchar o veículo que obstrui a calçada. Exigibilidade é diferente: a Administração obriga o particular por meios INDIRETOS de coerção (como a multa). Tipicidade é a correspondência do ato a figuras previstas em lei; presunção de legitimidade e de veracidade dizem respeito à validade e à verdade dos fatos, não à forma de execução."
+ },
+ {
+  "hash": "286a42b814c2cd551544d0cc7e9ae6fc",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Impor o uso de máscaras em locais públicos é limitar liberdades individuais em favor do interesse coletivo (saúde pública): é exercício do poder de polícia. Poder disciplinar se aplica a quem tem vínculo especial com a Administração (servidores, contratados), e o hierárquico organiza a relação interna entre órgãos e agentes. “Poder de saúde pública” e “poder de gestão” não são categorias dos poderes administrativos."
+ },
+ {
+  "hash": "25ab9b186db4c628a5466221064ab9e4",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A Lei 14.133/2021, art. 75, I, permite a dispensa de licitação para obras e serviços de engenharia OU serviços de manutenção de veículos automotores abaixo do limite de R$ 100.000,00 (valor atualizado periodicamente por decreto). Os R$ 70.000,00 estão abaixo desse limite. Não é caso de inexigibilidade (B), que pressupõe inviabilidade de competição. E o convite (D) nem existe mais como modalidade na nova lei."
+ },
+ {
+  "hash": "648509230d5aa8e12859a9cd53a6ff50",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 37, § 6º, da Constituição, as pessoas jurídicas de direito público respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros: a responsabilidade é objetiva (teoria do risco administrativo), sem necessidade de provar dolo ou culpa. A ação é proposta contra o Estado Alfa, porque a Polícia Militar é órgão, sem personalidade jurídica própria (C e E erram aí). O policial responde apenas regressivamente, em caso de dolo ou culpa, e não diretamente perante a vítima (A)."
+ },
+ {
+  "hash": "c3b016aed623e872bcbe12e02d155b52",
+  "correta": 4,
+  "explicacao": "Gabarito: E. É o enunciado da Súmula 611 do STJ: desde que devidamente motivada e com amparo em investigação ou sindicância, é permitida a instauração de processo administrativo disciplinar com base em denúncia anônima, em face do poder-dever de autotutela da Administração. A vedação ao anonimato (art. 5º, IV, da Constituição) não impede que a Administração apure os fatos noticiados; também não se exige decisão judicial prévia (D)."
+ },
+ {
+  "hash": "b43da3303a75ecb135cac20cc907956c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 71, III, da Constituição — aplicável aos Tribunais de Contas dos Estados por força do art. 75 —, compete ao Tribunal de Contas apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, EXCETUADAS as nomeações para cargo de provimento em comissão. No Amazonas, isso cabe ao TCE-AM. Ministério Público, Procuradoria, Controladoria e Tribunal de Justiça não têm essa competência."
+ },
+ {
+  "hash": "3b79a2b13920be2c8a64c687716098a1",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Usar, em obra particular, o trabalho de servidores públicos é ato de improbidade que importa ENRIQUECIMENTO ILÍCITO (Lei 8.429/1992, art. 9º, IV). Para esse tipo, o art. 12, I, com a redação da Lei 14.230/2021, prevê, entre outras sanções, perda da função pública, suspensão dos direitos políticos até 14 anos e multa civil equivalente ao valor do acréscimo patrimonial. Não é preciso haver dano ao erário (A e B), e o enquadramento não é de prejuízo ao erário (C) nem apenas de violação a princípios (E)."
+ },
+ {
+  "hash": "0b0abfc36de0a169e17cd432e7030c36",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Lei 13.491/2017 alterou o art. 9º, II, do Código Penal Militar para considerar crimes militares também os previstos na legislação penal comum, quando praticados nas situações ali descritas. Assim, crimes ambientais da Lei 9.605/1998 podem ser julgados pela Justiça Militar. A está errada: a Lei 9.099/1995 exclui expressamente sua aplicação à Justiça Militar (art. 90-A). D erra porque o policial militar estadual é julgado pela Justiça Militar estadual, e E porque o Conselho de Justiça julga militares, não civis."
+ },
+ {
+  "hash": "b39ee4b6829d0b5ebaeef487c6e2b00a",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Código Penal Militar (art. 149) define como motim a reunião de dois ou mais militares agindo contra a ordem recebida de superior ou negando-se a cumpri-la. Os soldados se reuniram com outros militares e descumpriram a ordem de permanecer no quartel. Revolta é o motim praticado com os agentes armados; insubmissão é o crime do convocado que não se apresenta à incorporação; e a ordem de aguardar instruções no quartel é legal (E está errada)."
+ },
+ {
+  "hash": "25c8e9a2a3a55e02f93547453f89c287",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No Código Penal Militar, o erro de direito (ignorância ou erro de interpretação da lei), mesmo escusável, não exclui o crime: apenas permite atenuar a pena ou substituí-la por outra menos grave, e não se aplica aos crimes que atentam contra o dever militar — regra diferente da do Código Penal comum, em que o erro de proibição inevitável isenta de pena. A está errada porque as transgressões disciplinares estão nos regulamentos, não no CPM; B, porque o erro de fato escusável isenta de pena; D, porque a coação FÍSICA ou material é justamente a que pode ser invocada nos crimes com violação do dever militar."
+ },
+ {
+  "hash": "253c705edf1179bc2cce38a9792c07b0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A inabilitação para o exercício de função pública é pena acessória do Código Penal Militar, aplicável de dois a vinte anos ao condenado por crime praticado com abuso de poder ou violação de dever militar ou inerente à função, e, como regra das penas acessórias, deve constar expressamente da sentença. C erra porque a pena de impedimento é cominada a um único crime (a insubmissão), e não à maioria dos crimes propriamente militares; D erra porque instigar inferior hierárquico a cometer o crime AGRAVA a pena; A e B contrariam a aplicação da Constituição e o alcance do CPPM, que rege o processo em tempo de paz e de guerra."
+ },
+ {
+  "hash": "dafbedae7befda8b3b55ac7b6a974cbd",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 1º, § 1º, do Código de Processo Penal Militar determina que, havendo divergência entre suas normas e as de convenção ou tratado de que o Brasil seja signatário, prevalecem as últimas. A está errada: as garantias constitucionais do processo penal se aplicam ao processo penal militar. B erra porque o CPPM rege o processo em tempo de paz e de guerra. D restringe indevidamente sua aplicação na Justiça Militar estadual. E está errada porque o próprio CPPM admite a analogia para suprir casos omissos."
+ },
+ {
+  "hash": "a888cf1f54a2229f46e7b29c1ac25615",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Se não há dúvida de que o fato não é crime (não é típico, antijurídico e culpável), falta justa causa para instaurar o inquérito policial militar, e o constrangimento ilegal pode ser combatido por habeas corpus. B erra porque as atribuições de polícia judiciária militar podem ser delegadas a oficial; C, porque o encarregado pode representar pelo exame de sanidade mental do indiciado; D, porque o IPM é, em regra, sigiloso; E, porque o arquivamento não impede novo inquérito se surgirem novas provas."
+ },
+ {
+  "hash": "78b8f16f0b7f464a66134600fa5e1c18",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 18 do Código de Processo Penal Militar permite que o indiciado fique detido durante as investigações por até 30 dias, prorrogáveis por mais 20, com comunicação à autoridade judiciária. Diante do art. 5º, LXI, da Constituição — que só admite prisão sem ordem judicial em flagrante, transgressão militar ou crime propriamente militar —, essa detenção só é válida nos crimes PROPRIAMENTE militares. Por isso A, B e D (que a estendem a crimes impropriamente militares ou a homicídio) estão erradas, e C também, pois a Constituição admite a hipótese."
+ },
+ {
+  "hash": "9de18d97467f4da6fe165377d6631631",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A deserção consuma-se pela simples ausência do militar, sem licença, por mais tempo que o previsto em lei: é crime de mera conduta, sem necessidade de resultado naturalístico ou de demonstrar prejuízo concreto (por isso B está errada). C erra porque também a deserção especial exige o termo de deserção; A traz exigência que o CPPM não prevê (acompanhamento do inventário por familiar do desertor); e D erra porque a inspeção de saúde seguida de reinclusão é a regra prevista para o desertor SEM estabilidade."
+ },
+ {
+  "hash": "63e452a8480d00bd6959b014baec6ede",
+  "correta": 0,
+  "explicacao": "Gabarito: A (I e III). I está correta: o flagrante impróprio (ou irreal, quase-flagrante) é o do agente perseguido logo após a infração, em situação que faça presumir ser ele o autor. III está correta: pelo art. 5º, XI, da Constituição, a casa só pode ser penetrada à noite com consentimento do morador (ou em flagrante, desastre ou para prestar socorro), o que impede a busca noturna por ordem judicial. II está errada: a prisão preventiva fundada na exigência de manutenção das normas de hierarquia e disciplina não se limita aos crimes propriamente militares."
+ },
+ {
+  "hash": "228b4546009c8dca9e69bd72c19bb0a7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O crime de perseguição (art. 147-A do Código Penal) pode ter qualquer pessoa como vítima; praticá-lo contra mulher por razões da condição do sexo feminino é causa de AUMENTO de pena (§ 1º, II), e não requisito do crime. A está errada: a pena (reclusão de 6 meses a 2 anos e multa) faz dele infração de menor potencial ofensivo, salvo incidência das majorantes. B está errada: a ação é pública condicionada à representação (§ 3º). D erra porque o aumento para crime contra criança, adolescente ou idoso é de METADE, não em dobro; E erra porque a ameaça pode ser à integridade física OU psicológica."
+ },
+ {
+  "hash": "972a34126306c131dd6ea20765404ab9",
+  "correta": 3,
+  "explicacao": "Gabarito: D (a incorreta). Pelo art. 226, IV, do Código Penal, o estupro coletivo (mediante concurso de 2 ou mais agentes) e o estupro corretivo (para controlar o comportamento social ou sexual da vítima) têm a pena AUMENTADA DE 1/3 A 2/3, e não em dobro. As demais estão corretas: desde a Lei 13.718/2018 esses crimes são de ação pública incondicionada (art. 225); a importunação sexual (art. 215-A, reclusão de 1 a 5 anos) não é de menor potencial ofensivo; a Lei 13.772/2018 criou o art. 216-B; e o art. 218-C, § 2º, afasta o crime na divulgação jornalística, científica, cultural ou acadêmica que impeça a identificação da vítima."
+ },
+ {
+  "hash": "508cdabab643422c34584d31e50dd9b6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O tipo misto alternativo (de ação múltipla ou conteúdo variado) tem vários verbos nucleares; praticar qualquer um deles já consuma o crime, e praticar vários no mesmo contexto continua sendo crime único — é o caso do tráfico de drogas. A erra porque o crime de mão própria não admite coautoria nem autoria mediata, só participação. C confunde crime unissubjetivo (pode ser cometido por uma só pessoa) com unissubsistente (conduta de um único ato). D descreve o crime permanente, não o continuado. E está invertida: crime não transeunte é o que DEIXA vestígios."
+ },
+ {
+  "hash": "3818331609d1168cfc06506d757a3cdd",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Alberto supôs, por erro sobre a situação de fato, estar diante de uma agressão (imaginou uma arma) e reagiu achando agir em legítima defesa: é a descriminante putativa por erro de tipo, chamada de erro de tipo permissivo (art. 20, § 1º, do Código Penal). É erro essencial, que recai sobre os pressupostos de uma causa de justificação. Não houve erro provocado por terceiro (A), erro na execução (B) nem erro sobre a pessoa (C); e não é erro de tipo incriminador (E), porque Alberto sabia que atirava em uma pessoa."
+ },
+ {
+  "hash": "5e9dd921b76a7534d678b1d687543871",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A entrada na casa foi apenas o meio para praticar o furto. Pelo princípio da consunção, o crime-meio (violação de domicílio, art. 150 do Código Penal) é absorvido pelo crime-fim, o furto qualificado pelo rompimento de obstáculo (art. 155, § 4º, I). Não há concurso material ou formal (A e B), e não é o furto que fica absorvido pela violação de domicílio (C e E) — é o contrário, já que o crime mais grave absorve o menos grave que lhe serviu de meio."
+ },
+ {
+  "hash": "e5416b964ea4a490110266ef7e0625c4",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 68 do Código Penal adota o critério trifásico: 1ª fase, pena-base pelas circunstâncias judiciais do art. 59; 2ª fase, atenuantes e agravantes; 3ª fase, causas de diminuição e de aumento. A e C invertem as fases (a reincidência é agravante, da 2ª fase). D erra porque o art. 67 prevê as circunstâncias preponderantes (motivos, personalidade e reincidência) no concurso de agravantes e atenuantes. E contraria a Súmula 241 do STJ: a mesma condenação não pode ser usada como reincidência e como maus antecedentes (bis in idem)."
+ },
+ {
+  "hash": "e24b0b1a5d44db7b965d7bd5a4964519",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 5º, II, do Código de Processo Penal, nos crimes de ação pública o inquérito pode ser instaurado mediante requisição do Ministério Público ou da autoridade judiciária. A está errada: o art. 17 proíbe a autoridade policial de mandar arquivar autos de inquérito. C erra porque há outras investigações preliminares (procedimento investigatório do MP, CPI, entre outras). D erra porque o prazo é de 10 dias para indiciado preso e 30 para solto (art. 10). E erra porque, na ação pública condicionada, o inquérito depende da representação (art. 5º, § 4º)."
+ },
+ {
+  "hash": "6e00fbd87f2cda1968493ba0c79ea775",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A casa é asilo inviolável (art. 5º, XI, da Constituição): sem consentimento, só se pode entrar em flagrante delito, desastre, para prestar socorro ou, durante o dia, com ordem judicial. O homicídio ocorrera uma semana antes e nada indicava crime em andamento dentro da casa, então não havia flagrante — e, segundo o STF (Tema 280), a entrada forçada exige fundadas razões de flagrante no interior. A prova obtida é ilícita (art. 157 do CPP). E erra porque, mesmo com mandado, a entrada só é permitida durante o dia."
+ },
+ {
+  "hash": "9bdf3f57b450077e9514d4f22b2ac152",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na receptação, a modalidade “conduzir” coisa que sabe ser produto de crime é permanente: a consumação se prolonga enquanto o agente conduz o veículo. Pelo art. 303 do Código de Processo Penal, nas infrações permanentes, o agente está em flagrante enquanto não cessar a permanência. Por isso a prisão foi lícita. Não importa quando ocorreu o roubo (B, D) ou a aquisição (E), e a receptação admite, sim, prisão em flagrante (C)."
+ },
+ {
+  "hash": "78bfe987bb380e682c7a8f051cf8c0e9",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No procedimento comum ordinário (art. 400 do Código de Processo Penal), a ordem na audiência é: declarações do ofendido, testemunhas de acusação, testemunhas de defesa, esclarecimentos dos peritos, acareações, reconhecimentos e, por último, o interrogatório do acusado. E as testemunhas são ouvidas cada uma de per si, separadamente (art. 210). Os policiais que fizeram a prisão podem depor normalmente (D está errada)."
+ },
+ {
+  "hash": "f376ab9bea52266f973b9792ebc6947b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 2º da Lei 13.869/2019 inclui como sujeito ativo qualquer agente público, servidor ou não, da administração direta, indireta ou fundacional de qualquer dos Poderes, compreendendo, entre outros, servidores e militares, membros do Legislativo, do Executivo, do Judiciário, do Ministério Público e dos tribunais de contas. A erra porque a ação é pública incondicionada (art. 3º); B, porque a administração indireta está incluída; C, porque o art. 5º prevê penas restritivas de direitos substitutivas; E, porque identificar-se falsamente ao preso é crime previsto na lei (art. 16)."
+ },
+ {
+  "hash": "f5d867669eca84f651da3ff15762ba73",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 2º da Lei 9.455/1997 manda aplicar a lei mesmo ao crime cometido fora do território nacional, sendo a vítima brasileira ou encontrando-se o agente em local sob jurisdição brasileira. A erra porque a tortura pode consistir em sofrimento físico OU mental; B, porque é crime comum (ser agente público é causa de aumento de pena); C, porque a discriminação é apenas uma das finalidades previstas; D, porque lesão grave e morte são QUALIFICADORAS (reclusão de 4 a 10 anos e de 8 a 16 anos), e não causas de aumento."
+ },
+ {
+  "hash": "f9bcd472d7940ef17f041004cf131b67",
+  "correta": 3,
+  "explicacao": "Gabarito: D (a que não está prevista). O art. 4º da Lei 12.850/2013 exige que da colaboração advenha um ou mais destes resultados: identificação dos coautores e partícipes e das infrações (A), revelação da estrutura hierárquica e da divisão de tarefas (C), prevenção de infrações (E), recuperação total ou parcial do produto ou proveito (B) e localização de eventual vítima COM A SUA INTEGRIDADE FÍSICA PRESERVADA. A alternativa D inverte esse último requisito."
+ },
+ {
+  "hash": "ea31e5ffa9e5fa80d38fb54831978ea0",
+  "correta": 0,
+  "explicacao": "Gabarito: A (a que não é hedionda). A Lei 8.072/1990 considera hedionda a epidemia com resultado MORTE, e não com resultado lesão corporal grave. As demais estão no rol: roubo qualificado pelo resultado lesão corporal grave (incluído pela Lei 13.964/2019), falsificação de produto destinado a fins terapêuticos ou medicinais (art. 273 do Código Penal), extorsão mediante sequestro e favorecimento da prostituição ou outra forma de exploração sexual de criança, adolescente ou vulnerável."
+ },
+ {
+  "hash": "a6272fdade196b708ff9fabaf50d0b5f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Lei 7.716/1989 pune os crimes resultantes de discriminação ou preconceito de raça, cor, ETNIA, religião ou procedência nacional (art. 1º), e negar emprego em empresa privada por esse motivo é conduta tipificada na lei (art. 4º). Recusar alguém por ser indígena é discriminação por etnia, logo configura racismo — não se restringe a pessoas negras (B) nem exige violência (C). A livre iniciativa não autoriza discriminação (A), e o motivo declarado pode ser apurado (E)."
+ },
+ {
+  "hash": "fa11834147151a8c4fc209dc7e6db72d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Constituição proíbe a tortura de forma absoluta: “ninguém será submetido a tortura nem a tratamento desumano ou degradante” (art. 5º, III), e a trata como crime inafiançável e insuscetível de graça ou anistia (art. 5º, XLIII). Não há exceção por gravidade dos crimes, vítimas crianças, supervisão judicial, silêncio do preso ou “limite do necessário” — todas as demais alternativas admitem a tortura em alguma hipótese, o que é incompatível com a ordem constitucional e com a Lei 9.455/1997."
  }
 ]

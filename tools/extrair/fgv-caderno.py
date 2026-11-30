@@ -234,6 +234,7 @@ def main():
         r = gab.get(n)
         todas.append({'n': n, 'status': 'anulada' if r in (None, '*') else 'ok',
                       'enunciado': (q['texto_base'] + ' ' if q['texto_base'] else '') + q['enun'],
+                      'enun': q['enun'], 'texto_base': q['texto_base'] or '',
                       'alternativas': [q['opcoes'].get(x, '') for x in LETRAS],
                       'correta': LETRAS.index(r) if r not in (None, '*') else -1})
         if r is None or r == '*':
