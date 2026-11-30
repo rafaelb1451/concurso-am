@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { ArrowRight, BookOpenCheck, CheckCircle2, Sparkles, Target, Trophy } from 'lucide-react'
-import { api, type MateriaResumo, type Plano } from './api'
+import { api, type MateriaResumo, type Plano, type ResumoBanco } from './api'
 import { ErrorBanner, Skeleton } from './ui'
 import type { PaginaPublica } from './SiteHeader'
 
@@ -17,6 +17,7 @@ export default function Inicio({
 }) {
   const [materias, setMaterias] = useState<MateriaResumo[]>([])
   const [planos, setPlanos] = useState<Plano[]>([])
+  const [resumo, setResumo] = useState<ResumoBanco | null>(null)
   const [carregandoMaterias, setCarregandoMaterias] = useState(true)
   const [erroMaterias, setErroMaterias] = useState(false)
   const [tentativaMaterias, setTentativaMaterias] = useState(0)
@@ -35,6 +36,11 @@ export default function Inicio({
       .finally(() => {
         if (ativo) setCarregandoMaterias(false)
       })
+    api.publicoResumo().then((r) => {
+      if (ativo) setResumo(r)
+    }).catch(() => {
+      if (ativo) setResumo(null)
+    })
     api.planos().then((lista) => {
       if (ativo) setPlanos(lista)
     }).catch(() => {
@@ -45,7 +51,8 @@ export default function Inicio({
     }
   }, [tentativaMaterias])
 
-  const totalQuestoes = materias.reduce((soma, m) => soma + m.questoes, 0)
+  const totalQuestoes = resumo?.questoes ?? materias.reduce((soma, m) => soma + m.questoes, 0)
+  const fmt = (n: number) => n.toLocaleString('pt-BR')
   const pagos = planos.filter((p) => p.pago ?? p.codigo !== 'FREE')
   const basico =
     planos.find((p) => p.codigo === 'BASICO') ??
@@ -72,21 +79,21 @@ export default function Inicio({
           <p className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[11px] font-semibold leading-snug text-accent-200 sm:text-[12px]">
             <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent-400" aria-hidden="true" />
             <span className="truncate sm:whitespace-normal">
-              Estudo por banca e certame · questões comentadas
+              Estudo por banca e certame · provas oficiais da FGV
             </span>
           </p>
 
           <h1 className="mt-4 max-w-3xl text-[30px] font-extrabold leading-[1.15] tracking-tight sm:mt-5 sm:text-4xl lg:text-[44px]">
             Quebre a banca com{' '}
             <span className="text-accent-300">
-              {totalQuestoes > 0 ? totalQuestoes.toLocaleString('pt-BR') : '1.000'} questões
+              {totalQuestoes > 0 ? fmt(totalQuestoes) : 'milhares de'} questões
             </span>{' '}
-            comentadas e um tutor que explica cada resposta.
+            de prova real e um tutor que explica cada resposta.
           </h1>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-brand-100 sm:text-base lg:text-[17px]">
-            Banco de questões organizado por banca e certame, com comentário fundamentado artigo
-            por artigo, simulados cronometrados e um tutor de IA que responde só sobre a questão da
-            tela.
+            Provas oficiais da FGV organizadas por certame, questões autorais com comentário
+            fundamentado artigo por artigo, simulados cronometrados e um tutor de IA que responde só
+            sobre a questão da tela.
           </p>
 
           <div className="mt-6 flex flex-col gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-3">
@@ -108,10 +115,10 @@ export default function Inicio({
           </div>
 
           <dl className="mt-8 grid max-w-2xl grid-cols-2 gap-2.5 sm:mt-10 sm:grid-cols-4 sm:gap-4">
-            <Numero valor={totalQuestoes > 0 ? String(totalQuestoes) : '1.004'} rotulo="questões" />
-            <Numero valor="524" rotulo="assuntos" />
-            <Numero valor="3" rotulo="certames" />
-            <Numero valor="100%" rotulo="comentadas" />
+            <Numero valor={totalQuestoes > 0 ? fmt(totalQuestoes) : '—'} rotulo="questões" />
+            <Numero valor={resumo ? fmt(resumo.provasOficiais) : '—'} rotulo="de provas oficiais" />
+            <Numero valor={resumo ? fmt(resumo.comentadas) : '—'} rotulo="comentadas" />
+            <Numero valor={resumo ? fmt(resumo.certames) : '—'} rotulo="certames" />
           </dl>
         </div>
       </section>
@@ -266,7 +273,7 @@ export default function Inicio({
               <h3 className="text-sm font-bold text-ink-900">Grátis</h3>
               <p className="mt-2 text-2xl font-extrabold text-ink-900">R$ 0</p>
               <ul className="mt-3 space-y-1.5 text-sm text-ink-600">
-                <li>• 10 questões por dia após criar a conta</li>
+                <li>• 20 questões por dia após criar a conta</li>
                 <li>• prática aberta: 1 matéria, 10 questões</li>
                 <li>• comentário e gabarito</li>
               </ul>

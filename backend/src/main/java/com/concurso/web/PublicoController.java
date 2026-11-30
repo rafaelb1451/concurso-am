@@ -54,6 +54,21 @@ public class PublicoController {
         return diagnostico.resumoJson();
     }
 
+    /**
+     * Números reais do banco para a landing (nada de valor fixo no frontend): total, quantas são
+     * de prova oficial, quantas já têm comentário, assuntos e certames.
+     */
+    @GetMapping("/resumo")
+    public Map<String, Object> resumo() {
+        Map<String, Object> r = new LinkedHashMap<>();
+        r.put("questoes", questoes.countByAtivaTrue());
+        r.put("provasOficiais", questoes.countByAtivaTrueAndOrigem(com.concurso.domain.Origem.PROVA));
+        r.put("comentadas", questoes.countComentadasAtivas());
+        r.put("assuntos", questoes.countAssuntosAtivos());
+        r.put("certames", questoes.countCertamesAtivos());
+        return r;
+    }
+
     /** Matérias disponíveis para a prática gratuita, com a quantidade de questões. */
     @GetMapping("/materias")
     public List<Map<String, Object>> materias() {

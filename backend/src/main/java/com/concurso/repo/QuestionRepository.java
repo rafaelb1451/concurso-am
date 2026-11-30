@@ -27,6 +27,23 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
 
     long countByAtivaTrue();
 
+    long countByAtivaTrueAndOrigem(com.concurso.domain.Origem origem);
+
+    @Query("select count(q) from Question q where q.ativa = true and q.explicacao is not null and trim(q.explicacao) <> ''")
+    long countComentadasAtivas();
+
+    @Query("select count(distinct q.assunto) from Question q where q.ativa = true")
+    long countAssuntosAtivos();
+
+    /** Certames com pelo menos uma questão ativa. */
+    @Query(value = """
+            SELECT COUNT(DISTINCT qc.concurso)
+            FROM question_concursos qc
+            JOIN questions q ON q.id = qc.question_id
+            WHERE q.ativa = TRUE AND qc.concurso IS NOT NULL AND TRIM(qc.concurso) <> ''
+            """, nativeQuery = true)
+    long countCertamesAtivos();
+
     @Query(value = """
             SELECT COUNT(DISTINCT q.id)
             FROM questions q

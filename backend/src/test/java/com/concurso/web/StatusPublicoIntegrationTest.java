@@ -50,6 +50,23 @@ class StatusPublicoIntegrationTest {
     }
 
     @Test
+    void resumoTrazNumerosReaisComAsProvasOficiais() throws Exception {
+        HttpResponse<String> resposta = get("/api/publico/resumo");
+
+        assertEquals(200, resposta.statusCode());
+        java.util.Map<String, Long> n = new java.util.HashMap<>();
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"(\\w+)\":(\\d+)").matcher(resposta.body());
+        while (m.find()) {
+            n.put(m.group(1), Long.parseLong(m.group(2)));
+        }
+        // as provas oficiais do seed-extra precisam chegar ao banco (antes ficavam de fora por falta de assunto)
+        assertTrue(n.getOrDefault("provasOficiais", 0L) > 1500, "provas oficiais no banco: " + n);
+        assertTrue(n.get("questoes") >= n.get("provasOficiais"));
+        assertTrue(n.get("comentadas") <= n.get("questoes"));
+        assertTrue(n.getOrDefault("certames", 0L) > 3, "certames com questão ativa: " + n);
+    }
+
+    @Test
     void statusNaoVazaSegredo() throws Exception {
         String corpo = get("/api/publico/status").body().toLowerCase();
 

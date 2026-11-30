@@ -3,7 +3,8 @@
 Plataforma de questões para os concursos de **Soldado PM-AM** e **Investigador PC-AM**, no estilo da
 banca **FGV**. O nome é **QB de "Quebrando a Banca"** — não de "question bank".
 
-Banco atual: **1.004 questões** (PM-AM 602, PC-AM 739), **524 assuntos**, todas com comentário.
+Banco ativo (30/11/2026): **~3.260 questões** — 1.992 de **prova oficial FGV** (29 cadernos, ainda
+sem comentário) e 1.268 autorais comentadas. Números reais: `GET /api/publico/resumo`.
 
 ## Identidade visual
 
@@ -101,6 +102,13 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   JSON, o `SeedLoader` assume os dois.
 - `Attempt` = cada resposta dada; alimenta `/api/desempenho` e a evolução diária.
 - O seed só roda com a tabela vazia — reiniciar não duplica.
+- **Provas oficiais entram pelo `seed-extra.json`**, e toda questão precisa de `assunto` — sem ele o
+  `ImportService` recusa em silêncio (foi assim que 2.033 questões de prova ficaram fora do banco até
+  30/11). Depois de extrair um caderno, rodar nesta ordem:
+  `node tools/limpar-rodape.mjs gravar` (rodapé/cabeçalho do PDF grudado na alternativa),
+  `node tools/corrigir-colagem.mjs gravar` (palavras coladas pela extração) e
+  `node tools/classificar-provas.mjs gravar` (matéria/assunto por palavra-chave + órgão/cargo/ano).
+  O `RevisaoLoaderTest` importa os dois seeds e falha se qualquer questão for recusada.
 - `tools/consolidar-seed.py` regenera o `seed-completo.json` a partir de `backend/lotes/*.json`.
   **Rodar de novo a cada lote novo.**
 - **Só o `seed-extra.json` chega a um banco já populado (produção):** o `SeedExtraLoader` roda em

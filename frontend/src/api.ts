@@ -307,6 +307,15 @@ export interface MateriaResumo {
   questoes: number
 }
 
+/** Números reais do banco para a landing (GET /api/publico/resumo). */
+export interface ResumoBanco {
+  questoes: number
+  provasOficiais: number
+  comentadas: number
+  assuntos: number
+  certames: number
+}
+
 export interface QuestaoPublica {
   id: number
   materia: string
@@ -328,6 +337,7 @@ export interface RespostaPublica {
 export const api = {
   // ---------------------------------------------------------------- pratica gratis
   publicoMaterias: () => get<MateriaResumo[]>('/publico/materias'),
+  publicoResumo: () => get<ResumoBanco>('/publico/resumo'),
   publicoQuestoes: (materia: string, quantidade = 10) =>
     get<QuestaoPublica[]>('/publico/questoes' + qs({ materia, quantidade })),
   publicoResponder: (questaoId: number, alternativa: number) =>

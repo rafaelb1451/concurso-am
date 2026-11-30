@@ -108,7 +108,12 @@ class RevisaoLoaderTest {
             try (var in = new DefaultResourceLoader().getResource(arquivo).getInputStream()) {
                 seed = new ObjectMapper().readValue(in, QuestionPayload[].class);
             }
-            new com.concurso.service.ImportService(questions).importar(List.of(seed));
+            var report = new com.concurso.service.ImportService(questions).importar(List.of(seed));
+            // duplicata é o caso normal; qualquer outro erro é questão que nunca chega ao banco
+            // (foi assim que 2.033 questões de prova ficaram de fora por falta de assunto)
+            List<String> recusadas = report.erros().stream().filter(e -> !e.contains("ja existe")).toList();
+            assertEquals(List.of(), recusadas.stream().limit(5).toList(),
+                    arquivo + ": " + recusadas.size() + " questões recusadas na importação");
         }
         java.util.Map<Long, Integer> gabaritoAntes = new java.util.HashMap<>();
         questions.findAll().forEach(q -> gabaritoAntes.put(q.getId(), q.getCorreta()));
