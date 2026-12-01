@@ -7158,6 +7158,781 @@
   "explicacao": "Gabarito: Certo. O Código de Ética (Res. Confea 1.002/2002) veda prestar de má-fé orientação, proposta, prescrição técnica ou qualquer ato profissional que possa resultar em dano ao ambiente natural, à saúde humana ou ao patrimônio cultural."
  },
  {
+  "hash": "ac21309aefe9ce74a68d1e0fa4f5a9e2",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Desde a Lei 8.195/1991, os presidentes do CONFEA e dos CREAs são eleitos pelo voto direto e secreto dos profissionais registrados e em dia com o Sistema. No texto original da Lei 5.194/1966 (art. 37, a), o presidente do CREA era eleito pelos membros do Conselho."
+ },
+ {
+  "hash": "d17b1adf59dd81286a51c3aaa5484868",
+  "correta": 1,
+  "explicacao": "Gabarito: B. II e III correspondem ao art. 2º, b e c, da Lei 5.194/1966 (diploma estrangeiro revalidado e registrado ou convênio de intercâmbio; estrangeiros contratados com título registrado temporariamente, a critério dos Conselhos). I está errada: o art. 2º, a, exige diploma de escola “oficial ou reconhecida” — e não “reconhecida ou não”."
+ },
+ {
+  "hash": "2f637a849967188cc6b5b16132938578",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 53 da Lei 5.194/1966 (e art. 27, l), os representantes dos Conselhos Federal e Regionais reúnem-se pelo menos uma vez por ano para estudar e estabelecer providências que assegurem ou aperfeiçoem a aplicação da lei."
+ },
+ {
+  "hash": "5340eae243f8a889abc5624890f39adf",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 6º, c, da Lei 5.194/1966, exerce ilegalmente a profissão o profissional que emprestar seu nome a pessoas, firmas ou empresas executoras de obras e serviços sem sua real participação nos trabalhos — não há exceção."
+ },
+ {
+  "hash": "18c910c9bcf92509e8688cd697733452",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 43 da Lei 5.194/1966, o mandato dos conselheiros regionais é de 3 anos e se renova anualmente pelo terço de seus membros."
+ },
+ {
+  "hash": "7f4618fb1ca856be5008cd1ac327132b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 26 da Lei 5.194/1966, o Conselho Federal (CONFEA) é a instância superior da fiscalização do exercício profissional da engenharia, da arquitetura e da agronomia."
+ },
+ {
+  "hash": "b3419c8460b0d09596284235c5184810",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 50 da Lei 5.194/1966, o conselheiro federal ou regional que, durante 1 ano, faltar sem licença prévia a 6 sessões, consecutivas ou não, perde automaticamente o mandato, que passa ao suplente."
+ },
+ {
+  "hash": "3d96c6e555327b4db273a3ed4c0c506e",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. As Câmaras Especializadas julgam e decidem os assuntos de fiscalização e as infrações ao Código de Ética (art. 45 da Lei 5.194/1966), cabendo-lhes julgar as infrações e aplicar penalidades e multas (art. 46, b e c). A decisão é válida, sujeita a recurso ao CREA."
+ },
+ {
+  "hash": "93a0321bcc97b76c95105d22aa0a5952",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 75 da Lei 5.194/1966, o cancelamento do registro ocorre por má conduta pública e escândalos praticados pelo profissional ou por sua condenação definitiva por crime considerado infamante. Infrações ao Código de Ética são punidas com advertência reservada ou censura pública (art. 72)."
+ },
+ {
+  "hash": "8493a6e4815669d7942008799e1a4b4b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 56, § 1º, da Lei 5.194/1966, a expedição da carteira profissional fica sujeita à taxa arbitrada pelo Conselho Federal."
+ },
+ {
+  "hash": "d17359c4305f263840b2f62dbdf5473e",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 6º, c, da Lei 5.194/1966, o profissional que empresta seu nome a empresas executoras sem real participação nos trabalhos EXERCE ILEGALMENTE a profissão."
+ },
+ {
+  "hash": "09efa079b122bedb42179fcda0286307",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 27, p, da Lei 5.194/1966, cabe ao CONFEA (e não ao Conselho Regional) fixar e alterar as anuidades, emolumentos e taxas pagas pelos profissionais e pessoas jurídicas."
+ },
+ {
+  "hash": "e7198b158020d162376bf9121daf2f47",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Pelo art. 6º, d, da Lei 5.194/1966, exerce ilegalmente a profissão o profissional que, suspenso de seu exercício, continue em atividade."
+ },
+ {
+  "hash": "8831a03b0c69fd054532af4a2d5d1274",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 36 da Lei 5.194/1966 (red. Lei 6.619/1978), os CREAs recolhem ao CONFEA sua quota de participação até o dia 30 do mês subsequente ao da arrecadação — não por trimestre."
+ },
+ {
+  "hash": "07818f3043416d053ae1f3fd5204a0f2",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 63, § 2º, da Lei 5.194/1966 (red. Lei 6.619/1978): o pagamento da anuidade após 31 de março tem acréscimo de 20% de mora, quando feito no mesmo exercício."
+ },
+ {
+  "hash": "f64e4fdbf40c24fbb4807ed09011e752",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Pelos arts. 55, 58 e 59 da Lei 5.194/1966, o profissional e a empresa devem estar registrados no CREA da região onde atuam ou, se registrados em outra região, visar ali o registro. O art. 69 também exige quitação ou visto do CREA da jurisdição da obra nas licitações."
+ },
+ {
+  "hash": "1c8ba82fdc433d92acbc35a07be8a8a7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A obrigação de placas visíveis e legíveis durante a execução de obras, com o nome do autor e coautores do projeto e dos responsáveis pela execução, está no art. 16 da Lei 5.194/1966."
+ },
+ {
+  "hash": "32b6f633d018e483ae198f3b8a6376ea",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O CONFEA é a instância superior da fiscalização do exercício profissional (art. 26 da Lei 5.194/1966), baixa as resoluções que regulamentam a lei (art. 27, f) e julga em última instância (art. 27, c e e). Os CREAs são órgãos regionais de fiscalização."
+ },
+ {
+  "hash": "fac27b20a4b89df5c44163888153417e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 34, r, da Lei 5.194/1966, cabe ao CREA registrar as tabelas básicas de honorários elaboradas pelos órgãos de classe. Publicar relação de escolas e profissionais (A), relacionar cargos que exigem o título (C) e baixar resoluções (D) são atribuições do CONFEA (art. 27, j, g e f)."
+ },
+ {
+  "hash": "7ba7a271ddbf5ccc5bcd13e4dbf7e0c0",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 27, i, da Lei 5.194/1966, o CONFEA deve enviar aos CREAs cópia do expediente encaminhado ao Tribunal de Contas até 30 dias após a remessa."
+ },
+ {
+  "hash": "8042553ee7a5f6b1f8b5f4a2b0b5129a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 43 da Lei 5.194/1966, o mandato dos conselheiros regionais é de 3 anos, com renovação anual de 1/3 dos membros."
+ },
+ {
+  "hash": "d9bf8e7cf9408a9bb5cc66bb8c9223a7",
+  "correta": 1,
+  "explicacao": "Gabarito: B. As Câmaras Especializadas APLICAM as penalidades e multas (art. 46, c, da Lei 5.194/1966); não apenas as recomendam. As demais são atribuições do art. 46: julgar infrações à lei e ao Código de Ética, apreciar pedidos de registro e elaborar normas de fiscalização."
+ },
+ {
+  "hash": "f47e355cc2934c545baa85b928bae997",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 64 da Lei 5.194/1966, é cancelado automaticamente o registro de quem deixar de pagar a anuidade durante 2 anos (24 meses) consecutivos, sem prejuízo da cobrança da dívida."
+ },
+ {
+  "hash": "98dac0cfc5282f2e1f5990d10c8510fd",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 72 da Lei 5.194/1966, as penas de advertência reservada e de censura pública aplicam-se aos profissionais que deixarem de cumprir disposições do Código de Ética, conforme a gravidade e a reincidência."
+ },
+ {
+  "hash": "b81c614d2da9552fdbd057fa341c0d25",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 16 da Lei 5.194/1966, as placas devem conter o nome do autor e coautores do projeto, em todos os seus aspectos técnicos e artísticos, e o dos responsáveis pela execução dos trabalhos."
+ },
+ {
+  "hash": "45cd6890b03a675f91e1884a320ac5d1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 6º, c, da Lei 5.194/1966, exerce ilegalmente a profissão o profissional que empresta seu nome a empresas executoras de obras e serviços sem real participação nos trabalhos. As demais situações não estão no rol do art. 6º."
+ },
+ {
+  "hash": "e632abefdff3f4ebd10ddb7843b4ec16",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 45 da Lei 5.194/1966: as Câmaras Especializadas julgam e decidem os assuntos de fiscalização de suas especializações e as infrações ao Código de Ética."
+ },
+ {
+  "hash": "856348f681b464a846547f8def41172d",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Pelo art. 72 da Lei 5.194/1966, as penas de advertência reservada e de censura pública são aplicáveis aos profissionais que deixarem de cumprir o Código de Ética — o que inclui os engenheiros de segurança do trabalho, registrados no Sistema."
+ },
+ {
+  "hash": "ea8ebbcd519871dbf8da83548ae03cc4",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Pelo art. 75 da Lei 5.194/1966 (e Res. Confea 1.090/2017), a má conduta pública, os escândalos e a condenação definitiva por crime infamante podem levar, após processo com defesa, ao cancelamento do registro."
+ },
+ {
+  "hash": "59f368122285175c53cf9857803665f3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. B é a incorreta: o CONFEA não “estipula valores de referência das multas”; os valores das multas são fixados pela própria Lei 5.194/1966 (art. 73, com base no valor de referência do Poder Executivo). A reproduz o art. 27, n; C, o art. 34, d; D, o art. 46, b; e E, o art. 45."
+ },
+ {
+  "hash": "4a45dbd617334d7a4a78bfe1fecb3ca1",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 2º da Lei 5.194/1966 assegura o exercício aos diplomados em escola superior oficial ou reconhecida no País (B), aos diplomados no exterior com diploma revalidado ou amparados por convênio (D) e aos estrangeiros contratados com registro temporário (A). Diploma técnico de nível médio não habilita ao exercício da engenharia (C)."
+ },
+ {
+  "hash": "42a1531dd71e6b51ff6772953960e489",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A é a incorreta: pelo art. 17 da Lei 5.194/1966, os direitos de autoria de um plano ou projeto, respeitadas as relações contratuais expressas, são do PROFISSIONAL que o elaborou. B reproduz o art. 1º; C, os arts. 1º e 2º da Lei 6.496/1977; e D, o art. 16."
+ },
+ {
+  "hash": "474f05dea991a695169334d666e546a6",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Só III está incorreta: pelo art. 61 da Lei 5.194/1966, quando os serviços forem executados longe da sede, a entidade DEVERÁ manter, junto a cada serviço, um profissional habilitado naquela jurisdição. II reproduz o art. 56, § 2º (a carteira substitui o diploma, vale como identidade e tem fé pública)."
+ },
+ {
+  "hash": "1cc8a95b6ec42825206268c06c14407b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 55 da Lei 5.194/1966, os profissionais só podem exercer a profissão após o registro no CREA da jurisdição de sua atividade. Atuar fora das atribuições é exercício ilegal (art. 6º, b) (A); a infração não depende de dano (B); o diploma sem registro não basta (D); e atividades de engenharia não são delegadas a quem não tem habilitação (E)."
+ },
+ {
+  "hash": "36682f69a2dbda9a00acc269816b94b5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 1º da Lei 5.194/1966 lista: aproveitamento e utilização de recursos naturais; meios de locomoção e comunicações; edificações, serviços e equipamentos urbanos, rurais e regionais; instalações e meios de acesso a costas, cursos e massas de água e extensões terrestres; e desenvolvimento industrial e agropecuário. Levantamento de acervos patrimoniais e haveres e obrigações não está no rol."
+ },
+ {
+  "hash": "5aff480ef6d37997dad0e3cc30d67c71",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo o gabarito, a hipótese é a do profissional que atua sem registro no CREA competente, exigido pelo art. 55 da Lei 5.194/1966 (e art. 6º, a). Atenção: atuar fora das atribuições do registro também é exercício ilegal (art. 6º, b), mas a banca apontou a falta de registro como resposta. Pós-graduação (A) e vínculo público (C) não são exigências."
+ },
+ {
+  "hash": "7c5ce92a60dbcb8560b40e72bcbbd204",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C reproduz o art. 55 da Lei 5.194/1966. O art. 6º, a, alcança serviço público OU privado (A); quem atua em outra região deve visar o registro (art. 58) (B); só está no legítimo exercício quem está em dia com a anuidade (art. 67) (D); e as empresas só iniciam atividades após o registro no CREA (art. 59) (E)."
+ },
+ {
+  "hash": "bc7c720931454f86099b98992103de48",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 1º da Lei 5.194/1966 caracteriza as profissões pelas realizações de interesse social e humano que importem em empreendimentos como o aproveitamento e a utilização de recursos naturais. As demais alternativas descrevem atividades de gestão, política pública ou fiscalização tributária, que não constam do artigo."
+ },
+ {
+  "hash": "abdcde56b968f2ed31c695fbfb18439c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o gabarito, só a afirmativa I está correta. III está errada: o engenheiro ocupante de cargo público também precisa de registro no CREA para exercer atividade técnica (art. 55 da Lei 5.194/1966; o art. 12 exige profissionais habilitados nos cargos públicos que demandam conhecimentos de engenharia). A afirmativa II também contraria a lei, segundo o gabarito."
+ },
+ {
+  "hash": "293a9573987012566d046bb47605c776",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 55 da Lei 5.194/1966, os profissionais habilitados, inclusive o engenheiro agrônomo, só podem exercer a profissão após o registro no Conselho Regional (Sistema Confea/Crea)."
+ },
+ {
+  "hash": "85986a12c2b403c581a94671115c4edf",
+  "correta": 2,
+  "explicacao": "Gabarito: C. 1 e 3 estão corretas; 3 reproduz o art. 17 da Lei 5.194/1966 (direitos de autoria do profissional que elabora o projeto, respeitadas as relações contratuais). Segundo o gabarito, a afirmativa 2 contraria a lei."
+ },
+ {
+  "hash": "d0bd3de63e17b668616ae329772ca812",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 27, j, da Lei 5.194/1966, cabe ao CONFEA publicar anualmente a relação de títulos, cursos e escolas de ensino superior e, periodicamente, a de profissionais habilitados. Criar inspetorias (A), Câmaras Especializadas (B), julgar em grau de recurso penalidades e multas (C) e organizar a fiscalização (E) são atribuições dos CREAs (art. 34)."
+ },
+ {
+  "hash": "629742b5d63aea1eafa252e93c796e7e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C corresponde aos arts. 6º, a, e 55 da Lei 5.194/1966: exercer a profissão sem registro no CREA é exercício ilegal. O título é reservado aos diplomados (art. 3º) (A); organizações com seção técnica devem registrar-se (art. 60) (B); o profissional responde pessoalmente por seus trabalhos (D); e a ART foi criada pela Lei 6.496/1977, sendo obrigatória (E)."
+ },
+ {
+  "hash": "a64574aebed629f36bc75aba2ce250ad",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pela Lei 5.194/1966, o engenheiro responde tecnicamente pelas atividades das áreas de sua formação, nos limites das atribuições do registro; atuar fora delas é exercício ilegal (art. 6º, b). Arquitetura e urbanismo são do arquiteto (A), toda obra exige profissional registrado (B), e parecer jurídico não é atividade de engenharia (E)."
+ },
+ {
+  "hash": "66ff4ef080e01b10cc9a69274c023927",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O Sistema Confea/Crea fiscaliza o exercício das profissões (arts. 24 e 33 da Lei 5.194/1966) e registra profissionais e empresas (arts. 34, h e o, 55 e 59). Alvarás e licenciamento ambiental são de outros órgãos, e o Sistema não legisla nem autoriza a abertura de empresas."
+ },
+ {
+  "hash": "32c028ee9c8edb92473f3ad7b6e5b0a3",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o gabarito (F, F, V, V), as duas últimas afirmativas estão corretas — a última reproduz o art. 13 da Lei 5.194/1966: estudos, plantas, projetos e laudos só podem ser submetidos às autoridades e só têm valor jurídico quando seus autores forem profissionais habilitados. As duas primeiras distorcem a lei."
+ },
+ {
+  "hash": "b1fbf716223b43c38090f466769c3182",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 1º, c, da Lei 5.194/1966, as edificações, serviços e equipamentos urbanos, rurais e regionais, em seus aspectos técnicos e artísticos, caracterizam o exercício das profissões. Gestão administrativa, comércio, auditoria financeira e administração de contratos sem atividade técnica não estão no rol."
+ },
+ {
+  "hash": "867b5cf1cc4b0dcc71bf00407087c5f1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 45 da Lei 5.194/1966, as Câmaras Especializadas julgam e decidem os assuntos de fiscalização de suas especializações e as infrações ao Código de Ética. A é atribuição do CONFEA (art. 27, j); D, do CREA em pleno (art. 34, m); e C descreve a instrução feita pela Comissão de Ética."
+ },
+ {
+  "hash": "0c6d2c1577e5f3145801ff4eeb77d848",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Todas estão corretas: II reproduz o art. 26 da Lei 5.194/1966 (o CONFEA é a instância superior da fiscalização) e III, o art. 7º, b (projeto de explorações de recursos naturais). A afirmativa I também está de acordo com a lei, segundo o gabarito."
+ },
+ {
+  "hash": "253aa73c43cddeb05b119cd531672ce4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. D corresponde ao art. 55 da Lei 5.194/1966. A lei não trata de normas de segurança do trabalho (A); o diploma não basta sem registro (B); a fiscalização regional é feita pelos CREAs (art. 33) (C); e o profissional atua nos limites das atribuições de sua formação (art. 6º, b) (E)."
+ },
+ {
+  "hash": "553b0f3bcafb982e174b862ca2bb83d4",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 37, a, da Lei 5.194/1966, o presidente do Conselho Regional tem mandato de 3 (três) anos. (Desde a Lei 8.195/1991, ele é eleito pelo voto direto dos profissionais registrados.)"
+ },
+ {
+  "hash": "5e3f880c2096d2f78a134f221d3d7d78",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Pelo art. 18 da Lei 5.194/1966, as alterações do projeto ou plano original só podem ser feitas pelo profissional que o elaborou; se ele estiver impedido ou se recusar a colaborar, comprovada a solicitação, outro profissional habilitado pode fazê-las, assumindo a responsabilidade pelo projeto modificado."
+ },
+ {
+  "hash": "c1805a7ff543b100f374a9ff9963075a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 64 da Lei 5.194/1966, é cancelado automaticamente o registro de quem deixa de pagar a anuidade por 2 anos consecutivos, sem prejuízo da cobrança da dívida. Quem não está em dia não está no legítimo exercício da profissão (art. 67) (A), e as penalidades de B, C e D não estão na lei."
+ },
+ {
+  "hash": "965a2489d3d11799c949e652a1816a08",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 27, e, da Lei 5.194/1966, cabe ao CONFEA julgar em última instância os recursos sobre registros, decisões e penalidades impostas pelos CREAs. A, B e D são atribuições dos Conselhos Regionais (art. 34, h, f e d), e o Sistema não elabora projetos (E)."
+ },
+ {
+  "hash": "e20083d762c4b044356fb608332dac26",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 1º da Lei 5.194/1966 lista recursos naturais, locomoção e comunicações, edificações e equipamentos urbanos, rurais e regionais, acesso a costas e massas de água e desenvolvimento industrial e agropecuário. Educação, saúde e segurança não estão no rol."
+ },
+ {
+  "hash": "ce71faacca6c357fdbb6aa5981ecac6d",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 13 da Lei 5.194/1966: estudos, plantas, projetos, laudos e outros trabalhos de engenharia, públicos ou particulares, só podem ser submetidos às autoridades e só têm valor jurídico quando seus autores forem profissionais habilitados."
+ },
+ {
+  "hash": "9424013a3448e4dc9bbd1936cc033ae2",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Todos os itens estão no art. 1º da Lei 5.194/1966: aproveitamento e utilização de recursos naturais; meios de locomoção e comunicações; edificações, serviços e equipamentos urbanos, rurais e regionais; instalações e meios de acesso a costas, cursos e massas de água e extensões terrestres; e desenvolvimento industrial e agropecuário."
+ },
+ {
+  "hash": "147e87716ca8937a591a4f59c5b38639",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelos arts. 2º, a, e 55 da Lei 5.194/1966, exerce legalmente a profissão quem tem diploma de escola superior oficial ou reconhecida no País e está registrado no CREA. Emprestar o nome (A), atuar sem registro (D) e fora das atribuições (E) são exercício ilegal (art. 6º), e o diploma estrangeiro precisa ser revalidado (art. 2º, b) (C)."
+ },
+ {
+  "hash": "3ec0de643e5f3f59b02b4b5310f27b16",
+  "correta": 3,
+  "explicacao": "Gabarito: D. D reproduz o art. 45 da Lei 5.194/1966. A remuneração inicial mínima é de 6 vezes o salário-mínimo (art. 82) (A); os representantes das escolas no CONFEA são eleitos por maioria ABSOLUTA (art. 31) (B); e perde o mandato quem falta, em 1 ano, a 6 sessões sem licença, automaticamente (art. 50) (C)."
+ },
+ {
+  "hash": "bb9a35de4a06f657031243405e4ca065",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 71 da Lei 5.194/1966 lista, conforme a gravidade da falta: advertência reservada, censura pública, multa, suspensão temporária do exercício profissional e cancelamento definitivo do registro."
+ },
+ {
+  "hash": "899840895f9a810bb73096ddba720907",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 17 da Lei 5.194/1966, os direitos de autoria de um plano ou projeto, respeitadas as relações contratuais expressas entre o autor e outros interessados, são do profissional que os elaborar."
+ },
+ {
+  "hash": "a74ac9d568e5642b4192cadc0b63aa99",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 4º da Lei 5.194/1966, as qualificações de engenheiro, arquiteto ou engenheiro-agrônomo só podem ser acrescidas à denominação de pessoa jurídica composta exclusivamente de profissionais que possuam tais títulos."
+ },
+ {
+  "hash": "4b20a694070ade71ea59329550be8ae9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Todas são verdadeiras: entre elas, o art. 4º da Lei 5.194/1966 (qualificações de engenheiro só na denominação de pessoa jurídica composta exclusivamente de profissionais com esses títulos) e o art. 18 (alterações do projeto só pelo autor, salvo impedimento ou recusa)."
+ },
+ {
+  "hash": "9a05d60ee9dfa7a49bcd2ea84c98865b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C reproduz o art. 2º, b, da Lei 5.194/1966. O exercício exige diploma de escola superior de engenharia, arquitetura ou agronomia oficial ou reconhecida (art. 2º, a), revalidado se estrangeiro; diploma técnico (A), de outra área (B), apenas experiência (D) ou curso não reconhecido (E) não bastam."
+ },
+ {
+  "hash": "8850b2865ec9cc94c0684fe88e3dc0af",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 34, b, da Lei 5.194/1966, cabe aos Conselhos Regionais criar as Câmaras Especializadas para maior eficiência da fiscalização. As inspetorias são criadas pelos CREAs para fiscalizar (art. 34, l, e art. 44)."
+ },
+ {
+  "hash": "aed73fb6300ab3cb49cad39cdc921db0",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 5º da Lei 5.194/1966, só pode ter as palavras engenharia, arquitetura ou agronomia na denominação a firma comercial ou industrial cuja diretoria seja composta, EM SUA MAIORIA, de profissionais registrados nos Conselhos Regionais."
+ },
+ {
+  "hash": "66541cc14c916ed1d2128acdb06ad000",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 64 da Lei 5.194/1966, é automaticamente cancelado o registro do profissional ou da pessoa jurídica que deixar de pagar a anuidade durante 2 (dois) anos consecutivos, sem prejuízo da cobrança da dívida."
+ },
+ {
+  "hash": "c24961e666af293e496eec5f8aa7d4da",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C reproduz o art. 37 da Lei 5.194/1966. Os CREAs PODEM destinar parte da renda líquida das multas ao aperfeiçoamento técnico e cultural dos profissionais (art. 36, parágrafo único) (A); o mandato é de 3 anos, renovado anualmente pelo terço (art. 43) (B); as inspetorias são dos Conselhos Regionais, onde necessárias (art. 44) (D); e os CREAs fiscalizam em suas REGIÕES (art. 33) (E)."
+ },
+ {
+  "hash": "21515b447fc2fc4256e105cf02588846",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 45 da Lei 5.194/1966, as Câmaras Especializadas julgam os assuntos de fiscalização de suas especializações e as infrações do CÓDIGO DE ÉTICA — não do Código Penal, cujo julgamento cabe ao Poder Judiciário."
+ },
+ {
+  "hash": "7250d391682b50c0040a431d5d01f745",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 4º da Lei 5.194/1966: as qualificações de engenheiro, arquiteto ou engenheiro-agrônomo só podem ser acrescidas à denominação de pessoa jurídica composta exclusivamente de profissionais que possuam tais títulos."
+ },
+ {
+  "hash": "84ee845a6d1c7fe3ec3fd1573978a674",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 36, parágrafo único, da Lei 5.194/1966 (red. Lei 6.619/1978), os Conselhos Regionais PODEM destinar parte de sua renda líquida proveniente das multas a medidas de aperfeiçoamento técnico e cultural dos profissionais."
+ },
+ {
+  "hash": "b8dacfb510f118cd74995aa0ae4fdf91",
+  "correta": 1,
+  "explicacao": "Gabarito: B. I, III e IV estão corretas: III reproduz o art. 77 da Lei 5.194/1966 (autos de infração lavrados por funcionários designados pelos CREAs) e IV, o art. 79 (o punido por falta de registro só obtém a carteira após pagar as multas). Segundo o gabarito, a afirmativa II contraria a lei."
+ },
+ {
+  "hash": "875bfd0b7e85bb2db4a3b22a411f0af8",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C reproduz o art. 3º da Lei 5.194/1966. São NULOS de pleno direito os contratos com quem não é legalmente habilitado (art. 15) (A); a indicação das características dos diplomados cabe às congregações das escolas de engenharia, arquitetura e agronomia (art. 10) (B); a diretoria deve ser composta em sua MAIORIA de registrados (art. 5º) (D); e os trabalhos só valem quando os autores forem profissionais HABILITADOS (art. 13) (E)."
+ },
+ {
+  "hash": "1cdea85c7ac942a1e60bcbe62b7e5ec7",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 21 da Lei 5.194/1966: profissionais especializados e legalmente habilitados convocados pelo autor do projeto são havidos como corresponsáveis na parte que lhes diga respeito."
+ },
+ {
+  "hash": "b03b9a0d1e572cfc194db39ce94b976e",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 16 da Lei 5.194/1966 sobre as placas obrigatórias durante a execução de obras, instalações e serviços de qualquer natureza."
+ },
+ {
+  "hash": "3999669f3fad5c26a19eb2e9ca5ffc12",
+  "correta": 4,
+  "explicacao": "Gabarito: E. E é a incorreta: pelo art. 46, f, da Lei 5.194/1966, a Câmara Especializada OPINA sobre assuntos de interesse comum de duas ou mais especializações, encaminhando-os ao CONSELHO REGIONAL, e não ao Federal. As demais são atribuições do art. 46."
+ },
+ {
+  "hash": "e095783b0ff58cd5dca75c799e10f273",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A reproduz o art. 10 da Lei 5.194/1966. Os profissionais que elaboram juntos a concepção geral do projeto são todos coautores (art. 19) (B); quem tem diploma em processamento pode exercer mediante registro provisório (art. 57) (C); as penalidades do art. 71 incluem também censura pública e suspensão (D); e os órgãos regionais de fiscalização são os CREAs (art. 33) (E)."
+ },
+ {
+  "hash": "50638b0b91adf48960dd06de32214826",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 10 da Lei 5.194/1966, cabe às CONGREGAÇÕES das escolas e faculdades de engenharia, arquitetura e agronomia indicar ao Conselho Federal as características dos profissionais por elas diplomados — e não ao Ministro da Educação."
+ },
+ {
+  "hash": "33051cdc83eb4eefcc640e18703cd143",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 26 da Lei 5.194/1966: o CONFEA é a instância superior da fiscalização do exercício profissional da engenharia, da arquitetura e da agronomia."
+ },
+ {
+  "hash": "cf56c24e643d2fab0ad90a0df258dd4f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 82 da Lei 5.194/1966 (mantido pelo Congresso após veto) dispõe que as remunerações iniciais dos engenheiros, arquitetos e engenheiros-agrônomos não podem ser inferiores a 6 vezes o salário-mínimo da respectiva região."
+ },
+ {
+  "hash": "ce6a23b6324578cd49b1efdd2015356b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o gabarito, I e III estão corretas — III reproduz o art. 6º, c, da Lei 5.194/1966 (empréstimo do nome). II e IV distorcem o art. 6º: o exercício ilegal é incumbir-se de atividades ESTRANHAS às atribuições do registro (alínea b) e continuar em atividade estando SUSPENSO (alínea d)."
+ },
+ {
+  "hash": "62be069f5f01ab692989b90cfaf74c3e",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 29 da Lei 5.194/1966, o CONFEA é constituído por 18 membros BRASILEIROS, diplomados em engenharia, arquitetura ou agronomia e habilitados — não estrangeiros."
+ },
+ {
+  "hash": "7aa0d54b91b5059c6cdb19b7d51112d8",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 15 da Lei 5.194/1966, são NULOS DE PLENO DIREITO (e não apenas anuláveis por iniciativa do CONFEA) os contratos de engenharia, arquitetura ou agronomia firmados com pessoa física ou jurídica não legalmente habilitada."
+ },
+ {
+  "hash": "0398a3974fa7505a3365a9685d0999c5",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 20 da Lei 5.194/1966, os profissionais que colaboram em parte do projeto devem ser mencionados como autores dessa parte, sendo necessário que todos os documentos relativos ao projeto (plantas, desenhos, cálculos, pareceres etc.) SEJAM por eles assinados."
+ },
+ {
+  "hash": "d5ab8fe4b115f438c7bc3c56cf145a11",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 32 da Lei 5.194/1966, os mandatos dos membros do Conselho Federal e do Presidente são de 3 (três) anos."
+ },
+ {
+  "hash": "b9bff262f527d7e810ad4c50942676db",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelas Leis 5.194/1966 e 12.378/2010, o exercício da engenharia e da arquitetura exige diploma e registro no conselho; quem não é habilitado e as exerce está sujeito a multa e às penalidades da Lei de Contravenções Penais (art. 76 da Lei 5.194/1966)."
+ },
+ {
+  "hash": "74cfe3afe90d7c0a00c0b8d78d36f741",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I e III estão corretas — III reproduz o art. 4º da Lei 5.194/1966. IV está errada: a diretoria da firma com as palavras engenharia, arquitetura ou agronomia na denominação deve ser composta, em sua MAIORIA (e não minoria), de profissionais registrados (art. 5º). Segundo o gabarito, II também está errada."
+ },
+ {
+  "hash": "6f94553d61100763fcd531d352239f6c",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 5º da Lei 5.194/1966: só pode ter as palavras engenharia, arquitetura ou agronomia na denominação a firma cuja diretoria seja composta, em sua maioria, de profissionais registrados nos CREAs."
+ },
+ {
+  "hash": "c39f3883f6cd670670e2b9e47e7eb455",
+  "correta": 4,
+  "explicacao": "Gabarito: E. E reproduz a regra lícita do art. 5º da Lei 5.194/1966 (denominação com “engenharia” para empresa com maioria de diretores registrados). A, B, C e D são as hipóteses de exercício ilegal do art. 6º (falta de registro, atividade estranha às atribuições, empréstimo do nome e atuação durante a suspensão)."
+ },
+ {
+  "hash": "98732f06d850fa2805c71502f9bf24ec",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 14 da Lei 5.194/1966, nos trabalhos gráficos, especificações, orçamentos, pareceres, laudos e atos judiciais ou administrativos são obrigatórios, além da assinatura, o nome da empresa ou instituição interessada, a menção explícita do título do profissional e o número de sua carteira."
+ },
+ {
+  "hash": "bad3baa5ebaec51da298718d08edda9b",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 11 da Lei 5.194/1966, é o CONSELHO FEDERAL que organiza e mantém atualizada a relação dos títulos concedidos pelas escolas e faculdades, com cursos, currículos e características."
+ },
+ {
+  "hash": "010b39b2de567cb3dae236ce55af9003",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 28, I, da Lei 5.194/1966 (red. Lei 6.619/1978), constitui renda do CONFEA 15% do produto da arrecadação dos itens I a V do art. 35, que incluem as anuidades cobradas pelos CREAs."
+ },
+ {
+  "hash": "014beba5e7835dec97adc0fef95e552c",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 12 da Lei 5.194/1966, os cargos e funções públicos que exijam conhecimentos de engenharia, arquitetura e agronomia só podem ser exercidos por profissionais HABILITADOS de acordo com a lei — a formação e o registro não são dispensáveis."
+ },
+ {
+  "hash": "5fcf77123b11274dc776418793e8efc7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 27, g, da Lei 5.194/1966, cabe ao CONFEA relacionar os cargos e funções dos serviços estatais, paraestatais, autárquicos e de economia mista que exigem o título profissional. As demais são atribuições dos CREAs (art. 34, c, f, d e o)."
+ },
+ {
+  "hash": "b7a2d86c73a7a68fbc505e72b6d41652",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Lei 5.194, de 24 de dezembro de 1966, regula o exercício das profissões de engenheiro, arquiteto e engenheiro-agrônomo. A Lei 12.378/2010 regula a arquitetura e cria o CAU; a 9.295/1946 trata da contabilidade; a 9.696/1998, da educação física; e a 7.410/1985, da engenharia de segurança do trabalho."
+ },
+ {
+  "hash": "67623898b02e8a0a9c231eacd8aba6ca",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 25, § 2º, da Lei 5.194/1966, cada unidade da federação só pode ficar na jurisdição de um Conselho Regional (embora um CREA possa abranger mais de um Estado)."
+ },
+ {
+  "hash": "da27a471c0521363c90f14f54caf7ce1",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 56, § 2º, da Lei 5.194/1966, a carteira profissional substitui o diploma, vale como documento de identidade e tem fé pública — em todo o território, não só na região do registro."
+ },
+ {
+  "hash": "8d696ab6db1b33ac75be3c020dfa7066",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 5º da Lei 5.194/1966, só pode ter as palavras engenharia, arquitetura ou agronomia na denominação a firma cuja diretoria seja composta, em sua MAIORIA, de profissionais registrados nos Conselhos Regionais."
+ },
+ {
+  "hash": "ea9eb67d68cbbe5e7be1c00800aaaa0c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 58 da Lei 5.194/1966, o profissional, firma ou organização registrada em um CREA que exercer atividade em outra Região fica obrigado a visar, nela, o seu registro."
+ },
+ {
+  "hash": "12974e2da4bab1fb3b8bcf0f513b180c",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 17 da Lei 5.194/1966: os direitos de autoria de um plano ou projeto, respeitadas as relações contratuais expressas, são do profissional que os elaborar."
+ },
+ {
+  "hash": "1379ff7527c4c3df175e6b783212f675",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o gabarito (V, V, F), as duas primeiras afirmativas reproduzem hipóteses do art. 2º da Lei 5.194/1966. A terceira é falsa: o art. 2º, c, fala em escassez de profissionais e INTERESSE NACIONAL, com títulos registrados TEMPORARIAMENTE — não em interesse internacional ou municipal nem em registro definitivo."
+ },
+ {
+  "hash": "6b77fe7307b3b22f490e24e872ef1bc3",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Os três itens estão no art. 35 da Lei 5.194/1966 (red. Lei 6.619/1978), que lista as rendas dos CREAs: anuidades de profissionais e pessoas jurídicas (I), taxas de expedição de carteiras e documentos (II) e emolumentos sobre registros e vistos (III), além de parte da taxa de ART, multas, doações e subvenções."
+ },
+ {
+  "hash": "1b7be914e5201d3263720504fefdd8b0",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 19 da Lei 5.194/1966, quando a concepção geral de um plano ou projeto é elaborada em conjunto por profissionais habilitados, TODOS são considerados coautores, com os direitos e deveres correspondentes — não só o líder."
+ },
+ {
+  "hash": "0cecb6ebf865fc9eccec53be339e16b4",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 22 da Lei 5.194/1966, o direito de acompanhar a execução da obra é assegurado ao autor do projeto OU A SEUS PREPOSTOS; não se exige atuação pessoal."
+ },
+ {
+  "hash": "5971ed813beb38ed286d4acf93cd331a",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. O art. 2º da Lei 5.194/1966 também assegura o exercício aos diplomados no exterior com diploma revalidado e registrado ou amparados por convênio internacional (alínea b) e aos estrangeiros contratados com títulos registrados temporariamente (alínea c). Não é exclusivo dos diplomados no País."
+ },
+ {
+  "hash": "6922f1ae7c27e1d0ed8e0555d25b5b1a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o gabarito, I, III e IV estão corretas — III (criar Câmaras Especializadas) e IV (organizar o sistema de fiscalização) são atribuições dos CREAs (art. 34, b e f, da Lei 5.194/1966). A afirmativa II atribui ao órgão errado a competência de examinar e decidir em última instância, podendo anular atos contrários à lei, que é do CONFEA (art. 27, c)."
+ },
+ {
+  "hash": "d87f7efec4998762437163604ef95b84",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 34, c, da Lei 5.194/1966, cabe ao CREA examinar reclamações e representações acerca de registros. Os CREAs são órgãos de fiscalização (art. 33) (A); têm várias rendas (art. 35) (C); são formados por brasileiros diplomados e habilitados (art. 37) (D); e a última instância é o CONFEA (art. 27, e) (E)."
+ },
+ {
+  "hash": "9d3fec39aa904d118a7af32c805547c7",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o gabarito, II e III estão corretas — III lista atividades do art. 7º da Lei 5.194/1966, inclusive “qualquer outra atividade que, por sua natureza, se inclua no âmbito de suas profissões” (parágrafo único). IV está errada: o art. 1º fala em realizações de interesse SOCIAL E HUMANO, sem mencionar “econômico”. A afirmativa I também distorce a lei."
+ },
+ {
+  "hash": "a5fae325d72edfe2492706590701ce81",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 29 da Lei 5.194/1966, o CONFEA tem 18 membros: 15 representantes de grupos profissionais — 9 engenheiros (no mínimo 3 modalidades), 3 arquitetos e 3 engenheiros-agrônomos — e 3 representantes das escolas (engenharia, arquitetura e agronomia)."
+ },
+ {
+  "hash": "00f2b36e17a73c57ee864b48d3d97a3a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. II e III estão corretas: mandato de 3 anos com renovação anual de um terço (art. 43 da Lei 5.194/1966) e inspetorias onde necessárias (art. 44). IV está errada: o mandato do presidente do CREA é de 3 anos (art. 37, a). Segundo o gabarito, I também contraria a lei."
+ },
+ {
+  "hash": "d3471fb9c023f6014ef9ca8687402a64",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o gabarito, II e IV estão corretas — IV reproduz o art. 20, parágrafo único, da Lei 5.194/1966: a responsabilidade técnica pela ampliação, prosseguimento ou conclusão de empreendimento cabe ao profissional ou entidade que aceitar o encargo, cabendo ao CONFEA resolver sobre as partes executadas por outros."
+ },
+ {
+  "hash": "908579000e2ec0a1f14645a81d4811f2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o gabarito, I e III estão corretas — III reproduz a composição dos CREAs do art. 37 da Lei 5.194/1966 (presidente com mandato de 3 anos, um representante de cada escola com sede na Região e representantes das entidades de classe registradas)."
+ },
+ {
+  "hash": "b994957422075cf8494d0d60e6f58c28",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o gabarito, I e III estão corretas. IV está errada: pelo art. 65 da Lei 5.194/1966, para o visto, o profissional deve provar ter pago a anuidade na Região de origem ou onde passar a residir — sem a exigência de comprovar “os últimos 5 anos”."
+ },
+ {
+  "hash": "f8bbe2b7e6ac40e42ea1ee0dc9568ef9",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o gabarito, I e III estão corretas — III reproduz o art. 85 da Lei 5.194/1966 (quem contrata estrangeiro com registro temporário deve manter junto a ele assistente brasileiro). IV está errada: o art. 81 proíbe exercer funções eletivas nos Conselhos por mais de DOIS períodos sucessivos, e não em períodos sucessivos."
+ },
+ {
+  "hash": "019d80edbb81fa185b6304bce59d3bcf",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 37 da Lei 5.194/1966, os CREAs são compostos por um presidente eleito, com mandato de 3 anos, um representante de cada escola ou faculdade com sede na Região e representantes diretos das entidades de classe registradas (art. 62). Segundo o gabarito, a primeira afirmativa distorce a regra."
+ },
+ {
+  "hash": "152df933a4b55d31ec2c8b728e2d2f0f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o gabarito, I e IV estão corretas — IV reúne atribuições do CONFEA do art. 27 da Lei 5.194/1966 (relacionar cargos que exigem o título, alínea g, e publicar a relação de títulos, cursos, escolas e profissionais, alínea j)."
+ },
+ {
+  "hash": "1aa4e7ee47727f5a2e5e849e77cc9a99",
+  "correta": 1,
+  "explicacao": "Gabarito: B. B reproduz o art. 56, § 2º, da Lei 5.194/1966. A carteira segue modelo adotado pelo Conselho FEDERAL (art. 56, caput) (A); o registro é no Conselho REGIONAL (art. 55) (C); e a expedição da carteira está sujeita à taxa arbitrada pelo CONFEA (art. 56, § 1º) (D)."
+ },
+ {
+  "hash": "600ade740881b325e2328fef3b731aaf",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 34, r, da Lei 5.194/1966, cabe aos CREAs registrar as tabelas básicas de honorários elaboradas pelos órgãos de classe. As demais são atribuições do CONFEA: julgar em última instância (art. 27, e), normas gerais para regimentos (a), publicar relações de títulos e profissionais (j) e aprovar a proporção das representações (m)."
+ },
+ {
+  "hash": "a2501a3757613ab7b79e799f8ae3f6b3",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 7º, e, da Lei 5.194/1966, a fiscalização de obras e serviços técnicos é atividade do engenheiro. O mesmo artigo inclui cargos em entidades estatais (a), ensino, pesquisa, experimentação e ensaios (d), direção e execução de obras (f e g) e produção técnica especializada, industrial OU AGROPECUÁRIA (h)."
+ },
+ {
+  "hash": "4648a4eb574ecda17377ed7474f0db65",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C é a incorreta: a censura pública é penalidade prevista no art. 71, b, da Lei 5.194/1966, aplicável aos que descumprem o Código de Ética (art. 72). As demais reproduzem os arts. 72, 75, 76 e 71, d."
+ },
+ {
+  "hash": "9cbcc39f9d356a53d6fdd1d7654f3444",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C reproduz o art. 66 da Lei 5.194/1966. A anuidade é obrigatória (art. 63) (A); o cancelamento ocorre após 2 anos sem pagar (art. 64) (B); quem tem o registro cancelado e continua atuando exerce ilegalmente a profissão (art. 64, parágrafo único) (D); e a mora de 20% incide após 31 de março (art. 63, § 2º) (E)."
+ },
+ {
+  "hash": "e90c1904c4cd37d57b6bbc6729ee7497",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o gabarito, I e III estão corretas — III lista hipóteses de exercício ilegal do art. 6º da Lei 5.194/1966, como a do profissional suspenso que continua em atividade. IV está errada: as qualificações de engenheiro só podem ser acrescidas à denominação de pessoa jurídica composta EXCLUSIVAMENTE de profissionais com esses títulos (art. 4º)."
+ },
+ {
+  "hash": "e9f36e66ff9b048018e28da5e589602e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o gabarito, I e II estão corretas — II traz atribuição do CONFEA (publicar relação de títulos, cursos, escolas e profissionais, art. 27, j, da Lei 5.194/1966). IV está errada: a sede dos CREAs será no Distrito Federal, em capital de Estado ou de Território Federal (art. 25, § 3º), e não no município com mais faculdades."
+ },
+ {
+  "hash": "b6a1711f439bbe9996e458b6edb45336",
+  "correta": 1,
+  "explicacao": "Gabarito: B. I e IV estão corretas — IV reproduz o art. 58 da Lei 5.194/1966 (visto em outra Região). III está errada: o art. 83, que vedava concorrência de preço para projetos, foi revogado pela Lei 8.666/1993. Segundo o gabarito, II também está errada."
+ },
+ {
+  "hash": "8126d9bc8cba10f95b2286ecb9ddcc46",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 17 da Lei 5.194/1966, os direitos de autoria de um plano ou projeto, respeitadas as relações contratuais expressas, são do profissional que os elaborar — não do CONFEA, do Sistema ou do CREA."
+ },
+ {
+  "hash": "1123686032d8c88ebdc000511d700f5c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 27, n, da Lei 5.194/1966, cabe ao CONFEA julgar, em grau de recurso, as infrações do Código de Ética Profissional. Julgar em recurso os processos de infração enviados pelas Câmaras (A) e de penalidades e multas (C) e criar inspetorias (B) são atribuições dos CREAs (art. 34, d, e e l)."
+ },
+ {
+  "hash": "8c505b7e1a5b9658294bf4ebe9c934f7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o gabarito, II e III estão corretas — III reproduz o art. 71, parágrafo único, da Lei 5.194/1966 (penalidades impostas pelas Câmaras Especializadas ou, na falta delas, pelos CREAs). IV está errada: as multas não pagas amigavelmente são cobradas por via executiva (art. 78, § 1º), sem previsão de suspensão cautelar até a quitação."
+ },
+ {
+  "hash": "7bc16d0e3b68fbdab6f9729fbee28cfa",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o gabarito, I, III e IV são atribuições do CONFEA — III (aprovar propostas de criação de novos CREAs, art. 27, o) e IV (aprovar a proporção das representações, art. 27, m). II (examinar requerimentos de registro e expedir carteiras) é atribuição dos CREAs (art. 34, h)."
+ },
+ {
+  "hash": "296f39b2af2080b9dde8c5c9a9b2bad3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Atuar fora das atribuições do registro é exercício ilegal (art. 6º, b, da Lei 5.194/1966), punido com multa (art. 73, b); e a infração ao Código de Ética sujeita às penas de advertência reservada ou censura pública (art. 72). Cancelamento, prisão e suspensão de dois anos não são as penas previstas para essa infração."
+ },
+ {
+  "hash": "29bd7dcb281fea536980459367e97950",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo o gabarito (F, F, V), só a última afirmativa é verdadeira: reproduz o art. 56, § 3º, da Lei 5.194/1966 (para emitir a carteira, o CREA exige prova de habilitação e identidade e outros elementos, conforme instruções do CONFEA). As duas primeiras distorcem as regras sobre a carteira profissional."
+ },
+ {
+  "hash": "92ca9e8c9bfbd2f675bfb679575c41f9",
+  "correta": 1,
+  "explicacao": "Gabarito: B. B reproduz o art. 6º, c, da Lei 5.194/1966. Os CREAs fiscalizam o exercício profissional, não orientam a execução técnica das obras (A); a ART não é dispensada por porte (art. 1º da Lei 6.496/1977) (C); e a última instância é o CONFEA (art. 27, c), não o CREA ou as Câmaras (D, E)."
+ },
+ {
+  "hash": "fe62ed592f53814347d5f3bccf123986",
+  "correta": 1,
+  "explicacao": "Gabarito: B. I e III estão corretas — III reproduz o art. 22 da Lei 5.194/1966 (direito do autor ou de seus prepostos de acompanhar a execução). II está errada: os direitos de autoria são do PROFISSIONAL que elaborou o projeto (art. 17), e não da empresa a que ele está vinculado."
+ },
+ {
+  "hash": "7c1195df5e55a84f5b1352b880f67f66",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 1º da Lei 5.194/1966 lista recursos naturais, locomoção e comunicações, edificações e equipamentos urbanos, rurais e regionais, acesso a costas e massas de água e desenvolvimento industrial e agropecuário. “Organização das informações administrativas” não está no rol."
+ },
+ {
+  "hash": "082d218bc8222596f190365a47ea1c12",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C reproduz o art. 55 da Lei 5.194/1966. O empréstimo do nome só é ilícito quando NÃO há real participação nos trabalhos (art. 6º, c) (A); aprovar a criação de novos CREAs é atribuição do CONFEA (art. 27, o) (B); e a carteira SUBSTITUI o diploma (art. 56, § 2º) (D)."
+ },
+ {
+  "hash": "8b7c0c3571fba182248506dc096de056",
+  "correta": 1,
+  "explicacao": "Gabarito: B. B é a incorreta: pelo art. 17 da Lei 5.194/1966, os direitos de autoria, respeitadas as relações contratuais expressas, são do PROFISSIONAL que elaborou o projeto, e não do contratante. A reproduz o art. 18; C, o art. 22; e D, o art. 19."
+ },
+ {
+  "hash": "8b35170aa8e828cebfc38bc2a06485af",
+  "correta": 1,
+  "explicacao": "Gabarito: B. B é a incorreta: pelo art. 56, § 2º, da Lei 5.194/1966, a carteira profissional SUBSTITUI o diploma, vale como documento de identidade e tem fé pública. A reproduz o § 1º; C, o § 3º; e D, o art. 55."
+ },
+ {
+  "hash": "4aaa06be51571939184fb35312771565",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Segundo o gabarito (F, V, F, V, F, V, F, V), as afirmativas verdadeiras reproduzem atribuições dos CREAs do art. 34 da Lei 5.194/1966 — por exemplo, agir com a colaboração das sociedades de classe e das escolas nos assuntos da lei (alínea j) — e as falsas misturam atribuições do CONFEA ou distorcem o texto, como “homologar” medidas que os CREAs apenas sugerem ao Conselho Federal (alínea i)."
+ },
+ {
+  "hash": "3077ae29a42a860587a55e5a51270f68",
+  "correta": 3,
+  "explicacao": "Gabarito: D. D é a incorreta: pelo art. 78, § 1º, da Lei 5.194/1966, não pagas amigavelmente, as multas SÃO cobradas por via executiva, e os autos julgados constituem título de dívida líquida e certa (§ 2º). A reproduz o art. 76; B, o art. 77; e C, o art. 75."
+ },
+ {
+  "hash": "1dece17205cfd284e5f66201ca46a158",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 26 da Lei 5.194/1966, o CONFEA é a instância superior da fiscalização do exercício profissional da engenharia, da arquitetura e da agronomia. O CAU, desde 2010, fiscaliza a arquitetura e o urbanismo (Lei 12.378/2010)."
+ },
+ {
+  "hash": "a3d2aaf759a80ff1e9b45c962858bd48",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 32 da Lei 5.194/1966: mandatos de 3 anos para os membros e o Presidente do Conselho Federal, com renovação anual pelo terço de seus membros."
+ },
+ {
+  "hash": "da15a7bfec69fbbb90ab830398824d5a",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item corresponde ao art. 46, b e c, da Lei 5.194/1966: cabe às Câmaras Especializadas julgar as infrações do Código de Ética e aplicar as penalidades e multas previstas."
+ },
+ {
+  "hash": "40da3d44f45378dcec9b98285b052bec",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 75 da Lei 5.194/1966, a má conduta pública e os escândalos levam ao CANCELAMENTO do registro, e não à suspensão. A suspensão temporária é aplicada na nova reincidência de certas infrações (art. 74)."
+ },
+ {
+  "hash": "48784f7927deda60c7e039b3836e1432",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo parágrafo único do art. 27 da Lei 5.194/1966, nas questões relativas a atribuições profissionais, a decisão do Conselho Federal exige no mínimo 12 (doze) votos favoráveis, e não quinze."
+ },
+ {
+  "hash": "eac0bfbcc0f7486b40a6402b15348adb",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 5º da Lei 5.194/1966, só pode ter as palavras engenharia ou agronomia na denominação a firma comercial ou industrial cuja diretoria seja composta, em sua maioria, de profissionais registrados nos Conselhos Regionais."
+ },
+ {
+  "hash": "df741930c483a0056b324e06724a383b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. D é a incorreta: o art. 6º, c, da Lei 5.194/1966 trata do empréstimo do nome SEM REAL PARTICIPAÇÃO nos trabalhos, e não do valor dos honorários. A, B e C são as hipóteses das alíneas b, d e a do art. 6º."
+ },
+ {
+  "hash": "c754aa6cf978b7fd7a3c9091e41c94ca",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Pelo art. 6º, d, da Lei 5.194/1966, exerce ilegalmente a profissão o profissional que, suspenso de seu exercício, continue em atividade."
+ },
+ {
+  "hash": "c22e366ef7442b0e6120cba4ac24656b",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. Pelo art. 6º, c, da Lei 5.194/1966, exerce ilegalmente a profissão o profissional que empresta seu nome a empresas executoras de obras e serviços sem real participação nos trabalhos. (Hoje os arquitetos são regulados pela Lei 12.378/2010, que tem regra semelhante.)"
+ },
+ {
+  "hash": "d734d9f713d4ee802265bb86488329f0",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. O art. 71 da Lei 5.194/1966 lista: advertência reservada, censura PÚBLICA, multa, suspensão temporária e cancelamento definitivo do registro. Não há “admoestação” nem “censura reservada”."
+ },
+ {
+  "hash": "b1df63fbc3bce5c88a93faee02c71134",
+  "correta": 0,
+  "explicacao": "Gabarito: Certo. O item reproduz o art. 64 da Lei 5.194/1966: o registro é cancelado automaticamente após 2 anos consecutivos sem pagamento da anuidade, sem prejuízo da cobrança da dívida."
+ },
+ {
+  "hash": "e6a99e68c5fd651478553a511cab6d45",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A é a exceção: pelo art. 35, I, da Lei 5.194/1966 (red. Lei 6.619/1978), são renda dos CREAs as anuidades cobradas de profissionais E de pessoas jurídicas. Taxas de carteiras (B), multas (C) e doações, legados, juros e receitas patrimoniais (D) também são rendas dos Regionais."
+ },
+ {
+  "hash": "754427c3ef5dcbf10fe65b3774af9342",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 24 da Lei 5.194/1966, a aplicação da lei e a fiscalização das profissões são exercidas pelo CONFEA e pelos CREAs, organizados de forma a assegurarem UNIDADE DE AÇÃO."
+ },
+ {
+  "hash": "f9d15849227835dab86452b3c5ff6d08",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C é a exceção: o art. 1º, c, da Lei 5.194/1966 fala em edificações, serviços e equipamentos urbanos, rurais e regionais nos seus aspectos TÉCNICOS e artísticos — não comerciais. As demais reproduzem o art. 1º."
+ },
+ {
+  "hash": "6a2b80113b7a6eb76961c97db17c7435",
+  "correta": 2,
+  "explicacao": "Gabarito: C. C corresponde à Lei 8.195/1991 (eleição direta dos presidentes do CONFEA e dos CREAs pelos profissionais em dia). O CONFEA tem 18 membros (art. 29 da Lei 5.194/1966) (A); o mandato é de 3 anos (art. 32) (B); a renovação é pelo terço (art. 32, parágrafo único) (D); e o registro de autoria de projetos é feito pelos CREAs (art. 23) (E)."
+ },
+ {
+  "hash": "fb029cd52d3321df87d82eef090313f8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A reproduz o art. 16 da Lei 5.194/1966: placas com o nome do autor e coautores do projeto e dos responsáveis pela execução, mantidas enquanto durar a obra. B inclui o administrador público; C omite os responsáveis pela execução; e D omite a obrigação de MANUTENÇÃO das placas."
+ },
+ {
+  "hash": "152980be94b156f79895697bd92ffbb0",
+  "correta": 1,
+  "explicacao": "Gabarito: Errado. Pelo art. 29, § 2º, da Lei 5.194/1966, o presidente do Conselho Federal era eleito por maioria ABSOLUTA dentre seus membros — não por maioria simples. Desde a Lei 8.195/1991, a eleição é direta, pelos profissionais registrados."
+ },
+ {
   "hash": "2842723c031fbd8852c3026f6945cd9e",
   "correta": 1,
   "explicacao": "Gabarito: B. Constituição elaborada por quem detém o poder e depois submetida a referendo popular, só para ratificar o projeto, é chamada cesarista (ou bonapartista). Por conciliar correntes políticas opostas, é compromissória; por direcionar políticas públicas para efetivar direitos sociais, é dirigente; por exigir procedimento qualificado só para parte de suas normas (as materialmente constitucionais), é semirrígida; e por seu conteúdo extenso, analítica. As demais erram ao menos uma dessas classificações (de garantia, ortodoxa, pragmática, outorgada, rígida, flexível, sintética)."
