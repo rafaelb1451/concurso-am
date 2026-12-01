@@ -64,5 +64,8 @@
  {"de":"e2221","ate":"e2221","materia":"Controle Interno e Auditoria","assunto":"Controle externo (TCE-AM)"},
  {"de":"e2224","ate":"e2224","materia":"Administração Financeira e Orçamentária","assunto":"Lei de Responsabilidade Fiscal"},
  {"de":"e2225","ate":"e2234","materia":"Controle Interno e Auditoria","assunto":"Auditoria governamental"},
- {"de":"e2248","ate":"e2248","materia":"Administração Financeira e Orçamentária","assunto":"Créditos adicionais"}
+ {"de":"e2248","ate":"e2248","materia":"Administração Financeira e Orçamentária","assunto":"Créditos adicionais"},
+ {"de":"e2087","ate":"e2097","materia":"Direito Processual Civil","assunto":"Direito Processual Civil"},
+ {"de":"e2199","ate":"e2205","materia":"Direito Processual Civil","assunto":"Direito Processual Civil"},
+ {"de":"e2244","ate":"e2244","materia":"Direito Administrativo","assunto":"Terceiro setor (Lei 13.019/2014)"}
 ]

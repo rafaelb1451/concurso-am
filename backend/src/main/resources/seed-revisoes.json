@@ -5233,6 +5233,169 @@
   "explicacao": "Gabarito: B. O proprietário de uma construção-base pode ceder a superfície superior ou inferior para que o titular mantenha unidade distinta (CC, art. 1.510-A). Constituído por título e registrado com matrícula própria, o direito real de laje permite ao titular usar, gozar e dispor da unidade. Não é detenção (A), nem superfície (C), nem direito obrigacional (E), e o próprio Código admite a divisão vertical (D)."
  },
  {
+  "hash": "0323946eb9718a16ad4ae378187ca8a5",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Quem, na ausência do obrigado, presta alimentos a quem os deve receber pode reaver do devedor o que pagou, ainda que ele não ratifique o ato (CC, art. 871): é gestão de negócios, e não sub-rogação no crédito alimentar (C) nem cobrança de direito personalíssimo (A, D). O STJ entende que essa pretensão de reembolso tem natureza pessoal e prescreve em dez anos (art. 205), não no prazo bienal dos alimentos."
+ },
+ {
+  "hash": "8de43af00be6fe238fa15ca9d22bfc90",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O médico, profissional liberal, responde mediante verificação de culpa (CDC, art. 14, § 4º). Já o hospital responde objetivamente pelos defeitos dos serviços que presta, como a infecção ligada ao ambiente e aos cuidados hospitalares (CDC, art. 14), ainda que o cirurgião não seja seu empregado. A responsabilidade não é objetiva para os dois (D), não é subjetiva para o hospital (B), e a infecção pós-operatória não é fortuito externo (E)."
+ },
+ {
+  "hash": "6e9ef125a1bf51add1025ff79a63f480",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O amicus curiae pode ser admitido pelo juiz ou relator de ofício ou a requerimento (CPC, art. 138, caput) (A erra). Ele não pode recorrer, com duas exceções: opor embargos de declaração (§ 1º) e recorrer da decisão que julga o incidente de resolução de demandas repetitivas (§ 3º). Não cabe, portanto, o recurso extraordinário contra o acórdão de mérito (C, D), e o amicus não é assistente litisconsorcial.",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "daff12fa3fa1a347acbc54ac93b9e546",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Embora o art. 1.035, § 5º, do CPC diga que o relator determinará a suspensão dos processos pendentes, o STF fixou que a suspensão não é automática: depende de decisão do relator, que pode modulá-la. Sem essa determinação, o juízo de origem pode prosseguir. A repercussão geral não paralisa automaticamente os feitos (B, D, E), e a suspensão não depende de requerimento da parte (C).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "af91a6f39241ca63583a20a8052a40f7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A presunção de veracidade da alegação de insuficiência vale só para a pessoa natural (CPC, art. 99, § 3º). A pessoa jurídica, com ou sem fins lucrativos, pode obter a gratuidade, mas precisa demonstrar a impossibilidade de arcar com os encargos processuais (Súmula 481 do STJ). Por isso a declaração do contador não basta (A, C), e a gratuidade não é vedada às sociedades limitadas (B) nem transferida aos sócios (E).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "41781a808d2787a74152d20b64344c7f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na ação de reparação de dano sofrido em razão de acidente de veículo, é competente o foro do domicílio do autor ou do local do fato (CPC, art. 53, V), à escolha do autor. A regra vale também contra o Estado, que pode ser demandado no domicílio do autor (art. 52, parágrafo único). A competência territorial é relativa (A), e não há foro obrigatório da capital ou do domicílio do réu (C, D, E).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "ab78781c505b1daa3f22bfca19c1290f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O CPC adota a distribuição dinâmica do ônus da prova: diante de peculiaridades da causa ou maior facilidade de obter a prova do fato contrário, o juiz pode atribuir o ônus de modo diverso, por decisão fundamentada, dando à parte a oportunidade de se desincumbir dele (art. 373, § 1º). Não depende de relação de consumo (C) nem de acordo das partes (E), e não dispensa o contraditório (B).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "fc3b3e214dc739eca7b0dda25e2fb3e7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A liminar possessória é tutela provisória, e cabe agravo de instrumento contra decisão interlocutória que versa sobre tutelas provisórias (CPC, art. 1.015, I). Agravo interno (A) é contra decisão de relator; reclamação (B) e mandado de segurança (C) não substituem o recurso cabível; e a decisão é recorrível de imediato (E).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "2ff7cfbaab995f0fdd0f38d8dd7e38bf",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O comparecimento espontâneo do réu supre a falta ou a nulidade da citação, e o prazo para contestar flui a partir dessa data (CPC, art. 239, § 1º). Luís compareceu por advogado antes mesmo da citação; quarenta dias úteis depois, o prazo de quinze dias já se esgotara, e ele é revel. Não há nova citação a fazer (A, D), o termo inicial não é a juntada do mandado (B), e a revelia produz seus efeitos (E).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "b2cb2c467621fd70ca878ea4da9c1a0e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Publicado o acórdão paradigma do repetitivo, o órgão que proferiu o acórdão recorrido reexamina o recurso anteriormente julgado se o acórdão contrariar a orientação do tribunal superior (CPC, art. 1.040, II): é o juízo de retratação, feito pela própria Câmara, e não pela Presidência (A, E). Não é preciso esperar o trânsito em julgado do paradigma nem provocação do MP (D), e o recurso especial não sobe ao STJ só para aplicar a tese (B).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "b1f85938ac7b9cd2159149fe40cabaa5",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Questão de direito relevante, com grande repercussão social e sem repetição em múltiplos processos, é o cenário do incidente de assunção de competência (CPC, art. 947), que o relator pode propor de ofício (§ 1º) (C erra). O recurso passa ao órgão colegiado indicado pelo regimento, e o acórdão vincula juízes e órgãos fracionários (§ 3º). O IRDR (A) exige multiplicidade de processos, e não há questão constitucional (B).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "ee6d85cf361b38c0874780f7c53dd67a",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A impugnação ao cumprimento de sentença dispensa garantia do juízo (CPC, art. 525, caput) (D), mas o efeito suspensivo exige garantia por penhora, caução ou depósito, fundamentos relevantes e risco de dano grave (§ 6º). O parcelamento do art. 916 não se aplica ao cumprimento de sentença (§ 7º) (A); a intimação pelo advogado é a regra (art. 513, § 2º, I) (C); e o ato praticado antes do início do prazo é tempestivo (art. 218, § 4º) (E).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "1267ff2ae18194fcc220b9634a216a87",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Verificando que a inicial tem defeitos sanáveis, o juiz deve intimar o autor para emendá-la em 15 dias, indicando com precisão o que deve ser corrigido (CPC, art. 321). O valor da causa pode ser corrigido de ofício (art. 292, § 3º) (D), o pedido genérico é admitido em hipóteses legais, como quando não é possível determinar desde logo o dano (art. 324, § 1º) (C), e a falta de indicação sobre a audiência de conciliação não leva ao indeferimento (A).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "c3f9b7dd35afbb49f54cc735a98f7ebc",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A personalidade civil começa com o nascimento com vida, mas a lei põe a salvo, desde a concepção, os direitos do nascituro (CC, art. 2º), e a doação feita a ele vale se aceita por seu representante (art. 542), com efeitos dependentes do nascimento com vida. O nascituro não tem personalidade plena desde a concepção (B), e a doação não é nula por isso (A). Desde o Estatuto da Pessoa com Deficiência, só o menor de 16 anos é absolutamente incapaz (art. 3º), o que afasta D."
+ },
+ {
+  "hash": "389c53f853e636457d11df55ff4ec316",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A cláusula que deixa a uma das partes a fixação unilateral do preço, por critérios internos, sujeita o contrato ao puro arbítrio dela, o que o CC veda (arts. 122 e 489). Mesmo em contratos paritários entre empresas, a liberdade contratual é exercida nos limites da função social e da boa-fé objetiva (arts. 421 e 422), que protegem a confiança legítima dos contratados. A sobrevivência econômica da empresa não valida a cláusula (C), e a nulidade não se convalida pela continuidade do serviço (D)."
+ },
+ {
+  "hash": "4226c9f831b1d7582291a62999ef45ca",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No regime da comunhão parcial, o cônjuge sobrevivente concorre com os descendentes somente se o falecido deixou bens particulares (CC, art. 1.829, I), e o STJ fixou que a concorrência recai só sobre esses bens; nos bens comuns, ela já é meeira. Sendo mãe dos dois filhos, Clara recebe quinhão igual ao de cada um, respeitado o mínimo de um quarto (art. 1.832). Por isso A, C, D e E erram."
+ },
+ {
+  "hash": "01705015a545ff9b835b84cf46aa0c76",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A usucapião é ação real imobiliária, de competência absoluta do foro da situação do imóvel (CPC, art. 47), no caso Codajás, e não do domicílio dos réus (A, B, D, E). Devem ser citados pessoalmente aqueles em cujo nome o imóvel está registrado e os confinantes (art. 246, § 3º), o que forma litisconsórcio passivo necessário entre os irmãos proprietários.",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "72dd8db3f3c7e457822c73899684c12b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A sentença que reconhece a exigibilidade de obrigação de pagar é título executivo judicial (CPC, art. 515, I) e se executa por cumprimento de sentença. O instrumento de transação referendado pela Defensoria Pública é título executivo extrajudicial (art. 784, IV) e se cobra por ação de execução. Não há escolha livre entre as vias (C), e os dois títulos são executivos (D).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "b7df09ec691e647410297110326ae020",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Quando o julgamento da apelação não é unânime, o CPC manda prosseguir a sessão com outros julgadores, em número suficiente para inverter o resultado (art. 942). Na apelação, a técnica se aplica qualquer que seja o resultado, reforma ou manutenção (D erra); a restrição à reforma vale para o agravo de instrumento e para a rescisória (§ 3º). É de aplicação obrigatória e de ofício, sem depender de requerimento (A), e não se supre por votos colhidos depois (B).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "929b47c03c89b9d2b404165096dcb512",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Declarado manifestamente inadmissível o agravo interno com multa, a interposição de qualquer outro recurso fica condicionada ao depósito prévio do valor da multa, ressalvados a Fazenda Pública e o beneficiário da gratuidade, que pagam ao final (CPC, art. 1.021, § 5º). Por isso o recurso especial não pode ser admitido sem o depósito (A, B), e a multa não impede a interposição de recursos (E).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "6e6e8c690752d01a8fbca23a060a1f2d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O mandado de segurança protege direito líquido e certo, demonstrado por prova pré-constituída, sem dilação probatória como perícia e oitiva de testemunhas; sendo necessárias, a inicial é indeferida por não ser caso de mandado de segurança (Lei 12.016/2009, art. 10). Não há conversão para o procedimento comum (A) nem instrução (B, C). A condenação em honorários, porém, é indevida em MS (art. 25), o que afasta D.",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "7f3c4d06544d2a1a4be755bb48a77292",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Sendo necessário, o juiz pode ouvir testemunhas impedidas ou suspeitas, sem compromisso, como informantes, atribuindo a seus depoimentos o valor que mereçam (CPC, art. 447, §§ 4º e 5º). Prints de conversas com autenticidade não contestada são prova documental admissível (C); anulada a sentença por cerceamento, o tribunal só julga o mérito se a causa estiver madura (art. 1.013, § 3º); e a recusa a depor gera a pena de confesso (art. 385, § 1º) (E).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "e0b4e61af542a1f60a65561b9916cd5f",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Havendo pedido expresso para que as intimações saiam em nome de determinado advogado, sua inobservância causa nulidade (CPC, art. 272, § 5º). A parte deve alegar o vício na primeira oportunidade, e o juiz, reconhecendo-o, determina a renovação da intimação, com reabertura do prazo para apelar (art. 272, §§ 8º e 9º). A publicação em nome de outro advogado do escritório não supre a exigência (B, D, E), e não é preciso apelar antes de resolver a nulidade (C).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "9d4626160927c83e1665be692c01fa04",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pela Lei 13.019/2014, a parceria com organização da sociedade civil para finalidade de interesse público e recíproco, proposta pela própria OSC e com transferência de recursos, é formalizada por termo de fomento (art. 2º, VIII). Se a proposta fosse da Administração, seria termo de colaboração (D); sem recursos, acordo de cooperação (E). Convênio (A) ficou restrito a entes públicos e à saúde, e contrato de gestão (C) é próprio das organizações sociais qualificadas.",
+  "materia": "Direito Administrativo",
+  "assunto": "Terceiro setor (Lei 13.019/2014)"
+ },
+ {
+  "hash": "aa4230b8a9dd364d20cd7ba8ad54b833",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O CC admite pluralidade de domicílios: quem tem várias residências onde vive alternadamente, ou vários centros de ocupações, pode ser demandado em qualquer deles (art. 71). O servidor público tem domicílio necessário onde exerce permanentemente suas funções (art. 76), mas isso não exclui os demais, e quanto às relações profissionais o domicílio é o lugar onde a profissão é exercida (art. 72). Por isso não há domicílio exclusivo em Rio Branco (A, B)."
+ },
+ {
   "hash": "2f007cae04dfd259dc560d1670a16cea",
   "correta": 3,
   "explicacao": "Gabarito: D. Pelo art. 6º da Lei 4.950-A/1966, nas atividades com exigência de mais de 6 horas diárias, o salário-base mínimo é calculado sobre o custo da hora fixado no art. 5º, acrescidas de 25% as horas excedentes das 6 diárias. Os demais percentuais não constam da lei."
