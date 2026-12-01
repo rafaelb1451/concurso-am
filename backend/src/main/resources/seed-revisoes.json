@@ -9025,17 +9025,23 @@
  {
   "hash": "18e268adc999e6a0b54158104a22b224",
   "correta": 2,
-  "explicacao": "Gabarito: C. Nos papéis gerenciais de Mintzberg, programar o orçamento da equipe é papel de alocador de recursos; coletar e analisar informações sobre a organização e o ambiente é papel de monitor; e representar a organização em negociação com o sindicato é papel de negociador (C)."
+  "explicacao": "Gabarito: C. Nos papéis gerenciais de Mintzberg, programar o orçamento da equipe é papel de alocador de recursos; coletar e analisar informações sobre a organização e o ambiente é papel de monitor; e representar a organização em negociação com o sindicato é papel de negociador (C).",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
  },
  {
   "hash": "506667bf462c0fbd4429c10109a70db5",
   "correta": 1,
-  "explicacao": "Gabarito: B. Médias diárias: dia 1 = 9,5; dia 2 = 10,5; dia 3 = 10, com média geral 10. Amplitudes: 1, 2 e 3, com amplitude média 2. Os limites do gráfico X-barra são 10 ± A2 · R̄ = 10 ± 0,73 · 2 = 10 ± 1,46, ou seja, 8,54 e 11,46 (B)."
+  "explicacao": "Gabarito: B. Médias diárias: dia 1 = 9,5; dia 2 = 10,5; dia 3 = 10, com média geral 10. Amplitudes: 1, 2 e 3, com amplitude média 2. Os limites do gráfico X-barra são 10 ± A2 · R̄ = 10 ± 0,73 · 2 = 10 ± 1,46, ou seja, 8,54 e 11,46 (B).",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos e qualidade"
  },
  {
   "hash": "eac40903f20906dba2e154ba23552e61",
   "correta": 1,
-  "explicacao": "Gabarito: B. Na hierarquia de Maslow, as necessidades de estima envolvem reconhecimento, status e autoestima, atendidas no trabalho por responsabilidade por resultados, promoções e reconhecimento (B). Cooperação e ambiente participativo atendem necessidades sociais; estabilidade e ambiente seguro, necessidades de segurança."
+  "explicacao": "Gabarito: B. Na hierarquia de Maslow, as necessidades de estima envolvem reconhecimento, status e autoestima, atendidas no trabalho por responsabilidade por resultados, promoções e reconhecimento (B). Cooperação e ambiente participativo atendem necessidades sociais; estabilidade e ambiente seguro, necessidades de segurança.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
  },
  {
   "hash": "91cf71691dd715cd525337ba8fde12d2",
@@ -9470,12 +9476,16 @@
  {
   "hash": "bffbc94c6017f8468a334f77b2fae132",
   "correta": 4,
-  "explicacao": "Gabarito: E. A estrutura divisional organiza a empresa em divisões por produto, cliente ou região, cada uma com seus recursos e responsável por seus resultados. É a mais adequada para maximizar o foco nos resultados das linhas de produtos (E)."
+  "explicacao": "Gabarito: E. A estrutura divisional organiza a empresa em divisões por produto, cliente ou região, cada uma com seus recursos e responsável por seus resultados. É a mais adequada para maximizar o foco nos resultados das linhas de produtos (E).",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional"
  },
  {
   "hash": "147649fcdfce289b6ae31ba51ea718f2",
   "correta": 3,
-  "explicacao": "Gabarito: D. Nos estudos da Universidade de Ohio, a estrutura de iniciação é o grau em que o líder define e estrutura o próprio papel e o dos subordinados na busca dos objetivos (D). A outra dimensão é a consideração, ligada à confiança mútua e ao respeito pelas ideias e sentimentos dos subordinados."
+  "explicacao": "Gabarito: D. Nos estudos da Universidade de Ohio, a estrutura de iniciação é o grau em que o líder define e estrutura o próprio papel e o dos subordinados na busca dos objetivos (D). A outra dimensão é a consideração, ligada à confiança mútua e ao respeito pelas ideias e sentimentos dos subordinados.",
+  "materia": "Administração Geral",
+  "assunto": "Liderança"
  },
  {
   "hash": "efd74318d116cbcf1a66a081ce8e9b68",
@@ -9510,17 +9520,23 @@
  {
   "hash": "887a0cbaff1100be70f8835d46145b07",
   "correta": 2,
-  "explicacao": "Gabarito: C. Pelo art. 81, II, do Código Civil, não perdem o caráter de imóveis os materiais provisoriamente separados de um prédio para nele mesmo se reempregarem, como as telhas armazenadas. As telhas quebradas e descartadas não voltarão ao prédio e se tornam móveis (art. 84). A cerca-viva, plantada no solo, é imóvel por acessão (C)."
+  "explicacao": "Gabarito: C. Pelo art. 81, II, do Código Civil, não perdem o caráter de imóveis os materiais provisoriamente separados de um prédio para nele mesmo se reempregarem, como as telhas armazenadas. As telhas quebradas e descartadas não voltarão ao prédio e se tornam móveis (art. 84). A cerca-viva, plantada no solo, é imóvel por acessão (C).",
+  "materia": "Direito Civil",
+  "assunto": "Direitos de vizinhança"
  },
  {
   "hash": "c640179f0f3a48158c104517b2cf5975",
   "correta": 3,
-  "explicacao": "Gabarito: D. Pelo art. 63 do Código Civil, quando insuficientes para constituir a fundação, os bens a ela destinados serão, se de outro modo não dispuser o instituidor, incorporados em outra fundação que se proponha a fim igual ou semelhante (D). Não voltam aos herdeiros (C) nem são completados com outros bens da herança (A)."
+  "explicacao": "Gabarito: D. Pelo art. 63 do Código Civil, quando insuficientes para constituir a fundação, os bens a ela destinados serão, se de outro modo não dispuser o instituidor, incorporados em outra fundação que se proponha a fim igual ou semelhante (D). Não voltam aos herdeiros (C) nem são completados com outros bens da herança (A).",
+  "materia": "Direito Civil",
+  "assunto": "Sucessões"
  },
  {
   "hash": "3f4eefe0cd901162803f994991abc233",
   "correta": 0,
-  "explicacao": "Gabarito: A. Pelo art. 466, § 1º, do CPC, os assistentes técnicos são de confiança da parte e não estão sujeitos a impedimento ou suspeição (A). Peritos, intérpretes, serventuários e jurados, ao contrário, devem atuar com imparcialidade e se submetem a essas hipóteses (art. 148 do CPC e arts. 274, 280 e 448 do CPP)."
+  "explicacao": "Gabarito: A. Pelo art. 466, § 1º, do CPC, os assistentes técnicos são de confiança da parte e não estão sujeitos a impedimento ou suspeição (A). Peritos, intérpretes, serventuários e jurados, ao contrário, devem atuar com imparcialidade e se submetem a essas hipóteses (art. 148 do CPC e arts. 274, 280 e 448 do CPP).",
+  "materia": "Direito Processual Penal",
+  "assunto": "Sujeitos do processo"
  },
  {
   "hash": "0b82c40e38cc763930a73548d06b5b86",
@@ -9560,7 +9576,9 @@
  {
   "hash": "e86ceec56e70102b23d6abb07ef74430",
   "correta": 1,
-  "explicacao": "Gabarito: B. Invalidada a demissão por sentença judicial, o servidor estável é reintegrado ao cargo, com ressarcimento de todas as vantagens e contagem do tempo de serviço (art. 41, § 2º, da CF) (B). Reversão é o retorno do aposentado; aproveitamento, do servidor em disponibilidade; recondução, o retorno ao cargo anterior."
+  "explicacao": "Gabarito: B. Invalidada a demissão por sentença judicial, o servidor estável é reintegrado ao cargo, com ressarcimento de todas as vantagens e contagem do tempo de serviço (art. 41, § 2º, da CF) (B). Reversão é o retorno do aposentado; aproveitamento, do servidor em disponibilidade; recondução, o retorno ao cargo anterior.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "8c8557cf5a42d6a8261b5e970b870fd3",
@@ -9705,7 +9723,9 @@
  {
   "hash": "caaae2b99e680a71412aa0c75fb11227",
   "correta": 3,
-  "explicacao": "Gabarito: D. O júri julga crimes não dolosos contra a vida quando conexos a crime doloso contra a vida (art. 78, I, do CPP) (D). Crimes preterdolosos com resultado morte, como a lesão seguida de morte, não vão ao júri (B); a CF admite o foro por prerrogativa (C); e há júri na Justiça Federal (E)."
+  "explicacao": "Gabarito: D. O júri julga crimes não dolosos contra a vida quando conexos a crime doloso contra a vida (art. 78, I, do CPP) (D). Crimes preterdolosos com resultado morte, como a lesão seguida de morte, não vão ao júri (B); a CF admite o foro por prerrogativa (C); e há júri na Justiça Federal (E).",
+  "materia": "Direito Processual Penal",
+  "assunto": "Tribunal do Júri"
  },
  {
   "hash": "2192ad399f92ba54591e2fee59c85f38",
@@ -9810,7 +9830,9 @@
  {
   "hash": "9878f362fb2d092e8863e3f822f968c6",
   "correta": 1,
-  "explicacao": "Gabarito: B. Segundo o gabarito, a coação no curso do processo (art. 344 do CP) pode se caracterizar com ameaças feitas antes mesmo da formalização do inquérito, para intimidar quem nele vai intervir. O tipo alcança processo judicial, policial ou administrativo e juízo arbitral, inclusive investigações do Ministério Público."
+  "explicacao": "Gabarito: B. Segundo o gabarito, a coação no curso do processo (art. 344 do CP) pode se caracterizar com ameaças feitas antes mesmo da formalização do inquérito, para intimidar quem nele vai intervir. O tipo alcança processo judicial, policial ou administrativo e juízo arbitral, inclusive investigações do Ministério Público.",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a administração da justiça"
  },
  {
   "hash": "063391e0e0770d16b57e6939b3c8a48f",
@@ -9865,7 +9887,9 @@
  {
   "hash": "1e65c7a2c71735e4c1c92189ed0b831c",
   "correta": 2,
-  "explicacao": "Gabarito: C. O controle social inclui mecanismos de participação direta, como plebiscito, referendo, iniciativa popular e audiências públicas, e também instrumentos judiciais e administrativos, como a ação popular e as denúncias ao Tribunal de Contas (art. 74, § 2º, da CF) e ao Ministério Público (C)."
+  "explicacao": "Gabarito: C. O controle social inclui mecanismos de participação direta, como plebiscito, referendo, iniciativa popular e audiências públicas, e também instrumentos judiciais e administrativos, como a ação popular e as denúncias ao Tribunal de Contas (art. 74, § 2º, da CF) e ao Ministério Público (C).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
  },
  {
   "hash": "71b1817c529e42c4ddb0ab4bdca096a2",
@@ -9876,6 +9900,142 @@
   "hash": "d91d2efc0fbe0be6d459067027b6ef59",
   "correta": 2,
   "explicacao": "Gabarito: C. Cumprida a pena, cessa a suspensão dos direitos políticos do art. 15, III, da CF. Mas o art. 14, § 9º, autoriza a lei complementar a estabelecer outros casos de inelegibilidade, considerando a vida pregressa do candidato — por exemplo, por um prazo após o cumprimento da pena (LC 64/1990) (C)."
+ },
+ {
+  "hash": "0f87d33976397fe047ee81978cf5ea87",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Em ordem: 22, 22, 23, 28, 30, 30, 34, 34, 34, 53. A soma é 310, então a média é 31; a moda é 34 (aparece três vezes); e a mediana é a média dos dois valores centrais, (30 + 30)/2 = 30. Média + moda + mediana = 31 + 34 + 30 = 95 (C)."
+ },
+ {
+  "hash": "6fc110ca8360a73c22a24f528ffb7c04",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A proporção amostral é p = 800/1.600 = 0,5. O erro padrão é √(0,5 × 0,5 / 1.600) = 0,5/40 = 0,0125. Com z = 1,96, a margem é 1,96 × 0,0125 ≈ 0,0245, e o intervalo fica (0,4755; 0,5245) ≈ (0,475; 0,525) (E)."
+ },
+ {
+  "hash": "7ff583cb21102a22314b2f784f70c148",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Com população normal, variância desconhecida e amostra pequena, usa-se a estatística t = (x̄ − μ0)/(s/√n), que, sob H0 (μ = 0), segue a distribuição t de Student com n − 1 = 15 graus de liberdade (B)."
+ },
+ {
+  "hash": "e951f37b3280ef14fc259d8d7acade5b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Com média de 2 carros por minuto, em 2 minutos a média é λ = 4. “No máximo um carro” é P(0) + P(1) = e^(−4) · (1 + 4) = 5 × 0,0183 ≈ 0,09 (A)."
+ },
+ {
+  "hash": "c6c20593e407a97893fd515192742f19",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No teste qui-quadrado de independência, os graus de liberdade são (linhas − 1) × (colunas − 1) = (6 − 1) × (5 − 1) = 20 (B)."
+ },
+ {
+  "hash": "19904e088c2378f2f0518419ae611676",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Ao fim do 1º mês, o saldo é 10.000 × 1,02 = 10.200; com o pagamento de 5.000, restam 5.200. Ao fim do 2º mês, 5.200 × 1,02 = 5.304, valor que quita a dívida (A)."
+ },
+ {
+  "hash": "9e10421f495d24a152acfb11d8ae1d5d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. As receitas que apenas transitam pelos cofres públicos — entradas compensatórias, como cauções, depósitos e retenções de terceiros — são ingressos extraorçamentários: não pertencem ao ente e não custeiam a ação pública (D). As demais são receitas orçamentárias."
+ },
+ {
+  "hash": "82ad89c0ac3550d5420a393ff8e26fef",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A tarefa original exige 12 h × 3 trabalhadores = 36 horas-trabalhador. O novo objetivo é exatamente o triplo (15 A e 24 B), então exige 108 horas-trabalhador. Com 5 trabalhadores, são 108/5 = 21,6 ≈ 22 horas (C)."
+ },
+ {
+  "hash": "776ccc87bf263ce04cd81b0a4ed5ab75",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Juros simples: 5.000 × (1 + 2 × 0,08) = 5.800. Juros compostos: 5.000 × 1,06² = 5.000 × 1,1236 = 5.618. A diferença é 5.800 − 5.618 = 182 reais (C)."
+ },
+ {
+  "hash": "590ebb4c756dd4c76c2507af4155daf4",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Com depósitos ao fim de cada ano a 10%, o Plano A exige P × (1,1 + 1) = 20.000, ou seja, P ≈ 9.524 (C). No Plano B, o montante é 9.000 × 1,1 + 10.000 = 19.900, que não atinge os R$ 20.000 (E é a incorreta), e por isso o Plano A gera o maior montante (A)."
+ },
+ {
+  "hash": "7bbc62ee15d80db8cb006c23bff10e46",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No SAC, a amortização é constante (4.000) e os juros caem, então as parcelas diminuem (I). Na Tabela Price, as parcelas são fixas (II). A primeira parcela do SAC é 4.000 + 1.200 = 5.200, maior que a da Price, de cerca de 4.825 (III). Todas estão corretas (E)."
+ },
+ {
+  "hash": "c76e6ed9d5bd90391eccd81da7995c26",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Em ordem: 5, 6, 6, 7, 7, 8, 8, 9, 9, 10. A mediana é (7 + 8)/2 = 7,5. Q1 = 6 e Q3 = 9, então o desvio interquartil é 3. A média é 7,5, e os desvios absolutos somam 13, logo o desvio absoluto médio é 13/10 = 1,3 (B)."
+ },
+ {
+  "hash": "e4f89a6fbc1a3a84da872cefa88e32b1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A classe modal é a de maior frequência, 4–6 (5 ocorrências). A amplitude total vai do limite inferior da primeira classe ao superior da última: 10 − 0 = 10. O coeficiente de variação é 1,8/4,3 ≈ 41,86% (B)."
+ },
+ {
+  "hash": "2c0f5ee0e09c9caf43e429dfb8e449a2",
+  "correta": 0,
+  "explicacao": "Gabarito: A. I, II e III são propriedades da probabilidade: P(S) = 1, aditividade para eventos mutuamente exclusivos e regra do complementar. IV está errada: eventos independentes têm P(A ∩ B) = P(A) · P(B), e não zero (zero é a interseção de eventos mutuamente exclusivos) (A)."
+ },
+ {
+  "hash": "d2446607c9e68be316202e3dcb6b78d1",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I a IV estão corretas: definição de independência, equivalência com P(A|B) = P(A), fórmula da probabilidade condicional e P(A|B) = 0 para eventos mutuamente exclusivos. V está errada: eventos mutuamente exclusivos com probabilidades positivas são dependentes, pois a ocorrência de um impede a do outro (D)."
+ },
+ {
+  "hash": "8de4da778dcad799636ef84c1315a8bf",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A estimativa pontual é um único valor, e não um intervalo (falsa). O erro tipo I é rejeitar H0 quando ela é verdadeira (verdadeira). Rejeita-se H0 em favor de H1 quando o p-valor é MENOR que o nível de significância, e não maior (falsa). Sequência F – V – F (D)."
+ },
+ {
+  "hash": "101e5e99bb56d826d8bb79475555cc7a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na etapa de planejamento, os auditores estabelecem claramente os termos da auditoria (I) e obtêm entendimento da entidade ou do programa auditado (II). Avaliar a evidência e tirar conclusões (III) pertence à fase de execução e conclusão (C).",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental (NBASP)"
+ },
+ {
+  "hash": "a3f386a7d589f0e6f361e36e25a7f950",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelos princípios fundamentais de auditoria do setor público (NBASP 100/ISSAI 100), no trabalho de relatório direto o próprio auditor mede ou avalia o objeto e apresenta, no relatório, os objetivos, a abordagem, os achados, as conclusões e eventuais recomendações (D). Na certificação (atestação), a responsável apresenta a informação e o auditor a avalia.",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental (NBASP)"
+ },
+ {
+  "hash": "53ed8165b792b22e953d3c2c4c85e6f0",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A documentação de auditoria deve incluir a estratégia e o plano de auditoria (I), ser suficientemente detalhada para que um auditor experiente, sem conhecimento prévio, entenda a natureza, a época, o escopo e os resultados dos procedimentos (II), e registrar os procedimentos, a evidência e o apoio à comunicação dos resultados (III) (A).",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental (NBASP)"
+ },
+ {
+  "hash": "bb124d360835b25c2e8747a982b7aaf8",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Identificar e avaliar os riscos de fraude relevantes para os objetivos da auditoria é orientação da fase de planejamento (E). Executar procedimentos e obter evidência (A), avaliar a evidência e concluir (D), elaborar o relatório (B) e decidir sobre a opinião (C) pertencem às fases seguintes.",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental (NBASP)"
+ },
+ {
+  "hash": "649271390ffb112b47e24f7845454446",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Projeto de lei sobre a organização do Tribunal de Contas é de sua iniciativa reservada, e o STF admite emendas parlamentares nesses projetos desde que tenham pertinência temática e não aumentem a despesa. A emenda que vedou ao tribunal regulamentar a escolha de Conselheiros não tem relação com a criação da Procuradoria, por isso a lei é inconstitucional (C).",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "339ddd1b10d9c6beb9c49e9e4494d1bf",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Quando o prefeito atua como ordenador de despesas, o Tribunal de Contas pode julgar essas contas em tomada de contas especial, imputar débito e aplicar multa (art. 71, II e VIII, da CF), conforme o STF (ADPF 982) (B). O parecer prévio e o julgamento pela Câmara dizem respeito às contas de governo.",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "270bf8b75698073f8069927f28e7fa3f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A decisão que extingue o processo sem julgamento do mérito, por falta dos pressupostos de constituição e desenvolvimento válido e regular, é chamada de terminativa nas leis orgânicas dos Tribunais de Contas (como o art. 10, § 3º, da Lei 8.443/1992, no TCU) (E). Preliminar é a que sobresta o julgamento ou ordena diligências; definitiva é a que julga as contas.",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "387926ed12149cf7a6d6db3fa03dcf1e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na NBASP 12 (valor e benefícios dos Tribunais de Contas), o princípio de assegurar transparência e accountability inclui que o tribunal gerencie suas operações com economicidade, eficiência, efetividade e conformidade com as leis e informe publicamente sobre isso (A).",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental (NBASP)"
  },
  {
   "hash": "77ba328220b6102a2517fa194696d037",
@@ -10215,37 +10375,51 @@
  {
   "hash": "5edf0085779d009b0e3c0c036ab8cfd1",
   "correta": 1,
-  "explicacao": "Gabarito: B. O título indica causa: a natureza prospera porque não há humanos. “Embora esteja sem humanos” transforma a relação em concessão, como se a ausência de humanos fosse um obstáculo, e altera o sentido (B). As demais mantêm a ideia de causa ou de circunstância."
+  "explicacao": "Gabarito: B. O título indica causa: a natureza prospera porque não há humanos. “Embora esteja sem humanos” transforma a relação em concessão, como se a ausência de humanos fosse um obstáculo, e altera o sentido (B). As demais mantêm a ideia de causa ou de circunstância.",
+  "materia": "Língua Portuguesa",
+  "assunto": "Semântica e figuras de linguagem"
  },
  {
   "hash": "6c76d6a0fbc54f159c4f0835b8baee62",
   "correta": 1,
-  "explicacao": "Gabarito: B. Na voz passiva sem agente (“foi evacuada”, “foram removidas”) não se diz quem praticou a ação: o foco está no fato e no paciente, e os agentes não são identificados (B). A voz passiva não indica, por si, violência ou autoritarismo."
+  "explicacao": "Gabarito: B. Na voz passiva sem agente (“foi evacuada”, “foram removidas”) não se diz quem praticou a ação: o foco está no fato e no paciente, e os agentes não são identificados (B). A voz passiva não indica, por si, violência ou autoritarismo.",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tempos e modos verbais"
  },
  {
   "hash": "c9eef18ad5b1fd5013bb42edcf4478e9",
   "correta": 0,
-  "explicacao": "Gabarito: A. Para que “abandonadas” qualifique só as ruas, o adjetivo deve ficar junto delas e separado de “construções”: “as ruas abandonadas e as construções” (A). Em B, C e E o adjetivo pode ser lido como referente às duas palavras."
+  "explicacao": "Gabarito: A. Para que “abandonadas” qualifique só as ruas, o adjetivo deve ficar junto delas e separado de “construções”: “as ruas abandonadas e as construções” (A). Em B, C e E o adjetivo pode ser lido como referente às duas palavras.",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
  },
  {
   "hash": "33c3ef8502bf4744f099afd134a14997",
   "correta": 1,
-  "explicacao": "Gabarito: B. “Que se encontravam no local” indica que os trabalhadores estavam lá. “Encontrados no local” sugere que foram achados ali, por exemplo depois do acidente, o que muda o sentido (B). As demais substituições mantêm o sentido."
+  "explicacao": "Gabarito: B. “Que se encontravam no local” indica que os trabalhadores estavam lá. “Encontrados no local” sugere que foram achados ali, por exemplo depois do acidente, o que muda o sentido (B). As demais substituições mantêm o sentido.",
+  "materia": "Língua Portuguesa",
+  "assunto": "Conectivos e coesão"
  },
  {
   "hash": "23f4858bd28f9e3feb7148d40f3a4174",
   "correta": 4,
-  "explicacao": "Gabarito: E. Em (5), o “e” liga duas orações com o mesmo sujeito: “as causas são tanto humanas quanto técnicas” e “[as causas] ocorreram durante os testes”. Não une “causas” a “ocorreram” (E). As outras quatro observações estão corretas."
+  "explicacao": "Gabarito: E. Em (5), o “e” liga duas orações com o mesmo sujeito: “as causas são tanto humanas quanto técnicas” e “[as causas] ocorreram durante os testes”. Não une “causas” a “ocorreram” (E). As outras quatro observações estão corretas.",
+  "materia": "Língua Portuguesa",
+  "assunto": "Conectivos e coesão"
  },
  {
   "hash": "18ec62b8dafbee0b96fcc4b1ce156d7d",
   "correta": 2,
-  "explicacao": "Gabarito: C. Em “o reator foi destruído”, não há um agente que se possa identificar: a destruição resultou das explosões, e não da ação de alguém. Por isso a voz passiva sem agente é a escolha natural (C)."
+  "explicacao": "Gabarito: C. Em “o reator foi destruído”, não há um agente que se possa identificar: a destruição resultou das explosões, e não da ação de alguém. Por isso a voz passiva sem agente é a escolha natural (C).",
+  "materia": "Língua Portuguesa",
+  "assunto": "Tempos e modos verbais"
  },
  {
   "hash": "0743cf21fca43a4e24e1416cb0ee8d46",
   "correta": 3,
-  "explicacao": "Gabarito: D. “Tanto humanas quanto técnicas” é correlação aditiva: as causas são das duas naturezas, em pé de igualdade. “Embora humanas” introduz concessão, como se ser humana fosse um obstáculo a ser técnica, e altera o sentido (D)."
+  "explicacao": "Gabarito: D. “Tanto humanas quanto técnicas” é correlação aditiva: as causas são das duas naturezas, em pé de igualdade. “Embora humanas” introduz concessão, como se ser humana fosse um obstáculo a ser técnica, e altera o sentido (D).",
+  "materia": "Língua Portuguesa",
+  "assunto": "Semântica e figuras de linguagem"
  },
  {
   "hash": "4d40b0e2b6e9ea4864742fa4296c8d75",
@@ -15816,5 +15990,585 @@
   "hash": "6291a67f2101ca45e8a9c0f526cebf56",
   "correta": 4,
   "explicacao": "Gabarito: E. O art. 226, § 5º, da Constituição determina que os direitos e deveres referentes à sociedade conjugal sejam exercidos igualmente pelo homem e pela mulher. Uma lei que dê preeminência às decisões da mãe sobre a educação dos filhos viola essa igualdade. A Constituição admite ações afirmativas para promover a igualdade material, mas não autoriza criar hierarquia entre os pais (A, B, C); e o problema não é a espécie normativa (D)."
+ },
+ {
+  "hash": "0ebd486c166659a09098af01d35fbe8c",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Dados abertos"
+ },
+ {
+  "hash": "69aa86b07d036a137e0d3136583dad1e",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Business Intelligence (Power BI)"
+ },
+ {
+  "hash": "a4743c8f92fbc09d682a49a915ec8dd7",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Banco de dados"
+ },
+ {
+  "hash": "983b4478deb53e410c7c143603984d90",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Data warehouse"
+ },
+ {
+  "hash": "50acfafecd325baa5e90520f9e888d1e",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "90a586ca0c79cb5db7f2bd84be3f323a",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "dec3739770251ba22c94ecef7bf87f14",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Business Intelligence (Power BI)"
+ },
+ {
+  "hash": "40d2e15be1d25e564ceac813888e70b7",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Business Intelligence (Power BI)"
+ },
+ {
+  "hash": "3742b793d2fe3eecc1348891778da1b7",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "49698a5bf501fb9f3afba40c4c4e58dd",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "a661cf45d4fedba69d631c0c9abb1641",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "956fe50e084ac7d768664601f853e769",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "91c610bf0ea473a68f8e5e0d78acb361",
+  "materia": "Administração Geral",
+  "assunto": "Políticas públicas"
+ },
+ {
+  "hash": "f77694039fbd9d331b9d0e228bc3206e",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "96f13f7c5d9c3c127d241412cb6acdae",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "20903473d65ab671d0694e0a23d72388",
+  "materia": "Administração Geral",
+  "assunto": "Governança pública"
+ },
+ {
+  "hash": "b06173e0780eb62ad8454f97671a700b",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental (NBASP)"
+ },
+ {
+  "hash": "5ed11fb40fae373a0d033659c045d4da",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "0a7fb8b7b228b6541f8ef7586bc64213",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "c7c3dbc18954d688372651c53e68491c",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "5f89fe17c0978dc6f44127aad1485f90",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "b10dee4f32935e27c09d669813e93231",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "2e80f28eb1f375bce3a5cc94e88c3716",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "23924e6ef8338434c88cf77f03cef19d",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "5a2487931978752d8a5535d79fbc7999",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "c4e7c1618fb810685ed4eb146d1197b7",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "0d7527298194c76376ef50a748eff3e5",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "c01d1b80ba5ed19fe12b5cb045e1d6e9",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "d594e090334bec74c3a3e6ac5a9fd74e",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "2da0d42ea7e767b73a903ed8f73a60cf",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "b719924bcce4f6a69b21fe28eb4a8e8c",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "67c20a193d02f5ed5d674f789a29878e",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "e755926fc38faba60f295cbdfd686a6c",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "9ec4e88f23a7c545da9ea875fd4c6fac",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "6adbcae0c700b21b7e44e9298ec29bb3",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "bc1e400fe96a5b9c48952bcc74fed449",
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "f3cca0c7471d71e5df85f5dff510af6a",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "8146241961a5ddbceae625978459a228",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "bc092ce43bb04ca3579f7ec594414761",
+  "materia": "Administração Geral",
+  "assunto": "Políticas públicas"
+ },
+ {
+  "hash": "4f520ed3df8da0b1eaec14ff93fc5426",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "020426a7272525253a3950cb0ae0c98c",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "06f4b7658ceba6711825c460b3677977",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "4629ab1fd4e0378e169077d7354b8074",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "df1af608b410fc6520559fface23a8dc",
+  "materia": "Administração Geral",
+  "assunto": "Governança pública"
+ },
+ {
+  "hash": "73c4482e536bbcf3d06d18b45a2a66b5",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "6ae78aa659d4c545f2b286c643cc5fd0",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "aa0c40c8da30deb01605965452a8461b",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "e19e3ee876f1c728c6ae0ef61ab78b35",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "6202edc79a6b620bc7d4ed5775b91c15",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "9f3511ee2b5ce96bbfa25bee090d49f8",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "71749758b696b4cb5cd622128b7283a8",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "35f462878e2b05b0878ea9f27cd8b4b4",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "44984ff44ff73fcfea69fe2920104c1a",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "d8f5070693626538db4de19b94a706cc",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "3162213935e111d5a683cb0efa94cc5a",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "31cc40c782aa626d35a68cd2a1219339",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "3e7c48496b50c14ee6e50da5eb4651ef",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "c0de42ee65430863e89c2a3559addf6e",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "c95734cb9410bbb233f6d1c7cc1e4fdb",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "ce02bf1e09fd1f4d1352512fde54a477",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "3cadaf9f5810cf706dcb0853324235c1",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "0a6c8643567326fa77445c0b62e685aa",
+  "materia": "Administração Geral",
+  "assunto": "Administração da produção"
+ },
+ {
+  "hash": "852623cbf694df2f4ab585aa1a924dd2",
+  "materia": "Administração Geral",
+  "assunto": "Teorias da administração"
+ },
+ {
+  "hash": "57dde3ff447fab7964ab20dc7b491ed8",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos e qualidade"
+ },
+ {
+  "hash": "96cff7252592d99f3b2ca2f29ef2414c",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico"
+ },
+ {
+  "hash": "33b84ed0a7906eb88c2f3014bac4eb85",
+  "materia": "Administração Geral",
+  "assunto": "Comportamento organizacional"
+ },
+ {
+  "hash": "0019ef9d0c7bcdd2535d6243f938a951",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "4d24c126a2aa34816678d53f4291db7e",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "84cc0638579ab1e5995adf9fe5606961",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "f1db8367c49ef22fd4a585f3e5d6af2d",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "1f8fabfe0f578cc832dc50a99e60c166",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "d9c55a2baf8c0ccbb0ca0ace4716c01d",
+  "materia": "Contabilidade de Custos",
+  "assunto": "Contabilidade de custos"
+ },
+ {
+  "hash": "8946b814bed66fd11d40af0e282bf0eb",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "d137cbacd3bcd44f5a2c8d69679343e8",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "2b702d81e56bc298f102fc5dda68b067",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "9d537aa3000d0262edbde7d6d68659c2",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "c7ac642b7c84912a2e04f7aee9bb2895",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "9d61a80061ac4a69f5b88fc3281c2b6a",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "97902c5c5e18232e2a2cbf0fd5f60380",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "e1f16d431940d1aa0d10a56cc1b6a691",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "5577ab4d913f17ca7ec08d4fe9983c3b",
+  "materia": "Administração Geral",
+  "assunto": "Gestão por resultados"
+ },
+ {
+  "hash": "b9d37519eeeb3c4fff21037adc64aee6",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "7c50f27651c5e090656d9099c85810e5",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "d72772313b9af07dd5555d0cc5e59d68",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "34a9a313a873636cd9cae3da0e77ca19",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "86dc5215b18ab72afdfe3423ba805dd9",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "153a953bc58881b893f7ba716363e764",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "2cec96ecfbabd06c7b35202c1e12640a",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "c95d7cc1494d9fa10d9f5318d880d02d",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "de34ad8236b69e24f34681263b6843cf",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "4e354121f727c167f6e0853c3a1bdd3d",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "3903957bfe2ed41374a4bcb09b84b3dc",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "21156ca83abc8f292db54061314e804e",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "258b324544c07806559baa01768350de",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "b31de5a3dabb9324067988dcc11256ae",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "020565c0e178bfca8286c40fe73add18",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "d055b18b9a7cd9be128357fc1210c001",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "f6b84054832649b2a983e18fd79f7430",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "7b39712848b725cc7b8725082472db06",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "4e2b1db2210f79c57e19b599e1963f83",
+  "materia": "Direito Administrativo",
+  "assunto": "Agentes públicos"
+ },
+ {
+  "hash": "32f1f1c85171e7c208e88c8e2107d475",
+  "materia": "Administração Geral",
+  "assunto": "Processo decisório"
+ },
+ {
+  "hash": "0384d34184cd882d298fb179cd234bba",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "d97d2e7a01a285c95f7a3215b6d44462",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "56f9c84bc2562daf121138f1b13839c0",
+  "materia": "Direito Administrativo",
+  "assunto": "Controle da administração"
+ },
+ {
+  "hash": "3423fa06a5a36dc1b1870ae89e98d9a6",
+  "materia": "Direito Administrativo",
+  "assunto": "Responsabilidade civil do Estado"
+ },
+ {
+  "hash": "8e04277c81c973e59e1d37be79633d0e",
+  "materia": "Direito Civil",
+  "assunto": "Direito Civil"
+ },
+ {
+  "hash": "f139f41e75edb0b5f37d8e8981161931",
+  "materia": "Direito Civil",
+  "assunto": "Direito Civil"
+ },
+ {
+  "hash": "14521563959733a036a2e0fa00b60fa9",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "3a2cfeb19adbd1e746a5534576c1fcd5",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "f2a5a4499ca192a0891fa4d5deeb026c",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "9665085fa236153c21f7f18b92243f3f",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "071615d7badeaf99de8d6a6b016e2d34",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "1f2f8d1889b380b42d37d956a1326088",
+  "materia": "Direito Penal",
+  "assunto": "Penas e extinção da punibilidade"
+ },
+ {
+  "hash": "7f64bac566c33864b1c239d8b7724bb4",
+  "materia": "Direito Penal",
+  "assunto": "Aplicação da lei penal"
+ },
+ {
+  "hash": "137bb9bc107b15c4a870bb83edbcec9d",
+  "materia": "Direito Penal",
+  "assunto": "Aplicação da lei penal"
+ },
+ {
+  "hash": "8919d72eeeec3578f19c3d2b02518d05",
+  "materia": "Direito Processual Penal",
+  "assunto": "Atos de comunicação processual"
  }
 ]

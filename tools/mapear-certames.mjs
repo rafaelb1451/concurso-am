@@ -9,10 +9,10 @@
 //
 // Critério: matéria que consta do edital e, para PM-AM e PC-AM, a mesma banca (FGV).
 // Questões desativadas e matérias fora do edital ficam de fora.
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { questoesDoBanco, comentariosEscritos } from './comentarios.mjs'
+import { questoesDoBanco, comentariosEscritos, hashDe } from './comentarios.mjs'
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
 const saida = join(raiz, 'backend/src/main/resources/seed-certames.json')
@@ -131,6 +131,11 @@ function citaOutroEstado(q, uf) {
 const seco = process.argv.includes('--seco')
 const comentadas = comentariosEscritos()
 const banco = [...questoesDoBanco().entries()]
+// Questões reclassificadas (backend/revisoes/reclassificar.json) podem ter ganho etiqueta pela
+// matéria errada; para elas a etiqueta derivada que não vale mais vai em `remover`.
+const { reclassificacoes } = await import('./reclassificar.mjs')
+const extra = JSON.parse(readFileSync(join(raiz, 'backend/src/main/resources/seed-extra.json'), 'utf8'))
+const reclassificadas = new Set(reclassificacoes(extra).map((r) => hashDe(extra[r.i].enunciado)))
 const etiquetas = []
 const antes = {}
 const depois = {}
@@ -147,7 +152,9 @@ for (const [hash, q] of banco) {
     novos.push(cert)
   }
   for (const c of [...atuais, ...novos]) depois[c] = (depois[c] || 0) + 1
-  if (novos.length) etiquetas.push({ hash, concursos: novos })
+  const remover = reclassificadas.has(hash)
+    ? Object.keys(EDITAIS).filter((c) => !atuais.includes(c) && !novos.includes(c)) : []
+  if (novos.length || remover.length) etiquetas.push({ hash, concursos: novos, ...(remover.length ? { remover } : {}) })
 }
 
 for (const cert of Object.keys(EDITAIS)) {

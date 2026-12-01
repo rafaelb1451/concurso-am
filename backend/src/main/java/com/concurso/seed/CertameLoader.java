@@ -28,7 +28,9 @@ import java.util.Map;
  * <p>Os seeds só inserem; uma questão de prova da PC-RJ, por exemplo, nasce marcada só com
  * {@code PC-RJ}. Quando o assunto também cai no edital da PC-AM, o arquivo
  * {@code seed-certames.json} (gerado por {@code tools/mapear-certames.mjs}) pede para somar a
- * etiqueta. O loader só ACRESCENTA — nunca remove — e é idempotente: roda em todo boot.</p>
+ * etiqueta. O loader acrescenta e é idempotente: roda em todo boot. A única remoção é a do campo
+ * {@code remover}, que o script só preenche para questões reclassificadas (matéria corrigida),
+ * cujas etiquetas derivadas da matéria errada deixaram de valer.</p>
  */
 @Component
 @Order(5)
@@ -36,7 +38,10 @@ public class CertameLoader implements ApplicationRunner {
 
     private static final Logger log = LoggerFactory.getLogger(CertameLoader.class);
 
-    public record Etiqueta(String hash, List<String> concursos) {
+    public record Etiqueta(String hash, List<String> concursos, List<String> remover) {
+        public Etiqueta(String hash, List<String> concursos) {
+            this(hash, concursos, null);
+        }
     }
 
     public record Resultado(int recebidas, int alteradas, int semMudanca, int naoEncontradas) {
@@ -93,15 +98,24 @@ public class CertameLoader implements ApplicationRunner {
         List<Question> paraSalvar = new ArrayList<>();
         for (Etiqueta e : itens) {
             Question q = e == null || e.hash() == null ? null : porHash.get(e.hash());
-            if (q == null || e.concursos() == null) {
+            if (q == null || (e.concursos() == null && e.remover() == null)) {
                 naoEncontradas++;
                 continue;
             }
             boolean mudou = false;
-            for (String bruto : e.concursos()) {
+            for (String bruto : e.concursos() == null ? List.<String>of() : e.concursos()) {
                 String c = Concursos.normalizar(bruto);
                 if (c != null && Concursos.valido(c) && q.getConcursos().add(c)) {
                     mudou = true;
+                }
+            }
+            if (e.remover() != null && q.getConcursos().size() > 1) {
+                for (String bruto : e.remover()) {
+                    String c = Concursos.normalizar(bruto);
+                    // nunca deixa a questão sem certame nenhum
+                    if (c != null && q.getConcursos().size() > 1 && q.getConcursos().remove(c)) {
+                        mudou = true;
+                    }
                 }
             }
             if (mudou) {

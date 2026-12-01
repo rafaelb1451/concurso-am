@@ -150,6 +150,17 @@ if (comando === 'listar') {
     comentarios++
   }
   console.log(`comentários de prova: ${comentarios}`)
+  // matéria/assunto corrigidos (backend/revisoes/reclassificar.json)
+  const { reclassificacoes } = await import('./reclassificar.mjs')
+  let reclass = 0
+  for (const r of reclassificacoes(seeds.e)) {
+    const h = hashDe(seeds.e[r.i].enunciado)
+    const existente = saida.find((x) => x.hash === h)
+    if (existente) Object.assign(existente, { materia: r.materia, assunto: r.assunto })
+    else saida.push({ hash: h, materia: r.materia, assunto: r.assunto })
+    reclass++
+  }
+  console.log(`reclassificadas: ${reclass}`)
   writeFileSync(join(res, 'seed-revisoes.json'), JSON.stringify(saida, null, 1) + '\n')
   console.log(`revisões: ${saida.filter((r) => r.alternativas).length} · desativadas: ${saida.filter((r) => r.ativa === false).length} · ainda com a correta levemente mais longa: ${aindaMaisLonga} · erros: ${erros}`)
   process.exit(erros ? 1 : 0)

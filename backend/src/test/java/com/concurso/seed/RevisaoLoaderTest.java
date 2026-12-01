@@ -90,6 +90,25 @@ class RevisaoLoaderTest {
     }
 
     @Test
+    void reclassificaMateriaEAssuntoSemMexerNoResto() {
+        Question q = questions.saveAndFlush(questao());
+        String materiaAntes = q.getMateria();
+        RevisaoLoader loader = loader();
+
+        RevisaoLoader.Resultado r = loader.aplicar(List.of(new RevisaoLoader.Revisao(
+                q.getHash(), null, null, null, null, "Direito Penal", "Aplicação da lei penal")));
+
+        assertEquals(1, r.aplicadas());
+        Question depois = questions.findById(q.getId()).orElseThrow();
+        assertEquals("Direito Penal", depois.getMateria());
+        assertEquals("Aplicação da lei penal", depois.getAssunto());
+        assertEquals(List.of("A", "B", "C"), new ArrayList<>(depois.getAlternativas()));
+        assertEquals("Língua Portuguesa", materiaAntes);
+        assertEquals(1, loader.aplicar(List.of(new RevisaoLoader.Revisao(
+                q.getHash(), null, null, null, null, "Direito Penal", "Aplicação da lei penal"))).jaAplicadas());
+    }
+
+    @Test
     void arquivoReal_temGabaritoEQuantidadeValidos() throws Exception {
         // o arquivo publicado precisa ser lido sem erro (formato do record)
         RevisaoLoader.Revisao[] itens;
@@ -104,8 +123,8 @@ class RevisaoLoaderTest {
                 // comentário de prova oficial: precisa do gabarito (o loader confere com o banco)
                 assertTrue(rev.correta() != null && rev.explicacao().startsWith("Gabarito: "),
                         "comentário sem gabarito ou fora do padrão: " + rev.hash());
-            } else {
-                assertEquals(Boolean.FALSE, rev.ativa(), "sem alternativas nem comentário, a revisão só pode desativar");
+            } else if (rev.materia() == null && rev.assunto() == null) {
+                assertEquals(Boolean.FALSE, rev.ativa(), "sem alternativas nem comentário, a revisão só pode desativar ou reclassificar");
             }
         }
     }
@@ -153,7 +172,9 @@ class RevisaoLoaderTest {
         questions.flush();
 
         // toda revisão (alternativas e desativações) precisa casar com uma questão do banco
-        assertEquals(itens.length, r.aplicadas(), "toda revisão deve casar com o banco");
+        // (reclassificações já vêm gravadas no seed-extra, então contam como "já aplicadas")
+        assertEquals(0, r.recusadas(), "toda revisão deve casar com o banco");
+        assertEquals(itens.length, r.aplicadas() + r.jaAplicadas());
         questions.findAll().forEach(q ->
                 assertEquals(gabaritoAntes.get(q.getId()), q.getCorreta(), "revisão não pode mudar gabarito"));
         assertEquals(0, loader().aplicar(List.of(itens)).aplicadas(), "reaplicar não muda nada");
@@ -203,6 +224,27 @@ class RevisaoLoaderTest {
         assertEquals(1, r.alteradas());
         assertEquals(1, r.naoEncontradas());
         assertEquals(Set.of("PC-RJ", "PC-AM"), questions.findById(q.getId()).orElseThrow().getConcursos());
+    }
+
+    @Test
+    void etiquetaReclassificadaRemoveSoODerivadoENuncaZeraOsCertames() {
+        Question q = questao();
+        q.setConcursos(new java.util.LinkedHashSet<>(List.of("PC-RJ", "PC-AM", "PF")));
+        q = questions.saveAndFlush(q);
+        CertameLoader loader = new CertameLoader(questions, new ObjectMapper(), new DefaultResourceLoader(),
+                transactionManager);
+        loader.aplicar(List.of(new CertameLoader.Etiqueta(q.getHash(), List.of("PRF"), List.of("PC-AM", "PF"))));
+        questions.flush();
+        assertEquals(Set.of("PC-RJ", "PRF"), questions.findById(q.getId()).orElseThrow().getConcursos());
+
+        Question so = questao();
+        so.setEnunciado("Outra questão de teste, com um único certame, que não pode ficar sem nenhum.");
+        so.setHash(QuestionPayload.hashDe(so.getEnunciado()));
+        so.setConcursos(new java.util.LinkedHashSet<>(List.of("PC-AM")));
+        so = questions.saveAndFlush(so);
+        loader.aplicar(List.of(new CertameLoader.Etiqueta(so.getHash(), List.of(), List.of("PC-AM"))));
+        questions.flush();
+        assertEquals(Set.of("PC-AM"), questions.findById(so.getId()).orElseThrow().getConcursos());
     }
 
     private RevisaoLoader loader() {

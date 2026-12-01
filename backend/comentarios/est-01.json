@@ -1,0 +1,122 @@
+[
+ {
+  "h": "0f87d33976397fe047ee81978cf5ea87",
+  "c": 2,
+  "e": "Gabarito: C. Em ordem: 22, 22, 23, 28, 30, 30, 34, 34, 34, 53. A soma é 310, então a média é 31; a moda é 34 (aparece três vezes); e a mediana é a média dos dois valores centrais, (30 + 30)/2 = 30. Média + moda + mediana = 31 + 34 + 30 = 95 (C)."
+ },
+ {
+  "h": "6fc110ca8360a73c22a24f528ffb7c04",
+  "c": 4,
+  "e": "Gabarito: E. A proporção amostral é p = 800/1.600 = 0,5. O erro padrão é √(0,5 × 0,5 / 1.600) = 0,5/40 = 0,0125. Com z = 1,96, a margem é 1,96 × 0,0125 ≈ 0,0245, e o intervalo fica (0,4755; 0,5245) ≈ (0,475; 0,525) (E)."
+ },
+ {
+  "h": "7ff583cb21102a22314b2f784f70c148",
+  "c": 1,
+  "e": "Gabarito: B. Com população normal, variância desconhecida e amostra pequena, usa-se a estatística t = (x̄ − μ0)/(s/√n), que, sob H0 (μ = 0), segue a distribuição t de Student com n − 1 = 15 graus de liberdade (B)."
+ },
+ {
+  "h": "e951f37b3280ef14fc259d8d7acade5b",
+  "c": 0,
+  "e": "Gabarito: A. Com média de 2 carros por minuto, em 2 minutos a média é λ = 4. “No máximo um carro” é P(0) + P(1) = e^(−4) · (1 + 4) = 5 × 0,0183 ≈ 0,09 (A)."
+ },
+ {
+  "h": "c6c20593e407a97893fd515192742f19",
+  "c": 1,
+  "e": "Gabarito: B. No teste qui-quadrado de independência, os graus de liberdade são (linhas − 1) × (colunas − 1) = (6 − 1) × (5 − 1) = 20 (B)."
+ },
+ {
+  "h": "19904e088c2378f2f0518419ae611676",
+  "c": 0,
+  "e": "Gabarito: A. Ao fim do 1º mês, o saldo é 10.000 × 1,02 = 10.200; com o pagamento de 5.000, restam 5.200. Ao fim do 2º mês, 5.200 × 1,02 = 5.304, valor que quita a dívida (A)."
+ },
+ {
+  "h": "9e10421f495d24a152acfb11d8ae1d5d",
+  "c": 3,
+  "e": "Gabarito: D. As receitas que apenas transitam pelos cofres públicos — entradas compensatórias, como cauções, depósitos e retenções de terceiros — são ingressos extraorçamentários: não pertencem ao ente e não custeiam a ação pública (D). As demais são receitas orçamentárias."
+ },
+ {
+  "h": "82ad89c0ac3550d5420a393ff8e26fef",
+  "c": 2,
+  "e": "Gabarito: C. A tarefa original exige 12 h × 3 trabalhadores = 36 horas-trabalhador. O novo objetivo é exatamente o triplo (15 A e 24 B), então exige 108 horas-trabalhador. Com 5 trabalhadores, são 108/5 = 21,6 ≈ 22 horas (C)."
+ },
+ {
+  "h": "776ccc87bf263ce04cd81b0a4ed5ab75",
+  "c": 2,
+  "e": "Gabarito: C. Juros simples: 5.000 × (1 + 2 × 0,08) = 5.800. Juros compostos: 5.000 × 1,06² = 5.000 × 1,1236 = 5.618. A diferença é 5.800 − 5.618 = 182 reais (C)."
+ },
+ {
+  "h": "590ebb4c756dd4c76c2507af4155daf4",
+  "c": 4,
+  "e": "Gabarito: E. Com depósitos ao fim de cada ano a 10%, o Plano A exige P × (1,1 + 1) = 20.000, ou seja, P ≈ 9.524 (C). No Plano B, o montante é 9.000 × 1,1 + 10.000 = 19.900, que não atinge os R$ 20.000 (E é a incorreta), e por isso o Plano A gera o maior montante (A)."
+ },
+ {
+  "h": "7bbc62ee15d80db8cb006c23bff10e46",
+  "c": 4,
+  "e": "Gabarito: E. No SAC, a amortização é constante (4.000) e os juros caem, então as parcelas diminuem (I). Na Tabela Price, as parcelas são fixas (II). A primeira parcela do SAC é 4.000 + 1.200 = 5.200, maior que a da Price, de cerca de 4.825 (III). Todas estão corretas (E)."
+ },
+ {
+  "h": "c76e6ed9d5bd90391eccd81da7995c26",
+  "c": 1,
+  "e": "Gabarito: B. Em ordem: 5, 6, 6, 7, 7, 8, 8, 9, 9, 10. A mediana é (7 + 8)/2 = 7,5. Q1 = 6 e Q3 = 9, então o desvio interquartil é 3. A média é 7,5, e os desvios absolutos somam 13, logo o desvio absoluto médio é 13/10 = 1,3 (B)."
+ },
+ {
+  "h": "e4f89a6fbc1a3a84da872cefa88e32b1",
+  "c": 1,
+  "e": "Gabarito: B. A classe modal é a de maior frequência, 4–6 (5 ocorrências). A amplitude total vai do limite inferior da primeira classe ao superior da última: 10 − 0 = 10. O coeficiente de variação é 1,8/4,3 ≈ 41,86% (B)."
+ },
+ {
+  "h": "2c0f5ee0e09c9caf43e429dfb8e449a2",
+  "c": 0,
+  "e": "Gabarito: A. I, II e III são propriedades da probabilidade: P(S) = 1, aditividade para eventos mutuamente exclusivos e regra do complementar. IV está errada: eventos independentes têm P(A ∩ B) = P(A) · P(B), e não zero (zero é a interseção de eventos mutuamente exclusivos) (A)."
+ },
+ {
+  "h": "d2446607c9e68be316202e3dcb6b78d1",
+  "c": 3,
+  "e": "Gabarito: D. I a IV estão corretas: definição de independência, equivalência com P(A|B) = P(A), fórmula da probabilidade condicional e P(A|B) = 0 para eventos mutuamente exclusivos. V está errada: eventos mutuamente exclusivos com probabilidades positivas são dependentes, pois a ocorrência de um impede a do outro (D)."
+ },
+ {
+  "h": "8de4da778dcad799636ef84c1315a8bf",
+  "c": 3,
+  "e": "Gabarito: D. A estimativa pontual é um único valor, e não um intervalo (falsa). O erro tipo I é rejeitar H0 quando ela é verdadeira (verdadeira). Rejeita-se H0 em favor de H1 quando o p-valor é MENOR que o nível de significância, e não maior (falsa). Sequência F – V – F (D)."
+ },
+ {
+  "h": "101e5e99bb56d826d8bb79475555cc7a",
+  "c": 2,
+  "e": "Gabarito: C. Na etapa de planejamento, os auditores estabelecem claramente os termos da auditoria (I) e obtêm entendimento da entidade ou do programa auditado (II). Avaliar a evidência e tirar conclusões (III) pertence à fase de execução e conclusão (C)."
+ },
+ {
+  "h": "a3f386a7d589f0e6f361e36e25a7f950",
+  "c": 3,
+  "e": "Gabarito: D. Pelos princípios fundamentais de auditoria do setor público (NBASP 100/ISSAI 100), no trabalho de relatório direto o próprio auditor mede ou avalia o objeto e apresenta, no relatório, os objetivos, a abordagem, os achados, as conclusões e eventuais recomendações (D). Na certificação (atestação), a responsável apresenta a informação e o auditor a avalia."
+ },
+ {
+  "h": "53ed8165b792b22e953d3c2c4c85e6f0",
+  "c": 0,
+  "e": "Gabarito: A. A documentação de auditoria deve incluir a estratégia e o plano de auditoria (I), ser suficientemente detalhada para que um auditor experiente, sem conhecimento prévio, entenda a natureza, a época, o escopo e os resultados dos procedimentos (II), e registrar os procedimentos, a evidência e o apoio à comunicação dos resultados (III) (A)."
+ },
+ {
+  "h": "bb124d360835b25c2e8747a982b7aaf8",
+  "c": 4,
+  "e": "Gabarito: E. Identificar e avaliar os riscos de fraude relevantes para os objetivos da auditoria é orientação da fase de planejamento (E). Executar procedimentos e obter evidência (A), avaliar a evidência e concluir (D), elaborar o relatório (B) e decidir sobre a opinião (C) pertencem às fases seguintes."
+ },
+ {
+  "h": "649271390ffb112b47e24f7845454446",
+  "c": 2,
+  "e": "Gabarito: C. Projeto de lei sobre a organização do Tribunal de Contas é de sua iniciativa reservada, e o STF admite emendas parlamentares nesses projetos desde que tenham pertinência temática e não aumentem a despesa. A emenda que vedou ao tribunal regulamentar a escolha de Conselheiros não tem relação com a criação da Procuradoria, por isso a lei é inconstitucional (C)."
+ },
+ {
+  "h": "339ddd1b10d9c6beb9c49e9e4494d1bf",
+  "c": 1,
+  "e": "Gabarito: B. Quando o prefeito atua como ordenador de despesas, o Tribunal de Contas pode julgar essas contas em tomada de contas especial, imputar débito e aplicar multa (art. 71, II e VIII, da CF), conforme o STF (ADPF 982) (B). O parecer prévio e o julgamento pela Câmara dizem respeito às contas de governo."
+ },
+ {
+  "h": "270bf8b75698073f8069927f28e7fa3f",
+  "c": 4,
+  "e": "Gabarito: E. A decisão que extingue o processo sem julgamento do mérito, por falta dos pressupostos de constituição e desenvolvimento válido e regular, é chamada de terminativa nas leis orgânicas dos Tribunais de Contas (como o art. 10, § 3º, da Lei 8.443/1992, no TCU) (E). Preliminar é a que sobresta o julgamento ou ordena diligências; definitiva é a que julga as contas."
+ },
+ {
+  "h": "387926ed12149cf7a6d6db3fa03dcf1e",
+  "c": 0,
+  "e": "Gabarito: A. Na NBASP 12 (valor e benefícios dos Tribunais de Contas), o princípio de assegurar transparência e accountability inclui que o tribunal gerencie suas operações com economicidade, eficiência, efetividade e conformidade com as leis e informe publicamente sobre isso (A)."
+ }
+]

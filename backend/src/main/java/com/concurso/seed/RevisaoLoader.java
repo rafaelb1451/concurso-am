@@ -44,10 +44,37 @@ public class RevisaoLoader implements ApplicationRunner {
      * questão de circulação (sem apagar); nesse caso {@code alternativas} pode vir nulo.
      */
     public record Revisao(String hash, List<String> alternativas, Integer correta, String explicacao,
-                          Boolean ativa) {
+                          Boolean ativa, String materia, String assunto) {
         public Revisao(String hash, List<String> alternativas, Integer correta, String explicacao) {
-            this(hash, alternativas, correta, explicacao, null);
+            this(hash, alternativas, correta, explicacao, null, null, null);
         }
+
+        public Revisao(String hash, List<String> alternativas, Integer correta, String explicacao,
+                       Boolean ativa) {
+            this(hash, alternativas, correta, explicacao, ativa, null, null);
+        }
+
+        /** Só reclassifica (matéria/assunto errados na extração do caderno). */
+        boolean soClassificacao() {
+            return alternativas == null && ativa == null && (explicacao == null || explicacao.isBlank())
+                    && (materia != null || assunto != null);
+        }
+    }
+
+    /** Corrige matéria/assunto (até 60/120 caracteres, limites das colunas); devolve se mudou. */
+    private static boolean reclassificar(Revisao rev, Question q) {
+        boolean mudou = false;
+        if (rev.materia() != null && !rev.materia().isBlank() && rev.materia().length() <= 60
+                && !rev.materia().equals(q.getMateria())) {
+            q.setMateria(rev.materia());
+            mudou = true;
+        }
+        if (rev.assunto() != null && !rev.assunto().isBlank() && rev.assunto().length() <= 120
+                && !rev.assunto().equals(q.getAssunto())) {
+            q.setAssunto(rev.assunto());
+            mudou = true;
+        }
+        return mudou;
     }
 
     public record Resultado(int recebidas, int aplicadas, int jaAplicadas, int recusadas) {
@@ -111,6 +138,19 @@ public class RevisaoLoader implements ApplicationRunner {
                 // questão ainda não importada neste banco (ou hash errado): nada a fazer
                 recusadas++;
                 continue;
+            }
+            boolean reclassificou = reclassificar(rev, q);
+            if (rev.soClassificacao()) {
+                if (reclassificou) {
+                    paraSalvar.add(q);
+                    aplicadas++;
+                } else {
+                    jaAplicadas++;
+                }
+                continue;
+            }
+            if (reclassificou) {
+                paraSalvar.add(q);
             }
             boolean mudaAtiva = rev.ativa() != null && rev.ativa() != q.isAtiva();
             if (rev.alternativas() == null && rev.ativa() != null) {
