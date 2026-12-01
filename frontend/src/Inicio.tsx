@@ -27,7 +27,7 @@ const AMOSTRA = {
 
 type Grupo = { titulo: string; teste: (id: string) => boolean }
 const GRUPOS: Grupo[] = [
-  { titulo: 'Segurança pública', teste: (id) => /^(PM|PC|CBM|POLITEC|SSP)-?/.test(id) },
+  { titulo: 'Segurança pública', teste: (id) => /^(PM|PC|PF|PRF|CBM|POLITEC|SSP)(-|$)/.test(id) },
   { titulo: 'Saúde', teste: (id) => /^(SES|SUSAM|SAUDE|SESAU|SESPA)/.test(id) },
   { titulo: 'Educação', teste: (id) => id.startsWith('SEDUC') },
   { titulo: 'Fazenda e controle', teste: (id) => /^(SEFAZ|TCE)/.test(id) },

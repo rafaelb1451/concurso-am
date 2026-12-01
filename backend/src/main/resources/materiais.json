@@ -2528,5 +2528,165 @@
     "resumo": "Princípios, atos, poderes, autarquias e licitações.",
     "conteudo": "**Princípios (art. 37).** Legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).\n\n**Atos administrativos.** Elementos e atributos (presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade).\n\n**Poderes.** Hierárquico, disciplinar, regulamentar, de polícia, vinculado e discricionário; poder de polícia no exercício profissional.\n\n**Autarquias e conselhos.** O CREA é autarquia federal de fiscalização profissional, criada por lei, com imunidade tributária recíproca e bens impenhoráveis.\n\n**Licitações (Lei 14.133/2021).** Modalidades, dispensa e inexigibilidade; improbidade exige dolo.",
     "ordem": 20
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-guia",
+    "titulo": "Guia de estudo — PF (banca CEBRASPE)",
+    "categoria": "OUTRO",
+    "fonte": "Guia de estudo do QB Concurso",
+    "resumo": "Cargos da Polícia Federal, formato certo/errado do Cebraspe, etapas do concurso e ordem de estudo.",
+    "conteudo": "**O certame.** A Polícia Federal seleciona Agente, Escrivão, Papiloscopista, Delegado e Perito Criminal, todos de nível superior. Nos últimos concursos a banca foi o Cebraspe. Confira sempre o edital vigente: matérias, número de itens e etapas mudam de um concurso para outro.\n\n**Formato da prova.** Itens de julgamento (certo ou errado): cada item errado anula um certo, e o item deixado em branco não pontua nem desconta. Há prova discursiva e, depois, etapas eliminatórias como exame de aptidão física, exames médicos, avaliação psicológica, investigação social e o curso de formação na Academia Nacional de Polícia.\n\n**Matérias mais cobradas (Agente e Escrivão).** Língua Portuguesa; Direito Administrativo; Direito Constitucional; Direito Penal e Processual Penal; Legislação Penal Especial (drogas, armas, organização criminosa, lavagem, abuso de autoridade, tortura); Raciocínio Lógico e Estatística; Informática. Conforme o cargo, entram ainda Contabilidade e conteúdos específicos.\n\n**Estratégia.** 1) Art. 144 da CF e direitos fundamentais do art. 5º; 2) inquérito policial e prisões no CPP; 3) leis penais especiais com penas e núcleos dos tipos; 4) RLM e estatística, que decidem a classificação; 5) informática com foco em redes, segurança e dados. No Cebraspe, só marque o item quando tiver segurança: o saldo líquido é o que classifica.",
+    "ordem": 1
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-constitucional",
+    "titulo": "Direito Constitucional — PF e segurança pública — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Polícia Federal no art. 144 da CF e os direitos fundamentais mais cobrados na atividade policial.",
+    "conteudo": "**A PF no art. 144, § 1º.** Órgão permanente, organizado e mantido pela União e estruturado em carreira. Cabe à PF: I) apurar infrações contra a ordem política e social ou em detrimento de bens, serviços e interesses da União, suas autarquias e empresas públicas, e outras de repercussão interestadual ou internacional que exijam repressão uniforme, segundo a lei (Lei 10.446/2002); II) prevenir e reprimir o tráfico de drogas, o contrabando e o descaminho, sem prejuízo da ação fazendária e de outros órgãos; III) exercer as polícias marítima, aeroportuária e de fronteiras; IV) exercer, com exclusividade, a polícia judiciária da União.\n\n**Pegadinhas.** A exclusividade é só a do inciso IV. A competência para JULGAR continua no art. 109 (Justiça Federal): a PF pode investigar crime de repercussão interestadual que será julgado pela Justiça estadual.\n\n**Inviolabilidade do domicílio (art. 5º, XI).** Ninguém entra sem consentimento, salvo flagrante delito, desastre ou para prestar socorro, ou, durante o dia, por determinação judicial. O STF exige fundadas razões, justificadas depois, para o ingresso sem mandado em flagrante (Tema 280).\n\n**Sigilo das comunicações (art. 5º, XII).** A interceptação telefônica depende de ordem judicial, para investigação criminal ou instrução processual penal, nas hipóteses da lei (Lei 9.296/1996).\n\n**Prisão (art. 5º, LXI a LXVI).** Só em flagrante ou por ordem escrita e fundamentada do juiz (salvo transgressão militar). A prisão é comunicada imediatamente ao juiz e à família; o preso é informado de seus direitos, inclusive o de permanecer calado, e tem direito à identificação dos responsáveis pela prisão.\n\n**Presunção de inocência (art. 5º, LVII).** Ninguém é considerado culpado antes do trânsito em julgado; o STF afastou a execução provisória da pena após a segunda instância (ADCs 43, 44 e 54).",
+    "ordem": 2
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-processo-penal",
+    "titulo": "Inquérito, prisões e provas (CPP) — resumo para a PF",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Inquérito policial, prazos na Justiça Federal, prisão em flagrante, preventiva e temporária e cadeia de custódia.",
+    "conteudo": "**Inquérito policial.** Procedimento administrativo, escrito, sigiloso (art. 20 do CPP), inquisitivo e dispensável. A autoridade policial não pode arquivá-lo (art. 17). O advogado tem acesso aos elementos já documentados (Súmula Vinculante 14).\n\n**Prazos.** Regra do CPP (art. 10): 10 dias com o indiciado preso e 30 dias solto. Na Justiça Federal: 15 dias com o preso, prorrogáveis por mais 15 (Lei 5.010/1966, art. 66). Lei de Drogas: 30 dias preso e 90 solto, duplicáveis (art. 51 da Lei 11.343/2006).\n\n**Prisão em flagrante (art. 302).** Próprio (está cometendo ou acaba de cometer), impróprio (perseguido logo após) e presumido (encontrado logo depois com instrumentos ou objetos que façam presumir a autoria). O auto é comunicado ao juiz, e a audiência de custódia ocorre em até 24 horas (art. 310).\n\n**Preventiva (arts. 311 a 313).** Decretada pelo juiz, nunca de ofício (Lei 13.964/2019), para garantia da ordem pública ou econômica, conveniência da instrução ou aplicação da lei penal, com prova da existência do crime, indício de autoria e perigo gerado pela liberdade. Deve ser revista a cada 90 dias (art. 316, parágrafo único).\n\n**Temporária (Lei 7.960/1989).** Só na fase de investigação: 5 dias prorrogáveis por mais 5; nos crimes hediondos e equiparados, 30 + 30 (Lei 8.072/1990).\n\n**Cadeia de custódia (arts. 158-A a 158-F).** Conjunto de procedimentos para documentar a história cronológica do vestígio, do reconhecimento ao descarte. A violação não gera nulidade automática: o juiz avalia a confiabilidade da prova.\n\n**Busca pessoal (art. 244).** Sem mandado, só com fundada suspeita, baseada em elementos objetivos — impressão subjetiva ou “atitude suspeita” não bastam (STJ).",
+    "ordem": 3
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-legislacao-especial",
+    "titulo": "Legislação Penal Especial — drogas, armas, organização criminosa — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Lei de Drogas, Estatuto do Desarmamento, organização criminosa, lavagem, abuso de autoridade e tortura.",
+    "conteudo": "**Drogas (Lei 11.343/2006).** Usuário (art. 28): advertência, prestação de serviços e curso educativo, sem prisão (5 meses; 10 na reincidência). Tráfico (art. 33): reclusão de 5 a 15 anos; inclui fornecer ainda que gratuitamente. Tráfico privilegiado (§ 4º): redução de 1/6 a 2/3, sem natureza hedionda. Oferta eventual e sem lucro para consumo conjunto: crime próprio (§ 3º). Associação (art. 35): duas ou mais pessoas, com estabilidade. Aumento de 1/6 a 2/3 (art. 40) na transnacionalidade (competência federal), no tráfico interestadual e perto de escolas e presídios.\n\n**Armas (Lei 10.826/2003).** Posse irregular de arma de uso permitido, em casa ou no trabalho (art. 12): detenção de 1 a 3 anos. Porte ilegal de uso permitido (art. 14): reclusão de 2 a 4 anos. Posse ou porte de uso restrito (art. 16): reclusão de 3 a 6 anos; de uso proibido (§ 2º): 4 a 12 anos. Comércio ilegal (art. 17): 6 a 12 anos. Tráfico internacional de arma (art. 18): 8 a 16 anos.\n\n**Organização criminosa (Lei 12.850/2013).** Associação de 4 ou mais pessoas, estruturalmente ordenada, com divisão de tarefas, para obter vantagem por meio de infrações com pena máxima superior a 4 anos ou de caráter transnacional. Meios de obtenção de prova: colaboração premiada, ação controlada, infiltração de agentes, entre outros.\n\n**Lavagem (Lei 9.613/1998).** Ocultar ou dissimular a origem de bens provenientes de qualquer infração penal: reclusão de 3 a 10 anos.\n\n**Abuso de autoridade (Lei 13.869/2019).** Os crimes exigem a finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou por capricho ou satisfação pessoal (art. 1º, § 1º). A divergência na interpretação da lei ou na avaliação de fatos e provas não configura abuso (§ 2º).\n\n**Tortura (Lei 9.455/1997).** Crime equiparado a hediondo; a condenação acarreta a perda do cargo e a interdição para seu exercício pelo dobro do prazo da pena.",
+    "ordem": 4
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-administrativo",
+    "titulo": "Direito Administrativo para a PF — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Princípios, poderes, atos administrativos, responsabilidade civil, improbidade e regime do servidor policial federal.",
+    "conteudo": "**Princípios (art. 37 da CF).** Legalidade, impessoalidade, moralidade, publicidade e eficiência, além de razoabilidade, proporcionalidade, autotutela (Súmula 473 do STF) e supremacia do interesse público.\n\n**Poderes.** Hierárquico (organizar, dar ordens, avocar e delegar), disciplinar (apurar e punir servidores e quem tem vínculo especial), regulamentar e de polícia. O poder de polícia tem atributos de discricionariedade, autoexecutoriedade e coercibilidade; o STF admite delegar a pessoa jurídica de direito privado integrante da administração indireta, de capital majoritariamente público, as fases de consentimento, fiscalização e sanção (Tema 532).\n\n**Atos administrativos.** Elementos: competência, finalidade, forma, motivo e objeto. Atributos: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade. Anulação por ilegalidade (efeito retroativo; prazo de 5 anos para atos favoráveis, art. 54 da Lei 9.784/1999); revogação por conveniência e oportunidade (efeitos prospectivos), só pela própria administração.\n\n**Responsabilidade civil (art. 37, § 6º).** Objetiva para pessoas jurídicas de direito público e prestadoras de serviço público, com direito de regresso contra o agente que agiu com dolo ou culpa. A vítima não pode processar diretamente o agente (Tema 940 do STF).\n\n**Improbidade (Lei 8.429/1992, com a Lei 14.230/2021).** Exige dolo em todas as modalidades (enriquecimento ilícito, dano ao erário e violação de princípios).\n\n**Servidor da PF.** Regido pela Lei 8.112/1990 e, no regime disciplinar, pela Lei 4.878/1965, própria dos policiais civis da União. Estabilidade após 3 anos de efetivo exercício e avaliação especial de desempenho (art. 41 da CF).",
+    "ordem": 5
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-rlm-estatistica",
+    "titulo": "Raciocínio Lógico e Estatística (Cebraspe) — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Proposições, equivalências e negações, contagem, probabilidade e estatística descritiva no padrão certo/errado.",
+    "conteudo": "**Proposições.** A conjunção (p e q) só é verdadeira se as duas forem; a disjunção (p ou q) só é falsa se as duas forem; a condicional (se p, então q) só é falsa com p verdadeira e q falsa; a bicondicional é verdadeira quando p e q têm o mesmo valor.\n\n**Equivalências e negações.** “Se p, então q” equivale a “se não q, então não p” e a “não p ou q”. A negação de “se p, então q” é “p e não q”. Negação de “todo A é B”: “algum A não é B”; de “nenhum A é B”: “algum A é B”. Leis de De Morgan: não (p e q) = não p ou não q.\n\n**Contagem.** Princípio multiplicativo; permutação (n!); arranjo, quando a ordem importa; combinação, C(n, p) = n! / [p!(n − p)!], quando não importa.\n\n**Probabilidade.** P = casos favoráveis / casos possíveis. Eventos independentes: P(A e B) = P(A) · P(B). União: P(A ou B) = P(A) + P(B) − P(A e B). Condicional: P(A|B) = P(A e B) / P(B).\n\n**Estatística descritiva.** Média, mediana (valor central do rol) e moda (mais frequente). Variância é a média dos quadrados dos desvios em relação à média; o desvio padrão é sua raiz. Somar uma constante a todos os dados muda a média, mas não a variância; multiplicar por k multiplica a média e o desvio padrão por k e a variância por k².\n\n**Dica Cebraspe.** Itens com “sempre”, “necessariamente” e “nenhum” costumam pedir um contraexemplo: se encontrar um, o item está errado.",
+    "ordem": 6
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-informatica",
+    "titulo": "Informática para a PF — redes, segurança e dados — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Redes e protocolos, segurança da informação, malware, nuvem, sistemas operacionais e noções de dados.",
+    "conteudo": "**Redes.** Modelo TCP/IP: aplicação (HTTP, HTTPS, DNS, SMTP, POP3, IMAP, FTP), transporte (TCP, orientado a conexão e confiável; UDP, sem conexão e mais rápido), internet (IP) e acesso à rede. DNS traduz nomes em endereços IP; DHCP atribui IP automaticamente. Portas comuns: 80 (HTTP), 443 (HTTPS), 53 (DNS), 25 (SMTP).\n\n**Segurança da informação.** Pilares: confidencialidade, integridade, disponibilidade, autenticidade e não repúdio. Criptografia simétrica usa a mesma chave para cifrar e decifrar; a assimétrica usa par de chaves (pública e privada). A assinatura digital garante autenticidade, integridade e não repúdio, mas não confidencialidade. Certificado digital (ICP-Brasil) associa a chave pública a uma identidade.\n\n**Malware.** Vírus (precisa de hospedeiro e de execução), worm (propaga-se sozinho pela rede), cavalo de troia (disfarçado de programa legítimo), ransomware (sequestra dados com criptografia e pede resgate), spyware e keylogger (espionam), botnet (rede de máquinas controladas). Phishing é engenharia social para obter dados.\n\n**Nuvem.** IaaS (infraestrutura), PaaS (plataforma) e SaaS (software como serviço); nuvem pública, privada, híbrida e comunitária.\n\n**Sistemas.** Linux: comandos ls, cd, pwd, cp, mv, rm, chmod e sudo; o usuário root tem privilégios totais. Windows: atalhos, gerenciamento de arquivos e permissões NTFS.\n\n**Dados.** Banco relacional (tabelas, chave primária e estrangeira, SQL: SELECT, INSERT, UPDATE, DELETE); big data (volume, velocidade, variedade); mineração de dados para encontrar padrões; aprendizado de máquina supervisionado (com rótulos) e não supervisionado (agrupamento).",
+    "ordem": 7
+  },
+  {
+    "concurso": "PF",
+    "slug": "pf-portugues",
+    "titulo": "Língua Portuguesa no padrão Cebraspe — resumo para a PF",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Reescrita de trechos, coesão, concordância, regência, crase e pontuação nos itens certo/errado.",
+    "conteudo": "**Reescrita.** O item típico propõe substituir uma palavra ou reorganizar um trecho e pergunta se o sentido e a correção gramatical se mantêm. Verifique as duas coisas: uma reescrita pode ser correta e mudar o sentido (item errado).\n\n**Coesão.** Pronomes relativos e demonstrativos retomam termos: identifique o referente. Conectivos: adversativos (mas, porém, contudo, entretanto), concessivos (embora, ainda que — pedem subjuntivo), causais (porque, já que, visto que), conclusivos (logo, portanto, por isso) e condicionais (se, caso).\n\n**Concordância.** O verbo concorda com o núcleo do sujeito, mesmo posposto. “Haver” no sentido de existir é impessoal (houve problemas); “existir” concorda (existiram problemas). Na voz passiva sintética, o verbo concorda com o sujeito (vendem-se casas); com verbo transitivo indireto, o “se” é índice de indeterminação e o verbo fica no singular (precisa-se de técnicos).\n\n**Regência e crase.** Crase = preposição “a” + artigo “a”. Não há crase antes de masculino, de verbo e de pronomes que não admitem artigo. É obrigatória em locuções femininas (à noite, às vezes, à medida que). Assistir (ver) pede “a”; aspirar (desejar) pede “a”; obedecer pede “a”; implicar (acarretar) é transitivo direto.\n\n**Pontuação.** Não se separa sujeito de verbo nem verbo de complemento com vírgula. Usa-se vírgula para isolar aposto explicativo, vocativo, adjunto adverbial deslocado (facultativa se curto) e oração adjetiva explicativa. A oração adjetiva restritiva não leva vírgula — e a troca entre restritiva e explicativa muda o sentido.",
+    "ordem": 8
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-guia",
+    "titulo": "Guia de estudo — PRF (banca CEBRASPE)",
+    "categoria": "OUTRO",
+    "fonte": "Guia de estudo do QB Concurso",
+    "resumo": "Cargo de Policial Rodoviário Federal, formato certo/errado do Cebraspe, etapas e matérias do edital.",
+    "conteudo": "**O certame.** A Polícia Rodoviária Federal seleciona o cargo de Policial Rodoviário Federal, de nível superior em qualquer área e com exigência de CNH na categoria B ou superior. Nos últimos concursos a banca foi o Cebraspe. Confira sempre o edital vigente.\n\n**Formato.** Prova objetiva de itens certo/errado (cada item errado anula um certo) e prova discursiva. Depois vêm etapas eliminatórias: exame de capacidade física, avaliação psicológica, avaliação de saúde, avaliação de títulos, investigação social e curso de formação profissional.\n\n**Matérias (edital de 2021).** Língua Portuguesa; Raciocínio Lógico-Matemático; Informática; Física; Ética e Cidadania; Geopolítica; Língua Estrangeira (inglês ou espanhol); Legislação de Trânsito; Direito Administrativo; Direito Constitucional; Direito Penal; Direito Processual Penal; Legislação Especial; Direitos Humanos.\n\n**Estratégia.** Legislação de Trânsito é a matéria que mais diferencia: decore velocidades, pontuação, penalidades e os crimes do CTB. Física cobra cinemática e dinâmica aplicadas a sinistros (frenagem, colisões). Em Constitucional, domine o art. 144 e os direitos fundamentais; em Penal e Processo Penal, flagrante, busca pessoal e crimes mais comuns nas rodovias (tráfico, contrabando, armas, receptação). No Cebraspe, só responda com segurança.",
+    "ordem": 1
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-ctb",
+    "titulo": "Legislação de Trânsito (CTB) — pontos-chave — resumo",
+    "categoria": "LEI",
+    "fonte": "Lei nº 9.503/1997 (Código de Trânsito Brasileiro), texto compilado",
+    "resumo": "Competências da PRF, velocidades, habilitação, penalidades, pontuação e álcool no CTB, com a redação atual.",
+    "conteudo": "**Competências da PRF (art. 20).** No âmbito das rodovias e estradas federais: cumprir e fazer cumprir a legislação de trânsito; patrulhamento ostensivo; fiscalização, com aplicação de advertência por escrito e multa e das medidas administrativas; levantamento e perícia administrativa nos locais de sinistros (IV e XIII); aplicação da suspensão do direito de dirigir quando prevista de forma específica para a infração (XII).\n\n**Velocidades sem sinalização (art. 61).** Vias urbanas: trânsito rápido 80 km/h, arterial 60, coletora 40, local 30. Rodovias de pista dupla: 110 km/h para automóveis, camionetas, caminhonetes e motocicletas; 90 para os demais. Pista simples: 100 e 90. Estradas (não pavimentadas): 60 km/h. A mínima é metade da máxima (art. 62).\n\n**Habilitação (art. 148).** O aprovado recebe a Permissão para Dirigir, válida por 1 ano. Só recebe a CNH se não cometer infração grave ou gravíssima nem for reincidente em infração média; senão, reinicia todo o processo.\n\n**Penalidades (art. 256).** Advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação da Permissão e curso de reciclagem. A apreensão do veículo deixou de ser penalidade. As penalidades administrativas não afastam as penais (§ 1º).\n\n**Pontuação (arts. 259 e 261).** Gravíssima 7, grave 5, média 4, leve 3 pontos. Suspensão em 12 meses ao atingir 20 pontos (duas ou mais gravíssimas), 30 (uma gravíssima) ou 40 (nenhuma gravíssima). Condutor que exerce atividade remunerada: 40 pontos em qualquer caso, com curso preventivo facultativo aos 30. Prazo da suspensão por pontos: 6 meses a 1 ano (reincidência: 8 meses a 2 anos).\n\n**Álcool.** Dirigir sob influência de álcool (art. 165) e recusar o teste (art. 165-A): infração gravíssima, multa multiplicada por 10 e suspensão por 12 meses; reincidência em 12 meses dobra a multa. Para a infração, qualquer concentração basta (art. 276). A prova pode ser feita também por imagem, vídeo e sinais de alteração (art. 277, § 2º).",
+    "ordem": 2
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-crimes-transito",
+    "titulo": "Crimes de trânsito (CTB, arts. 291 a 312-B) — resumo",
+    "categoria": "LEI",
+    "fonte": "Lei nº 9.503/1997 (Código de Trânsito Brasileiro), texto compilado",
+    "resumo": "Homicídio e lesão culposos, embriaguez ao volante, omissão de socorro, fuga do local, direção sem habilitação e regras processuais.",
+    "conteudo": "**Regras gerais.** Aplicam-se o CP, o CPP e a Lei 9.099/1995 no que couber (art. 291). Na lesão culposa de trânsito valem composição civil, transação e representação, salvo embriaguez, racha ou velocidade 50 km/h acima da máxima — nesses casos, inquérito policial (§§ 1º e 2º). A suspensão ou proibição de obter a habilitação, como pena, dura de 2 meses a 5 anos (art. 293). Não se impõe flagrante nem fiança ao condutor que presta pronto e integral socorro à vítima (art. 301).\n\n**Homicídio culposo (art. 302).** Detenção de 2 a 4 anos, mais suspensão ou proibição. Aumento de 1/3 à metade se o agente não tem habilitação, pratica o crime em faixa de pedestres ou calçada, deixa de prestar socorro possível sem risco pessoal ou conduz veículo de passageiros no exercício da profissão. Sob influência de álcool: reclusão de 5 a 8 anos (§ 3º).\n\n**Lesão culposa (art. 303).** Detenção de 6 meses a 2 anos; mesmas causas de aumento. Com álcool e lesão grave ou gravíssima: reclusão de 2 a 5 anos (§ 2º). Nesses casos qualificados pelo álcool, não cabe a substituição por restritiva de direitos com base no art. 44, I, do CP (art. 312-B).\n\n**Embriaguez ao volante (art. 306).** Conduzir com capacidade psicomotora alterada por álcool ou outra substância: detenção de 6 meses a 3 anos. Constatação por concentração igual ou superior a 6 dg/L de sangue ou 0,3 mg/L de ar alveolar, ou por sinais de alteração; também por vídeo, testemunhas e outros meios.\n\n**Outros crimes.** Omissão de socorro (art. 304) — responde mesmo que terceiros socorram ou que a vítima tenha morrido na hora. Fuga do local para escapar à responsabilidade (art. 305), constitucional segundo o STF. Dirigir sem habilitação gerando perigo de dano (art. 309, perigo concreto). Entregar a direção a não habilitado (art. 310, perigo abstrato — Súmula 575 do STJ). Velocidade incompatível perto de escolas e hospitais gerando perigo (art. 311). Fraude processual em sinistro com vítima (art. 312).",
+    "ordem": 3
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-constitucional",
+    "titulo": "Direito Constitucional — PRF e segurança pública — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "A PRF e os demais órgãos do art. 144 e os direitos fundamentais ligados à abordagem policial.",
+    "conteudo": "**Órgãos de segurança pública (art. 144).** Polícia Federal, Polícia Rodoviária Federal, polícia ferroviária federal, polícias civis, polícias militares e corpos de bombeiros militares e polícias penais federal, estaduais e distrital. As guardas municipais protegem bens, serviços e instalações dos Municípios (§ 8º), e o STF as reconheceu como integrantes do sistema de segurança pública.\n\n**A PRF (art. 144, § 2º).** Órgão permanente, organizado e mantido pela União e estruturado em carreira, destinado, na forma da lei, ao patrulhamento ostensivo das rodovias federais. O patrulhamento das ferrovias federais é da polícia ferroviária federal (§ 3º).\n\n**Direitos fundamentais na abordagem.** Locomoção livre em tempo de paz (art. 5º, XV). Casa é asilo inviolável, salvo flagrante, desastre, socorro ou ordem judicial durante o dia (XI). Prisão só em flagrante ou por ordem judicial escrita e fundamentada (LXI), com comunicação imediata ao juiz e à família e informação dos direitos, inclusive o de permanecer calado (LXII e LXIII). É vedada a tortura e o tratamento desumano ou degradante (III). Provas ilícitas são inadmissíveis (LVI).\n\n**Remédios.** Habeas corpus contra violência ou coação ilegal à liberdade de locomoção (LXVIII); mandado de segurança para direito líquido e certo não amparado por HC ou HD (LXIX); habeas data para conhecer ou retificar dados pessoais (LXXII).",
+    "ordem": 4
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-penal-processual",
+    "titulo": "Direito Penal e Processual Penal na rodovia — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Flagrante, busca pessoal e veicular, e os crimes mais frequentes nas rodovias federais.",
+    "conteudo": "**Flagrante (art. 302 do CPP).** Próprio, impróprio (perseguição logo após) e presumido (encontrado logo depois com objetos que façam presumir a autoria). Qualquer do povo pode e a autoridade policial e seus agentes devem prender quem esteja em flagrante (art. 301). Nos crimes permanentes, como o tráfico na modalidade transportar, o flagrante perdura enquanto não cessar a permanência (art. 303).\n\n**Busca pessoal e veicular.** Independe de mandado quando houver fundada suspeita de que a pessoa oculta arma proibida ou objetos de crime (art. 244 do CPP). O STJ exige elementos objetivos; a busca em veículo segue a mesma lógica da busca pessoal, salvo quando o veículo é usado como moradia.\n\n**Crimes frequentes.** Tráfico de drogas (art. 33 da Lei 11.343/2006) e sua forma transnacional (art. 40, I); contrabando — mercadoria proibida (art. 334-A do CP) — e descaminho — mercadoria permitida, com tributo iludido (art. 334); porte ilegal de arma (arts. 14 e 16 da Lei 10.826/2003); receptação (art. 180 do CP); adulteração de sinal identificador de veículo (art. 311 do CP); crimes de trânsito do CTB.\n\n**Princípio da insignificância.** Admitido no descaminho até o patamar usado pela Fazenda para não executar seus créditos; afastado, em regra, no contrabando, no roubo e nos crimes contra a fé pública.\n\n**Uso da força.** A Lei 13.060/2014 prioriza instrumentos de menor potencial ofensivo e veda o uso de arma de fogo contra pessoa em fuga desarmada ou contra veículo que desrespeite bloqueio, salvo risco imediato de morte ou lesão aos agentes ou a terceiros.",
+    "ordem": 5
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-fisica",
+    "titulo": "Física aplicada ao trânsito — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Cinemática, dinâmica, energia e colisões aplicadas a frenagem e a sinistros de trânsito.",
+    "conteudo": "**Unidades.** Para converter km/h em m/s, divida por 3,6 (108 km/h = 30 m/s).\n\n**Movimento uniforme.** s = s₀ + v·t. Velocidade média = deslocamento total ÷ tempo total (não é a média das velocidades).\n\n**Movimento uniformemente variado.** v = v₀ + a·t; s = s₀ + v₀·t + a·t²/2; Torricelli: v² = v₀² + 2·a·Δs. Na frenagem até parar, a distância é d = v₀²/(2·a): dobrar a velocidade quadruplica a distância de frenagem.\n\n**Tempo de reação.** Antes de frear, o veículo percorre v·t_reação em movimento uniforme. Distância de parada = distância de reação + distância de frenagem.\n\n**Dinâmica.** 2ª lei de Newton: F = m·a. Atrito: F_at = μ·N; no plano horizontal, N = m·g e a desaceleração máxima é μ·g, o que dá d = v²/(2·μ·g), independente da massa. Em curva, a força de atrito lateral faz o papel da resultante centrípeta: m·v²/R ≤ μ·m·g, ou seja, v_max = √(μ·g·R).\n\n**Energia.** Cinética: E_c = m·v²/2. Trabalho do atrito = variação da energia cinética. Potencial gravitacional: m·g·h.\n\n**Quantidade de movimento.** Q = m·v. Nas colisões, a quantidade de movimento total do sistema se conserva; na colisão perfeitamente inelástica os veículos seguem juntos: m₁v₁ + m₂v₂ = (m₁ + m₂)·v_f. A energia cinética só se conserva na colisão perfeitamente elástica.\n\n**Impulso.** I = F·Δt = ΔQ: aumentar o tempo de contato (airbag, cinto, zona de deformação) reduz a força média sobre os ocupantes.",
+    "ordem": 6
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-legislacao-especial",
+    "titulo": "Legislação Especial para a PRF — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "Drogas, armas, abuso de autoridade, crimes hediondos e Estatuto da Criança e do Adolescente na atividade de fiscalização.",
+    "conteudo": "**Drogas (Lei 11.343/2006).** Usuário (art. 28): advertência, prestação de serviços e curso educativo, sem prisão. Tráfico (art. 33): reclusão de 5 a 15 anos, inclusive para quem transporta ou traz consigo; tráfico privilegiado com redução de 1/6 a 2/3 (§ 4º). Aumento de 1/6 a 2/3 na transnacionalidade e no tráfico interestadual (art. 40, I e V) e no transporte público com comercialização no veículo (art. 40, III).\n\n**Armas (Lei 10.826/2003).** Porte ilegal de arma de uso permitido (art. 14): reclusão de 2 a 4 anos. Posse ou porte de uso restrito (art. 16): 3 a 6 anos; de uso proibido: 4 a 12 anos. Tráfico internacional de arma (art. 18): 8 a 16 anos.\n\n**Crimes hediondos (Lei 8.072/1990).** Insuscetíveis de anistia, graça, indulto e fiança. Tráfico de drogas, tortura e terrorismo são equiparados (art. 5º, XLIII, da CF); o tráfico privilegiado não é hediondo.\n\n**Abuso de autoridade (Lei 13.869/2019).** Exige finalidade específica de prejudicar, beneficiar ou agir por capricho ou satisfação pessoal. Exemplos: constranger o preso, com violência ou grave ameaça, a exibir-se à curiosidade pública (art. 13) e prosseguir com o interrogatório de quem decidiu permanecer calado (art. 15, parágrafo único, I).\n\n**ECA (Lei 8.069/1990).** A criança ou o adolescente não pode viajar para fora da comarca onde reside, desacompanhado dos pais ou responsável, sem autorização judicial (art. 83, com a redação da Lei 13.812/2019, que fixou a regra até os 16 anos), salvo as exceções legais. O ato infracional cometido por adolescente é apurado segundo o ECA: o adolescente apreendido é encaminhado à autoridade policial competente.",
+    "ordem": 7
+  },
+  {
+    "concurso": "PRF",
+    "slug": "prf-direitos-humanos-etica",
+    "titulo": "Direitos Humanos e Ética no serviço público — resumo",
+    "categoria": "OUTRO",
+    "fonte": "Resumo do QB Concurso (não é norma)",
+    "resumo": "DUDH, Convenção Americana, uso diferenciado da força e Código de Ética do servidor federal.",
+    "conteudo": "**Declaração Universal dos Direitos Humanos (1948).** Todos nascem livres e iguais em dignidade e direitos. Ninguém será submetido a tortura nem a tratamento cruel, desumano ou degradante, nem arbitrariamente preso, detido ou exilado. Toda pessoa acusada se presume inocente até prova em contrário.\n\n**Convenção Americana (Pacto de São José da Costa Rica, Decreto 678/1992).** A pessoa presa deve ser conduzida sem demora à presença de um juiz (fundamento da audiência de custódia). Só se admite prisão civil por dívida alimentar — por isso a prisão do depositário infiel é ilícita (Súmula Vinculante 25). Tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, da CF equivalem a emendas constitucionais; os demais têm status supralegal (STF).\n\n**Uso da força (Lei 13.060/2014).** Os agentes priorizam instrumentos de menor potencial ofensivo, desde que o uso não ofereça risco à integridade dos agentes ou de terceiros, observando legalidade, necessidade, razoabilidade e proporcionalidade. É vedado o uso de arma de fogo contra pessoa em fuga desarmada ou que não represente risco imediato e contra veículo que desrespeite bloqueio policial, salvo risco imediato de morte ou lesão.\n\n**Ética (Decreto 1.171/1994).** A dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais são primados do servidor. Ele não pode usar o cargo para obter favorecimento, deixar de utilizar os avanços técnicos disponíveis, retardar prestação de contas nem ser conivente com erro ou infração ao Código. A pena aplicável pela comissão de ética é a de censura.",
+    "ordem": 8
   }
 ]

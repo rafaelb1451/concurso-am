@@ -12,7 +12,7 @@
 import { writeFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { questoesDoBanco } from './comentarios.mjs'
+import { questoesDoBanco, comentariosEscritos } from './comentarios.mjs'
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
 const saida = join(raiz, 'backend/src/main/resources/seed-certames.json')
@@ -98,6 +98,11 @@ Object.assign(EDITAIS, {
   'SESAU-RO': nacional('RO', BASICO, SAUDE),
   'SESPA-PA': nacional('PA', BASICO, SAUDE),
   'SUSAM-AM': nacional('AM', BASICO, SAUDE),
+  // Federais (Cebraspe). 'BR': nenhum Estado é "o próprio", então toda questão jurídica que
+  // cite um Estado específico fica de fora.
+  // Só entram questões já comentadas: as que ganharem comentário entram na próxima rodada.
+  'PF': { ...nacional('BR', BASICO, JURIDICO, POLICIAL, 'Contabilidade', 'Matemática Financeira e Estatística'), soComentadas: true },
+  'PRF': { ...nacional('BR', BASICO, JURIDICO, POLICIAL, 'Física', 'Inglês', 'Legislação de Trânsito'), soComentadas: true },
 })
 
 // Nomes que amarram a questão a um Estado. Distrito Federal fica de fora: aparece em questão de
@@ -124,6 +129,7 @@ function citaOutroEstado(q, uf) {
 }
 
 const seco = process.argv.includes('--seco')
+const comentadas = comentariosEscritos()
 const banco = [...questoesDoBanco().entries()]
 const etiquetas = []
 const antes = {}
@@ -137,6 +143,7 @@ for (const [hash, q] of banco) {
     if (ed.bancas && !ed.bancas.includes(q.banca)) continue
     if (!ed.materias.includes(q.materia)) continue
     if (ed.uf && citaOutroEstado(q, ed.uf)) continue
+    if (ed.soComentadas && !q.explicacao && !comentadas.has(hash)) continue
     novos.push(cert)
   }
   for (const c of [...atuais, ...novos]) depois[c] = (depois[c] || 0) + 1

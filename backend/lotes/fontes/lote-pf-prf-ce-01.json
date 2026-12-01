@@ -1,0 +1,737 @@
+[
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Aplicação da lei penal",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, art. 4º",
+    "dificuldade": 2,
+    "enunciado": "Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. O art. 4º do CP adota a teoria da atividade para o tempo do crime. Para o lugar do crime, o art. 6º adota a teoria da ubiquidade (lugar da ação ou omissão e lugar do resultado).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Aplicação da lei penal",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, art. 2º, parágrafo único",
+    "dificuldade": 2,
+    "enunciado": "A lei penal posterior que de qualquer modo favoreça o agente aplica-se aos fatos anteriores, salvo se já houver sentença condenatória transitada em julgado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A lei posterior benéfica retroage “ainda que decididos por sentença condenatória transitada em julgado” (art. 2º, parágrafo único, do CP; art. 5º, XL, da CF). Após o trânsito, a aplicação cabe ao juízo da execução (Súmula 611 do STF).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Teoria do crime",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, arts. 15 e 16",
+    "dificuldade": 2,
+    "enunciado": "O arrependimento posterior, aplicável aos crimes cometidos sem violência ou grave ameaça, exclui a tipicidade da conduta quando o agente repara o dano antes do recebimento da denúncia.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. O arrependimento posterior (art. 16 do CP) é causa de diminuição de pena de um a dois terços, não de exclusão da tipicidade. Quem afasta a punição pela tentativa, respondendo o agente só pelos atos já praticados, são a desistência voluntária e o arrependimento eficaz (art. 15).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Excludentes de ilicitude",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, art. 25, parágrafo único",
+    "dificuldade": 2,
+    "enunciado": "Considera-se em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. A hipótese foi incluída pela Lei 13.964/2019 no art. 25, parágrafo único, do CP, desde que observados os requisitos do caput (uso moderado dos meios necessários contra injusta agressão, atual ou iminente).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Excludentes de ilicitude",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, art. 23, parágrafo único",
+    "dificuldade": 2,
+    "enunciado": "Em qualquer das causas de exclusão da ilicitude, o agente responde pelo excesso doloso ou culposo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. É a regra do art. 23, parágrafo único, do CP, aplicável à legítima defesa, ao estado de necessidade, ao estrito cumprimento do dever legal e ao exercício regular de direito.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Crimes contra a administração pública",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, arts. 316 e 317",
+    "dificuldade": 2,
+    "enunciado": "O funcionário público que exige, para si, vantagem indevida em razão da função comete corrupção passiva.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. Exigir vantagem indevida é concussão (art. 316 do CP). Na corrupção passiva (art. 317), o funcionário solicita, recebe ou aceita promessa de vantagem indevida.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Crimes contra a administração pública",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, art. 312, §§ 2º e 3º",
+    "dificuldade": 2,
+    "enunciado": "No peculato culposo, a reparação do dano antes da sentença irrecorrível extingue a punibilidade; se posterior, reduz de metade a pena imposta.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. É o art. 312, § 3º, do CP, que só se aplica ao peculato culposo (§ 2º), e não ao peculato doloso.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Penal",
+    "assunto": "Direito Penal — Crimes contra a administração pública",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CP, arts. 334 e 334-A",
+    "dificuldade": 2,
+    "enunciado": "Importar mercadoria proibida configura contrabando, ao passo que iludir, no todo ou em parte, o pagamento de direito ou imposto devido pela entrada de mercadoria permitida configura descaminho.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. O descaminho está no art. 334 do CP (reclusão de 1 a 4 anos) e o contrabando no art. 334-A (reclusão de 2 a 5 anos). A diferença está na mercadoria: permitida (descaminho) ou proibida (contrabando).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Inquérito policial",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CPP, art. 17",
+    "dificuldade": 2,
+    "enunciado": "Concluídas as diligências sem identificação da autoria, a autoridade policial pode determinar o arquivamento dos autos do inquérito policial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A autoridade policial não pode mandar arquivar autos de inquérito (art. 17 do CPP). O arquivamento é decidido a partir de manifestação do Ministério Público, com controle judicial (art. 28, conforme o STF nas ADIs 6.298 e outras).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Inquérito policial",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Lei 5.010/1966, art. 66",
+    "dificuldade": 2,
+    "enunciado": "No âmbito da Justiça Federal, o inquérito policial com indiciado preso deve ser concluído em quinze dias, prazo que pode ser prorrogado por mais quinze dias.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. É a regra especial do art. 66 da Lei 5.010/1966. No CPP, o prazo geral com indiciado preso é de 10 dias (art. 10).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Inquérito policial",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Súmula Vinculante 14",
+    "dificuldade": 2,
+    "enunciado": "É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. O item reproduz a Súmula Vinculante 14. O acesso não alcança diligências em andamento, cujo sigilo é necessário para a eficácia da investigação.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Prisões",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CPP, art. 302",
+    "dificuldade": 2,
+    "enunciado": "Considera-se em flagrante delito quem é encontrado, logo depois da infração, com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. É o flagrante presumido (ou ficto) do art. 302, IV, do CPP. O impróprio é o de quem é perseguido logo após a infração em situação que faça presumir a autoria (inciso III).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Prisões",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CPP, art. 311",
+    "dificuldade": 2,
+    "enunciado": "O juiz pode decretar de ofício a prisão preventiva no curso da ação penal, sendo vedada a decretação de ofício apenas na fase de investigação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. Após a Lei 13.964/2019, o art. 311 do CPP admite a preventiva, em qualquer fase, apenas a requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial. O juiz não a decreta de ofício.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Prisões",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Lei 7.960/1989, art. 2º; Lei 8.072/1990, art. 2º, § 4º",
+    "dificuldade": 2,
+    "enunciado": "A prisão temporária pode ser decretada na fase de investigação ou durante a ação penal, pelo prazo de cinco dias, prorrogável por igual período.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A temporária só cabe durante a investigação (é instrumento do inquérito). O prazo é de 5 dias prorrogáveis por mais 5 (art. 2º da Lei 7.960/1989) e, nos crimes hediondos e equiparados, de 30 + 30 dias.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Provas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CPP, art. 158-A",
+    "dificuldade": 2,
+    "enunciado": "Cadeia de custódia é o conjunto de procedimentos utilizados para manter e documentar a história cronológica do vestígio coletado em locais ou em vítimas de crimes, para rastrear sua posse e seu manuseio a partir de seu reconhecimento até o descarte.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. É a definição do art. 158-A do CPP, incluída pela Lei 13.964/2019. As etapas estão no art. 158-B (reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Processual Penal",
+    "assunto": "Direito Processual Penal — Provas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CPP, art. 244",
+    "dificuldade": 2,
+    "enunciado": "A busca pessoal sem mandado é legítima sempre que o agente policial perceber que o abordado apresenta nervosismo ou atitude suspeita.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A busca pessoal sem mandado exige fundada suspeita de que a pessoa oculta arma proibida ou objetos de crime (art. 244 do CPP). O STJ firmou que a suspeita deve se apoiar em elementos objetivos e concretos; nervosismo ou impressão subjetiva não bastam.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Constitucional",
+    "assunto": "Direito Constitucional — Direitos fundamentais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CF/1988, art. 5º, XI; STF, Tema 280",
+    "dificuldade": 2,
+    "enunciado": "A entrada forçada em domicílio sem mandado judicial, mesmo no período noturno, é lícita quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem situação de flagrante delito no interior da casa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. O flagrante delito autoriza o ingresso a qualquer hora (art. 5º, XI, da CF). O STF exigiu fundadas razões, justificadas depois, sob pena de responsabilidade do agente e nulidade dos atos (Tema 280, RE 603.616).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Constitucional",
+    "assunto": "Direito Constitucional — Direitos fundamentais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CF/1988, art. 5º, XII; Lei 9.296/1996",
+    "dificuldade": 2,
+    "enunciado": "A interceptação das comunicações telefônicas pode ser determinada pela autoridade policial, em caso de urgência, para fins de investigação criminal, com posterior comunicação ao juiz.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A interceptação depende sempre de ordem judicial, para investigação criminal ou instrução processual penal (art. 5º, XII, da CF; art. 1º da Lei 9.296/1996). A autoridade policial apenas a requer ao juiz (art. 3º, I).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Constitucional",
+    "assunto": "Direito Constitucional — Direitos fundamentais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CF/1988, art. 5º, LXIII e LXIV",
+    "dificuldade": 2,
+    "enunciado": "O preso será informado de seus direitos, entre os quais o de permanecer calado, e tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. São garantias do art. 5º, LXIII e LXIV, da CF. A prisão também deve ser comunicada imediatamente ao juiz e à família ou à pessoa indicada (LXII).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Constitucional",
+    "assunto": "Direito Constitucional — Segurança pública",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CF/1988, art. 144",
+    "dificuldade": 2,
+    "enunciado": "A Constituição Federal atribui às polícias civis, dirigidas por delegados de carreira, as funções de polícia judiciária e a apuração de todas as infrações penais, inclusive as militares e as de competência da União.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. Às polícias civis cabem a polícia judiciária e a apuração de infrações penais, ressalvadas a competência da União e as infrações militares (art. 144, § 4º, da CF). A polícia judiciária da União é exclusiva da PF (§ 1º, IV).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Administrativo",
+    "assunto": "Direito Administrativo — Poderes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "STF, Tema 532 (RE 633.782)",
+    "dificuldade": 2,
+    "enunciado": "Segundo o STF, é constitucional a delegação do poder de polícia, por meio de lei, a pessoas jurídicas de direito privado integrantes da administração pública indireta de capital social majoritariamente público que prestem exclusivamente serviço público de atuação própria do Estado e em regime não concorrencial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. É a tese do Tema 532 do STF, que admite a delegação das fases de consentimento, fiscalização e sanção do ciclo de polícia nessas condições. A fase de ordem (legislação) é indelegável.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Administrativo",
+    "assunto": "Direito Administrativo — Atos administrativos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Lei 9.784/1999, art. 54; Súmula 473 do STF",
+    "dificuldade": 2,
+    "enunciado": "A administração pode revogar seus atos ilegais a qualquer tempo, com efeitos retroativos, em razão do poder de autotutela.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. Ato ilegal é anulado, e não revogado; a revogação atinge atos válidos por conveniência e oportunidade, com efeitos prospectivos (Súmula 473 do STF). A anulação de atos favoráveis ao destinatário decai em 5 anos, salvo má-fé (art. 54 da Lei 9.784/1999).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Administrativo",
+    "assunto": "Direito Administrativo — Responsabilidade civil",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CF/1988, art. 37, § 6º; STF, Tema 940",
+    "dificuldade": 2,
+    "enunciado": "A vítima de dano causado por policial federal no exercício da função pode ajuizar a ação de indenização diretamente contra o agente, que responde objetivamente pelo prejuízo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A ação deve ser proposta contra a pessoa jurídica (no caso, a União), que responde objetivamente. O agente responde em regresso, apenas se agiu com dolo ou culpa (art. 37, § 6º, da CF; Tema 940 do STF — teoria da dupla garantia).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direito Administrativo",
+    "assunto": "Direito Administrativo — Improbidade",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Lei 8.429/1992, art. 1º, §§ 1º a 3º (red. Lei 14.230/2021)",
+    "dificuldade": 2,
+    "enunciado": "Após a Lei 14.230/2021, somente as condutas dolosas configuram ato de improbidade administrativa, inclusive nas hipóteses de dano ao erário.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. A Lei 14.230/2021 exigiu dolo em todas as modalidades e extinguiu a improbidade culposa (art. 1º, §§ 1º a 3º, da Lei 8.429/1992). O STF fixou que a revogação da modalidade culposa não retroage sobre condenações transitadas em julgado (Tema 1.199).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Noções de Informática",
+    "assunto": "Informática — Redes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Arquitetura TCP/IP (RFC 793 e RFC 768)",
+    "dificuldade": 2,
+    "enunciado": "O protocolo UDP, por ser orientado a conexão, garante a entrega ordenada dos segmentos e a retransmissão daqueles que forem perdidos, razão pela qual é utilizado em transmissões de voz em tempo real.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. Quem é orientado a conexão e confiável (com ordenação e retransmissão) é o TCP. O UDP não estabelece conexão nem garante entrega, e por isso tem menor latência — daí seu uso em voz e vídeo em tempo real, onde atraso é pior que perda.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Noções de Informática",
+    "assunto": "Informática — Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Conceitos de criptografia assimétrica e assinatura digital",
+    "dificuldade": 2,
+    "enunciado": "A assinatura digital de um documento garante sua confidencialidade, uma vez que somente o detentor da chave privada consegue ler o conteúdo assinado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A assinatura digital garante autenticidade, integridade e não repúdio, mas não confidencialidade: qualquer um com a chave pública do signatário verifica a assinatura e o conteúdo pode estar legível. Para sigilo, cifra-se com a chave pública do destinatário.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Noções de Informática",
+    "assunto": "Informática — Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Classificação usual de malware (CERT.br)",
+    "dificuldade": 2,
+    "enunciado": "Diferentemente do vírus, o worm é capaz de se propagar automaticamente pela rede, explorando vulnerabilidades, sem precisar se anexar a outros programas ou arquivos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. O worm se replica e se envia sozinho, enquanto o vírus depende de um hospedeiro (arquivo ou programa) e, em geral, da execução pelo usuário (Cartilha de Segurança do CERT.br).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Noções de Informática",
+    "assunto": "Informática — Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "NIST SP 800-145",
+    "dificuldade": 2,
+    "enunciado": "No modelo SaaS (software como serviço), o usuário utiliza aplicações executadas na infraestrutura do provedor, sem gerenciar servidores, sistemas operacionais ou armazenamento subjacentes.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. É a definição de SaaS do NIST (SP 800-145). No PaaS o usuário implanta suas aplicações na plataforma do provedor; no IaaS gerencia sistemas operacionais e aplicações sobre a infraestrutura alugada.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direitos Humanos",
+    "assunto": "Direitos Humanos — Sistema interamericano",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "CF/1988, art. 5º, § 3º; Súmula Vinculante 25",
+    "dificuldade": 2,
+    "enunciado": "Segundo o STF, a Convenção Americana sobre Direitos Humanos, incorporada antes da EC 45/2004 e sem o rito do art. 5º, § 3º, da CF, tem status supralegal, o que torna ilícita a prisão civil do depositário infiel.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. O STF atribuiu status supralegal aos tratados de direitos humanos não aprovados pelo rito de emenda (RE 466.343), paralisando a legislação que autorizava a prisão do depositário infiel (Súmula Vinculante 25). A Convenção só admite prisão civil do devedor de alimentos.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Direitos Humanos",
+    "assunto": "Direitos Humanos — Uso da força",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Lei 13.060/2014, art. 2º, parágrafo único",
+    "dificuldade": 2,
+    "enunciado": "É legítimo o uso de arma de fogo contra veículo que desrespeite bloqueio policial em via pública, independentemente de risco de morte ou de lesão aos agentes ou a terceiros.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A Lei 13.060/2014 considera ilegítimo o disparo contra veículo que desrespeite bloqueio, salvo quando o ato representar risco de morte ou lesão aos agentes ou a terceiros (art. 2º, parágrafo único, II). Também é ilegítimo atirar em pessoa em fuga desarmada que não represente risco imediato (inciso I).",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Física",
+    "assunto": "Física — Cinemática aplicada ao trânsito",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Equação de Torricelli (v² = v₀² + 2aΔs)",
+    "dificuldade": 2,
+    "enunciado": "Mantida a mesma desaceleração, um veículo que trafega a 100 km/h precisa de uma distância de frenagem quatro vezes maior que a necessária para parar quando trafega a 50 km/h.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. Pela equação de Torricelli, a distância até parar é d = v²/(2a). Como a distância é proporcional ao quadrado da velocidade, dobrar a velocidade multiplica a distância de frenagem por 4.",
+    "concursos": [
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Física",
+    "assunto": "Física — Cinemática aplicada ao trânsito",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Conversão de unidades e movimento uniforme",
+    "dificuldade": 2,
+    "enunciado": "Um veículo a 72 km/h percorre, durante um tempo de reação de 1,5 segundo, uma distância de 20 metros antes de o condutor começar a frear.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. 72 km/h = 20 m/s (72 ÷ 3,6). Em 1,5 s, em movimento uniforme, o veículo percorre 20 × 1,5 = 30 m. Os 20 m seriam a distância percorrida em 1 segundo.",
+    "concursos": [
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Física",
+    "assunto": "Física — Dinâmica aplicada ao trânsito",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Força de atrito (F = μN) e 2ª lei de Newton",
+    "dificuldade": 2,
+    "enunciado": "Em pista horizontal, desprezada a resistência do ar, a distância mínima de frenagem de um veículo com rodas travadas não depende de sua massa, mas apenas da velocidade inicial, do coeficiente de atrito e da aceleração da gravidade.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. A desaceleração máxima é a = μ·g (a força de atrito μ·m·g dividida pela massa m), de modo que d = v₀²/(2·μ·g). A massa se cancela.",
+    "concursos": [
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Física",
+    "assunto": "Física — Colisões",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Conservação da quantidade de movimento",
+    "dificuldade": 2,
+    "enunciado": "Em uma colisão perfeitamente inelástica entre dois veículos, a quantidade de movimento total do sistema se conserva, mas parte da energia cinética é dissipada.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. Em qualquer colisão, desprezadas as forças externas, a quantidade de movimento total se conserva. Na perfeitamente inelástica os corpos seguem juntos e há a máxima perda de energia cinética (deformação, calor, som).",
+    "concursos": [
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Raciocínio Lógico-Matemático",
+    "assunto": "Raciocínio Lógico — Equivalências e negações",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Lógica proposicional (contrapositiva e negação da condicional)",
+    "dificuldade": 2,
+    "enunciado": "A negação da proposição “Se o condutor ingeriu álcool, então ele será autuado” é “Se o condutor não ingeriu álcool, então ele não será autuado”.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. A negação de “se p, então q” é “p e não q”: “O condutor ingeriu álcool e não será autuado”. A frase do item é a inversa da condicional, que não é equivalente nem negação dela.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Raciocínio Lógico-Matemático",
+    "assunto": "Raciocínio Lógico — Equivalências e negações",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Lógica proposicional (contrapositiva)",
+    "dificuldade": 2,
+    "enunciado": "A proposição “Se há bloqueio na rodovia, então o trânsito é desviado” é logicamente equivalente a “Se o trânsito não é desviado, então não há bloqueio na rodovia”.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Certo. Toda condicional “se p, então q” equivale à sua contrapositiva “se não q, então não p”. Também equivale a “não p ou q”: “não há bloqueio ou o trânsito é desviado”.",
+    "concursos": [
+      "PF",
+      "PRF"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Matemática Financeira e Estatística",
+    "assunto": "Estatística — Medidas descritivas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "fundamento": "Propriedades da média e da variância",
+    "dificuldade": 2,
+    "enunciado": "Se a cada valor de um conjunto de dados for somada a constante 5, a média e a variância do conjunto aumentarão ambas em 5 unidades.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Errado. Somar uma constante a todos os dados desloca a média na mesma quantidade, mas não altera a dispersão: a variância e o desvio padrão permanecem iguais. Multiplicar por k é que multiplica a variância por k².",
+    "concursos": [
+      "PF"
+    ],
+    "verificadoEm": "2026-12-01"
+  }
+]
