@@ -56,5 +56,13 @@
  {"de":"e2494","ate":"e2495","materia":"Direito Penal","assunto":"Aplicação da lei penal"},
  {"de":"e2496","ate":"e2496","materia":"Direito Processual Penal","assunto":"Tribunal do Júri"},
  {"de":"e2502","ate":"e2502","materia":"Direito Processual Penal","assunto":"Atos de comunicação processual"},
- {"de":"e2504","ate":"e2504","materia":"Direito Processual Penal","assunto":"Sujeitos do processo"}
+ {"de":"e2504","ate":"e2504","materia":"Direito Processual Penal","assunto":"Sujeitos do processo"},
+ {"de":"e2216","ate":"e2216","materia":"Controle Interno e Auditoria","assunto":"Controle externo (TCE-AM)"},
+ {"de":"e2217","ate":"e2217","materia":"Controle Interno e Auditoria","assunto":"Classificação do controle"},
+ {"de":"e2218","ate":"e2218","materia":"Controle Interno e Auditoria","assunto":"Controle externo (TCE-AM)"},
+ {"de":"e2219","ate":"e2220","materia":"Controle Interno e Auditoria","assunto":"Classificação do controle"},
+ {"de":"e2221","ate":"e2221","materia":"Controle Interno e Auditoria","assunto":"Controle externo (TCE-AM)"},
+ {"de":"e2224","ate":"e2224","materia":"Administração Financeira e Orçamentária","assunto":"Lei de Responsabilidade Fiscal"},
+ {"de":"e2225","ate":"e2234","materia":"Controle Interno e Auditoria","assunto":"Auditoria governamental"},
+ {"de":"e2248","ate":"e2248","materia":"Administração Financeira e Orçamentária","assunto":"Créditos adicionais"}
 ]

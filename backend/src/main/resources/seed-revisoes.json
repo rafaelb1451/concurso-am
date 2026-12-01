@@ -4778,6 +4778,10 @@
   "ativa": false
  },
  {
+  "hash": "abdd4475d1d60ac63b4f4bb78f551254",
+  "ativa": false
+ },
+ {
   "hash": "f49b05fb5e6c0650c00dceb84c154592",
   "correta": 4,
   "explicacao": "Gabarito: E. Em “sou tão inteligente que às vezes não entendo uma palavra”, a oração introduzida por “que”, em correlação com “tão”, exprime a CONSEQUÊNCIA do que se afirmou antes: é oração subordinada adverbial consecutiva. Em E ocorre o mesmo: as ideias são “tão difíceis..., tão frágeis, que nunca são esquecidas”. Nas demais alternativas, as orações destacadas exprimem outras relações (explicação, finalidade, qualificação de um nome)."
@@ -9084,6 +9088,100 @@
   "explicacao": "Gabarito: D. O STF fixou (Tema 386) que é possível realizar etapa de concurso em data e horário diferentes dos previstos no edital por motivo de crença religiosa, desde que isso seja razoável, preserve a igualdade entre os candidatos e não acarrete ônus desproporcional à administração (D). Não há direito absoluto à remarcação (B) nem total discricionariedade (E)."
  },
  {
+  "hash": "53fd2354d628f8a66464a60f52921988",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Para o STJ, a pretensão indenizatória contra a Fazenda Pública prescreve em cinco anos, conforme o Decreto 20.910/1932, art. 1º, que prevalece sobre o prazo trienal do Código Civil por ser norma especial. O prazo corre da data do fato danoso: de março de 2026, a prescrição ocorre em março de 2031. 2029 seria o prazo de três anos do CC (B), que o STJ não aplica à Fazenda."
+ },
+ {
+  "hash": "cff99458a96504621922a47a2934b0a3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A autarquia é pessoa jurídica de direito público que administra recursos públicos, logo está sujeita à fiscalização do Tribunal de Contas enquanto existir, inclusive no momento da extinção (A, D erram). A Lei Orgânica do TCE-TO prevê, na extinção, liquidação, dissolução ou fusão de órgão ou entidade, a prestação de contas extraordinária, e não a simples anexação às contas do ente (C). A sujeição não depende de aportes do Tesouro no último exercício (E)."
+ },
+ {
+  "hash": "fbfb0bfe78f9d14c6e1d521fa4ec0af8",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo Código Tributário do Tocantins, em caso de furto ou roubo do veículo, cabe restituição proporcional do IPVA pago, à razão de 1/12 por mês a partir do mês seguinte ao evento, desde que a Secretaria da Fazenda reconheça previamente a isenção. A erra: a CF admite alíquotas diferenciadas por tipo e utilização (art. 155, § 6º, II). C erra: o Município fica com 50% do IPVA dos veículos licenciados em seu território (art. 158, III). B confunde decadência com prescrição: o IPVA de 2014 é lançado de ofício naquele exercício, e a partir daí corre a prescrição da cobrança (CTN, art. 174)."
+ },
+ {
+  "hash": "56f9c84bc2562daf121138f1b13839c0",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Compete ao Tribunal de Contas apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal, a qualquer título, excetuadas as nomeações para cargo em comissão (CF, art. 71, III, aplicável a Estados e Municípios pelo art. 75). O controle é de legalidade, não de conveniência e oportunidade (D), é posterior ao ato e não uma autorização prévia (C), não se limita aos pagamentos (B) e exclui justamente os cargos em comissão (E).",
+  "materia": "Direito Administrativo",
+  "assunto": "Controle da administração"
+ },
+ {
+  "hash": "3423fa06a5a36dc1b1870ae89e98d9a6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 37, § 6º, da CF, o Município responde objetivamente pelos danos que seus agentes, nessa qualidade, causarem a terceiros: não é preciso provar culpa de Pedro ou do motorista (A, C). A teoria adotada é a do risco administrativo, que admite excludentes como a culpa exclusiva da vítima (D erra). Não há divisão legal da indenização com o agente (E): o Estado indeniza e pode cobrar regressivamente o servidor em caso de dolo ou culpa.",
+  "materia": "Direito Administrativo",
+  "assunto": "Responsabilidade civil do Estado"
+ },
+ {
+  "hash": "1d1dcb28b12ed062739beca2c1e76f8c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A EC 101/2019 incluiu no art. 42, § 3º, da CF a aplicação aos militares dos Estados do art. 37, XVI, com prevalência da atividade militar. Assim, o médico pode acumular um cargo civil e o militar estadual quando ambos são privativos de profissional de saúde com profissão regulamentada (art. 37, XVI, c), havendo compatibilidade de horários. A acumulação não exige que os cargos sejam do mesmo ente (D) e a prevalência é da atividade militar, não do cargo em que já é estável (E)."
+ },
+ {
+  "hash": "663a91607499a155cb16b6f141e2ca02",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Fora de situação de emergência, a compra de medicamentos comuns, com vários fornecedores, segue a regra da licitação (CF, art. 37, XXI). Já a aquisição de medicamento destinado exclusivamente ao tratamento de doença rara definida pelo Ministério da Saúde é hipótese de licitação dispensável (Lei 14.133/2021, art. 75, IV, m). Não é inexigibilidade, pois há competição (B), nem dispensa para todos (C); leilão serve para alienar bens, não para comprar (D)."
+ },
+ {
+  "hash": "973d61ca56e5f3aa5f02dfcd387fe471",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Depois da Lei 14.230/2021, só há improbidade com conduta dolosa (Lei 8.429/1992, art. 1º, §§ 1º a 3º); a modalidade culposa de lesão ao erário foi extinta. Descumprir por culpa as normas sobre parcerias com entidades privadas pode gerar outras responsabilidades, mas não ato de improbidade, seja de enriquecimento ilícito (B), dano ao erário (C) ou violação de princípios (D, E)."
+ },
+ {
+  "hash": "2e8ee0d48e861142bd6ac41e01de0ab1",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Estatuto da Pessoa Idosa (Lei 10.741/2003, art. 15, § 6º) veda exigir o comparecimento da pessoa idosa enferma perante os órgãos públicos. Quando o interesse é do Poder Público, como no recadastramento, o agente promove o contato necessário na residência dela; a representação por procurador é prevista quando o interesse é do próprio idoso, o que afasta A, B e D. Também não há direito de recusar as informações do recadastramento (E)."
+ },
+ {
+  "hash": "961a449e9866cdac3fd6bb76ec76cb48",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Seguindo o modelo da Lei Orgânica do TCU (art. 60), a Lei Orgânica do TCE-RR permite que o Tribunal, por maioria absoluta de seus membros e considerando grave a infração, inabilite o responsável por cinco a oito anos para cargo em comissão ou função de confiança. A inabilitação não é efeito automático da condenação (A, C) e depende do Plenário por maioria absoluta, não de Câmara (E). Se aplicada por oito anos, a nomeação após cinco ainda estaria impedida."
+ },
+ {
+  "hash": "64f43fdbfc75f306530a40146e175029",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O Tribunal de Contas não decreta arresto, medida que depende do Judiciário (A erra). O Regimento Interno do TCE-RR, no modelo da Lei Orgânica do TCU (art. 61), prevê que o Tribunal pode solicitar, por intermédio do Ministério Público de Contas, ao órgão de representação judicial do ente (no caso, a Procuradoria do Município Sigma) as medidas necessárias ao arresto dos bens do responsável julgado em débito. Por isso é faculdade, e não dever de se dirigir ao MP (B, C)."
+ },
+ {
+  "hash": "26ffccf6e54c2d889614ae982de119e1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Estudos e levantamentos oferecidos pela iniciativa privada a partir de chamamento público correspondem ao procedimento de manifestação de interesse (Lei 14.133/2021, art. 81). A solução de BI desenhada com os licitantes durante o certame é o caso do diálogo competitivo, usado quando a Administração não consegue definir sozinha a solução (art. 32). E o chamamento de profissionais para prestar serviço com condições padronizadas e distribuição objetiva da demanda é o credenciamento (art. 79)."
+ },
+ {
+  "hash": "550a5d4130e9e0a45d602f4297e8acb4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Cabe ao Tribunal de Contas realizar, por iniciativa própria, inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial nas unidades dos três Poderes (CF, art. 71, IV, por simetria). As contas do Governador recebem parecer prévio, não julgamento (art. 71, I) (A). As contas dos administradores são julgadas, não objeto de parecer (art. 71, II) (C). O Tribunal susta o ato, e não o anula (art. 71, X) (B), e o registro exclui as nomeações para cargo em comissão (art. 71, III) (E)."
+ },
+ {
+  "hash": "5c5106685181a988942857142044c0b7",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O deslocamento do servidor, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede, chama-se remoção, e é admitido pelo Estatuto dos servidores do Amapá, como pelo Estatuto federal (Lei 8.112/1990, art. 36). Transferência para cargo de outra carreira violaria o concurso público (Súmula Vinculante 43), mas não é disso que se trata; realocação e relotação não são as figuras previstas (B, C, D, E)."
+ },
+ {
+  "hash": "83ac0f98cc8c0dec1485b87ea2fad163",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Lei 14.133/2021 define o credenciamento como processo de chamamento público em que a Administração convoca interessados que, preenchidos os requisitos, se credenciam para executar o objeto quando convocados (art. 6º, XLIII, e art. 79). Por não haver competição entre os credenciados, trata-se de inexigibilidade de licitação (art. 74, IV). Pré-qualificação (B, E) é procedimento auxiliar para selecionar previamente licitantes ou bens; o catálogo eletrônico (C) é outro instrumento."
+ },
+ {
+  "hash": "357809a9167b070527ccc10aacea1984",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 11, IV, da Lei 8.429/1992 tipifica negar publicidade aos atos oficiais, exceto em razão de sua imprescindibilidade para a segurança da sociedade e do Estado ou de outras hipóteses instituídas em lei. Como a informação foi motivadamente classificada como secreta, a conduta está na própria exceção legal, com ou sem dolo (A erra). O rol do art. 11 passou a ser taxativo, o que afasta C, e D erra ao dizer que negar publicidade não consta do rol. E erra porque o art. 11 dispensa enriquecimento ou dano."
+ },
+ {
+  "hash": "ab8e58104892575ad302ed8333494db8",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As empresas públicas e as sociedades de economia mista são as entidades da Administração indireta com personalidade jurídica de direito privado (DL 200/1967, art. 5º, II e III). Autarquias (A) e associações públicas (C), que são consórcios públicos de direito público, têm personalidade de direito público. Prefeituras (B) e tribunais de contas (D) são órgãos, sem personalidade jurídica própria."
+ },
+ {
+  "hash": "1628b2a6fc24891d006a02e4c6c07719",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A revogação é a extinção do ato válido por razões de conveniência e oportunidade, por isso só alcança atos discricionários. Os atos vinculados não admitem revogação, porque não há juízo de mérito a refazer. Também não se revogam atos que já exauriram os efeitos, que geraram direito adquirido ou que integram procedimento já superado. Por isso A, B e C erram, e E erra ao dizer que apenas os atos exauridos ficam de fora."
+ },
+ {
   "hash": "80ee20f14f47afc324d06797bc932262",
   "correta": 4,
   "explicacao": "Gabarito: E. Normas programáticas são de eficácia limitada, mas não são desprovidas de eficácia: orientam a interpretação de todo o ordenamento, condicionam o legislador e afastam (revogam ou tornam inválidas) as normas infraconstitucionais incompatíveis com elas (E). São normas jurídicas desde a promulgação (B), e a eficácia contida é outra categoria (D)."
@@ -9601,6 +9699,116 @@
   "explicacao": "Gabarito: C. Pelo art. 128, § 5º, da CF, a organização, as atribuições e o estatuto de cada Ministério Público são estabelecidos por leis complementares, cuja iniciativa é facultada aos respectivos Procuradores-Gerais. Alterar atribuições de órgão da Administração Superior do MP estadual exige lei complementar de iniciativa do PGJ, segundo o gabarito (C)."
  },
  {
+  "hash": "224e17925cafe33f0ab0db123ac30e40",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O desaforamento é decidido pelo tribunal de segunda instância (CPP, art. 427), e cabe ao Regimento Interno dizer qual órgão interno o julga. No TJAP, o processamento e o julgamento da representação de desaforamento são atribuídos à Seção Única, e não ao Pleno, ao Órgão Especial ou à Câmara Única."
+ },
+ {
+  "hash": "8db17b80f2b2a8bf357ea6916f229406",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Permitir que forças estrangeiras permaneçam temporariamente no território nacional é competência exclusiva do Congresso Nacional (CF, art. 49, II), exercida por decreto legislativo; medida provisória não pode tratar do tema, daí o vício de objeto. Não há vício de momento: o art. 62, § 1º, IV, só veda MP sobre matéria de projeto já aprovado pelo Congresso e pendente de sanção ou veto, e aqui o projeto só passara pela Câmara (C). A urgência é possível em projeto do Presidente (art. 64, § 1º) (D), e a MP não faz o projeto perder o objeto (E)."
+ },
+ {
+  "hash": "64763c242c07835a975bb71974ec5ce8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A omissão reiterada em publicar os relatórios de gestão fiscal exigidos pela LRF corresponde a deixar de prestar as contas devidas na forma da lei, hipótese de intervenção do Estado no Município (CF, art. 35, II, reproduzido nas Constituições estaduais). O decreto do Governador não depende de provimento de representação pelo Tribunal de Justiça (D) e deve ser submetido à Assembleia Legislativa no prazo de 24 horas (CF, art. 36, § 1º, por simetria), o que afasta E. C erra porque a própria Constituição admite a intervenção nesse caso."
+ },
+ {
+  "hash": "ead4234d298a3a793a0e6b3ab085c97e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Art. 1º: a taxa pode ter como fato gerador o exercício regular do poder de polícia (CF, art. 145, II). Art. 2º: a renúncia de receita é válida quando acompanhada de medida de compensação, como a criação ou majoração de tributo (LRF, art. 14, II). Art. 3º: criar órgão na estrutura do Poder Executivo é matéria de iniciativa privativa do Chefe do Executivo (CF, art. 61, § 1º, II, e, aplicado por simetria), vício que a proposição parlamentar não pode suprir. Logo, só os arts. 1º e 2º são constitucionais."
+ },
+ {
+  "hash": "ccf407758c30e360397c88b94b732c4f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Constituição admite que o IPVA tenha alíquotas diferenciadas em função do tipo e da utilização do veículo (CF, art. 155, § 6º, II); pela mesma lógica, o STF validou isenções que usam esses critérios, sem ofensa à isonomia (A). Na falta de lei complementar nacional sobre o IPVA, os Estados exercem a competência legislativa plena (CF, art. 24, § 3º), o que afasta B. C fala em proprietário de imóvel, o que não tem relação com o IPVA, e E erra porque o fato gerador decorre da própria outorga constitucional (veículo automotor)."
+ },
+ {
+  "hash": "4ab3a9b8c00bc87737490094b42dffac",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Após a EC 103/2019, as regras de cálculo dos proventos do RPPS são disciplinadas em lei do respectivo ente (CF, art. 40, § 3º), sem exigir lei complementar (I correta). Lei complementar do ente pode fixar idade e tempo de contribuição diferenciados para agentes penitenciários, agentes socioeducativos e policiais (art. 40, § 4º-B) (II correta). III é inconstitucional: o art. 40, § 20, veda mais de um órgão ou entidade gestora do regime próprio, e a proposição previa uma entidade gestora para cada Poder ou instituição autônoma."
+ },
+ {
+  "hash": "dd841482e1d2ce297c55f77965e21877",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei Orgânica da PGE-AC admite que a Procuradoria assuma a defesa judicial de agente ou ex-agente público acionado por ato praticado no exercício da função, desde que o ato não tenha contrariado orientação técnica prévia da própria Procuradoria. Por isso a dissolução do vínculo (A) e a alegação de prejuízo ao Estado (B) não impedem, por si sós, a defesa, que também não depende de autorização do Governador (C) nem de pagamento das despesas pelo agente (D)."
+ },
+ {
+  "hash": "e1428046d234da5790e740ef76196d70",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O numerário entregue para despesas de pequeno valor que não podem seguir o processo normal de despesa é o suprimento de fundos (adiantamento). Pela Lei Orgânica do TCE-TO, o suprido presta contas à autoridade a que está subordinado, e o controle interno só leva ao Tribunal as prestações com irregularidades que a própria administração não conseguiu sanar. As alternativas que mandam as contas direto ao Tribunal (A, E) ou que exigem remessa de todas elas, mensal ou anual (B, C), contrariam essa sistemática."
+ },
+ {
+  "hash": "42b0cb829c77f308d7f278a69ef37085",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O Código de Ética do TCE-TO exige que os membros da Comissão de Ética sejam servidores de cargo efetivo e que não estejam respondendo a processo disciplinar. Maria falha nos dois requisitos: ocupa cargo em comissão e responde a PAD. A presunção de inocência (A, C) não afasta um requisito objetivo de designação, e não há a regra de três anos de carreira citada em B."
+ },
+ {
+  "hash": "d4846e89f41087064f743eed0a60739c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei Orgânica do TCE-TO prevê os três tipos de decisão: nas contas, julgamento pela regularidade, regularidade com ressalva, irregularidade ou iliquidez (I); nos atos de admissão, aposentadoria, reforma e pensão, decisão pelo registro ou não (II), na linha da CF, art. 71, III; e, no parecer prévio sobre as contas anuais de governo, pela aprovação ou rejeição (III), na linha do art. 71, I. Todas as afirmativas estão corretas."
+ },
+ {
+  "hash": "fbf4522583b00021abfa947cda2c1002",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A CF, art. 167, X, veda a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos governos federal e estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista dos Estados, do DF e dos Municípios. Como o BNDES é instituição financeira federal e o dinheiro iria para aumento de servidores, o empréstimo é proibido, sejam quais forem os juros (A, B, D, E)."
+ },
+ {
+  "hash": "e8c23cd0d745f8e21babb07be0b4dbec",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Código de Ética dos servidores do Poder Judiciário do Tocantins impõe ao servidor que tome conhecimento de conduta que possa causar prejuízo ao Tribunal o dever de representar à autoridade competente para apuração, independentemente da hierarquia a que esteja subordinado. Não há etapa prévia de conversa com o colega (B, C), não é preciso passar pelo superior (D), e o dever vale também para quem ocupa cargo em comissão (E)."
+ },
+ {
+  "hash": "155f6802b3035643727c098a98ea21c9",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo Regimento Interno do TJTO, compete ao Conselho da Magistratura acompanhar o estágio dos juízes substitutos e propor ao Tribunal Pleno a abertura de processo administrativo visando à perda do cargo do juiz não vitalício. Presidência (B), Corregedoria (C) e Ouvidoria (E) não têm essa atribuição de propor, e não existe Conselho Deliberativo no Tribunal (A)."
+ },
+ {
+  "hash": "5b2909227088c500c3fb1382ebc21895",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No Regimento Interno do TJTO, o revisor examina o processo depois do relator: confirma, completa ou retifica o relatório e pede dia para julgamento. Ele não revê o acórdão (B), não ratifica voto já deliberado (C), não revisa todos os atos do relator (D) nem atos da secretaria (E)."
+ },
+ {
+  "hash": "4a8159212ee95f939e7d2498f8ba0d8b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Por simetria com a CF, art. 71, III (aplicável aos Tribunais de Contas estaduais pelo art. 75), a Lei Orgânica do TCE-RR manda apreciar, para fins de registro, a legalidade dos atos de admissão de pessoal a qualquer título, excetuadas as nomeações para cargo de provimento em comissão. Entram o professor concursado (I) e o contratado temporário (III); fica de fora o comissionado (II). O Regimento não pode criar outras dispensas (D, E)."
+ },
+ {
+  "hash": "ce53121b02e4ccf1098b5a2b74ba12b5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Prefeito celebrou ajustes sucessivos com entidade que nunca prestou contas dos recursos recebidos. O Regimento Interno do TCE-RR prevê multa ao gestor que, nessa situação, deixa de adotar as providências a seu cargo, como suspender novos repasses e exigir a prestação de contas. A responsabilidade pela fiscalização dos recursos repassados não se transfere integralmente à entidade (B), e o Regimento não estabelece a solidariedade nem o prazo de dez dias descritos em C, D e E."
+ },
+ {
+  "hash": "c67953055d92df7c1d95b6c0ddce5cdf",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Reconhecida a boa-fé do responsável e não havendo outra irregularidade, o Regimento Interno do TCE-RR permite que o Tribunal fixe prazo de 30 dias para o recolhimento do débito atualizado; feito o pagamento, as contas são julgadas regulares com ressalva (e não regulares, como em C), regra semelhante à da Lei Orgânica do TCU. A multa, nesse cenário, não chega a ser aplicada, o que torna incoerentes A e B; E descreve um acordo que o Regimento não prevê."
+ },
+ {
+  "hash": "5ec999fdf9abfa86bf5149d95f753406",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Regimento Interno do TCE-RR determina o acompanhamento concomitante, ao longo do exercício, da gestão que depois será objeto das contas anuais de governo, tanto do Governador quanto dos Prefeitos. Os prazos de parecer prévio não são iguais (B): para o Governador vale o prazo de 60 dias, por simetria com a CF, art. 71, I. As contas de governo são apreciadas pelo Tribunal Pleno, o que afasta A e E, e não em sessão administrativa (D)."
+ },
+ {
+  "hash": "3d2b2c73aa6ff774f02c4c53efdaa475",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I está de acordo com a CF: o ocupante exclusivo de cargo em comissão se vincula ao regime geral (art. 40, § 13). III também: lei complementar do ente pode fixar idade e tempo de contribuição diferenciados para servidores com deficiência (art. 40, § 4º-A). II é inconstitucional: após a EC 103/2019, o art. 40, § 22, veda a instituição de novos regimes próprios de previdência social."
+ },
+ {
+  "hash": "1ac389697a13ee12bbb740fedfb8d1c0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Constituição do Amapá admite a iniciativa popular de projeto de lei estadual e assegura a defesa do projeto em plenário por um dos cidadãos subscritores, na forma do Regimento Interno da Assembleia. A iniciativa é dos próprios eleitores, não dos deputados (B), e não fica restrita a emenda constitucional (D). Os percentuais de A e C não correspondem ao que exige a Constituição estadual."
+ },
+ {
+  "hash": "466b4626209b03647d529379927ed54e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A estabilidade só é adquirida após três anos de efetivo exercício (CF, art. 41), de modo que Açucena, com dois anos, não era estável (D). Ainda assim, a demissão do servidor em estágio probatório exige apuração com contraditório e ampla defesa (CF, art. 5º, LV; Súmula 21 do STF), o que foi observado. Sentença judicial não é a única via (art. 41, § 1º, II), o que afasta A, e a disponibilidade (B) e a recondução (C) estão ligadas à estabilidade (art. 41, §§ 2º e 3º)."
+ },
+ {
+  "hash": "db8f300669dec9408e6d700d24c47772",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 37, § 6º, da CF adota a teoria do risco administrativo: as pessoas jurídicas de direito público e as de direito privado prestadoras de serviço público respondem objetivamente, sem precisar provar culpa, pelos danos que seus agentes causarem a terceiros. Diferentemente do risco integral, o STF admite excludentes do nexo de causalidade, como culpa exclusiva da vítima, caso fortuito e força maior. Responsabilidade subjetiva (A, C, E) e risco integral (B, E) estão errados."
+ },
+ {
   "hash": "895abcb3841d8d3026cf1288ced69d7d",
   "correta": 0,
   "explicacao": "Gabarito: A. A lei penal mais grave (lex gravior) não retroage: o art. 5º, XL, da CF e o art. 2º do CP só admitem a retroatividade da lei benéfica. As condutas anteriores continuam regidas pela pena da Lei 4.729/1965 (A). A Lei 8.137/1990 não é temporária nem excepcional (D e E)."
@@ -10036,6 +10244,227 @@
   "explicacao": "Gabarito: A. Na NBASP 12 (valor e benefícios dos Tribunais de Contas), o princípio de assegurar transparência e accountability inclui que o tribunal gerencie suas operações com economicidade, eficiência, efetividade e conformidade com as leis e informe publicamente sobre isso (A).",
   "materia": "Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
+ },
+ {
+  "hash": "1cfb51a82cff5b430898e7e5805c36b1",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No inquérito administrativo da Lei 1.762/1986 (Estatuto dos Servidores do Amazonas), o servidor indiciado que não comparece é declarado revel, e a comissão designa defensor dativo, de preferência bacharel em Direito ou servidor da mesma classe e categoria, para promover a defesa. As demais alternativas trocam a ordem das fases (defesa antes do indiciamento, em D), exigem contraditório na sindicância investigativa (A) ou alteram a composição da comissão e as regras de intimação previstas no Estatuto (B, E)."
+ },
+ {
+  "hash": "32071523e5bdc9cedb489dbfb3259fae",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo Regimento Interno da ALE-AM (Resolução Legislativa 469/2010), a audiência pública da comissão permanente pode resultar em carta de intenção com as providências a serem adotadas pelos representantes das organizações presentes, cabendo à comissão acompanhar a execução do que foi acordado. As outras alternativas alteram as regras regimentais de dias de realização, tempo de exposição, réplica e tréplica e a exigência de aprovação do colegiado para os convites."
+ },
+ {
+  "hash": "333a59789af6085d1bed5b1eec340fb5",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A reserva de iniciativa do Chefe do Executivo para leis que criam, transformam ou extinguem cargos, empregos e funções na administração direta e autárquica e fixam sua remuneração (CF, art. 61, § 1º, II, a) é norma de observância obrigatória, e o STF valida sua reprodução na Constituição estadual. Já a imunidade do Governador à prisão cautelar e a processo por crimes estranhos à função (D) é exclusiva do Presidente (CF, art. 86, §§ 3º e 4º); a definição de crime de responsabilidade é da União (Súmula Vinculante 46), o que afeta B; e o STF derrubou foro no TJ para procuradores e defensores criado por Constituições estaduais (C)."
+ },
+ {
+  "hash": "46feca3a6c8e436866ec9e990ae03023",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Lei estadual 2.794/2003, que regula o processo administrativo no Amazonas, lista em seu art. 2º, entre os princípios da Administração, a autotutela e a boa-fé, além de legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência, entre outros. Os pares das demais alternativas trazem ao menos um princípio que não está expresso nesse rol (efetividade, consensualidade, confiança legítima, responsividade)."
+ },
+ {
+  "hash": "787f31dc9d99e08a2a25a0a8c2a2af1e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A LC estadual 30/2021 mantém filiado ao RPPS/AM o servidor efetivo cedido a órgão ou entidade de qualquer ente federativo, com ou sem ônus para o cessionário, como também prevê a regra geral dos regimes próprios. Quem pede exoneração perde o vínculo efetivo e deixa o regime (B, D), o afastamento sem remuneração só mantém a filiação com recolhimento das contribuições (E), e o mandato de vereador, exercido em acumulação, gera filiação ao regime próprio de cada cargo, não ao RPPS/AM pelos dois (A)."
+ },
+ {
+  "hash": "8485479185d5790cfc346288619a70f1",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na Lei 3.013/2005 (Plano de Cargos, Carreiras e Remuneração da ALE-AM), gratificação é a retribuição pecuniária transitória conferida ao servidor pelo desempenho de funções específicas e sob determinadas condições, incorporável ao vencimento ou aos proventos apenas nos termos da lei. Grupo ocupacional, vencimento padrão e referência são conceitos de estrutura da carreira e da tabela de vencimentos, e benefício tem outro sentido na lei."
+ },
+ {
+  "hash": "a15dd3f490a7dfb92695d1a50d511f15",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Regimento Interno da ALE-AM prevê a anulação de ato do Poder Executivo praticado sem a autorização da Assembleia nos casos em que a lei a exige, especialmente os que alienem ou concedam terras públicas acima dos limites autorizados na Constituição do Estado. A ALE-AM pode, sim, pedir inspeções e auditorias ao TCE-AM (E erra). Os prazos e as regras de processamento por crime de responsabilidade de B, C e D não correspondem ao Regimento."
+ },
+ {
+  "hash": "4df6adbb3cd9e359c2cb316e281f9c4d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF considera incompatíveis com a exigência de concurso público (CF, art. 37, II) as formas de provimento derivado que levam o servidor a cargo de outra carreira, como o acesso (ascensão) e a transferência; é o que diz a Súmula Vinculante 43. Por isso essas modalidades da Lei 1.762/1986 não foram recepcionadas. Reintegração, reversão, readaptação e aproveitamento continuam válidas, pois reconduzem o servidor ao mesmo cargo ou a cargo equivalente."
+ },
+ {
+  "hash": "bbd59ebc22709a4611fc83a837a0ed61",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 40, X, da Constituição do Amazonas atribui ao TCE-AM fiscalizar as contas estaduais de empresa ou consórcio interestaduais de cujo capital social o Estado participe, direta ou indiretamente, nos termos de acordo, convênio ou ato constitutivo. O registro de admissões exclui os cargos em comissão (A). As contas do Governador recebem parecer prévio e são julgadas pela Assembleia (B). Recursos repassados pela União são fiscalizados pelo TCU (E)."
+ },
+ {
+  "hash": "c25629973881d6614b6f6cac54f4122d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo Regimento Interno da ALE-AM, ao fim dos trabalhos a CPI apresenta relatório circunstanciado ao Presidente da Assembleia, que é publicado de forma resumida no Diário Oficial e encaminhado aos órgãos competentes, como o Ministério Público, para as providências cabíveis (CF, art. 58, § 3º, por simetria). A CPI pode quebrar sigilos bancário, fiscal e telefônico (B erra), e não pode investigar o mérito de decisões de outros Poderes no exercício de competência exclusiva (D)."
+ },
+ {
+  "hash": "7bfdf2d4179cf4dc477778e2d4df5815",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na Lei 1.762/1986, a promoção vertical é a passagem da referência final de uma classe para a inicial da classe imediatamente superior, dentro da mesma série de classes, e depende de vaga. A promoção horizontal é a mudança de referência dentro da mesma classe. Acesso (E) é modalidade que levava a outra carreira e não foi recepcionada; progressão assimétrica e interclasses não são figuras da lei."
+ },
+ {
+  "hash": "7587d4b171b55d4cbce103aa0b52ec72",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 28, XI, da Constituição do Amazonas, na linha do art. 27, § 2º, da CF, atribui à Assembleia Legislativa fixar o subsídio dos Deputados Estaduais em, no máximo, 75% do subsídio dos Deputados Federais. O Estado não adotou o subsídio dos Ministros do STF como limite único (A); parcelas indenizatórias não entram no teto (CF, art. 37, § 11) (B); procuradores e defensores seguem o limite do subsídio dos Desembargadores, e não o do Governador (C); e o teto alcança estatais que recebem recursos para pessoal ou custeio (art. 37, § 9º) (E)."
+ },
+ {
+  "hash": "08a0857dd042cad0c8ebe64c13b67233",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Lei 1.762/1986 considera de efetivo exercício o afastamento do servidor para participar de competição esportiva representando o Brasil ou o Estado do Amazonas. O afastamento para mandato eletivo não conta para promoção por merecimento (A); o tempo de disponibilidade e de aposentadoria conta para nova aposentadoria e disponibilidade (B); o tempo federal, municipal e de outros Estados é computado para adicional (D); e é vedado somar tempo prestado simultaneamente em cargos acumulados (E)."
+ },
+ {
+  "hash": "f0d637cf372ecefaee0c0738e39c6b05",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Entre as atribuições do Presidente da ALE-AM no Regimento Interno está declarar a perda da titularidade do membro de comissão que atingir o número de faltas previsto no Regimento. As demais atividades (fiscalizar licitações, propor medidas contra ilegalidades, apurar frequência, acompanhar a tramitação das proposições) são atribuídas pelo Regimento a outros órgãos da Casa, e não ao Presidente."
+ },
+ {
+  "hash": "024697b0554466be26c13511e9095e46",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei 1.762/1986 assegura ao servidor o direito de petição, e o ingresso em juízo não suspende necessariamente o pleito na instância administrativa. O requerimento é dirigido à autoridade competente para decidir (não a qualquer superior, A). Prazos e hipóteses de cabimento de reconsideração, recurso e prescrição administrativa são diferentes dos de B, C e D."
+ },
+ {
+  "hash": "e3af14547aee005c35220b575ae19c14",
+  "correta": 3,
+  "explicacao": "Gabarito: D. As três assertivas reproduzem a Constituição do Amazonas. A política fundiária (art. 172) prevê, entre os requisitos da destinação de terras, a manutenção das reservas florestais obrigatórias e a observância de restrições de uso do imóvel. O art. 174 manda a política agrícola do Estado e dos Municípios priorizar o pequeno produtor e o abastecimento alimentar por sistema de comercialização direta entre produtores e consumidores, observando o interesse da coletividade na conservação do solo, da água e da fauna."
+ },
+ {
+  "hash": "aeca6e298c78cd70c56d0cd680e67927",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Constituição do Amazonas (art. 29, § 2º) e o Regimento Interno da ALE-AM estabelecem que a sessão legislativa ordinária não será interrompida enquanto não for aprovado o projeto de LDO, e o Regimento acrescenta que não se encerra sem a aprovação do orçamento anual e o exame das contas do Governador. A sessão ordinária vai de 1º de fevereiro a 16 de julho e de 1º de agosto a 31 de dezembro (C), não se divide em bimestres (A), e a extraordinária não depende só do Governador nem dispensa edital de convocação (B, D)."
+ },
+ {
+  "hash": "b7f475a127c65ebb5f391ae507f83685",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Resolução TCE-AM 10/2024 fixa em cinco anos a prescrição das pretensões punitiva e ressarcitória do Tribunal (III) e, entre suas disposições, prevê o que diz a assertiva I. A II erra: o reconhecimento da prescrição impede a sanção e a reparação, mas não impede o julgamento das contas anuais, tomadas de contas e transferências voluntárias, que seguem sendo examinadas.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Controle externo (TCE-AM)"
+ },
+ {
+  "hash": "4e14cd5d6c6e6c6bb5dfa0416a0b2310",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Quanto à extensão, o controle é interno quando exercido pelo próprio Poder ou ente sobre seus órgãos, e externo quando exercido por órgão alheio à estrutura controlada. O Secretário que anula ato do fiscal do contrato (I) e a Controladoria estadual que inspeciona escolas estaduais (III) exercem controle interno; o Tribunal de Contas, ao auditar hospitais estaduais (II), exerce controle externo (CF, art. 71).",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Classificação do controle"
+ },
+ {
+  "hash": "530ae1b177bbddc39873d0bfa50ee194",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Nas leis orgânicas dos Tribunais de Contas, decisão terminativa é a que ordena o trancamento das contas consideradas iliquidáveis, quando caso fortuito ou força maior, comprovadamente alheio à vontade do responsável, torna materialmente impossível o julgamento de mérito. A decisão preliminar é a que sobresta o julgamento ou ordena citação e diligências; a definitiva é a que julga as contas regulares, regulares com ressalva ou irregulares.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Controle externo (TCE-AM)"
+ },
+ {
+  "hash": "f637fd16ca430fefd1cc330b7c0f0fdb",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Quanto ao momento, o controle é prévio quando antecede a prática ou a eficácia do ato, concomitante quando acompanha sua execução e posterior quando examina o ato já praticado. Definir procedimentos para a dispensa de licitação antes de formalizá-la é controle prévio (I); inspecionar quantidade e qualidade de bens já entregues é controle posterior (II). Legalidade e interno (A, C, D) são outros critérios de classificação.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Classificação do controle"
+ },
+ {
+  "hash": "2aafa71ebcce48efc93a1409a6676e22",
+  "correta": 0,
+  "explicacao": "Gabarito: A. III está correta: a LRF exige que o relatório de gestão fiscal seja assinado também pelo responsável pelo controle interno (art. 54, parágrafo único), e o STF reconheceu a validade da exigência. II erra: o STF entende que a chefia do controle interno, por suas atribuições técnicas, deve ser ocupada por servidor efetivo, não por comissionado puro. I erra ao impor ao controle interno auditorias por determinação do Tribunal de Contas, que tem seus próprios instrumentos.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Classificação do controle"
+ },
+ {
+  "hash": "10b6df37d6ab6fbf27f1ff5e8283fbd7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo Regimento do TCE-AM, a inspeção é o procedimento de fiscalização usado como rotina na instrução das prestações e tomadas de contas anuais do Governador e dos Prefeitos (II). I erra ao descrever como inspeção a fiscalização extraordinária motivada por irregularidade, representação ou denúncia fora do plano anual. III erra quanto ao órgão que elabora e homologa o plano anual de inspeções.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Controle externo (TCE-AM)"
+ },
+ {
+  "hash": "cb91ef9837d00e01bd444ef617ca3dd3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo Regimento Interno da ALE-AM, recebidas as contas do Governador, cabe ao Presidente da Assembleia encaminhar o processo ao TCE-AM para a emissão do parecer prévio. Depois do parecer, a análise na Casa é feita pela comissão competente, mas o envio ao Tribunal é ato do Presidente, e não da Mesa como colegiado, do Auditor Geral ou de comissões."
+ },
+ {
+  "hash": "970d8cec04f48ec6e8df1c4560cbe1fb",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O julgamento das contas do Governador é competência exclusiva da Assembleia Legislativa (CF, art. 49, IX, por simetria), e as matérias de competência exclusiva do Legislativo se formalizam por decreto legislativo, que não vai à sanção. Parecer prévio (B) é a peça técnica do Tribunal de Contas; resolução (A) trata de matéria interna da Casa; lei (D) exigiria sanção."
+ },
+ {
+  "hash": "efaf7fd107de542abe7ab9810f9c6a05",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O relatório de gestão fiscal deve trazer o comparativo com os limites da LRF para despesa total com pessoal, dívida consolidada, concessão de garantias e operações de crédito, inclusive por antecipação de receita (LRF, art. 55, I). Resultados nominal e primário, juros, receitas e despesas previdenciárias e projeções atuariais (B, C, D) integram o relatório resumido da execução orçamentária ou seus anexos (arts. 53 e 52), e a evolução do patrimônio líquido (E) é anexo da LDO (art. 4º, § 2º, III).",
+  "materia": "Administração Financeira e Orçamentária",
+  "assunto": "Lei de Responsabilidade Fiscal"
+ },
+ {
+  "hash": "b8878db1ddc74d1f474f11501ea4c7a4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Materialidade é o critério de seleção de objetos de auditoria pela relevância financeira: o volume de recursos envolvidos ou, como no caso, o valor das distorções em relação ao orçamento (12%). Os outros critérios usuais de seleção são relevância, risco e oportunidade (B), este ligado ao momento adequado de auditar, e não ao valor. Orçamentariedade, quantidade e tempestividade não são os critérios em jogo.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "e692904a96a094695ff8426b5829139d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No planejamento de auditoria, a metodologia define os procedimentos que serão usados para coletar e analisar dados e produzir as evidências dos achados. O escopo (A) delimita a extensão do trabalho, os critérios (C) são o padrão de comparação com a situação encontrada, os objetivos (D) dizem o que se quer responder e os benefícios (E) são os resultados esperados da auditoria.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "3a8862e4ee0599910dbe94c480ed2994",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A análise RECI (ou matriz RACI) identifica, para cada atividade, quem é Responsável, quem Executa, quem é Consultado e quem é Informado, exatamente o que a equipe levantou. O diagrama de Ishikawa (A) busca causas de um problema; a análise de stakeholders (C) mapeia interessados e sua influência; benchmarking (D) compara práticas; a SWOT (E) cruza forças, fraquezas, oportunidades e ameaças.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "73bff4a011bc413430720da81b3c3cfd",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A conciliação é a técnica que confronta dados de diferentes fontes sobre o mesmo item (por exemplo, registro contábil e extrato) para verificar se coincidem e identificar a causa das divergências. Confirmação formal e circularização (A, B) obtêm declaração de terceiros sobre a informação; cruzamento eletrônico (C) relaciona bases de dados em massa para achar indícios; correlação (D) verifica a coerência entre informações relacionadas, e não sua igualdade.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "62222d486a2f02bc7701956379b0783f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A matriz de responsabilização deve listar apenas as pessoas cujas condutas contribuíram para a irregularidade (I) e indicar o período de exercício no cargo de cada uma, considerando afastamentos (III), para que a responsabilização alcance quem de fato atuava. A II erra: os critérios dos achados ficam na matriz de achados, e a matriz de responsabilização registra conduta, nexo de causalidade e culpabilidade de cada responsável.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "8dce4e7198ffd170b7f2bddef354de4d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Evidências são os elementos de prova que o auditor reúne para demonstrar a divergência entre a situação encontrada (condição) e o critério, sustentando o achado de auditoria. Situação encontrada (A) é a própria condição constatada; papéis de trabalho (E) são a documentação onde as evidências são registradas; responsabilização (D) é etapa posterior.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "3dfdc6df384534efe2f11b867046ae00",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Nos instrumentos de fiscalização dos Tribunais de Contas, o levantamento serve para conhecer a organização e o funcionamento do órgão auditado, seus sistemas, programas, projetos e ações, identificando objetos e instrumentos para fiscalizações futuras. Auditoria operacional e de regularidade (A, C) avaliam desempenho e conformidade; a inspeção (B) supre omissões ou apura fatos específicos; o monitoramento (D) verifica o cumprimento de deliberações anteriores.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "1992997a0c5cb27b58bd70aeae19b0da",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Nas normas de auditoria do setor público (NBASP/ISSAI), no trabalho de certificação (atestação) a parte responsável mensura o objeto segundo os critérios e apresenta a informação, e o auditor obtém evidência suficiente para opinar sobre ela, como na auditoria financeira. No trabalho de relatório direto (C), é o próprio auditor que mensura o objeto. Conformação, inspeção e regularidade não são esse tipo de classificação.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "e674be7d1bb5a0c94da056357eb788bd",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A NBC TA 200 define julgamento profissional como a aplicação de treinamento, conhecimento e experiência relevantes, no contexto das normas de auditoria, contábeis e éticas, na tomada de decisões informadas sobre os cursos de ação apropriados nas circunstâncias do trabalho. Ceticismo profissional (A) é a postura que inclui mente questionadora e alerta para distorções; objetividade e imparcialidade (C, D) são atributos éticos.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "47385d366de2ffc634014165fe63a85d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O acompanhamento é o instrumento de fiscalização usado para examinar, ao longo de um período predeterminado, a legalidade, a legitimidade e a eficácia de atos de gestão, como a execução de um plano de recuperação fiscal. O monitoramento (B) verifica o cumprimento das deliberações do próprio Tribunal; a auditoria operacional (C) avalia desempenho; a inspeção (D) apura fatos específicos; o levantamento (E) busca conhecer o órgão.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "1dba90c9ddcc8e5d3a6efa5ad5b8cc2d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A CF veda medida provisória sobre planos plurianuais, diretrizes orçamentárias, orçamento e créditos adicionais e suplementares, ressalvado o crédito extraordinário (art. 62, § 1º, I, d, e art. 167, § 3º). Abrir crédito adicional para ampliar dotações de outro programa, sem situação imprevisível e urgente, é objeto vedado à MP. O veto parcial à dotação é legítimo, e os recursos sem despesa correspondente podem ser usados mediante créditos especiais ou suplementares com autorização legislativa (art. 166, § 8º). A tramitação pela Comissão Mista também está correta.",
+  "materia": "Administração Financeira e Orçamentária",
+  "assunto": "Créditos adicionais"
  },
  {
   "hash": "77ba328220b6102a2517fa194696d037",
@@ -16505,16 +16934,6 @@
   "hash": "d97d2e7a01a285c95f7a3215b6d44462",
   "materia": "Administração Geral",
   "assunto": "Administração de materiais"
- },
- {
-  "hash": "56f9c84bc2562daf121138f1b13839c0",
-  "materia": "Direito Administrativo",
-  "assunto": "Controle da administração"
- },
- {
-  "hash": "3423fa06a5a36dc1b1870ae89e98d9a6",
-  "materia": "Direito Administrativo",
-  "assunto": "Responsabilidade civil do Estado"
  },
  {
   "hash": "8e04277c81c973e59e1d37be79633d0e",
