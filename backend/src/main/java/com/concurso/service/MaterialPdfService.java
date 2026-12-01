@@ -112,25 +112,166 @@ public class MaterialPdfService {
     }
 
     /**
-     * Ate' cinco questoes da mesma materia do material. A entidade nao guarda a materia, entao
-     * ela e' inferida pelo titulo/resumo contra as materias ja cadastradas; nas normas de conselho
-     * (LEI/RESOLUCAO/REGIMENTO) a materia guarda-chuva e' "Legislação Profissional".
+     * Ate' cinco questoes do assunto do material. A entidade nao guarda materia nem assunto, entao
+     * eles sao inferidos por {@link #topicosDoMaterial}; questoes etiquetadas com o certame do
+     * material vem primeiro e as demais (mesmo assunto, outro certame) so' completam.
      */
     @Transactional(readOnly = true)
     public List<Question> amostras(MaterialEstudo material) {
-        String materia = materiaDoMaterial(material);
-        if (materia == null) {
-            return List.of();
+        String concurso = material.getConcurso();
+        List<Topico> topicos = topicosDoMaterial(material, questoes.findTopicCounts(null, null));
+        List<Question> doCertame = new ArrayList<>();
+        List<Question> outras = new ArrayList<>();
+        for (Topico topico : topicos) {
+            List<Question> candidatas = topico.assunto() == null
+                    ? questoes.findByMateriaOrderByIdAsc(topico.materia())
+                    : questoes.findByMateriaAndAssuntoOrderByIdAsc(topico.materia(), topico.assunto());
+            for (Question questao : candidatas) {
+                boolean etiquetada = concurso != null && questao.getConcursos().contains(concurso);
+                if (etiquetada) {
+                    doCertame.add(questao);
+                } else if (!topico.soDoCertame()) {
+                    outras.add(questao);
+                }
+            }
+            if (doCertame.size() >= MAX_QUESTOES) {
+                break;
+            }
         }
-        List<Question> encontradas = questoes.findByMateriaOrderByIdAsc(materia).stream()
-                .limit(MAX_QUESTOES)
-                .toList();
+        List<Question> encontradas = new ArrayList<>(doCertame);
+        encontradas.addAll(outras);
+        encontradas = encontradas.stream().distinct().limit(MAX_QUESTOES).toList();
         // Inicializa as alternativas (LAZY) ainda dentro da transacao: o controller monta o PDF
         // depois que a transacao terminou e open-in-view esta' desligado.
         for (Question questao : encontradas) {
             questao.getAlternativas().size();
         }
         return encontradas;
+    }
+
+    /**
+     * Materia + assunto (null = todos os assuntos da materia) de onde saem as questoes do PDF.
+     * {@code soDoCertame}: o topico e' generico demais para servir a outro certame.
+     */
+    record Topico(String materia, String assunto, boolean soDoCertame) {
+    }
+
+    /** Palavras que, logo depois da materia, indicam um recorte regional ou militar. */
+    private static final Pattern QUALIFICADOR =
+            Pattern.compile("\\s+(do|da|de|dos|das|estadual|municipal|militar)(?![\\p{L}])");
+
+    /** Materias que so' valem para o proprio orgao (estatuto, lei estadual, conselho profissional). */
+    private static final Pattern PROPRIA_DO_CERTAME =
+            Pattern.compile("^legislacao .*(institucional|estadual|do estado|profissional)");
+
+    /** Siglas de codigo que valem pela materia ("CPM/CPPM" no titulo). */
+    private static final java.util.Map<Pattern, String> SIGLAS = java.util.Map.of(
+            Pattern.compile("(?<![\\p{L}])cpm(?![\\p{L}])"), "Direito Penal Militar",
+            Pattern.compile("(?<![\\p{L}])cppm(?![\\p{L}])"), "Direito Processual Penal Militar");
+
+    /** "4.950-A/1966", "218/1973", "1.002/2002": numero e ano da norma citada no titulo. */
+    private static final Pattern NUMERO_NORMA =
+            Pattern.compile("(?<![\\d.])(\\d{1,3}(?:\\.\\d{3})*(?:-[a-z])?)\\s*/\\s*(\\d{2,4})(?!\\d)");
+
+    /**
+     * Escolhe os topicos do material, nesta ordem:
+     * <ol>
+     *   <li>norma citada no titulo (numero) contra o assunto — "Lei nº 4.950-A/1966" casa com
+     *       "Lei 4.950-A/1966 — Salario minimo profissional";</li>
+     *   <li>regimento interno do proprio certame, pelo assunto;</li>
+     *   <li>materias citadas no TITULO como palavras inteiras, da mais longa para a mais curta
+     *       ("Direito Penal Militar" ganha de "Direito Penal" no mesmo trecho);</li>
+     *   <li>norma de conselho sem questao propria: "Legislação Profissional" do certame.</li>
+     * </ol>
+     * O resumo nao entra na busca: o da Lei 4.950-A cita "Química" e o PDF dela saia com
+     * questoes de quimica; o de um guia cita materias que ele nao ensina.
+     */
+    static List<Topico> topicosDoMaterial(MaterialEstudo material,
+                                          List<QuestionRepository.TopicCount> topicos) {
+        String titulo = normalizar(material.getTitulo());
+
+        List<Topico> porNumero = new ArrayList<>();
+        Matcher numeros = NUMERO_NORMA.matcher(titulo);
+        while (numeros.find()) {
+            // Numero E ano: "103" sozinho casaria com "art. 103" de outro assunto.
+            Pattern noAssunto = Pattern.compile("(?<![\\d.])" + Pattern.quote(numeros.group(1))
+                    + "\\s*/\\s*" + numeros.group(2) + "(?!\\d)");
+            for (QuestionRepository.TopicCount topico : topicos) {
+                Topico t = new Topico(topico.getMateria(), topico.getAssunto(), false);
+                if (noAssunto.matcher(normalizar(topico.getAssunto())).find() && !porNumero.contains(t)) {
+                    porNumero.add(t);
+                }
+            }
+        }
+        if (!porNumero.isEmpty()) {
+            return porNumero;
+        }
+        String certame = normalizar(material.getConcurso());
+        if (titulo.contains("regimento") && !certame.isBlank()) {
+            List<Topico> regimento = new ArrayList<>();
+            for (QuestionRepository.TopicCount topico : topicos) {
+                String assunto = normalizar(topico.getAssunto());
+                if (assunto.contains("regimento") && assunto.contains(certame)) {
+                    regimento.add(new Topico(topico.getMateria(), topico.getAssunto(), true));
+                }
+            }
+            if (!regimento.isEmpty()) {
+                return regimento;
+            }
+        }
+        List<Topico> porMateria = new ArrayList<>(materiasCitadas(titulo, topicos));
+        for (var sigla : SIGLAS.entrySet()) {
+            Topico topico = new Topico(sigla.getValue(), null, false);
+            if (sigla.getKey().matcher(titulo).find() && !porMateria.contains(topico)) {
+                porMateria.add(topico);
+            }
+        }
+        if (!porMateria.isEmpty()) {
+            return porMateria;
+        }
+        MaterialCategoria categoria = material.getCategoria();
+        boolean norma = categoria == MaterialCategoria.LEI || categoria == MaterialCategoria.RESOLUCAO
+                || categoria == MaterialCategoria.REGIMENTO;
+        if (norma) {
+            return List.of(new Topico("Legislação Profissional", null, true));
+        }
+        return List.of();
+    }
+
+    private static List<Topico> materiasCitadas(String titulo, List<QuestionRepository.TopicCount> topicos) {
+        List<String> materias = topicos.stream()
+                .map(QuestionRepository.TopicCount::getMateria)
+                .filter(m -> m != null && !m.isBlank())
+                .distinct()
+                .sorted((a, b) -> Integer.compare(normalizar(b).length(), normalizar(a).length()))
+                .toList();
+        boolean[] usado = new boolean[titulo.length()];
+        List<Topico> citadas = new ArrayList<>();
+        for (String materia : materias) {
+            Matcher m = Pattern.compile("(?<![\\p{L}\\d])" + Pattern.quote(normalizar(materia))
+                    + "(?![\\p{L}\\d])").matcher(titulo);
+            while (m.find()) {
+                boolean livre = true;
+                for (int i = m.start(); i < m.end(); i++) {
+                    livre &= !usado[i];
+                }
+                if (livre) {
+                    for (int i = m.start(); i < m.end(); i++) {
+                        usado[i] = true;
+                    }
+                    // "Geografia do Pará", "Legislação Tributária Estadual do Acre", "Penal Militar":
+                    // o titulo e' mais especifico que a materia; questao de outro certame
+                    // (outro Estado, direito comum) nao serve para completar.
+                    String resto = titulo.substring(m.end()).split("[—(;:]", 2)[0];
+                    // "Legislação Institucional" da PM nao serve ao material da PC, e assim por diante.
+                    boolean especifico = QUALIFICADOR.matcher(resto).find()
+                            || PROPRIA_DO_CERTAME.matcher(normalizar(materia)).find();
+                    citadas.add(new Topico(materia, null, especifico));
+                    break;
+                }
+            }
+        }
+        return citadas;
     }
 
     /** Gera o PDF completo do material. */
@@ -259,29 +400,6 @@ public class MaterialPdfService {
             corte = maximo - 4;
         }
         return limpo.substring(0, corte).strip() + "...";
-    }
-
-    private String materiaDoMaterial(MaterialEstudo material) {
-        String procurado = normalizar(material.getTitulo()) + " " + normalizar(material.getResumo());
-        String melhor = null;
-        int melhorTamanho = 0;
-        for (QuestionRepository.TopicCount topico : questoes.findTopicCounts(null, null)) {
-            String materia = normalizar(topico.getMateria());
-            if (!materia.isBlank() && procurado.contains(materia) && materia.length() > melhorTamanho) {
-                melhor = topico.getMateria();
-                melhorTamanho = materia.length();
-            }
-        }
-        if (melhor != null) {
-            return melhor;
-        }
-        // Normas de conselho nao citam a materia no titulo; as questoes desses certames ficam
-        // sob "Legislação Profissional". Sem esse fallback o PDF de uma lei sairia sem questoes.
-        MaterialCategoria categoria = material.getCategoria();
-        if (categoria != null && categoria != MaterialCategoria.OUTRO) {
-            return "Legislação Profissional";
-        }
-        return null;
     }
 
     private static String normalizar(String valor) {
