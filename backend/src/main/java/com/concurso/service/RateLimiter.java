@@ -11,8 +11,8 @@ import java.util.concurrent.ConcurrentHashMap;
  * Limitador de uso simples, em memoria, por chave logica (endpoint).
  *
  * <p>Existe para impedir que a API do tutor seja usada como torneira: sem isso, um loop de
- * requisicoes consome o saldo da conta da DeepSeek em minutos. E' um limite global do processo —
- * a aplicacao e' de uso pessoal, entao nao ha necessidade de limite por usuario.</p>
+ * requisicoes consome o saldo da conta da DeepSeek em minutos. A chave carrega o usuario ou o IP
+ * (ex.: {@code "responder:" + usuarioId}), entao o limite e' por usuario/IP, nao global.</p>
  */
 @Component
 public class RateLimiter {

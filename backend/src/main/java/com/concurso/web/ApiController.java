@@ -30,12 +30,15 @@ public class ApiController {
     private final com.concurso.service.SimuladoService simuladoService;
     private final EvolucaoService evolucao;
     private final com.concurso.service.AcessoService acesso;
+    private final com.concurso.service.RateLimiter limiter;
 
     public ApiController(QuestaoService questoes,
                          com.concurso.service.ImportService importService,
                          com.concurso.service.SimuladoService simuladoService,
                          EvolucaoService evolucao,
-                           com.concurso.service.AcessoService acesso) {
+                           com.concurso.service.AcessoService acesso,
+                         com.concurso.service.RateLimiter limiter) {
+        this.limiter = limiter;
         this.questoes = questoes;
         this.importService = importService;
         this.simuladoService = simuladoService;
@@ -83,6 +86,8 @@ public class ApiController {
     public Dtos.AnswerView responder(@PathVariable Long id,
                                      @RequestBody Dtos.AnswerRequest request,
                                      @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
+        // freio por usuario contra robo (ninguem responde 2 questoes por segundo estudando)
+        limiter.exigir("responder:" + usuarioId, 120);
         // limite diario do plano FREE (429 com mensagem de upsell)
         acesso.exigirDireitoDeResponder(usuarioId);
         return questoes.responder(usuarioId, id, request.alternativa());
@@ -154,6 +159,7 @@ public class ApiController {
             throw new IllegalArgumentException(
                     "Correcao acima de " + LIMITE_CORRECAO + " respostas; divida em partes.");
         }
+        limiter.exigir("simulado-corrigir:" + usuarioId, 10);
         // Mesmo direito exigido no responder: a correcao grava Attempts e revela o gabarito.
         acesso.exigirDireitoDeResponder(usuarioId, total);
         return simuladoService.corrigir(usuarioId, request);

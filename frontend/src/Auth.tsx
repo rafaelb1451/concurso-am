@@ -331,7 +331,13 @@ export default function Auth({
                       onChange={(e) => setAceitouTermos(e.target.checked)}
                       className="mt-0.5 h-5 w-5 shrink-0 rounded border-ink-300 accent-brand-700"
                     />
-                    <span>Li e aceito os termos de uso da plataforma.</span>
+                    <span>
+                      Li e aceito os{' '}
+                      <a href="/termos.html" target="_blank" rel="noopener" className="font-semibold text-brand-700 underline">
+                        termos de uso
+                      </a>{' '}
+                      da plataforma, incluindo cancelamento e reembolso.
+                    </span>
                   </label>
                   <label className="flex cursor-pointer items-start gap-2.5 rounded-lg py-1.5 text-xs leading-relaxed text-ink-600">
                     <input
@@ -340,7 +346,13 @@ export default function Auth({
                       onChange={(e) => setAceitouPrivacidade(e.target.checked)}
                       className="mt-0.5 h-5 w-5 shrink-0 rounded border-ink-300 accent-brand-700"
                     />
-                    <span>Li e autorizo o tratamento dos meus dados conforme a Política de Privacidade.</span>
+                    <span>
+                      Li e autorizo o tratamento dos meus dados conforme a{' '}
+                      <a href="/privacidade.html" target="_blank" rel="noopener" className="font-semibold text-brand-700 underline">
+                        Política de Privacidade
+                      </a>
+                      .
+                    </span>
                   </label>
                 </div>
               ) : null}

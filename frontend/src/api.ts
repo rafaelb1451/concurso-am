@@ -336,6 +336,28 @@ export interface RespostaPublica {
   fundamento: string | null
 }
 
+export type MotivoReporte = 'GABARITO' | 'ENUNCIADO' | 'ALTERNATIVAS' | 'COMENTARIO' | 'DESATUALIZADA' | 'OUTRO'
+export type StatusReporte = 'ABERTO' | 'RESOLVIDO' | 'DESCARTADO'
+
+/** Reporte de erro em questão, como o admin vê na fila. */
+export interface ReporteAdmin {
+  id: number
+  questaoId: number
+  materia: string | null
+  assunto: string | null
+  banca: string | null
+  enunciado: string | null
+  alternativas: string[]
+  correta: number
+  motivo: MotivoReporte
+  descricao: string | null
+  status: StatusReporte
+  resposta: string | null
+  criadoEm: string
+  resolvidoEm: string | null
+  autorAnonimizado: boolean
+}
+
 export const api = {
   // ---------------------------------------------------------------- pratica gratis
   publicoMaterias: () => get<MateriaResumo[]>('/publico/materias'),
@@ -405,6 +427,12 @@ export const api = {
     get<Topico[]>(`/topicos${qs({ banca, concurso })}`),
   questoes: (banca?: string, concurso?: string, materia?: string, assunto?: string, quantidade = 10) =>
     get<Question[]>(`/questoes${qs({ banca, concurso, materia, assunto, quantidade })}`),
+  reportarQuestao: (id: number, motivo: MotivoReporte, descricao: string) =>
+    post<{ ok: boolean }>(`/questoes/${id}/reportar`, { motivo, descricao }),
+  adminReportes: (status: StatusReporte | 'TODOS' = 'ABERTO') =>
+    get<ReporteAdmin[]>(`/admin/reportes?status=${status}`),
+  adminTratarReporte: (id: number, status: StatusReporte, resposta: string) =>
+    post<{ ok: boolean }>(`/admin/reportes/${id}`, { status, resposta }),
   responder: (id: number, alternativa: number) =>
     post<Answer>(`/questoes/${id}/responder`, { alternativa }),
   desempenho: (banca?: string, concurso?: string) =>

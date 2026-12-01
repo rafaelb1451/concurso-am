@@ -13,4 +13,7 @@ public interface MaterialEstudoRepository extends JpaRepository<MaterialEstudo, 
     List<MaterialEstudo> findAllByOrderByConcursoAscOrdemAsc();
 
     Optional<MaterialEstudo> findBySlug(String slug);
+
+    @org.springframework.data.jpa.repository.Query("select distinct m.concurso from MaterialEstudo m")
+    List<String> concursosComMaterial();
 }

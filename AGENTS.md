@@ -144,6 +144,25 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   válido. A lista fica em `backend/revisoes/desativar.json` (hoje: 293 questões geradas por modelo
   automático no seed-extra — 77 enunciados distintos — com distratores de outro assunto).
 
+- **Lote autoral em texto**: escrever em `backend/lotes/fontes/*.txt` (blocos `---`, correta marcada
+  `C*)`), converter com `node tools/extrair/texto-para-lote.mjs fonte.txt lote.json --materia M --banca B
+  --concursos A,B`, passar no `relatorio-dificuldade.mjs` e anexar com `anexar-lote.mjs`. Os JSON ficam
+  em `lotes/fontes/` (fora do glob do `consolidar-seed.py`). SUS e LDB (01/12/2026) entraram assim.
+- **Catálogo de certames**: só aparece (seletor e venda) certame com material publicado ou com
+  ≥ 800 questões próprias (`QuestaoService.MINIMO_SEM_MATERIAL`). O `RevisaoLoaderTest` exige ≥ 800
+  questões ativas em todo certame que tem material.
+- **Reportes de erro**: o aluno reporta pela questão (`POST /api/questoes/{id}/reportar`); o admin trata
+  em Admin → "Reportes de erro" (`GET|POST /api/admin/reportes`). Tabela `reportes_questao` (V7); ao
+  excluir a conta o reporte é anonimizado.
+
+## Páginas legais e operação
+
+- `frontend/public/termos.html` e `privacidade.html` (estáticas, linkadas no cadastro e no rodapé).
+  **Falta**: razão social/CNPJ e endereço (Decreto 7.962/2013) e revisão por advogado.
+- Servidor: backup diário (`scripts/backup-postgres.sh`, cron 03:10), teste semanal de restauração
+  (`scripts/testar-restore.sh`), vigia a cada 5 min que reinicia o app travado (`scripts/vigia.sh`) e
+  cópia fora da VM (`scripts/puxar-backups.sh`, roda na máquina local).
+
 ## Banco e migrations
 
 | Ambiente | Banco | Schema |
@@ -154,7 +173,7 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
 
 - **Migrations em** `backend/src/main/resources/db/migration/`: `V1` (baseline real, pg_dump do
   schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
-  `V4` (acesso por certame), `V5` (preços dos planos) e `V6` (`questions.ativa`). A `V1` foi provada em banco vazio com
+  `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`) e `V7` (`reportes_questao`). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),

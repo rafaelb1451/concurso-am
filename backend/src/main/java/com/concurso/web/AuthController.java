@@ -31,9 +31,12 @@ public class AuthController {
     private final ExclusaoContaService exclusao;
     private final RateLimiter limiter;
     private final com.concurso.service.GoogleTokenVerifier google;
+    private final com.concurso.service.ReporteService reportes;
 
     public AuthController(AuthService auth, DadosPessoaisService dados, ExclusaoContaService exclusao,
-                          RateLimiter limiter, com.concurso.service.GoogleTokenVerifier google) {
+                          RateLimiter limiter, com.concurso.service.GoogleTokenVerifier google,
+                          com.concurso.service.ReporteService reportes) {
+        this.reportes = reportes;
         this.auth = auth;
         this.dados = dados;
         this.exclusao = exclusao;
@@ -141,6 +144,7 @@ public class AuthController {
             @RequestHeader(value = "Authorization", required = false) String authorization) {
         limiter.exigir("excluir-conta:" + usuarioId, 3);
         auth.excluirConta(usuarioId, request.senha(), request.credential());
+        reportes.anonimizar(usuarioId);
         auth.logout(extrairToken(authorization));
         return Map.of("ok", true);
     }
@@ -158,6 +162,7 @@ public class AuthController {
             @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
         limiter.exigir("excluir-conta:" + usuarioId, 3);
         exclusao.excluir(usuarioId);
+        reportes.anonimizar(usuarioId);
         return Map.of("ok", true);
     }
 

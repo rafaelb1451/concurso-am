@@ -27,8 +27,10 @@ describe('Auth', () => {
     const criar = screen.getByRole('button', { name: 'Criar minha conta' })
     expect(criar).toBeDisabled()
 
-    await user.click(screen.getByText(/aceito os termos/))
-    await user.click(screen.getByText(/tratamento dos meus dados/))
+    expect(screen.getByRole('link', { name: 'termos de uso' })).toHaveAttribute('href', '/termos.html')
+    expect(screen.getByRole('link', { name: 'Política de Privacidade' })).toHaveAttribute('href', '/privacidade.html')
+    await user.click(screen.getByRole('checkbox', { name: /aceito os termos/ }))
+    await user.click(screen.getByRole('checkbox', { name: /tratamento dos meus dados/ }))
     expect(criar).toBeEnabled()
 
     await user.click(criar)

@@ -195,6 +195,14 @@ export function SiteFooter() {
           <Mail className="h-3.5 w-3.5 shrink-0 text-accent-500" aria-hidden="true" />
           <span className="truncate">Contato: contato@qbconcurso.online</span>
         </a>
+        <nav aria-label="Documentos legais" className="mt-1 flex flex-wrap gap-x-4 gap-y-1">
+          <a href="/termos.html" className="inline-flex min-h-11 items-center font-semibold text-ink-600 hover:text-brand-700">
+            Termos de uso
+          </a>
+          <a href="/privacidade.html" className="inline-flex min-h-11 items-center font-semibold text-ink-600 hover:text-brand-700">
+            Política de privacidade
+          </a>
+        </nav>
       </div>
     </footer>
   )

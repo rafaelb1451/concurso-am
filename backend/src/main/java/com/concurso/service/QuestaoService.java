@@ -33,6 +33,20 @@ public class QuestaoService {
         this.acesso = acesso;
     }
 
+    /**
+     * Certame so' aparece no catalogo (seletor e venda) quando esta' pronto: tem material de
+     * estudo publicado ou banco proprio de pelo menos {@value #MINIMO_SEM_MATERIAL} questoes.
+     * Certame que so' tem um punhado de questoes de uma prova antiga nao e' vendido; as questoes
+     * dele continuam no "Todos". Opcional para manter os testes de unidade sem o repositorio.
+     */
+    static final long MINIMO_SEM_MATERIAL = 800;
+    private com.concurso.repo.MaterialEstudoRepository materiais;
+
+    @org.springframework.beans.factory.annotation.Autowired(required = false)
+    public void setMateriais(com.concurso.repo.MaterialEstudoRepository materiais) {
+        this.materiais = materiais;
+    }
+
     /** Compatibilidade para chamadas internas sem escopo (testes/legado). */
     public List<Dtos.QuestionView> listar(String concurso, String materia, String assunto,
                                           String banca, int quantidade) {
@@ -167,6 +181,18 @@ public class QuestaoService {
                 continue;
             }
             porCodigo.merge(codigo, linha.getTotal(), Long::sum);
+        }
+        if (materiais != null) {
+            Set<String> comMaterial = new java.util.HashSet<>();
+            for (String c : materiais.concursosComMaterial()) {
+                String codigo = Concursos.normalizar(c);
+                if (codigo != null) {
+                    comMaterial.add(codigo);
+                }
+            }
+            // sem nenhum material publicado (base nova, testes) o filtro nao se aplica
+            if (!comMaterial.isEmpty()) porCodigo.entrySet().removeIf(e ->
+                    !comMaterial.contains(e.getKey()) && e.getValue() < MINIMO_SEM_MATERIAL);
         }
         List<Dtos.ConcursoView> saida = new ArrayList<>();
         porCodigo.forEach((codigo, total) -> saida.add(new Dtos.ConcursoView(codigo, total)));

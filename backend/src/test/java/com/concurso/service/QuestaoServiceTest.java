@@ -152,6 +152,24 @@ class QuestaoServiceTest {
     }
 
     @Test
+    void catalogoEscondeCertameSemMaterialESemBancoProprio() {
+        when(questions.findConcursoCounts()).thenReturn(List.of(
+                concursoCount("CREA-AM", 40L),
+                concursoCount("PC-RJ", 900L),
+                concursoCount("PM-SP", 57L)));
+        when(questions.countByAtivaTrue()).thenReturn(997L);
+        com.concurso.repo.MaterialEstudoRepository materiais =
+                org.mockito.Mockito.mock(com.concurso.repo.MaterialEstudoRepository.class);
+        when(materiais.concursosComMaterial()).thenReturn(List.of("CREA-AM"));
+        service.setMateriais(materiais);
+
+        List<String> ids = service.concursos().stream().map(Dtos.ConcursoView::id).toList();
+
+        // CREA-AM tem material; PC-RJ tem banco proprio (>= 800); PM-SP (57, sem material) sai
+        assertEquals(List.of("CREA-AM", "PC-RJ", "TODOS"), ids);
+    }
+
+    @Test
     void bancasMapeiaContagemEPreservaOrdemDoRepositorio() {
         when(questions.findBancaCounts()).thenReturn(List.of(
                 bancaCount("FGV", 1004L),

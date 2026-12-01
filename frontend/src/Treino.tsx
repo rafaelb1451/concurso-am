@@ -4,6 +4,7 @@ import type { Answer, Banca, Concurso, Question } from './api'
 import PomodoroEstudo, { type ModoTempo } from './PomodoroEstudo'
 import MarcadorTexto from './MarcadorTexto'
 import Rascunho from './Rascunho'
+import ReportarErro from './ReportarErro'
 import { Card, PageHeader, ProgressBar } from './ui'
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E']
@@ -468,6 +469,9 @@ export function EstudoQuestao(props: {
             {props.indice + 1 >= props.total ? 'Ver resultado' : 'Próxima questão'}
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </button>
+          <div>
+            <ReportarErro questaoId={questao.id} />
+          </div>
         </div>
       ) : null}
     </div>
