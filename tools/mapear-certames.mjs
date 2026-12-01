@@ -21,6 +21,7 @@ const saida = join(raiz, 'backend/src/main/resources/seed-certames.json')
 const EDITAIS = {
   'PC-AM': {
     bancas: ['FGV'],
+    uf: 'AM',
     materias: [
       'Língua Portuguesa', 'Raciocínio Lógico-Matemático', 'Noções de Informática',
       'Direito Constitucional', 'Direito Administrativo', 'Direito Penal', 'Direito Processual Penal',
@@ -30,6 +31,7 @@ const EDITAIS = {
   },
   'PM-AM': {
     bancas: ['FGV'],
+    uf: 'AM',
     materias: [
       'Língua Portuguesa', 'Raciocínio Lógico-Matemático', 'Noções de Informática',
       'Direito Constitucional', 'Direitos Humanos', 'Direito Penal', 'Direito Penal Militar',
@@ -42,10 +44,83 @@ const EDITAIS = {
   // é o mesmo. A legislação profissional vem das provas de conselhos (lote crea-normas).
   'CREA-AM': {
     bancas: null,
+    uf: 'AM',
     materias: [
       'Língua Portuguesa', 'Raciocínio Lógico-Matemático', 'Noções de Informática', 'Direito Administrativo',
     ],
   },
+}
+
+// ---------------------------------------------------------------------------------------------
+// Demais certames (01/12/2026). Só matérias de conteúdo NACIONAL (Português, RLM, Informática,
+// Constitucional, Administrativo, Penal, Processo Penal, SUS...). Legislação institucional ou
+// estadual, história e geografia regionais NUNCA vêm de outro certame: essas só existem com a
+// etiqueta própria. Além disso, questão de matéria jurídica que cite outro Estado (lei estadual,
+// polícia de outro Estado, RPPS de outro município) fica de fora — ver citaOutroEstado().
+const BASICO = ['Língua Portuguesa', 'Raciocínio Lógico-Matemático', 'Noções de Informática']
+const JURIDICO = ['Direito Constitucional', 'Direito Administrativo']
+const POLICIAL = ['Direito Penal', 'Direito Processual Penal', 'Direito Penal e Processual Penal',
+  'Legislação Penal Especial', 'Direitos Humanos']
+const PERICIAL = ['Medicina Legal', 'Medicina Legal e Criminalística']
+const MILITAR = ['Direito Penal Militar', 'Direito Processual Penal Militar']
+const PREVIDENCIA = ['Direito Previdenciário', 'Jurisprudência Previdenciária']
+const FAZENDA = ['Direito Tributário', 'Direito Financeiro', 'Contabilidade', 'Contabilidade Pública',
+  'Contabilidade de Custos', 'Administração Financeira e Orçamentária', 'Matemática Financeira e Estatística',
+  'Matemática Financeira']
+const EDUCACAO = ['Conhecimentos Pedagógicos', 'Legislação Educacional']
+const SAUDE = ['Legislação do SUS', 'Saúde Pública']
+
+const nacional = (uf, ...grupos) => ({ bancas: null, uf, materias: grupos.flat() })
+Object.assign(EDITAIS, {
+  'PC-AC': nacional('AC', BASICO, JURIDICO, POLICIAL, PERICIAL, 'Criminologia'),
+  'PC-PA': nacional('PA', BASICO, JURIDICO, POLICIAL, PERICIAL, 'Criminologia'),
+  'PC-TO': nacional('TO', BASICO, JURIDICO, POLICIAL, PERICIAL, 'Criminologia'),
+  'POLITEC-RO': nacional('RO', BASICO, JURIDICO, POLICIAL, PERICIAL, 'Criminologia'),
+  'PM-AC': nacional('AC', BASICO, JURIDICO, POLICIAL, MILITAR),
+  'PM-RR': nacional('RR', BASICO, JURIDICO, POLICIAL, MILITAR),
+  'PM-RR-SOLDADO': nacional('RR', BASICO, JURIDICO, POLICIAL, MILITAR),
+  'TJ-AM': nacional('AM', BASICO, JURIDICO, 'Direito Civil', 'Direito Processual Civil', 'Direito Penal',
+    'Direito Processual Penal', 'Ética no Serviço Público'),
+  'TJ-AP': nacional('AP', BASICO, JURIDICO, 'Direito Civil', 'Direito Processual Civil', PREVIDENCIA),
+  'DPE-AM': nacional('AM', BASICO, JURIDICO, 'Noções de Administração', 'Administração Geral'),
+  'MANAUSPREV': nacional('AM', BASICO, JURIDICO, PREVIDENCIA, 'Matemática Financeira',
+    'Matemática Financeira e Estatística'),
+  'IPAM-PORTO-VELHO': nacional('RO', BASICO, JURIDICO, PREVIDENCIA),
+  'ITERPA': nacional('PA', BASICO, JURIDICO, 'Direito Agrário', 'Direito Ambiental', 'Direito Civil'),
+  'ALEPA': nacional('PA', BASICO, JURIDICO),
+  'SEDUC-AM': nacional('AM', BASICO, JURIDICO, EDUCACAO),
+  'SEDUC-PA': nacional('PA', BASICO, JURIDICO, EDUCACAO),
+  'SEDUC-TO': nacional('TO', BASICO, JURIDICO, EDUCACAO),
+  'SEFAZ-AC': nacional('AC', BASICO, JURIDICO, FAZENDA),
+  'SEFAZ-PA': nacional('PA', BASICO, JURIDICO, FAZENDA),
+  'SAUDE-AP': nacional('AP', BASICO, SAUDE),
+  'SESACRE': nacional('AC', BASICO, SAUDE),
+  'SESAU-RO': nacional('RO', BASICO, SAUDE),
+  'SESPA-PA': nacional('PA', BASICO, SAUDE),
+  'SUSAM-AM': nacional('AM', BASICO, SAUDE),
+})
+
+// Nomes que amarram a questão a um Estado. Distrito Federal fica de fora: aparece em questão de
+// federação. Matérias básicas (texto de Português, enunciado de RLM) não passam pelo filtro.
+const ESTADOS = {
+  AM: ['Amazonas', 'Manaus', 'amazonense', 'PMAM', 'PCAM'],
+  RR: ['Roraima', 'Boa Vista', 'roraimense'],
+  AC: ['Acre', 'Rio Branco', 'acreano', 'acriano'],
+  PA: ['Pará', 'Belém', 'paraense'],
+  TO: ['Tocantins', 'Palmas', 'tocantinense'],
+  RO: ['Rondônia', 'Porto Velho', 'rondoniense'],
+  AP: ['Amapá', 'Macapá', 'amapaense'],
+  OUTROS: ['Piauí', 'Paraná', 'Minas Gerais', 'Rio de Janeiro', 'São Paulo', 'Mato Grosso', 'Goiás',
+    'Bahia', 'Pernambuco', 'Ceará', 'Maranhão', 'Santa Catarina', 'Rio Grande do Sul',
+    'Rio Grande do Norte', 'Espírito Santo', 'Paraíba', 'Alagoas', 'Sergipe', 'PMERJ', 'PCERJ',
+    'PMESP', 'PCPR', 'PCMG', 'fluminense', 'paulista', 'mineiro', 'paranaense'],
+}
+const reEstado = Object.fromEntries(Object.entries(ESTADOS).map(([uf, nomes]) =>
+  [uf, new RegExp(`(?<![\\p{L}])(${nomes.join('|')})(?![\\p{L}])`, 'u')]))
+function citaOutroEstado(q, uf) {
+  if (BASICO.includes(q.materia)) return false
+  const texto = [q.assunto, q.enunciado, ...(q.alternativas || []), q.explicacao || ''].join(' ')
+  return Object.entries(reEstado).some(([sigla, re]) => sigla !== uf && re.test(texto))
 }
 
 const seco = process.argv.includes('--seco')
@@ -61,6 +136,7 @@ for (const [hash, q] of banco) {
     if (atuais.includes(cert)) continue
     if (ed.bancas && !ed.bancas.includes(q.banca)) continue
     if (!ed.materias.includes(q.materia)) continue
+    if (ed.uf && citaOutroEstado(q, ed.uf)) continue
     novos.push(cert)
   }
   for (const c of [...atuais, ...novos]) depois[c] = (depois[c] || 0) + 1
@@ -68,7 +144,7 @@ for (const [hash, q] of banco) {
 }
 
 for (const cert of Object.keys(EDITAIS)) {
-  console.log(`${cert.padEnd(8)} ${String(antes[cert] || 0).padStart(5)} -> ${String(depois[cert] || 0).padStart(5)}`)
+  console.log(`${cert.padEnd(17)} ${String(antes[cert] || 0).padStart(5)} -> ${String(depois[cert] || 0).padStart(5)}`)
 }
 console.log(`${etiquetas.length} questões ganham etiqueta`)
 if (!seco) {

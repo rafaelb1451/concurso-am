@@ -17,10 +17,13 @@ public class MaterialService {
 
     private final MaterialEstudoRepository materiais;
     private final AcessoService acesso;
+    private final MaterialPdfService topicos;
 
-    public MaterialService(MaterialEstudoRepository materiais, AcessoService acesso) {
+    public MaterialService(MaterialEstudoRepository materiais, AcessoService acesso,
+                           MaterialPdfService topicos) {
         this.materiais = materiais;
         this.acesso = acesso;
+        this.topicos = topicos;
     }
 
     @Transactional(readOnly = true)
@@ -63,10 +66,13 @@ public class MaterialService {
     @Transactional(readOnly = true)
     public Dtos.MaterialView buscar(Long usuarioId, String slug) {
         MaterialEstudo m = entidade(slug, usuarioId);
+        MaterialPdfService.Topico topico = topicos.topicoDeEstudo(m);
         return new Dtos.MaterialView(
                 m.getId(), m.getConcurso(), m.getSlug(), m.getTitulo(), m.getResumo(),
                 m.getCategoria().name(), m.getFonte(), m.getConteudo(), m.getOrdem(),
-                m.getAtualizadoEm());
+                m.getAtualizadoEm(),
+                topico == null ? null : topico.materia(),
+                topico == null ? null : topico.assunto());
     }
 
     /**

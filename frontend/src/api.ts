@@ -165,6 +165,8 @@ export interface MaterialResumo {
 }
 
 export interface Material extends MaterialResumo {
+  /** Certame dono do material. */
+  concurso?: string
   /** Texto puro, com parágrafos separados por linha em branco. Nunca HTML. */
   conteudo: string
 }

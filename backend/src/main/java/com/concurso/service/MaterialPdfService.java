@@ -153,7 +153,26 @@ public class MaterialPdfService {
      * Materia + assunto (null = todos os assuntos da materia) de onde saem as questoes do PDF.
      * {@code soDoCertame}: o topico e' generico demais para servir a outro certame.
      */
-    record Topico(String materia, String assunto, boolean soDoCertame) {
+    public record Topico(String materia, String assunto, boolean soDoCertame) {
+    }
+
+    /**
+     * Topico para o botao "Ir para as questoes deste material": o primeiro topico do material
+     * que tem questao NO CERTAME do material (senao o filtro abriria a tela vazia). Null quando
+     * o material nao tem assunto proprio no banco (guia, edital).
+     */
+    @Transactional(readOnly = true)
+    public Topico topicoDeEstudo(MaterialEstudo material) {
+        List<QuestionRepository.TopicCount> doCertame = questoes.findTopicCounts(material.getConcurso(), null);
+        for (Topico topico : topicosDoMaterial(material, questoes.findTopicCounts(null, null))) {
+            for (QuestionRepository.TopicCount existente : doCertame) {
+                if (topico.materia().equals(existente.getMateria())
+                        && (topico.assunto() == null || topico.assunto().equals(existente.getAssunto()))) {
+                    return topico;
+                }
+            }
+        }
+        return null;
     }
 
     /** Palavras que, logo depois da materia, indicam um recorte regional ou militar. */

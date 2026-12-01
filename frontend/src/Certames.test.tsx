@@ -262,4 +262,44 @@ describe('Certames — mapa mental e PDF', () => {
     await user.click(screen.getAllByRole('button', { name: 'Conheça o Plus' })[0])
     expect(onConhecerPlus).toHaveBeenCalledTimes(1)
   })
+
+  it('nunca exibe material de outro certame', async () => {
+    const user = userEvent.setup()
+    rotear((url) =>
+      url === `/api/materiais/${material.slug}`
+        ? jsonResponse({ ...material, concurso: 'PM-AM', titulo: 'Material de outro certame' })
+        : null,
+    )
+    render(<Certames concursos={concursos} onEstudar={vi.fn()} />)
+    await user.click(await screen.findByRole('button', { name: /CREA-AM/ }))
+    await user.click(await screen.findByRole('button', { name: /Lei nº 5.194\/1966/ }))
+    expect(await screen.findByText('Este material não pertence ao certame selecionado.')).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Material de outro certame' })).not.toBeInTheDocument()
+  })
+
+  it('resposta atrasada de um material anterior não substitui o material aberto', async () => {
+    const user = userEvent.setup()
+    let liberarPrimeiro: (r: Response) => void = () => {}
+    const primeiro = new Promise<Response>((resolve) => {
+      liberarPrimeiro = resolve
+    })
+    const segundo = { ...materiais[1], conteudo: 'Art. 1º Atividades das modalidades.' }
+    mockFetch((url) => {
+      if (url.startsWith('/api/materiais?')) return jsonResponse(materiais)
+      if (url === `/api/materiais/${material.slug}`) return primeiro
+      if (url === `/api/materiais/${segundo.slug}`) return jsonResponse(segundo)
+      throw new Error(`rota não mockada: ${url}`)
+    })
+    render(<Certames concursos={concursos} onEstudar={vi.fn()} />)
+    await user.click(await screen.findByRole('button', { name: /CREA-AM/ }))
+    await user.click(await screen.findByRole('button', { name: /Lei nº 5.194\/1966/ }))
+    await user.click(await screen.findByRole('button', { name: /Voltar aos materiais/ }))
+    await user.click(await screen.findByRole('button', { name: /Resolução CONFEA nº 218\/1973/ }))
+    await screen.findByRole('heading', { name: 'Resolução CONFEA nº 218/1973' })
+
+    liberarPrimeiro(jsonResponse(material))
+    await new Promise((r) => setTimeout(r, 20))
+    expect(screen.getByRole('heading', { name: 'Resolução CONFEA nº 218/1973' })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Lei nº 5.194/1966' })).not.toBeInTheDocument()
+  })
 })

@@ -80,7 +80,10 @@ public final class Dtos {
             String fonte,
             String conteudo,
             Integer ordem,
-            java.time.Instant atualizadoEm
+            java.time.Instant atualizadoEm,
+            /** Materia/assunto do certame que o material ensina (filtro do botao de questoes). */
+            String materia,
+            String assunto
     ) {
     }
 

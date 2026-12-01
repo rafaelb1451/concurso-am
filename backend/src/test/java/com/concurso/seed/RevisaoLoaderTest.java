@@ -173,6 +173,19 @@ class RevisaoLoaderTest {
                     .filter(q -> q.isAtiva() && q.getConcursos().contains(cert)).count();
             assertTrue(n >= 1000, cert + " tem só " + n + " questões ativas");
         }
+        // todo certame que tem material publicado precisa ter banco de questões de verdade
+        // (antes de 01/12/2026, dez certames com material tinham zero questões)
+        java.util.Set<String> comMaterial = new java.util.TreeSet<>();
+        try (var in = new DefaultResourceLoader().getResource("classpath:materiais.json").getInputStream()) {
+            for (var m : new ObjectMapper().readTree(in)) {
+                comMaterial.add(m.get("concurso").asText());
+            }
+        }
+        for (String cert : comMaterial) {
+            long n = questions.findAll().stream()
+                    .filter(q -> q.isAtiva() && q.getConcursos().contains(cert)).count();
+            assertTrue(n >= 800, cert + " tem material mas só " + n + " questões ativas");
+        }
         assertEquals(0, certames.aplicar(List.of(etiquetas)).alteradas(), "reaplicar não muda nada");
     }
 

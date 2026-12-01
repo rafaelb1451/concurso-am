@@ -103837,5 +103837,1653 @@
     ],
     "fundamento": "Resolução Confea 1.090/2017",
     "referencia": "Q1168722"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Disposições gerais",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 2º, § 2º",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Lei nº 8.080/1990, a saúde é um direito fundamental do ser humano, devendo o Estado prover as condições indispensáveis ao seu pleno exercício. Quanto a esse dever, a lei estabelece que ele",
+    "alternativas": [
+      "exclui a responsabilidade das empresas, que passa a ser apenas do empregador público.",
+      "é exclusivo da União, cabendo aos Estados apenas a execução de serviços.",
+      "não exclui o das pessoas, da família, das empresas e da sociedade.",
+      "depende de contribuição prévia do usuário para o acesso aos serviços.",
+      "se limita à recuperação da saúde, ficando a prevenção a cargo da sociedade."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 2º, § 2º, da Lei 8.080/1990 dispõe que o dever do Estado não exclui o das pessoas, da família, das empresas e da sociedade. O § 1º inclui no dever do Estado políticas que reduzam riscos e garantam acesso universal e igualitário à promoção, proteção e recuperação da saúde, sem exigir contribuição.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Disposições gerais",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 3º",
+    "dificuldade": 1,
+    "enunciado": "A Lei nº 8.080/1990 enumera fatores determinantes e condicionantes da saúde. NÃO consta expressamente desse rol:",
+    "alternativas": [
+      "o saneamento básico.",
+      "a atividade física.",
+      "o transporte.",
+      "a religião.",
+      "o acesso aos bens e serviços essenciais."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 3º da Lei 8.080/1990 (red. Lei 12.864/2013) cita alimentação, moradia, saneamento básico, meio ambiente, trabalho, renda, educação, atividade física, transporte, lazer e acesso aos bens e serviços essenciais. A religião não está no rol.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Disposições gerais",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 4º, § 2º",
+    "dificuldade": 1,
+    "enunciado": "De acordo com a Lei nº 8.080/1990, a iniciativa privada poderá participar do Sistema Único de Saúde (SUS)",
+    "alternativas": [
+      "em caráter substitutivo, sempre que o gestor municipal assim decidir.",
+      "em caráter complementar.",
+      "apenas por meio de entidades com fins lucrativos.",
+      "somente na produção de medicamentos e hemoderivados.",
+      "em igualdade de condições com os serviços públicos, sem contrato."
+    ],
+    "correta": 1,
+    "explicacao": "Pelo art. 4º, § 2º, da Lei 8.080/1990, a iniciativa privada pode participar do SUS em caráter complementar. A participação é formalizada por contrato ou convênio (art. 24, parágrafo único), com preferência para entidades filantrópicas e sem fins lucrativos (art. 25).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Disposições gerais",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 4º, caput e § 1º",
+    "dificuldade": 2,
+    "enunciado": "Considere as instituições a seguir. I. Laboratório público estadual de controle de qualidade de medicamentos. II. Hemocentro público municipal. III. Hospital privado que atende exclusivamente por plano de saúde, sem contrato com o SUS. Integram o Sistema Único de Saúde, nos termos do art. 4º da Lei nº 8.080/1990, apenas",
+    "alternativas": [
+      "I.",
+      "III.",
+      "I e III.",
+      "I e II.",
+      "II e III."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 4º da Lei 8.080/1990 define o SUS como o conjunto de ações e serviços prestados por órgãos e instituições públicas, e o § 1º inclui as instituições públicas de controle de qualidade, pesquisa e produção de insumos, inclusive de sangue e hemoderivados (I e II). O hospital privado sem contrato ou convênio não integra o SUS (III).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Objetivos e campo de atuação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 5º",
+    "dificuldade": 2,
+    "enunciado": "É objetivo do Sistema Único de Saúde, conforme o art. 5º da Lei nº 8.080/1990,",
+    "alternativas": [
+      "a fixação do piso salarial nacional dos profissionais de saúde, com reajuste anual pelo Conselho Nacional de Saúde.",
+      "a gestão dos planos privados de assistência à saúde.",
+      "a concessão de benefícios previdenciários por incapacidade.",
+      "o financiamento de hospitais privados com fins lucrativos.",
+      "a identificação e a divulgação dos fatores condicionantes e determinantes da saúde."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 5º da Lei 8.080/1990 lista como objetivos do SUS a identificação e divulgação dos fatores condicionantes e determinantes da saúde (I), a formulação de política de saúde (II) e a assistência por ações de promoção, proteção e recuperação (III). Benefícios previdenciários são da Previdência Social.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Objetivos e campo de atuação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 6º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "Pela Lei nº 8.080/1990, o conjunto de ações capaz de eliminar, diminuir ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio ambiente, da produção e circulação de bens e da prestação de serviços de interesse da saúde denomina-se",
+    "alternativas": [
+      "vigilância sanitária.",
+      "vigilância epidemiológica.",
+      "saúde do trabalhador.",
+      "assistência terapêutica integral.",
+      "vigilância nutricional."
+    ],
+    "correta": 0,
+    "explicacao": "A definição é a de vigilância sanitária (art. 6º, § 1º, da Lei 8.080/1990), que abrange o controle de bens de consumo e da prestação de serviços ligados à saúde. A vigilância epidemiológica (§ 2º) visa ao conhecimento, à detecção ou à prevenção de mudanças nos fatores determinantes e condicionantes da saúde.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Objetivos e campo de atuação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 6º, § 2º",
+    "dificuldade": 2,
+    "enunciado": "Um conjunto de ações que proporcionam o conhecimento, a detecção ou a prevenção de qualquer mudança nos fatores determinantes e condicionantes de saúde individual ou coletiva, com a finalidade de recomendar e adotar medidas de prevenção e controle das doenças ou agravos, corresponde, na Lei nº 8.080/1990, à",
+    "alternativas": [
+      "vigilância sanitária.",
+      "vigilância epidemiológica.",
+      "saúde do trabalhador.",
+      "assistência toxicológica.",
+      "atenção primária."
+    ],
+    "correta": 1,
+    "explicacao": "É a definição de vigilância epidemiológica do art. 6º, § 2º, da Lei 8.080/1990. A vigilância sanitária (§ 1º) controla bens de consumo e serviços; a saúde do trabalhador (§ 3º) atua por meio das duas vigilâncias em favor dos trabalhadores.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Objetivos e campo de atuação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 6º, § 3º, VIII",
+    "dificuldade": 3,
+    "enunciado": "Na disciplina da saúde do trabalhador, a Lei nº 8.080/1990 garante ao sindicato dos trabalhadores, quando houver exposição a risco iminente para a vida ou a saúde dos trabalhadores, o direito de",
+    "alternativas": [
+      "interditar diretamente a máquina ou o setor de serviço, independentemente de qualquer autoridade sanitária.",
+      "aplicar multa à empresa, a ser revertida ao fundo de saúde.",
+      "suspender o contrato de trabalho dos empregados expostos ao risco.",
+      "requerer ao órgão competente a interdição da máquina, do setor ou de todo o ambiente.",
+      "exigir do SUS a contratação de engenheiro de segurança para a empresa."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 6º, § 3º, VIII, da Lei 8.080/1990 garante ao sindicato o direito de REQUERER ao órgão competente a interdição de máquina, setor ou ambiente de trabalho em caso de risco iminente. O sindicato não interdita diretamente nem aplica multa.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Objetivos e campo de atuação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 6º, I, e (Lei 14.572/2023)",
+    "dificuldade": 2,
+    "enunciado": "A Lei nº 14.572/2023 alterou a Lei nº 8.080/1990 para incluir expressamente no campo de atuação do SUS a execução de ações de",
+    "alternativas": [
+      "previdência complementar.",
+      "assistência social.",
+      "segurança alimentar escolar.",
+      "saúde suplementar.",
+      "saúde bucal."
+    ],
+    "correta": 4,
+    "explicacao": "A Lei 14.572/2023 incluiu a alínea e no art. 6º, I, da Lei 8.080/1990 (ações de saúde bucal) e o § 4º, que define saúde bucal como o conjunto articulado de ações de promoção, prevenção, recuperação e reabilitação odontológica, individual e coletiva, em todos os níveis de complexidade.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Objetivos e campo de atuação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 6º-A (Lei 14.654/2023)",
+    "dificuldade": 3,
+    "enunciado": "Segundo a Lei nº 8.080/1990, as instâncias gestoras do SUS devem disponibilizar em suas páginas eletrônicas os estoques de medicamentos das farmácias públicas sob sua gestão, com atualização",
+    "alternativas": [
+      "diária.",
+      "semanal.",
+      "quinzenal.",
+      "mensal.",
+      "trimestral."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 6º-A da Lei 8.080/1990, incluído pela Lei 14.654/2023, obriga as instâncias gestoras do SUS a divulgar na internet os estoques de medicamentos das farmácias públicas com atualização quinzenal, de forma acessível ao cidadão comum.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Princípios e diretrizes",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 7º, II",
+    "dificuldade": 1,
+    "enunciado": "O conjunto articulado e contínuo das ações e serviços preventivos e curativos, individuais e coletivos, exigidos para cada caso em todos os níveis de complexidade do sistema corresponde, na Lei nº 8.080/1990, ao princípio da",
+    "alternativas": [
+      "universalidade de acesso.",
+      "equidade.",
+      "descentralização.",
+      "integralidade de assistência.",
+      "hierarquização."
+    ],
+    "correta": 3,
+    "explicacao": "É a definição de integralidade de assistência do art. 7º, II, da Lei 8.080/1990. A universalidade (inciso I) é o acesso aos serviços em todos os níveis de assistência; a descentralização e a hierarquização aparecem no inciso IX.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Princípios e diretrizes",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 7º, IX",
+    "dificuldade": 2,
+    "enunciado": "Entre os princípios do SUS, a Lei nº 8.080/1990 prevê a descentralização político-administrativa, com direção única em cada esfera de governo, com",
+    "alternativas": [
+      "ênfase na centralização dos serviços na União, cabendo aos Estados a hierarquização e aos municípios a execução.",
+      "ênfase na descentralização para os municípios e regionalização e hierarquização da rede.",
+      "transferência de toda a gestão hospitalar para a iniciativa privada.",
+      "direção compartilhada entre União, Estados e Municípios em cada serviço.",
+      "prioridade dos Estados na execução direta da atenção primária."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 7º, IX, da Lei 8.080/1990 prevê a descentralização político-administrativa com direção única em cada esfera de governo, com ênfase na descentralização dos serviços para os municípios (alínea a) e regionalização e hierarquização da rede (alínea b).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Princípios e diretrizes",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 7º, VII",
+    "dificuldade": 2,
+    "enunciado": "Para o estabelecimento de prioridades, a alocação de recursos e a orientação programática, a Lei nº 8.080/1990 determina a utilização",
+    "alternativas": [
+      "da epidemiologia.",
+      "da demanda espontânea dos hospitais.",
+      "da arrecadação tributária de cada Município.",
+      "do critério cronológico de inscrição.",
+      "da capacidade de pagamento do usuário."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 7º, VII, da Lei 8.080/1990 consagra a utilização da epidemiologia para o estabelecimento de prioridades, a alocação de recursos e a orientação programática.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Princípios e diretrizes",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 7º, XVI (Lei 15.126/2025)",
+    "dificuldade": 3,
+    "enunciado": "Alterações recentes acrescentaram princípios ao art. 7º da Lei nº 8.080/1990. Assinale a alternativa que traz princípio efetivamente incluído nesse rol.",
+    "alternativas": [
+      "gratuidade condicionada à renda.",
+      "prioridade do atendimento privado.",
+      "cobrança de taxa moderadora.",
+      "exclusividade estatal da assistência.",
+      "atenção humanizada."
+    ],
+    "correta": 4,
+    "explicacao": "A Lei 15.126/2025 incluiu o inciso XVI (atenção humanizada) no art. 7º da Lei 8.080/1990. Antes, a Lei 14.679/2023 havia incluído o inciso XV (proteção integral dos direitos humanos dos usuários e atenção a maus-tratos e violência contra crianças e adolescentes). O SUS não cobra taxa nem condiciona a gratuidade à renda.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Princípios e diretrizes",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 7º, XIV e parágrafo único",
+    "dificuldade": 3,
+    "enunciado": "Quanto ao atendimento de mulheres vítimas de violência no âmbito do SUS, a Lei nº 8.080/1990 assegura que sejam acolhidas e atendidas",
+    "alternativas": [
+      "apenas na rede própria, vedado o atendimento em serviço conveniado.",
+      "somente após o registro de boletim de ocorrência na delegacia especializada mais próxima do domicílio.",
+      "em local que garanta privacidade e restrinja o acesso de terceiros, em especial o do agressor.",
+      "mediante autorização judicial prévia para cirurgias reparadoras.",
+      "exclusivamente em delegacias especializadas com equipe de saúde."
+    ],
+    "correta": 2,
+    "explicacao": "O parágrafo único do art. 7º (Lei 14.847/2024) garante às mulheres vítimas de qualquer tipo de violência acolhimento e atendimento, na rede própria ou conveniada, em local que garanta privacidade e restrinja o acesso de terceiros não autorizados, em especial o agressor. O inciso XIV prevê atendimento específico, com acompanhamento psicológico e cirurgias reparadoras.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Organização, direção e gestão",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 9º",
+    "dificuldade": 1,
+    "enunciado": "A direção do SUS é única em cada esfera de governo. No âmbito dos Estados, ela é exercida",
+    "alternativas": [
+      "pelo Ministério da Saúde.",
+      "pelo Conselho Estadual de Saúde.",
+      "pela Comissão Intergestores Bipartite.",
+      "pela respectiva Secretaria de Saúde ou órgão equivalente.",
+      "pelo Governador, em conjunto com a Assembleia Legislativa."
+    ],
+    "correta": 3,
+    "explicacao": "Pelo art. 9º da Lei 8.080/1990, a direção é exercida pelo Ministério da Saúde na União (I), pela Secretaria de Saúde ou órgão equivalente nos Estados e no DF (II) e nos Municípios (III). Conselhos e comissões intergestores não exercem a direção.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Organização, direção e gestão",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 10",
+    "dificuldade": 2,
+    "enunciado": "Sobre os consórcios para desenvolver em conjunto ações e serviços de saúde, a Lei nº 8.080/1990 estabelece que",
+    "alternativas": [
+      "só podem ser constituídos entre Estados limítrofes.",
+      "os municípios podem constituí-los, e a eles se aplica o princípio da direção única.",
+      "dependem de autorização do Conselho Nacional de Saúde para cada contrato.",
+      "afastam o princípio da direção única, pois a gestão passa a ser compartilhada entre os municípios consorciados.",
+      "são vedados quando houver hospital estadual na região."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 10 da Lei 8.080/1990 permite que os municípios constituam consórcios, e o § 1º manda aplicar aos consórcios administrativos intermunicipais o princípio da direção única. O § 2º admite a organização do SUS municipal em distritos.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Organização, direção e gestão",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 14-A",
+    "dificuldade": 2,
+    "enunciado": "A Lei nº 8.080/1990 reconhece as Comissões Intergestores Bipartite e Tripartite como",
+    "alternativas": [
+      "órgãos de controle externo, vinculados aos Tribunais de Contas.",
+      "instâncias de julgamento de recursos dos usuários do SUS.",
+      "entidades privadas representativas dos prestadores de serviço.",
+      "conselhos deliberativos permanentes, com participação paritária de usuários e prestadores de serviço.",
+      "foros de negociação e pactuação entre gestores sobre aspectos operacionais."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 14-A da Lei 8.080/1990 reconhece a CIB e a CIT como foros de negociação e pactuação entre gestores quanto aos aspectos operacionais do SUS. A participação paritária de usuários é característica dos Conselhos e Conferências de Saúde (Lei 8.142/1990).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Organização, direção e gestão",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 14-B",
+    "dificuldade": 2,
+    "enunciado": "O Conass e o Conasems são reconhecidos pela Lei nº 8.080/1990 como",
+    "alternativas": [
+      "entidades representativas dos entes estaduais e municipais em matéria de saúde.",
+      "órgãos da estrutura do Ministério da Saúde.",
+      "comissões intersetoriais de âmbito nacional, subordinadas diretamente ao Conselho Nacional de Saúde.",
+      "agências reguladoras dos planos privados de saúde.",
+      "fundos de financiamento da atenção básica."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 14-B da Lei 8.080/1990 reconhece o Conass e o Conasems como entidades representativas dos entes estaduais e municipais, declaradas de utilidade pública e de relevante função social; recebem recursos da União pelo Fundo Nacional de Saúde (§ 1º).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Organização, direção e gestão",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, arts. 12 e 13",
+    "dificuldade": 3,
+    "enunciado": "As comissões intersetoriais de âmbito nacional previstas na Lei nº 8.080/1990 são subordinadas ao",
+    "alternativas": [
+      "Ministério da Saúde.",
+      "Conselho Nacional de Secretários de Saúde.",
+      "Conselho Nacional de Saúde.",
+      "Congresso Nacional.",
+      "Comissão Intergestores Tripartite."
+    ],
+    "correta": 2,
+    "explicacao": "Pelo art. 12 da Lei 8.080/1990, as comissões intersetoriais de âmbito nacional são subordinadas ao Conselho Nacional de Saúde e articulam políticas que envolvem áreas fora do SUS, como alimentação e nutrição, saneamento e meio ambiente, recursos humanos e saúde do trabalhador (art. 13).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Competências",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 16, VII",
+    "dificuldade": 2,
+    "enunciado": "Compete à direção nacional do SUS estabelecer normas e executar a vigilância sanitária de",
+    "alternativas": [
+      "farmácias e drogarias municipais.",
+      "hospitais estaduais de referência, com exclusão da atuação das secretarias estaduais de saúde.",
+      "cozinhas industriais e restaurantes.",
+      "portos, aeroportos e fronteiras, com execução complementável pelos demais entes.",
+      "escolas públicas e privadas de ensino fundamental."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 16, VII, da Lei 8.080/1990 atribui à direção nacional estabelecer normas e executar a vigilância sanitária de portos, aeroportos e fronteiras, com execução complementável por Estados, DF e Municípios. Estados e Municípios colaboram com a União nessa tarefa (arts. 17, XIII, e 18, IX).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Competências",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 18, IV",
+    "dificuldade": 2,
+    "enunciado": "Segundo a Lei nº 8.080/1990, à direção municipal do SUS compete executar serviços de",
+    "alternativas": [
+      "vigilância sanitária de portos e aeroportos internacionais.",
+      "coordenação nacional do Sistema de Sangue.",
+      "auditoria técnica e financeira do SUS em todo o território nacional, por meio do Sistema Nacional de Auditoria.",
+      "definição das redes de alta complexidade do País.",
+      "vigilância epidemiológica e sanitária, alimentação e nutrição e saúde do trabalhador."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 18, IV, da Lei 8.080/1990 manda a direção municipal executar serviços de vigilância epidemiológica e sanitária, alimentação e nutrição, saneamento básico, saúde do trabalhador e saúde bucal. As demais alternativas são competências da direção nacional (art. 16, III, VII, XVI e XIX).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Competências",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 17, I e III",
+    "dificuldade": 2,
+    "enunciado": "É competência da direção estadual do SUS, nos termos da Lei nº 8.080/1990,",
+    "alternativas": [
+      "promover a descentralização para os Municípios e executar supletivamente ações e serviços.",
+      "elaborar o Planejamento Estratégico Nacional do SUS, em cooperação técnica com os Municípios e o Distrito Federal.",
+      "estabelecer o Sistema Nacional de Auditoria.",
+      "formar consórcios administrativos intermunicipais.",
+      "normatizar e coordenar nacionalmente o Sistema Nacional de Sangue."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 17, I e III, da Lei 8.080/1990 atribui à direção estadual promover a descentralização para os Municípios e prestar apoio técnico e financeiro, executando supletivamente ações e serviços. Planejamento nacional, auditoria e Sistema Nacional de Sangue são da direção nacional (art. 16); formar consórcios é da municipal (art. 18, VII).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Competências",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 16, § 1º",
+    "dificuldade": 3,
+    "enunciado": "A União poderá executar ações de vigilância epidemiológica e sanitária em circunstâncias especiais, segundo a Lei nº 8.080/1990, como",
+    "alternativas": [
+      "sempre que o Município deixar de prever no orçamento a contrapartida de recursos para a saúde exigida em lei.",
+      "na ocorrência de agravos inusitados que possam escapar do controle estadual ou ameacem disseminação nacional.",
+      "apenas mediante decretação de estado de defesa.",
+      "quando o Conselho Municipal de Saúde rejeitar o plano de saúde ou o relatório anual de gestão apresentado pelo prefeito.",
+      "em qualquer caso, pois a execução dessas ações é exclusiva da União."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 16, § 1º, da Lei 8.080/1990 autoriza a União a executar ações de vigilância epidemiológica e sanitária em circunstâncias especiais, como agravos inusitados que possam escapar do controle da direção estadual ou representem risco de disseminação nacional. A regra é a execução descentralizada.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Participação complementar",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, arts. 24 e 25",
+    "dificuldade": 2,
+    "enunciado": "Quando as disponibilidades do SUS forem insuficientes para garantir a cobertura assistencial de uma área, o sistema poderá recorrer aos serviços da iniciativa privada. Nesse caso, a Lei nº 8.080/1990 determina que",
+    "alternativas": [
+      "a participação seja formalizada por simples termo de adesão, sem normas de direito público.",
+      "as entidades com fins lucrativos tenham preferência.",
+      "a contratação dependa de lei específica do Município.",
+      "as entidades filantrópicas e as sem fins lucrativos tenham preferência.",
+      "o serviço privado assuma a direção do SUS na região."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 24, parágrafo único, da Lei 8.080/1990 manda formalizar a participação complementar por contrato ou convênio, observadas as normas de direito público, e o art. 25 dá preferência às entidades filantrópicas e às sem fins lucrativos.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.080/1990 — Participação complementar",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.080/1990, art. 26, caput e § 4º",
+    "dificuldade": 3,
+    "enunciado": "Sobre os serviços privados contratados pelo SUS, a Lei nº 8.080/1990 dispõe que",
+    "alternativas": [
+      "os valores de remuneração são livremente fixados por cada prestador.",
+      "os dirigentes das entidades contratadas podem ocupar chefia no SUS, se houver concurso.",
+      "proprietários e dirigentes de entidades contratadas não podem exercer chefia ou função de confiança no SUS.",
+      "os contratados não se submetem às normas técnicas do SUS.",
+      "os parâmetros de cobertura são definidos pelo gestor municipal, sem participação do Conselho Nacional de Saúde."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 26, § 4º, da Lei 8.080/1990 veda a proprietários, administradores e dirigentes de entidades contratadas exercer cargo de chefia ou função de confiança no SUS. Critérios e valores de remuneração são fixados pela direção nacional e aprovados no Conselho Nacional de Saúde (caput), e os contratados seguem as normas técnicas do SUS (§ 2º).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Participação da comunidade",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 1º, § 1º",
+    "dificuldade": 1,
+    "enunciado": "Segundo a Lei nº 8.142/1990, a Conferência de Saúde reúne-se com a representação dos vários segmentos sociais para avaliar a situação de saúde e propor diretrizes para a formulação da política de saúde a cada",
+    "alternativas": [
+      "2 anos.",
+      "3 anos.",
+      "4 anos.",
+      "5 anos.",
+      "6 anos."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 1º, § 1º, da Lei 8.142/1990 estabelece que a Conferência de Saúde se reúne a cada quatro anos, convocada pelo Poder Executivo ou, extraordinariamente, por ela própria ou pelo Conselho de Saúde.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Participação da comunidade",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 1º, § 2º",
+    "dificuldade": 2,
+    "enunciado": "O Conselho de Saúde, nos termos da Lei nº 8.142/1990, tem caráter",
+    "alternativas": [
+      "temporário e consultivo, com decisões que dispensam homologação por qualquer autoridade do Poder Executivo.",
+      "permanente e consultivo, composto apenas por representantes do governo.",
+      "temporário e deliberativo, reunido somente nas Conferências.",
+      "permanente e fiscalizador, composto apenas por usuários.",
+      "permanente e deliberativo, com decisões homologadas pelo chefe do poder em cada esfera."
+    ],
+    "correta": 4,
+    "explicacao": "Pelo art. 1º, § 2º, da Lei 8.142/1990, o Conselho de Saúde é órgão colegiado permanente e deliberativo, composto por representantes do governo, prestadores de serviço, profissionais de saúde e usuários, e suas decisões são homologadas pelo chefe do poder legalmente constituído em cada esfera.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Participação da comunidade",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 1º, § 4º",
+    "dificuldade": 1,
+    "enunciado": "Nos Conselhos de Saúde e nas Conferências de Saúde, a representação dos usuários, de acordo com a Lei nº 8.142/1990, é",
+    "alternativas": [
+      "paritária em relação aos demais segmentos.",
+      "majoritária, com dois terços das vagas.",
+      "minoritária, limitada a um terço das vagas de cada colegiado.",
+      "apenas consultiva, sem direito a voto.",
+      "definida livremente pelo gestor em cada esfera."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 1º, § 4º, da Lei 8.142/1990 estabelece que a representação dos usuários nos Conselhos de Saúde e nas Conferências é paritária em relação ao conjunto dos demais segmentos, ou seja, 50% das vagas.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Participação da comunidade",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 1º",
+    "dificuldade": 1,
+    "enunciado": "A Lei nº 8.142/1990 estabelece que o SUS contará, em cada esfera de governo, sem prejuízo das funções do Poder Legislativo, com as seguintes instâncias colegiadas:",
+    "alternativas": [
+      "Comissão Intergestores Bipartite e Comissão Intergestores Tripartite.",
+      "Conass e Conasems.",
+      "Conferência de Saúde e Conselho de Saúde.",
+      "Fundo de Saúde e Plano de Saúde.",
+      "Ministério da Saúde e Secretarias de Saúde."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 1º da Lei 8.142/1990 prevê duas instâncias colegiadas em cada esfera de governo: a Conferência de Saúde (I) e o Conselho de Saúde (II). As Comissões Intergestores são previstas na Lei 8.080/1990 (art. 14-A).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Financiamento",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 3º, § 2º",
+    "dificuldade": 2,
+    "enunciado": "Os recursos do Fundo Nacional de Saúde destinados à cobertura das ações e serviços de saúde dos Municípios, Estados e Distrito Federal serão repassados de forma regular e automática e destinados, nos termos da Lei nº 8.142/1990,",
+    "alternativas": [
+      "metade aos Municípios e metade aos Estados.",
+      "pelo menos 70% aos Municípios, afetando-se o restante aos Estados.",
+      "pelo menos 70% aos Estados, que repassam o restante aos Municípios conforme o plano estadual.",
+      "integralmente aos Estados, que os repassam aos Municípios.",
+      "conforme decisão anual do Conselho Nacional de Saúde, sem percentual mínimo."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 3º, § 2º, da Lei 8.142/1990 destina pelo menos 70% desses recursos aos Municípios e o restante aos Estados. O repasse é regular e automático, segundo os critérios do art. 35 da Lei 8.080/1990 (art. 3º, caput).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Financiamento",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 4º",
+    "dificuldade": 2,
+    "enunciado": "Para receberem os recursos do Fundo Nacional de Saúde repassados de forma regular e automática, os Municípios, os Estados e o Distrito Federal devem contar, entre outros requisitos, com",
+    "alternativas": [
+      "hospital universitário próprio.",
+      "consórcio intermunicipal constituído.",
+      "agência reguladora de saúde, hospital de referência regional e consórcio intermunicipal registrado.",
+      "Fundo de Saúde, Conselho de Saúde paritário, plano de saúde e relatórios de gestão.",
+      "certificação de entidade beneficente de assistência social concedida pelo Ministério da Saúde."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 4º da Lei 8.142/1990 exige Fundo de Saúde, Conselho de Saúde paritário, plano de saúde, relatórios de gestão, contrapartida de recursos no orçamento e comissão de elaboração do PCCS. Sem eles, os recursos passam a ser administrados pelos Estados ou pela União (parágrafo único).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Financiamento",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 4º, parágrafo único",
+    "dificuldade": 3,
+    "enunciado": "Se um Município deixar de atender aos requisitos do art. 4º da Lei nº 8.142/1990 (fundo, conselho, plano de saúde etc.), os recursos que lhe caberiam serão",
+    "alternativas": [
+      "devolvidos ao Tesouro Nacional.",
+      "bloqueados até decisão judicial.",
+      "repassados diretamente aos prestadores privados.",
+      "redistribuídos entre os demais Municípios do País.",
+      "administrados pelo respectivo Estado."
+    ],
+    "correta": 4,
+    "explicacao": "Pelo parágrafo único do art. 4º da Lei 8.142/1990, o não atendimento dos requisitos implica que os recursos sejam administrados, respectivamente, pelos Estados (no caso dos Municípios) ou pela União (no caso dos Estados e do DF).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Lei 8.142/1990 — Participação da comunidade",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 8.142/1990, art. 1º, § 3º",
+    "dificuldade": 2,
+    "enunciado": "A Lei nº 8.142/1990 assegura representação no Conselho Nacional de Saúde ao",
+    "alternativas": [
+      "Conselho Federal de Medicina e ao Conselho Federal de Enfermagem.",
+      "Conass e ao Conasems.",
+      "TCU e ao MPF.",
+      "Senado e à Câmara.",
+      "CIT e às CIBs."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 1º, § 3º, da Lei 8.142/1990 dispõe que o Conass e o Conasems terão representação no Conselho Nacional de Saúde.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Decreto 7.508/2011 — Organização do SUS",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Decreto nº 7.508/2011, art. 2º, I",
+    "dificuldade": 2,
+    "enunciado": "O espaço geográfico contínuo constituído por agrupamentos de Municípios limítrofes, delimitado a partir de identidades culturais, econômicas e sociais e de redes de comunicação e infraestrutura de transportes compartilhados, com a finalidade de integrar a organização, o planejamento e a execução de ações e serviços de saúde, é definido no Decreto nº 7.508/2011 como",
+    "alternativas": [
+      "Mapa da Saúde.",
+      "Rede de Atenção à Saúde.",
+      "Distrito Sanitário.",
+      "Consórcio Intermunicipal.",
+      "Região de Saúde."
+    ],
+    "correta": 4,
+    "explicacao": "É a definição de Região de Saúde do art. 2º, I, do Decreto 7.508/2011. O Mapa da Saúde (inciso V) descreve a distribuição geográfica de recursos e serviços; a Rede de Atenção à Saúde (inciso VI) é o conjunto de ações e serviços articulados em níveis de complexidade crescente.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Decreto 7.508/2011 — Organização do SUS",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Decreto nº 7.508/2011, art. 5º",
+    "dificuldade": 2,
+    "enunciado": "Para ser instituída, a Região de Saúde deve conter, no mínimo, ações e serviços de atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar e",
+    "alternativas": [
+      "vigilância em saúde.",
+      "assistência farmacêutica de alto custo.",
+      "transplante de órgãos.",
+      "saúde suplementar.",
+      "residência médica."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 5º do Decreto 7.508/2011 exige, no mínimo, ações e serviços de atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar e vigilância em saúde.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Decreto 7.508/2011 — Organização do SUS",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Decreto nº 7.508/2011, art. 9º",
+    "dificuldade": 2,
+    "enunciado": "NÃO é Porta de Entrada às ações e aos serviços de saúde nas Redes de Atenção à Saúde, segundo o art. 9º do Decreto nº 7.508/2011, o serviço",
+    "alternativas": [
+      "de atenção primária.",
+      "de atenção de urgência e emergência.",
+      "de atenção psicossocial.",
+      "hospitalar de alta complexidade.",
+      "especial de acesso aberto."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 9º do Decreto 7.508/2011 lista como Portas de Entrada os serviços de atenção primária, urgência e emergência, atenção psicossocial e especiais de acesso aberto. Os serviços hospitalares e ambulatoriais especializados de maior complexidade são referenciados pelas Portas de Entrada (art. 10).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Decreto 7.508/2011 — Organização do SUS",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Decreto nº 7.508/2011, art. 11",
+    "dificuldade": 3,
+    "enunciado": "O acesso universal e igualitário às ações e aos serviços de saúde, de acordo com o Decreto nº 7.508/2011, será ordenado pela",
+    "alternativas": [
+      "atenção hospitalar, segundo a ordem de chegada.",
+      "atenção primária, com base na gravidade do risco individual e coletivo e no critério cronológico.",
+      "regulação estadual, exclusivamente pelo critério cronológico, vedada qualquer classificação de risco do usuário.",
+      "vigilância em saúde, segundo a renda do usuário.",
+      "Comissão Intergestores Bipartite, por sorteio."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 11 do Decreto 7.508/2011 dispõe que o acesso será ordenado pela atenção primária e fundado na avaliação da gravidade do risco individual e coletivo e no critério cronológico, observadas as especificidades de pessoas com proteção especial. A população indígena tem regras diferenciadas (parágrafo único).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Decreto 7.508/2011 — Organização do SUS",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Decreto nº 7.508/2011, art. 4º",
+    "dificuldade": 2,
+    "enunciado": "As Regiões de Saúde, segundo o Decreto nº 7.508/2011, serão instituídas",
+    "alternativas": [
+      "pela União, por portaria do Ministério da Saúde, após aprovação do Conselho Nacional de Saúde.",
+      "pelos Municípios, isoladamente, por lei municipal.",
+      "pelo Estado, em articulação com os Municípios, respeitadas as diretrizes da CIT.",
+      "pelo Conselho Nacional de Saúde, ouvidas as Conferências.",
+      "pelo Conass, em conjunto com o Conasems."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 4º do Decreto 7.508/2011 atribui ao Estado, em articulação com os Municípios, a instituição das Regiões de Saúde, respeitadas as diretrizes da CIT. Regiões interestaduais exigem ato conjunto dos Estados (§ 1º).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Decreto 7.508/2011 — Organização do SUS",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Decreto nº 7.508/2011, art. 2º, II",
+    "dificuldade": 3,
+    "enunciado": "O acordo de colaboração firmado entre entes federativos para organizar e integrar as ações e serviços de saúde na rede regionalizada e hierarquizada, com definição de responsabilidades, indicadores e metas de saúde, critérios de avaliação de desempenho e recursos financeiros, denomina-se",
+    "alternativas": [
+      "Protocolo Clínico e Diretriz Terapêutica.",
+      "Plano Plurianual de Saúde.",
+      "Termo de Compromisso de Gestão Regional.",
+      "Contrato Organizativo da Ação Pública.",
+      "Relatório Anual de Gestão."
+    ],
+    "correta": 3,
+    "explicacao": "É a definição do Contrato Organizativo da Ação Pública da Saúde (COAP), no art. 2º, II, do Decreto 7.508/2011. O Protocolo Clínico e Diretriz Terapêutica (inciso VIII) estabelece critérios de diagnóstico e tratamento a serem seguidos pelos gestores.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Decreto 7.508/2011 — Planejamento da saúde",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Decreto nº 7.508/2011, art. 15",
+    "dificuldade": 3,
+    "enunciado": "Sobre o planejamento da saúde, o Decreto nº 7.508/2011 dispõe que ele é",
+    "alternativas": [
+      "descendente, do nível federal ao local, sem participação dos Conselhos de Saúde nem das Conferências.",
+      "facultativo para os entes públicos e obrigatório para a iniciativa privada.",
+      "elaborado exclusivamente pelo Ministério da Saúde e executado pelos Municípios.",
+      "definido anualmente pelas Conferências de Saúde, sem metas.",
+      "ascendente e integrado, do nível local ao federal, ouvidos os Conselhos de Saúde."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 15 do Decreto 7.508/2011 define o planejamento da saúde como ascendente e integrado, do nível local ao federal, ouvidos os Conselhos de Saúde. Ele é obrigatório para os entes públicos e indutor de políticas para a iniciativa privada (§ 1º), e os planos devem conter metas (§ 2º).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Constituição Federal — Saúde (arts. 196 a 200)",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "CF/1988, art. 196",
+    "dificuldade": 1,
+    "enunciado": "Nos termos do art. 196 da Constituição Federal, a saúde é",
+    "alternativas": [
+      "direito dos contribuintes da seguridade social e dever da União, garantido por políticas de seguro público.",
+      "direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas.",
+      "direito dos trabalhadores formais e dever dos empregadores.",
+      "serviço público prestado mediante taxa, com isenção para os hipossuficientes.",
+      "dever exclusivo da família, com apoio subsidiário do Estado."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 196 da CF dispõe que a saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços de promoção, proteção e recuperação.",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Constituição Federal — Saúde (arts. 196 a 200)",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "CF/1988, art. 198, I a III",
+    "dificuldade": 2,
+    "enunciado": "As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único, organizado, segundo o art. 198 da Constituição Federal, de acordo com as diretrizes de",
+    "alternativas": [
+      "centralização, atendimento seletivo e controle estatal exclusivo.",
+      "privatização, prioridade assistencial e participação da comunidade.",
+      "descentralização com direção única em cada esfera, atendimento integral e participação da comunidade.",
+      "descentralização sem direção única, atendimento por demanda espontânea e controle exclusivo do Poder Legislativo.",
+      "regionalização, gratuidade condicionada e participação dos prestadores."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 198 da CF fixa três diretrizes: descentralização, com direção única em cada esfera de governo (I); atendimento integral, com prioridade para as atividades preventivas, sem prejuízo dos serviços assistenciais (II); e participação da comunidade (III).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação do SUS",
+    "assunto": "Constituição Federal — Saúde (arts. 196 a 200)",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "CF/1988, art. 199, §§ 2º e 3º",
+    "dificuldade": 3,
+    "enunciado": "Sobre a participação da iniciativa privada na assistência à saúde, a Constituição Federal estabelece que",
+    "alternativas": [
+      "é livre a destinação de recursos públicos para subvenções a instituições privadas com fins lucrativos.",
+      "é permitida, sem restrições e independentemente de lei, a participação direta de empresas e capital estrangeiro na assistência.",
+      "a assistência à saúde é atividade exclusiva do Estado.",
+      "é vedado destinar recursos públicos a auxílios ou subvenções de instituições privadas com fins lucrativos.",
+      "as instituições privadas com fins lucrativos têm preferência na participação complementar."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 199 da CF declara a assistência à saúde livre à iniciativa privada, mas veda a destinação de recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos (§ 2º) e a participação de capital estrangeiro, salvo nos casos previstos em lei (§ 3º). A preferência é das filantrópicas e sem fins lucrativos (§ 1º).",
+    "concursos": [
+      "SAUDE-AP",
+      "SESACRE",
+      "SESAU-RO",
+      "SESPA-PA",
+      "SUSAM-AM"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — princípios e fins da educação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 2º",
+    "dificuldade": 1,
+    "enunciado": "Segundo o art. 2º da LDB (Lei nº 9.394/1996), a educação é dever",
+    "alternativas": [
+      "exclusivo do Estado, inspirada nos ideais de disciplina e hierarquia.",
+      "da escola e da comunidade, inspirada no princípio da meritocracia.",
+      "da família e do Estado, inspirada na liberdade e na solidariedade humana.",
+      "da União, inspirada nos princípios da ordem econômica e da livre iniciativa.",
+      "da sociedade civil, inspirada na neutralidade religiosa e na formação técnica para o mercado."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 2º da LDB dispõe que a educação, dever da família e do Estado, inspirada nos princípios de liberdade e nos ideais de solidariedade humana, tem por finalidade o pleno desenvolvimento do educando, seu preparo para a cidadania e sua qualificação para o trabalho.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — princípios e fins da educação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 3º",
+    "dificuldade": 2,
+    "enunciado": "NÃO figura entre os princípios do ensino enumerados no art. 3º da LDB:",
+    "alternativas": [
+      "pluralismo de ideias e de concepções pedagógicas.",
+      "coexistência de instituições públicas e privadas de ensino.",
+      "valorização da experiência extraescolar.",
+      "consideração com a diversidade étnico-racial.",
+      "uniformidade do material didático em todo o País."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 3º da LDB prevê, entre outros, pluralismo de ideias e de concepções pedagógicas (III), coexistência de instituições públicas e privadas (V), valorização da experiência extraescolar (X) e consideração com a diversidade étnico-racial (XII). Uniformizar o material didático contraria o pluralismo.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — princípios e fins da educação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 3º, XIV e XV",
+    "dificuldade": 3,
+    "enunciado": "Alterações recentes acrescentaram princípios ao art. 3º da LDB. Entre eles está a",
+    "alternativas": [
+      "garantia de acesso a informações públicas sobre a gestão da educação.",
+      "cobrança de mensalidade simbólica nos estabelecimentos oficiais.",
+      "obrigatoriedade do ensino religioso confessional nas escolas públicas.",
+      "prevalência da avaliação externa sobre a avaliação feita pela escola.",
+      "vedação à coexistência de escolas públicas e privadas."
+    ],
+    "correta": 0,
+    "explicacao": "O inciso XV do art. 3º da LDB garante o direito de acesso a informações públicas sobre a gestão da educação, e o inciso XIV, o respeito à diversidade das pessoas surdas, surdo-cegas e com deficiência auditiva. A gratuidade do ensino público em estabelecimentos oficiais é princípio (VI).",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — dever do Estado",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 4º, I",
+    "dificuldade": 1,
+    "enunciado": "Nos termos do art. 4º da LDB, o dever do Estado com a educação escolar pública será efetivado mediante a garantia de educação básica obrigatória e gratuita",
+    "alternativas": [
+      "dos 6 aos 14 anos de idade.",
+      "dos 4 aos 17 anos.",
+      "dos 0 aos 17 anos de idade.",
+      "dos 4 aos 14 anos de idade.",
+      "dos 6 aos 17 anos de idade."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 4º, I, da LDB garante educação básica obrigatória e gratuita dos 4 aos 17 anos, organizada em pré-escola, ensino fundamental e ensino médio. A creche (até 3 anos) é gratuita, mas não obrigatória.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — dever do Estado",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 4º, X",
+    "dificuldade": 2,
+    "enunciado": "A LDB assegura vaga na escola pública de educação infantil ou de ensino fundamental mais próxima de sua residência a toda criança a partir do dia em que completar",
+    "alternativas": [
+      "3 anos de idade.",
+      "5 anos de idade.",
+      "6 anos de idade.",
+      "4 anos.",
+      "7 anos de idade."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 4º, X, da LDB garante vaga na escola pública de educação infantil ou de ensino fundamental mais próxima da residência a toda criança a partir do dia em que completar 4 anos de idade.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — dever do Estado",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 4º, III",
+    "dificuldade": 2,
+    "enunciado": "O atendimento educacional especializado gratuito aos educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação deve ser, segundo a LDB,",
+    "alternativas": [
+      "oferecido exclusivamente em escolas especiais, separadas da rede regular, a partir do ensino fundamental.",
+      "restrito ao ensino fundamental, sem alcançar a educação infantil.",
+      "transversal a todos os níveis e etapas, preferencialmente na rede regular.",
+      "prestado mediante convênio, vedado o atendimento na rede pública.",
+      "condicionado a laudo médico renovado a cada semestre letivo."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 4º, III, da LDB garante atendimento educacional especializado gratuito, transversal a todos os níveis, etapas e modalidades, preferencialmente na rede regular de ensino. A educação especial começa na educação infantil e se estende ao longo da vida (art. 58, § 3º).",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — dever do Estado",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 4º-A",
+    "dificuldade": 3,
+    "enunciado": "Ao aluno da educação básica internado para tratamento de saúde em regime hospitalar ou domiciliar por tempo prolongado, a LDB",
+    "alternativas": [
+      "assegura atendimento educacional durante a internação, conforme regulamento.",
+      "determina o trancamento automático da matrícula até a alta médica, sem prejuízo da vaga no ano seguinte.",
+      "garante a aprovação automática no ano letivo da internação.",
+      "transfere a responsabilidade educacional exclusivamente para a família.",
+      "exige a repetição integral da série após o retorno à escola."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 4º-A da LDB assegura atendimento educacional, durante o período de internação, ao aluno da educação básica internado para tratamento de saúde em regime hospitalar ou domiciliar por tempo prolongado, conforme dispuser o Poder Público em regulamento.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — gestão democrática",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 14",
+    "dificuldade": 2,
+    "enunciado": "A LDB estabelece que as normas da gestão democrática do ensino público na educação básica serão definidas",
+    "alternativas": [
+      "por resolução do Conselho Nacional de Educação, uniforme para todo o País.",
+      "pelo Ministério da Educação, mediante portaria anual.",
+      "pelo regimento de cada escola, sem participação da comunidade.",
+      "por decreto do Presidente da República.",
+      "por lei dos respectivos Estados, Municípios e Distrito Federal."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 14 da LDB remete à lei dos respectivos Estados, Municípios e DF a definição das normas de gestão democrática, observadas as peculiaridades locais e os princípios de participação dos profissionais da educação no projeto pedagógico e das comunidades escolar e local em Conselhos Escolares.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — gestão democrática",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 14, § 1º",
+    "dificuldade": 3,
+    "enunciado": "Segundo a LDB, o Conselho Escolar é órgão",
+    "alternativas": [
+      "consultivo, composto apenas por professores eleitos.",
+      "deliberativo, com o Diretor como membro nato e representantes das comunidades escolar e local.",
+      "fiscalizador, composto por servidores da secretaria de educação.",
+      "deliberativo, presidido por um representante dos pais indicado pelo prefeito e composto apenas por servidores municipais.",
+      "consultivo, formado por estudantes e membros da comunidade local."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 14, § 1º, da LDB define o Conselho Escolar como órgão deliberativo composto do Diretor da Escola, membro nato, e de representantes eleitos por seus pares: professores e especialistas, demais servidores, estudantes, pais ou responsáveis e membros da comunidade local.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — organização da educação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 21",
+    "dificuldade": 1,
+    "enunciado": "De acordo com a LDB, a educação escolar compõe-se de",
+    "alternativas": [
+      "educação infantil, educação fundamental e educação profissional.",
+      "ensino primário, ensino secundário e ensino superior.",
+      "educação básica, educação profissional e educação especial.",
+      "educação básica e educação superior.",
+      "educação formal, educação não formal e educação a distância."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 21 da LDB divide a educação escolar em educação básica, formada por educação infantil, ensino fundamental e ensino médio (I), e educação superior (II). Educação especial, profissional e EJA são modalidades.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação básica",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 24, I",
+    "dificuldade": 2,
+    "enunciado": "Pela redação atual da LDB, a carga horária mínima anual da educação básica é de",
+    "alternativas": [
+      "800 horas em todas as etapas, em no mínimo 180 dias letivos.",
+      "1.000 horas no ensino fundamental e 800 horas no ensino médio.",
+      "1.200 horas em todas as etapas, em no mínimo 200 dias letivos.",
+      "800 horas no ensino médio e 1.000 horas no ensino fundamental.",
+      "800 horas no fundamental e 1.000 horas no médio, em 200 dias."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 24, I, da LDB fixa a carga horária mínima anual de 800 horas para o ensino fundamental e de 1.000 horas para o ensino médio, distribuídas por no mínimo 200 dias de efetivo trabalho escolar. O § 1º prevê ampliação progressiva para 1.400 horas.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação básica",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 24, VI",
+    "dificuldade": 1,
+    "enunciado": "Na educação básica, nos níveis fundamental e médio, a LDB exige para aprovação a frequência mínima de",
+    "alternativas": [
+      "60% do total de horas letivas.",
+      "70% do total de horas letivas.",
+      "75% das horas letivas.",
+      "80% do total de horas letivas.",
+      "85% do total de horas letivas."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 24, VI, da LDB atribui à escola o controle de frequência e exige frequência mínima de 75% do total de horas letivas para aprovação. Na pré-escola, a exigência é de 60% (art. 31, IV), sem efeito de promoção.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação básica",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 24, V, a",
+    "dificuldade": 2,
+    "enunciado": "Quanto à verificação do rendimento escolar na educação básica, a LDB determina avaliação contínua e cumulativa do desempenho do aluno, com prevalência",
+    "alternativas": [
+      "dos aspectos qualitativos sobre os quantitativos e do período sobre as provas finais.",
+      "dos aspectos quantitativos sobre os qualitativos e das provas finais sobre os resultados do período.",
+      "das avaliações externas sobre as avaliações da própria escola.",
+      "da nota da prova final, que substitui as demais avaliações do período e define a aprovação do aluno.",
+      "da frequência sobre o aproveitamento, para fins de promoção automática."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 24, V, a, da LDB prevê avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos sobre os quantitativos e dos resultados ao longo do período sobre os de eventuais provas finais. A lei também prevê estudos de recuperação, de preferência paralelos ao período letivo (alínea e).",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação básica",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 24, II",
+    "dificuldade": 3,
+    "enunciado": "A classificação do aluno em qualquer série ou etapa da educação básica pode ser feita por promoção, por transferência ou independentemente de escolarização anterior, mediante avaliação da escola. Essa regra NÃO se aplica",
+    "alternativas": [
+      "ao ensino médio.",
+      "à educação de jovens e adultos.",
+      "à primeira série do ensino fundamental.",
+      "às séries finais do ensino fundamental.",
+      "aos alunos transferidos de outro Estado."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 24, II, da LDB admite a classificação em qualquer série ou etapa, EXCETO a primeira do ensino fundamental, por promoção, por transferência ou, independentemente de escolarização anterior, mediante avaliação feita pela escola.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação infantil",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 29 e art. 30",
+    "dificuldade": 1,
+    "enunciado": "A educação infantil, primeira etapa da educação básica, será oferecida, segundo a LDB, em",
+    "alternativas": [
+      "creches, para crianças de até 5 anos, e pré-escolas, para crianças de 6 anos.",
+      "pré-escolas, apenas, para crianças de 3 a 6 anos.",
+      "creches, para crianças de até 2 anos, e pré-escolas, para crianças de 3 a 6 anos.",
+      "creches, até 3 anos, e pré-escolas, de 4 a 5 anos.",
+      "creches e pré-escolas, indistintamente, para crianças de 0 a 6 anos."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 30 da LDB prevê creches ou entidades equivalentes para crianças de até 3 anos (I) e pré-escolas para crianças de 4 a 5 anos (II). A finalidade da educação infantil é o desenvolvimento integral da criança de até 5 anos (art. 29).",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação infantil",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 31, I",
+    "dificuldade": 2,
+    "enunciado": "Na educação infantil, a avaliação, conforme a LDB, far-se-á",
+    "alternativas": [
+      "por provas bimestrais, com nota mínima para o acesso ao ensino fundamental.",
+      "por exame nacional aplicado ao fim da pré-escola.",
+      "mediante conceitos que definem a retenção da criança na mesma turma.",
+      "por meio de testes de alfabetização com efeito de promoção.",
+      "mediante acompanhamento e registro, sem objetivo de promoção."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 31, I, da LDB determina avaliação mediante acompanhamento e registro do desenvolvimento das crianças, sem o objetivo de promoção, mesmo para o acesso ao ensino fundamental. O inciso III fixa atendimento mínimo de 4 horas diárias no turno parcial e 7 horas na jornada integral.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação infantil",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 31, III e IV",
+    "dificuldade": 3,
+    "enunciado": "Sobre a organização da educação infantil, a LDB estabelece",
+    "alternativas": [
+      "mínimo de 4 horas diárias no turno parcial e 7 na jornada integral.",
+      "frequência mínima de 75% do total de horas, sob pena de retenção.",
+      "carga horária mínima anual de 1.000 horas, em 180 dias de trabalho educacional.",
+      "atendimento mínimo de 3 horas diárias no turno parcial e de 6 horas na jornada integral.",
+      "dispensa de controle de frequência pela instituição de educação pré-escolar."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 31 da LDB fixa carga mínima de 800 horas em 200 dias (II), atendimento de no mínimo 4 horas diárias no turno parcial e 7 horas na jornada integral (III) e frequência mínima de 60% na pré-escola, controlada pela instituição (IV).",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — ensino fundamental",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 32",
+    "dificuldade": 1,
+    "enunciado": "O ensino fundamental obrigatório, gratuito na escola pública, tem, segundo a LDB, duração de",
+    "alternativas": [
+      "8 anos, iniciando-se aos 7 anos de idade.",
+      "9 anos, iniciando-se aos 6 anos de idade.",
+      "9 anos, iniciando-se aos 5 anos de idade.",
+      "10 anos, iniciando-se aos 6 anos de idade.",
+      "8 anos, iniciando-se aos 6 anos de idade."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 32 da LDB estabelece ensino fundamental obrigatório com duração de 9 anos, gratuito na escola pública, iniciando-se aos 6 anos de idade, com o objetivo de formação básica do cidadão.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — ensino fundamental",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 32, §§ 3º e 4º",
+    "dificuldade": 2,
+    "enunciado": "A respeito do ensino fundamental regular, a LDB dispõe que ele",
+    "alternativas": [
+      "pode ser ministrado integralmente a distância, a critério da família.",
+      "deve ser ministrado exclusivamente em língua portuguesa, inclusive nas comunidades indígenas.",
+      "será presencial, com ensino a distância só como complemento ou em emergências.",
+      "admite a substituição da língua portuguesa por língua estrangeira nas escolas bilíngues.",
+      "dispensa o estudo dos direitos das crianças e dos adolescentes no currículo."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 32, § 4º, da LDB determina que o ensino fundamental será presencial, com ensino a distância como complementação ou em emergências. O § 3º assegura às comunidades indígenas o uso de suas línguas maternas, e o § 5º inclui obrigatoriamente conteúdo sobre direitos das crianças e dos adolescentes.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — educação especial",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 58",
+    "dificuldade": 2,
+    "enunciado": "A educação especial é definida pela LDB como modalidade de educação escolar oferecida",
+    "alternativas": [
+      "exclusivamente em escolas especiais, para educandos com deficiência.",
+      "somente no ensino fundamental, para educandos com altas habilidades.",
+      "em classes hospitalares, para educandos em tratamento prolongado.",
+      "apenas a partir dos 6 anos, quando há diagnóstico confirmado.",
+      "preferencialmente na rede regular de ensino."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 58 da LDB define a educação especial como modalidade oferecida preferencialmente na rede regular, para educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação. Classes ou escolas especializadas só quando a integração nas classes comuns não for possível (§ 2º), e a oferta começa na educação infantil (§ 3º).",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
+  },
+  {
+    "materia": "Legislação Educacional",
+    "assunto": "LDB — profissionais da educação",
+    "origem": "AUTORAL",
+    "banca": "FGV",
+    "fundamento": "Lei nº 9.394/1996, art. 62",
+    "dificuldade": 2,
+    "enunciado": "Para o exercício do magistério na educação infantil e nos cinco primeiros anos do ensino fundamental, a LDB admite como formação mínima",
+    "alternativas": [
+      "curso superior de tecnologia em qualquer área.",
+      "bacharelado em Pedagogia com complementação pedagógica.",
+      "curso técnico de nível médio em qualquer área.",
+      "a formação em nível médio, na modalidade normal.",
+      "licenciatura curta, concluída em até dois anos."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 62 da LDB exige formação em nível superior, em licenciatura plena, para docentes da educação básica, mas admite, como formação mínima para a educação infantil e os cinco primeiros anos do ensino fundamental, a oferecida em nível médio, na modalidade normal.",
+    "concursos": [
+      "SEDUC-AM",
+      "SEDUC-PA",
+      "SEDUC-TO"
+    ],
+    "verificadoEm": "2026-12-01"
   }
 ]

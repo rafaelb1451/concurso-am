@@ -169,6 +169,10 @@ export default function Certames({
   const [pdfErro, setPdfErro] = useState<string | null>(null)
   // Descarta respostas atrasadas ao trocar de material com o mapa ainda aberto.
   const mapaPedido = useRef(0)
+  // Idem para a lista do certame e para o material aberto: um clique rápido em outro certame
+  // ou material não pode deixar na tela a resposta do pedido anterior (material trocado).
+  const listaPedido = useRef(0)
+  const materialPedido = useRef(0)
 
   const certames = useMemo(
     () => concursos.filter((concurso) => concurso.id !== 'TODOS'),
@@ -212,6 +216,10 @@ export default function Certames({
   }, [disponiveis])
 
   async function abrirCertame(id: string) {
+    const pedido = ++listaPedido.current
+    materialPedido.current += 1
+    limparRecursosExtras()
+    setCarregandoMaterial(false)
     setSelecionado(id)
     setMateriais([])
     setMateriaisIndisponiveis(false)
@@ -221,15 +229,17 @@ export default function Certames({
     setCarregandoMateriais(true)
     try {
       const lista = await api.materiais(id)
+      if (pedido !== listaPedido.current) return
       setMateriais([...lista].sort((a, b) => (a.ordem ?? 0) - (b.ordem ?? 0)))
     } catch (e) {
+      if (pedido !== listaPedido.current) return
       if (e instanceof ApiError && e.status === 404) {
         setMateriaisIndisponiveis(true)
       } else {
         setErro(e instanceof Error ? e.message : 'Não foi possível carregar os materiais.')
       }
     } finally {
-      setCarregandoMateriais(false)
+      if (pedido === listaPedido.current) setCarregandoMateriais(false)
     }
   }
 
@@ -244,20 +254,29 @@ export default function Certames({
   }
 
   async function abrirMaterial(slug: string) {
+    const pedido = ++materialPedido.current
     limparRecursosExtras()
     setCarregandoMaterial(true)
     setMaterialErro(null)
     setMaterial(null)
     try {
-      setMaterial(await api.material(slug))
+      const dados = await api.material(slug)
+      if (pedido !== materialPedido.current) return
+      // Defesa extra: nunca exibir material de outro slug ou de outro certame.
+      if (dados.slug !== slug || (selecionado && dados.concurso && dados.concurso !== selecionado)) {
+        setMaterialErro('Este material não pertence ao certame selecionado.')
+        return
+      }
+      setMaterial(dados)
     } catch (e) {
+      if (pedido !== materialPedido.current) return
       if (e instanceof ApiError && e.status === 404) {
         setMaterialErro('Este material não está disponível no momento.')
       } else {
         setMaterialErro(e instanceof Error ? e.message : 'Não foi possível abrir o material.')
       }
     } finally {
-      setCarregandoMaterial(false)
+      if (pedido === materialPedido.current) setCarregandoMaterial(false)
     }
   }
 
@@ -316,6 +335,8 @@ export default function Certames({
   }
 
   function voltarAosMateriais() {
+    materialPedido.current += 1
+    setCarregandoMaterial(false)
     limparRecursosExtras()
     setMaterial(null)
     setMaterialErro(null)
@@ -324,7 +345,8 @@ export default function Certames({
   // ----------------------------------------------------------- leitor
   if (material || carregandoMaterial || materialErro) {
     const paragrafos = material ? paragrafosDe(material.conteudo) : []
-    const concursoDoMaterial = selecionado
+    // O certame vem do próprio material (fonte da verdade), não da seleção da tela.
+    const concursoDoMaterial = material?.concurso ?? selecionado
     return (
       <div className="mx-auto max-w-3xl space-y-4">
         <button
