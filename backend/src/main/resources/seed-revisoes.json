@@ -9583,6 +9583,151 @@
   "explicacao": "Gabarito: C. Pelo art. 128, § 5º, da CF, a organização, as atribuições e o estatuto de cada Ministério Público são estabelecidos por leis complementares, cuja iniciativa é facultada aos respectivos Procuradores-Gerais. Alterar atribuições de órgão da Administração Superior do MP estadual exige lei complementar de iniciativa do PGJ, segundo o gabarito (C)."
  },
  {
+  "hash": "895abcb3841d8d3026cf1288ced69d7d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A lei penal mais grave (lex gravior) não retroage: o art. 5º, XL, da CF e o art. 2º do CP só admitem a retroatividade da lei benéfica. As condutas anteriores continuam regidas pela pena da Lei 4.729/1965 (A). A Lei 8.137/1990 não é temporária nem excepcional (D e E)."
+ },
+ {
+  "hash": "ba70af0fe38c483ee2e499d9afd069f2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STJ aplica o princípio da insignificância aos crimes tributários quando o valor sonegado não supera o patamar fixado pela Fazenda para ajuizar a execução fiscal (para tributos estaduais, o previsto na lei do ente). Como os R$ 9 mil ficam abaixo desse patamar, a conduta é materialmente atípica (C)."
+ },
+ {
+  "hash": "583397d199127360e41500343f20b27a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Os crimes contra a ordem tributária dos arts. 1º e 2º da Lei 8.137/1990 só existem na forma dolosa, mas o dolo pode ser direto (querer o resultado) ou eventual (assumir o risco de produzi-lo) (C). Não há modalidade culposa (D) nem responsabilidade objetiva (E)."
+ },
+ {
+  "hash": "338375a1a6dc2aa27d710223fe95586d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela Súmula 17 do STJ, quando o falso se exaure no estelionato, sem mais potencialidade lesiva, é por este absorvido (consunção). O falso é crime-meio e só é punido autonomamente se não se esgotar no crime-fim (E)."
+ },
+ {
+  "hash": "fa9feb19d7120d7ddc6c91b87630e07b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Suprimir contribuição previdenciária omitindo receitas e fatos geradores nos documentos da empresa configura sonegação de contribuição previdenciária (art. 337-A do CP) (B). A apropriação indébita previdenciária (art. 168-A) é deixar de repassar contribuições descontadas dos segurados."
+ },
+ {
+  "hash": "5f5dec9a7a5b57ef9c7e89f1cf8564a0",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pela Súmula Vinculante 24, não se tipifica crime material contra a ordem tributária (art. 1º, I a IV, da Lei 8.137/1990) antes do lançamento definitivo do tributo. Com o recurso administrativo pendente, o MP só pode denunciar após a decisão final na esfera administrativa (C)."
+ },
+ {
+  "hash": "ea54b6606d4b8a97d40fe15abb4f35c0",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Quem usa fraude para diminuir a vigilância da vítima e retirar valores da conta sem o consentimento dela pratica furto mediante fraude (art. 155, § 4º, II, do CP) (B). No estelionato, a vítima, enganada, entrega o bem voluntariamente."
+ },
+ {
+  "hash": "67d0d92756667ba64e3c2e7534ffc405",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Para o STJ, a agravante de calamidade pública (art. 61, II, j, do CP) não incide automaticamente nos crimes praticados durante a pandemia: é preciso demonstrar que o agente se aproveitou da situação, ou seja, o nexo entre a calamidade e o crime (B)."
+ },
+ {
+  "hash": "ea6239429fd551a231a2bb05505ba5d6",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Em recurso exclusivo da defesa, afastada uma circunstância judicial negativa, o tribunal deve reduzir proporcionalmente a pena-base, sob pena de reformatio in pejus indireta (art. 617 do CPP), conforme o STJ (E). Manter a pena inalterada esvaziaria o provimento do recurso."
+ },
+ {
+  "hash": "29a5a4923a8c3be58c677d3b843e85cb",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A jurisprudência do STJ adota como parâmetro para cada circunstância judicial negativa o aumento de 1/8 do intervalo entre as penas mínima e máxima (ou de 1/6 da pena mínima), admitindo outro critério quando fundamentado (C)."
+ },
+ {
+  "hash": "11e5f925e4c833a4bb02463a3bfa8db6",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Para o STJ, o fato de o agente ser preso em local conhecido por venda de drogas não basta para indicar dedicação a atividades criminosas, e por isso não afasta, sozinho, o tráfico privilegiado (art. 33, § 4º, da Lei 11.343/2006) (E)."
+ },
+ {
+  "hash": "801963e3deb880c48b4ff6ac8da0f7ad",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Desistência voluntária e arrependimento eficaz (art. 15 do CP) pressupõem que o crime não se consumou por vontade do próprio agente. Se o resultado ocorre, cabe no máximo o arrependimento posterior (art. 16) ou a atenuante (art. 65) (D). A interrupção por circunstâncias alheias à vontade caracteriza tentativa (A)."
+ },
+ {
+  "hash": "b24bd568c292e0b9c0851f522da593c0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No “reverse flip”, o lavador compra o bem pelo valor de mercado, mas registra na escritura um valor inferior, pagando a diferença por fora com recursos ilícitos. Depois revende o bem pelo valor real, e a “valorização” aparente dá aparência lícita ao dinheiro (E)."
+ },
+ {
+  "hash": "c34d24c941ae821795b395f8a8720b21",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei 13.654/2018 revogou o inciso I do § 2º do art. 157 do CP (emprego de arma) e criou o § 2º-A, I, só para arma de fogo, gerando abolitio criminis da majorante quanto à arma branca, que só voltou com a Lei 13.964/2019 (inciso VII). Nos demais casos houve continuidade normativo-típica (E)."
+ },
+ {
+  "hash": "c4778653e756dd55b6871f83ee132888",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Realizar operação financeira sem observância das normas legais, com dolo e perda patrimonial efetiva, é ato de improbidade que causa dano ao erário (art. 10, VI, da Lei 8.429/1992). O acordo de não persecução civil é possível, e o Tribunal de Contas deve ser ouvido sobre o valor do dano, em 90 dias (art. 17-B, § 3º) (E)."
+ },
+ {
+  "hash": "262aa94567e97276ce37a4d56edde87a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 29 da LINDB, a edição de atos normativos por autoridade administrativa, salvo os de mera organização interna, PODERÁ ser precedida de consulta pública, e a convocação conterá a minuta do ato e fixará o prazo e as condições da consulta (D). A consulta é facultativa, e não obrigatória."
+ },
+ {
+  "hash": "08f3b333a335bf034a553710bfb53f02",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 108 do CP, nos crimes conexos, a extinção da punibilidade de um deles não impede, quanto aos outros, a agravação da pena resultante da conexão (B). No peculato culposo, a reparação após a sentença irrecorrível só reduz a pena de metade (A), e o perdão judicial é pessoal e não se estende (D)."
+ },
+ {
+  "hash": "a24763f91cbfd623ec6215886a2c1a6d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Afastar licitante oferecendo vantagem é crime do art. 337-K do CP (incluído pela Lei 14.133/2021). O parágrafo único pune com as mesmas penas quem se abstém ou desiste de licitar em razão da vantagem oferecida. Rebeca, Raquel e Sofia respondem pelo afastamento de licitante (E)."
+ },
+ {
+  "hash": "3bd8503439ab7dc64babc6e8eae8cc5f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 3º do CP, a lei temporária ou excepcional, embora decorrido o período de sua duração ou cessadas as circunstâncias que a determinaram, aplica-se aos fatos praticados durante sua vigência (E). Normas incriminadoras exigem lei em sentido estrito (A), vale a teoria da atividade (B), e a lei mais grave não retroage (C)."
+ },
+ {
+  "hash": "375892762a96bcb81f5bda0e8fe32531",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 30 do CP, as circunstâncias e condições de caráter pessoal não se comunicam, salvo quando elementares do crime. Como a condição de funcionário público é elementar dos crimes funcionais, próprios ou impróprios, o particular que concorre para o crime, ciente dessa condição, responde por ele (D)."
+ },
+ {
+  "hash": "3e0d97c0d70d3703f48cf9c54be8b30f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 327, § 1º, do CP, equipara-se a funcionário público quem trabalha para empresa prestadora de serviço contratada ou conveniada para execução de atividade TÍPICA da administração. Se a atividade é atípica, não há equiparação (E)."
+ },
+ {
+  "hash": "3cb6a5d5a38c2e9e4cbf902004055148",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Para o STJ, quem presta serviço sexual e, diante da falta de pagamento, se apodera de bens do cliente para se ressarcir comete exercício arbitrário das próprias razões (art. 345 do CP), pois busca satisfazer pretensão que entende legítima (E), e não furto ou roubo."
+ },
+ {
+  "hash": "abaa4b0ad231aaddd5f22679d8f90692",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Constranger a vítima, restringindo sua liberdade, para obter vantagem econômica, como as transferências exigidas, é extorsão com restrição da liberdade (“sequestro relâmpago”, art. 158, § 3º, do CP), e a morte resultante qualifica o crime (D). Não houve subtração (latrocínio) nem exigência de resgate para libertar a vítima."
+ },
+ {
+  "hash": "341e97fd17bf0866bd15d7731f778250",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O crime de maus-tratos (art. 136 do CP) é tipo misto alternativo: privar de alimentação ou cuidados, sujeitar a trabalho excessivo ou abusar dos meios de correção, no mesmo contexto e contra a mesma vítima, configura crime único (A). É de forma vinculada (B) e crime próprio, não de mão própria (D)."
+ },
+ {
+  "hash": "caaae2b99e680a71412aa0c75fb11227",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O júri julga crimes não dolosos contra a vida quando conexos a crime doloso contra a vida (art. 78, I, do CPP) (D). Crimes preterdolosos com resultado morte, como a lesão seguida de morte, não vão ao júri (B); a CF admite o foro por prerrogativa (C); e há júri na Justiça Federal (E)."
+ },
+ {
+  "hash": "2192ad399f92ba54591e2fee59c85f38",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo Código Penal Militar, o militar que, por culpa, concorre para que outrem subtraia bem que está sob sua guarda em razão da função — como a arma deixada no carro — comete peculato culposo (art. 303, § 3º, do CPM) (C)."
+ },
+ {
+  "hash": "647542acd852b1b2c3028a0691f57ffc",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na aberratio ictus (erro na execução, art. 73 do CP), quando o agente atinge pessoa diversa da pretendida, responde como se tivesse atingido a vítima visada, considerando-se as condições desta. João responde por homicídio doloso consumado, como se fosse contra José (C)."
+ },
+ {
+  "hash": "d4cfee394bc60d208d40521218d9559d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O Estado pode legislar sobre tema de competência privativa da União se autorizado por lei complementar, sobre questões específicas (art. 22, parágrafo único, da CF); e, na competência concorrente, exerce a competência plena se inexistir lei federal sobre normas gerais (art. 24, § 3º) (E)."
+ },
+ {
+  "hash": "e2d8649b2da05b0f92830599533455f7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Nomear parente para cargo em comissão (nepotismo) e frustrar o caráter concorrencial de concurso público são atos que atentam contra os princípios da administração (art. 11, XI e V, da Lei 8.429/1992). A sanção inclui multa civil de até 24 vezes a remuneração (art. 12, III) (C)."
+ },
+ {
   "hash": "77ba328220b6102a2517fa194696d037",
   "correta": 1,
   "explicacao": "Gabarito: B. A graça da resposta está no paralelismo irônico: Shaw insinua que Churchill não tem amigos (“se você tiver um”), e Churchill devolve insinuando que a peça não terá segunda apresentação (“se houver uma”), ou seja, que vai fracassar (B). O texto é narrativo, e não descritivo (A); as aspas simples marcam as falas citadas dentro de uma citação, não um diálogo (D)."
