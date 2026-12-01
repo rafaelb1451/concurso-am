@@ -1,8 +1,42 @@
-import { useCallback, useEffect, useState } from 'react'
-import { Search, ShieldCheck, Tag, UserRound } from 'lucide-react'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { Ban, Gift, Search, ShieldCheck, Tag } from 'lucide-react'
 import { api, type AdminUsuario, type Concurso, type Plano } from './api'
-import { Card, ErrorBanner, LoadingState, PageHeader, SuccessBanner } from './ui'
+import { Card, ErrorBanner, LoadingState, PageHeader, StatCard, SuccessBanner } from './ui'
 import Sheet from './Sheet'
+
+type Filtro = 'TODOS' | 'PRO' | 'PENDENTE' | 'GRATUITO'
+
+const FILTROS: { id: Filtro; rotulo: string }[] = [
+  { id: 'TODOS', rotulo: 'Todos' },
+  { id: 'PRO', rotulo: 'Acesso pago' },
+  { id: 'PENDENTE', rotulo: 'Pendentes' },
+  { id: 'GRATUITO', rotulo: 'Gratuitos' },
+]
+
+/** Situação legível do aluno, com a cor do selo. */
+function situacao(u: AdminUsuario): { tipo: Exclude<Filtro, 'TODOS'>; rotulo: string; classe: string } {
+  if (u.liberaPro) {
+    return { tipo: 'PRO', rotulo: 'ativo', classe: 'bg-brand-100 text-brand-800' }
+  }
+  if (u.statusAssinatura === 'PENDENTE') {
+    return { tipo: 'PENDENTE', rotulo: 'checkout pendente', classe: 'bg-accent-100 text-accent-800' }
+  }
+  if (u.statusAssinatura === 'EM_ATRASO') {
+    return { tipo: 'PENDENTE', rotulo: 'em atraso', classe: 'bg-err-50 text-err-700' }
+  }
+  if (u.statusAssinatura === 'CANCELADA' || u.statusAssinatura === 'EXPIRADA') {
+    return { tipo: 'GRATUITO', rotulo: u.statusAssinatura === 'CANCELADA' ? 'cancelada' : 'expirada', classe: 'bg-ink-100 text-ink-600' }
+  }
+  return { tipo: 'GRATUITO', rotulo: 'gratuito', classe: 'bg-ink-100 text-ink-600' }
+}
+
+function iniciais(nome: string): string {
+  const partes = nome.trim().split(/\s+/).filter(Boolean)
+  if (partes.length === 0) return '?'
+  const primeira = partes[0][0]
+  const ultima = partes.length > 1 ? partes[partes.length - 1][0] : ''
+  return (primeira + ultima).toUpperCase()
+}
 
 /**
  * Painel administrativo: conceder PRO por cortesia/suporte e revogar.
@@ -110,17 +144,38 @@ export default function Admin() {
     )
   }
 
-  function status(alvo: AdminUsuario): string {
-    if (alvo.liberaPro) return 'PRO ativo'
-    return alvo.statusAssinatura === 'SEM_ASSINATURA' ? 'Gratuito' : alvo.statusAssinatura
+  const [filtro, setFiltro] = useState<Filtro>('TODOS')
+  const emailRef = useRef<HTMLInputElement>(null)
+
+  function prepararConcessao(u: AdminUsuario) {
+    setEmail(u.email)
+    setMensagem(null)
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches ? 'auto' : 'smooth',
+    })
+    emailRef.current?.focus({ preventScroll: true })
   }
+
+  const contagem = {
+    TODOS: usuarios.length,
+    PRO: usuarios.filter((u) => situacao(u).tipo === 'PRO').length,
+    PENDENTE: usuarios.filter((u) => situacao(u).tipo === 'PENDENTE').length,
+    GRATUITO: usuarios.filter((u) => situacao(u).tipo === 'GRATUITO').length,
+  }
+  const termo = busca.trim().toLowerCase()
+  const visiveis = usuarios.filter(
+    (u) =>
+      (filtro === 'TODOS' || situacao(u).tipo === filtro) &&
+      (!termo || u.nome.toLowerCase().includes(termo) || u.email.toLowerCase().includes(termo)),
+  )
 
   return (
     <div className="space-y-5">
       <PageHeader
         eyebrow="Administração"
         title="Acesso dos alunos"
-        description="Conceda ou revogue o PRO manualmente. Cada ação fica registrada na auditoria."
+        description="Conceda ou revogue o acesso manualmente. Cada ação fica registrada na auditoria."
         actions={
           <span className="qb-chip bg-brand-50 text-brand-800 ring-1 ring-inset ring-brand-200">
             <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
@@ -132,14 +187,26 @@ export default function Admin() {
       {erro ? <ErrorBanner>{erro}</ErrorBanner> : null}
       {mensagem ? <SuccessBanner>{mensagem}</SuccessBanner> : null}
 
+      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+        <StatCard label="Alunos" value={String(contagem.TODOS)} hint="cadastrados" />
+        <StatCard label="Com acesso pago" value={String(contagem.PRO)} hint="Básico ou Plus ativos" destaque />
+        <StatCard label="Checkout pendente" value={String(contagem.PENDENTE)} hint="iniciaram e não pagaram" />
+        <StatCard label="Gratuitos" value={String(contagem.GRATUITO)} hint="limite de 20 questões/dia" />
+      </div>
+
       <Card padded>
-        <h2 className="text-sm font-bold text-ink-900">Conceder acesso</h2>
-        <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_180px_100px_auto] lg:items-end">
+        <div className="flex flex-wrap items-center gap-2">
+          <Gift className="h-4 w-4 text-brand-700" aria-hidden="true" />
+          <h2 className="text-sm font-bold text-ink-900">Conceder acesso</h2>
+          <span className="text-xs text-ink-500">cortesia, suporte ou pagamento feito por fora</span>
+        </div>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-[minmax(0,1fr)_170px_300px_auto] lg:items-end">
           <div className="min-w-0">
             <label htmlFor="admin-email" className="qb-label">
               E-mail do aluno
             </label>
             <input
+              ref={emailRef}
               id="admin-email"
               type="email"
               value={email}
@@ -170,15 +237,32 @@ export default function Admin() {
             <label htmlFor="admin-dias" className="qb-label">
               Dias
             </label>
-            <input
-              id="admin-dias"
-              type="number"
-              min={1}
-              max={3650}
-              value={dias}
-              onChange={(e) => setDias(Number(e.target.value))}
-              className="qb-input"
-            />
+            <div className="flex gap-1.5">
+              <input
+                id="admin-dias"
+                type="number"
+                min={1}
+                max={3650}
+                value={dias}
+                onChange={(e) => setDias(Number(e.target.value))}
+                className="qb-input w-20 shrink-0"
+              />
+              {[30, 90, 365].map((d) => (
+                <button
+                  key={d}
+                  type="button"
+                  onClick={() => setDias(d)}
+                  aria-pressed={dias === d}
+                  className={`min-h-11 flex-1 whitespace-nowrap rounded-xl border px-2 text-xs font-semibold transition ${
+                    dias === d
+                      ? 'border-brand-300 bg-brand-50 text-brand-800'
+                      : 'border-ink-200 text-ink-600 hover:border-brand-200'
+                  }`}
+                >
+                  {d === 365 ? '1 ano' : `${d} dias`}
+                </button>
+              ))}
+            </div>
           </div>
           <button
             type="button"
@@ -192,14 +276,27 @@ export default function Admin() {
       </Card>
 
       <Card className="overflow-hidden">
-        <div className="border-b border-ink-100 p-4">
-          <div className="flex flex-wrap items-center gap-2">
-            <UserRound className="h-4 w-4 text-brand-700" aria-hidden="true" />
-            <h2 className="text-sm font-bold text-ink-900">Alunos</h2>
-            <span className="qb-chip bg-ink-100 text-ink-700">{usuarios.length}</span>
+        <div className="flex flex-col gap-3 border-b border-ink-100 p-4 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar por situação">
+            {FILTROS.map((f) => (
+              <button
+                key={f.id}
+                type="button"
+                onClick={() => setFiltro(f.id)}
+                aria-pressed={filtro === f.id}
+                className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3 text-xs font-semibold transition ${
+                  filtro === f.id
+                    ? 'border-brand-700 bg-brand-700 text-white'
+                    : 'border-ink-200 bg-surface text-ink-700 hover:border-brand-300'
+                }`}
+              >
+                {f.rotulo}
+                <span className={filtro === f.id ? 'text-brand-100' : 'text-ink-400'}>{contagem[f.id]}</span>
+              </button>
+            ))}
           </div>
           <form
-            className="mt-3 flex flex-col gap-2 sm:flex-row"
+            className="flex gap-2 lg:w-96"
             onSubmit={(evento) => {
               evento.preventDefault()
               void carregar(busca)
@@ -208,15 +305,17 @@ export default function Admin() {
             <label htmlFor="admin-busca" className="sr-only">
               Buscar aluno por nome ou e-mail
             </label>
-            <input
-              id="admin-busca"
-              value={busca}
-              onChange={(e) => setBusca(e.target.value)}
-              placeholder="Buscar por nome ou e-mail"
-              className="qb-input min-w-0 flex-1"
-            />
-            <button type="submit" className="qb-btn-ghost w-full shrink-0 sm:w-auto">
-              <Search className="h-4 w-4" aria-hidden="true" />
+            <div className="relative min-w-0 flex-1">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-400" aria-hidden="true" />
+              <input
+                id="admin-busca"
+                value={busca}
+                onChange={(e) => setBusca(e.target.value)}
+                placeholder="Buscar por nome ou e-mail"
+                className="qb-input pl-9"
+              />
+            </div>
+            <button type="submit" className="qb-btn-ghost shrink-0" title="Buscar no servidor">
               Buscar
             </button>
           </form>
@@ -224,167 +323,114 @@ export default function Admin() {
 
         {carregando ? (
           <LoadingState label="Carregando alunos…" lines={4} className="m-4" />
-        ) : usuarios.length === 0 ? (
+        ) : visiveis.length === 0 ? (
           <div className="p-6 text-center">
-            <p className="text-sm font-semibold text-ink-800">Nenhum usuário encontrado.</p>
-            <p className="mt-1 text-xs text-ink-500">Ajuste a busca ou conceda acesso pelo e-mail.</p>
+            <p className="text-sm font-semibold text-ink-800">Nenhum aluno neste filtro.</p>
+            <p className="mt-1 text-xs text-ink-500">Troque o filtro, ajuste a busca ou conceda acesso pelo e-mail.</p>
           </div>
         ) : (
-          <>
-            {/* --------- mobile: cards --------- */}
-            <ul className="grid gap-3 p-4 sm:grid-cols-2 lg:hidden">
-              {usuarios.map((u) => (
-                <li key={u.id} className="rounded-xl border border-ink-200 p-4">
-                  <div className="flex items-start justify-between gap-2">
-                    <div className="min-w-0">
-                      <p className="break-words text-sm font-bold text-ink-900">{u.nome}</p>
-                      <p className="break-all text-xs text-ink-500">{u.email}</p>
-                    </div>
-                    <span className={u.liberaPro ? 'qb-chip bg-brand-50 text-brand-800' : 'qb-chip bg-ink-100 text-ink-700'}>
-                      {u.liberaPro ? 'PRO' : 'FREE'}
+          <ul className="divide-y divide-ink-100">
+            {visiveis.map((u) => {
+              const s = situacao(u)
+              const certames = u.certames ?? []
+              const fim = u.periodoFim ? new Date(u.periodoFim).toLocaleDateString('pt-BR') : null
+              return (
+                <li
+                  key={u.id}
+                  className="grid gap-3 px-4 py-3.5 lg:grid-cols-[minmax(0,1.5fr)_11.5rem_minmax(0,1.2fr)_19.5rem] lg:items-center"
+                >
+                  {/* aluno */}
+                  <div className="flex min-w-0 items-center gap-3">
+                    <span
+                      className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-bold ${
+                        u.admin ? 'bg-brand-800 text-white' : 'bg-ink-100 text-ink-700'
+                      }`}
+                      aria-hidden="true"
+                    >
+                      {iniciais(u.nome)}
                     </span>
+                    <div className="min-w-0">
+                      <p className="flex items-center gap-1.5 truncate text-sm font-bold text-ink-900">
+                        <span className="truncate">{u.nome}</span>
+                        {u.admin ? <span className="qb-chip shrink-0 bg-accent-100 text-accent-800">admin</span> : null}
+                      </p>
+                      <p className="truncate text-xs text-ink-500" title={u.email}>{u.email}</p>
+                      {u.criadaEm ? (
+                        <p className="text-[11px] text-ink-400">
+                          desde {new Date(u.criadaEm).toLocaleDateString('pt-BR')}
+                        </p>
+                      ) : null}
+                    </div>
                   </div>
 
-                  <dl className="mt-3 grid grid-cols-2 gap-2 text-xs">
-                    <div>
-                      <dt className="font-semibold uppercase tracking-wide text-ink-500">Plano</dt>
-                      <dd className="mt-0.5 break-words text-ink-800">{u.plano}</dd>
-                    </div>
-                    <div>
-                      <dt className="font-semibold uppercase tracking-wide text-ink-500">Situação</dt>
-                      <dd className="mt-0.5 break-words text-ink-800">{status(u)}</dd>
-                    </div>
-                    <div>
-                      <dt className="font-semibold uppercase tracking-wide text-ink-500">Até</dt>
-                      <dd className="mt-0.5 text-ink-800">
-                        {u.periodoFim ? new Date(u.periodoFim).toLocaleDateString('pt-BR') : '—'}
-                      </dd>
-                    </div>
-                    <div>
-                      <dt className="font-semibold uppercase tracking-wide text-ink-500">Perfil</dt>
-                      <dd className="mt-0.5 text-ink-800">{u.admin ? 'Administrador' : 'Aluno'}</dd>
-                    </div>
-                  </dl>
+                  {/* plano e situação */}
+                  <div className="flex flex-wrap items-center gap-2 lg:block">
+                    <span className={`qb-chip ${s.classe}`}>
+                      {u.plano} · {s.rotulo}
+                    </span>
+                    <p className="text-xs text-ink-500 lg:mt-1">{fim ? `até ${fim}` : 'sem prazo'}</p>
+                  </div>
 
-                  <div className="mt-3 flex flex-wrap gap-1">
-                    {(u.certames ?? []).length > 0 ? (
-                      u.certames.map((c) => (
-                        <span key={c} className="qb-chip bg-ink-100 text-ink-700">{c}</span>
-                      ))
-                    ) : (
+                  {/* certames */}
+                  <div className="flex min-w-0 flex-wrap gap-1" title={certames.join(', ')}>
+                    {certames.length === 0 ? (
                       <span className="text-xs text-ink-400">Sem certames definidos</span>
+                    ) : (
+                      <>
+                        {certames.slice(0, 3).map((c) => (
+                          <span key={c} className="qb-chip bg-ink-100 text-ink-700">{c}</span>
+                        ))}
+                        {certames.length > 3 ? (
+                          <button
+                            type="button"
+                            onClick={() => abrirCertames(u)}
+                            className="qb-chip bg-brand-50 text-brand-800 hover:bg-brand-100"
+                            aria-label={`Ver os ${certames.length} certames de ${u.nome}`}
+                          >
+                            +{certames.length - 3}
+                          </button>
+                        ) : null}
+                      </>
                     )}
                   </div>
 
-                  <div className="mt-3 flex gap-2">
+                  {/* ações */}
+                  <div className="flex gap-1.5 lg:justify-end">
                     <button
                       type="button"
                       onClick={() => abrirCertames(u)}
-                      className="qb-btn-ghost min-h-11 flex-1 text-xs"
+                      className="qb-btn-ghost min-h-10 flex-1 px-3 text-xs lg:flex-none"
+                      aria-label={`Certames de ${u.nome}`}
                     >
-                      <Tag className="mr-1 inline h-3.5 w-3.5" aria-hidden="true" />
+                      <Tag className="h-3.5 w-3.5" aria-hidden="true" />
                       Certames
                     </button>
                     <button
                       type="button"
-                      onClick={() => {
-                        setEmail(u.email)
-                        window.scrollTo({
-                          top: 0,
-                          behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches
-                            ? 'auto'
-                            : 'smooth',
-                        })
-                      }}
-                      className="qb-btn-ghost min-h-11 flex-1 text-xs"
+                      onClick={() => prepararConcessao(u)}
+                      className="qb-btn-ghost min-h-10 flex-1 px-3 text-xs lg:flex-none"
+                      aria-label={`Conceder acesso a ${u.nome}`}
                     >
+                      <Gift className="h-3.5 w-3.5" aria-hidden="true" />
                       Conceder
                     </button>
-                    <button
-                      type="button"
-                      onClick={() => void revogar(u)}
-                      disabled={enviando || !u.liberaPro}
-                      className="inline-flex min-h-11 flex-1 items-center justify-center rounded-xl border border-err-200 px-3 text-xs font-semibold text-err-700 transition hover:bg-err-50 disabled:opacity-40"
-                    >
-                      Revogar
-                    </button>
+                    {u.liberaPro ? (
+                      <button
+                        type="button"
+                        onClick={() => void revogar(u)}
+                        disabled={enviando}
+                        className="inline-flex min-h-10 flex-1 items-center justify-center gap-1 rounded-xl border border-err-200 px-3 text-xs font-semibold text-err-700 transition hover:bg-err-50 disabled:opacity-40 lg:flex-none"
+                        aria-label={`Revogar acesso de ${u.nome}`}
+                      >
+                        <Ban className="h-3.5 w-3.5" aria-hidden="true" />
+                        Revogar
+                      </button>
+                    ) : null}
                   </div>
                 </li>
-              ))}
-            </ul>
-
-            {/* --------- desktop: tabela --------- */}
-            <div className="qb-table-wrap hidden lg:block">
-              <table className="w-full text-left text-sm">
-                <caption className="sr-only">Alunos cadastrados, plano e situação de acesso</caption>
-                <thead className="bg-ink-50 text-[11px] uppercase tracking-wide text-ink-500">
-                  <tr>
-                    <th scope="col" className="px-4 py-2.5 font-semibold">Aluno</th>
-                    <th scope="col" className="px-4 py-2.5 font-semibold">Plano</th>
-                    <th scope="col" className="px-4 py-2.5 font-semibold">Certames</th>
-                    <th scope="col" className="px-4 py-2.5 font-semibold">Situação</th>
-                    <th scope="col" className="px-4 py-2.5 font-semibold">Até</th>
-                    <th scope="col" className="px-4 py-2.5 text-right font-semibold">Ações</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {usuarios.map((u) => (
-                    <tr key={u.id} className="border-t border-ink-100">
-                      <td className="px-4 py-3">
-                        <p className="font-semibold text-ink-900">{u.nome}</p>
-                        <p className="break-all text-xs text-ink-500">{u.email}</p>
-                      </td>
-                      <td className="px-4 py-3">
-                        <span className={u.liberaPro ? 'qb-chip bg-brand-100 text-brand-800' : 'qb-chip bg-ink-100 text-ink-700'}>
-                          {u.plano}
-                        </span>
-                        {u.admin ? <span className="qb-chip ml-1 bg-accent-100 text-accent-800">admin</span> : null}
-                      </td>
-                      <td className="px-4 py-3 text-xs text-ink-600">
-                        <div className="flex flex-wrap gap-1">
-                          {(u.certames ?? []).length > 0 ? (
-                            u.certames.map((c) => (
-                              <span key={c} className="qb-chip bg-ink-100 text-ink-700">{c}</span>
-                            ))
-                          ) : (
-                            <span className="text-ink-400">—</span>
-                          )}
-                        </div>
-                      </td>
-                      <td className="px-4 py-3 text-xs text-ink-600">{status(u)}</td>
-                      <td className="px-4 py-3 text-xs text-ink-600">
-                        {u.periodoFim ? new Date(u.periodoFim).toLocaleDateString('pt-BR') : '—'}
-                      </td>
-                      <td className="px-4 py-3 text-right">
-                        <button
-                          type="button"
-                          onClick={() => abrirCertames(u)}
-                          className="qb-btn-ghost mr-2 min-h-11 px-2.5 py-1 text-xs"
-                        >
-                          Certames
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => setEmail(u.email)}
-                          className="qb-btn-ghost mr-2 min-h-11 px-2.5 py-1 text-xs"
-                        >
-                          Conceder
-                        </button>
-                        <button
-                          type="button"
-                          onClick={() => void revogar(u)}
-                          disabled={enviando || !u.liberaPro}
-                          className="inline-flex min-h-11 items-center justify-center rounded-lg border border-err-200 px-2.5 py-1 text-xs font-semibold text-err-700 transition hover:bg-err-50 disabled:opacity-40"
-                        >
-                          Revogar
-                        </button>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </>
+              )
+            })}
+          </ul>
         )}
       </Card>
 
