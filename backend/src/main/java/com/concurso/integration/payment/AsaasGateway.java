@@ -100,9 +100,7 @@ public class AsaasGateway implements PaymentGateway {
 
         Map<String, Object> cliente = new LinkedHashMap<>();
         String telefone = apenasDigitos(dados.cliente().telefone());
-        if (telefone.isEmpty()) {
-            log.warn("Asaas checkout: telefone do cliente vazio (cliente.telefone={})", dados.cliente().telefone());
-        }
+        log.info("Asaas checkout: telefone bruto='{}' -> phoneNumber='{}'", dados.cliente().telefone(), telefone);
         cliente.put("name", dados.cliente().nome());
         cliente.put("email", dados.cliente().email());
         cliente.put("cpfCnpj", apenasDigitos(dados.cliente().cpfCnpj()));
