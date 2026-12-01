@@ -34,6 +34,7 @@ import static org.mockito.Mockito.when;
         "spring.jpa.hibernate.ddl-auto=create-drop",
         "concurso.seed.arquivo=questoes.json",
         "concurso.seed.extra-arquivo=",
+        "concurso.seed.certames-arquivo=",
         "concurso.materiais.arquivo="
 })
 class TutorCacheIntegrationTest {

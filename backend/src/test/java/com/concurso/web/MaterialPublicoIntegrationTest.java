@@ -27,6 +27,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
                 "spring.jpa.hibernate.ddl-auto=create-drop",
                 "concurso.seed.arquivo=questoes.json",
                 "concurso.seed.extra-arquivo=",
+                "concurso.seed.certames-arquivo=",
                 "concurso.materiais.arquivo=classpath:materiais-teste.json"
         })
 class MaterialPublicoIntegrationTest {

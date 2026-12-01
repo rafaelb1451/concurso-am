@@ -131,6 +131,14 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   piores; `node tools/revisoes.mjs montar` valida e gera `seed-revisoes.json`, que o `RevisaoLoader`
   aplica em todo boot. **A revisão nunca muda o gabarito nem a ordem** (as tentativas guardam o
   índice escolhido); o loader recusa e loga.
+- **Etiquetas de certame em questões já existentes**: `node tools/mapear-certames.mjs` soma o certame
+  (PM-AM, PC-AM, CREA-AM) a questões de outras provas cuja matéria está no edital (PM/PC: só FGV) e
+  grava `seed-certames.json`; o `CertameLoader` aplica em todo boot e **só acrescenta**. Rodar de novo
+  a cada lote novo. O `RevisaoLoaderTest` exige ≥ 1.000 questões ativas em cada um dos três.
+- **Legislação do Sistema Confea/Crea (CREA-AM)**: `tools/extrair/crea-pdf.py` converte a coletânea
+  "Questões Confea/Crea por norma" (provas de várias bancas, gabarito conferido contra a norma, não o
+  oficial) em lote; 716 entraram no seed-extra em 01/12/2026. Atenção aos limites de coluna
+  (`cargo`/`orgao` 80, `banca` 40): valor maior derruba o boot.
 - **Tirar questão de circulação sem apagar**: coluna `questions.ativa` (V6). Listagens, simulado,
   prática grátis, contagens e SEO ignoram `ativa = false`; o histórico de tentativas continua
   válido. A lista fica em `backend/revisoes/desativar.json` (hoje: 293 questões geradas por modelo

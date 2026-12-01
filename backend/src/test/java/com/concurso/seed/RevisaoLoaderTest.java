@@ -157,6 +157,39 @@ class RevisaoLoaderTest {
         questions.findAll().forEach(q ->
                 assertEquals(gabaritoAntes.get(q.getId()), q.getCorreta(), "revisão não pode mudar gabarito"));
         assertEquals(0, loader().aplicar(List.of(itens)).aplicadas(), "reaplicar não muda nada");
+
+        // etiquetas de certame: todas casam com o banco e cada certame vendido passa de 1.000
+        CertameLoader.Etiqueta[] etiquetas;
+        try (var in = new DefaultResourceLoader().getResource("classpath:seed-certames.json").getInputStream()) {
+            etiquetas = new ObjectMapper().readValue(in, CertameLoader.Etiqueta[].class);
+        }
+        CertameLoader certames = new CertameLoader(questions, new ObjectMapper(), new DefaultResourceLoader(),
+                transactionManager);
+        CertameLoader.Resultado rc = certames.aplicar(List.of(etiquetas));
+        questions.flush();
+        assertEquals(0, rc.naoEncontradas(), "etiqueta para questão que não existe");
+        for (String cert : List.of("PM-AM", "PC-AM", "CREA-AM")) {
+            long n = questions.findAll().stream()
+                    .filter(q -> q.isAtiva() && q.getConcursos().contains(cert)).count();
+            assertTrue(n >= 1000, cert + " tem só " + n + " questões ativas");
+        }
+        assertEquals(0, certames.aplicar(List.of(etiquetas)).alteradas(), "reaplicar não muda nada");
+    }
+
+    @Test
+    void etiquetaDeCertameSoAcrescenta() {
+        Question q = questao();
+        q.setConcursos(new java.util.LinkedHashSet<>(List.of("PC-RJ")));
+        q = questions.saveAndFlush(q);
+        CertameLoader loader = new CertameLoader(questions, new ObjectMapper(), new DefaultResourceLoader(),
+                transactionManager);
+        CertameLoader.Resultado r = loader.aplicar(List.of(
+                new CertameLoader.Etiqueta(q.getHash(), List.of("pc-am", "inválido!")),
+                new CertameLoader.Etiqueta("0".repeat(32), List.of("PM-AM"))));
+        questions.flush();
+        assertEquals(1, r.alteradas());
+        assertEquals(1, r.naoEncontradas());
+        assertEquals(Set.of("PC-RJ", "PC-AM"), questions.findById(q.getId()).orElseThrow().getConcursos());
     }
 
     private RevisaoLoader loader() {
