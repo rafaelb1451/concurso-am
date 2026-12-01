@@ -1,0 +1,187 @@
+[
+ {
+  "h": "1b6a119a1b2de7e4518ba0c0e71a3571",
+  "c": 3,
+  "e": "Gabarito: D. Da premissa “quem gosta de ler vai à livraria” vale a contrapositiva: quem não vai à livraria não gosta de ler — e isso vale para qualquer homem (D). A e E não decorrem (só alguns homens gostam de ler; negar o antecedente não nega o consequente), C é a recíproca, que não é garantida, e B não tem relação com as premissas."
+ },
+ {
+  "h": "5a28008ce2302400244c97fc603f2639",
+  "c": 3,
+  "e": "Gabarito: D. Somas de duas ou mais parcelas distintas que dão 10: 9+1, 8+2, 7+3, 6+4, 7+2+1, 6+3+1, 5+4+1, 5+3+2 e 4+3+2+1. São 9 maneiras. Não há como usar 5 parcelas distintas, porque 1+2+3+4+5 = 15 já passa de 10."
+ },
+ {
+  "h": "17cfd6b5ce9deb29d7e2b9016674d56d",
+  "c": 4,
+  "e": "Gabarito: E. Cada um dos três ocupa uma cadeira e “bloqueia” as duas vizinhas, ou seja, cobre até 3 cadeiras. Os três juntos cobrem no máximo 9 cadeiras sem sobreposição. Para sobrar exatamente um lugar sem vizinho entre eles, a mesa pode ter no máximo 9 + 1 = 10 cadeiras."
+ },
+ {
+  "h": "565a22a224231e43421d6220740fdcc3",
+  "c": 2,
+  "e": "Gabarito: C. A diferença x − y é mínima com o menor x e o maior y: 12 − 10 = 2. É máxima com o maior x e o menor y: 15 − 8 = 7. Logo, 2 ≤ x − y ≤ 7. As demais faixas cortam valores possíveis (por exemplo, x = 15 e y = 8 dá 7)."
+ },
+ {
+  "h": "750db307794aea1a55d449ed39b6e798",
+  "c": 4,
+  "e": "Gabarito: E. Pela definição, x # 3 = 2x + 3, que precisa ser múltiplo de 5. Testando: 2 → 7; 5 → 13; 13 → 29; 15 → 33; 21 → 45. Só 45 é múltiplo de 5, então o único elemento de M entre as opções é 21."
+ },
+ {
+  "h": "a87983b71a32ebe13a53daee991980b2",
+  "c": 1,
+  "e": "Gabarito: B. Carla chegou 17 minutos atrasada, às 18h47; Bárbara chegou 12 minutos antes dela, às 18h35, e foi a segunda a chegar. Ana, a primeira, esperou 23 minutos até a chegada de Bárbara: 18h35 − 23 min = 18h12."
+ },
+ {
+  "h": "f0b29cf06a260e4893ac4cb190a2b049",
+  "c": 3,
+  "e": "Gabarito: D. O número deixa resto 2 na divisão por 5 e por 7, então é da forma 35k + 2. Entre 150 e 200, só 177 (35 · 5 + 2). Dividindo 177 por 9: 9 · 19 = 171, e sobram 6 balas."
+ },
+ {
+  "h": "de34db6deae5fb6e7e7806a76a811646",
+  "c": 3,
+  "e": "Gabarito: D. Encadeando as premissas: maratonista → não está doente → sorri. E “quem tem azar não sorri” equivale (contrapositiva) a “quem sorri não tem azar”. Logo, quem é maratonista não tem azar (D). As demais são recíprocas ou inversas que não decorrem das premissas."
+ },
+ {
+  "h": "c2f9baa56d6f6f60be072047f4ee0301",
+  "c": 2,
+  "e": "Gabarito: C. Uma condicional só é falsa com antecedente verdadeiro e consequente falso: Sérgio é amazonense e Paulo não é carioca. Como a disjunção “Paulo é carioca ou Bernardo é paulista” é verdadeira e Paulo não é carioca, Bernardo é paulista."
+ },
+ {
+  "h": "6a0aa4d0aab745bedc4098d5a1e91001",
+  "c": 3,
+  "e": "Gabarito: D. A regra é aₙ = aₙ₋₁ + 2aₙ₋₂. Voltando a partir do oitavo termo: 341 = a₇ + 2 · 85, então a₇ = 171; 171 = 85 + 2a₅, então a₅ = 43; 85 = 43 + 2a₄, então a₄ = 21."
+ },
+ {
+  "h": "075d99acf9de7aaa53be3a5e978de3fb",
+  "c": 2,
+  "e": "Gabarito: C. Em decimais, a = 6/7 ≈ 0,857 e b = 7/8 = 0,875. O único número entre eles é 0,861. 0,842 e 0,853 são menores que a; 0,878 e 0,884 são maiores que b."
+ },
+ {
+  "h": "3203a03465ddd7f8e33915c744be1a53",
+  "c": 0,
+  "e": "Gabarito: A. O retângulo tem lados de 8 m e 6 m, e a diagonal mede 10 m (triângulo 6-8-10). No percurso A-B-C-D-B-A-C-D-A, os trechos são 8 + 6 + 8 + 10 (diagonal DB) + 8 + 10 (diagonal AC) + 8 + 6 = 64 m."
+ },
+ {
+  "h": "0964feea37498d9c7edce0c7e5847184",
+  "c": 0,
+  "e": "Gabarito: A. O retângulo tem lados de 8 m e 6 m, e a diagonal mede 10 m (triângulo 6-8-10). No percurso A-B-C-D-B-A-C-D-A, os trechos são 8 + 6 + 8 + 10 (diagonal DB) + 8 + 10 (diagonal AC) + 8 + 6 = 64 m."
+ },
+ {
+  "h": "b6174c1311c79aaf26b262ee769bd0a4",
+  "c": 3,
+  "e": "Gabarito: D. De 10 a 69 há 60 números, dos quais 20 são múltiplos de 3; C tem 40 elementos. Em C: múltiplos de 5 que não são de 3 são 8 (12 múltiplos de 5 menos 15, 30, 45 e 60); múltiplos de 7 que não são de 3 são 5 (8 menos 21, 42 e 63); o 35 está nos dois grupos. Total: 8 + 5 − 1 = 12, e 12/40 = 30%."
+ },
+ {
+  "h": "e19ec32f9b8250dfe4f23a8201462488",
+  "c": 4,
+  "e": "Gabarito: E. Bernardo chegou às 8h25 e ficou 7h50: saiu às 16h15. Os dois ficaram juntos 5h25 até essa saída, então Danilo chegou às 16h15 − 5h25 = 10h50. Como Danilo ficou 8h15, saiu às 19h05."
+ },
+ {
+  "h": "968cbbe24f3105701e33384d284feab7",
+  "c": 0,
+  "e": "Gabarito: A. Testando qual afirmativa é a única verdadeira: se fosse a primeira, Pedro e Lauro seriam jornalistas; se fosse a terceira, ninguém seria jornalista. Só funciona a segunda (Mário não é economista): Pedro é jornalista, Mário é contador e Lauro é economista."
+ },
+ {
+  "h": "ed8fcf786e5af4c888db533c0a4dbb4e",
+  "c": 2,
+  "e": "Gabarito: C. Marco tem 12 anos, então não mora nas Ruas A (11 anos) nem B (10 anos), e César mora na D; logo Marco mora na C. As Ruas A e B ficam com Júlio e Lauro. Como Lauro é o mais novo, tem 10 anos e mora na Rua B; Júlio tem 11 e mora na A; César tem 13."
+ },
+ {
+  "h": "5f1e5140cd515240267af16e5a7de4c7",
+  "c": 3,
+  "e": "Gabarito: D. Os lados do quadrilátero ABCD são AB = 2, BC = √(7² + 24²) = 25, CD = 24 − 12 = 12 e DA = √(5² + 12²) = 13. O perímetro é 2 + 25 + 12 + 13 = 52."
+ },
+ {
+  "h": "9bef13ca3882426a31de7521cb96d7fb",
+  "c": 0,
+  "e": "Gabarito: A. Com média 5, a soma é 25; a mediana é 6 e a moda única é 7, então o conjunto é {a, b, 6, 7, 7}. Como máximo − mínimo = 5, o menor é 2, e b = 25 − 2 − 6 − 14 = 3. Desvios em relação à média: −3, −2, 1, 2, 2; soma dos quadrados 22; variância 22/5 = 4,4."
+ },
+ {
+  "h": "3abdc96c33f74e3214237fe8fc843d6f",
+  "c": 1,
+  "e": "Gabarito: B. Os símbolos de união e interseção não aparecem na transcrição. (A − B) ∪ (B − C) ∪ (C − A) reúne os elementos que estão em pelo menos um conjunto, mas não nos três ao mesmo tempo. Logo, equivale a (A ∪ B ∪ C) − (A ∩ B ∩ C)."
+ },
+ {
+  "h": "915fdcbfdcb1212e83186fca1e6e8db3",
+  "c": 1,
+  "e": "Gabarito: B. 70% de 2,4 milhões são 1,68 milhão, divididos em 3 + 4 + 5 = 12 partes de 140 mil: A recebe 3 · 140 = 420 mil. O restante (720 mil) é dividido igualmente: 240 mil para cada. A recebe 420 + 240 = 660 mil reais."
+ },
+ {
+  "h": "71525947e9e595a55a9658bb7c081806",
+  "c": 0,
+  "e": "Gabarito: A. “Se tomo café, não durmo” equivale à contrapositiva “se durmo, não tomei café” (I). II nega o antecedente e III inverte a condicional; nenhuma das duas decorre logicamente da afirmação."
+ },
+ {
+  "h": "7c50c5d48190adde2a1371916fc07e2b",
+  "c": 0,
+  "e": "Gabarito: A. N deixa resto 4 na divisão por 9 e por 12, então N = 36k + 4: 4, 40, 76, 112 ou 148. Dos que são menores que 150, só 112 é múltiplo de 7 (7 · 16). A soma dos algarismos é 1 + 1 + 2 = 4."
+ },
+ {
+  "h": "72cf920c6e546fee41ba31b9bcd66ac8",
+  "c": 4,
+  "e": "Gabarito: E. O produto só é ímpar quando os dois números são ímpares. A urna A tem 20 ímpares e a B tem 40. Mesmo emparelhando ao máximo ímpar com par, pelo menos 20 + 40 − 50 = 10 pares serão ímpar × ímpar. Logo, no mínimo 10 produtos são ímpares."
+ },
+ {
+  "h": "7d23aba021f7333eee5f1b384d61116f",
+  "c": 0,
+  "e": "Gabarito: A. Com 20% de desconto, 360 vira 288; com o cupom, 268. O imposto de 8% sobre 268 dá 268 · 1,08 = 289,44 reais."
+ },
+ {
+  "h": "4d14c859743c18f01aa798384033603f",
+  "c": 1,
+  "e": "Gabarito: B. O Colégio C tem 120 − 54 = 66 estudantes; com 24 meninas, tem 42 meninos. Como há 50 meninos no total, o Colégio B tem 50 − 42 = 8 meninos."
+ },
+ {
+  "h": "fc65f54abb5072504fd83eb66ff1f3b5",
+  "c": 4,
+  "e": "Gabarito: E. 58 só se escreve como dia × mês por 29 × 2 (29 de fevereiro) ou 2 × 29 (mês 29 não existe). 2058 não é bissexto, então 29/02/2058 não existe. Os outros têm data válida: 54 = 6 × 9, 55 = 5 × 11, 56 = 7 × 8 e 57 = 19 × 3."
+ },
+ {
+  "h": "2b62f80b5a31a15e8fc277a0dc85edb4",
+  "c": 3,
+  "e": "Gabarito: D. Em 120 minutos, com duas crianças jogando por vez, há 120 · 2 = 240 minutos de jogo a distribuir. Divididos igualmente entre 6 crianças, dá 40 minutos para cada uma."
+ },
+ {
+  "h": "6d615d0c0831869fc28dbba4a7082bdf",
+  "c": 4,
+  "e": "Gabarito: E. Na mesma pista e no mesmo tempo, o número de voltas é diretamente proporcional à velocidade média: a 100 km/h foram 45 voltas, então a 180 km/h serão 45 · 180/100 = 81 voltas."
+ },
+ {
+  "h": "15f7b9b2da44441ed3285a59bcb33d43",
+  "c": 4,
+  "e": "Gabarito: E. A sequência é 53 + 7k. Para passar de 1000, 7k > 947, ou seja, k ≥ 136 (com k = 135 o termo é 998). O termo é 53 + 7 · 136 = 1005."
+ },
+ {
+  "h": "084cf86e7119ae76f58dbabd77b25979",
+  "c": 2,
+  "e": "Gabarito: C. A soma é 5 · 20 = 100, e a lista ordenada é x, b, 21, 24, 24 (a moda única 24 aparece duas vezes). Então x + b = 31. Como b não pode ser 21 nem igual a x (senão a moda deixa de ser única), b é no máximo 20, e o menor x é 11."
+ },
+ {
+  "h": "e1886e4cd4b536103107f4bc5498012c",
+  "c": 0,
+  "e": "Gabarito: A. P = (a, a) é equidistante de (1, 4) e (7, 0): (a − 1)² + (a − 4)² = (a − 7)² + a². Simplificando, −10a + 17 = −14a + 49, então a = 8 e P = (8, 8)."
+ },
+ {
+  "h": "52dd0791974666e015c71ac11daa2ddf",
+  "c": 1,
+  "e": "Gabarito: B. Sendo c os acertos, 5c − 2(25 − c) = 69, ou seja, 7c − 50 = 69 e c = 17. Conferindo: 17 · 5 = 85 e 8 erros · 2 = 16; 85 − 16 = 69."
+ },
+ {
+  "h": "c3b201aec44780e88feebc9594b45d5d",
+  "c": 3,
+  "e": "Gabarito: D. Max passa por P a cada 6 minutos e Rubens a cada 10. Os dois estarão juntos em P novamente no menor múltiplo comum de 6 e 10, ou seja, depois de 30 minutos (o sentido das voltas não muda isso)."
+ },
+ {
+  "h": "00772caeb16af6b892cceac232b6d278",
+  "c": 4,
+  "e": "Gabarito: E. Pagando 150 à vista, Joana fica devendo 250 − 150 = 100. Um mês depois paga 150 por essa dívida de 100: os juros foram 50, ou seja, 50% ao mês."
+ },
+ {
+  "h": "88bc449d07f86c8382630ba0991518cd",
+  "c": 2,
+  "e": "Gabarito: C. |3x − 2| < 10 equivale a −10 < 3x − 2 < 10, ou seja, −8/3 < x < 4. Os inteiros nesse intervalo são −2, −1, 0, 1, 2 e 3: 6 valores."
+ },
+ {
+  "h": "378da713850ae0522c984bdd76355ffd",
+  "c": 2,
+  "e": "Gabarito: C. O primeiro algarismo pode ser 3, 4, 5, 6, 7 ou 8 (6 opções), e os demais devem ser diferentes entre si e do primeiro: 9 · 8 · 7 = 504. Total: 6 · 504 = 3024 (o próprio 3000 tem algarismos repetidos e fica de fora)."
+ }
+]

@@ -1,13 +1,43 @@
-import { useEffect, useState, type ReactNode } from 'react'
-import { ArrowRight, BookOpenCheck, CheckCircle2, Sparkles, Target, Trophy } from 'lucide-react'
-import { api, type MateriaResumo, type Plano, type ResumoBanco } from './api'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { ArrowRight, Check } from 'lucide-react'
+import { api, type CertamePublico, type Plano, type ResumoBanco } from './api'
 import { ErrorBanner, Skeleton } from './ui'
 import type { PaginaPublica } from './SiteHeader'
 
 /**
- * Página inicial aberta: apresenta a plataforma para quem chega sem conta e leva
- * direto para a prática gratuita (1 matéria, 10 questões) ou para os planos.
+ * Página inicial aberta.
+ *
+ * Identidade: a folha de prova. O herói é uma questão real da FGV (PC-AM 2022) que o visitante
+ * marca como numa folha de respostas e vê o gabarito comentado — a experiência do produto, não
+ * uma promessa sobre ela. O resto da página é quieto: certames reais vindos da API, como funciona,
+ * planos e dúvidas.
  */
+
+const LETRAS = ['A', 'B', 'C', 'D', 'E']
+
+const AMOSTRA = {
+  origem: 'PC-AM 2022 · FGV · Delegado de Polícia',
+  enunciado:
+    'O princípio da insignificância é admitido na doutrina e na jurisprudência em relação ao delito de',
+  alternativas: ['descaminho.', 'uso de documento falso.', 'supressão de documento.', 'roubo simples.', 'contrabando.'],
+  correta: 0,
+  comentario:
+    'STF e STJ admitem a insignificância no descaminho quando o tributo iludido não passa do patamar que a Fazenda usa para não executar seus créditos. No contrabando ela é afastada, porque o bem protegido inclui saúde e segurança públicas; nos crimes contra a fé pública e no roubo, também não se aplica.',
+}
+
+type Grupo = { titulo: string; teste: (id: string) => boolean }
+const GRUPOS: Grupo[] = [
+  { titulo: 'Segurança pública', teste: (id) => /^(PM|PC|CBM|POLITEC|SSP)-?/.test(id) },
+  { titulo: 'Saúde', teste: (id) => /^(SES|SUSAM|SAUDE|SESAU|SESPA)/.test(id) },
+  { titulo: 'Educação', teste: (id) => id.startsWith('SEDUC') },
+  { titulo: 'Fazenda e controle', teste: (id) => /^(SEFAZ|TCE)/.test(id) },
+  { titulo: 'Justiça, Defensoria e Legislativo', teste: (id) => /^(TJ|DPE|PGE|ALE)/.test(id) },
+  { titulo: 'Conselhos e autarquias', teste: () => true },
+]
+
+const fmt = (n: number) => n.toLocaleString('pt-BR')
+const reais = (centavos: number) => (centavos / 100).toFixed(2).replace('.', ',')
+
 export default function Inicio({
   onNavegar,
   onCriarConta,
@@ -15,433 +45,379 @@ export default function Inicio({
   onNavegar: (pagina: PaginaPublica) => void
   onCriarConta: () => void
 }) {
-  const [materias, setMaterias] = useState<MateriaResumo[]>([])
-  const [planos, setPlanos] = useState<Plano[]>([])
   const [resumo, setResumo] = useState<ResumoBanco | null>(null)
-  const [carregandoMaterias, setCarregandoMaterias] = useState(true)
-  const [erroMaterias, setErroMaterias] = useState(false)
-  const [tentativaMaterias, setTentativaMaterias] = useState(0)
+  const [certames, setCertames] = useState<CertamePublico[] | null>(null)
+  const [erroCertames, setErroCertames] = useState(false)
+  const [tentativa, setTentativa] = useState(0)
+  const [planos, setPlanos] = useState<Plano[]>([])
 
   useEffect(() => {
     let ativo = true
-    setCarregandoMaterias(true)
-    setErroMaterias(false)
-    api.publicoMaterias()
-      .then((lista) => {
-        if (ativo) setMaterias(lista)
-      })
-      .catch(() => {
-        if (ativo) setErroMaterias(true)
-      })
-      .finally(() => {
-        if (ativo) setCarregandoMaterias(false)
-      })
-    api.publicoResumo().then((r) => {
-      if (ativo) setResumo(r)
-    }).catch(() => {
-      if (ativo) setResumo(null)
-    })
-    api.planos().then((lista) => {
-      if (ativo) setPlanos(lista)
-    }).catch(() => {
-      if (ativo) setPlanos([])
-    })
+    setErroCertames(false)
+    api.publicoCertames()
+      .then((lista) => ativo && setCertames(lista))
+      .catch(() => ativo && setErroCertames(true))
+    api.publicoResumo()
+      .then((r) => ativo && setResumo(r))
+      .catch(() => ativo && setResumo(null))
+    api.planos()
+      .then((lista) => ativo && setPlanos(lista))
+      .catch(() => ativo && setPlanos([]))
     return () => {
       ativo = false
     }
-  }, [tentativaMaterias])
+  }, [tentativa])
 
-  const totalQuestoes = resumo?.questoes ?? materias.reduce((soma, m) => soma + m.questoes, 0)
-  const fmt = (n: number) => n.toLocaleString('pt-BR')
-  const pagos = planos.filter((p) => p.pago ?? p.codigo !== 'FREE')
-  const basico =
-    planos.find((p) => p.codigo === 'BASICO') ??
-    planos.find((p) => p.codigo === 'PRO_MENSAL') ??
-    pagos[0]
-  const plus =
-    planos.find((p) => p.codigo === 'PLUS') ??
-    planos.find((p) => p.codigo === 'PRO_ANUAL') ??
-    pagos[1]
+  const porGrupo = useMemo(() => {
+    const restantes = [...(certames ?? [])]
+    return GRUPOS.map((g) => {
+      const itens = restantes.filter((c) => g.teste(c.id))
+      for (const c of itens) restantes.splice(restantes.indexOf(c), 1)
+      return { ...g, itens }
+    }).filter((g) => g.itens.length > 0)
+  }, [certames])
+
+  const basico = planos.find((p) => p.codigo === 'BASICO')
+  const plus = planos.find((p) => p.codigo === 'PLUS')
 
   return (
     <div>
-      {/* ------------------------------------------------------------ hero */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-brand-900 to-brand-800 text-white">
-        <div
-          className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-accent-500/20 blur-3xl"
-          aria-hidden="true"
-        />
-        <div
-          className="pointer-events-none absolute -bottom-32 -left-16 h-80 w-80 rounded-full bg-brand-500/30 blur-3xl"
-          aria-hidden="true"
-        />
-        <div className="qb-container relative py-12 sm:py-16 lg:py-20">
-          <p className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-[11px] font-semibold leading-snug text-accent-200 sm:text-[12px]">
-            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent-400" aria-hidden="true" />
-            <span className="truncate sm:whitespace-normal">
-              Estudo por banca e certame · provas oficiais da FGV
-            </span>
-          </p>
+      {/* ------------------------------------------------------------ herói */}
+      <section className="border-b border-ink-200 bg-surface">
+        <div className="qb-container grid items-center gap-10 py-10 sm:py-14 lg:grid-cols-[1.05fr_1fr] lg:gap-14 lg:py-20">
+          <div className="max-w-xl">
+            <h1 className="qb-display text-[38px] leading-[1.02] text-brand-900 sm:text-[52px] lg:text-[60px]">
+              Treine com a prova que você vai fazer.
+            </h1>
+            <p className="mt-5 max-w-lg text-[16px] leading-relaxed text-ink-600 sm:text-[17px]">
+              Questões de provas oficiais separadas por certame e banca, cada uma com o artigo de lei
+              que resolve. Simulados no formato da prova, materiais do edital e um tutor que explica
+              a questão que está na sua tela.
+            </p>
+            <div className="mt-7 flex flex-col gap-2.5 sm:flex-row sm:gap-3">
+              <button type="button" onClick={() => onNavegar('pratica')} className="qb-btn min-h-12 px-6 text-[15px]">
+                Resolver 10 questões grátis
+              </button>
+              <button type="button" onClick={onCriarConta} className="qb-btn-ghost min-h-12 px-6 text-[15px]">
+                Criar conta
+              </button>
+            </div>
+            <p className="mt-3 text-[13px] text-ink-500">Sem cartão. A prática grátis não pede cadastro.</p>
 
-          <h1 className="mt-4 max-w-3xl text-[30px] font-extrabold leading-[1.15] tracking-tight sm:mt-5 sm:text-4xl lg:text-[44px]">
-            Quebre a banca com{' '}
-            <span className="text-accent-300">
-              {totalQuestoes > 0 ? fmt(totalQuestoes) : 'milhares de'} questões
-            </span>{' '}
-            de prova real e um tutor que explica cada resposta.
-          </h1>
-          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-brand-100 sm:text-base lg:text-[17px]">
-            Provas oficiais da FGV organizadas por certame, questões autorais com comentário
-            fundamentado artigo por artigo, simulados cronometrados e um tutor de IA que responde só
-            sobre a questão da tela.
-          </p>
-
-          <div className="mt-6 flex flex-col gap-2.5 sm:mt-8 sm:flex-row sm:flex-wrap sm:gap-3">
-            <button
-              type="button"
-              onClick={() => onNavegar('pratica')}
-              className="qb-btn-accent w-full text-sm sm:w-auto sm:px-6"
-            >
-              Praticar grátis — 10 questões
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              onClick={() => onNavegar('planos')}
-              className="inline-flex min-h-11 w-full items-center justify-center rounded-xl border border-white/25 bg-white/5 px-6 py-3 text-sm font-bold text-white transition hover:bg-white/10 sm:w-auto"
-            >
-              Ver planos
-            </button>
+            <dl className="mt-9 grid max-w-md grid-cols-3 divide-x divide-ink-200 border-y border-ink-200">
+              <Numero valor={resumo ? fmt(resumo.questoes) : null} rotulo="questões" />
+              <Numero valor={resumo ? fmt(resumo.provasOficiais) : null} rotulo="de provas oficiais" />
+              <Numero valor={certames ? String(certames.length) : null} rotulo="certames" />
+            </dl>
           </div>
 
-          <dl className="mt-8 grid max-w-2xl grid-cols-2 gap-2.5 sm:mt-10 sm:grid-cols-4 sm:gap-4">
-            <Numero valor={totalQuestoes > 0 ? fmt(totalQuestoes) : '—'} rotulo="questões" />
-            <Numero valor={resumo ? fmt(resumo.provasOficiais) : '—'} rotulo="de provas oficiais" />
-            <Numero valor={resumo ? fmt(resumo.comentadas) : '—'} rotulo="comentadas" />
-            <Numero valor={resumo ? fmt(resumo.certames) : '—'} rotulo="certames" />
-          </dl>
+          <FolhaDeProva />
         </div>
       </section>
 
-      {/* ------------------------------------------------------------ materias */}
-      <section className="qb-container py-12 sm:py-14">
+      {/* ------------------------------------------------------------ certames */}
+      <section id="certames" className="qb-container py-14 sm:py-16">
         <div className="max-w-2xl">
-          <h2 className="text-xl font-bold tracking-tight text-ink-900 sm:text-2xl">
-            Escolha uma matéria e comece agora
+          <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">
+            Escolha o seu certame
           </h2>
-          <p className="mt-1.5 text-sm leading-relaxed text-ink-600">
-            Sem cadastro, você pratica uma matéria com 10 questões. Grátis, sem cartão.
+          <p className="mt-2 text-[15px] leading-relaxed text-ink-600">
+            Cada certame tem as matérias do edital, questões no estilo da banca e material de estudo.
+            Os números abaixo são os do banco hoje.
           </p>
         </div>
-        {carregandoMaterias ? (
-          <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3 lg:grid-cols-3" aria-hidden="true">
-            {Array.from({ length: 6 }, (_, i) => (
-              <Skeleton key={i} className="h-[68px] w-full rounded-2xl" />
-            ))}
-          </div>
-        ) : erroMaterias ? (
-          <ErrorBanner className="mt-5" onRetry={() => setTentativaMaterias((n) => n + 1)}>
-            Não foi possível carregar as matérias agora. Você ainda pode começar pela prática
-            gratuita.
+
+        {erroCertames ? (
+          <ErrorBanner className="mt-6" onRetry={() => setTentativa((n) => n + 1)}>
+            Não foi possível carregar os certames agora.
           </ErrorBanner>
-        ) : materias.length ? (
-          <div className="mt-5 grid grid-cols-1 gap-2 sm:grid-cols-2 sm:gap-3 lg:grid-cols-3">
-            {materias.map((m) => (
-              <button
-                key={m.materia}
-                type="button"
-                onClick={() => onNavegar('pratica')}
-                className="qb-card-interactive group flex min-h-14 items-center justify-between gap-3 px-4 py-3 text-left"
-              >
-                <span className="min-w-0">
-                  <span className="block break-words text-[13px] font-semibold text-ink-800 group-hover:text-brand-800">
-                    {m.materia}
-                  </span>
-                  <span className="block text-[11px] font-medium text-ink-500">
-                    {m.questoes} questões
-                  </span>
-                </span>
-                <ArrowRight className="h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
-              </button>
+        ) : certames === null ? (
+          <div className="mt-8 grid gap-6 md:grid-cols-2" aria-hidden="true">
+            {Array.from({ length: 4 }, (_, i) => (
+              <Skeleton key={i} className="h-40 w-full rounded-[14px]" />
             ))}
           </div>
         ) : (
-          <div className="mt-5 rounded-xl border border-dashed border-ink-300 px-4 py-6 text-center text-sm text-ink-500">
-            Nenhuma matéria publicada no momento. A prática gratuita continua disponível.
+          <div className="mt-8 grid gap-x-10 gap-y-9 md:grid-cols-2">
+            {porGrupo.map((g) => (
+              <div key={g.titulo}>
+                <h3 className="border-b-2 border-brand-900 pb-2 text-[17px] font-bold text-brand-900">{g.titulo}</h3>
+                <ul className="divide-y divide-ink-200">
+                  {g.itens.map((c) => (
+                    <li key={c.id} className="flex items-baseline justify-between gap-3 py-2.5">
+                      <span className="min-w-0">
+                        <span className="font-semibold text-ink-900">{c.id}</span>
+                        {c.banca ? <span className="ml-2 text-[13px] text-ink-500">{c.banca}</span> : null}
+                      </span>
+                      <span className="shrink-0 text-[13px] tabular-nums text-ink-600">
+                        {fmt(c.questoes)} questões
+                        {c.materiais > 0 ? <span className="text-ink-400"> / {c.materiais} materiais</span> : null}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </div>
         )}
       </section>
 
       {/* ------------------------------------------------------------ como funciona */}
       <section className="border-y border-ink-200 bg-surface">
-        <div className="qb-container py-12 sm:py-14">
-          <h2 className="text-xl font-bold tracking-tight text-ink-900 sm:text-2xl">Como funciona</h2>
-          <div className="mt-5 grid gap-3 md:grid-cols-3 md:gap-4">
-            <Passo
-              numero="1"
-              icone={<Target className="h-4 w-4" aria-hidden="true" />}
-              titulo="Escolha o foco"
-              texto="Filtre por banca, certame, matéria e assunto. São 524 assuntos mapeados do edital."
-            />
-            <Passo
-              numero="2"
-              icone={<BookOpenCheck className="h-4 w-4" aria-hidden="true" />}
-              titulo="Responda e entenda"
-              texto="Errou? O comentário mostra o artigo, o inciso e por que os distratores estão errados."
-            />
-            <Passo
-              numero="3"
-              icone={<Sparkles className="h-4 w-4" aria-hidden="true" />}
-              titulo="Feche a lacuna"
-              texto="No Plus, peça ao tutor uma explicação diferente da mesma questão, quantas vezes precisar."
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* ------------------------------------------------------------ diferenciais */}
-      <section className="qb-container py-12 sm:py-14">
-        <h2 className="text-xl font-bold tracking-tight text-ink-900 sm:text-2xl">
-          Por que estudar no QB Concurso
-        </h2>
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 sm:gap-4">
-          <Diferencial
-            titulo="Comentário com fundamento literal"
-            texto="Cada questão tem o artigo de lei ou item do edital que resolve. Nada de doutrina solta."
-          />
-          <Diferencial
-            titulo="Procedência sempre visível"
-            texto="Você sabe se está treinando prova real da banca ou questão autoral no mesmo estilo."
-          />
-          <Diferencial
-            titulo="Tutor com IA focado na questão"
-            texto="No plano Plus, o tutor responde sobre a questão da tela e é proibido de inventar artigo ou súmula."
-          />
-          <Diferencial
-            titulo="Simulado e evolução"
-            texto="Prova cronometrada com o mesmo formato da banca e gráfico de desempenho por matéria."
-          />
-        </div>
-      </section>
-
-      {/* ------------------------------------------------------------ para quem */}
-      <section className="qb-container py-12 sm:py-14">
-        <div className="max-w-2xl">
-          <h2 className="text-xl font-bold tracking-tight text-ink-900 sm:text-2xl">
-            Para quem é o QB Concurso
-          </h2>
-          <p className="mt-1.5 text-sm leading-relaxed text-ink-600">
-            Conteúdo separado por edital e no estilo da banca de cada prova.
-          </p>
-        </div>
-        <div className="mt-5 grid gap-3 md:grid-cols-3 md:gap-4">
-          <Certame
-            nome="PM-AM — Soldado"
-            banca="FGV"
-            texto="Português, RLM, Informática, Direito Constitucional, Legislação Institucional, História e Geografia do Amazonas."
-          />
-          <Certame
-            nome="PC-AM — Investigador"
-            banca="FGV"
-            texto="Direito Penal e Processual Penal, Administrativo, Constitucional, Português, RLM, Informática, Administração e Contabilidade."
-          />
-          <Certame
-            nome="CREA-AM"
-            banca="ACCESS"
-            texto="Lei 5.194/66, Lei 6.496/77, resoluções do CONFEA e Regimento Interno, com material de estudo e questões autorais."
-          />
+        <div className="qb-container py-14 sm:py-16">
+          <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">Como funciona</h2>
+          <ol className="mt-8 grid gap-8 md:grid-cols-4 md:gap-6">
+            <Passo n={1} titulo="Escolha o certame" texto="O filtro já traz as matérias do edital e a banca da prova." />
+            <Passo n={2} titulo="Resolva e confira" texto="Errou? O comentário mostra o artigo, o inciso e por que cada distrator está errado." />
+            <Passo n={3} titulo="Revise o que errou" texto="Mapas mentais, PDFs do material e o tutor para explicar de outro jeito." />
+            <Passo n={4} titulo="Faça o simulado" texto="Prova cronometrada no formato da banca e evolução por matéria." />
+          </ol>
         </div>
       </section>
 
       {/* ------------------------------------------------------------ planos */}
-      <section className="border-y border-ink-200 bg-brand-50/60">
-        <div className="qb-container py-12 sm:py-14">
-          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-end sm:justify-between">
-            <div>
-              <h2 className="text-xl font-bold tracking-tight text-ink-900 sm:text-2xl">Planos</h2>
-              <p className="mt-1 text-sm leading-relaxed text-ink-600">
-                Comece grátis. Assine quando quiser responder sem limite.
-              </p>
-            </div>
-            <button type="button" onClick={() => onNavegar('planos')} className="qb-btn-ghost text-[13px]">
-              Ver detalhes
-            </button>
+      <section className="qb-container py-14 sm:py-16">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">Planos</h2>
+            <p className="mt-2 text-[15px] text-ink-600">Comece grátis. Cancele quando quiser.</p>
           </div>
+          <button type="button" onClick={() => onNavegar('planos')} className="qb-link text-[14px]">
+            Comparar planos em detalhe
+          </button>
+        </div>
 
-          <div className="mt-5 grid gap-3 md:grid-cols-3 md:gap-4">
-            <div className="qb-card flex flex-col p-5">
-              <h3 className="text-sm font-bold text-ink-900">Grátis</h3>
-              <p className="mt-2 text-2xl font-extrabold text-ink-900">R$ 0</p>
-              <ul className="mt-3 space-y-1.5 text-sm text-ink-600">
-                <li>• 20 questões por dia após criar a conta</li>
-                <li>• prática aberta: 1 matéria, 10 questões</li>
-                <li>• comentário e gabarito</li>
-              </ul>
-              <button type="button" onClick={onCriarConta} className="qb-btn mt-4 w-full">
-                Criar conta
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
+          <PlanoCard
+            nome="Gratuito"
+            preco="R$ 0"
+            itens={['20 questões por dia com comentário', 'Todos os certames para conhecer', 'Evolução do seu desempenho']}
+            acao="Criar conta grátis"
+            onAcao={onCriarConta}
+          />
+          {basico ? (
+            <PlanoCard
+              nome={basico.nome}
+              preco={`R$ ${reais(basico.valorCentavos)}`}
+              periodo="/mês"
+              itens={['Questões sem limite', '1 certame com material e simulados', 'PDF e mapa mental dos materiais']}
+              acao="Assinar o Básico"
+              onAcao={onCriarConta}
+            />
+          ) : null}
+          {plus ? (
+            <PlanoCard
+              destaque
+              nome={plus.nome}
+              preco={`R$ ${reais(plus.valorCentavos)}`}
+              periodo="/mês"
+              itens={['Tudo do Básico', 'Até 3 certames', 'Tutor de IA com cota diária']}
+              acao="Assinar o Plus"
+              onAcao={onCriarConta}
+            />
+          ) : null}
+        </div>
+        <p className="mt-4 text-[13px] text-ink-500">
+          Pagamento por Pix ou cartão, processado pelo Asaas. Arrependimento em até 7 dias com
+          reembolso integral.
+        </p>
+      </section>
+
+      {/* ------------------------------------------------------------ dúvidas */}
+      <section className="border-t border-ink-200 bg-surface">
+        <div className="qb-container grid gap-10 py-14 sm:py-16 lg:grid-cols-[1fr_2fr]">
+          <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">Dúvidas frequentes</h2>
+          <div className="divide-y divide-ink-200 border-y border-ink-200">
+            <Pergunta pergunta="As questões são de provas reais?">
+              A maior parte vem de cadernos oficiais, com banca, ano, órgão e cargo identificados. As
+              questões autorais aparecem marcadas como “Autoral” e sempre trazem o fundamento legal.
+            </Pergunta>
+            <Pergunta pergunta="O que o plano gratuito inclui?">
+              20 questões por dia com gabarito e comentário, em qualquer certame, e o acompanhamento
+              da sua evolução. Sem cartão.
+            </Pergunta>
+            <Pergunta pergunta="Como funciona o tutor de IA?">
+              No Plus, o tutor responde sobre a questão que está na tela, com foco na letra da lei. Ele
+              pode errar: o comentário e o fundamento continuam sendo a referência.
+            </Pergunta>
+            <Pergunta pergunta="Posso cancelar e pedir reembolso?">
+              Pode. Em até 7 dias do pagamento o reembolso é integral. Depois disso, o cancelamento
+              interrompe as próximas cobranças e o acesso segue até o fim do período pago.
+            </Pergunta>
+            <Pergunta pergunta="Encontrei um erro numa questão. E agora?">
+              Use “Reportar erro” logo abaixo do comentário. A questão entra na fila de revisão.
+            </Pergunta>
+          </div>
+        </div>
+      </section>
+
+      {/* ------------------------------------------------------------ chamada final */}
+      <section className="bg-brand-900 text-white">
+        <div className="qb-container flex flex-col gap-6 py-12 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="qb-display text-[26px] leading-tight sm:text-[30px]">Faça as primeiras 10 agora.</h2>
+            <p className="mt-1.5 text-[15px] text-brand-200">Sem cadastro. Se gostar, a conta guarda o seu progresso.</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => onNavegar('pratica')}
+            className="qb-btn-accent min-h-12 shrink-0 px-6 text-[15px]"
+          >
+            Começar a prática
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </button>
+        </div>
+      </section>
+    </div>
+  )
+}
+
+/** Questão real marcada como numa folha de respostas: a marca preenche a bolha e revela o gabarito. */
+function FolhaDeProva() {
+  const [marcada, setMarcada] = useState<number | null>(null)
+  const respondeu = marcada !== null
+  const acertou = marcada === AMOSTRA.correta
+
+  return (
+    <figure className="qb-folha relative mx-auto w-full max-w-[520px]" aria-label="Exemplo de questão comentada">
+      <div className="rounded-[14px] border border-ink-300 bg-white p-5 shadow-pop sm:p-7">
+        <figcaption className="flex items-center justify-between gap-3 border-b border-dashed border-ink-300 pb-3 text-[12px] text-ink-500">
+          <span>{AMOSTRA.origem}</span>
+          <span className="font-semibold text-ink-700">Questão 1</span>
+        </figcaption>
+        <p className="mt-4 text-[15.5px] leading-relaxed text-ink-900">{AMOSTRA.enunciado}</p>
+
+        <ul className="mt-4 space-y-1.5" role="radiogroup" aria-label="Alternativas">
+          {AMOSTRA.alternativas.map((alt, i) => {
+            const certa = respondeu && i === AMOSTRA.correta
+            const errada = respondeu && i === marcada && !acertou
+            return (
+              <li key={alt}>
+                <button
+                  type="button"
+                  role="radio"
+                  aria-checked={marcada === i}
+                  disabled={respondeu}
+                  onClick={() => setMarcada(i)}
+                  className={`group flex w-full items-center gap-3 rounded-lg px-2 py-1.5 text-left text-[15px] transition-colors ${
+                    respondeu ? 'cursor-default' : 'hover:bg-brand-50'
+                  } ${certa ? 'bg-ok-50' : ''} ${errada ? 'bg-err-50' : ''}`}
+                >
+                  <span
+                    aria-hidden="true"
+                    className={`qb-bolha ${marcada === i ? 'qb-bolha-marcada' : ''} ${certa ? 'qb-bolha-certa' : ''} ${errada ? 'qb-bolha-errada' : ''}`}
+                  >
+                    {LETRAS[i]}
+                  </span>
+                  <span className="text-ink-800">{alt}</span>
+                </button>
+              </li>
+            )
+          })}
+        </ul>
+
+        <div aria-live="polite">
+          {respondeu ? (
+            <div className="mt-5 border-t border-ink-200 pt-4">
+              <p className={`flex items-center gap-1.5 text-[14px] font-bold ${acertou ? 'text-ok-700' : 'text-err-700'}`}>
+                {acertou ? <Check className="h-4 w-4" aria-hidden="true" /> : null}
+                {acertou ? 'Você acertou.' : `Gabarito: ${LETRAS[AMOSTRA.correta]}.`}
+              </p>
+              <p className="mt-2 text-[14px] leading-relaxed text-ink-700">{AMOSTRA.comentario}</p>
+              <button type="button" onClick={() => setMarcada(null)} className="qb-link mt-3 text-[13px]">
+                Marcar de novo
               </button>
             </div>
-
-            {basico ? (
-              <div className="qb-card flex flex-col p-5">
-                <div className="flex items-center justify-between gap-2">
-                  <h3 className="text-sm font-bold text-ink-900">{basico.nome}</h3>
-                  <span className="qb-chip bg-ink-100 text-ink-600">1 certame</span>
-                </div>
-                <p className="mt-2 break-words text-2xl font-extrabold text-brand-800">
-                  R$ {(basico.valorCentavos / 100).toFixed(2).replace('.', ',')}
-                  <span className="text-sm font-semibold text-ink-500">/mês</span>
-                </p>
-                <ul className="mt-3 space-y-1.5 text-sm text-ink-600">
-                  <li>• 1 certame contratado</li>
-                  <li>• questões e materiais do certame</li>
-                  <li>• Tutor de IA no Plus</li>
-                </ul>
-                <button type="button" onClick={onCriarConta} className="qb-btn-ghost mt-4 w-full">
-                  Assinar o Básico
-                </button>
-              </div>
-            ) : null}
-
-            {plus ? (
-              <div className="qb-card flex flex-col p-5 ring-2 ring-brand-600">
-                <div className="flex items-center justify-between gap-2">
-                  <h3 className="text-sm font-bold text-ink-900">{plus.nome}</h3>
-                  <span className="qb-chip bg-brand-700 text-white">recomendado</span>
-                </div>
-                <p className="mt-2 break-words text-2xl font-extrabold text-brand-800">
-                  R$ {(plus.valorCentavos / 100).toFixed(2).replace('.', ',')}
-                  <span className="text-sm font-semibold text-ink-500">/mês</span>
-                </p>
-                <ul className="mt-3 space-y-1.5 text-sm text-ink-600">
-                  <li>• até 3 certames no escopo</li>
-                  <li>• Tutor de IA com cota diária</li>
-                  <li>• questões e materiais dos certames</li>
-                </ul>
-                <button type="button" onClick={onCriarConta} className="qb-btn mt-4 w-full">
-                  Assinar o Plus
-                </button>
-              </div>
-            ) : null}
-          </div>
+          ) : (
+            <p className="mt-5 border-t border-ink-200 pt-4 text-[13px] text-ink-500">
+              Marque uma alternativa para ver o gabarito comentado.
+            </p>
+          )}
         </div>
-      </section>
-
-      {/* ------------------------------------------------------------ faq */}
-      <section className="border-t border-ink-200 bg-surface">
-        <div className="qb-container py-12 sm:py-14">
-          <h2 className="text-xl font-bold tracking-tight text-ink-900 sm:text-2xl">
-            Perguntas frequentes
-          </h2>
-          <div className="mt-5 grid gap-3 md:grid-cols-2">
-            <Pergunta
-              pergunta="O que é o QB Concurso?"
-              resposta="Plataforma de questões comentadas para PM-AM, PC-AM e CREA-AM, organizada por banca e assunto, com fundamento legal."
-            />
-            <Pergunta
-              pergunta="O plano gratuito inclui o quê?"
-              resposta="20 questões por dia com comentário e gabarito, além da prática aberta sem cadastro."
-            />
-            <Pergunta
-              pergunta="Tem tutor de IA?"
-              resposta="Sim, no plano Plus: ele responde dúvidas sobre a questão em estudo, com foco na letra da lei."
-            />
-            <Pergunta
-              pergunta="Como é o pagamento?"
-              resposta="Asaas (Pix ou cartão de crédito); o acesso ao plano é liberado automaticamente após a confirmação."
-            />
-          </div>
-        </div>
-      </section>
-
-      {/* ------------------------------------------------------------ CTA final */}
-      <section className="qb-container py-14 text-center sm:py-16">
-        <h2 className="text-2xl font-extrabold tracking-tight text-ink-900 sm:text-3xl">
-          Pronto para quebrar essa banca?
-        </h2>
-        <p className="mx-auto mt-2 max-w-xl text-sm leading-relaxed text-ink-600">
-          Faça as primeiras 10 questões agora, sem cadastro. Se gostar, crie a conta e continue de
-          onde parou.
-        </p>
-        <div className="mt-6 flex flex-col justify-center gap-2.5 sm:flex-row">
-          <button type="button" onClick={() => onNavegar('pratica')} className="qb-btn w-full sm:w-auto sm:px-6">
-            Praticar grátis
-          </button>
-          <button type="button" onClick={onCriarConta} className="qb-btn-ghost w-full sm:w-auto sm:px-6">
-            Criar conta
-          </button>
-        </div>
-      </section>
-    </div>
+      </div>
+    </figure>
   )
 }
 
-function Numero({ valor, rotulo }: { valor: string; rotulo: string }) {
+function Numero({ valor, rotulo }: { valor: string | null; rotulo: string }) {
   return (
-    <div className="rounded-xl border border-white/15 bg-white/5 px-3.5 py-3">
-      <dt className="text-[10px] font-semibold uppercase tracking-wide text-brand-200 sm:text-[11px]">
-        {rotulo}
-      </dt>
-      <dd className="mt-0.5 text-lg font-extrabold text-white sm:text-xl">{valor}</dd>
+    <div className="px-3 py-3 first:pl-0">
+      <dd className="qb-display text-[24px] leading-none tabular-nums text-brand-900">
+        {valor ?? <Skeleton className="inline-block h-6 w-14 align-middle" />}
+      </dd>
+      <dt className="mt-1 text-[12px] text-ink-500">{rotulo}</dt>
     </div>
   )
 }
 
-function Passo({
-  numero,
-  icone,
-  titulo,
-  texto,
+function Passo({ n, titulo, texto }: { n: number; titulo: string; texto: string }) {
+  return (
+    <li>
+      <span className="qb-bolha qb-bolha-marcada" aria-hidden="true">
+        {n}
+      </span>
+      <h3 className="mt-3 text-[17px] font-bold text-ink-900">{titulo}</h3>
+      <p className="mt-1 text-[14.5px] leading-relaxed text-ink-600">{texto}</p>
+    </li>
+  )
+}
+
+function PlanoCard({
+  nome,
+  preco,
+  periodo,
+  itens,
+  acao,
+  onAcao,
+  destaque = false,
 }: {
-  numero: string
-  icone: ReactNode
-  titulo: string
-  texto: string
+  nome: string
+  preco: string
+  periodo?: string
+  itens: string[]
+  acao: string
+  onAcao: () => void
+  destaque?: boolean
 }) {
   return (
-    <div className="qb-card p-5">
-      <div className="flex items-center gap-2">
-        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-brand-700 text-sm font-bold text-white">
-          {numero}
+    <div
+      className={`flex flex-col rounded-[14px] border bg-surface p-6 ${
+        destaque ? 'border-brand-700 ring-1 ring-brand-700' : 'border-ink-200'
+      }`}
+    >
+      <div className="flex items-center justify-between gap-2">
+        <h3 className="text-[17px] font-bold text-ink-900">{nome}</h3>
+        {destaque ? <span className="qb-chip bg-accent-100 text-accent-800">Inclui o tutor</span> : null}
+      </div>
+      <p className="mt-3">
+        <span className="qb-display text-[34px] leading-none text-brand-900">{preco}</span>
+        {periodo ? <span className="ml-1 text-[14px] text-ink-500">{periodo}</span> : null}
+      </p>
+      <ul className="mt-5 flex-1 space-y-2 text-[14.5px] text-ink-700">
+        {itens.map((item) => (
+          <li key={item} className="flex gap-2">
+            <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-600" aria-hidden="true" />
+            {item}
+          </li>
+        ))}
+      </ul>
+      <button type="button" onClick={onAcao} className={`${destaque ? 'qb-btn' : 'qb-btn-ghost'} mt-6 w-full`}>
+        {acao}
+      </button>
+    </div>
+  )
+}
+
+function Pergunta({ pergunta, children }: { pergunta: string; children: ReactNode }) {
+  return (
+    <details className="group py-4">
+      <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[16px] font-semibold text-ink-900">
+        {pergunta}
+        <span aria-hidden="true" className="text-xl leading-none text-brand-600 transition-transform group-open:rotate-45">
+          +
         </span>
-        <span className="text-brand-700">{icone}</span>
-      </div>
-      <h3 className="mt-3 text-sm font-bold text-ink-900">{titulo}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-ink-600">{texto}</p>
-    </div>
-  )
-}
-
-function Diferencial({ titulo, texto }: { titulo: string; texto: string }) {
-  return (
-    <div className="qb-card flex gap-3 p-5">
-      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-ok-600" aria-hidden="true" />
-      <div className="min-w-0">
-        <h3 className="text-sm font-bold text-ink-900">{titulo}</h3>
-        <p className="mt-1 text-sm leading-relaxed text-ink-600">{texto}</p>
-      </div>
-    </div>
-  )
-}
-
-function Certame({ nome, banca, texto }: { nome: string; banca: string; texto: string }) {
-  return (
-    <div className="qb-card p-5">
-      <div className="flex flex-wrap items-center gap-2">
-        <Trophy className="h-4 w-4 text-accent-700" aria-hidden="true" />
-        <h3 className="min-w-0 break-words text-sm font-bold text-ink-900">{nome}</h3>
-        <span className="qb-chip bg-accent-100 text-accent-800">{banca}</span>
-      </div>
-      <p className="mt-2 text-sm leading-relaxed text-ink-600">{texto}</p>
-    </div>
-  )
-}
-
-function Pergunta({ pergunta, resposta }: { pergunta: string; resposta: string }) {
-  return (
-    <div className="rounded-[16px] border border-ink-200 bg-white p-4">
-      <h3 className="text-sm font-bold text-ink-900">{pergunta}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-ink-600">{resposta}</p>
-    </div>
+      </summary>
+      <p className="mt-2 max-w-2xl text-[15px] leading-relaxed text-ink-600">{children}</p>
+    </details>
   )
 }

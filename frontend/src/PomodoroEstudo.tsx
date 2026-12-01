@@ -104,7 +104,7 @@ export default function PomodoroEstudo({
           <span className="h-2.5 w-2.5 rounded-full bg-current" aria-hidden="true" />
         </span>
         <div>
-          <p className="text-[10px] font-bold uppercase tracking-[0.1em] text-ink-500">{rotulo}</p>
+          <p className="text-[10px] font-bold tracking-[0.1em] text-ink-500">{rotulo}</p>
           <p
             className="mt-0.5 font-mono text-xl font-bold tabular-nums text-brand-800"
             role="timer"

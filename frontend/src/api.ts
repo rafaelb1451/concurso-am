@@ -11,11 +11,21 @@ export class ApiError extends Error {
   }
 }
 
+/**
+ * A sessão do navegador vive num cookie HttpOnly (o script da página não enxerga o token).
+ * O cabeçalho X-QB identifica as chamadas do próprio app (proteção contra CSRF no servidor).
+ * O token antigo do localStorage, se ainda existir, é enviado uma vez: o servidor responde
+ * gravando o cookie, e o App apaga a cópia local (migração sem deslogar ninguém).
+ */
+export const TOKEN_LEGADO = 'qb_token'
+
+function cabecalhos(extra: Record<string, string> = {}): Record<string, string> {
+  const legado = localStorage.getItem(TOKEN_LEGADO)
+  return { 'X-QB': '1', ...(legado ? { Authorization: `Bearer ${legado}` } : {}), ...extra }
+}
+
 async function get<T>(url: string): Promise<T> {
-  const token = localStorage.getItem('qb_token')
-  const response = token
-    ? await fetch(`${BASE}${url}`, { headers: { Authorization: `Bearer ${token}` } })
-    : await fetch(`${BASE}${url}`)
+  const response = await fetch(`${BASE}${url}`, { headers: cabecalhos(), credentials: 'same-origin' })
   if (!response.ok) {
     const corpo = (await response.json().catch(() => null)) as { message?: string } | null
     throw new ApiError(response.status, corpo?.message ?? `Falha ao buscar ${url}`)
@@ -29,10 +39,7 @@ async function get<T>(url: string): Promise<T> {
  * propagada para a UI exibir um erro amigável.
  */
 async function getBlob(url: string, fallback: string): Promise<Blob> {
-  const token = localStorage.getItem('qb_token')
-  const response = token
-    ? await fetch(`${BASE}${url}`, { headers: { Authorization: `Bearer ${token}` } })
-    : await fetch(`${BASE}${url}`)
+  const response = await fetch(`${BASE}${url}`, { headers: cabecalhos(), credentials: 'same-origin' })
   const tipo = response.headers?.get?.('content-type') ?? ''
 
   if (!response.ok) {
@@ -55,13 +62,10 @@ async function getBlob(url: string, fallback: string): Promise<Blob> {
 }
 
 async function enviar<T>(url: string, metodo: 'POST' | 'PUT', body: unknown): Promise<T> {
-  const token = localStorage.getItem('qb_token')
   const response = await fetch(`${BASE}${url}`, {
     method: metodo,
-    headers: {
-      'Content-Type': 'application/json',
-      ...(token ? { Authorization: `Bearer ${token}` } : {}),
-    },
+    headers: cabecalhos({ 'Content-Type': 'application/json' }),
+    credentials: 'same-origin',
     body: JSON.stringify(body),
   })
   if (!response.ok) {
@@ -73,10 +77,10 @@ async function enviar<T>(url: string, metodo: 'POST' | 'PUT', body: unknown): Pr
 }
 
 async function remover<T>(url: string): Promise<T> {
-  const token = localStorage.getItem('qb_token')
   const response = await fetch(`${BASE}${url}`, {
     method: 'DELETE',
-    headers: token ? { Authorization: `Bearer ${token}` } : {},
+    headers: cabecalhos(),
+    credentials: 'same-origin',
   })
   if (!response.ok) {
     const erro = (await response.json().catch(() => null)) as { message?: string } | null
@@ -318,6 +322,14 @@ export interface ResumoBanco {
   certames: number
 }
 
+/** Certame pronto (com material ou banco próprio), para a landing. */
+export interface CertamePublico {
+  id: string
+  questoes: number
+  materiais: number
+  banca: string | null
+}
+
 export interface QuestaoPublica {
   id: number
   materia: string
@@ -362,6 +374,7 @@ export const api = {
   // ---------------------------------------------------------------- pratica gratis
   publicoMaterias: () => get<MateriaResumo[]>('/publico/materias'),
   publicoResumo: () => get<ResumoBanco>('/publico/resumo'),
+  publicoCertames: () => get<CertamePublico[]>('/publico/certames'),
   publicoQuestoes: (materia: string, quantidade = 10) =>
     get<QuestaoPublica[]>('/publico/questoes' + qs({ materia, quantidade })),
   publicoResponder: (questaoId: number, alternativa: number) =>

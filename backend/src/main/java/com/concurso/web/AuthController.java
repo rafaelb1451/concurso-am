@@ -14,7 +14,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestAttribute;
 import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
@@ -47,25 +46,36 @@ public class AuthController {
     @PostMapping("/cadastro")
     @ResponseStatus(HttpStatus.CREATED)
     public Dtos.AuthView cadastrar(@Valid @RequestBody Dtos.CadastroRequest request,
-                                   jakarta.servlet.http.HttpServletRequest requisicao) {
+                                   jakarta.servlet.http.HttpServletRequest requisicao,
+                                   jakarta.servlet.http.HttpServletResponse resposta) {
         limiter.exigir("cadastro:" + ClienteIp.de(requisicao), 5);
-        return auth.cadastrar(request.nome(), request.email(), request.senha(),
-                request.aceitouTermos(), request.aceitouPrivacidade());
+        return comCookie(auth.cadastrar(request.nome(), request.email(), request.senha(),
+                request.aceitouTermos(), request.aceitouPrivacidade()), requisicao, resposta);
+    }
+
+    private static Dtos.AuthView comCookie(Dtos.AuthView view, jakarta.servlet.http.HttpServletRequest req,
+                                           jakarta.servlet.http.HttpServletResponse res) {
+        if (view != null && view.token() != null) {
+            SessaoCookie.gravar(req, res, view.token());
+        }
+        return view;
     }
 
     /** Login ou cadastro via Google: recebe o ID token do Google e devolve a sessao. */
     @PostMapping("/google")
     public Dtos.AuthView google(@Valid @RequestBody Dtos.GoogleRequest request,
-                                jakarta.servlet.http.HttpServletRequest requisicao) {
+                                jakarta.servlet.http.HttpServletRequest requisicao,
+                                jakarta.servlet.http.HttpServletResponse resposta) {
         limiter.exigir("google:" + ClienteIp.de(requisicao), 20);
-        return auth.entrarComGoogle(google.verificar(request.credential()));
+        return comCookie(auth.entrarComGoogle(google.verificar(request.credential())), requisicao, resposta);
     }
 
     @PostMapping("/login")
     public Dtos.AuthView login(@Valid @RequestBody Dtos.LoginRequest request,
-                               jakarta.servlet.http.HttpServletRequest requisicao) {
+                               jakarta.servlet.http.HttpServletRequest requisicao,
+                               jakarta.servlet.http.HttpServletResponse resposta) {
         limiter.exigir("login:" + ClienteIp.de(requisicao), 10);
-        return auth.login(request.email(), request.senha());
+        return comCookie(auth.login(request.email(), request.senha()), requisicao, resposta);
     }
 
     @PostMapping("/verificar-email")
@@ -103,9 +113,10 @@ public class AuthController {
     }
 
     @PostMapping("/logout")
-    public Map<String, Object> logout(
-            @RequestHeader(value = "Authorization", required = false) String authorization) {
-        auth.logout(extrairToken(authorization));
+    public Map<String, Object> logout(jakarta.servlet.http.HttpServletRequest requisicao,
+                                      jakarta.servlet.http.HttpServletResponse resposta) {
+        auth.logout(SessaoCookie.token(requisicao));
+        SessaoCookie.apagar(requisicao, resposta);
         return Map.of("ok", true);
     }
 
@@ -141,11 +152,13 @@ public class AuthController {
     public Map<String, Object> excluir(
             @Valid @RequestBody Dtos.ConfirmarSenhaRequest request,
             @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId,
-            @RequestHeader(value = "Authorization", required = false) String authorization) {
+            jakarta.servlet.http.HttpServletRequest requisicao,
+            jakarta.servlet.http.HttpServletResponse resposta) {
         limiter.exigir("excluir-conta:" + usuarioId, 3);
         auth.excluirConta(usuarioId, request.senha(), request.credential());
         reportes.anonimizar(usuarioId);
-        auth.logout(extrairToken(authorization));
+        auth.logout(SessaoCookie.token(requisicao));
+        SessaoCookie.apagar(requisicao, resposta);
         return Map.of("ok", true);
     }
 
@@ -159,19 +172,16 @@ public class AuthController {
      */
     @DeleteMapping("/conta")
     public Map<String, Object> excluirConta(
-            @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
+            @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId,
+            jakarta.servlet.http.HttpServletRequest requisicao,
+            jakarta.servlet.http.HttpServletResponse resposta) {
         limiter.exigir("excluir-conta:" + usuarioId, 3);
         exclusao.excluir(usuarioId);
+        SessaoCookie.apagar(requisicao, resposta);
         reportes.anonimizar(usuarioId);
         return Map.of("ok", true);
     }
 
-    private static String extrairToken(String authorization) {
-        if (authorization != null && authorization.regionMatches(true, 0, "Bearer ", 0, 7)) {
-            return authorization.substring(7).trim();
-        }
-        return null;
-    }
 
     @ExceptionHandler(com.concurso.service.AuthException.class)
     public ResponseEntity<Map<String, String>> erroDeAutenticacao(com.concurso.service.AuthException ex) {

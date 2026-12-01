@@ -379,7 +379,7 @@ export default function Certames({
                 <span className={`qb-chip ${corCategoria(material.categoria)}`}>
                   {rotuloCategoria(material.categoria)}
                 </span>
-                <span className="text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-500">
+                <span className="text-[11px] font-semibold text-ink-500">
                   Material de estudo · {concursoDoMaterial}
                 </span>
               </div>
@@ -543,7 +543,7 @@ export default function Certames({
           <div className="bg-gradient-to-b from-brand-50/70 to-surface px-4 py-5 sm:px-6 sm:py-6">
             <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
               <div className="min-w-0">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-500">Certame</p>
+                <p className="text-[11px] font-semibold text-ink-500">Certame</p>
                 <h1 className="mt-1 break-words text-2xl font-bold tracking-tight text-ink-900">
                   {selecionado}
                 </h1>
@@ -705,7 +705,7 @@ export default function Certames({
             >
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
-                  <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-ink-500">Certame</p>
+                  <p className="text-[10px] font-bold text-ink-500">Certame</p>
                   <h2 className="mt-1 break-words text-lg font-bold tracking-tight text-ink-900 group-hover:text-brand-800">
                     {concurso.id}
                   </h2>
@@ -718,7 +718,7 @@ export default function Certames({
               <div className="mt-4 flex items-end justify-between gap-3">
                 <div>
                   <p className="text-2xl font-bold leading-none text-ink-900">{concurso.total}</p>
-                  <p className="mt-1 text-[11px] font-medium uppercase tracking-[0.08em] text-ink-500">
+                  <p className="mt-1 text-[11px] font-medium text-ink-500">
                     questões
                   </p>
                 </div>
@@ -726,7 +726,7 @@ export default function Certames({
                   <p className="text-sm font-bold leading-none text-accent-800">
                     {quantidade === undefined ? '…' : quantidade === 0 ? '—' : quantidade}
                   </p>
-                  <p className="mt-1 text-[11px] font-medium uppercase tracking-[0.08em] text-ink-500">
+                  <p className="mt-1 text-[11px] font-medium text-ink-500">
                     {quantidade === 1 ? 'material' : 'materiais'}
                   </p>
                 </div>
@@ -765,7 +765,7 @@ export default function Certames({
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="min-w-0">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.12em] text-ink-500">
+                    <p className="text-[10px] font-bold text-ink-500">
                       Certame bloqueado
                     </p>
                     <h3 className="mt-1 break-words text-lg font-bold tracking-tight text-ink-700">
@@ -780,7 +780,7 @@ export default function Certames({
                 <div className="mt-4 flex items-end justify-between gap-3">
                   <div>
                     <p className="text-2xl font-bold leading-none text-ink-600">{concurso.total}</p>
-                    <p className="mt-1 text-[11px] font-medium uppercase tracking-[0.08em] text-ink-500">
+                    <p className="mt-1 text-[11px] font-medium text-ink-500">
                       questões
                     </p>
                   </div>

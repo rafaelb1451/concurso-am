@@ -146,7 +146,7 @@ export function AppHeader({
               QB Concurso
             </span>
             <span className="hidden truncate text-[11px] font-medium text-ink-500 sm:block">
-              Quebrando a Banca · estudo por banca e certame
+              Quebrando a Banca
             </span>
           </span>
         </button>
@@ -391,7 +391,7 @@ function Metrica({ valor, rotulo, destaque }: { valor: string; rotulo: string; d
       >
         {valor}
       </p>
-      <p className="mt-1 text-[10px] font-medium uppercase tracking-[0.08em] text-ink-500">{rotulo}</p>
+      <p className="mt-1 text-[10px] font-medium text-ink-500">{rotulo}</p>
     </div>
   )
 }

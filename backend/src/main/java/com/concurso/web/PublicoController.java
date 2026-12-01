@@ -35,9 +35,15 @@ public class PublicoController {
     private final QuestionRepository questoes;
     private final RateLimiter limiter;
     private final com.concurso.service.DiagnosticoService diagnostico;
+    private final com.concurso.service.QuestaoService catalogo;
+    private final com.concurso.repo.MaterialEstudoRepository materiais;
 
     public PublicoController(QuestionRepository questoes, RateLimiter limiter,
-                             com.concurso.service.DiagnosticoService diagnostico) {
+                             com.concurso.service.DiagnosticoService diagnostico,
+                             com.concurso.service.QuestaoService catalogo,
+                             com.concurso.repo.MaterialEstudoRepository materiais) {
+        this.catalogo = catalogo;
+        this.materiais = materiais;
         this.questoes = questoes;
         this.limiter = limiter;
         this.diagnostico = diagnostico;
@@ -65,8 +71,46 @@ public class PublicoController {
         r.put("provasOficiais", questoes.countByAtivaTrueAndOrigem(com.concurso.domain.Origem.PROVA));
         r.put("comentadas", questoes.countComentadasAtivas());
         r.put("assuntos", questoes.countAssuntosAtivos());
-        r.put("certames", questoes.countCertamesAtivos());
+        r.put("certames", certames().size());
         return r;
+    }
+
+    /** "Guia de estudo — PC-PA (banca CEBRASPE)" -> "CEBRASPE". */
+    private static final java.util.regex.Pattern BANCA_NO_GUIA =
+            java.util.regex.Pattern.compile("\\((?:banca|refer[eê]ncia)\\s+([^)]+)\\)", java.util.regex.Pattern.CASE_INSENSITIVE);
+
+    /**
+     * Certames prontos (os mesmos do catálogo de venda), com total de questões, de materiais e a
+     * banca declarada no guia de estudo. Alimenta a landing; nada de lista fixa no frontend.
+     */
+    @GetMapping("/certames")
+    @Transactional(readOnly = true)
+    public List<Map<String, Object>> certames() {
+        Map<String, Long> porMaterial = new java.util.HashMap<>();
+        Map<String, String> banca = new java.util.HashMap<>();
+        for (com.concurso.domain.MaterialEstudo m : materiais.findAllByOrderByConcursoAscOrdemAsc()) {
+            porMaterial.merge(m.getConcurso(), 1L, Long::sum);
+            java.util.regex.Matcher b = BANCA_NO_GUIA.matcher(m.getTitulo() == null ? "" : m.getTitulo());
+            if (m.getTitulo() != null && m.getTitulo().startsWith("Guia de estudo") && b.find()) {
+                String nome = b.group(1).strip();
+                banca.putIfAbsent(m.getConcurso(), "a definir".equalsIgnoreCase(nome) ? null : nome.toUpperCase(java.util.Locale.ROOT)
+                        .replace("INSTITUTO AOCP", "AOCP"));
+            }
+        }
+        List<Map<String, Object>> lista = new ArrayList<>();
+        for (Dtos.ConcursoView c : catalogo.concursos(null, true)) {
+            if ("TODOS".equals(c.id())) {
+                continue;
+            }
+            Map<String, Object> item = new LinkedHashMap<>();
+            item.put("id", c.id());
+            item.put("questoes", c.total());
+            item.put("materiais", porMaterial.getOrDefault(c.id(), 0L));
+            item.put("banca", banca.get(c.id()));
+            lista.add(item);
+        }
+        lista.sort((a, b) -> Long.compare((Long) b.get("questoes"), (Long) a.get("questoes")));
+        return lista;
     }
 
     /** Matérias disponíveis para a prática gratuita, com a quantidade de questões. */

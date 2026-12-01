@@ -22,7 +22,7 @@ describe('api', () => {
 
     await api.questoes('TODAS', 'TODOS', '', '', 10)
 
-    expect(fetchMock).toHaveBeenCalledWith('/api/questoes?quantidade=10')
+    expect(fetchMock).toHaveBeenCalledWith('/api/questoes?quantidade=10', expect.objectContaining({ credentials: 'same-origin' }))
   })
 
   it('envia banca e certame escolhidos na query', async () => {
@@ -32,6 +32,7 @@ describe('api', () => {
 
     expect(fetchMock).toHaveBeenCalledWith(
       '/api/questoes?banca=FGV&concurso=PM-AM&materia=Direito+Penal&assunto=Crimes&quantidade=5',
+      expect.objectContaining({ credentials: 'same-origin' }),
     )
   })
 
@@ -55,9 +56,9 @@ describe('api', () => {
     expect(await api.bancas()).toEqual(bancas)
     expect(await api.concursos()).toEqual(concursos)
     expect(await api.concursos(true)).toEqual(concursos)
-    expect(fetchMock).toHaveBeenCalledWith('/api/bancas')
-    expect(fetchMock).toHaveBeenCalledWith('/api/concursos')
-    expect(fetchMock).toHaveBeenCalledWith('/api/concursos?catalogo=true')
+    expect(fetchMock).toHaveBeenCalledWith('/api/bancas', expect.objectContaining({ credentials: 'same-origin' }))
+    expect(fetchMock).toHaveBeenCalledWith('/api/concursos', expect.objectContaining({ credentials: 'same-origin' }))
+    expect(fetchMock).toHaveBeenCalledWith('/api/concursos?catalogo=true', expect.objectContaining({ credentials: 'same-origin' }))
   })
 
   it('busca a lista e o conteúdo integral de materiais', async () => {
@@ -69,8 +70,8 @@ describe('api', () => {
 
     expect(await api.materiais('CREA-AM')).toHaveLength(2)
     expect((await api.material('lei-5194-1966')).conteudo).toContain('Art. 1º')
-    expect(fetchMock).toHaveBeenCalledWith('/api/materiais?concurso=CREA-AM')
-    expect(fetchMock).toHaveBeenCalledWith('/api/materiais/lei-5194-1966')
+    expect(fetchMock).toHaveBeenCalledWith('/api/materiais?concurso=CREA-AM', expect.objectContaining({ credentials: 'same-origin' }))
+    expect(fetchMock).toHaveBeenCalledWith('/api/materiais/lei-5194-1966', expect.objectContaining({ credentials: 'same-origin' }))
   })
 
   it('busca o mapa mental autenticado', async () => {
@@ -83,9 +84,9 @@ describe('api', () => {
     const fetchMock = mockFetch(() => jsonResponse(mapa))
 
     expect(await api.mapaMental('lei-5194-1966')).toEqual(mapa)
-    expect(fetchMock).toHaveBeenCalledWith('/api/materiais/lei-5194-1966/mapa-mental', {
-      headers: { Authorization: 'Bearer token-mapa' },
-    })
+    expect(fetchMock).toHaveBeenCalledWith('/api/materiais/lei-5194-1966/mapa-mental', expect.objectContaining({
+      headers: expect.objectContaining({ Authorization: 'Bearer token-mapa', 'X-QB': '1' }),
+    }))
   })
 
   it('baixa o PDF como Blob autenticado', async () => {
@@ -102,9 +103,9 @@ describe('api', () => {
     )
 
     expect(await api.materialPdf('lei-5194-1966')).toBe(blob)
-    expect(fetchMock).toHaveBeenCalledWith('/api/materiais/lei-5194-1966/pdf', {
-      headers: { Authorization: 'Bearer token-pdf' },
-    })
+    expect(fetchMock).toHaveBeenCalledWith('/api/materiais/lei-5194-1966/pdf', expect.objectContaining({
+      headers: expect.objectContaining({ Authorization: 'Bearer token-pdf' }),
+    }))
   })
 
   it('converte erro JSON do PDF em ApiError com a mensagem do servidor', async () => {
@@ -167,12 +168,14 @@ describe('api', () => {
 
     expect(fetchMock).toHaveBeenCalledWith(
       '/api/simulado?banca=FGV&concurso=CREA-AM&quantidade=20',
+      expect.objectContaining({ credentials: 'same-origin' }),
     )
     expect(fetchMock).toHaveBeenCalledWith(
       '/api/evolucao?banca=FGV&concurso=CREA-AM&dias=30',
+      expect.objectContaining({ credentials: 'same-origin' }),
     )
-    expect(fetchMock).toHaveBeenCalledWith('/api/desempenho?banca=FGV&concurso=CREA-AM')
-    expect(fetchMock).toHaveBeenCalledWith('/api/topicos?banca=FGV&concurso=CREA-AM')
+    expect(fetchMock).toHaveBeenCalledWith('/api/desempenho?banca=FGV&concurso=CREA-AM', expect.objectContaining({ credentials: 'same-origin' }))
+    expect(fetchMock).toHaveBeenCalledWith('/api/topicos?banca=FGV&concurso=CREA-AM', expect.objectContaining({ credentials: 'same-origin' }))
   })
 
   it('expõe o status 404 para a UI tratar materiais ausentes', async () => {
@@ -216,7 +219,7 @@ describe('api', () => {
       '/api/questoes/7/responder',
       expect.objectContaining({
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: expect.objectContaining({ 'Content-Type': 'application/json', 'X-QB': '1' }),
         body: JSON.stringify({ alternativa: 2 }),
       }),
     )
@@ -255,7 +258,7 @@ describe('api', () => {
       '/api/assinatura/checkout',
       expect.objectContaining({
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: expect.objectContaining({ 'Content-Type': 'application/json', 'X-QB': '1' }),
         body: JSON.stringify({ plano: 'PLUS', certames: ['PM-AM', 'PC-AM'], metodo: 'CARTAO' }),
       }),
     )
@@ -284,8 +287,20 @@ describe('api', () => {
     expect(fetchMock).toHaveBeenCalledWith(
       '/api/usuario',
       expect.objectContaining({
-        headers: { Authorization: 'Bearer token-seguro' },
+        headers: expect.objectContaining({ Authorization: 'Bearer token-seguro' }),
       }),
     )
+  })
+
+  it('sem token legado, autentica só pelo cookie e marca a chamada como do app', async () => {
+    localStorage.clear()
+    const fetchMock = mockFetch(() => jsonResponse({}))
+
+    await api.reportarQuestao(3, 'GABARITO', '')
+
+    const [, init] = fetchMock.mock.calls[0]
+    expect(init?.credentials).toBe('same-origin')
+    expect(init?.headers).toEqual({ 'X-QB': '1', 'Content-Type': 'application/json' })
+    expect(localStorage.getItem('qb_token')).toBeNull()
   })
 })

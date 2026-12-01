@@ -273,7 +273,7 @@ export default function PraticaGratis({
                 disabled={escolhida !== null}
                 aria-pressed={escolhidaAqui}
                 className={[
-                  'flex min-h-12 w-full items-start gap-3 rounded-xl border px-3.5 py-3 text-left text-sm transition',
+                  'flex min-h-12 w-full items-start gap-3 rounded-[10px] border px-3.5 py-3 text-left text-[15px] transition',
                   correta
                     ? 'border-ok-400 bg-ok-50 text-ink-900'
                     : errada
@@ -283,8 +283,11 @@ export default function PraticaGratis({
                         : 'border-ink-200 bg-surface text-ink-800 hover:border-brand-300',
                 ].join(' ')}
               >
-                <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-ink-300 text-[11px] font-bold text-ink-600">
-                  {certoErrado(atual.alternativas) ? (i === 0 ? 'Certo' : 'Errado') : LETRAS[i]}
+                <span
+                  aria-hidden="true"
+                  className={`qb-bolha -my-0.5 ${certoErrado(atual.alternativas) ? 'w-auto rounded-md px-2' : ''} ${escolhidaAqui ? 'qb-bolha-marcada' : ''} ${correta ? 'qb-bolha-certa' : ''} ${errada ? 'qb-bolha-errada' : ''}`}
+                >
+                  {certoErrado(atual.alternativas) ? (i === 0 ? 'C' : 'E') : LETRAS[i]}
                 </span>
                 <span className="min-w-0 whitespace-pre-line break-words leading-relaxed">{texto}</span>
               </button>

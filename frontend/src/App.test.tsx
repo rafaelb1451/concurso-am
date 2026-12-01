@@ -95,7 +95,7 @@ describe('App', () => {
     expect(screen.getByLabelText('Banca')).toHaveValue('TODAS')
     expect(screen.getByLabelText('Certame')).toHaveValue('TODOS')
     expect(screen.queryByText(/Estudando para/i)).not.toBeInTheDocument()
-    expect(screen.getByText(/estudo por banca e certame/)).toBeInTheDocument()
+    expect(screen.getAllByText(/Quebrando a Banca/).length).toBeGreaterThan(0)
 
     await screen.findByRole('option', { name: /FGV/ })
     await screen.findByRole('option', { name: /CREA-AM/ })

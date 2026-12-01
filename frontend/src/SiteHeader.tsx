@@ -45,7 +45,7 @@ export default function SiteHeader({
               QB Concurso
             </span>
             <span className="hidden truncate text-[11px] font-medium text-ink-500 lg:block">
-              Quebrando a Banca · estudo por banca e certame
+              Quebrando a Banca
             </span>
           </span>
         </button>
@@ -182,27 +182,40 @@ export default function SiteHeader({
 export function SiteFooter() {
   return (
     <footer className="border-t border-ink-200 bg-surface">
-      <div className="mx-auto w-full max-w-6xl px-4 py-6 text-[12px] text-ink-500 sm:px-6">
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-          <span className="font-semibold text-ink-700">QB Concurso — Quebrando a Banca</span>
-          <span>Questões comentadas, simulados e tutor com IA</span>
+      <div className="mx-auto grid w-full max-w-6xl gap-6 px-4 py-8 text-[13px] text-ink-600 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
+        <div>
+          <div className="flex items-center gap-2.5">
+            <Logo className="h-8 w-8 shrink-0" />
+            <span className="font-bold text-ink-900">QB Concurso</span>
+          </div>
+          <p className="mt-3 max-w-sm leading-relaxed">
+            Questões comentadas, materiais e simulados por certame e banca.
+          </p>
         </div>
-        <a
-          href="mailto:contato@qbconcurso.online"
-          aria-label="Enviar e-mail para o suporte: contato@qbconcurso.online"
-          className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-lg text-[12px] font-semibold text-ink-600 transition hover:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
-        >
-          <Mail className="h-3.5 w-3.5 shrink-0 text-accent-500" aria-hidden="true" />
-          <span className="truncate">Contato: contato@qbconcurso.online</span>
-        </a>
-        <nav aria-label="Documentos legais" className="mt-1 flex flex-wrap gap-x-4 gap-y-1">
-          <a href="/termos.html" className="inline-flex min-h-11 items-center font-semibold text-ink-600 hover:text-brand-700">
+        <nav aria-label="Documentos legais" className="flex flex-col">
+          <span className="mb-1 font-semibold text-ink-900">Institucional</span>
+          <a href="/termos.html" className="inline-flex min-h-11 items-center hover:text-brand-700">
             Termos de uso
           </a>
-          <a href="/privacidade.html" className="inline-flex min-h-11 items-center font-semibold text-ink-600 hover:text-brand-700">
+          <a href="/privacidade.html" className="inline-flex min-h-11 items-center hover:text-brand-700">
             Política de privacidade
           </a>
+          <a
+            href="mailto:contato@qbconcurso.online"
+            className="inline-flex min-h-11 items-center gap-2 hover:text-brand-700"
+          >
+            <Mail className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+            contato@qbconcurso.online
+          </a>
         </nav>
+        <address className="not-italic leading-relaxed">
+          <span className="mb-1 block font-semibold text-ink-900">QB Concurso</span>
+          CNPJ 70.349.443/0001-78
+          <br />
+          Rua Raul de Azevedo, 180, Santo Antônio
+          <br />
+          Manaus/AM, CEP 69029-080
+        </address>
       </div>
     </footer>
   )

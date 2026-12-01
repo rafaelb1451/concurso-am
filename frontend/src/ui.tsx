@@ -156,7 +156,7 @@ export function StatCard({
 }) {
   return (
     <div className="qb-card p-3.5 sm:p-4">
-      <p className="text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-500">{label}</p>
+      <p className="text-[11px] font-semibold text-ink-500">{label}</p>
       <p className={`mt-1 text-2xl font-bold leading-none ${destaque ? 'text-accent-700' : 'text-ink-900'}`}>
         {value}
       </p>

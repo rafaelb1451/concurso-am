@@ -95,7 +95,6 @@ export default function Auth({
           ? await api.cadastro(nome, email, senha, aceitouTermos, aceitouPrivacidade)
           : await api.login(email, senha)
       if (auth.token) {
-        localStorage.setItem('qb_token', auth.token)
         onAutenticado(auth)
       } else {
         setMensagem('Conta criada! Confira seu e-mail e confirme o cadastro antes de entrar.')
@@ -161,7 +160,7 @@ export default function Auth({
             <Logo className="h-12 w-12" />
             <div>
               <p className="text-lg font-bold leading-tight">QB Concurso</p>
-              <p className="text-[10px] uppercase tracking-[0.22em] text-white/60">Quebrando a Banca</p>
+              <p className="text-[10px] tracking-[0.22em] text-white/60">Quebrando a Banca</p>
             </div>
           </div>
 
@@ -202,7 +201,7 @@ export default function Auth({
               <Logo className="h-10 w-10 shrink-0" />
               <div className="min-w-0">
                 <p className="truncate text-base font-bold text-ink-900">QB Concurso</p>
-                <p className="hidden text-[10px] uppercase tracking-[0.2em] text-ink-500 sm:block">Quebrando a Banca</p>
+                <p className="hidden text-[10px] tracking-[0.2em] text-ink-500 sm:block">Quebrando a Banca</p>
               </div>
             </div>
             {onVoltar ? (
@@ -240,7 +239,7 @@ export default function Auth({
 
             <div className="mt-5 flex items-center gap-3" aria-hidden="true">
               <span className="h-px flex-1 bg-ink-200" />
-              <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-ink-500">
+              <span className="text-[10px] font-bold text-ink-500">
                 ou com e-mail
               </span>
               <span className="h-px flex-1 bg-ink-200" />

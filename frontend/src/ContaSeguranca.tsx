@@ -137,7 +137,7 @@ export default function ContaSeguranca({
     setErro(null)
     try {
       await api.excluirConta()
-      localStorage.removeItem('qb_token')
+      localStorage.removeItem('qb_token') // token legado, se ainda houver
       onSair()
     } catch (e) {
       setErro(e instanceof Error ? e.message : 'Não foi possível excluir a conta.')

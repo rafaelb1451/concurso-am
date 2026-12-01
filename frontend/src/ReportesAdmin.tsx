@@ -95,7 +95,7 @@ export default function ReportesAdmin() {
               <span>#{r.questaoId}</span>
               <span>{[r.materia, r.assunto, r.banca].filter(Boolean).join(' · ')}</span>
               <span>{new Date(r.criadoEm).toLocaleString('pt-BR')}</span>
-              <span className="uppercase">{r.status.toLowerCase()}</span>
+              <span className="">{r.status.toLowerCase()}</span>
             </div>
             {r.descricao ? (
               <p className="mt-2 rounded-lg bg-ink-50 px-3 py-2 text-sm text-ink-800">“{r.descricao}”</p>

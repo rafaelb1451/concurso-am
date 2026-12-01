@@ -35,7 +35,7 @@ public class AuthInterceptor implements HandlerInterceptor {
             // Material publico continua anonimo; se houver token valido, aproveitamos para
             // aplicar o escopo do plano na listagem/detalhe (sem exigir login).
             if ("GET".equalsIgnoreCase(request.getMethod()) && materialPublico(caminho)) {
-                auth.autenticar(extrairToken(request)).ifPresent(usuario -> {
+                auth.autenticar(SessaoCookie.token(request)).ifPresent(usuario -> {
                     request.setAttribute(ATTR_USUARIO_ID, usuario.getId());
                     request.setAttribute(ATTR_ADMIN, usuario.isAdmin());
                 });
@@ -43,12 +43,28 @@ public class AuthInterceptor implements HandlerInterceptor {
             return true;
         }
 
-        Optional<Usuario> usuario = auth.autenticar(extrairToken(request));
+        String doCabecalho = extrairToken(request);
+        String token = doCabecalho != null ? doCabecalho : SessaoCookie.ler(request);
+        Optional<Usuario> usuario = auth.autenticar(token);
         if (usuario.isEmpty()) {
             response.setStatus(HttpServletResponse.SC_UNAUTHORIZED);
             response.setContentType("application/json;charset=UTF-8");
             response.getWriter().write("{\"message\":\"Não autenticado.\"}");
             return false;
+        }
+
+        // CSRF: sessão vinda do cookie só altera estado com o cabeçalho próprio do app
+        boolean leitura = "GET".equalsIgnoreCase(request.getMethod()) || "HEAD".equalsIgnoreCase(request.getMethod());
+        if (doCabecalho == null && !leitura && request.getHeader(SessaoCookie.CABECALHO_APP) == null) {
+            response.setStatus(HttpServletResponse.SC_FORBIDDEN);
+            response.setContentType("application/json;charset=UTF-8");
+            response.getWriter().write("{\"message\":\"Requisição recusada. Recarregue a página e tente de novo.\"}");
+            return false;
+        }
+        // migração: navegador que ainda manda o token antigo (localStorage) ganha o cookie
+        if (doCabecalho != null && request.getHeader(SessaoCookie.CABECALHO_APP) != null
+                && SessaoCookie.ler(request) == null) {
+            SessaoCookie.gravar(request, response, doCabecalho);
         }
 
         request.setAttribute(ATTR_USUARIO_ID, usuario.get().getId());

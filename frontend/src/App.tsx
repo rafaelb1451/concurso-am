@@ -11,6 +11,7 @@ import {
   type Question,
   type Topico,
   type Usuario,
+  TOKEN_LEGADO,
 } from './api'
 import { ABAS, AppHeader, MaisSheet, MobileTabBar, type Aba } from './AppShell'
 import { EstudoQuestao, FimSessao, TreinoInicio } from './Treino'
@@ -83,15 +84,16 @@ export default function App() {
   const [acertos, setAcertos] = useState(0)
 
   useEffect(() => {
-    const token = localStorage.getItem('qb_token')
-    if (!token) {
-      setChecandoSessao(false)
-      return
-    }
+    // A sessão está no cookie HttpOnly; perguntar ao servidor é a única forma de saber.
+    // Se ainda houver o token antigo no localStorage, esta chamada o envia e o servidor
+    // devolve o cookie — a cópia local pode então ser apagada.
     api.usuario()
-      .then((dados) => setUsuario(dados))
+      .then((dados) => {
+        setUsuario(dados)
+        localStorage.removeItem(TOKEN_LEGADO)
+      })
       .catch(() => {
-        localStorage.removeItem('qb_token')
+        localStorage.removeItem(TOKEN_LEGADO)
         setUsuario(null)
       })
       .finally(() => setChecandoSessao(false))
@@ -201,8 +203,7 @@ export default function App() {
   }
 
   function onAutenticado(auth: AuthData) {
-    // ponto único: vale para login por e-mail e por Google
-    if (auth.token) localStorage.setItem('qb_token', auth.token)
+    // ponto único: vale para login por e-mail e por Google (o token já veio no cookie HttpOnly)
     setUsuario(auth.usuario)
     setMostrarAuth(false)
     setMaisAberto(false)
@@ -217,7 +218,7 @@ export default function App() {
     try {
       await api.logout()
     } finally {
-      localStorage.removeItem('qb_token')
+      localStorage.removeItem(TOKEN_LEGADO)
       setUsuario(null)
       setAssinatura(null)
       setDesempenho(null)
@@ -600,7 +601,7 @@ export default function App() {
               onAssinaturaAtualizada={setAssinatura}
               onIrPlanos={() => trocarAba('planos')}
               onSair={() => {
-                localStorage.removeItem('qb_token')
+                localStorage.removeItem(TOKEN_LEGADO)
                 setUsuario(null)
                 setPaginaPublica('inicio')
               }}

@@ -232,7 +232,7 @@ export default function Simulado({
           </p>
 
           <div className="mt-4 border-t border-ink-100 pt-4">
-            <p className="text-xs font-semibold uppercase tracking-wide text-ink-500">Por matéria</p>
+            <p className="text-xs font-semibold text-ink-500">Por matéria</p>
             <ul className="mt-2 space-y-2.5">
               {correcao.porMateria.map((m) => {
                 const pct = m.total > 0 ? Math.round((m.acertos / m.total) * 100) : 0
@@ -309,7 +309,7 @@ export default function Simulado({
       <Card className="p-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="min-w-0">
-            <p className="truncate text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-500">
+            <p className="truncate text-[10px] font-semibold tracking-[0.1em] text-ink-500">
               {simulado.nome}
             </p>
             <p className="text-sm font-semibold text-ink-900">
@@ -371,12 +371,12 @@ export default function Simulado({
                   aria-pressed={marcada}
                   className={
                     marcada
-                      ? 'flex min-h-12 w-full items-start gap-3 rounded-xl border border-brand-400 bg-brand-50 px-3.5 py-3 text-left text-sm text-brand-900'
-                      : 'flex min-h-12 w-full items-start gap-3 rounded-xl border border-ink-200 bg-white px-3.5 py-3 text-left text-sm text-ink-800 transition hover:border-brand-300'
+                      ? 'flex min-h-12 w-full items-start gap-3 rounded-[10px] border border-brand-400 bg-brand-50 px-3.5 py-3 text-left text-[15px] text-brand-900'
+                      : 'flex min-h-12 w-full items-start gap-3 rounded-[10px] border border-ink-200 bg-white px-3.5 py-3 text-left text-[15px] text-ink-800 transition hover:border-brand-300'
                   }
                 >
-                  <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white/70 text-[11px] font-bold text-ink-700 ring-1 ring-inset ring-ink-200">
-                    {certoErrado(atual.alternativas) ? (i === 0 ? 'Certo' : 'Errado') : LETRAS[i]}
+                  <span aria-hidden="true" className={`qb-bolha -my-0.5 ${marcada ? 'qb-bolha-marcada' : ''}`}>
+                    {certoErrado(atual.alternativas) ? (i === 0 ? 'C' : 'E') : LETRAS[i]}
                   </span>
                   <span className="min-w-0 break-words leading-relaxed">{texto}</span>
                 </button>
@@ -425,7 +425,7 @@ export default function Simulado({
       </Card>
 
       <Card className="p-4">
-        <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-ink-500">Navegação</p>
+        <p className="mb-2 text-xs font-semibold text-ink-500">Navegação</p>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Ir para uma questão">
           {simulado.questoes.map((q, i) => {
             const respondida = respostas[q.id] !== undefined

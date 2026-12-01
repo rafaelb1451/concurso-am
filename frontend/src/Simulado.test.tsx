@@ -92,6 +92,7 @@ describe('Simulado', () => {
     expect(await screen.findByText(/Questão 1 de 2/)).toBeInTheDocument()
     expect(fetchMock).toHaveBeenCalledWith(
       '/api/simulado?banca=FGV&concurso=CREA-AM&quantidade=20',
+      expect.objectContaining({ credentials: 'same-origin' }),
     )
   })
 })

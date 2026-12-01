@@ -118,7 +118,7 @@ describe('Certames — mapa mental e PDF', () => {
     expect(baixado).toEqual({ download: 'lei-5194-1966.pdf', href: 'blob:qb-teste' })
     expect(fetchMock).toHaveBeenCalledWith(
       `/api/materiais/${material.slug}/pdf`,
-      expect.objectContaining({ headers: { Authorization: 'Bearer token-teste' } }),
+      expect.objectContaining({ headers: expect.objectContaining({ Authorization: 'Bearer token-teste' }) }),
     )
     await waitFor(() => expect(revokeObjectURL).toHaveBeenCalledWith('blob:qb-teste'))
     expect(screen.queryByRole('alert')).not.toBeInTheDocument()

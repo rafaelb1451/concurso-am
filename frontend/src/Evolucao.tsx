@@ -189,7 +189,7 @@ export default function Evolucao({
               <div className="flex items-center gap-2 rounded-xl bg-accent-50 px-3 py-2">
                 <Clock3 className="h-4 w-4 text-accent-700" aria-hidden="true" />
                 <div>
-                  <p className="text-[10px] font-semibold uppercase tracking-wide text-ink-500">
+                  <p className="text-[10px] font-semibold text-ink-500">
                     Tempo estudado
                   </p>
                   <p className="text-sm font-bold text-accent-800">

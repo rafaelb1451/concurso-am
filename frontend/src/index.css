@@ -10,18 +10,20 @@
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
     Arial, "Noto Sans", sans-serif;
   --font-serif: "Lora", Georgia, "Times New Roman", serif;
+  /* Títulos: Archivo semicondensado — o peso de cabeçalho de prova/edital. */
+  --font-display: "Archivo", "Inter", system-ui, sans-serif;
 
   /* Primária — azul-marinho institucional. */
-  --color-brand-50: #f2f5fa;
-  --color-brand-100: #e2e9f5;
-  --color-brand-200: #c6d3e8;
-  --color-brand-300: #9db1d3;
-  --color-brand-400: #6e8bb8;
-  --color-brand-500: #4a6a9c;
-  --color-brand-600: #35507f;
-  --color-brand-700: #2a4067;
-  --color-brand-800: #223453;
-  --color-brand-900: #16243c;
+  --color-brand-50: #eef3fa;
+  --color-brand-100: #dbe6f4;
+  --color-brand-200: #b8cce8;
+  --color-brand-300: #8aa9d5;
+  --color-brand-400: #5a83bd;
+  --color-brand-500: #3a66a5;
+  --color-brand-600: #2a5291;
+  --color-brand-700: #1f4279;
+  --color-brand-800: #18335e;
+  --color-brand-900: #0f2240;
 
   /* Detalhe — areia/dourado discreto. */
   --color-accent-50: #fbf7ef;
@@ -35,16 +37,16 @@
   --color-accent-800: #63461f;
 
   /* Neutro quente — texto, bordas e superfícies. */
-  --color-ink-50: #fafaf9;
-  --color-ink-100: #f5f5f4;
-  --color-ink-200: #e7e5e4;
-  --color-ink-300: #d6d3d1;
-  --color-ink-400: #8f8881;
-  --color-ink-500: #6f6963;
-  --color-ink-600: #57534e;
-  --color-ink-700: #44403c;
-  --color-ink-800: #292524;
-  --color-ink-900: #1c1917;
+  --color-ink-50: #f7f9fb;
+  --color-ink-100: #eff2f6;
+  --color-ink-200: #e1e6ed;
+  --color-ink-300: #c9d1dc;
+  --color-ink-400: #8b95a5;
+  --color-ink-500: #647084;
+  --color-ink-600: #4b5668;
+  --color-ink-700: #364152;
+  --color-ink-800: #222b38;
+  --color-ink-900: #141b26;
 
   /* Acerto. */
   --color-ok-50: #f1f8f3;
@@ -66,12 +68,12 @@
   --color-err-600: #973a35;
   --color-err-700: #7a2f2b;
 
-  --color-canvas: #f7f6f3;
+  --color-canvas: #f3f5f8;
   --color-surface: #ffffff;
 
-  --shadow-card: 0 1px 2px 0 rgb(28 25 23 / 0.04), 0 12px 32px -20px rgb(28 25 23 / 0.18);
-  --shadow-pop: 0 24px 60px -20px rgb(28 25 23 / 0.28);
-  --shadow-nav: 0 -8px 24px -18px rgb(28 25 23 / 0.35);
+  --shadow-card: 0 1px 0 0 rgb(20 27 38 / 0.04);
+  --shadow-pop: 0 18px 48px -24px rgb(15 34 64 / 0.35);
+  --shadow-nav: 0 -8px 24px -18px rgb(20 27 38 / 0.35);
 
   --radius-card: 16px;
 
@@ -97,6 +99,8 @@
   h3,
   h4 {
     @apply tracking-tight;
+    font-family: var(--font-display);
+    font-stretch: 92%;
     text-wrap: balance;
   }
 
@@ -149,12 +153,12 @@
 
   /* ---------------------------------------------------------------- cartões */
   .qb-card {
-    @apply rounded-[16px] border border-ink-200/90 bg-surface shadow-card;
+    @apply rounded-[14px] border border-ink-200 bg-surface shadow-card;
   }
 
   .qb-card-interactive {
-    @apply rounded-[16px] border border-ink-200/90 bg-surface shadow-card transition duration-200
-      hover:-translate-y-0.5 hover:border-brand-300 hover:shadow-pop;
+    @apply rounded-[14px] border border-ink-200 bg-surface shadow-card transition-colors duration-150
+      hover:border-brand-400;
   }
 
   .qb-card-pad {
@@ -163,19 +167,19 @@
 
   /* ---------------------------------------------------------------- botões */
   .qb-btn {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-brand-700 px-4 py-2.5
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] bg-brand-700 px-4 py-2.5
       text-sm font-semibold text-white transition-colors hover:bg-brand-800
       disabled:cursor-not-allowed disabled:opacity-55;
   }
 
   .qb-btn-accent {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-accent-500 px-4 py-2.5
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] bg-accent-500 px-4 py-2.5
       text-sm font-semibold text-brand-900 transition-colors hover:bg-accent-400
       disabled:cursor-not-allowed disabled:opacity-55;
   }
 
   .qb-btn-ghost {
-    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl border border-ink-200
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-[10px] border border-ink-300
       bg-surface px-4 py-2.5 text-sm font-semibold text-ink-700 transition-colors
       hover:border-ink-300 hover:bg-ink-50 disabled:cursor-not-allowed disabled:opacity-50;
   }
@@ -216,7 +220,7 @@
   }
 
   .qb-label {
-    @apply mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.08em] text-ink-500;
+    @apply mb-1.5 block text-[13px] font-semibold text-ink-700;
   }
 
   .qb-hint {
@@ -225,12 +229,12 @@
 
   /* ---------------------------------------------------------------- chips e tipografia */
   .qb-chip {
-    @apply inline-flex max-w-full items-center gap-1 rounded-full px-2.5 py-1 text-[11px]
-      font-semibold uppercase tracking-wide;
+    @apply inline-flex max-w-full items-center gap-1 rounded-md px-2 py-0.5 text-[12px]
+      font-semibold;
   }
 
   .qb-eyebrow {
-    @apply text-[11px] font-bold uppercase tracking-[0.16em] text-brand-700;
+    @apply text-[13px] font-semibold text-brand-600;
   }
 
   .qb-page-title {
@@ -248,6 +252,36 @@
   .qb-link {
     @apply font-semibold text-brand-700 underline decoration-brand-300 underline-offset-2
       transition hover:text-brand-800 hover:decoration-brand-600;
+  }
+
+  /* ---------------------------------------------------------------- identidade: folha de prova */
+  .qb-display {
+    font-family: var(--font-display);
+    font-stretch: 88%;
+    font-weight: 750;
+    letter-spacing: -0.02em;
+  }
+
+  /* bolha da folha de respostas: círculo com a letra; marcar = preencher a lápis */
+  .qb-bolha {
+    @apply inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border-[1.5px]
+      border-ink-400 bg-white text-[13px] font-bold text-ink-600 transition-colors;
+  }
+
+  button:not(:disabled):hover > .qb-bolha {
+    @apply border-brand-600 text-brand-700;
+  }
+
+  .qb-bolha-marcada {
+    @apply border-brand-900 bg-brand-900 text-white;
+  }
+
+  .qb-bolha-certa {
+    @apply border-ok-600 bg-ok-600 text-white;
+  }
+
+  .qb-bolha-errada {
+    @apply border-err-600 bg-err-600 text-white;
   }
 
   /* ---------------------------------------------------------------- estados */

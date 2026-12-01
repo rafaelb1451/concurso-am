@@ -387,12 +387,15 @@ export function EstudoQuestao(props: {
                   type="button"
                   onClick={() => props.onResponder(i)}
                   disabled={resposta !== null}
-                  className={`flex min-h-12 flex-1 items-start gap-3 rounded-xl border px-3.5 py-3 text-left text-sm transition ${classe} disabled:cursor-default ${
+                  className={`flex min-h-12 flex-1 items-start gap-3 rounded-[10px] border px-3.5 py-3 text-left text-[15px] transition ${classe} disabled:cursor-default ${
                     cortada ? 'opacity-45' : ''
                   }`}
                 >
                   {!ce ? (
-                    <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-ink-100 text-[11px] font-bold text-ink-700">
+                    <span
+                      aria-hidden="true"
+                      className={`qb-bolha -my-0.5 ${i === escolhida ? 'qb-bolha-marcada' : ''} ${correta ? 'qb-bolha-certa' : ''} ${errada ? 'qb-bolha-errada' : ''}`}
+                    >
                       {LETRAS[i]}
                     </span>
                   ) : null}
