@@ -9398,6 +9398,191 @@
   "explicacao": "Gabarito: A. Lei estadual que garante meia-entrada a professores das redes públicas estadual e municipais em eventos culturais e esportivos é constitucional: trata de matéria de competência concorrente (art. 24, I e IX, da CF) e promove o acesso à cultura e ao desporto, conforme o STF. Não há vício formal nem material (A)."
  },
  {
+  "hash": "8e1c9e7582b298a96e56658641761f5d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Estado pode intervir no Município quando deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada (art. 35, I, da CF). É hipótese de intervenção espontânea, decretada de ofício pelo Governador, sem representação ao TJ, que só é exigida no inciso IV (C)."
+ },
+ {
+  "hash": "0e4d2789089fd42bb9704d8601b8cf33",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STF fixou (Tema 995) que a empresa jornalística só responde por entrevista em que o entrevistado imputa falsamente crime a terceiro se, à época, havia indícios concretos da falsidade e o veículo deixou de observar o dever de cuidado na verificação e na divulgação desses indícios. Fora das transmissões ao vivo, exige-se essa conduta culposa grave, que a banca resume como má-fé (C)."
+ },
+ {
+  "hash": "64c60c90fd848ad429c4e0be3e8fffd3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O STF fixou (Tema 445) que, em respeito à segurança jurídica e à confiança legítima, o Tribunal de Contas tem 5 anos, contados da chegada do processo, para julgar a legalidade do ato inicial de aposentadoria; vencido o prazo, o ato considera-se definitivamente registrado (B)."
+ },
+ {
+  "hash": "55b6fb29630e84388c5d236b4f012982",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Nas contas de governo do prefeito, o Tribunal de Contas apenas emite parecer prévio, que só deixa de prevalecer por dois terços da Câmara Municipal (art. 31, § 2º, da CF). O STF (Tema 157) veda o julgamento ficto das contas pelo decurso de prazo (C)."
+ },
+ {
+  "hash": "88f6086a45d3368de19a1d6484685fca",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STF (Tema 564) proíbe a figura do “prefeito itinerante”: quem exerceu dois mandatos consecutivos de prefeito não pode concorrer a um terceiro, ainda que em Município diferente. Nada impede, porém, que concorra a outros cargos, como governador ou deputado (C)."
+ },
+ {
+  "hash": "fc4a56e55876e7bb394e8b23b8a23c14",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A EC 103/2019 incluiu o § 22 no art. 40 da CF, vedando a instituição de novos regimes próprios de previdência social. O Município que ainda não tem RPPS não pode criá-lo, e seus servidores ficam vinculados ao RGPS (A)."
+ },
+ {
+  "hash": "7e2b61a04f6597db16816ab4530e7738",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF fixou (Tema 642) que o Município prejudicado é o legitimado para executar o crédito da multa aplicada por Tribunal de Contas estadual a agente público municipal por danos ao erário municipal. O TC não executa as próprias decisões. O entendimento judicial está certo, e a execução cabe à Procuradoria do Município (E)."
+ },
+ {
+  "hash": "8ec3f77c63eb33791c3a0ef682876935",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No âmbito municipal, o teto remuneratório é o subsídio do prefeito (art. 37, XI, da CF). O subteto único do § 12, fixado pelos desembargadores, é faculdade dos Estados só para o âmbito estadual. A emenda à Constituição estadual não pode impô-lo aos Municípios (A)."
+ },
+ {
+  "hash": "7aa66b1983bb706ef4728ab84107b5ca",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pela tese do Tema 642 do STF, o legitimado para executar a multa aplicada pelo Tribunal de Contas estadual a agente municipal, em razão de dano ao erário municipal, é o Município prejudicado (B), e não o Estado nem o próprio Tribunal de Contas."
+ },
+ {
+  "hash": "34f248964412232dd3ee5d5aa8fff128",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 165, § 12, da CF (EC 102/2019), integra a LDO, para o exercício a que se refere e para pelo menos os dois seguintes, anexo com previsão de agregados fiscais e a proporção dos recursos para investimentos em andamento (D). O Presidente pode propor modificação do projeto enquanto não iniciada a votação, na comissão mista, da parte a alterar (art. 166, § 5º) (A)."
+ },
+ {
+  "hash": "481fb8c7d3ff24b51f4551361069de53",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na classificação programática, atividade é o instrumento de programação que envolve operações contínuas e permanentes para a manutenção da ação de governo — como a fiscalização permanente da qualidade de combustíveis (B). O projeto é limitado no tempo e resulta em produto para expansão ou aperfeiçoamento da ação."
+ },
+ {
+  "hash": "d0e5a23d011940a18bbfb14d6f783027",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Nas transferências especiais de emendas individuais impositivas, pelo menos 70% dos recursos devem ser aplicados em despesas de capital (art. 166-A, § 5º, da CF): de R$ 800 mil, no mínimo R$ 560 mil (E). É vedado usar esses recursos para pagar pessoal e encargos da dívida (§ 1º)."
+ },
+ {
+  "hash": "a4bebe9a86701b9d676e762fd6886091",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela LRF (art. 20, II, a), nos Estados a despesa total com pessoal do Legislativo é limitada a 3% da RCL, INCLUÍDO o Tribunal de Contas. O limite do TC é, portanto, definido juntamente com o do Poder Legislativo (E)."
+ },
+ {
+  "hash": "bcdd455bc518f6055c3209d1ea9c01da",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pela norma de auditoria (NBC TA 500), a evidência é mais confiável quando obtida de fontes independentes externas à entidade, quando obtida diretamente pelo auditor (observação em vez de indagação) e quando documentada, em papel ou meio eletrônico (A). A indagação, isoladamente, não basta, e a representação formal não substitui outras evidências."
+ },
+ {
+  "hash": "bffbc94c6017f8468a334f77b2fae132",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A estrutura divisional organiza a empresa em divisões por produto, cliente ou região, cada uma com seus recursos e responsável por seus resultados. É a mais adequada para maximizar o foco nos resultados das linhas de produtos (E)."
+ },
+ {
+  "hash": "147649fcdfce289b6ae31ba51ea718f2",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Nos estudos da Universidade de Ohio, a estrutura de iniciação é o grau em que o líder define e estrutura o próprio papel e o dos subordinados na busca dos objetivos (D). A outra dimensão é a consideração, ligada à confiança mútua e ao respeito pelas ideias e sentimentos dos subordinados."
+ },
+ {
+  "hash": "efd74318d116cbcf1a66a081ce8e9b68",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A construção de escola é hipótese de utilidade pública (art. 5º do DL 3.365/1941). Nessa modalidade, a indenização é prévia, justa e em dinheiro (art. 5º, XXIV, da CF) (A). Títulos da dívida são usados nas desapropriações-sanção urbana e rural (arts. 182 e 184)."
+ },
+ {
+  "hash": "50cead8b1c6cebc6bcb9a766c0a89d25",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A aquisição de outra nacionalidade imposta pela lei estrangeira como condição para exercer direitos civis não acarretava a perda da brasileira (antiga redação do art. 12, § 4º, II, b, da CF). Desde a EC 131/2023, a perda só ocorre por pedido expresso. Maria tem as duas nacionalidades (A)."
+ },
+ {
+  "hash": "c099c95229ce8af1aa76111ec3656787",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 14, §§ 10 e 11, da CF, o mandato eletivo pode ser impugnado perante a Justiça Eleitoral em 15 dias contados da diplomação, com provas de abuso do poder econômico, corrupção ou fraude, em ação que tramita em segredo de justiça (B)."
+ },
+ {
+  "hash": "0a45c84a496d001ab46fad9e6ba213ff",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 17, § 1º, da CF (red. EC 97/2017), os partidos têm autonomia para adotar critérios de escolha e regime de coligações nas eleições MAJORITÁRIAS, vedada a celebração de coligações nas eleições PROPORCIONAIS (D). A união descrita só é possível na eleição majoritária."
+ },
+ {
+  "hash": "178e0134916533f463983f3496348a82",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 37, XXII, da CF, as administrações tributárias da União, dos Estados, do DF e dos Municípios atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de informações fiscais, na forma da lei ou convênio (E). Não é preciso autorização judicial nem lei complementar."
+ },
+ {
+  "hash": "9c63200b56024a542782467666ca36ad",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 96, III, da CF, compete aos Tribunais de Justiça julgar os juízes estaduais nos crimes comuns e de responsabilidade, ressalvada a competência da Justiça Eleitoral (D). A garantia, ligada ao cargo, é compatível com a igualdade e não alcança ações cíveis (B)."
+ },
+ {
+  "hash": "887a0cbaff1100be70f8835d46145b07",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 81, II, do Código Civil, não perdem o caráter de imóveis os materiais provisoriamente separados de um prédio para nele mesmo se reempregarem, como as telhas armazenadas. As telhas quebradas e descartadas não voltarão ao prédio e se tornam móveis (art. 84). A cerca-viva, plantada no solo, é imóvel por acessão (C)."
+ },
+ {
+  "hash": "c640179f0f3a48158c104517b2cf5975",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 63 do Código Civil, quando insuficientes para constituir a fundação, os bens a ela destinados serão, se de outro modo não dispuser o instituidor, incorporados em outra fundação que se proponha a fim igual ou semelhante (D). Não voltam aos herdeiros (C) nem são completados com outros bens da herança (A)."
+ },
+ {
+  "hash": "3f4eefe0cd901162803f994991abc233",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 466, § 1º, do CPC, os assistentes técnicos são de confiança da parte e não estão sujeitos a impedimento ou suspeição (A). Peritos, intérpretes, serventuários e jurados, ao contrário, devem atuar com imparcialidade e se submetem a essas hipóteses (art. 148 do CPC e arts. 274, 280 e 448 do CPP)."
+ },
+ {
+  "hash": "0b82c40e38cc763930a73548d06b5b86",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 14, § 8º, II, da CF, o militar alistável com mais de dez anos de serviço será agregado pela autoridade superior e, se eleito, passará automaticamente, no ato da diplomação, para a inatividade (E). Com menos de dez anos, deve afastar-se da atividade (inciso I)."
+ },
+ {
+  "hash": "fc958acd2e06f4737ee31faf091b1d34",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 227, § 3º, VI, da CF prevê o estímulo do Poder Público, por meio de assistência jurídica, incentivos fiscais e subsídios, ao acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado. A lei concretiza essa determinação (C)."
+ },
+ {
+  "hash": "0c937c6b7be79e0c11bd30d7039be80c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Contra ato administrativo que contraria súmula vinculante cabe reclamação ao STF, mas só depois de esgotadas as vias administrativas (art. 7º, § 1º, da Lei 11.417/2006) (B). Não é preciso percorrer antes o Judiciário (D e E)."
+ },
+ {
+  "hash": "99f1c879d256c4fa7905d42d9a2596f9",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Contra a decisão DENEGATÓRIA de mandado de segurança julgado em única instância pelo Tribunal de Justiça cabe recurso ordinário ao STJ (art. 105, II, b, da CF) (D). Contra a decisão que concede a segurança, cabem recurso especial ou extraordinário, conforme a matéria."
+ },
+ {
+  "hash": "e256cc9162b71ccc173ed48631b2e30a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O projeto de iniciativa popular deve ser apresentado à Câmara dos Deputados, subscrito por 1% do eleitorado nacional distribuído por pelo menos cinco Estados, com 0,3% em cada um (art. 61, § 2º, da CF) — requisitos cumpridos. Mas extinguir Ministério é matéria de iniciativa privativa do Presidente (art. 61, § 1º, II, e), o que gera vício quanto ao objeto, além do vício quanto à Casa iniciadora (E)."
+ },
+ {
+  "hash": "e7d1d9a0c03e8ff0053fa81e123975b4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 14, § 6º, da CF, para concorrer a outros cargos, o governador deve renunciar ao mandato até seis meses antes do pleito (desincompatibilização). Para a reeleição ao mesmo cargo, não precisa se afastar (D)."
+ },
+ {
+  "hash": "b5cef1629757288e023e9f0e6e659638",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 37, § 6º, da CF, quem responde objetivamente é a pessoa jurídica de direito público, aqui o Estado, já que o Tribunal de Contas é órgão sem personalidade jurídica. O agente só responde em ação regressiva, por dolo ou culpa, e não pode ser demandado diretamente pela vítima (Tema 940 do STF) (C)."
+ },
+ {
+  "hash": "e86ceec56e70102b23d6abb07ef74430",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Invalidada a demissão por sentença judicial, o servidor estável é reintegrado ao cargo, com ressarcimento de todas as vantagens e contagem do tempo de serviço (art. 41, § 2º, da CF) (B). Reversão é o retorno do aposentado; aproveitamento, do servidor em disponibilidade; recondução, o retorno ao cargo anterior."
+ },
+ {
+  "hash": "8c8557cf5a42d6a8261b5e970b870fd3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 29 da CF, a lei orgânica municipal é votada em dois turnos, com interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara, que a promulga. Não há sanção do prefeito (D)."
+ },
+ {
+  "hash": "1e024de8321b9fc4de1d7713648d3bd2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 38, III, da CF, o servidor eleito vereador, havendo compatibilidade de horários, recebe as vantagens do cargo efetivo sem prejuízo da remuneração do cargo eletivo; não havendo, afasta-se do cargo e pode optar pela remuneração (C). A acumulação depende da compatibilidade de horários, não da estabilidade (D e E)."
+ },
+ {
+  "hash": "acd3795430e724df85687e43a2166441",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O recurso especial e o extraordinário exigem causa decidida em única ou última instância (arts. 102, III, e 105, III, da CF), como afirmou Ana. Segundo o gabarito, as afirmações de Maria e de Antônia contêm erros, e só a de Ana está correta (B)."
+ },
+ {
+  "hash": "1f82282f781c65e32c47e1e5f293c11e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 128, § 5º, da CF, a organização, as atribuições e o estatuto de cada Ministério Público são estabelecidos por leis complementares, cuja iniciativa é facultada aos respectivos Procuradores-Gerais. Alterar atribuições de órgão da Administração Superior do MP estadual exige lei complementar de iniciativa do PGJ, segundo o gabarito (C)."
+ },
+ {
   "hash": "77ba328220b6102a2517fa194696d037",
   "correta": 1,
   "explicacao": "Gabarito: B. A graça da resposta está no paralelismo irônico: Shaw insinua que Churchill não tem amigos (“se você tiver um”), e Churchill devolve insinuando que a peça não terá segunda apresentação (“se houver uma”), ou seja, que vai fracassar (B). O texto é narrativo, e não descritivo (A); as aspas simples marcam as falas citadas dentro de uma citação, não um diálogo (D)."
