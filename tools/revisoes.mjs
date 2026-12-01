@@ -131,7 +131,9 @@ if (comando === 'listar') {
   let comentarios = 0
   for (const [h, item] of comentariosEscritos()) {
     const q = banco.get(h)
-    const letra = /^Gabarito:\s*([A-E])\b/.exec(item.e ?? '')
+    // questões Certo/Errado: "Gabarito: Certo." ou "Gabarito: Errado." (alternativas 0 e 1)
+    const ce = /^Gabarito:\s*(Certo|Errado)\b/.exec(item.e ?? '')
+    const letra = ce ? [ce[0], ce[1] === 'Certo' ? 'A' : 'B'] : /^Gabarito:\s*([A-E])\b/.exec(item.e ?? '')
     if (!q) { console.log(`✗ ${item.arquivo} ${h}: questão não está no banco`); erros++; continue }
     if (item.c !== q.correta) { console.log(`✗ ${item.arquivo} ${h}: c=${item.c}, banco=${q.correta}`); erros++; continue }
     if (!letra || 'ABCDE'.indexOf(letra[1]) !== q.correta) {
