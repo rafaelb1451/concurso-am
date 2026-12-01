@@ -133,6 +133,12 @@ describe('Planos — Básico × Plus', () => {
     expect(screen.getByText('2 de 3 selecionados')).toBeInTheDocument()
     expect(screen.getByRole('checkbox', { name: /CREA-AM/ })).toBeEnabled()
 
+    await user.type(screen.getByLabelText('CPF/CNPJ'), '249.715.637-92')
+    await user.type(screen.getByLabelText('Telefone (com DDD)'), '(92) 98765-4321')
+    await user.type(screen.getByLabelText('CEP'), '69000-000')
+    await user.type(screen.getByLabelText('Endereço'), 'Rua A')
+    await user.type(screen.getByLabelText('Número'), '10')
+    await user.type(screen.getByLabelText('Bairro'), 'Centro')
     await user.click(screen.getByRole('button', { name: 'Assinar' }))
 
     await waitFor(() => expect(onCheckoutUrl).toHaveBeenCalledWith('https://mp.exemplo/checkout'))
@@ -140,7 +146,7 @@ describe('Planos — Básico × Plus', () => {
       '/api/assinatura/checkout',
       expect.objectContaining({
         method: 'POST',
-        body: JSON.stringify({ plano: 'PLUS', certames: ['PM-AM', 'PC-AM'], metodo: 'CARTAO', cpfCnpj: '', telefone: '', cep: '', endereco: '', numero: '', bairro: '' }),
+        body: JSON.stringify({ plano: 'PLUS', certames: ['PM-AM', 'PC-AM'], metodo: 'CARTAO', cpfCnpj: '249.715.637-92', telefone: '(92) 98765-4321', cep: '69000-000', endereco: 'Rua A', numero: '10', bairro: 'Centro' }),
       }),
     )
   })
@@ -159,5 +165,19 @@ describe('Planos — Básico × Plus', () => {
 
     expect(screen.getByText('3 de 3 selecionados')).toBeInTheDocument()
     expect(screen.getByRole('button', { name: 'Assinar' })).toBeEnabled()
+  })
+  it('não abre o pagamento sem telefone e explica o campo', async () => {
+    const user = userEvent.setup()
+    const fetchMock = rotear()
+    render(<Planos onCheckoutUrl={vi.fn()} />)
+
+    await screen.findByRole('heading', { name: 'Básico × Plus' })
+    await user.click(screen.getByRole('button', { name: 'Escolher Plus' }))
+    await user.click(await screen.findByRole('checkbox', { name: /PM-AM/ }))
+    await user.type(screen.getByLabelText('CPF/CNPJ'), '24971563792')
+    await user.click(screen.getByRole('button', { name: 'Assinar' }))
+
+    expect(await screen.findByText(/telefone com DDD/)).toBeInTheDocument()
+    expect(fetchMock).not.toHaveBeenCalledWith('/api/assinatura/checkout', expect.anything())
   })
 })

@@ -54,6 +54,28 @@ function rotuloCiclo(ciclo: string | null): string {
 }
 
 /** Só aceita redirecionar para uma URL https devolvida pelo gateway. */
+/** Mesmas regras do servidor: o Asaas recusa o checkout sem esses dados. */
+export function validarCliente(c: {
+  cpfCnpj: string
+  telefone: string
+  cep: string
+  endereco: string
+  numero: string
+  bairro: string
+}): string | null {
+  const so = (v: string) => v.replace(/\D/g, '')
+  const doc = so(c.cpfCnpj)
+  if (doc.length !== 11 && doc.length !== 14) return 'Informe um CPF (11 dígitos) ou CNPJ (14 dígitos).'
+  let tel = so(c.telefone)
+  if (tel.startsWith('55') && tel.length > 11) tel = tel.slice(2)
+  if (tel.length < 10 || tel.length > 11) return 'Informe o telefone com DDD (10 ou 11 dígitos).'
+  if (so(c.cep).length !== 8) return 'Informe o CEP com 8 dígitos.'
+  if (!c.endereco.trim()) return 'Informe o endereço (rua).'
+  if (!c.numero.trim()) return 'Informe o número do endereço (use S/N se não houver).'
+  if (!c.bairro.trim()) return 'Informe o bairro.'
+  return null
+}
+
 function checkoutSeguro(url: string): boolean {
   try {
     return new URL(url).protocol === 'https:'
@@ -259,6 +281,12 @@ export default function Planos({
 
     if (!pagamentoConfigurado) {
       setErro('O pagamento ainda não está configurado neste ambiente.')
+      return
+    }
+
+    const faltando = validarCliente(cliente)
+    if (faltando) {
+      setValidacao(faltando)
       return
     }
 
@@ -687,35 +715,38 @@ export default function Planos({
               </label>
             </div>
 
-            <div className="mt-3 grid gap-3 sm:grid-cols-2">
+            <p className="mt-3 text-[11px] leading-relaxed text-ink-500">
+              Dados de cobrança exigidos pelo Asaas: preencha todos os campos.
+            </p>
+            <div className="mt-2 grid gap-3 sm:grid-cols-2">
               <div>
                 <label htmlFor="ck-cpf" className="qb-label">CPF/CNPJ</label>
-                <input id="ck-cpf" className="qb-input" inputMode="numeric" value={cliente.cpfCnpj}
+                <input id="ck-cpf" className="qb-input" required aria-required="true" inputMode="numeric" value={cliente.cpfCnpj}
                   onChange={(e) => setCliente((c) => ({ ...c, cpfCnpj: e.target.value }))} placeholder="Somente números" />
               </div>
               <div>
                 <label htmlFor="ck-tel" className="qb-label">Telefone (com DDD)</label>
-                <input id="ck-tel" className="qb-input" inputMode="tel" value={cliente.telefone}
+                <input id="ck-tel" className="qb-input" required aria-required="true" autoComplete="tel" inputMode="tel" value={cliente.telefone}
                   onChange={(e) => setCliente((c) => ({ ...c, telefone: e.target.value }))} placeholder="11987654321" />
               </div>
               <div>
                 <label htmlFor="ck-cep" className="qb-label">CEP</label>
-                <input id="ck-cep" className="qb-input" inputMode="numeric" value={cliente.cep}
+                <input id="ck-cep" className="qb-input" required aria-required="true" autoComplete="postal-code" inputMode="numeric" value={cliente.cep}
                   onChange={(e) => setCliente((c) => ({ ...c, cep: e.target.value }))} placeholder="01001000" />
               </div>
               <div>
                 <label htmlFor="ck-end" className="qb-label">Endereço</label>
-                <input id="ck-end" className="qb-input" value={cliente.endereco}
+                <input id="ck-end" className="qb-input" required aria-required="true" autoComplete="address-line1" value={cliente.endereco}
                   onChange={(e) => setCliente((c) => ({ ...c, endereco: e.target.value }))} placeholder="Rua Exemplo" />
               </div>
               <div>
                 <label htmlFor="ck-num" className="qb-label">Número</label>
-                <input id="ck-num" className="qb-input" inputMode="numeric" value={cliente.numero}
-                  onChange={(e) => setCliente((c) => ({ ...c, numero: e.target.value }))} placeholder="100" />
+                <input id="ck-num" className="qb-input" required aria-required="true" value={cliente.numero}
+                  onChange={(e) => setCliente((c) => ({ ...c, numero: e.target.value }))} placeholder="100 ou S/N" />
               </div>
               <div>
                 <label htmlFor="ck-bai" className="qb-label">Bairro</label>
-                <input id="ck-bai" className="qb-input" value={cliente.bairro}
+                <input id="ck-bai" className="qb-input" required aria-required="true" value={cliente.bairro}
                   onChange={(e) => setCliente((c) => ({ ...c, bairro: e.target.value }))} placeholder="Centro" />
               </div>
             </div>

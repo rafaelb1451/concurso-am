@@ -132,10 +132,16 @@ public class AssinaturaService {
         }
         // Validacao server-side ANTES de criar a cobranca: quantidade e formato dos certames.
         java.util.List<String> escolhidos = RegrasCertame.validar(plano, certamesPedidos);
+        // Dados de cobrança completos: o Asaas recusa o checkout sem eles.
+        PaymentGateway.DadosCliente clienteValido = DadosClienteCheckout.validar(cliente);
+        String forma = metodo == null || metodo.isBlank() ? "CARTAO" : metodo.trim().toUpperCase(java.util.Locale.ROOT);
+        if (!forma.equals("CARTAO") && !forma.equals("PIX")) {
+            throw new IllegalArgumentException("Forma de pagamento inválida. Escolha cartão ou Pix.");
+        }
 
         String referencia = "usuario:" + usuarioId + ":plano:" + plano.getCodigo();
         PaymentGateway.CheckoutCriado checkout = gateway.criarCheckout(new PaymentGateway.DadosCheckout(
-                cliente,
+                clienteValido,
                 plano.getCodigo(),
                 plano.getNome(),
                 plano.getValorCentavos(),
@@ -143,7 +149,7 @@ public class AssinaturaService {
                 referencia,
                 urlApp + "/?assinatura=sucesso",
                 urlApp + "/?assinatura=cancelado",
-                metodo == null ? "CARTAO" : metodo));
+                forma));
 
         // Uma linha por checkout: reutilizar a PENDENTE fazia o webhook aplicar o plano
         // do checkout mais recente, nao o plano efetivamente pago (ver auditoria A-01).

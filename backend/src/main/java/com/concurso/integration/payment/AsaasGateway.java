@@ -245,15 +245,56 @@ public class AsaasGateway implements PaymentGateway {
             if (resp.statusCode() >= 400) {
                 log.warn("Asaas {} {} respondeu {}: {}", metodo, caminho, resp.statusCode(),
                         resumir(resp.body()));
+                if (resp.statusCode() == 401 || resp.statusCode() == 403) {
+                    log.error("Asaas recusou a chave da API ({}). Confira ASAAS_API_KEY e ASAAS_BASE_URL "
+                            + "(chave de producao com base de producao).", resp.statusCode());
+                    throw new IllegalStateException("O gateway de pagamento recusou a operacao.");
+                }
+                if (resp.statusCode() == 400) {
+                    // erro de dados/configuracao: o aluno precisa saber o que corrigir
+                    throw new IllegalArgumentException(mensagemParaAluno(resp.body()));
+                }
                 throw new IllegalStateException("O gateway de pagamento recusou a operacao.");
             }
             return resp.body().isBlank() ? mapper.createObjectNode() : mapper.readTree(resp.body());
-        } catch (IllegalStateException e) {
+        } catch (IllegalStateException | IllegalArgumentException e) {
             throw e;
         } catch (Exception e) {
             log.warn("Falha ao falar com o Asaas em {} {}", metodo, caminho, e);
             throw new IllegalStateException("Nao foi possivel falar com o gateway de pagamento.");
         }
+    }
+
+    /**
+     * Traduz a recusa (HTTP 400) do Asaas numa frase útil para o aluno. A mensagem do Asaas é
+     * sobre os dados enviados (telefone, CPF, endereço) ou sobre a configuração da conta.
+     */
+    String mensagemParaAluno(String corpo) {
+        List<String> descricoes = new ArrayList<>();
+        try {
+            for (JsonNode erro : mapper.readTree(corpo == null ? "" : corpo).path("errors")) {
+                String d = erro.path("description").asText("").trim();
+                if (!d.isEmpty()) {
+                    descricoes.add(d);
+                }
+            }
+        } catch (Exception ignorado) {
+            // corpo fora do formato: cai na mensagem generica
+        }
+        String junto = String.join(" ", descricoes);
+        String minusculo = junto.toLowerCase(Locale.ROOT);
+        if (minusculo.contains("chave pix")) {
+            return "O pagamento por Pix está indisponível no momento. Use cartão de crédito "
+                    + "ou tente o Pix mais tarde.";
+        }
+        if (minusculo.contains("cartão") && minusculo.contains("habilit")) {
+            return "O pagamento por cartão está indisponível no momento. Tente o Pix.";
+        }
+        if (junto.isEmpty()) {
+            return "O Asaas recusou os dados de cobrança. Confira CPF, telefone e endereço.";
+        }
+        String texto = junto.length() > 200 ? junto.substring(0, 200) + "..." : junto;
+        return "O Asaas recusou os dados de cobrança: " + texto;
     }
 
     private static String texto(JsonNode no, String campo) {

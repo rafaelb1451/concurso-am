@@ -156,8 +156,16 @@ class AcessoPorCertameIntegrationTest {
                 "{\"plano\":\"PLUS\",\"certames\":[]}");
         assertEquals(400, semCertame.statusCode());
 
+        HttpResponse<String> semTelefone = chamar("POST", "/api/assinatura/checkout",
+                "{\"plano\":\"BASICO\",\"certames\":[\"PM-AM\"],\"cpfCnpj\":\"24971563792\","
+                        + "\"cep\":\"01001000\",\"endereco\":\"Rua Teste\",\"numero\":\"100\",\"bairro\":\"Centro\"}");
+        assertEquals(400, semTelefone.statusCode());
+        assertTrue(semTelefone.body().contains("telefone"), semTelefone.body());
+
         HttpResponse<String> valido = chamar("POST", "/api/assinatura/checkout",
-                "{\"plano\":\"BASICO\",\"certames\":[\"PM-AM\"]}");
+                "{\"plano\":\"BASICO\",\"certames\":[\"PM-AM\"],\"cpfCnpj\":\"249.715.637-92\","
+                        + "\"telefone\":\"(11) 98765-4321\",\"cep\":\"01001-000\",\"endereco\":\"Rua Teste\","
+                        + "\"numero\":\"100\",\"bairro\":\"Centro\"}");
         assertEquals(200, valido.statusCode(), valido.body());
         assertEquals("https://pagamento.test/checkout/1",
                 mapper.readTree(valido.body()).get("url").asString());
