@@ -5108,6 +5108,131 @@
   "explicacao": "Gabarito: D. Pelo parágrafo único do art. 84 da Constituição, o Presidente da República pode delegar apenas as atribuições dos incisos VI (dispor, por decreto, sobre organização da administração federal e extinção de cargos vagos), XII (conceder indulto e comutar penas) e XXV, primeira parte (prover cargos públicos federais), aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União. Não se exige lei nem autorização do Congresso."
  },
  {
+  "hash": "74100ca2ad43c71ea895bbb27be55a54",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Havendo dois credores de obrigação indivisível, o devedor se desobriga pagando a todos conjuntamente ou a um deles, desde que este dê caução de ratificação dos demais (CC, art. 260, II). Cristina pagou a Paula, que prestou a caução de ratificação de Tereza, e o adiantamento estava previsto no contrato. O pagamento é válido e eficaz, e Tereza não pode exigir novo pagamento nem perdas e danos (B a E)."
+ },
+ {
+  "hash": "f94039b9af36e0059fc02754ef757c91",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O art. 50 do CC exige abuso da personalidade jurídica, caracterizado por desvio de finalidade ou confusão patrimonial. Inadimplemento, insolvência ou interrupção das atividades, por si sós, não bastam (A, B). O desvio de finalidade pressupõe o uso da pessoa jurídica com o propósito de lesar credores ou praticar ilícitos (art. 50, § 1º), o que afasta E, e a lei não condiciona a desconsideração à capacidade patrimonial dos sócios (D)."
+ },
+ {
+  "hash": "072f6374e1863f52be6de279177a2111",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Nos contratos onerosos, o alienante responde pela evicção (CC, art. 447), mesmo sem cláusula expressa, porque a garantia é legal (E erra). O STJ admite a evicção quando o adquirente perde o bem por ato de autoridade administrativa, como a apreensão de veículo furtado, sem exigir sentença (C). O evicto tem direito à restituição integral do preço, às despesas do contrato e às custas judiciais e honorários do advogado (art. 450), o que afasta B."
+ },
+ {
+  "hash": "3c7b81901961ed1e771cea6a0a37bf87",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A primeira é verdadeira: salvo disposição em contrário, a lei vigora em todo o país 45 dias após publicada (LINDB, art. 1º). A segunda é falsa: lei nova com disposições gerais ou especiais a par das existentes não revoga nem modifica a lei anterior (art. 2º, § 2º). A terceira é falsa: se, antes de a lei entrar em vigor, houver nova publicação para correção, o prazo começa a correr da nova publicação (art. 1º, § 3º)."
+ },
+ {
+  "hash": "155485dadc7bac62491f108446f38861",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Em regra, o dever de indenizar nasce do ato ilícito, entendido como conduta humana voluntária, contrária ao direito, que causa dano (CC, arts. 186 e 927) (III). Mas o ordenamento também prevê indenização por ato lícito, como o dano causado em estado de necessidade a terceiro inocente (arts. 188, II, 929 e 930), o que torna II correta e I errada ao condicionar sempre a indenização ao ilícito."
+ },
+ {
+  "hash": "5c5adc5d2098d4459401b514dcf42f38",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O empregador responde pelos atos do empregado no exercício do trabalho (CC, art. 932, III) independentemente de culpa própria (art. 933), mas é preciso demonstrar a culpa do empregado que causou o dano: é a chamada responsabilidade objetiva indireta. II está correta. I erra porque o empregado responde subjetivamente (art. 186), e III erra ao dispensar a culpa do empregado."
+ },
+ {
+  "hash": "bfa567358a6a5567eea92ab3e9b78889",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O maior de 16 e menor de 18 anos não emancipado pode ser mandatário (CC, art. 666): a incapacidade relativa afeta só a relação dele com o mandante, que não terá ação contra o menor senão nos limites das obrigações de menores. Os atos praticados pelo mandatário dentro dos poderes conferidos obrigam o mandante perante terceiros (art. 679), por isso o contrato com a ABC é válido e vincula João. A aceitação do mandato pode ser tácita, pelo início da execução (art. 659)."
+ },
+ {
+  "hash": "ab8b51c34543e3172d19a1147b282a1b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O pagamento deve ser feito ao credor ou a quem de direito o represente (CC, art. 308). O casamento não torna um cônjuge representante do outro para receber créditos, menos ainda no regime de separação total; sem procuração, o pagamento a Alexandre não extingue a dívida com Carol, independentemente do divórcio (C). Não há credor putativo (B), pois nada indicava que ele fosse o credor, nem solidariedade (E)."
+ },
+ {
+  "hash": "1d803c84d05a7e14908c6a2475785817",
+  "correta": 3,
+  "explicacao": "Gabarito: D. É o texto da Súmula 435 do STJ: presume-se dissolvida irregularmente a empresa que deixar de funcionar no seu domicílio fiscal sem comunicação aos órgãos competentes, o que legitima o redirecionamento da execução fiscal ao sócio-gerente. Para a desconsideração do art. 50 do CC, porém, o STJ exige abuso da personalidade: insolvência, grupo econômico ou dissolução irregular, isoladamente, não bastam (A, B, C)."
+ },
+ {
+  "hash": "dca19477b76478f80251df7b8a68392d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Para o STJ, o atraso no pagamento do prêmio não suspende nem resolve automaticamente o seguro: é preciso constituir o segurado em mora por interpelação (Súmula 616), o que torna a mora ex persona (D erra). A embriaguez do segurado não afasta a indenização no seguro de vida (Súmula 620) (B); o suicídio nos dois primeiros anos não é coberto (Súmula 610) (C); e a correção monetária corre desde a contratação (Súmula 632) (E)."
+ },
+ {
+  "hash": "80e2d7572f08bf992461ef39e26bed82",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Lei 14.181/2021 incluiu no CDC o art. 54-C, que proíbe, na oferta de crédito, indicar que a operação poderá ser concluída sem consulta a serviços de proteção ao crédito ou sem avaliação da situação financeira do consumidor. A lei não fixa percentual de inadimplência (A) e exclui da proteção as dívidas de produtos e serviços de luxo de alto valor (art. 54-A, § 3º) (B). O superendividado ativo é o que contribui para a própria situação; o que se endivida por fatores externos, como o desemprego, é o passivo (C)."
+ },
+ {
+  "hash": "ac7e250c29aedb3269e6e5e0b048cd72",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Com prazo certo, o comodatário fica em mora ao final do termo, sem necessidade de interpelação (mora ex re, CC, art. 397) (A, D). Em mora, ele responde e paga, até restituir o bem, o aluguel arbitrado pelo comodante (art. 582). A justificativa de Maria não afasta a posse injusta (B), e o comodato não se converte em locação (E)."
+ },
+ {
+  "hash": "37b718f5c49bc9fb2d9361007879d6d5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Só descendentes, ascendentes e cônjuge são herdeiros necessários (CC, art. 1.845); os colaterais, como a irmã, podem ser excluídos bastando o testador dispor de todo o patrimônio sem os contemplar (art. 1.850). O testamento pode ser revogado por qualquer forma testamentária (art. 1.969) (A); o testamento público não é sigiloso (B); a incapacidade superveniente não o invalida (art. 1.861) (C); e a impugnação prescreve em cinco anos do registro (art. 1.859) (E)."
+ },
+ {
+  "hash": "ab52c8772e5e561ee9424c059605d705",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Jurema atingiu Bento para remover perigo iminente, criado por Maurício: agiu em estado de necessidade, e o ato não é ilícito (CC, art. 188, II). Mesmo assim, como Bento não causou o perigo, ela deve indenizá-lo (art. 929) e terá ação regressiva contra Maurício, culpado pelo perigo (art. 930). Por isso A, B, D e E erram."
+ },
+ {
+  "hash": "01ce382ec8f3978ace6058111d8e8258",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A simulação torna o negócio nulo, mas subsiste o que se dissimulou, se válido na substância e na forma (CC, art. 167). Aparentar compra e venda para encobrir doação é simulação relativa, e é objetiva porque recai sobre a natureza do negócio, e não sobre as pessoas. A simulação absoluta (B, D) ocorre quando não há negócio algum por trás da aparência; e a sanção é a nulidade, não a anulabilidade (B, E)."
+ },
+ {
+  "hash": "21798c6988b98fbc65d8b1f0eefe5eb3",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A cláusula subordina o pagamento a uma data que depende da concordância do próprio devedor, que nunca concorda: a exigibilidade fica suspensa ao arbítrio exclusivo de uma das partes. É condição suspensiva puramente potestativa, ilícita por sujeitar o efeito do negócio ao puro arbítrio de uma parte (CC, art. 122). Simplesmente potestativa seria a que depende também de fator externo."
+ },
+ {
+  "hash": "be29db78b65d256ef31d32836bb8c93d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A obrigação é facultativa: há um único objeto devido (a perfuratriz SKS), e a entrega da modelo 1190 é só faculdade do devedor. Perecido o objeto principal sem culpa do devedor, por força maior, a obrigação se resolve (CC, art. 234), e o credor não pode exigir a coisa facultativa, que nunca esteve em obrigação. Cabe apenas a resolução, com devolução do que tiver sido pago, sem perdas e danos."
+ },
+ {
+  "hash": "210cd418ca805bf880412835a2f39e4e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Entre particulares sem atividade profissional de venda de carros, não há relação de consumo: aplica-se o regime dos vícios redibitórios do CC, o que afasta as opções do CDC (E). A garantia contratual não exclui a legal (art. 446) (A). Pelo art. 443, se o alienante conhecia o vício, restitui o preço com perdas e danos; se não conhecia, só restitui o valor e as despesas do contrato. Por isso reboque e conserto só são indenizáveis se provada a má-fé."
+ },
+ {
+  "hash": "16d0f63de3f284f4d021d9a7a1daad9d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Durante o prazo estipulado, o locador não pode reaver o imóvel (Lei 8.245/1991, art. 4º), salvo nas hipóteses do art. 9º: mútuo acordo, infração legal ou contratual, falta de pagamento do aluguel e encargos e reparações urgentes que não possam ser feitas com o locatário no imóvel (E erra por isso). Uso próprio, fim do contrato de trabalho e obras que aumentem a área (A, B, C) são hipóteses do art. 47, para contratos já prorrogados por prazo indeterminado."
+ },
+ {
+  "hash": "fc7d05fcedaace639f899a04a80f8c30",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 1.342 do CC proíbe, nas partes comuns, construções suscetíveis de prejudicar a utilização das partes próprias ou comuns por qualquer condômino. Obras urgentes de despesa excessiva podem ser feitas pelo síndico, mas com ciência imediata à assembleia (art. 1.341, § 2º) (A); obras voluptuárias exigem dois terços dos condôminos (art. 1.341, I) (D); e quem faz obra não necessária, ainda que de interesse comum, não tem reembolso (art. 1.341, § 4º) (C)."
+ },
+ {
+  "hash": "5f6a7b7960b21072b4ef07f9570177ec",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STJ admitiu a retomada do sobrenome de solteira durante o casamento, com base numa leitura histórico-evolutiva da regra da imutabilidade do nome, no direito da personalidade de preservar a herança familiar, na autonomia privada e na ausência de prejuízo a terceiros. A imutabilidade não é absoluta (A, D, E), e a autonomia privada, isoladamente, não está prevista como exceção na Lei de Registros Públicos da forma descrita em B."
+ },
+ {
+  "hash": "9eea045f3048be3a2700ffa938706a21",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A responsabilidade civil é independente da criminal, mas não se discute mais no cível a existência do fato ou a autoria quando decididas no crime (CC, art. 935; CPP, art. 66). A absolvição por falta de provas (D) ou por atipicidade (E) não impede a ação civil (CPP, art. 67). A excludente reconhecida no crime faz coisa julgada no cível, mas ainda pode haver indenização, por exemplo no estado de necessidade (CC, art. 929) (C). E a sentença condenatória é título executivo, com valor mínimo fixável no crime (A)."
+ },
+ {
+  "hash": "244828bbdd39ea5235acce3937efa050",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A indignidade exige uma das condutas do art. 1.814 do CC, como crime contra a honra do autor da herança (inciso II), e só produz efeitos se declarada por sentença (art. 1.815); a mera desavença não exclui Alan. A companheira tem direitos sucessórios iguais aos do cônjuge (STF, RE 878.694) (A). Ingrid herda por representação do pai premorto (art. 1.851) (B, C). E a renúncia em favor de pessoa determinada é cessão de direitos, não renúncia abdicativa (E)."
+ },
+ {
+  "hash": "9045e8b1e1204b7a4c70275185b30657",
+  "correta": 2,
+  "explicacao": "Gabarito: C. São ilícitas as condições que sujeitam o negócio ao puro arbítrio de uma das partes (CC, art. 122): a promessa de venda condicionada exclusivamente à vontade da promitente vendedora é puramente potestativa. A cláusula testamentária que condiciona o legado a nunca demandar a família também é ilícita, porque contraria a ordem pública ao restringir o acesso à Justiça (CF, art. 5º, XXXV)."
+ },
+ {
+  "hash": "9980a675071b4d3edb8927fd5f33235f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O proprietário de uma construção-base pode ceder a superfície superior ou inferior para que o titular mantenha unidade distinta (CC, art. 1.510-A). Constituído por título e registrado com matrícula própria, o direito real de laje permite ao titular usar, gozar e dispor da unidade. Não é detenção (A), nem superfície (C), nem direito obrigacional (E), e o próprio Código admite a divisão vertical (D)."
+ },
+ {
   "hash": "2f007cae04dfd259dc560d1670a16cea",
   "correta": 3,
   "explicacao": "Gabarito: D. Pelo art. 6º da Lei 4.950-A/1966, nas atividades com exigência de mais de 6 horas diárias, o salário-base mínimo é calculado sobre o custo da hora fixado no art. 5º, acrescidas de 25% as horas excedentes das 6 diárias. Os demais percentuais não constam da lei."
