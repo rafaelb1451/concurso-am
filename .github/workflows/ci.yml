@@ -63,14 +63,16 @@ jobs:
           CONCURSO_LEMBRETES_HABILITADO: 'false'
         run: |
           java -jar target/concurso-backend-*.jar > boot.log 2>&1 &
-          for i in $(seq 1 90); do
-            if curl -fsS localhost:8080/api/publico/editais > /dev/null 2>&1; then break; fi
-            if grep -qE "APPLICATION FAILED|Schema-validation" boot.log; then cat boot.log; exit 1; fi
+          # os seeders (ApplicationRunner) rodam depois que o Tomcat já responde: espera o último log
+          for i in $(seq 1 120); do
+            if grep -q "Editais:" boot.log; then break; fi
+            if grep -qE "APPLICATION FAILED|Schema-validation|Application run failed" boot.log; then cat boot.log; exit 1; fi
             sleep 3
           done
-          curl -fsS localhost:8080/api/publico/editais > /dev/null || (tail -100 boot.log; exit 1)
+          grep -q "Editais:" boot.log || (tail -100 boot.log; exit 1)
+          curl -fsS localhost:8080/api/publico/editais > /dev/null
           grep -E "Revisões de questões|Etiquetas de certame|Editais:" boot.log
-          if grep -E "Revisões de questões: .* [1-9][0-9]* recusadas" boot.log; then echo "revisão recusada"; exit 1; fi
+          if grep -qE "Revisões de questões: .* [1-9][0-9]* recusadas" boot.log; then echo "revisão recusada"; exit 1; fi
 
   frontend:
     name: Frontend (tipos, testes e build)
