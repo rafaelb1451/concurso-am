@@ -2,6 +2,7 @@ import {
   CalendarCheck2,
   ChevronRight,
   ClipboardList,
+  History,
   CreditCard,
   Dumbbell,
   LayoutGrid,
@@ -24,6 +25,7 @@ export type Aba =
   | 'hoje'
   | 'editais'
   | 'treino'
+  | 'revisao'
   | 'fixacao'
   | 'simulado'
   | 'evolucao'
@@ -57,6 +59,14 @@ export const ABAS: AbaInfo[] = [
     descricao: 'Monte uma sessão por banca, certame, matéria e assunto.',
     Icon: ListChecks,
     primaria: true,
+  },
+  {
+    id: 'revisao',
+    rotulo: 'Revisão',
+    rotuloCurto: 'Revisão',
+    descricao: 'Questões que errou, acertou ou marcou como dúvida, para refazer.',
+    Icon: History,
+    primaria: false,
   },
   {
     id: 'fixacao',

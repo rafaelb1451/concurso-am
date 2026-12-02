@@ -32,6 +32,12 @@ public class DadosPessoaisService {
     private com.concurso.repo.PlanoEstudoRepository planos;
     private com.concurso.repo.ProgressoTopicoRepository progressoTopicos;
     private com.concurso.repo.RevisaoAgendadaRepository revisoes;
+    private com.concurso.repo.MarcacaoQuestaoRepository marcacoes;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setMarcacoes(com.concurso.repo.MarcacaoQuestaoRepository marcacoes) {
+        this.marcacoes = marcacoes;
+    }
 
     @org.springframework.beans.factory.annotation.Autowired
     void setPlanejamento(com.concurso.repo.PlanoEstudoRepository planos,
@@ -67,6 +73,12 @@ public class DadosPessoaisService {
         exportacao.put("perfil", perfil);
         exportacao.put("respostas", respostas);
         exportacao.put("sessoesEstudo", sessoes);
+        if (marcacoes != null) {
+            exportacao.put("questoesComDuvida", marcacoes.findByUsuarioId(usuarioId).stream()
+                    .filter(com.concurso.domain.MarcacaoQuestao::isDuvida)
+                    .map(m -> Map.<String, Object>of("questaoId", m.getQuestionId(), "marcadaEm", m.getAtualizadaEm()))
+                    .toList());
+        }
         if (planos != null) {
             exportacao.put("planoEstudo", planos.findByUsuarioId(usuarioId).map(p -> {
                 Map<String, Object> m = new LinkedHashMap<>();

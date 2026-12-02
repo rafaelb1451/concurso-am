@@ -158,4 +158,35 @@ public interface AttemptRepository extends JpaRepository<Attempt, Long> {
 
     /** Respostas desde um instante (constancia: dias com atividade). */
     List<com.concurso.domain.Attempt> findByUsuarioIdAndCriadaEmGreaterThanEqual(Long usuarioId, java.time.Instant desde);
+
+    /**
+     * Uma linha por questao respondida pelo aluno: tentativas, acertos, ultima data e o resultado
+     * da ultima resposta (que define se a questao esta em "acertei" ou "errei" no modo de revisao).
+     */
+    @Query(value = """
+            SELECT a.question_id AS questionId, COUNT(*) AS tentativas,
+                   SUM(CASE WHEN a.acertou = TRUE THEN 1 ELSE 0 END) AS acertos,
+                   MAX(a.criada_em) AS ultimaEm,
+                   (SELECT a2.acertou FROM attempts a2
+                     WHERE a2.usuario_id = :usuarioId AND a2.question_id = a.question_id
+                     ORDER BY a2.criada_em DESC, a2.id DESC LIMIT 1) AS ultimaAcertou,
+                   (SELECT a3.escolhida FROM attempts a3
+                     WHERE a3.usuario_id = :usuarioId AND a3.question_id = a.question_id
+                     ORDER BY a3.criada_em DESC, a3.id DESC LIMIT 1) AS ultimaEscolhida
+            FROM attempts a
+            WHERE a.usuario_id = :usuarioId
+            GROUP BY a.question_id
+            """, nativeQuery = true)
+    List<ResumoQuestao> findResumoPorQuestao(@Param("usuarioId") Long usuarioId);
+
+    interface ResumoQuestao {
+        Long getQuestionId();
+        long getTentativas();
+        long getAcertos();
+        Object getUltimaEm();
+        Boolean getUltimaAcertou();
+        Integer getUltimaEscolhida();
+    }
+
+    List<Attempt> findByUsuarioIdAndQuestionIdOrderByCriadaEmDesc(Long usuarioId, Long questionId);
 }

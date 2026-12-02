@@ -171,6 +171,17 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   (opt-in no plano; `concurso.lembretes.habilitado`).
 - CI em `.github/workflows/ci.yml` (backend, migrations no Postgres com `validate`, frontend).
 
+## Modo de revisão (aba Revisão)
+
+- O aluno vê as questões que já respondeu pelo resultado da **última** resposta (Errei, Acertei),
+  as que marcou como **dúvida** (botão "Tive dúvida" na tela da questão, tabela `marcacoes_questao`)
+  e as que **já errou alguma vez**; filtra por certame e matéria.
+- `GET /api/revisao-questoes` (lista paginada + contagens) · `GET /api/revisao-questoes/{id}`
+  (resposta do aluno, gabarito e comentário — **só para questão que ele já respondeu**, senão 404)
+  · `PUT /api/questoes/{id}/duvida` · `POST /api/questoes/duvidas` (estado do botão na sessão)
+  · `POST /api/revisao-questoes/refazer` (até 50, embaralhadas, sem gabarito; só ativas e do plano).
+- Refazer e acertar tira a questão de "Errei" (vale a última resposta); o histórico continua.
+
 ## Páginas legais e operação
 
 - `frontend/public/termos.html` e `privacidade.html` (estáticas, linkadas no cadastro e no rodapé).
@@ -190,7 +201,8 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
 - **Migrations em** `backend/src/main/resources/db/migration/`: `V1` (baseline real, pg_dump do
   schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
   `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`), `V7` (`reportes_questao`) e
-  `V8` (planejamento de estudos: editais, tópicos, progresso, plano, revisões). A `V1` foi provada em banco vazio com
+  `V8` (planejamento de estudos: editais, tópicos, progresso, plano, revisões) e `V9`
+  (`marcacoes_questao`: "tive dúvida"). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),

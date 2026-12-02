@@ -52,6 +52,12 @@ public class ExclusaoContaService {
     private final com.concurso.repo.RevisaoAgendadaRepository revisoes;
     private final com.concurso.repo.PlanoEstudoRepository planos;
     private final com.concurso.repo.PlanoMateriaRepository planoMaterias;
+    private com.concurso.repo.MarcacaoQuestaoRepository marcacoes;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setMarcacoes(com.concurso.repo.MarcacaoQuestaoRepository marcacoes) {
+        this.marcacoes = marcacoes;
+    }
 
     public ExclusaoContaService(UsuarioRepository usuarios, AssinaturaRepository assinaturas,
                                 AssinaturaCertameRepository certames, EventoPagamentoRepository eventos,
@@ -106,6 +112,9 @@ public class ExclusaoContaService {
         planos.deleteByUsuarioId(usuarioId);
         progressoTopicos.deleteByUsuarioId(usuarioId);
         revisoes.deleteByUsuarioId(usuarioId);
+        if (marcacoes != null) {
+            marcacoes.deleteByUsuarioId(usuarioId);
+        }
         identidades.deleteByUsuarioId(usuarioId);
 
         usuarios.delete(usuario);

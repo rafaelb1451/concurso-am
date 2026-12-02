@@ -497,6 +497,16 @@ export const api = {
   registrarSessao: (sessao: SessaoEstudoRequest) => post<{ ok: boolean }>('/plano-estudo/sessoes', sessao),
   estatisticasEstudo: (certame?: string) =>
     get<EstatisticasEstudo>(`/plano-estudo/estatisticas${qs({ certame })}`),
+  // modo de revisão: acertei / errei / dúvida
+  revisaoQuestoes: (filtro: FiltroRevisao, pagina = 0, tamanho = 20) =>
+    get<PaginaRevisao>(`/revisao-questoes${qs({ ...filtro, pagina, tamanho })}`),
+  revisaoQuestao: (id: number) => get<DetalheRevisao>(`/revisao-questoes/${id}`),
+  marcarDuvida: (id: number, duvida: boolean) =>
+    enviar<{ duvida: boolean }>(`/questoes/${id}/duvida`, 'PUT', { duvida }),
+  duvidasDasQuestoes: (ids: number[]) => post<{ ids: number[] }>('/questoes/duvidas', { ids }),
+  refazerQuestoes: (filtro: FiltroRevisao, quantidade: number) =>
+    post<Question[]>('/revisao-questoes/refazer', { ...filtro, quantidade, embaralhar: true }),
+
   adminAtualizarEdital: (certame: string, dados: EditalAdminDados) =>
     enviar<EditalResumo>(`/admin/editais/${encodeURIComponent(certame)}`, 'PUT', dados),
 }
@@ -760,4 +770,50 @@ export interface ContextoQuestao {
 export interface ConfigStatus {
   configurado: boolean
   modelo: string
+}
+
+// ---------------------------------------------------------------- modo de revisão
+
+export type StatusRevisao = 'TODAS' | 'ACERTEI' | 'ERREI' | 'DUVIDA' | 'ERREI_ALGUMA_VEZ'
+
+export interface FiltroRevisao {
+  status?: StatusRevisao
+  concurso?: string
+  materia?: string
+}
+
+export interface ItemRevisao {
+  questaoId: number
+  materia: string
+  assunto: string
+  banca: string | null
+  ano: number | null
+  orgao: string | null
+  enunciado: string
+  tentativas: number
+  acertos: number
+  ultimaAcertou: boolean | null
+  ultimaEm: string | null
+  duvida: boolean
+  ativa: boolean
+  noEscopo: boolean
+}
+
+export interface PaginaRevisao {
+  itens: ItemRevisao[]
+  total: number
+  pagina: number
+  tamanho: number
+  contagens: { todas: number; acertei: number; errei: number; duvida: number; erreiAlgumaVez: number }
+  materias: string[]
+}
+
+export interface DetalheRevisao {
+  questao: Question
+  correta: number
+  gabarito: string
+  explicacao: string | null
+  fundamento: string | null
+  duvida: boolean
+  tentativas: { escolhida: number; letra: string; acertou: boolean; em: string }[]
 }

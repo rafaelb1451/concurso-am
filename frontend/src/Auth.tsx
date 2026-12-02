@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowLeft, LockKeyhole, Mail, ShieldCheck } from 'lucide-react'
 import GoogleBotao from './GoogleBotao'
-import { api, type Auth } from './api'
+import { api, type Auth, type ResumoBanco } from './api'
 import Logo from './Logo'
 import { ErrorBanner, SuccessBanner } from './ui'
 
@@ -29,6 +29,21 @@ export default function Auth({
   const [esqueciSenha, setEsqueciSenha] = useState(false)
   const [resetToken, setResetToken] = useState('')
   const [registroConcluido, setRegistroConcluido] = useState(false)
+  /** Números reais do banco no painel de marca (sem número fixo que envelhece). */
+  const [resumo, setResumo] = useState<ResumoBanco | null>(null)
+
+  useEffect(() => {
+    let ativo = true
+    api
+      .publicoResumo()
+      .then((r) => {
+        if (ativo && typeof r?.questoes === 'number' && typeof r.provasOficiais === 'number') setResumo(r)
+      })
+      .catch(() => undefined)
+    return () => {
+      ativo = false
+    }
+  }, [])
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)
@@ -168,24 +183,42 @@ export default function Auth({
             A banca não é o obstáculo. É o seu treino.
           </h2>
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/75">
-            Questões comentadas, simulado no formato da banca e evolução por banca e certame até o
-            dia da prova.
+            Do edital ao dia da prova: o que estudar, em que ordem, quando revisar e quanto você já
+            avançou.
           </p>
 
-          <ul className="mt-10 space-y-4 text-sm text-white/85">
-            <li className="flex items-start gap-3">
-              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-400 text-[11px] font-bold text-brand-900">1</span>
-              1.004 questões, de prova e autorais, com procedência declarada
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-400 text-[11px] font-bold text-brand-900">2</span>
-              Filtros por banca e certame, com material de estudo do edital
-            </li>
-            <li className="flex items-start gap-3">
-              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-400 text-[11px] font-bold text-brand-900">3</span>
-              Tutor de IA para fixar o conteúdo depois da correção
-            </li>
-          </ul>
+          {resumo ? (
+            <dl className="mt-8 grid max-w-md grid-cols-3 gap-4 border-y border-white/10 py-5">
+              <div>
+                <dt className="text-[11px] text-white/60">questões</dt>
+                <dd className="qb-display text-2xl font-bold">{resumo.questoes.toLocaleString('pt-BR')}</dd>
+              </div>
+              <div>
+                <dt className="text-[11px] text-white/60">de provas oficiais</dt>
+                <dd className="qb-display text-2xl font-bold">{resumo.provasOficiais.toLocaleString('pt-BR')}</dd>
+              </div>
+              <div>
+                <dt className="text-[11px] text-white/60">certames</dt>
+                <dd className="qb-display text-2xl font-bold">{resumo.certames}</dd>
+              </div>
+            </dl>
+          ) : null}
+
+          <ol className="mt-8 max-w-md space-y-4 text-sm text-white/85">
+            {[
+              'Escolha o edital e veja o conteúdo tópico a tópico',
+              'Receba um cronograma do seu tamanho, com revisões de 1, 7 e 30 dias',
+              'Resolva questões comentadas no formato da banca',
+              'Revise o que errou ou marcou como dúvida até acertar',
+            ].map((texto, i) => (
+              <li key={texto} className="flex items-start gap-3">
+                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-400 text-[11px] font-bold text-brand-900">
+                  {i + 1}
+                </span>
+                {texto}
+              </li>
+            ))}
+          </ol>
         </div>
 
         <p className="relative text-[11px] text-white/50">

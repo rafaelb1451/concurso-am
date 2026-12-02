@@ -32,6 +32,7 @@ const Planos = lazy(() => import('./Planos'))
 const Admin = lazy(() => import('./Admin'))
 const Hoje = lazy(() => import('./planejamento/Hoje'))
 const Editais = lazy(() => import('./planejamento/Editais'))
+const RevisaoQuestoes = lazy(() => import('./RevisaoQuestoes'))
 
 type Fase = 'inicio' | 'estudando' | 'fim'
 
@@ -355,6 +356,48 @@ export default function App() {
     trocarAba('treino')
   }
 
+  /** Questões marcadas como "tive dúvida" na sessão atual (estado do botão). */
+  const [duvidas, setDuvidas] = useState<Set<number>>(() => new Set())
+
+  function carregarDuvidas(qs: Question[]) {
+    setDuvidas(new Set())
+    if (qs.length === 0) return
+    api
+      .duvidasDasQuestoes(qs.map((q) => q.id))
+      .then((r) => setDuvidas(new Set(r.ids)))
+      .catch(() => undefined)
+  }
+
+  function alternarDuvida(id: number, duvida: boolean) {
+    setDuvidas((atual) => {
+      const novo = new Set(atual)
+      if (duvida) novo.add(id)
+      else novo.delete(id)
+      return novo
+    })
+    api.marcarDuvida(id, duvida).catch(() => {
+      setDuvidas((atual) => {
+        const novo = new Set(atual)
+        if (duvida) novo.delete(id)
+        else novo.add(id)
+        return novo
+      })
+    })
+  }
+
+  /** Modo Revisão: começa uma sessão com as questões escolhidas para refazer. */
+  function refazerQuestoes(qs: Question[]) {
+    setSessao(qs)
+    setIndice(0)
+    setAcertos(0)
+    setResposta(null)
+    setEscolhida(null)
+    setErro(null)
+    carregarDuvidas(qs)
+    setFase('estudando')
+    trocarAba('treino')
+  }
+
   /** Atalho do edital verticalizado e do painel Hoje: abre as questões do tópico. */
   function praticarTopico(certame: string, materia: string, assunto: string) {
     estudarCertame(certame, { materia, assunto })
@@ -408,6 +451,7 @@ export default function App() {
       setAcertos(0)
       setResposta(null)
       setEscolhida(null)
+      carregarDuvidas(qs)
       setFase('estudando')
     } catch {
       setErro('Não foi possível carregar as questões.')
@@ -624,6 +668,10 @@ export default function App() {
             <Hoje onIrEditais={() => trocarAba('editais')} onPraticar={praticarTopico} />
           ) : null}
 
+          {aba === 'revisao' ? (
+            <RevisaoQuestoes concursos={concursosVisiveis} onRefazer={refazerQuestoes} />
+          ) : null}
+
           {aba === 'editais' ? <Editais onPraticar={praticarTopico} onPlanoSalvo={() => undefined} /> : null}
 
           {aba === 'planos' ? <Planos onAssinaturaAtualizada={setAssinatura} /> : null}
@@ -688,6 +736,8 @@ export default function App() {
               modoTempo={modoTempo}
               duracaoSessao={duracaoSessao}
               onConcluirTempo={() => setFase('fim')}
+              duvida={duvidas.has(atual.id)}
+              onDuvida={(valor) => alternarDuvida(atual.id, valor)}
             />
           ) : null}
 

@@ -1,5 +1,5 @@
 import { useEffect, useId, useState, type ReactNode } from 'react'
-import { ArrowRight, BookOpen, Clock3, Highlighter, Pencil, Scissors, Sparkles } from 'lucide-react'
+import { ArrowRight, BookOpen, CircleHelp, Clock3, Highlighter, Pencil, Scissors, Sparkles } from 'lucide-react'
 import type { Answer, Banca, Concurso, Question } from './api'
 import PomodoroEstudo, { type ModoTempo } from './PomodoroEstudo'
 import MarcadorTexto from './MarcadorTexto'
@@ -266,6 +266,9 @@ export function EstudoQuestao(props: {
   onResponder: (i: number) => void
   onProxima: () => void
   onConcluirTempo: () => void
+  /** "Tive dúvida": a questão vai para o filtro Dúvida do modo de revisão. */
+  duvida?: boolean
+  onDuvida?: (duvida: boolean) => void
 }) {
   const { questao, resposta, escolhida } = props
   const [cortadas, setCortadas] = useState<Set<number>>(() => new Set())
@@ -352,6 +355,22 @@ export function EstudoQuestao(props: {
             <Pencil className="h-4 w-4" aria-hidden="true" />
             Rascunho
           </button>
+          {props.onDuvida ? (
+            <button
+              type="button"
+              onClick={() => props.onDuvida?.(!props.duvida)}
+              aria-pressed={Boolean(props.duvida)}
+              title="Guarda a questão no filtro Dúvida do modo Revisão"
+              className={`inline-flex min-h-11 items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold transition ${
+                props.duvida
+                  ? 'border-accent-400 bg-accent-100 text-accent-900'
+                  : 'border-ink-200 bg-surface text-ink-700 hover:border-ink-300 hover:bg-ink-50'
+              }`}
+            >
+              <CircleHelp className="h-4 w-4" aria-hidden="true" />
+              {props.duvida ? 'Marquei dúvida' : 'Tive dúvida'}
+            </button>
+          ) : null}
           {marcadorAtivo ? (
             <span className="text-[11px] leading-snug text-ink-500">
               Selecione um trecho do enunciado para marcá-lo.
