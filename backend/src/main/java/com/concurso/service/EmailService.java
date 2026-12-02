@@ -74,7 +74,18 @@ public class EmailService {
                 appUrl + "/?alterar-email=" + token);
     }
 
+    /** Lembrete diario do plano de estudos (o aluno liga e desliga no proprio plano). */
+    public void lembreteEstudo(String email, String nome, String titulo, String texto) {
+        enviar(email, "Seu estudo de hoje — QB Concurso", "Olá, " + nome + "! " + titulo, texto, appUrl + "/",
+                "Você recebe este lembrete porque ativou os avisos no seu plano de estudos. "
+                        + "Para parar, desmarque a opção em Hoje → Ajustar plano.");
+    }
+
     private void enviar(String to, String subject, String titulo, String texto, String link) {
+        enviar(to, subject, titulo, texto, link, "Se você não solicitou esta mensagem, ignore-a.");
+    }
+
+    private void enviar(String to, String subject, String titulo, String texto, String link, String rodape) {
         if (!configurado()) {
             log.info("SMTP não configurado; e-mail '{}' para {} não enviado. Link: {}", subject, to, link);
             return;
@@ -90,7 +101,7 @@ public class EmailService {
                 "<p style=\"color:#292524\">" + tituloEscapado + "</p>" +
                 "<p style=\"color:#57534e\">" + textoEscapado + "</p>" +
                 "<p><a href=\"" + link + "\" style=\"display:inline-block;background:#2a4067;color:#fff;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:bold\">Continuar</a></p>" +
-                "<p style=\"color:#78716c;font-size:12px\">Se você não solicitou esta mensagem, ignore-a.</p>" +
+                "<p style=\"color:#78716c;font-size:12px\">" + HtmlUtils.htmlEscape(rodape) + "</p>" +
                 "</div></body></html>";
 
         try {

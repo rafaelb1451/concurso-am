@@ -479,6 +479,224 @@ export const api = {
     get<Simulado>(`/simulado${qs({ banca, concurso, quantidade })}`),
   corrigirSimulado: (concurso: string, respostas: RespostaSimulado[]) =>
     post<Correcao>('/simulado/corrigir', { concurso, respostas }),
+
+  // planejamento de estudos: editais, plano, cronograma, revisões e estatísticas
+  editais: (filtro: FiltroEditais = {}) => get<EditalResumo[]>(`/publico/editais${qs({ ...filtro })}`),
+  editalPublico: (certame: string) =>
+    get<EditalDetalhe>(`/publico/editais/${encodeURIComponent(certame)}`),
+  edital: (certame: string) => get<EditalDetalhe>(`/editais/${encodeURIComponent(certame)}`),
+  marcarTopico: (certame: string, chave: string, status: StatusTopico) =>
+    post<ProgressoTopico>(`/editais/${encodeURIComponent(certame)}/progresso`, { chave, status }),
+  planoEstudo: () => get<{ plano: PlanoEstudo | null }>('/plano-estudo'),
+  salvarPlanoEstudo: (plano: PlanoEstudoRequest) => enviar<PlanoEstudo>('/plano-estudo', 'PUT', plano),
+  excluirPlanoEstudo: () => remover<{ ok: boolean }>('/plano-estudo'),
+  hoje: () => get<HojeEstudo>('/plano-estudo/hoje'),
+  cronograma: (dias = 14) => get<Cronograma>(`/plano-estudo/cronograma${qs({ dias })}`),
+  concluirTopico: (chave: string) => post<ProgressoTopico>('/plano-estudo/topicos/concluir', { chave }),
+  concluirRevisao: (id: number) => post<{ ok: boolean }>(`/revisoes/${id}/concluir`, {}),
+  registrarSessao: (sessao: SessaoEstudoRequest) => post<{ ok: boolean }>('/plano-estudo/sessoes', sessao),
+  estatisticasEstudo: (certame?: string) =>
+    get<EstatisticasEstudo>(`/plano-estudo/estatisticas${qs({ certame })}`),
+  adminAtualizarEdital: (certame: string, dados: EditalAdminDados) =>
+    enviar<EditalResumo>(`/admin/editais/${encodeURIComponent(certame)}`, 'PUT', dados),
+}
+
+// ---------------------------------------------------------------- planejamento
+
+export type AreaEdital =
+  | 'POLICIAL' | 'FISCAL' | 'SAUDE' | 'EDUCACAO' | 'TRIBUNAIS' | 'LEGISLATIVO' | 'PREVIDENCIA'
+  | 'CONSELHOS' | 'ADMINISTRATIVA'
+export type SituacaoEdital = 'ABERTO' | 'PREVISTO' | 'AUTORIZADO' | 'ENCERRADO' | 'A_CONFIRMAR'
+export type EscolaridadeEdital = 'MEDIO' | 'SUPERIOR' | 'MEDIO_SUPERIOR'
+export type StatusTopico = 'NAO_INICIADO' | 'ESTUDANDO' | 'ESTUDADO'
+export type TipoTarefa = 'TEORIA' | 'QUESTOES' | 'REVISAO'
+
+export interface FiltroEditais {
+  area?: string
+  uf?: string
+  escolaridade?: string
+  situacao?: string
+  busca?: string
+}
+
+export interface EditalResumo {
+  certame: string
+  titulo: string
+  orgao: string
+  cargo: string
+  banca: string | null
+  area: AreaEdital
+  escolaridade: EscolaridadeEdital
+  uf: string | null
+  situacao: SituacaoEdital
+  inscricoesInicio: string | null
+  inscricoesFim: string | null
+  dataProva: string | null
+  vagas: number | null
+  remuneracao: string | null
+  linkOficial: string | null
+  materias: number
+  topicos: number
+  diasParaFimInscricao: number | null
+}
+
+export interface MaterialLink {
+  slug: string
+  titulo: string
+}
+
+export interface TopicoEdital {
+  chave: string
+  paiChave: string | null
+  nome: string
+  assunto: string | null
+  ordem: number
+  questoes: number
+  status: StatusTopico
+  estudadoEm: string | null
+  respondidas: number | null
+  acertos: number | null
+  materiais: MaterialLink[]
+  proximaRevisao: string | null
+}
+
+export interface MateriaEdital {
+  materia: string
+  peso: number
+  totalTopicos: number
+  estudados: number
+  percentual: number
+  topicos: TopicoEdital[]
+  materiais: MaterialLink[]
+}
+
+export interface EditalDetalhe {
+  edital: EditalResumo
+  totalTopicos: number
+  estudados: number
+  percentual: number
+  materias: MateriaEdital[]
+  planoAtivo: boolean
+}
+
+export interface ProgressoTopico {
+  chave: string
+  status: StatusTopico
+  estudadoEm: string | null
+  revisoesAgendadas: number
+}
+
+export interface PlanoEstudoRequest {
+  certame: string
+  modo: 'SEMANAL' | 'CICLO'
+  minutosSemana: number[]
+  blocoMinutos: number
+  dificuldades: Record<string, number>
+  lembreteEmail: boolean
+}
+
+export interface PlanoEstudo {
+  certame: string
+  tituloEdital: string
+  modo: 'SEMANAL' | 'CICLO'
+  minutosSemana: number[]
+  blocoMinutos: number
+  dificuldades: Record<string, number>
+  lembreteEmail: boolean
+  minutosSemanais: number
+  ciclo: string[]
+  cicloPosicao: number
+}
+
+export interface TarefaEstudo {
+  id: string
+  tipo: TipoTarefa
+  materia: string | null
+  chave: string | null
+  assunto: string | null
+  titulo: string
+  minutos: number
+  questoes: number
+  revisaoId: number | null
+  concluida: boolean
+}
+
+export interface DiaCronograma {
+  data: string
+  minutosDisponiveis: number
+  minutosPlanejados: number
+  tarefas: TarefaEstudo[]
+}
+
+export interface Cronograma {
+  plano: PlanoEstudo
+  dias: DiaCronograma[]
+  topicosPendentes: number
+  previsaoConclusao: string | null
+}
+
+export interface HojeEstudo {
+  plano: PlanoEstudo
+  data: string
+  minutosDisponiveis: number
+  minutosFeitos: number
+  tarefas: TarefaEstudo[]
+  revisoesAtrasadas: number
+  proximosDias: DiaCronograma[]
+}
+
+export interface SessaoEstudoRequest {
+  materia: string | null
+  duracaoSegundos: number
+  tipo: TipoTarefa | null
+  chave: string | null
+}
+
+export interface AvancoMateria {
+  materia: string
+  topicos: number
+  estudados: number
+  percentual: number
+  respondidas: number
+  acertos: number
+  aproveitamento: number | null
+}
+
+export interface TopicoDesempenho {
+  materia: string
+  nome: string
+  respondidas: number
+  acertos: number
+  aproveitamento: number
+}
+
+export interface EstatisticasEstudo {
+  certame: string
+  totalTopicos: number
+  estudados: number
+  percentual: number
+  materias: AvancoMateria[]
+  fortes: TopicoDesempenho[]
+  fracos: TopicoDesempenho[]
+  sequenciaDias: number
+  melhorSequencia: number
+  minutosTotais: number
+  minutosSemana: number
+  metaSemanalMinutos: number
+  minutosPorTipo: Record<string, number>
+  ultimos28Dias: { data: string; minutos: number; questoes: number }[]
+  revisoesFeitas: number
+  revisoesPendentes: number
+}
+
+export interface EditalAdminDados {
+  situacao: SituacaoEdital
+  inscricoesInicio: string | null
+  inscricoesFim: string | null
+  dataProva: string | null
+  vagas: number | null
+  remuneracao: string | null
+  linkOficial: string | null
 }
 
 export interface Simulado {

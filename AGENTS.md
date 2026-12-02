@@ -155,6 +155,22 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   em Admin → "Reportes de erro" (`GET|POST /api/admin/reportes`). Tabela `reportes_questao` (V7); ao
   excluir a conta o reporte é anonimizado.
 
+## Planejamento de estudos (editais, cronograma, revisões)
+
+Detalhes em `docs/planejamento-estudos.md`. Resumo:
+
+- **Editais** (`editais.json` + `EditalSeeder`): um edital por certame; a árvore de tópicos sai do
+  banco de questões do certame (matéria ≥ 10 questões, assunto ≥ 3) e é ressincronizada a cada boot.
+  O seed **nunca inventa datas** (tudo nasce `A_CONFIRMAR`): situação/inscrições/prova são do admin.
+- Progresso e revisões referenciam a **chave** do tópico (`slug(matéria)/slug(assunto)`), não o id.
+- **Cronograma** não é gravado: `MotorCronograma` (classe pura, `MotorCronogramaTest`) recalcula a
+  cada leitura a partir do plano, do progresso e das revisões. Revisões até 40% do dia; blocos de
+  tópico 60% teoria/40% questões; modo semanal (rodízio ponderado) ou ciclo (sequência fixa).
+- **Revisão espaçada**: marcar `ESTUDADO` agenda +1, +7 e +30 dias (`RevisaoEspacadaService`).
+- Abas novas no app: **Hoje** (quem tem plano abre nela) e **Editais**. Lembrete por e-mail às 7h
+  (opt-in no plano; `concurso.lembretes.habilitado`).
+- CI em `.github/workflows/ci.yml` (backend, migrations no Postgres com `validate`, frontend).
+
 ## Páginas legais e operação
 
 - `frontend/public/termos.html` e `privacidade.html` (estáticas, linkadas no cadastro e no rodapé).
@@ -173,7 +189,8 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
 
 - **Migrations em** `backend/src/main/resources/db/migration/`: `V1` (baseline real, pg_dump do
   schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
-  `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`) e `V7` (`reportes_questao`). A `V1` foi provada em banco vazio com
+  `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`), `V7` (`reportes_questao`) e
+  `V8` (planejamento de estudos: editais, tópicos, progresso, plano, revisões). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),

@@ -50,6 +50,11 @@ public class ApiErrors {
         return ResponseEntity.status(404).body(Map.of("message", "Recurso não encontrado."));
     }
 
+    @ExceptionHandler(com.concurso.service.RecursoNaoEncontradoException.class)
+    public ResponseEntity<Map<String, String>> recursoNaoEncontrado(RuntimeException ex) {
+        return ResponseEntity.status(404).body(Map.of("message", ex.getMessage()));
+    }
+
     @ExceptionHandler(AcessoNegadoException.class)
     public ResponseEntity<Map<String, String>> acessoNegado(AcessoNegadoException ex) {
         return ResponseEntity.status(403).body(Map.of("message", ex.getMessage()));

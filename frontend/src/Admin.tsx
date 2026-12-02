@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Ban, Gift, Search, ShieldCheck, Tag } from 'lucide-react'
 import { api, type AdminUsuario, type Concurso, type Plano } from './api'
 import ReportesAdmin from './ReportesAdmin'
+import EditaisAdmin from './planejamento/EditaisAdmin'
 import { Card, ErrorBanner, LoadingState, PageHeader, StatCard, SuccessBanner } from './ui'
 import Sheet from './Sheet'
 
@@ -491,6 +492,8 @@ export default function Admin() {
       </Sheet>
 
       <ReportesAdmin />
+
+      <EditaisAdmin />
     </div>
   )
 }

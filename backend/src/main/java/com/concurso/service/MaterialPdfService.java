@@ -175,6 +175,15 @@ public class MaterialPdfService {
         return null;
     }
 
+    /**
+     * Topicos (materia + assunto) cobertos pelo material, para ligar o material aos topicos do
+     * edital verticalizado. {@code todos} = contagem de topicos do banco inteiro (uma consulta so'
+     * para varios materiais).
+     */
+    public List<Topico> topicosCobertos(MaterialEstudo material, List<QuestionRepository.TopicCount> todos) {
+        return topicosDoMaterial(material, todos);
+    }
+
     /** Palavras que, logo depois da materia, indicam um recorte regional ou militar. */
     private static final Pattern QUALIFICADOR =
             Pattern.compile("\\s+(do|da|de|dos|das|estadual|municipal|militar)(?![\\p{L}])");

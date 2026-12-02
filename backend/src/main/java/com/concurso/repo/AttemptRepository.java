@@ -126,4 +126,36 @@ public interface AttemptRepository extends JpaRepository<Attempt, Long> {
         long getRespondidas();
         long getAcertos();
     }
+
+    /** Acertos por materia e assunto (desempenho por topico do edital). */
+    @Query(value = """
+            SELECT q.materia AS materia, q.assunto AS assunto, COUNT(a.id) AS respondidas,
+                   SUM(CASE WHEN a.acertou = TRUE THEN 1 ELSE 0 END) AS acertos
+            FROM attempts a
+            JOIN questions q ON q.id = a.question_id
+            WHERE a.usuario_id = :usuarioId
+            GROUP BY q.materia, q.assunto
+            """, nativeQuery = true)
+    List<AssuntoStats> findAssuntoStats(@Param("usuarioId") Long usuarioId);
+
+    /** Mesmo agrupamento, so' das respostas a partir de um instante (tarefas de questoes do dia). */
+    @Query(value = """
+            SELECT q.materia AS materia, q.assunto AS assunto, COUNT(a.id) AS respondidas,
+                   SUM(CASE WHEN a.acertou = TRUE THEN 1 ELSE 0 END) AS acertos
+            FROM attempts a
+            JOIN questions q ON q.id = a.question_id
+            WHERE a.usuario_id = :usuarioId AND a.criada_em >= :desde
+            GROUP BY q.materia, q.assunto
+            """, nativeQuery = true)
+    List<AssuntoStats> findAssuntoStatsDesde(@Param("usuarioId") Long usuarioId, @Param("desde") Instant desde);
+
+    interface AssuntoStats {
+        String getMateria();
+        String getAssunto();
+        long getRespondidas();
+        long getAcertos();
+    }
+
+    /** Respostas desde um instante (constancia: dias com atividade). */
+    List<com.concurso.domain.Attempt> findByUsuarioIdAndCriadaEmGreaterThanEqual(Long usuarioId, java.time.Instant desde);
 }

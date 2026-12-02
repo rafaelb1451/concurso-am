@@ -29,6 +29,19 @@ public class DadosPessoaisService {
         this.estudos = estudos;
     }
 
+    private com.concurso.repo.PlanoEstudoRepository planos;
+    private com.concurso.repo.ProgressoTopicoRepository progressoTopicos;
+    private com.concurso.repo.RevisaoAgendadaRepository revisoes;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setPlanejamento(com.concurso.repo.PlanoEstudoRepository planos,
+                         com.concurso.repo.ProgressoTopicoRepository progressoTopicos,
+                         com.concurso.repo.RevisaoAgendadaRepository revisoes) {
+        this.planos = planos;
+        this.progressoTopicos = progressoTopicos;
+        this.revisoes = revisoes;
+    }
+
     @Transactional(readOnly = true)
     public Map<String, Object> exportar(Long usuarioId) {
         Usuario usuario = usuarios.findById(usuarioId)
@@ -54,6 +67,35 @@ public class DadosPessoaisService {
         exportacao.put("perfil", perfil);
         exportacao.put("respostas", respostas);
         exportacao.put("sessoesEstudo", sessoes);
+        if (planos != null) {
+            exportacao.put("planoEstudo", planos.findByUsuarioId(usuarioId).map(p -> {
+                Map<String, Object> m = new LinkedHashMap<>();
+                m.put("editalId", p.getEditalId());
+                m.put("modo", p.getModo().name());
+                m.put("minutosSemana", java.util.Arrays.stream(p.minutosSemana()).boxed().toList());
+                m.put("blocoMinutos", p.getBlocoMinutos());
+                m.put("lembreteEmail", p.isLembreteEmail());
+                m.put("criadoEm", p.getCriadoEm());
+                return m;
+            }).orElse(null));
+            exportacao.put("progressoEdital", progressoTopicos.findByUsuarioId(usuarioId).stream().map(p -> {
+                Map<String, Object> m = new LinkedHashMap<>();
+                m.put("editalId", p.getEditalId());
+                m.put("topico", p.getChave());
+                m.put("status", p.getStatus().name());
+                m.put("estudadoEm", p.getEstudadoEm());
+                return m;
+            }).toList());
+            exportacao.put("revisoes", revisoes.findByUsuarioId(usuarioId).stream().map(r -> {
+                Map<String, Object> m = new LinkedHashMap<>();
+                m.put("editalId", r.getEditalId());
+                m.put("topico", r.getChave());
+                m.put("etapaDias", r.getEtapa());
+                m.put("devidaEm", r.getDevidaEm());
+                m.put("feitaEm", r.getFeitaEm());
+                return m;
+            }).toList());
+        }
         return exportacao;
     }
 
@@ -70,6 +112,8 @@ public class DadosPessoaisService {
         Map<String, Object> item = new LinkedHashMap<>();
         item.put("materia", sessao.getMateria());
         item.put("duracaoSegundos", sessao.getDuracaoSegundos());
+        item.put("tipo", sessao.getTipo());
+        item.put("topico", sessao.getChave());
         item.put("criadaEm", sessao.getCriadaEm());
         return item;
     }

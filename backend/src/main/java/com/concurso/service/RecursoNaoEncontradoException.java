@@ -1,0 +1,8 @@
+package com.concurso.service;
+
+/** Recurso pedido nao existe (responde 404). */
+public class RecursoNaoEncontradoException extends RuntimeException {
+    public RecursoNaoEncontradoException(String mensagem) {
+        super(mensagem);
+    }
+}

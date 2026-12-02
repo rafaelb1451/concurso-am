@@ -16,5 +16,7 @@ public interface SessaoEstudoRepository extends JpaRepository<SessaoEstudo, Long
 
     void deleteByUsuarioId(Long usuarioId);
 
+    java.util.List<SessaoEstudo> findByUsuarioIdAndCriadaEmGreaterThanEqual(Long usuarioId, java.time.Instant desde);
+
     java.util.List<SessaoEstudo> findByUsuarioIdOrderByCriadaEmDesc(Long usuarioId);
 }

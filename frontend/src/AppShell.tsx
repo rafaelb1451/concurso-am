@@ -1,5 +1,7 @@
 import {
+  CalendarCheck2,
   ChevronRight,
+  ClipboardList,
   CreditCard,
   Dumbbell,
   LayoutGrid,
@@ -19,6 +21,8 @@ import Sheet from './Sheet'
 import type { AssinaturaAtual, Desempenho, Usuario } from './api'
 
 export type Aba =
+  | 'hoje'
+  | 'editais'
   | 'treino'
   | 'fixacao'
   | 'simulado'
@@ -39,6 +43,14 @@ export interface AbaInfo {
 
 export const ABAS: AbaInfo[] = [
   {
+    id: 'hoje',
+    rotulo: 'Hoje',
+    rotuloCurto: 'Hoje',
+    descricao: 'Tarefas do dia, revisões e o seu progresso no edital.',
+    Icon: CalendarCheck2,
+    primaria: true,
+  },
+  {
     id: 'treino',
     rotulo: 'Questões',
     rotuloCurto: 'Questões',
@@ -52,6 +64,14 @@ export const ABAS: AbaInfo[] = [
     rotuloCurto: 'Fixação',
     descricao: 'Treino focado na matéria com o tutor de IA ao lado.',
     Icon: Dumbbell,
+    primaria: false,
+  },
+  {
+    id: 'editais',
+    rotulo: 'Editais',
+    rotuloCurto: 'Editais',
+    descricao: 'Concursos, edital verticalizado e o seu cronograma.',
+    Icon: ClipboardList,
     primaria: true,
   },
   {
@@ -68,7 +88,7 @@ export const ABAS: AbaInfo[] = [
     rotuloCurto: 'Evolução',
     descricao: 'Seu aproveitamento e tempo estudado ao longo do tempo.',
     Icon: TrendingUp,
-    primaria: true,
+    primaria: false,
   },
   {
     id: 'certames',

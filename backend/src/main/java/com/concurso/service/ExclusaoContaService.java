@@ -48,13 +48,25 @@ public class ExclusaoContaService {
     private final AttemptRepository attempts;
     private final SessaoEstudoRepository estudos;
     private final IdentidadeExternaRepository identidades;
+    private final com.concurso.repo.ProgressoTopicoRepository progressoTopicos;
+    private final com.concurso.repo.RevisaoAgendadaRepository revisoes;
+    private final com.concurso.repo.PlanoEstudoRepository planos;
+    private final com.concurso.repo.PlanoMateriaRepository planoMaterias;
 
     public ExclusaoContaService(UsuarioRepository usuarios, AssinaturaRepository assinaturas,
                                 AssinaturaCertameRepository certames, EventoPagamentoRepository eventos,
                                 AcessoAuditoriaRepository auditorias, TutorUsoRepository tutorUso,
                                 SessaoRepository sessoes, TokenContaRepository tokens,
                                 AttemptRepository attempts, SessaoEstudoRepository estudos,
-                                IdentidadeExternaRepository identidades) {
+                                IdentidadeExternaRepository identidades,
+                                com.concurso.repo.ProgressoTopicoRepository progressoTopicos,
+                                com.concurso.repo.RevisaoAgendadaRepository revisoes,
+                                com.concurso.repo.PlanoEstudoRepository planos,
+                                com.concurso.repo.PlanoMateriaRepository planoMaterias) {
+        this.progressoTopicos = progressoTopicos;
+        this.revisoes = revisoes;
+        this.planos = planos;
+        this.planoMaterias = planoMaterias;
         this.usuarios = usuarios;
         this.assinaturas = assinaturas;
         this.certames = certames;
@@ -89,6 +101,11 @@ public class ExclusaoContaService {
         tokens.deleteByUsuarioId(usuarioId);
         attempts.deleteByUsuarioId(usuarioId);
         estudos.deleteByUsuarioId(usuarioId);
+        // planejamento de estudos (plano, progresso no edital, revisoes agendadas)
+        planos.findByUsuarioId(usuarioId).ifPresent(p -> planoMaterias.deleteByPlanoId(p.getId()));
+        planos.deleteByUsuarioId(usuarioId);
+        progressoTopicos.deleteByUsuarioId(usuarioId);
+        revisoes.deleteByUsuarioId(usuarioId);
         identidades.deleteByUsuarioId(usuarioId);
 
         usuarios.delete(usuario);

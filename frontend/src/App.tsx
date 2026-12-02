@@ -30,6 +30,8 @@ const Evolucao = lazy(() => import('./Evolucao'))
 const Certames = lazy(() => import('./Certames'))
 const Planos = lazy(() => import('./Planos'))
 const Admin = lazy(() => import('./Admin'))
+const Hoje = lazy(() => import('./planejamento/Hoje'))
+const Editais = lazy(() => import('./planejamento/Editais'))
 
 type Fase = 'inicio' | 'estudando' | 'fim'
 
@@ -185,12 +187,35 @@ export default function App() {
       // entrada inicial (sem estado): volta ao início, sem sair do site
       setMostrarAuth(false)
       setIntentAuth(null)
-      if (usuario) setAba('treino')
+      if (usuario) setAba(abaInicial)
       else setPaginaPublica('inicio')
     }
     window.addEventListener('popstate', aoVoltarHistorico)
     return () => window.removeEventListener('popstate', aoVoltarHistorico)
   }, [usuario])
+
+  /**
+   * Quem já tem plano de estudos abre o app no painel "Hoje" (o cronograma é a tela central);
+   * quem ainda não tem continua caindo em Questões, com o atalho "Hoje" na navegação.
+   */
+  const [abaInicial, setAbaInicial] = useState<Aba>('treino')
+  useEffect(() => {
+    if (!usuario) return
+    let ativo = true
+    api
+      .planoEstudo()
+      .then((r) => {
+        if (!ativo || !r.plano) return
+        setAbaInicial('hoje')
+        setAba((atual) => (atual === 'treino' && fase === 'inicio' ? 'hoje' : atual))
+      })
+      .catch(() => undefined)
+    return () => {
+      ativo = false
+    }
+    // só na entrada do usuário: trocar de aba depois não deve ser desfeito
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [usuario?.id])
 
   function trocarAba(nova: Aba) {
     setAba(nova)
@@ -328,6 +353,11 @@ export default function App() {
     setAssunto(extra?.assunto ?? '')
     resetSessao()
     trocarAba('treino')
+  }
+
+  /** Atalho do edital verticalizado e do painel Hoje: abre as questões do tópico. */
+  function praticarTopico(certame: string, materia: string, assunto: string) {
+    estudarCertame(certame, { materia, assunto })
   }
 
   const certamesAtivos = useMemo(() => certamesDaAssinatura(assinatura), [assinatura])
@@ -589,6 +619,12 @@ export default function App() {
               onSimular={simularCertame}
             />
           ) : null}
+
+          {aba === 'hoje' ? (
+            <Hoje onIrEditais={() => trocarAba('editais')} onPraticar={praticarTopico} />
+          ) : null}
+
+          {aba === 'editais' ? <Editais onPraticar={praticarTopico} onPlanoSalvo={() => undefined} /> : null}
 
           {aba === 'planos' ? <Planos onAssinaturaAtualizada={setAssinatura} /> : null}
 
