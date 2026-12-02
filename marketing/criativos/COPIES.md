@@ -10,13 +10,14 @@ PNGs prontos em `png/`. Para editar um texto, mude o `.html` e regere (comando n
 | `04-gratis-story` | 1080×1920 (9:16) | 10 questões grátis | Stories/Reels — conversão para a prática grátis |
 | `05-preco-feed` | 1080×1080 (1:1) | R$ 29,90/mês ilimitado | Fundo de funil / remarketing |
 | `06-certames-story` | 1080×1920 (9:16) | PM-AM × PC-AM | Segmentação por interesse no concurso |
+| `07-crea-feed` | 1080×1350 (4:5) | Legislação do CREA-AM + questão de ART | Público do concurso CREA-AM (engenharia, agronomia, área técnica) |
 
 Stories deixam ~220 px livres em cima e ~260 px embaixo (zona da interface do Instagram).
 
 ---
 
 ## 01 — Hero
-**Texto principal:** A banca é FGV. O treino também tem que ser. 1.004 questões para Soldado PM-AM e Investigador PC-AM, todas comentadas com o artigo de lei que resolve. Comece com 10 questões grátis, sem cadastro.
+**Texto principal:** A banca é FGV. O treino também tem que ser. Quase 5 mil questões comentadas para Soldado PM-AM e Investigador PC-AM, todas com o artigo de lei que resolve. Comece com 10 questões grátis, sem cadastro.
 **Título:** Quebre a banca FGV antes da prova
 **Descrição:** 10 questões grátis, sem cartão
 **CTA:** Saiba mais
@@ -45,9 +46,17 @@ Stories deixam ~220 px livres em cima e ~260 px embaixo (zona da interface do In
 **CTA:** Assinar / Saiba mais
 
 ## 06 — Certames (stories)
-**Texto principal:** Vai prestar Soldado PM-AM ou Investigador PC-AM? O QB separa as questões pelo seu edital, no estilo da FGV, com 602 e 739 questões comentadas.
+**Texto principal:** Vai prestar Soldado PM-AM ou Investigador PC-AM? O QB separa as questões pelo seu edital, no estilo da FGV, com questões comentadas e simulado no formato da prova.
 **Título:** Questões separadas pelo seu edital
 **CTA:** Praticar grátis
+
+## 07 — CREA-AM
+**Texto principal:** Vai prestar o concurso do CREA-AM? A prova cobra a letra da Lei 5.194/66, da Lei 6.496/77 (ART), das resoluções do CONFEA e do Regimento Interno. No QB você tem mais de 1.000 questões no estilo ACCESS, cada uma com o artigo que resolve, e materiais de estudo da legislação do edital.
+**Título:** Mais de 1.000 questões comentadas para o CREA-AM
+**Descrição:** Estilo ACCESS, com o fundamento de cada resposta
+**CTA:** Saiba mais
+
+Variações de título: "ART verbal precisa de anotação? A lei responde" · "CREA-AM: estude a lei pelo artigo, não pelo resumo".
 
 ---
 
@@ -56,14 +65,14 @@ Stories deixam ~220 px livres em cima e ~260 px embaixo (zona da interface do In
 - A FGV troca uma palavra. Você percebe?
 - Treine com o artigo de lei do lado de cada questão
 - Soldado PM-AM: comece hoje, grátis
-- Investigador PC-AM: 739 questões comentadas
+- Investigador PC-AM: treine no formato FGV
 
 ### Cuidados
 - Não usar "aprovação garantida" nem "questões oficiais da FGV": o banco mistura prova real e
   questões **autorais** no estilo FGV (o criativo 02 já traz o selo "autoral").
-- Não usar logo ou marca da PMAM, da PCAM ou da FGV nas peças (risco de reprovação no Meta e de
+- Não usar logo ou marca da PMAM, da PCAM, do CREA-AM, do CONFEA, da FGV ou da ACCESS nas peças (risco de reprovação no Meta e de
   parecer material oficial).
-- Os números (1.004 / 602 / 739 / 524) são do banco em 02/12/2026; atualize se o banco mudar.
+- Números de produção em 02/12/2026: 4.987 questões ativas em 83 matérias (`/api/publico/materias`); o CREA-AM passa de 1.000. Atualize se o banco mudar.
 
 ### Regerar os PNGs
 ```bash
