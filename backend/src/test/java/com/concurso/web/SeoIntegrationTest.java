@@ -104,13 +104,30 @@ class SeoIntegrationTest {
     void planosEFaqTemConteudoEJsonLd() throws Exception {
         HttpResponse<String> planos = get("/planos");
         assertEquals(200, planos.statusCode());
-        assertTrue(planos.body().contains("PRO"));
+        assertTrue(planos.body().contains("Plus"), "planos atuais (Básico e Plus)");
         assertTrue(planos.body().contains("R$"));
 
         HttpResponse<String> faq = get("/faq");
         assertEquals(200, faq.statusCode());
         assertTrue(faq.body().contains("\"@type\":\"FAQPage\""));
         assertTrue(faq.body().contains("Perguntas frequentes"));
+    }
+
+    @Test
+    void editaisTemPaginasIndexaveisENoSitemap() throws Exception {
+        HttpResponse<String> hub = get("/editais");
+        assertEquals(200, hub.statusCode());
+        assertTrue(hub.body().contains("Editais verticalizados"));
+        assertTrue(hub.body().contains("href=\"/editais/pc-am\""));
+
+        HttpResponse<String> edital = get("/editais/pc-am");
+        assertEquals(200, edital.statusCode());
+        assertTrue(edital.body().contains("Edital verticalizado — Polícia Civil do Amazonas"));
+        assertTrue(edital.body().contains("rel=\"canonical\" href=\"https://qbconcurso.com.br/editais/pc-am\""));
+
+        assertEquals(404, get("/editais/nao-existe").statusCode());
+        assertEquals(404, get("/editais/%3Cscript%3E").statusCode());
+        assertTrue(get("/sitemap.xml").body().contains("https://qbconcurso.com.br/editais/pf"));
     }
 
     @Test

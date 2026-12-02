@@ -10,6 +10,7 @@ import {
   type TutorUso,
 } from './api'
 import Rascunho from './Rascunho'
+import BotaoDuvida from './BotaoDuvida'
 import { Card, ErrorBanner, PageHeader } from './ui'
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E']
@@ -262,6 +263,7 @@ export default function Fixacao({
                   <PencilLine className="h-4 w-4" aria-hidden="true" />
                   Rascunho
                 </button>
+                <BotaoDuvida questaoId={atual.id} />
                 <span className="text-ink-500">
                   {indice + 1} de {fila.length}
                 </span>

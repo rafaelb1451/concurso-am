@@ -200,13 +200,17 @@ export default function App() {
    * quem ainda não tem continua caindo em Questões, com o atalho "Hoje" na navegação.
    */
   const [abaInicial, setAbaInicial] = useState<Aba>('treino')
+  /** null = ainda não sabemos; false mostra o convite para montar o cronograma. */
+  const [temPlano, setTemPlano] = useState<boolean | null>(null)
   useEffect(() => {
     if (!usuario) return
     let ativo = true
     api
       .planoEstudo()
       .then((r) => {
-        if (!ativo || !r.plano) return
+        if (!ativo) return
+        setTemPlano(Boolean(r.plano))
+        if (!r.plano) return
         setAbaInicial('hoje')
         setAba((atual) => (atual === 'treino' && fase === 'inicio' ? 'hoje' : atual))
       })
@@ -690,6 +694,18 @@ export default function App() {
                 setPaginaPublica('inicio')
               }}
             />
+          ) : null}
+
+          {aba === 'treino' && fase === 'inicio' && temPlano === false ? (
+            <div className="qb-alert-info mb-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-sm">
+                <strong>Estude com um plano.</strong> Escolha o edital do seu concurso e receba um cronograma
+                com as revisões no tempo certo.
+              </p>
+              <button type="button" className="qb-btn shrink-0" onClick={() => trocarAba('editais')}>
+                Montar meu cronograma
+              </button>
+            </div>
           ) : null}
 
           {aba === 'treino' && fase === 'inicio' ? (

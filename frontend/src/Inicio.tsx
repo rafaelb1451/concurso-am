@@ -90,9 +90,9 @@ export default function Inicio({
               Treine com a prova que você vai fazer.
             </h1>
             <p className="mt-5 max-w-lg text-[16px] leading-relaxed text-ink-600 sm:text-[17px]">
-              Questões de provas oficiais separadas por certame e banca, cada uma com o artigo de lei
-              que resolve. Simulados no formato da prova, materiais do edital e um tutor que explica
-              a questão que está na sua tela.
+              Edital verticalizado, cronograma do seu tamanho com revisões programadas e questões de
+              provas oficiais comentadas com o artigo de lei que resolve. Simulados no formato da
+              banca e um modo de revisão para refazer o que você errou.
             </p>
             <div className="mt-7 flex flex-col gap-2.5 sm:flex-row sm:gap-3">
               <button type="button" onClick={() => onNavegar('pratica')} className="qb-btn min-h-12 px-6 text-[15px]">
@@ -167,10 +167,10 @@ export default function Inicio({
         <div className="qb-container py-14 sm:py-16">
           <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">Como funciona</h2>
           <ol className="mt-8 grid gap-8 md:grid-cols-4 md:gap-6">
-            <Passo n={1} titulo="Escolha o certame" texto="O filtro já traz as matérias do edital e a banca da prova." />
-            <Passo n={2} titulo="Resolva e confira" texto="Errou? O comentário mostra o artigo, o inciso e por que cada distrator está errado." />
-            <Passo n={3} titulo="Revise o que errou" texto="Mapas mentais, PDFs do material e o tutor para explicar de outro jeito." />
-            <Passo n={4} titulo="Faça o simulado" texto="Prova cronometrada no formato da banca e evolução por matéria." />
+            <Passo n={1} titulo="Escolha o edital" texto="O conteúdo do seu concurso matéria a matéria, tópico a tópico, na ordem em que a banca cobra." />
+            <Passo n={2} titulo="Receba o cronograma" texto="Diga quanto tempo tem por dia. O QB distribui os tópicos e encaixa as revisões de 1, 7 e 30 dias." />
+            <Passo n={3} titulo="Resolva e confira" texto="Errou? O comentário mostra o artigo, o inciso e por que cada distrator está errado." />
+            <Passo n={4} titulo="Revise e simule" texto="Refaça o que errou ou marcou como dúvida e faça a prova cronometrada no formato da banca." />
           </ol>
         </div>
       </section>
@@ -191,7 +191,7 @@ export default function Inicio({
           <PlanoCard
             nome="Gratuito"
             preco="R$ 0"
-            itens={['20 questões por dia com comentário', 'Todos os certames para conhecer', 'Evolução do seu desempenho']}
+            itens={['20 questões por dia com comentário', 'Edital verticalizado e cronograma', 'Modo de revisão e evolução']}
             acao="Criar conta grátis"
             onAcao={onCriarConta}
           />

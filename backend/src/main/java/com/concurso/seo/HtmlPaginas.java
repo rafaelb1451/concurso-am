@@ -132,6 +132,7 @@ public final class HtmlPaginas {
                     <span>QB<strong>Concurso</strong></span>
                   </a>
                   <nav>
+                    <a href="/editais">Editais</a>
                     <a href="/materiais">Materiais</a>
                     <a href="/materias">Matérias</a>
                     <a href="/planos">Planos</a>
@@ -141,8 +142,8 @@ public final class HtmlPaginas {
                 </header>
                 <main>%s</main>
                 <footer>
-                  <p>QB Concurso — questões comentadas para concursos públicos da Região Norte (PM-AM, PC-AM, CREA-AM, DPE-AM, TJ-AM e mais).</p>
-                  <p><a href="/materiais">Materiais</a> · <a href="/materias">Matérias</a> ·
+                  <p>QB Concurso — edital verticalizado, cronograma e questões comentadas para concursos públicos (PM, PC, PF, PRF, tribunais, fiscal, saúde e mais).</p>
+                  <p><a href="/editais">Editais</a> · <a href="/materiais">Materiais</a> · <a href="/materias">Matérias</a> ·
                      <a href="/planos">Planos</a> · <a href="/faq">FAQ</a></p>
                 </footer>
                 </body>

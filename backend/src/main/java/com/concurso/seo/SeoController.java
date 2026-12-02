@@ -43,12 +43,14 @@ public class SeoController {
             .withZone(ZoneId.of("America/Sao_Paulo"));
 
     private final SeoService seo;
+    private final com.concurso.service.planejamento.EditalService editais;
     private final ObjectMapper mapper;
     private final String baseUrl;
 
-    public SeoController(SeoService seo, ObjectMapper mapper,
+    public SeoController(SeoService seo, com.concurso.service.planejamento.EditalService editais, ObjectMapper mapper,
                          @Value("${concurso.seo.url:https://qbconcurso.com.br}") String baseUrl) {
         this.seo = seo;
+        this.editais = editais;
         this.mapper = mapper;
         this.baseUrl = baseUrl.endsWith("/") ? baseUrl.substring(0, baseUrl.length() - 1) : baseUrl;
     }
@@ -61,8 +63,8 @@ public class SeoController {
         StringBuilder corpo = new StringBuilder();
         corpo.append(migalha(List.of(new String[]{"Início", "/"}, new String[]{"Materiais", "/materiais"})));
         corpo.append("<h1>Materiais de estudo</h1>");
-        corpo.append("<p class=\"sub\">Leis e normas comentadas para os concursos de ")
-                .append("Soldado PM-AM e Investigador PC-AM. ")
+        corpo.append("<p class=\"sub\">Leis, normas e guias de estudo dos concursos da Região Norte e ")
+                .append("federais (PF e PRF), organizados por certame. ")
                 .append(lista.size()).append(" materiais publicados.</p>");
 
         String concurso = null;
@@ -97,8 +99,8 @@ public class SeoController {
                 "isPartOf", mapa("@type", "WebSite", "name", "QB Concurso", "url", baseUrl + "/")));
 
         return html("Materiais de estudo — leis comentadas | QB Concurso",
-                "Leis e normas comentadas para Soldado PM-AM e Investigador PC-AM: "
-                        + lista.size() + " materiais de estudo gratuitos.",
+                "Leis, normas e guias de estudo por concurso (PM, PC, PF, PRF, tribunais, fiscal e saúde): "
+                        + lista.size() + " materiais de estudo.",
                 "/materiais", jsonLd, corpo.toString());
     }
 
@@ -175,8 +177,8 @@ public class SeoController {
         StringBuilder corpo = new StringBuilder();
         corpo.append(migalha(List.of(new String[]{"Início", "/"}, new String[]{"Matérias", "/materias"})));
         corpo.append("<h1>Matérias dos concursos</h1>");
-        corpo.append("<p class=\"sub\">Conteúdo cobrado pela banca FGV nos concursos de ")
-                .append("Soldado PM-AM e Investigador PC-AM.</p><ul class=\"lista\">");
+        corpo.append("<p class=\"sub\">Matérias cobradas pelas bancas (FGV, Cebraspe, FCC, IDECAN e outras) ")
+                .append("nos concursos atendidos, com o número de questões no banco.</p><ul class=\"lista\">");
         for (SeoService.Materia m : lista) {
             corpo.append("<li><a href=\"/materias/").append(h(m.slug())).append("\">")
                     .append(h(m.nome())).append("</a><span>")
@@ -192,9 +194,9 @@ public class SeoController {
                 "name", "Matérias dos concursos — QB Concurso",
                 "url", baseUrl + "/materias"));
 
-        return html("Matérias dos concursos PM-AM e PC-AM | QB Concurso",
-                "Lista de matérias cobradas pela FGV nos concursos de Soldado PM-AM e "
-                        + "Investigador PC-AM, com contagem de questões.",
+        return html("Matérias dos concursos públicos — questões comentadas | QB Concurso",
+                "Matérias cobradas nos concursos policiais, de tribunais, fiscais e da saúde, "
+                        + "com contagem de questões comentadas.",
                 "/materias", jsonLd, corpo.toString());
     }
 
@@ -207,8 +209,8 @@ public class SeoController {
         SeoService.Materia m = encontrada.get();
         String caminho = "/materias/" + m.slug();
         String titulo = m.nome() + " — questões comentadas | QB Concurso";
-        String descricao = truncar("Questões de " + m.nome() + " para os concursos de Soldado "
-                + "PM-AM e Investigador PC-AM (FGV). " + m.questoes()
+        String descricao = truncar("Questões de " + m.nome() + " de provas oficiais e autorais, "
+                + "por banca e assunto. " + m.questoes()
                 + " questões no banco, com comentário e fundamento.", 155);
 
         StringBuilder corpo = new StringBuilder();
@@ -218,7 +220,7 @@ public class SeoController {
                 new String[]{m.nome(), caminho})));
         corpo.append("<h1>").append(h(m.nome())).append("</h1>");
         corpo.append("<p class=\"sub\">").append(m.questoes())
-                .append(" questões no banco, cobradas pela banca FGV.</p>");
+                .append(" questões no banco, de provas oficiais e autorais, com comentário.</p>");
 
         List<SeoService.Amostra> amostras = seo.amostras(m.nome(), 2);
         if (!amostras.isEmpty()) {
@@ -252,6 +254,83 @@ public class SeoController {
         return html(titulo, descricao, caminho, jsonLd, corpo.toString());
     }
 
+    // ------------------------------------------------------------------ editais
+
+    private static final Map<String, String> SITUACOES = Map.of(
+            "ABERTO", "Inscrições abertas", "PREVISTO", "Edital previsto", "AUTORIZADO", "Concurso autorizado",
+            "ENCERRADO", "Inscrições encerradas", "A_CONFIRMAR", "Datas a confirmar");
+
+    @GetMapping(value = "/editais", produces = MediaType.TEXT_HTML_VALUE)
+    public ResponseEntity<String> editais() {
+        var lista = editais.listar(new com.concurso.service.planejamento.EditalService.Filtro(null, null, null, null, null));
+        StringBuilder corpo = new StringBuilder();
+        corpo.append(migalha(List.of(new String[]{"Início", "/"}, new String[]{"Editais", "/editais"})));
+        corpo.append("<h1>Editais verticalizados</h1>");
+        corpo.append("<p class=\"sub\">").append(lista.size())
+                .append(" concursos com o conteúdo organizado matéria a matéria, tópico a tópico, ")
+                .append("para estudar com cronograma e revisões programadas.</p><ul class=\"lista\">");
+        for (var e : lista) {
+            corpo.append("<li><a href=\"/editais/").append(h(e.certame().toLowerCase(Locale.ROOT))).append("\">")
+                    .append(h(e.orgao())).append(" — ").append(h(e.cargo())).append("</a><span>")
+                    .append(h(SITUACOES.getOrDefault(e.situacao(), e.situacao()))).append(" · ")
+                    .append(e.materias()).append(" matérias, ").append(e.topicos()).append(" tópicos")
+                    .append(e.banca() == null ? "" : " · banca " + h(e.banca())).append("</span></li>");
+        }
+        corpo.append("</ul>");
+        corpo.append(caixaCta("Monte seu cronograma",
+                "Escolha o edital, diga quanto tempo tem por dia e receba o plano com as revisões no tempo certo."));
+        String jsonLd = json(mapa(
+                "@context", "https://schema.org",
+                "@type", "CollectionPage",
+                "name", "Editais verticalizados — QB Concurso",
+                "url", baseUrl + "/editais"));
+        return html("Editais verticalizados de concursos públicos | QB Concurso",
+                "Edital verticalizado de " + lista.size() + " concursos (PM, PC, PF, PRF, tribunais, fiscal, saúde): "
+                        + "matérias e tópicos para estudar com cronograma.",
+                "/editais", jsonLd, corpo.toString());
+    }
+
+    @GetMapping(value = "/editais/{certame}", produces = MediaType.TEXT_HTML_VALUE)
+    public ResponseEntity<String> edital(@PathVariable String certame) {
+        com.concurso.web.DtosPlanejamento.EditalDetalheView d;
+        try {
+            d = editais.detalhe(certame, null);
+        } catch (RuntimeException e) {
+            return naoEncontrada();
+        }
+        var e = d.edital();
+        String caminho = "/editais/" + e.certame().toLowerCase(Locale.ROOT);
+        StringBuilder corpo = new StringBuilder();
+        corpo.append(migalha(List.of(new String[]{"Início", "/"}, new String[]{"Editais", "/editais"},
+                new String[]{e.certame(), caminho})));
+        corpo.append("<h1>Edital verticalizado — ").append(h(e.orgao())).append("</h1>");
+        corpo.append("<p class=\"sub\">").append(h(e.cargo()))
+                .append(e.banca() == null ? "" : " · banca " + h(e.banca()))
+                .append(" · ").append(h(SITUACOES.getOrDefault(e.situacao(), e.situacao())))
+                .append(". ").append(d.materias().size()).append(" matérias e ").append(d.totalTopicos())
+                .append(" tópicos, na ordem de cobrança da banca.</p>");
+        for (var m : d.materias()) {
+            corpo.append("<h2>").append(h(m.materia())).append("</h2><ul class=\"lista\">");
+            for (var t : m.topicos()) {
+                corpo.append("<li>").append(h(t.nome())).append("<span>").append(t.questoes())
+                        .append(" questões</span></li>");
+            }
+            corpo.append("</ul>");
+        }
+        corpo.append(caixaCta("Estude este edital com cronograma",
+                "Marque o que já estudou, receba as tarefas do dia e as revisões de 1, 7 e 30 dias."));
+        corpo.append("<p><a href=\"/editais\">← Todos os editais</a></p>");
+        String jsonLd = json(mapa(
+                "@context", "https://schema.org",
+                "@type", "WebPage",
+                "name", "Edital verticalizado — " + e.orgao(),
+                "url", baseUrl + caminho));
+        return html(truncar("Edital verticalizado " + e.certame() + " — " + e.orgao() + " | QB Concurso", 70),
+                truncar("Conteúdo do concurso " + e.orgao() + " (" + e.cargo() + ") matéria a matéria: "
+                        + d.totalTopicos() + " tópicos com questões comentadas e cronograma.", 155),
+                caminho, jsonLd, corpo.toString());
+    }
+
     // ------------------------------------------------------------------ planos e FAQ
 
     @GetMapping(value = "/planos", produces = MediaType.TEXT_HTML_VALUE)
@@ -283,8 +362,8 @@ public class SeoController {
                 "url", baseUrl + "/planos"));
 
         return html("Planos e preços — QB Concurso",
-                "Plano gratuito com 20 questões por dia e planos PRO mensal e anual com "
-                        + "questões ilimitadas. Pagamento pelo Asaas.",
+                "Comece grátis com 20 questões por dia. Planos Básico e Plus com questões ilimitadas, "
+                        + "cronograma e tutor de IA. Pagamento por Pix ou cartão.",
                 "/planos", jsonLd, corpo.toString());
     }
 
@@ -292,13 +371,17 @@ public class SeoController {
     public ResponseEntity<String> faq() {
         List<String[]> perguntas = List.of(
                 new String[]{"O que é o QB Concurso?",
-                        "É uma plataforma de questões comentadas para os concursos do Amazonas "
-                                + "(PM-AM, PC-AM e CREA-AM), organizada por banca e assunto, com "
-                                + "comentário e fundamento legal em cada questão."},
+                        "É uma plataforma de estudo para concursos públicos: edital verticalizado, "
+                                + "cronograma com revisões programadas, questões comentadas por banca e "
+                                + "assunto, simulados e modo de revisão do que você errou."},
                 new String[]{"Quais concursos são atendidos?",
-                        "Soldado da PM-AM, Investigador da PC-AM e o concurso do CREA-AM "
-                                + "(legislação e regimentos do Sistema CONFEA/CREA), cada um no "
-                                + "estilo da sua banca."},
+                        "Concursos policiais (PM, PC, PF, PRF, Politec), tribunais e defensoria, "
+                                + "fiscais (SEFAZ), saúde, educação e conselhos da Região Norte e federais. "
+                                + "A lista completa está em /editais."},
+                new String[]{"Como funciona o cronograma?",
+                        "Você escolhe o edital, informa quanto tempo tem em cada dia e a sua dificuldade "
+                                + "em cada matéria. O QB distribui os tópicos, encaixa as revisões de 1, 7 "
+                                + "e 30 dias e reorganiza tudo conforme você avança."},
                 new String[]{"O que o plano gratuito inclui?",
                         "A conta gratuita permite responder até 20 questões por dia, com comentário "
                                 + "e fundamento, além da prática aberta sem cadastro."},
@@ -328,8 +411,8 @@ public class SeoController {
                 "mainEntity", itens));
 
         return html("Perguntas frequentes — QB Concurso",
-                "Dúvidas sobre o QB Concurso: concursos atendidos, plano gratuito, tutor de IA "
-                        + "e pagamento pelo Asaas.",
+                "Dúvidas sobre o QB Concurso: concursos atendidos, cronograma, plano gratuito, "
+                        + "tutor de IA e pagamento.",
                 "/faq", jsonLd, corpo.toString());
     }
 
@@ -363,6 +446,10 @@ public class SeoController {
         url(xml, baseUrl + "/materias", null);
         url(xml, baseUrl + "/planos", null);
         url(xml, baseUrl + "/faq", null);
+        url(xml, baseUrl + "/editais", null);
+        for (var e : editais.listar(new com.concurso.service.planejamento.EditalService.Filtro(null, null, null, null, null))) {
+            url(xml, baseUrl + "/editais/" + e.certame().toLowerCase(Locale.ROOT), null);
+        }
         for (MaterialEstudo m : seo.materiais()) {
             url(xml, baseUrl + "/materiais/" + m.getSlug(),
                     m.getAtualizadoEm() == null ? null : DIA.format(m.getAtualizadoEm()));

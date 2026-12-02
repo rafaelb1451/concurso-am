@@ -60,7 +60,9 @@ public class PlanejamentoController {
                                          @RequestParam(required = false) String uf,
                                          @RequestParam(required = false) String escolaridade,
                                          @RequestParam(required = false) String situacao,
-                                         @RequestParam(required = false) String busca) {
+                                         @RequestParam(required = false) String busca,
+                                         jakarta.servlet.http.HttpServletRequest requisicao) {
+        limiter.exigir("publico-editais:" + ClienteIp.de(requisicao), 60);
         if (busca != null && busca.length() > 80) {
             throw new IllegalArgumentException("Busca muito longa.");
         }
@@ -68,7 +70,9 @@ public class PlanejamentoController {
     }
 
     @GetMapping("/api/publico/editais/{certame}")
-    public EditalDetalheView estruturaPublica(@PathVariable String certame) {
+    public EditalDetalheView estruturaPublica(@PathVariable String certame,
+                                              jakarta.servlet.http.HttpServletRequest requisicao) {
+        limiter.exigir("publico-editais:" + ClienteIp.de(requisicao), 60);
         return editais.detalhe(certame, null);
     }
 

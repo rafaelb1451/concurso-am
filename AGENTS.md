@@ -202,7 +202,7 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
   `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`), `V7` (`reportes_questao`) e
   `V8` (planejamento de estudos: editais, tópicos, progresso, plano, revisões) e `V9`
-  (`marcacoes_questao`: "tive dúvida"). A `V1` foi provada em banco vazio com
+  (`marcacoes_questao`: "tive dúvida") e `V10` (índices de attempts e sessões por aluno e data). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),
