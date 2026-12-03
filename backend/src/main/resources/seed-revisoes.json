@@ -12109,6 +12109,51 @@
   "explicacao": "Gabarito: C. Cumprida a pena, cessa a suspensão dos direitos políticos do art. 15, III, da CF. Mas o art. 14, § 9º, autoriza a lei complementar a estabelecer outros casos de inelegibilidade, considerando a vida pregressa do candidato — por exemplo, por um prazo após o cumprimento da pena (LC 64/1990) (C)."
  },
  {
+  "hash": "2576f168b8346a1e7ebf76a31e309b67",
+  "correta": 1,
+  "explicacao": "Gabarito: B. As condutas vedadas da Lei 9.504/1997 (arts. 73 a 78) têm como destinatários os agentes públicos e, por restringirem direitos, submetem-se à tipicidade e à legalidade estrita. A publicidade institucional em período vedado configura a conduta independentemente de caráter eleitoreiro (D), e o TSE admite apurar abuso de poder e conduta vedada na mesma AIJE (E). O crime eleitoral exige lesão ou perigo ao bem jurídico, não basta o resultado naturalístico (A)."
+ },
+ {
+  "hash": "d9d04c8e59fff463bbf624cbda78f6d4",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Constitui captação ilícita de sufrágio o candidato doar, oferecer, prometer ou entregar ao eleitor bem ou vantagem pessoal de qualquer natureza, inclusive emprego ou função pública, com o fim de obter o voto (Lei 9.504/1997, art. 41-A). Não se exige pedido explícito de voto, bastando a evidência do dolo (§ 1º) (B); a distribuição de bens em comitês não descaracteriza o ilícito (D); e o eleitor não é sujeito ativo do art. 41-A, mas pode cometer o crime do art. 299 do Código Eleitoral (E)."
+ },
+ {
+  "hash": "023399d2dbedc27543d6d12f801d7d25",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Os prazos da LC 64/1990 são peremptórios e contínuos e, a partir do encerramento do prazo para registro de candidatos, não se suspendem aos sábados, domingos e feriados (art. 16). O TSE não aplica o prazo em dobro para litisconsortes do CPC (art. 229) (A); os embargos de declaração interrompem o prazo, sem efeito suspensivo próprio (CE, art. 275, § 5º) (C); e o art. 263 do Código Eleitoral, sobre prejulgados, não foi recepcionado (E)."
+ },
+ {
+  "hash": "e922a5f291835e7e278180d905ce0cd2",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelas resoluções do TSE sobre registro de candidatura, a filiação partidária e o domicílio eleitoral são aferidos pela própria Justiça Eleitoral em seus bancos de dados, dispensando a prova pelo candidato. Já são exigidos a autorização escrita do candidato (Lei 9.504/1997, art. 11, § 1º, II), a declaração de bens assinada (IV), a certidão de quitação eleitoral (VI) e certidões criminais (VII)."
+ },
+ {
+  "hash": "b7df3ac99d9971a36f738a7922d4deb9",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pela Súmula 73 do TSE, a fraude à cota de gênero configura-se quando os fatos e circunstâncias do caso concreto permitirem concluir, por exemplo, por votação zerada ou inexpressiva, prestação de contas zerada ou sem movimentação relevante (C) e ausência de atos efetivos de campanha. O percentual mínimo é de 30% (A), e a fraude leva à cassação de toda a chapa, independentemente de prova de participação ou ciência (D), e à nulidade dos votos do partido (E)."
+ },
+ {
+  "hash": "fde9cecc16f0d2894709ea4cbce44c77",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Justiça Eleitoral exerce funções administrativa (organizar as eleições), jurisdicional e consultiva; responder a consultas em tese cabe ao TSE e aos TREs (CE, arts. 23, XII, e 30, VIII). O TSE tem no mínimo sete ministros, sem vaga do Ministério Público (CF, art. 119) (A); e a resposta a consulta não tem efeito vinculante (E)."
+ },
+ {
+  "hash": "36e6082c5e813aa31e14e4c574e7e885",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Os prazos de desincompatibilização da LC 64/1990 são contados regressivamente da data da eleição e variam de três a seis meses, conforme o cargo ocupado e o cargo disputado (art. 1º). As regras alcançam também ocupantes de cargos em comissão (A); o afastamento do servidor costuma ser temporário, com direito a retorno (B); e o militar que não exerce função de comando afasta-se ao se candidatar, nos termos do art. 14, § 8º, da CF (D)."
+ },
+ {
+  "hash": "dbd9b15f8af1263b1b04280c57cbf33b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. As inelegibilidades só podem estar na Constituição ou em lei complementar (CF, art. 14, § 9º), hoje a LC 64/1990, que é diploma de natureza mista, pois parte de seus dispositivos (como os procedimentais) tem natureza de lei ordinária. A assertiva B erra ao dizer \"lei federal\": a Constituição exige lei complementar. A Convenção Americana serve ao controle de convencionalidade (A), e resolução do TSE pode ser objeto de ADI (E)."
+ },
+ {
+  "hash": "07818df72f76e9a73d044d5c5a5315ad",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na AIJE, por envolver interesse público indisponível (a legitimidade das eleições), não se aplicam os efeitos materiais da revelia, e a instrução prossegue independentemente da defesa tempestiva. O prazo da AIRC é de 5 dias da publicação do edital para todos os legitimados, inclusive o Ministério Público (LC 64/1990, art. 3º) (C); a AIJE pode ser proposta também por coligação e candidato (art. 22) (D); e a AIME leva à cassação do mandato, sem multa (E)."
+ },
+ {
   "hash": "691a64dd7a3dc3defdc06a290cf52c9c",
   "correta": 3,
   "explicacao": "Gabarito: D. O contrato de consórcio é aprovado pelo órgão da sociedade competente para autorizar a alienação de bens do ativo não circulante (Lei 6.404/1976, art. 279). Na companhia com conselho de administração, cabe a ele autorizar essa alienação, se o estatuto não dispuser em contrário (art. 142, VIII). Como o estatuto é omisso, o conselho era competente, sendo irrelevante que a companhia seja fechada."
@@ -12446,6 +12491,126 @@
   "hash": "c731914040b7eb3a78157292fe8eb990",
   "correta": 4,
   "explicacao": "Gabarito: E. Um texto argumentativo traz uma tese acompanhada de argumento que a sustenta. Em E, há uma constatação (há pessoas que julgam as falhas dos amigos) seguida de uma conclusão justificada (com isso não se ganha nada). As demais frases são máximas: afirmações isoladas, sem a estrutura de tese e argumento."
+ },
+ {
+  "hash": "aa1384c155aaeefb3b12f7dd7d1e6712",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O Tratado de Petrópolis (1903), negociado pelo barão do Rio Branco no governo Rodrigues Alves, incorporou o Acre ao Brasil por meio de permuta de territórios e compensações à Bolívia: pagamento de 2 milhões de libras esterlinas, cessão de pequenas áreas e o compromisso de construir a ferrovia Madeira-Mamoré. A área pertencia à Bolívia, não ao Peru (A)."
+ },
+ {
+  "hash": "6ff4159180f6588ccc977c09689c9237",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Comemora-se em 6 de agosto o início da Revolução Acreana, liderada por Plácido de Castro em 1902 (verdadeira), e em 15 de junho a criação do Estado do Acre pela Lei 4.070/1962 (verdadeira). O dia 17 de novembro marca a assinatura do Tratado de Petrópolis, em 1903, e não o Movimento Autonomista, por isso a terceira é falsa."
+ },
+ {
+  "hash": "b7aa9a384780188ab01e84bb4741ebee",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I está correta: no primeiro ciclo da borracha, a chegada dos seringueiros trouxe doenças e violência que dizimaram povos indígenas. II está correta: com a expansão da pecuária nos anos 1970, muitos indígenas tornaram-se mão de obra servil nos antigos territórios. III está errada: segundo o Censo 2010, a maior parte da população indígena do Acre vivia nas Terras Indígenas, e não em áreas urbanas."
+ },
+ {
+  "hash": "cd2fda42cfdc2a548d181ae50deda2d9",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Os rios acreanos correm sobre terrenos sedimentares, de relevo suave, sem cachoeiras comuns (primeira, falsa); são sinuosos, com muitos meandros e formação de bancos de areia e praias na vazante (segunda, falsa). O desbarrancamento das margens, as \"terras caídas\", ocorre comumente no início da vazante, quando cai a pressão da água sobre os barrancos encharcados (terceira, verdadeira)."
+ },
+ {
+  "hash": "21156ca83abc8f292db54061314e804e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Durante a União Ibérica, o Tratado de Tordesilhas perdeu eficácia prática e a expansão para o interior e o Norte avançou com os bandeirantes, que buscavam indígenas para escravizar e metais preciosos, e com as missões religiosas, especialmente jesuítas, que aldearam e catequizaram indígenas. Soja, pecuária moderna e borracha são atividades de períodos muito posteriores.",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "258b324544c07806559baa01768350de",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O salto populacional de Rondônia a partir dos anos 1960 e 1970 deveu-se à abertura da BR-364 e aos projetos de colonização do INCRA, que ofereciam terra fácil e barata e atraíram migrantes e investidores do Sul e do Sudeste para a agropecuária e a extração de madeira. Não houve industrialização incentivada, como na Zona Franca, nem imigração estrangeira expressiva.",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "b31de5a3dabb9324067988dcc11256ae",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A descrição é do Real Forte Príncipe da Beira, fortificação de estilo Vauban erguida pelos portugueses na margem do rio Guaporé, entre 1776 e 1783, para assegurar a posse do vale do Guaporé-Mamoré contra as pretensões espanholas. A exploração da borracha no Madeira só ocorreu no século XIX, muito depois da construção (A).",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "020565c0e178bfca8286c40fe73add18",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As terras dos Cinta Larga, entre elas a Terra Indígena Roosevelt, ficam no leste de Rondônia, na divisa com Mato Grosso. Abrigam uma das maiores jazidas de diamante do mundo, e as invasões de garimpeiros geram conflitos violentos, como o massacre de 2004, que motivou o alerta sobre o \"barril de pólvora\".",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "d055b18b9a7cd9be128357fc1210c001",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Do fim do século XIX até cerca de 1912, o vale do Madeira prosperou com a extração do látex da seringueira, no primeiro ciclo da borracha, que atraiu grande número de migrantes, sobretudo nordestinos, e motivou obras como a ferrovia Madeira-Mamoré. O ouro foi explorado no Guaporé no século XVIII, e café, algodão e área de livre comércio não explicam esse período.",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "f6b84054832649b2a983e18fd79f7430",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A BR-319 liga Porto Velho (RO) a Manaus (AM), sendo a única ligação rodoviária da capital amazonense com o restante do país. Inaugurada em 1976, teve o trecho central abandonado e tomado pela floresta nas décadas seguintes, e sua repavimentação é objeto de debate ambiental até hoje.",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "7b39712848b725cc7b8725082472db06",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O Polonoroeste (Programa Integrado de Desenvolvimento do Noroeste do Brasil), lançado em 1981 com financiamento do Banco Mundial, pavimentou a BR-364 e pretendia ordenar a ocupação de Rondônia e do oeste de Mato Grosso, conciliando produção, preservação ambiental e proteção aos indígenas. O Planafloro é dos anos 1990, e o RADAM foi um levantamento de recursos naturais.",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "1697a47357e5aad9ae411d329a703301",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Nas baixas latitudes, as costas ocidentais dos continentes são banhadas por correntes marítimas frias (como a de Humboldt e a de Benguela), que estabilizam o ar e reduzem as chuvas, formando desertos costeiros; as costas orientais recebem correntes quentes, que favorecem a umidade. Nas latitudes médias e altas, o padrão se inverte."
+ },
+ {
+  "hash": "d34ccd29906d5bb5be6558cae1b6fbdd",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Só II está correta: a Ásia concentra a maior proporção de terras agrícolas irrigadas, ligada à rizicultura. I está errada: a maior parte das águas residuais do mundo volta ao ambiente sem tratamento adequado. III está errada: a agricultura, sobretudo a irrigação, responde por cerca de 70% do consumo de água doce, bem acima da indústria e do uso doméstico."
+ },
+ {
+  "hash": "99a6f33949c3f51a871e94f312f0a53a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo a FAO, o Brasil tem a segunda maior área florestal do mundo, atrás da Rússia (verdadeira). Nas primeiras décadas do século XXI, a área de florestas diminuiu em escala mundial, pelo desmatamento, sobretudo nos trópicos (falsa). E a zona tropical, não a temperada, concentra a maior parte da cobertura florestal do planeta (falsa)."
+ },
+ {
+  "hash": "8613cfc6ae659c430e8cd58edc05c0fe",
+  "correta": 4,
+  "explicacao": "Gabarito: E. As três estão corretas: militarmente, a China atua sobretudo como potência regional na Ásia; a ascensão de outros polos (China, União Europeia, Rússia) limita a hegemonia norte-americana numa ordem multipolar; e as receitas da exportação de petróleo e gás sustentam o projeto russo de recuperar influência internacional."
+ },
+ {
+  "hash": "2592dcca4c98b1ec9f220b197db14a10",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A África Subsaariana tem as maiores taxas de fecundidade e de crescimento populacional do mundo e, por isso, a população mais jovem, com a menor participação de pessoas acima de 65 anos. Europa e América do Norte estão no extremo oposto, com populações envelhecidas, e América Latina e Ásia já passaram por forte queda da fecundidade."
+ },
+ {
+  "hash": "cdea079871a1086e3d183f8eb286dea1",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Só II está correta: no século XVII, a pecuária, afastada do litoral açucareiro, interiorizou-se pelos vales dos rios São Francisco e Parnaíba, ocupando o sertão. I está errada: a coleta de drogas do sertão ocorreu na Amazônia, não no semiárido. III está errada: o café expandiu-se no Sudeste a partir do século XIX, e a terra roxa fica no interior de São Paulo e do Paraná.",
+  "enunciado": "Leia o fragmento a seguir: “A cisão entre o litoral e o interior, entre o mar e o sertão, caracterizou, desde os primeiros tempos, a formação territorial da América Portuguesa. Essa divisão perseverou durante séculos e imprimiu sua marca à cultura brasileira.” (adaptado de: Magnoli, Demétrio. Geografia para o ensino médio. São Paulo: Atual, 2008: 214) Considerando o processo de ocupação, no período colonial, da área que corresponde à atual macrorregião Nordeste, analise as afirmativas a seguir: I. No século XVI, as missões jesuíticas organizaram a coleta de drogas do Sertão na região do semiárido. II. No século XVII, a pecuária se deslocou rumo ao interior, nas direções dos rios Parnaíba e São Francisco. III. No século XVIII, a cafeicultura se expandiu nas manchas de terra roxa situadas na faixa litorânea. Está correto o que se afirma em"
+ },
+ {
+  "hash": "44076786f1ad05c34d54182055bc7277",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I está correta: São Paulo tornou-se o principal polo industrial do país na primeira metade do século XX, com capitais do café. III está correta: a desconcentração industrial seguiu os eixos rodoviários (Anhanguera, Bandeirantes, Dutra) rumo a cidades médias do interior. II está errada: a indústria automobilística instalou-se no ABC paulista, fora da capital, e depois se espalhou por outros Estados."
+ },
+ {
+  "hash": "f94b23a4656b3fe568af9bd18e3f0909",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A região Norte tornou-se majoritariamente urbana antes do fim do século XX, já no Censo de 1991 (primeira, falsa). No Centro-Oeste, a agricultura moderna e mecanizada expulsou mão de obra do campo e acelerou a urbanização, não houve involução urbana (segunda, falsa). No Sudeste, a industrialização atraiu migrantes do Nordeste e fez crescer as grandes metrópoles (terceira, verdadeira)."
+ },
+ {
+  "hash": "9b840733076e55b1a687611f7d2878f4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o Censo Agropecuário de 2017, a região Nordeste concentra a maior parte do pessoal ocupado na agricultura familiar do país, reflexo da estrutura de pequenas propriedades e da produção de subsistência. O Sul tem tradição de agricultura familiar mais capitalizada, mas com menos pessoas ocupadas, e o Centro-Oeste predomina a agricultura empresarial."
+ },
+ {
+  "hash": "cd750cb03d8f78d0cbd3a1ad3c07ae54",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Em 2010, a taxa de atividade das mulheres com mais de 60 anos era menor que a dos homens da mesma idade (primeira, falsa); era maior nas áreas urbanas do que nas rurais, onde parte do trabalho feminino não é contabilizado (segunda, verdadeira); e o Nordeste não tinha a maior taxa feminina entre as regiões, posição do Sul e do Centro-Oeste (terceira, falsa)."
  },
  {
   "hash": "1cfb51a82cff5b430898e7e5805c36b1",
@@ -19363,6 +19528,51 @@
   "explicacao": "Gabarito: A. Na especificação do OAuth 2.0 (RFC 6749), o fluxo de concessão por código de autorização é solicitado com response_type=code; o servidor devolve um código, trocado depois por um access token no endpoint de token. response_type=token pede o fluxo implícito. client_credentials é valor de grant_type, usado no endpoint de token, não de response_type."
  },
  {
+  "hash": "110b7df0fa6af429429cf76dec932540",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na interrupção, o empregado não trabalha, mas recebe salário e o tempo conta: é o caso dos primeiros 15 dias de afastamento por doença, pagos pelo empregador (Lei 8.213/1991, art. 60, § 3º), e Álvaro ficou afastado 12 dias. Na suspensão, não há trabalho, salário nem contagem de tempo, como na licença não remunerada de Bruno para estudar (CLT, art. 476-A, por analogia)."
+ },
+ {
+  "hash": "d76f58b82ed2d695ec7931f72d4f498a",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O STF fixou que a trabalhadora gestante tem direito à licença-maternidade e à estabilidade provisória desde a confirmação da gravidez até cinco meses após o parto, independentemente do regime jurídico, ainda que ocupe cargo em comissão ou seja contratada temporariamente (Tema 542; ADCT, art. 10, II, b; CF, art. 7º, XVIII). A exoneração ad nutum de Ana gera direito à reintegração ou à indenização substitutiva."
+ },
+ {
+  "hash": "038d9d6e4c04accd90fa1694f83b57f4",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STF julgou constitucionais os critérios de quantificação do dano extrapatrimonial da CLT (art. 223-G), mas como parâmetros orientativos: o juiz pode fixar indenização acima dos tetos quando as circunstâncias do caso exigirem, em atenção à reparação integral e à isonomia (ADIs 6.050, 6.069 e 6.082). Os dispositivos não foram declarados integralmente inconstitucionais (B), nem são vinculantes (A)."
+ },
+ {
+  "hash": "c4d3dbc269dd324319b3b36841a12f91",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O STF fixou que as empresas públicas e sociedades de economia mista, prestadoras de serviço público ou exploradoras de atividade econômica, ainda que em regime concorrencial, têm o dever jurídico de motivar, em ato formal, a dispensa de seus empregados concursados, não se exigindo processo administrativo (Tema 1.022). A motivação deve indicar razões de forma razoável, mas não precisa enquadrar-se nas hipóteses de justa causa."
+ },
+ {
+  "hash": "5516ec0d82da64b303c26ca05c09a020",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF fixou que a administração deve descontar os dias de paralisação decorrentes do exercício do direito de greve pelos servidores, em virtude da suspensão do vínculo funcional, permitida a compensação em caso de acordo. O desconto será, contudo, incabível se ficar demonstrado que a greve foi provocada por conduta ilícita do Poder Público (Tema 531), como o atraso de salários."
+ },
+ {
+  "hash": "a8bffd586453db55b85127d3612aa8a7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STF fixou que o art. 927, parágrafo único, do Código Civil é compatível com o art. 7º, XXVIII, da Constituição: é constitucional a responsabilização objetiva do empregador por danos de acidente de trabalho nas atividades que, por sua natureza, apresentem exposição habitual a risco especial, com potencialidade lesiva e ônus maior que o dos demais membros da coletividade (Tema 932). A manutenção de redes de alta tensão é atividade de risco."
+ },
+ {
+  "hash": "4453bed3c91a1e4904c83a453d30cd35",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Às autarquias que não exploram atividade econômica aplica-se o prazo em dobro para recurso (DL 779/1969, art. 1º, III): o recurso ordinário, de 8 dias (CLT, art. 895), passa a 16 dias, contados em dias úteis (CLT, art. 775). E a Fazenda Pública tem direito à intimação pessoal, por carga, remessa ou meio eletrônico (CPC, art. 183, § 1º), não bastando a publicação no DEJT."
+ },
+ {
+  "hash": "d8518f6524e6ca086ad27f8e605c9340",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O procedimento sumaríssimo vale para dissídios individuais de até 40 salários mínimos, mas estão excluídas as demandas em que é parte a Administração Pública direta, autárquica e fundacional (CLT, art. 852-A, parágrafo único). A autarquia deve pedir a conversão para o rito ordinário, sem que isso gere incompetência ou extinção do processo."
+ },
+ {
+  "hash": "9ed3be8f2db292e38414ae491dbddd5a",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A ação rescisória trabalhista exige depósito prévio de 20% do valor da causa (CLT, art. 836), mas a Fazenda Pública, como o Ministério Público, está dispensada dele (CPC, art. 968, § 1º, aplicado ao processo do trabalho; Instrução Normativa 31/2007 do TST). O prazo decadencial é de dois anos do trânsito em julgado (CPC, art. 975), ainda não esgotado aos 18 meses, e não de cinco anos (C)."
+ },
+ {
   "hash": "69ea39cfad23d14e89c398f5cd187cd7",
   "correta": 3,
   "explicacao": "Gabarito: D. A LC 160/2017 autorizou convênio do CONFAZ para remitir os créditos de ICMS decorrentes de benefícios concedidos sem o convênio exigido pela CF (art. 155, § 2º, XII, g). Pelo art. 2º da LC, o convênio é aprovado e ratificado com o voto favorável de, no mínimo, 2/3 das unidades federadas e 1/3 das unidades de cada uma das cinco regiões do país. Os prazos e requisitos de A, B, C e E não estão na lei, que inclusive exige publicação dos atos concessivos."
@@ -19680,41 +19890,6 @@
   "ativa": true
  },
  {
-  "hash": "21156ca83abc8f292db54061314e804e",
-  "materia": "História e Geografia de Rondônia",
-  "assunto": "História e geografia de Rondônia"
- },
- {
-  "hash": "258b324544c07806559baa01768350de",
-  "materia": "História e Geografia de Rondônia",
-  "assunto": "História e geografia de Rondônia"
- },
- {
-  "hash": "b31de5a3dabb9324067988dcc11256ae",
-  "materia": "História e Geografia de Rondônia",
-  "assunto": "História e geografia de Rondônia"
- },
- {
-  "hash": "020565c0e178bfca8286c40fe73add18",
-  "materia": "História e Geografia de Rondônia",
-  "assunto": "História e geografia de Rondônia"
- },
- {
-  "hash": "d055b18b9a7cd9be128357fc1210c001",
-  "materia": "História e Geografia de Rondônia",
-  "assunto": "História e geografia de Rondônia"
- },
- {
-  "hash": "f6b84054832649b2a983e18fd79f7430",
-  "materia": "História e Geografia de Rondônia",
-  "assunto": "História e geografia de Rondônia"
- },
- {
-  "hash": "7b39712848b725cc7b8725082472db06",
-  "materia": "História e Geografia de Rondônia",
-  "assunto": "História e geografia de Rondônia"
- },
- {
   "hash": "4e2b1db2210f79c57e19b599e1963f83",
   "materia": "Direito Administrativo",
   "assunto": "Agentes públicos"
@@ -19736,10 +19911,6 @@
  {
   "hash": "b6b11bde3f1ba11045d3a43434b06680",
   "enunciado": "Se você nunca sofreu uma queimadura por água-viva, certamente conhece alguém que já passou por isso. \"Até abril é quando ocorre a maior quantidade de queimaduras deste tipo na orla das praias”, afirma uma capitã do GBMar (Grupamento de Bombeiros Marítimo), unidade operacional do Corpo de Bombeiros especializada em atividades aquáticas. (Adaptado de Revista Crescer, 28/01/2022) As águas-vivas apresentam em sua superfície corporal células urticantes com nematocistos em seu interior, responsáveis pelos acidentes mencionados acima. Esses animais pertencem ao filo"
- },
- {
-  "hash": "cdea079871a1086e3d183f8eb286dea1",
-  "enunciado": "Leia o fragmento a seguir: “A cisão entre o litoral e o interior, entre o mar e o sertão, caracterizou, desde os primeiros tempos, a formação territorial da América Portuguesa. Essa divisão perseverou durante séculos e imprimiu sua marca à cultura brasileira.” (adaptado de: Magnoli, Demétrio. Geografia para o ensino médio. São Paulo: Atual, 2008: 214) Considerando o processo de ocupação, no período colonial, da área que corresponde à atual macrorregião Nordeste, analise as afirmativas a seguir: I. No século XVI, as missões jesuíticas organizaram a coleta de drogas do Sertão na região do semiárido. II. No século XVII, a pecuária se deslocou rumo ao interior, nas direções dos rios Parnaíba e São Francisco. III. No século XVIII, a cafeicultura se expandiu nas manchas de terra roxa situadas na faixa litorânea. Está correto o que se afirma em"
  },
  {
   "hash": "0971f3f45bb379c5032b161650c92107",
