@@ -4910,6 +4910,10 @@
   "ativa": false
  },
  {
+  "hash": "97bf8bf4f60e6ed66fec20d947419499",
+  "ativa": false
+ },
+ {
   "hash": "e388f0f3f0cb40a089ef83e1401dde2e",
   "correta": 4,
   "explicacao": "Gabarito: E. O planejamento da auditoria serve para o auditor conhecer a natureza das operações e do negócio da entidade e, com isso, definir o alcance, a época e a direção do trabalho (NBC TA 300). Avaliar distorções identificadas ou não corrigidas (C, D) e decidir a forma da opinião (A) são etapas de execução e conclusão; a comunicação com a governança (B) é consequência, não o objetivo central do planejamento."
@@ -18451,6 +18455,126 @@
   "hash": "63f2d36ab74b91896f6958be0df29127",
   "correta": 2,
   "explicacao": "Gabarito: C. No IPv6, roteadores intermediários não fragmentam pacotes: a fragmentação é feita só na origem, após a descoberta do MTU do caminho, e a remontagem no destino. O IPv6 tem endereços de 128 bits (E), não 2^32 = 4.294.967.296 endereços, que é o espaço do IPv4 (A); o NAT foi criado para aliviar o esgotamento do IPv4 (B); e os dois protocolos não interoperam diretamente, exigindo pilha dupla ou tradução (D)."
+ },
+ {
+  "hash": "d82d61ec93d036363d0085020f689621",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pela ABNT NBR ISO 31000, a identificação de riscos considera, entre outros fatores, fontes tangíveis e intangíveis de risco, causas e eventos, ameaças e oportunidades, vulnerabilidades e mudanças nos contextos externo e interno. Natureza e magnitude das consequências e sua probabilidade são examinadas na análise de riscos; opções e recursos de tratamento pertencem ao tratamento de riscos."
+ },
+ {
+  "hash": "c3fdb0a6231c957716096f6d23643324",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Identificar vulnerabilidades nos processos e controles de segurança integra a avaliação de riscos, que busca ameaças e vulnerabilidades e estima seu impacto para orientar as recomendações da auditoria. Coleta de informações é a fase de levantar dados do ambiente; scanner de redes e teste de penetração são ferramentas técnicas, não a etapa da auditoria descrita."
+ },
+ {
+  "hash": "ef669931325001bc5858478097b1ec3f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Resolução CNJ 396/2021 (ENSEC-PJ), art. 12, prevê o modelo centralizado de governança da segurança cibernética no Judiciário, que tem entre seus objetivos estabelecer rotinas de verificação de conformidade em segurança cibernética. Elaborar a política e normas internas e capacitar pessoal são atribuições de cada órgão, e exercícios com múltiplos entes são objetivo da rede de cooperação (art. 18)."
+ },
+ {
+  "hash": "7e24c8d835893dc2f6513ce54ada14f8",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na gestão de continuidade de negócios (ABNT NBR ISO 22301), a análise de impacto nos negócios (BIA) avalia as consequências da interrupção das atividades e define os prazos priorizados de retomada, dentro do período máximo tolerável de interrupção, a uma capacidade mínima aceitável. A avaliação de riscos identifica ameaças, e o plano de continuidade documenta como agir no incidente."
+ },
+ {
+  "hash": "c157cf7dbfcd86142d064af33e14440e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O backup incremental copia apenas os dados alterados desde o último backup de qualquer tipo, por isso é o mais rápido e o que menos ocupa espaço, mas a restauração exige o último completo e todos os incrementais. O diferencial copia o que mudou desde o último backup completo, e o volume cresce a cada dia. O completo copia tudo."
+ },
+ {
+  "hash": "07c9d670b38465bf123eb307fd2395e5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Cross-site scripting (XSS) ocorre quando a aplicação permite inserir scripts maliciosos no conteúdo entregue ao navegador do usuário, que os executa e pode ser redirecionado a um site falso ou ter a sessão roubada. SQL injection insere comandos na consulta ao banco de dados; session hijacking sequestra a sessão; backdoor e rootkit são formas de acesso oculto ao sistema."
+ },
+ {
+  "hash": "a65c9601055ac8763702a7dc2f2a6920",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Phishing é a fraude que, por e-mail ou mensagem, induz o usuário a acessar página falsa semelhante à legítima para capturar credenciais, exatamente o cenário do SSO clonado em outro domínio. E-mail spoofing é só a falsificação do remetente; advance fee fraud promete vantagem mediante pagamento antecipado; scanning e sniffing são varredura e captura de tráfego."
+ },
+ {
+  "hash": "3bda9785244a3fc45ddedadbab1ac769",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A consciência situacional depende de saber o que está acontecendo no espaço cibernético: coletar, correlacionar e compartilhar com a comunidade informações sobre ameaças e incidentes permite a detecção precoce. Materiais de boas práticas e fóruns são ações de conscientização e cooperação, e o suporte à análise e à recuperação integra o tratamento de incidentes."
+ },
+ {
+  "hash": "311a94c7321e6446ed5a425edb156d12",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na arquitetura screened subnet, uma sub-rede de perímetro (DMZ), delimitada por roteadores ou firewalls, isola a rede interna da internet e abriga os servidores expostos. Screened host usa um roteador filtrante e um bastion host na própria rede interna; dual-homed host é um equipamento com duas interfaces; packet filter e stateful inspection são técnicas de filtragem, não arquiteturas."
+ },
+ {
+  "hash": "3a36026c84374d23232674ff392392d5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O NAP organiza-se em áreas de funcionalidade: validação da integridade (verificar se o computador cumpre os requisitos de integridade), restrição de rede (limitar o acesso de quem não cumpre), correção (fornecer as atualizações para o computador se adequar) e conformidade contínua. As alternativas C, D e E trocam as descrições, e DMZ não é área do NAP."
+ },
+ {
+  "hash": "2e1e5f9047d5343316ba0921092d915e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Para liberar o SSH, aceita-se na cadeia INPUT o TCP na porta 22 (-p tcp --dport 22 -j ACCEPT). Para o servidor não responder a ping, descarta-se na entrada o ICMP echo-request (-A INPUT -p icmp --icmp-type echo-request -j DROP). Bloquear o echo-request na cadeia OUTPUT (A) impediria o servidor de pingar outras máquinas, mas não de ser pingado."
+ },
+ {
+  "hash": "4c10a7850d919452bf6c6a5ad177b9e8",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Para o risco de tecnologias compartilhadas, em que a infraestrutura multilocatária pode não isolar bem os clientes, a Cloud Security Alliance recomenda boas práticas de segurança na instalação e configuração, monitorar o ambiente para detectar atividades e mudanças não autorizadas e exigir autenticação forte no acesso administrativo e nas operações. As demais contramedidas tratam de outros riscos, como APIs inseguras e pessoas internas maliciosas."
+ },
+ {
+  "hash": "6a52eab5b257224c2766e3ff9824cb7b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Scareware usa alertas falsos e alarmistas, geralmente imitando um antivírus, para assustar a vítima e levá-la a clicar, instalar software malicioso ou pagar, permitindo o roubo de dados. Spyware espiona sem chamar atenção; adware exibe propaganda; ransomware sequestra dados mediante resgate; e malware sem arquivo roda na memória."
+ },
+ {
+  "hash": "6936c2da5013f46d02b8fe4816e01a6c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No STRIDE, cada ameaça viola uma propriedade: spoofing viola a autenticação; tampering (adulteração) viola a integridade; repudiation, o não repúdio; information disclosure, a confidencialidade; denial of service, a disponibilidade; e elevation of privilege, a autorização. Para a integridade, a ameaça é tampering."
+ },
+ {
+  "hash": "35cb5d6f92473645e333fce39659710b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O OWASP Top 10 de 2021 inclui em A05 – Configuração Incorreta de Segurança o servidor que devolve ao usuário mensagens de erro detalhadas, como stack traces, expondo informações sensíveis ou falhas subjacentes. A09 trata de falhas de registro e monitoramento; A07, de identificação e autenticação; A06, de componentes desatualizados; e A08, de integridade de software e dados."
+ },
+ {
+  "hash": "fc6375fe8a36c6fd64c3a0a7f1198f9d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Monitorar o mercado e as novas tecnologias que afetam a proteção de dados, publicar estudos e notas técnicas e acompanhar discussões técnicas em fóruns internacionais são competências da Coordenação-Geral de Tecnologia e Pesquisa da ANPD, segundo seu regimento interno. A normatização edita regulamentos; as relações institucionais cuidam da articulação, e o Conselho Nacional é órgão consultivo."
+ },
+ {
+  "hash": "35b045f57097f0d8464017da2361eac5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Operador é quem realiza o tratamento de dados pessoais em nome do controlador e segundo suas instruções (LGPD, art. 5º, VII, e art. 39), como a empresa contratada que executa as operações de IA definidas em contrato. O órgão público, que toma as decisões sobre o tratamento, é o controlador (art. 5º, VI), e o encarregado (DPO) é o canal de comunicação com titulares e ANPD (art. 5º, VIII)."
+ },
+ {
+  "hash": "d73517222c2884afe5d1cadf54af4bce",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Autenticação de usuários e prevenção de malware são tratamentos para segurança do próprio órgão, para os quais a base adequada é o legítimo interesse (LGPD, art. 7º, IX, e art. 10), com transparência ao titular (art. 10, § 2º). O consentimento é inadequado na relação de subordinação, a autenticação exige dados identificáveis, não anonimizados (B), os dados não são sensíveis (C) e não é preciso incidente prévio (D)."
+ },
+ {
+  "hash": "1d19dd05580623312b0573e612306611",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo Guia do Scrum, o Sprint Backlog é composto pela Meta da Sprint (por quê), pelos itens do Product Backlog selecionados para a Sprint (o quê) e pelo plano de ação para entregar o Incremento (como). O Incremento é o passo concreto em direção à Meta do Produto, que é o compromisso do Product Backlog; o Product Owner é papel, não artefato, e Kanban não é artefato do Scrum."
+ },
+ {
+  "hash": "2b13152a230cd0292c1a6de83c3ad46d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Depois que o serviço digital é entregue, monitorar a qualidade e a percepção de benefícios pela sociedade, para promover a melhoria contínua, é ação de sustentação do serviço: mantê-lo funcionando e evoluindo. Implantação é a entrega inicial; priorização ocorre antes do desenvolvimento; e otimização do processo é a melhoria do fluxo interno."
+ },
+ {
+  "hash": "268a90ef603fc6b9652a63c968cfad71",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Nas normas do CNJ sobre governança de TIC do Judiciário, a governança deve ser implantada com base na transparência e na prestação de contas (accountability), para que as decisões sobre tecnologia sejam acompanhadas e avaliadas. Gestão por projetos e área tecnológica são instrumentos de gestão, não o fundamento da governança."
+ },
+ {
+  "hash": "1c52e1cdaa972f6ff77f32b6f0b129b0",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Resolução CNJ 396/2021, art. 18, dá à Rede de Cooperação do Judiciário em segurança cibernética objetivos como fortalecer o CPTRIC-PJ, promover ambiente colaborativo entre os órgãos, estimular o compartilhamento de informações sobre incidentes e vulnerabilidades, inclusive do próprio Judiciário, realizar exercícios com múltiplos entes e aprimorar a investigação de crimes cibernéticos. As demais alternativas invertem esses objetivos."
+ },
+ {
+  "hash": "9a1d8a66a380cf87afc45791ff00f16b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Resolução CNJ 335/2020, art. 4º, determina que a PDPJ-BR adote soluções com código aberto, desenvolvimento que permita compartilhamento sem limitação entre os segmentos do Judiciário, ampla cobertura de testes, baixo acoplamento e alta coesão, e que sejam adaptáveis ao uso de aprendizado de máquina e inteligência artificial. A plataforma é pública, não privada (D)."
+ },
+ {
+  "hash": "e0fe18c3907eda93059939aa7afbdecc",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na especificação do OAuth 2.0 (RFC 6749), o fluxo de concessão por código de autorização é solicitado com response_type=code; o servidor devolve um código, trocado depois por um access token no endpoint de token. response_type=token pede o fluxo implícito. client_credentials é valor de grant_type, usado no endpoint de token, não de response_type."
  },
  {
   "hash": "69ea39cfad23d14e89c398f5cd187cd7",
