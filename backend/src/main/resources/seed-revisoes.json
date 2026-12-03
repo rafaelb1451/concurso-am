@@ -2938,6 +2938,18 @@
   "correta": 2
  },
  {
+  "hash": "6b490636a86ca647c20742502c5f73c8",
+  "alternativas": [
+   "I. Despesa de custeio; II. Transferência corrente; III. Investimento;",
+   "I. Despesa de custeio; II. Transferência de capital; III. Inversão financeira;",
+   "I. Despesa de custeio; II. Transferência de capital; III. Investimento;",
+   "I. Transferência corrente; II. Transferência corrente; III. Investimento;",
+   "I. Transferência corrente; II. Transferência de capital; III. Inversão financeira;"
+  ],
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela Lei 4.320/1964, art. 12: pensões são transferências correntes, pois não correspondem a contraprestação direta em bens ou serviços (§ 2º); a amortização da dívida pública é transferência de capital (§ 6º); e a aquisição de imóvel já em utilização é inversão financeira, pois não aumenta o patrimônio público, só troca dinheiro por bem existente (§ 5º, I). Construir ou comprar imóvel novo para obra seria investimento."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
@@ -5466,6 +5478,56 @@
   "hash": "b447095af8648323480ccf103ec385d6",
   "correta": 4,
   "explicacao": "Gabarito: E. LEC = raiz(2 × demanda × custo do pedido ÷ custo de posse) = raiz(2 × 2.000 × 20 ÷ 8) = raiz(10.000) = 100 unidades. O número de pedidos por ano é demanda ÷ lote = 2.000 ÷ 100 = 20. O preço unitário de R$ 25,00 não entra no cálculo, porque o custo de posse já foi dado por unidade."
+ },
+ {
+  "hash": "6b11f5cd9b4083d5b6ed89a85fdd3c66",
+  "correta": 4,
+  "explicacao": "Gabarito: E. São ações administrativas da União promover o licenciamento de empreendimentos e atividades localizados ou desenvolvidos em terras indígenas (LC 140/2011, art. 7º, XIV, c) e gerir o patrimônio genético e o acesso ao conhecimento tradicional associado, respeitadas as atribuições setoriais (art. 7º, XXIII). Nenhuma das duas é atribuída a Estados ou Municípios."
+ },
+ {
+  "hash": "7409fece4aa3cb0d96ae82f0631b74ec",
+  "correta": 0,
+  "explicacao": "Gabarito: A. As três afirmativas reproduzem a Resolução CONAMA 237/1997, art. 12: procedimentos simplificados para atividades de pequeno potencial de impacto, aprovados pelos conselhos de meio ambiente (§ 1º); processo único de licenciamento para pequenos empreendimentos similares e vizinhos ou integrantes de planos aprovados, definida a responsabilidade legal pelo conjunto (§ 2º); e critérios para agilizar o licenciamento de quem implementa planos voluntários de gestão ambiental (§ 3º)."
+ },
+ {
+  "hash": "70f5064b8ec6282e9af35655cdb8b58a",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No SISNAMA, o CONAMA é o órgão consultivo e deliberativo (Lei 6.938/1981, art. 6º, II). O órgão superior é o Conselho de Governo (inciso I); o central é o Ministério do Meio Ambiente (inciso III); os executores são o IBAMA e o ICMBio (inciso IV); os seccionais são os órgãos estaduais e os locais, os municipais."
+ },
+ {
+  "hash": "f6b58e3dedd33fab300f433f0e41974a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Monumento Natural tem como objetivo básico preservar sítios naturais raros, singulares ou de grande beleza cênica e pode ser constituído por áreas particulares, desde que compatíveis com seus objetivos (Lei 9.985/2000, art. 12). É unidade de proteção integral (art. 8º, IV), e as unidades podem ser criadas por ato do poder público de qualquer ente (art. 22). A RPPN é de uso sustentável e criada a pedido do proprietário (art. 21)."
+ },
+ {
+  "hash": "110f70b26d77c9f4fb9adb40d816bc1e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O STJ entende que o prazo de caducidade do decreto expropriatório não se aplica à unidade de conservação: criada a unidade, o interesse público ambiental persiste enquanto ela existir, e sua alteração ou extinção só se faz por lei específica (Lei 9.985/2000, art. 22, § 7º; CF, art. 225, § 1º, III), ainda que criada por decreto. Ao proprietário resta pedir a desapropriação ou indenização."
+ },
+ {
+  "hash": "bb8220270109de5bc1a8cc176950a70f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. I está correta: é imprescritível a pretensão de reparação civil de dano ambiental (STF, Tema 999), e o STJ estende isso à fase executória, sem prescrição intercorrente, mesmo após a conversão em perdas e danos. III está correta: o dano individual reflexo (microbem) prescreve, contado da ciência inequívoca dos efeitos do fato. II está errada: o STJ admite a responsabilização do site que intermedeia a venda ilegal de animais silvestres."
+ },
+ {
+  "hash": "4791be8e37b1937b7269819c93ad1a58",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O STF admitiu lei estadual que, independentemente do dever de reparar, condiciona a exploração mineral ao pagamento de indenização pelos danos ambientais, no exercício da competência comum de proteção ambiental (CF, art. 23, VI e XI). Mas o fato gerador dessa indenização não pode confundir-se com o da compensação financeira pela exploração mineral (art. 20, § 1º), com taxas de polícia ou com qualquer tributo, como a base no valor das vendas do projeto."
+ },
+ {
+  "hash": "6d6a7a0453cffe7178099c46c25c5ae6",
+  "correta": 1,
+  "explicacao": "Gabarito: B (exceção). A Lei 2.308/2010 do Acre, que criou o SISA, prevê entre seus princípios justamente a repartição justa e equitativa dos benefícios econômicos e sociais oriundos dos produtos e serviços ambientais, e não sua vedação. Precaução, uso responsável dos recursos naturais, responsabilidades comuns porém diferenciadas e respeito aos povos indígenas e populações tradicionais são princípios do sistema."
+ },
+ {
+  "hash": "cf0d90cdcf70290e976ca7916be4df6b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O Código Florestal proíbe o uso de fogo na vegetação, com três exceções (Lei 12.651/2012, art. 38): locais cujas peculiaridades justifiquem o fogo em práticas agropastoris ou florestais, com aprovação do órgão estadual do Sisnama (I); queima controlada em unidades de conservação, conforme o plano de manejo e com aprovação do órgão gestor (II); e pesquisa científica aprovada, por instituição reconhecida, com aprovação do órgão ambiental (III)."
+ },
+ {
+  "hash": "a580bf6f8916d59c1900ff8226fffd6d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A auditoria operacional, que avalia economicidade, eficiência, eficácia e efetividade, lida com grande variedade e complexidade de questões e tem mais flexibilidade na escolha de temas, objetos, métodos e forma de comunicar as conclusões, segundo as normas do TCU e da INTOSAI. As auditorias financeira e de conformidade seguem padrões e critérios mais rígidos e predefinidos."
  },
  {
   "hash": "8216acfe3dbef716d3da9729bcee8e91",
@@ -12607,6 +12669,124 @@
   "assunto": "Créditos adicionais"
  },
  {
+  "hash": "0350d9d4cbc42d17fbb088c90ef70b09",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Créditos especiais são os destinados a despesas para as quais não haja dotação orçamentária específica (Lei 4.320/1964, art. 41, II), como as de um órgão recém-criado. Dependem de autorização legislativa e da indicação dos recursos correspondentes (art. 43; CF, art. 167, V). Suplementares reforçam dotação já existente, e extraordinários atendem a despesas urgentes e imprevisíveis, como guerra ou calamidade (art. 41, III)."
+ },
+ {
+  "hash": "11ae7bc94209fed5abc7f2979d3e1658",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O limite do Executivo estadual é 49% da RCL (LRF, art. 20, II, c), e 49,5% o ultrapassa. Se o excesso ocorre no primeiro quadrimestre do último ano do mandato, as restrições do art. 23, § 3º, aplicam-se imediatamente (art. 23, § 4º): o ente não pode receber transferências voluntárias, obter garantia de outro ente nem contratar operações de crédito. As transferências obrigatórias não são bloqueadas (II), e a vedação de alterar carreiras do art. 22 alcança só o Poder que excedeu, não todos (III)."
+ },
+ {
+  "hash": "353f524ca71e43d0a720224a5fce7f85",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Na competência concorrente, inexistindo lei federal sobre normas gerais, os Estados exercem a competência legislativa plena (CF, art. 24, § 3º), e a superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário (art. 24, § 4º). Não há revogação, porque União e Estado não estão em relação hierárquica: se a lei federal deixar de existir, a estadual volta a produzir efeitos."
+ },
+ {
+  "hash": "ee2de9a11bd3ca05466a95654b137cd3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O regime jurídico dos servidores de Roraima (LC estadual 053/2001), como a Lei 8.112/1990 (art. 117, parágrafo único, I), ressalva da proibição de participar de gerência ou administração de sociedade a participação nos conselhos de administração e fiscal de empresas ou entidades em que o Estado detenha participação no capital social. Por isso a atuação de Bruno no conselho da sociedade de economia mista estadual é permitida."
+ },
+ {
+  "hash": "0a7fb8b7b228b6541f8ef7586bc64213",
+  "correta": 2,
+  "explicacao": "Gabarito: C. As contas foram prestadas, mas sem os documentos exigidos, que o Tribunal obteve por outros meios e que comprovaram a regular aplicação dos recursos. Pela Lei Orgânica do TCE-RR, a falha formal, sem dano ao erário, leva ao julgamento pela regularidade com ressalvas. Não são contas não prestadas, porque houve remessa, nem irregulares, porque não houve dano ou ato ilegal, nem iliquidáveis, porque o mérito pôde ser apreciado.",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "c7c3dbc18954d688372651c53e68491c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei Orgânica do TCE-RR, na linha do art. 71, IV e VII, da Constituição, atribui legitimidade para solicitar ao Tribunal informações, auditorias e inspeções às casas legislativas e a suas comissões, inclusive às comissões parlamentares de inquérito das Câmaras Municipais dos municípios jurisdicionados. Prefeitos, deputados individualmente, o Procurador-Geral de Justiça e a OAB podem representar ou denunciar, mas não fazer essa solicitação.",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "5f89fe17c0978dc6f44127aad1485f90",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Regimento Interno do TCE-RR assegura ao auditor credenciado prerrogativas como o livre ingresso em órgãos e entidades sujeitos à fiscalização, o acesso a documentos e informações necessários e a competência para requerer, por escrito, documentos e informações, fixando prazo razoável para o atendimento. Não lhe garante a posse das senhas dos sistemas, viatura, local reservado com internet ou servidor de apoio do órgão auditado.",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "b10dee4f32935e27c09d669813e93231",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I está correta: o STF julgou inconstitucionais normas que atribuíam aos auditores (conselheiros-substitutos) a emissão de pareceres opinativos, por desvirtuar a função de judicatura de contas que a Constituição lhes reserva (art. 73, § 4º). III reproduz a equiparação constitucional, aplicada por simetria aos Estados. II está errada: o STF considera inconstitucional atribuir as funções de conselheiro-substituto a servidor de outro cargo, sem concurso específico.",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "2e80f28eb1f375bce3a5cc94e88c3716",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O impedimento é objetivo e decorre da atuação anterior no próprio processo: o conselheiro não pode julgar aquilo em que atuou como auditor de controle interno ou externo, parecerista, perito ou representante. Ser herdeiro presuntivo, donatário ou empregador, amigo íntimo ou inimigo, credor ou devedor da parte e receber dádivas são hipóteses de suspeição, de natureza subjetiva, no regime do Regimento Interno do TCE-RR, inspirado no CPC (arts. 144 e 145).",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "23924e6ef8338434c88cf77f03cef19d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No Regimento Interno do TCE-RR, as deliberações do Tribunal Pleno assumem a forma de resolução quando se trata de aprovar o Regimento Interno e atos que definem a estrutura, as atribuições e o funcionamento do Tribunal, da Escola de Contas, da Secretaria e dos serviços auxiliares. Instrução normativa disciplina matérias para os jurisdicionados, e acórdão é a forma das decisões em processos de controle.",
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "34a9a313a873636cd9cae3da0e77ca19",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A LC estadual 620/2011, Lei Orgânica da PGE-RO, prevê que o Procurador-Geral do Estado é escolhido e nomeado pelo Governador entre integrantes estáveis da carreira de Procurador do Estado, sem formação de lista tríplice ou sêxtupla pela carreira ou pelo Conselho Superior. As demais alternativas inventam etapas de eleição que a lei não prevê.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "86dc5215b18ab72afdfe3423ba805dd9",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela LC estadual 620/2011, compete ao Conselho Superior da PGE-RO julgar os processos administrativos disciplinares instaurados contra Procuradores do Estado, encaminhando a deliberação ao Procurador-Geral para aplicação da penalidade ou arquivamento, ressalvados os casos de competência do Governador. Organizar assentamentos e acompanhar o estágio probatório são atribuições ligadas à Corregedoria, e nomear e propor nulidade de atos cabem ao Procurador-Geral.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "153a953bc58881b893f7ba716363e764",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A LC estadual 620/2011 gradua a competência disciplinar conforme a gravidade da pena: a advertência é aplicada pelo Corregedor-Geral, a repreensão pelo Procurador-Geral do Estado e a demissão pelo Governador do Estado, autoridade que nomeia os Procuradores. Por isso a sequência correta é Corregedor-Geral, Procurador-Geral e Governador.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "2cec96ecfbabd06c7b35202c1e12640a",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Entre as atribuições do Procurador-Geral do Estado previstas na LC estadual 620/2011 está avocar a defesa de entidade da Administração Indireta, de acordo com o interesse público. Publicar estatísticas, apresentar dados dos trabalhos dos Procuradores e atuar nos procedimentos disciplinares são atribuições de outros órgãos da PGE-RO, como a Corregedoria e o Conselho Superior.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "c95d7cc1494d9fa10d9f5318d880d02d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pela LC estadual 620/2011, o Conselho Superior da PGE-RO é presidido pelo Procurador-Geral e tem como membros natos o Procurador-Geral Adjunto, o Corregedor-Geral e o Presidente da Associação dos Procuradores do Estado, além de sete membros da Classe Especial eleitos pelos pares, por escrutínio secreto, para mandato de dois anos.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "de34ad8236b69e24f34681263b6843cf",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na estrutura da PGE-RO (LC estadual 620/2011), a Procuradoria de Controle dos Direitos do Servidor tem atribuição consultiva: opinar nos processos administrativos disciplinares de servidores públicos e agentes militares em que houver recurso ao Governador do Estado. A representação judicial do Estado nas ações movidas por servidores cabe a outras procuradorias setoriais.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "4e354121f727c167f6e0853c3a1bdd3d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A LC estadual 620/2011 concede ao Procurador do Estado licença-paternidade de cinco dias consecutivos, pelo nascimento ou adoção de filho, mediante apresentação da certidão. As demais alternativas alteram prazos e condições das licenças: a licença para tratar de interesse particular, por exemplo, é sem remuneração, e a licença-prêmio não é de um mês por triênio.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
+  "hash": "3903957bfe2ed41374a4bcb09b84b3dc",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pela LC estadual 620/2011, a incontinência pública e escandalosa no exercício das funções, como a conduta indecorosa praticada no expediente e na repartição, com repercussão pública, sujeita o Procurador à suspensão, que não excederá noventa dias. Advertência e repreensão destinam-se a faltas leves, e exoneração não é penalidade disciplinar.",
+  "materia": "Legislação Estadual de Rondônia",
+  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
+ },
+ {
   "hash": "77ba328220b6102a2517fa194696d037",
   "correta": 1,
   "explicacao": "Gabarito: B. A graça da resposta está no paralelismo irônico: Shaw insinua que Churchill não tem amigos (“se você tiver um”), e Churchill devolve insinuando que a peça não terá segunda apresentação (“se houver uma”), ou seja, que vai fracassar (B). O texto é narrativo, e não descritivo (A); as aspas simples marcam as falas citadas dentro de uma citação, não um diálogo (D)."
@@ -19483,36 +19663,6 @@
   "assunto": "Controle externo e Lei Orgânica do TCE-RR"
  },
  {
-  "hash": "0a7fb8b7b228b6541f8ef7586bc64213",
-  "materia": "Legislação Estadual",
-  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
- },
- {
-  "hash": "c7c3dbc18954d688372651c53e68491c",
-  "materia": "Legislação Estadual",
-  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
- },
- {
-  "hash": "5f89fe17c0978dc6f44127aad1485f90",
-  "materia": "Legislação Estadual",
-  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
- },
- {
-  "hash": "b10dee4f32935e27c09d669813e93231",
-  "materia": "Legislação Estadual",
-  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
- },
- {
-  "hash": "2e80f28eb1f375bce3a5cc94e88c3716",
-  "materia": "Legislação Estadual",
-  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
- },
- {
-  "hash": "23924e6ef8338434c88cf77f03cef19d",
-  "materia": "Legislação Estadual",
-  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
- },
- {
   "hash": "0d7527298194c76376ef50a748eff3e5",
   "materia": "Auditoria",
   "assunto": "Auditoria governamental"
@@ -19528,46 +19678,6 @@
   "assunto": "Interpretação de texto",
   "enunciado": "Texto 2\nNa madrugada do dia 26 de abril de 1986, uma sequência de explosões ocorrida na usina nuclear de Chernobyl, localizada na Ucrânia, República federada à URSS, resultou em um dos maiores acidentes químicos e nucleares que a história registra.\nUma primeira explosão de vapor no reator número 4, também conhecido como Chernobyl-4, e o incêndio resultante levaram a uma sequência de explosões químicas que gerou uma imensa nuvem radioativa de iodo-131 e césio-137 que alcançou a União Soviética, Europa Oriental, Escandinávia e Reino Unido. Ao contrário do que comumente se afirma, não houve explosão nuclear em Chernobyl.\nAs causas do acidente são tanto humanas quanto técnicas e ocorreram durante a realização de testes de segurança no reator. O reator foi destruído, matando no momento cerca de 30 trabalhadores que se encontravam no local, sendo que nos três meses seguintes vários trabalhadores morreram em decorrência do contato com os materiais radioativos.\nEntretanto, em virtude da propagação da nuvem radioativa, milhões de outras pessoas sofreram as consequências do contato com o iodo e o césio liberados na explosão, resultando em doenças e más-formações das pessoas nascidas de mães e pais contaminados. As áreas que mais foram afetadas foram a Rússia, Ucrânia e Bielorrússia, sendo que este último país concentrou 60% do pó radioativo em seu território. O acidente de Chernobyl foi mais radioativo que as duas bombas atômicas lançadas pelos EUA ao final da II Guerra Mundial nas cidades japonesas de Hiroshima e Nagasaki.\n(Mundo Educação)\n\nO texto 2 deve ser classificado como:",
   "ativa": true
- },
- {
-  "hash": "34a9a313a873636cd9cae3da0e77ca19",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
- },
- {
-  "hash": "86dc5215b18ab72afdfe3423ba805dd9",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
- },
- {
-  "hash": "153a953bc58881b893f7ba716363e764",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
- },
- {
-  "hash": "2cec96ecfbabd06c7b35202c1e12640a",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
- },
- {
-  "hash": "c95d7cc1494d9fa10d9f5318d880d02d",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
- },
- {
-  "hash": "de34ad8236b69e24f34681263b6843cf",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
- },
- {
-  "hash": "4e354121f727c167f6e0853c3a1bdd3d",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
- },
- {
-  "hash": "3903957bfe2ed41374a4bcb09b84b3dc",
-  "materia": "Legislação Estadual de Rondônia",
-  "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "21156ca83abc8f292db54061314e804e",
