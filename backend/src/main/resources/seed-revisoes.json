@@ -11818,6 +11818,81 @@
   "explicacao": "Gabarito: B. Ao declarar a inconstitucionalidade em ADI, o STF pode restringir os efeitos ou decidir que só tenha eficácia a partir do trânsito em julgado ou de outro momento, por maioria de dois terços de seus membros e por razões de segurança jurídica ou de excepcional interesse social (Lei 9.868/1999, art. 27). A decisão é irrecorrível, ressalvados os embargos de declaração (art. 26), o que afasta A, C e D; a modulação também vale para a ADI (E)."
  },
  {
+  "hash": "3adfa095793a53be5679e3d918cc2bdd",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A coisa julgada alcança a questão prejudicial decidida expressa e incidentemente se dela depender o julgamento do mérito, se houve contraditório prévio e efetivo e se o juízo era competente para resolvê-la como questão principal (CPC, art. 503, § 1º). A autenticidade do contrato e a entrega dos valores foram debatidas, provadas por perícia e decididas expressamente, por isso não podem ser rediscutidas, sem necessidade de pedido expresso (D)."
+ },
+ {
+  "hash": "d5010aa669fce002e8b9ca239d433749",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na ação civil pública, a sentença faz coisa julgada erga omnes, exceto se o pedido for julgado improcedente por insuficiência de provas; nesse caso, qualquer legitimado pode intentar outra ação com idêntico fundamento, valendo-se de nova prova (Lei 7.347/1985, art. 16; CDC, art. 103, I). Por isso o Ministério Público pode propor a nova ação, sem identidade com o autor anterior (C)."
+ },
+ {
+  "hash": "5f8c050069aae11f29f748a8cc2c1667",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A escolha dos recursos representativos feita pelo presidente ou vice-presidente do tribunal de origem não vincula o relator no tribunal superior, que pode selecionar outros recursos (CPC, art. 1.036, § 4º). O sobrestamento alcança processos individuais e coletivos (§ 1º). Quanto ao recurso intempestivo, o interessado pode pedir sua exclusão do sobrestamento (§ 2º), mas a assertiva C generaliza para qualquer recurso manifestamente inadmissível."
+ },
+ {
+  "hash": "14521563959733a036a2e0fa00b60fa9",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na investigação de paternidade, o Ministério Público tem legitimidade para propor a ação em nome próprio, defendendo direito alheio, da criança (Lei 8.560/1992, art. 2º, § 4º). Isso é legitimação extraordinária, ou substituição processual (CPC, art. 18). O representante age em nome do representado; o MP aqui é parte, não representante, nem assistente ou amicus curiae.",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "3a2cfeb19adbd1e746a5534576c1fcd5",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Alexandre demanda contra José e Paulo: o litisconsórcio é passivo. Como a nulidade de um contrato não pode ser declarada só para um dos contratantes, todos devem ser citados (necessário, CPC, art. 114) e a decisão será a mesma para todos (unitário, art. 116). A relação jurídica é incindível.",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "f2a5a4499ca192a0891fa4d5deeb026c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A incompetência relativa pode ser alegada pelo Ministério Público nas causas em que atuar (CPC, art. 65, parágrafo único). O juiz não a declara de ofício (Súmula 33 do STJ) (A); é arguida em preliminar de contestação, não por exceção (art. 64) (C); a incompetência absoluta leva à remessa ao juízo competente, não à extinção (art. 64, § 3º) (B); e os efeitos das decisões são conservados até nova decisão (art. 64, § 4º) (D).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "e58a8109257b7e6807732ed2c5b349fe",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Os embargos de declaração têm prazo de 5 dias (CPC, art. 1.023), e a Defensoria Pública goza de prazo em dobro para todas as manifestações (art. 186): 10 dias úteis. Intimado o defensor na segunda-feira, 02/05, o prazo começa no dia útil seguinte (art. 224): de 03/05 a 06/05 (4 dias), 09/05 a 13/05 (mais 5) e 16/05 (décimo dia útil)."
+ },
+ {
+  "hash": "e4bf1990e906c3eef62ec6d0a122294e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Havendo cumulação de pedidos, o valor da causa é a soma de todos eles (CPC, art. 292, VI): 10 mil + 15 mil = 25 mil reais, e o valor nas ações indenizatórias, inclusive por dano moral, é o pretendido (art. 292, V). O réu impugna o valor em preliminar de contestação, sob pena de preclusão (art. 293), não por incidente autônomo, e o juiz acolherá a impugnação."
+ },
+ {
+  "hash": "41d4edda9e618b43ddf8f382d2894842",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A improcedência liminar do pedido (CPC, art. 332) é julgamento de mérito e só pode ser proferida pelo juízo competente. O juiz incompetente deve declarar a incompetência e remeter os autos ao juízo competente (art. 64, § 3º); julgando o mérito, violou o princípio do juiz natural (CF, art. 5º, LIII). O réu não é prejudicado pela improcedência liminar, por isso não há ofensa ao contraditório."
+ },
+ {
+  "hash": "19164fb823f09cdb26d4f21cafbc3e6d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Sentença é o pronunciamento que põe fim à fase cognitiva do procedimento comum (CPC, art. 203, § 1º); decisão interlocutória é todo pronunciamento decisório que não se enquadre nessa definição (§ 2º). O juiz julgou a reconvenção, mas o processo prossegue com a produção de provas da ação principal: é julgamento antecipado parcial (art. 356), impugnável por agravo de instrumento (art. 356, § 5º)."
+ },
+ {
+  "hash": "9665085fa236153c21f7f18b92243f3f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O ônus da prova incumbe ao autor quanto ao fato constitutivo de seu direito e ao réu quanto à existência de fato impeditivo, modificativo ou extintivo (CPC, art. 373). O contrato foi confessado, tornando-se incontroverso (art. 374, II); o pagamento alegado pelo réu é fato extintivo, que ele deve provar. O juiz aprecia a prova de forma motivada, não por íntima convicção (art. 371) (D).",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "071615d7badeaf99de8d6a6b016e2d34",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A intervenção do amicus curiae não autoriza a interposição de recursos, ressalvadas a oposição de embargos de declaração e a hipótese do § 3º (CPC, art. 138, § 1º), que lhe permite recorrer da decisão que julgar o incidente de resolução de demandas repetitivas. Por isso não pode apelar da sentença.",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
+ },
+ {
+  "hash": "ff8db46db4274ede05bf858aa6cc7f23",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Os prazos contra o revel que não tenha patrono nos autos fluem da data de publicação do ato decisório no órgão oficial (CPC, art. 346), sem intimação pessoal (B). O revel pode intervir no processo em qualquer fase, recebendo-o no estado em que se encontrar (art. 346, parágrafo único) (A), e, em direitos disponíveis, a revelia gera presunção de veracidade dos fatos alegados (art. 344) (D, E)."
+ },
+ {
   "hash": "069639b68f19483e4b933d31b4c0e47b",
   "correta": 2,
   "explicacao": "Gabarito: C. Para o STJ, a fraude para desviar valores do auxílio emergencial já creditados na conta do beneficiário configura furto mediante fraude cujo prejuízo recai sobre o particular titular da conta, e não sobre a União ou a Caixa. Por isso a competência é da Justiça Estadual de primeiro grau (C)."
@@ -13130,6 +13205,66 @@
   "hash": "563691e4b3856cd96c7bd6712e91f0db",
   "correta": 1,
   "explicacao": "Gabarito: B. Eça de Queirós e Machado de Assis são do Realismo (B). Camões é do Classicismo e Alencar do Romantismo; Herculano é romântico e Aluísio Azevedo, naturalista; Júlio Dinis é romântico e Lima Barreto, pré-modernista; Camilo Castelo Branco é romântico e Guimarães Rosa, modernista."
+ },
+ {
+  "hash": "253adc82ad230289857292a3efcc5a65",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O STF fixou que a Constituição autoriza a cobrança do IPVA somente pelo Estado em que o contribuinte mantém sua sede ou domicílio tributário (Tema 708), afastando a escolha do Estado de licenciamento para pagar menos. Eduardo sempre residiu em Manaus, por isso o IPVA é devido ao Amazonas, independentemente de onde licenciou o veículo."
+ },
+ {
+  "hash": "0de774e94e0b9ce004dfe3d22b4ec6c9",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pela lei de incentivos do Amazonas (Lei 2.826/2003), os benefícios fiscais são concedidos a produtos de atividades de fundamental interesse para o desenvolvimento do Estado, sendo imprescindível que contribuam para substituir importações nacionais ou estrangeiras e gerem empregos diretos ou indiretos no Estado. Os demais itens são condições adicionais, das quais se exige parte, não requisitos imprescindíveis."
+ },
+ {
+  "hash": "c322ae409ea0fbdd6dcbbfd0d7392be0",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O ouro definido em lei como ativo financeiro ou instrumento cambial sujeita-se exclusivamente ao IOF (CF, art. 153, § 5º), por isso não há fato gerador do ICMS (LC 87/1996, art. 3º, IV). A transmissão de mercadoria depositada em armazém geral, o ato final do transporte iniciado no exterior, a transmissão de mercadoria que não transitou pelo estabelecimento e o fornecimento de alimentação e bebidas são hipóteses de incidência."
+ },
+ {
+  "hash": "d6fea2ee13d548540ba21dc0b1d8fd42",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A entrada de mercadorias estrangeiras na Zona Franca de Manaus, para consumo interno, industrialização ou estocagem, é isenta dos impostos de importação e sobre produtos industrializados (DL 288/1967, art. 3º). Excluem-se da isenção armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e produtos de perfumaria ou de toucador (art. 3º, § 1º). Os produtos de pesca não estão excluídos."
+ },
+ {
+  "hash": "efff10452c68e4e3dda0b666a13b413a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A política de incentivos do Amazonas distingue incentivos fiscais, ligados ao ICMS (diferimento, isenção, crédito estímulo, crédito presumido, redução de base de cálculo), de incentivos extrafiscais, que não envolvem renúncia de tributo, como financiamentos com condições diferenciadas, infraestrutura e apoio técnico. Por isso a concessão de financiamentos diferenciados é o incentivo extrafiscal."
+ },
+ {
+  "hash": "ac93bcde5463d683eb95ed34ef9729a3",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A legislação de incentivos do Amazonas exclui de benefícios atividades como fumo e derivados, energia elétrica, beneficiamento de sal e produtos que causem impacto nocivo ao meio ambiente. Para as bebidas alcoólicas, prevê exceção: a fabricação no interior do Estado, em zonas prioritárias definidas pelo Executivo, com uso de insumos produzidos no Estado, pode ser beneficiada."
+ },
+ {
+  "hash": "adc8d42e6845b499bbed4a130272b57a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A imunidade recíproca, que veda à União, aos Estados e aos Municípios instituir impostos sobre o patrimônio uns dos outros, estende-se às autarquias e fundações públicas quanto ao patrimônio vinculado às suas finalidades essenciais (CF, art. 150, VI, a, e § 2º). Os veículos da universidade federal são imunes: não há incidência de IPVA, o que é diferente de isenção, que é dispensa por lei."
+ },
+ {
+  "hash": "f423b0415f08a5cbb60da79c2c7f53cd",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Prescreve em dois anos a ação anulatória da decisão administrativa que denegar a restituição (CTN, art. 169). O prazo é interrompido pelo início da ação judicial e recomeça a correr pela metade (art. 169, parágrafo único). O prazo de cinco anos (art. 168) é o do próprio pedido de restituição, não o da ação contra o indeferimento."
+ },
+ {
+  "hash": "799b77a192f03c7f946e0685969eb1d9",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Código Tributário do Amazonas (LC estadual 19/1997) gradua as multas por infração ao ICMS conforme a gravidade: para o imposto devido em operação não escriturada nos livros fiscais, a penalidade é de 100% do valor do imposto. Multas menores aplicam-se a infrações como a falta de recolhimento de imposto regularmente escriturado."
+ },
+ {
+  "hash": "efcb3507fce58a3cfdc125f2dec184c9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A legislação do IPVA do Amazonas concede isenção ao veículo usado como táxi pelo profissional autônomo, limitada a um veículo por proprietário. A finalidade é proteger o trabalho do taxista, e não o investimento em frota; por isso, dos quatro táxis de Antônio, só um pode ser isento."
+ },
+ {
+  "hash": "b5c8b2c86551523460958b2794182612",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Os produtos industrializados na Zona Franca de Manaus são isentos do IPI, quer se destinem ao consumo interno, quer à comercialização em qualquer ponto do território nacional (DL 288/1967, art. 9º). Na saída para o resto do país, o imposto de importação sobre os insumos estrangeiros é reduzido, não integralmente dispensado (art. 7º), e o ICMS depende da legislação estadual."
+ },
+ {
+  "hash": "aaa46b49ae44cb90593dc932522dee4d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A lei estadual pode fixar o ICMS por estimativa para determinado período, conforme o porte ou a atividade do contribuinte (LC 87/1996, art. 26, III), e o Amazonas prevê esse regime para quem recolhe abaixo da média do setor. O contribuinte pode impugnar o enquadramento administrativamente, com efeito suspensivo, sem precisar ir ao Judiciário (B)."
  },
  {
   "hash": "2842723c031fbd8852c3026f6945cd9e",
@@ -19473,31 +19608,6 @@
   "hash": "4e2b1db2210f79c57e19b599e1963f83",
   "materia": "Direito Administrativo",
   "assunto": "Agentes públicos"
- },
- {
-  "hash": "14521563959733a036a2e0fa00b60fa9",
-  "materia": "Direito Processual Civil",
-  "assunto": "Direito Processual Civil"
- },
- {
-  "hash": "3a2cfeb19adbd1e746a5534576c1fcd5",
-  "materia": "Direito Processual Civil",
-  "assunto": "Direito Processual Civil"
- },
- {
-  "hash": "f2a5a4499ca192a0891fa4d5deeb026c",
-  "materia": "Direito Processual Civil",
-  "assunto": "Direito Processual Civil"
- },
- {
-  "hash": "9665085fa236153c21f7f18b92243f3f",
-  "materia": "Direito Processual Civil",
-  "assunto": "Direito Processual Civil"
- },
- {
-  "hash": "071615d7badeaf99de8d6a6b016e2d34",
-  "materia": "Direito Processual Civil",
-  "assunto": "Direito Processual Civil"
  },
  {
   "hash": "1f2f8d1889b380b42d37d956a1326088",
