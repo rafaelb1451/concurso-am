@@ -5999,6 +5999,56 @@
   "explicacao": "Gabarito: D. Pelo parágrafo único do art. 84 da Constituição, o Presidente da República pode delegar apenas as atribuições dos incisos VI (dispor, por decreto, sobre organização da administração federal e extinção de cargos vagos), XII (conceder indulto e comutar penas) e XXV, primeira parte (prover cargos públicos federais), aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União. Não se exige lei nem autorização do Congresso."
  },
  {
+  "hash": "63d403e6fa83dec3418c9793167bda36",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Entregar produto diferente do ofertado (modelo 100 em vez de 150) é vício de qualidade por disparidade com a oferta (CDC, art. 18). O vício era aparente e de fácil constatação; para bem durável, o prazo para reclamar é de 90 dias, contados da entrega efetiva (art. 26, II e § 1º). Reclamando só quatro meses depois, Romeu sofreu decadência, que pode ser reconhecida de ofício (CC, art. 210) (A)."
+ },
+ {
+  "hash": "6ffd4a2565f9bd218b5e2b9ed2832b44",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Fato do produto (acidente de consumo) exige dano à saúde ou segurança do consumidor (CDC, art. 12). O alimento estragado que não chegou a ser ingerido configura vício do produto, que dá direito à troca, devolução do valor ou abatimento (art. 18), mas não gera, por si, dano moral presumido, segundo a linha do STJ adotada pela banca. A promoção por validade próxima não afasta a garantia contra produto impróprio (D)."
+ },
+ {
+  "hash": "396f02de47598c85cae68ea919517d55",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Vender como \"ano 2021\" um modelo que a montadora relançaria logo depois com mais itens frustra a legítima expectativa da consumidora e viola a boa-fé objetiva, a informação adequada e a vinculação da oferta (CDC, arts. 6º, III, 30 e 37, § 1º). O vício por disparidade com a mensagem publicitária gera responsabilidade solidária de montadora e concessionária (art. 18), e não subsidiária."
+ },
+ {
+  "hash": "ffa3919cad70ed59f9044891c09735eb",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A inversão do ônus da prova do art. 6º, VIII, do CDC é ope judicis: depende de verossimilhança ou hipossuficiência, a critério do juiz (A). Mesmo com ela, o consumidor não fica dispensado de demonstrar minimamente o fato constitutivo do seu direito. Diante do laudo e das fotos de choque físico, o mau uso é culpa exclusiva do consumidor, que afasta a responsabilidade do fornecedor."
+ },
+ {
+  "hash": "ee7aa407afb0ed3f56e7fb369b7ecbf1",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O CDC adota a teoria menor da desconsideração: a personalidade jurídica pode ser desconsiderada sempre que for, de alguma forma, obstáculo ao ressarcimento dos prejuízos causados aos consumidores (art. 28, § 5º), bastando a insolvência ou a falta de bens, sem prova de abuso, desvio de finalidade ou confusão patrimonial, exigidos pela teoria maior do Código Civil (art. 50)."
+ },
+ {
+  "hash": "bddce02cdcae47a2965591ea8796e8f7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Só pode ser deferida adoção a candidato não cadastrado previamente no SNA nos casos de adoção unilateral, de pedido de parente com quem a criança mantenha vínculos de afinidade e afetividade, ou de quem detém tutela ou guarda legal de criança maior de 3 anos (ECA, art. 50, § 13). A enfermeira não se enquadra; a mãe que deseja entregar o filho deve ser encaminhada à Justiça da Infância (art. 19-A), e a adoção \"intuitu personae\" não é admitida."
+ },
+ {
+  "hash": "e6ea91926a2dc8518c6299d77064fb77",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Os casos de suspeita ou confirmação de maus-tratos e abuso contra criança devem ser comunicados ao Conselho Tutelar (ECA, art. 13). Deixar o professor ou o responsável por estabelecimento de ensino fundamental de comunicar à autoridade competente os casos de que tenha conhecimento é infração administrativa, punida com multa (art. 245), e não crime."
+ },
+ {
+  "hash": "646953aceee4a38e9bdfd009cb2124d7",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No depoimento especial, o profissional especializado comunicará ao juiz se verificar que a presença do autor da violência pode prejudicar o depoimento ou colocar a vítima em risco, caso em que o juiz poderá afastá-lo (Lei 13.431/2017, art. 12, § 3º). É vedada a leitura da denúncia e de outras peças à vítima (art. 12, II) (B), e ela tem o direito de depor diretamente ao juiz, se quiser (art. 12, § 1º) (D)."
+ },
+ {
+  "hash": "e58f9cda2bab0c6287ef833e699907fb",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A reavaliação da medida pode ser solicitada a qualquer tempo, a pedido da direção do programa, do defensor, do Ministério Público, do adolescente ou de seus pais (Lei 12.594/2012, art. 43), e o desempenho adequado no plano individual de atendimento justifica o pedido (§ 1º, I). O juiz pode indeferir o pedido de plano se entender insuficiente a motivação (§ 2º). A gravidade do ato e os antecedentes, por si sós, não impedem a substituição (art. 42, § 2º)."
+ },
+ {
+  "hash": "4519ed208c64da467157b8dea1c962a3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No procedimento de apuração de irregularidades em entidade de atendimento, antes de aplicar qualquer medida, o juiz poderá fixar prazo para a remoção das irregularidades; satisfeitas as exigências, o processo será extinto sem julgamento de mérito (ECA, art. 193, § 3º). Havendo motivo grave, o juiz pode afastar provisoriamente o dirigente (art. 191, parágrafo único), e a audiência de instrução está prevista (art. 193) (A, C)."
+ },
+ {
   "hash": "32460a8fbac01fbc20703dc0f40f4908",
   "correta": 1,
   "explicacao": "Gabarito: B. A administração pode celebrar acordo de leniência também em relação aos ilícitos da lei de licitações, com isenção ou atenuação das sanções administrativas nela previstas (Lei 12.846/2013, art. 17). A proposta rejeitada não importa reconhecimento do ilícito (art. 16, § 7º) (A); além de admitir e cooperar, a empresa deve ser a primeira a manifestar interesse e cessar a conduta (art. 16, § 1º) (C, D); e o acordo não exime da obrigação de reparar integralmente o dano (art. 16, § 3º) (E)."
@@ -12437,6 +12487,31 @@
   "assunto": "Auditoria governamental (NBASP)"
  },
  {
+  "hash": "f0c96fbad7dfcbfc5074b28c85cb293d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. É proibida a operação de crédito entre instituição financeira estatal e o ente da Federação que a controle, na qualidade de beneficiário do empréstimo (LRF, art. 36), por isso o empréstimo de R$ 100 milhões é vedado, ainda mais para despesa corrente com pessoal. Mas a própria LRF permite que a instituição adquira, no mercado, títulos da dívida pública do ente controlador para atender investimento de seus clientes (art. 36, parágrafo único)."
+ },
+ {
+  "hash": "d61de56802e25b215f792dc2f20c0372",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Os recursos de emendas individuais por transferência especial pertencem ao ente beneficiado, que os aplica em programações finalísticas de sua competência, mas é vedada sua aplicação em despesas com pessoal e encargos sociais relativas a ativos, inativos e pensionistas e em encargos referentes ao serviço da dívida (CF, art. 166-A, § 1º). A pavimentação é regular; inativos e amortização da dívida, não."
+ },
+ {
+  "hash": "514fbfc1bb73339022309d9748997734",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A taxa de ocupação de imóvel do Estado é receita patrimonial, preço pela utilização de bem público, de natureza não tributária, apesar do nome. O empréstimo compulsório é tributo (CF, art. 148). As anuidades dos conselhos profissionais são contribuições de interesse das categorias profissionais (art. 149), de natureza tributária segundo o STF. A dívida ativa segue a natureza do crédito (Lei 4.320/1964, art. 39, § 2º)."
+ },
+ {
+  "hash": "34f644711aba08c8dacced1e84b8c5cc",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A iniciativa das leis orçamentárias é privativa do Chefe do Executivo (CF, art. 165), e a Constituição disciplina o poder de emenda do Legislativo (art. 166, §§ 3º e 4º). Lei que obriga o Executivo a incluir no projeto todas as prioridades da consulta popular, sem possibilidade de alteração, usurpa essa iniciativa e restringe o processo orçamentário. A participação popular pode orientar, mas não vincular desse modo a proposta."
+ },
+ {
+  "hash": "f79a798f58a13025462efb1cc10dc13e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A LC 208/2024 autorizou a cessão onerosa de direitos creditórios, inclusive inscritos em dívida ativa, desde que preserve a natureza do crédito e seus critérios de atualização, não modifique as condições de pagamento e seja operação definitiva, isentando o cedente de responsabilidade ou compromisso financeiro. A cessão não é considerada operação de crédito (A), não abrange créditos futuros (B), e a cobrança continua a cargo do ente (C)."
+ },
+ {
   "hash": "cfb7a5c29d11ccca6bc4fe716ea91866",
   "correta": 0,
   "explicacao": "Gabarito: A. Um movimento uniformemente retardado até parar é o espelho de um movimento acelerado a partir do repouso. Assim, 80 = a·4²/2 dá a = 10 m/s². O último segundo do movimento real corresponde ao primeiro segundo do movimento invertido, partindo do repouso: d = 10·1²/2 = 5 m."
@@ -12678,6 +12753,42 @@
   "hash": "cd750cb03d8f78d0cbd3a1ad3c07ae54",
   "correta": 0,
   "explicacao": "Gabarito: A. Em 2010, a taxa de atividade das mulheres com mais de 60 anos era menor que a dos homens da mesma idade (primeira, falsa); era maior nas áreas urbanas do que nas rurais, onde parte do trabalho feminino não é contabilizado (segunda, verdadeira); e o Nordeste não tinha a maior taxa feminina entre as regiões, posição do Sul e do Centro-Oeste (terceira, falsa)."
+ },
+ {
+  "hash": "aeed6b196d2946a9a8dde89233758d35",
+  "correta": 0,
+  "explicacao": "Gabarito: A (exceção). Renascimento e Iluminismo compartilham o antropocentrismo: a valorização do ser humano e da razão, a visão laica da vida, o homem como artífice de seu destino e, entre muitos pensadores, a busca de uma religião natural ou universal. O teocentrismo, que põe Deus no centro de todas as explicações, é traço da cultura medieval que ambos contestaram."
+ },
+ {
+  "hash": "55e6b27541167314cbb44b14f1d5a606",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na Atenas de Péricles (século V a.C.), a democracia era direta: os cidadãos livres, independentemente de riqueza, participavam da Eclésia e das decisões coletivas, com remuneração para os cargos públicos (mistoforia). A cidadania, porém, excluía mulheres, escravos e estrangeiros (metecos). Roma era uma república aristocrática, e a democracia antiga não era representativa (E)."
+ },
+ {
+  "hash": "f8f47c0110d0f1d5f9f14c99418aed07",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O fascismo é um movimento de massas, nacionalista e organizado em partido militante, que explora o sentimento de humilhação e decadência da comunidade nacional (como a derrota ou a \"vitória mutilada\" na Primeira Guerra) e rejeita as liberdades democráticas e a divisão de poderes. Por isso não se reduz a uma ditadura qualquer, como diz Konder."
+ },
+ {
+  "hash": "49e967ca0e8ef39dae445a65aec4560f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Cronistas, missionários e colonizadores reduziram a enorme diversidade de povos indígenas a dois grandes grupos: os Tupi, do litoral, com quem tiveram contato mais estreito, e os Tapuia, termo genérico para os povos do interior, vistos como bárbaros. A catástrofe demográfica decorreu sobretudo de epidemias, guerras e escravização (A), e os Tapuia viviam no interior (B)."
+ },
+ {
+  "hash": "0ebefa1ac6e932ef2aa0ac7175fa194d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Os conselhos municipais de políticas públicas (saúde, educação, assistência social, direitos da criança, entre outros) são órgãos colegiados, geralmente deliberativos e paritários entre governo e sociedade civil, com reuniões abertas, previstos a partir da Constituição de 1988 (por exemplo, arts. 198, III, e 204, II). Ouvidorias e audiências públicas não são órgãos deliberativos paritários."
+ },
+ {
+  "hash": "0971f3f45bb379c5032b161650c92107",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Festa do Chá de Boston (1773) foi um protesto dos colonos contra a Lei do Chá, que dava à Companhia Britânica das Índias Orientais o monopólio da venda do produto, e contra a tributação imposta pelo Parlamento inglês, onde os colonos não tinham representantes (\"no taxation without representation\"). A reação inglesa, as Leis Intoleráveis, aproximou a ruptura que levou à independência.",
+  "enunciado": "Na noite de 16 de dezembro de 1773, um grupo de homens disfarçados de índios, autodenominados Filhos da Liberdade, embarcou em três navios e despejou o carregamento de chá no porto de Boston. Nathaniel Currier. Destruição do chá no porto de Boston, 1846 Esse episódio ficou conhecido como a “Festa do chá em Boston” e teve como objetivo principal"
+ },
+ {
+  "hash": "09d3d4a405f19836aec4298c7c2e8d8f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A charge mostra São Paulo e Minas Gerais no topo, controlando a cadeira da Presidência, enquanto os demais Estados tentam subir: é a política do café com leite, a alternância de candidatos paulistas e mineiros na Presidência durante a República Velha. Coronelismo é o poder local dos grandes proprietários sobre o voto, e não a presença de militares no governo (A)."
  },
  {
   "hash": "1cfb51a82cff5b430898e7e5805c36b1",
@@ -20010,10 +20121,6 @@
   "hash": "137bb9bc107b15c4a870bb83edbcec9d",
   "materia": "Direito Penal",
   "assunto": "Aplicação da lei penal"
- },
- {
-  "hash": "0971f3f45bb379c5032b161650c92107",
-  "enunciado": "Na noite de 16 de dezembro de 1773, um grupo de homens disfarçados de índios, autodenominados Filhos da Liberdade, embarcou em três navios e despejou o carregamento de chá no porto de Boston. Nathaniel Currier. Destruição do chá no porto de Boston, 1846 Esse episódio ficou conhecido como a “Festa do chá em Boston” e teve como objetivo principal"
  },
  {
   "hash": "709269c068148b59bdeb0ebdb23e53ce",
