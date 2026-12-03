@@ -370,6 +370,21 @@ export interface ReporteAdmin {
   autorAnonimizado: boolean
 }
 
+/** Central de ajuda: se o formulário envia e para qual e-mail apontar o mailto. */
+export interface SuporteInfo {
+  envioDisponivel: boolean
+  email: string | null
+}
+
+export interface ContatoSuporte {
+  nome?: string
+  email: string
+  assunto: string
+  mensagem: string
+  /** Honeypot: campo invisível; gente de verdade deixa vazio. */
+  site?: string
+}
+
 export const api = {
   // ---------------------------------------------------------------- pratica gratis
   publicoMaterias: () => get<MateriaResumo[]>('/publico/materias'),
@@ -379,6 +394,10 @@ export const api = {
     get<QuestaoPublica[]>('/publico/questoes' + qs({ materia, quantidade })),
   publicoResponder: (questaoId: number, alternativa: number) =>
     post<RespostaPublica>('/publico/responder', { questaoId, alternativa }),
+
+  // ---------------------------------------------------------------- central de ajuda
+  suporteInfo: () => get<SuporteInfo>('/publico/suporte'),
+  suporteContato: (dados: ContatoSuporte) => post<{ ok: boolean }>('/publico/suporte/contato', dados),
 
   // ---------------------------------------------------------------- planos
   planos: () => get<Plano[]>('/planos'),

@@ -26,6 +26,9 @@ public class EmailService {
     @Value("${concurso.email.remetente:}")
     private String remetente;
 
+    @Value("${concurso.suporte.email:}")
+    private String emailSuporte;
+
     @Value("${spring.mail.host:}")
     private String smtpHost;
 
@@ -79,6 +82,38 @@ public class EmailService {
         enviar(email, "Seu estudo de hoje — QB Concurso", "Olá, " + nome + "! " + titulo, texto, appUrl + "/",
                 "Você recebe este lembrete porque ativou os avisos no seu plano de estudos. "
                         + "Para parar, desmarque a opção em Hoje → Ajustar plano.");
+    }
+
+    /** Endereço que recebe o contato da central de ajuda: {@code concurso.suporte.email} ou o remetente. */
+    public String emailSuporte() {
+        return preenchido(emailSuporte) ? emailSuporte.strip() : (preenchido(remetente) ? remetente.strip() : null);
+    }
+
+    /**
+     * Mensagem da central de ajuda para a caixa do suporte, em texto puro (nada do usuário vira
+     * HTML), com {@code Reply-To} no e-mail informado para a resposta ir direto ao aluno.
+     */
+    public void contatoSuporte(String replyTo, String assunto, String corpo) {
+        String destino = emailSuporte();
+        if (!configurado() || destino == null) {
+            throw new AuthException(org.springframework.http.HttpStatus.SERVICE_UNAVAILABLE,
+                    "O envio pelo site está indisponível. Escreva para o e-mail do suporte.");
+        }
+        try {
+            JavaMailSender sender = mailSenderProvider.getIfAvailable();
+            MimeMessage message = sender.createMimeMessage();
+            MimeMessageHelper helper = new MimeMessageHelper(message, false, "UTF-8");
+            helper.setFrom("QB Concurso <" + remetente + ">");
+            helper.setTo(destino);
+            helper.setReplyTo(replyTo);
+            helper.setSubject("[Suporte] " + assunto);
+            helper.setText(corpo, false);
+            sender.send(message);
+        } catch (Exception e) {
+            log.error("Falha ao enviar contato do suporte", e);
+            throw new AuthException(org.springframework.http.HttpStatus.SERVICE_UNAVAILABLE,
+                    "Não foi possível enviar agora. Tente de novo em instantes ou escreva para o e-mail do suporte.");
+        }
     }
 
     private void enviar(String to, String subject, String titulo, String texto, String link) {

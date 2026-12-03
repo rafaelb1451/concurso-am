@@ -12,6 +12,9 @@ concurso:
     url: ${SEO_BASE_URL:https://qbconcurso.com.br}
   email:
     remetente: ${SMTP_FROM:}
+  # Central de ajuda: destino do formulario "Falar com o suporte" (padrao: o SMTP_FROM).
+  suporte:
+    email: ${SUPORTE_EMAIL:}
   app:
     # URL publica usada nos callbacks do checkout (o Asaas exige https)
     url: ${CONCURSO_APP_URL:http://localhost:5173}

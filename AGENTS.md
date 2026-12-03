@@ -62,6 +62,7 @@ cd backend && JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 mvn test
 | `GOOGLE_CLIENT_ID` | backend | audience do login Google; sem ela `/api/google` responde 503 |
 | `VITE_GOOGLE_CLIENT_ID` | frontend (`.env.local`) | renderiza o botão do Google; sem ela o botão não aparece |
 | `SMTP_HOST` / `SMTP_PORT` / `SMTP_USERNAME` / `SMTP_PASSWORD` / `SMTP_FROM` | backend | e-mail transacional (UOL). Sem SMTP completo a conta nasce verificada |
+| `SUPORTE_EMAIL` | backend | caixa que recebe o "Falar com o suporte" da central de ajuda (padrão: `SMTP_FROM`) |
 | `CONCURSO_APP_URL` | backend | URL pública (links de e-mail e callbacks do checkout; precisa ser https) |
 | `ASAAS_API_KEY` / `ASAAS_CHAVE_ARQUIVO` | backend | chave da API do Asaas (dev: `backend/segredos/asaas.key`) |
 | `ASAAS_BASE_URL` | backend | sandbox `https://api-sandbox.asaas.com/v3` ou produção `https://api.asaas.com/v3` |
@@ -192,6 +193,23 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   · `PUT /api/questoes/{id}/duvida` · `POST /api/questoes/duvidas` (estado do botão na sessão)
   · `POST /api/revisao-questoes/refazer` (até 50, embaralhadas, sem gabarito; só ativas e do plano).
 - Refazer e acertar tira a questão de "Errei" (vale a última resposta); o histórico continua.
+
+## Central de ajuda (botão "Ajuda")
+
+- `frontend/src/CentralAjuda.tsx`: botão flutuante em **todas as telas** (landing, prática grátis,
+  tela de entrar e app logado — no celular logado ele sobe para não cobrir a barra de abas) que
+  abre um `Sheet` com **Dúvidas frequentes** (lista `PERGUNTAS`, busca sem acento) e **Falar com o
+  suporte**. Ao mudar regra de produto (limite, planos, abas), atualizar as respostas ali.
+- Backend em `SuporteController`, sob `/api/publico/suporte` (o interceptor já libera
+  `/api/publico/**`, então **não houve rota nova no interceptor**):
+  `GET /api/publico/suporte` → `{envioDisponivel, email}` · `POST /api/publico/suporte/contato`
+  `{nome?, email, assunto, mensagem, site}`.
+- O e-mail vai em texto puro para `concurso.suporte.email` (`SUPORTE_EMAIL`, padrão `SMTP_FROM`) com
+  `Reply-To` do aluno (`EmailService.contatoSuporte`). Logado (Bearer, ou cookie **com** `X-QB`), leva
+  id, e-mail da conta e plano. Anti-abuso: 3/min por IP e por usuário (429), assunto ≤ 120 sem
+  quebra de linha, mensagem 10–4.000, honeypot `site` (preenchido → 200 e descarta).
+- Sem SMTP: `envioDisponivel=false`, o POST responde **503** e a tela mostra só o `mailto:`
+  (fallback `contato@qbconcurso.online`). Testes: `SuporteIntegrationTest`, `CentralAjuda.test.tsx`.
 
 ## Páginas legais e operação
 

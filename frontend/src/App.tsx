@@ -1,4 +1,5 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react'
+import CentralAjuda from './CentralAjuda'
 import {
   api,
   ApiError,
@@ -532,10 +533,13 @@ export default function App() {
   if (!usuario) {
     if (mostrarAuth) {
       return (
-        <AuthScreen
-          onAutenticado={onAutenticado}
-          onVoltar={() => window.history.back()}
-        />
+        <>
+          <AuthScreen
+            onAutenticado={onAutenticado}
+            onVoltar={() => window.history.back()}
+          />
+          <CentralAjuda />
+        </>
       )
     }
     return (
@@ -562,6 +566,7 @@ export default function App() {
           ) : null}
         </main>
         <SiteFooter />
+        <CentralAjuda />
       </div>
     )
   }
@@ -790,6 +795,7 @@ export default function App() {
       <div className="pb-20 md:pb-0">
         <SiteFooter />
       </div>
+      <CentralAjuda usuario={usuario} acimaDaNavInferior />
     </div>
   )
 }

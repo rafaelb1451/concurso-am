@@ -76,4 +76,20 @@ class StatusPublicoIntegrationTest {
         assertFalse(corpo.contains("webhook-token\""), "só o booleano, nunca o valor");
         assertFalse(corpo.contains("bearer "), "nunca expor token de sessão");
     }
+
+    @Test
+    void suporteSemSmtpOfereceSoOMailtoERecusaOEnvio() throws Exception {
+        HttpResponse<String> info = get("/api/publico/suporte");
+        assertEquals(200, info.statusCode());
+        assertTrue(info.body().contains("\"envioDisponivel\":false"), info.body());
+
+        HttpRequest post = HttpRequest.newBuilder(URI.create("http://localhost:" + porta + "/api/publico/suporte/contato"))
+                .header("Content-Type", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString(
+                        "{\"email\":\"a@b.com\",\"assunto\":\"Teste\",\"mensagem\":\"Mensagem longa o bastante\"}",
+                        StandardCharsets.UTF_8))
+                .build();
+        HttpResponse<String> r = http.send(post, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
+        assertEquals(503, r.statusCode(), r.body());
+    }
 }
