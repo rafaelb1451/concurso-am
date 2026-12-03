@@ -5480,6 +5480,31 @@
   "explicacao": "Gabarito: E. LEC = raiz(2 × demanda × custo do pedido ÷ custo de posse) = raiz(2 × 2.000 × 20 ÷ 8) = raiz(10.000) = 100 unidades. O número de pedidos por ano é demanda ÷ lote = 2.000 ÷ 100 = 20. O preço unitário de R$ 25,00 não entra no cálculo, porque o custo de posse já foi dado por unidade."
  },
  {
+  "hash": "56cf1770a88bcef8b6be02bb1a895aa5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Reforma com ampliação de unidade básica de saúde é despesa da função 10 – Saúde, subfunção 301 – Atenção Básica (Portaria 42/1999), executada por ação do tipo projeto, por ampliar o patrimônio. Taxas são receitas correntes tributárias, não de capital (Lei 4.320/1964, art. 11) (B); a emenda deve ir para o programa finalístico da área (C); o GND e o identificador de uso integram a classificação da despesa (D, E)."
+ },
+ {
+  "hash": "23dcfead9b63badd926a3d3969c967e7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Não havendo acesso imediato, o órgão responde em até 20 dias, prorrogáveis por mais 10 mediante justificativa (Lei 12.527/2011, art. 11, §§ 1º e 2º), e, se parte da informação for sigilosa, deve dar acesso à parte não sigilosa por certidão, extrato ou cópia com ocultação (art. 7º, § 2º). São vedadas exigências quanto aos motivos do pedido (art. 10, § 3º) (A), e o serviço de busca é gratuito, salvo custo de reprodução (art. 12) (B)."
+ },
+ {
+  "hash": "1244ac9e13e6bb7619469b70ff1fda74",
+  "correta": 0,
+  "explicacao": "Gabarito: A. I está correta: só se inscreve em restos a pagar despesa empenhada e não paga até 31 de dezembro (Lei 4.320/1964, art. 36). IV está correta: a continuidade do serviço não afasta a legalidade orçamentária. II está errada: inscrever indevidamente é o crime do art. 359-B do Código Penal; o art. 359-F pune não cancelar restos a pagar inscritos acima do permitido. III está errada: nenhuma despesa, nem a inscrita em restos a pagar não processados, dispensa o prévio empenho (art. 60)."
+ },
+ {
+  "hash": "f7d69178039bce8cec0298a5167383b6",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Todas reproduzem a Lei 4.320/1964: a liquidação verifica o direito adquirido pelo credor com base nos títulos e documentos comprobatórios (art. 63) (I); o pagamento só ocorre após a regular liquidação, salvo o regime de adiantamento (arts. 62 e 65) (II); o empenho cria para o Estado obrigação de pagamento pendente ou não de implemento de condição (art. 58) (III); e a programação de desembolso ajusta as despesas ao fluxo de caixa (arts. 47 a 50; LRF, art. 8º) (IV)."
+ },
+ {
+  "hash": "9de726ada7a6b3cb4e2b781bb04fd7ab",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A classificação por fonte ou destinação de recursos agrupa receitas de mesma natureza e mesmas regras de aplicação sob um código, ligando a origem do recurso à despesa que ele pode financiar e garantindo o cumprimento das vinculações (LRF, art. 8º, parágrafo único, e art. 50, I). Ela vale para impostos, transferências e convênios (E) e interfere diretamente na execução da despesa (B)."
+ },
+ {
   "hash": "6b11f5cd9b4083d5b6ed89a85fdd3c66",
   "correta": 4,
   "explicacao": "Gabarito: E. São ações administrativas da União promover o licenciamento de empreendimentos e atividades localizados ou desenvolvidos em terras indígenas (LC 140/2011, art. 7º, XIV, c) e gerir o patrimônio genético e o acesso ao conhecimento tradicional associado, respeitadas as atribuições setoriais (art. 7º, XXIII). Nenhuma das duas é atribuída a Estados ou Municípios."
@@ -5660,6 +5685,48 @@
   "hash": "c414c68024fb0e09167c11282a6928e7",
   "correta": 2,
   "explicacao": "Gabarito: C. A Lei 13.869/2019 (art. 8º) estabelece que faz coisa julgada em âmbito cível, assim como no administrativo-disciplinar, a sentença penal que reconhecer ter sido o ato praticado em estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito. A absolvição por falta de provas não vincula a esfera administrativa (D), e há repercussões da sentença penal além da negativa de autoria (A, B, E)."
+ },
+ {
+  "hash": "dc35a1cf65113f920d2910e95a787351",
+  "correta": 2,
+  "explicacao": "Gabarito: C. As serpentes têm pele seca e queratinizada, com escamas e sem glândulas mucosas; são ectotérmicas (dependem do calor do ambiente) e têm circulação dupla e fechada, com coração de três cavidades parcialmente separadas. Respiram por pulmões, não pela pele (A); têm fecundação interna e ovo amniótico (B, D); e não são homeotérmicas (E)."
+ },
+ {
+  "hash": "75e3c506b592f607b1f0de8c1ee9196d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No sistema de cinco reinos, os procariontes ficam no reino Monera, não no Protista (primeira, falsa). Os domínios são mais abrangentes que os reinos, e Eukarya reúne Protista, Fungi, Plantae e Animalia (segunda, verdadeira). Eukarya inclui autótrofos, como as plantas e as algas, além dos heterótrofos (terceira, falsa).",
+  "enunciado": "A taxonomia é o ramo da biologia que nomeia e classifica os seres vivos, ordenando-os em grupos de acordo com o maior ou o menor grau de características compartilhadas entre eles. Atualmente, as unidades de classificação dos seres vivos mais abrangentes são os reinos e os domínios. Com relação a essas unidades, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) No sistema de classificação em cinco reinos, apenas um deles, o reino Protista, agrupa todos os organismos procariontes. ( ) Os domínios são categorias mais abrangentes do que os reinos. Um único domínio, Eukarya, inclui organismos de quatro reinos – Protista, Fungi, Plantae e Animalia. ( ) Nos domínios Bacteria e Archaea podem ser encontrados organismos autótrofos ou heterótrofos. Já o domínio Eukarya engloba apenas organismos heterótrofos. As afirmativas são, na ordem apresentada, respectivamente,"
+ },
+ {
+  "hash": "e11d02747b20e49834fb8c05e885e095",
+  "correta": 1,
+  "explicacao": "Gabarito: B. I está correta: a varíola dos macacos (mpox) é causada por vírus, acelular e sem metabolismo próprio, parasita intracelular obrigatório. II está correta: não há tratamento específico, e a doença costuma regredir em duas a quatro semanas pela resposta imune do organismo. III está errada: a transmissão ocorre por contato próximo com lesões, fluidos ou objetos contaminados, e não por picada de mosquito, como nas arboviroses."
+ },
+ {
+  "hash": "b6b11bde3f1ba11045d3a43434b06680",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Águas-vivas pertencem ao filo Cnidaria, caracterizado pelos cnidócitos (células urticantes com nematocistos). São animais diblásticos, com ectoderme e endoderme, e de simetria radial. Os poríferos (esponjas) não têm tecidos verdadeiros nem células urticantes, e a simetria bilateral com três folhetos é própria de grupos mais derivados.",
+  "enunciado": "Se você nunca sofreu uma queimadura por água-viva, certamente conhece alguém que já passou por isso. \"Até abril é quando ocorre a maior quantidade de queimaduras deste tipo na orla das praias”, afirma uma capitã do GBMar (Grupamento de Bombeiros Marítimo), unidade operacional do Corpo de Bombeiros especializada em atividades aquáticas. (Adaptado de Revista Crescer, 28/01/2022) As águas-vivas apresentam em sua superfície corporal células urticantes com nematocistos em seu interior, responsáveis pelos acidentes mencionados acima. Esses animais pertencem ao filo"
+ },
+ {
+  "hash": "7c279eaaac54551c59161e0f1f361dc7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No heredograma, pais sem a doença têm filho afetado, o que caracteriza herança autossômica recessiva (primeira, verdadeira) e obriga ambos os pais a serem heterozigotos, Aa (segunda, verdadeira). Do cruzamento Aa × Aa, entre os filhos não afetados (AA ou Aa), a chance de ser heterozigoto é 2/3, e não 2/4 (terceira, falsa)."
+ },
+ {
+  "hash": "d44955a47fe904e386e09c1ce292139c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. As angiospermas são plantas vasculares (com xilema e floema) que produzem flores, sementes e frutos; o fruto, que envolve e protege a semente, é exclusivo do grupo. As gimnospermas têm sementes sem frutos; pteridófitas são vasculares sem sementes; e briófitas são avasculares."
+ },
+ {
+  "hash": "aa9d94192dd5504f29d3c034ef9660fa",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O lisossomo é uma vesícula membranosa, originada do complexo golgiense, que contém enzimas hidrolíticas capazes de digerir moléculas orgânicas; é abundante em células fagocitárias, como macrófagos, para a digestão intracelular. O peroxissomo contém catalase e oxidases; o vacúolo contrátil elimina excesso de água em protozoários."
+ },
+ {
+  "hash": "21a80f7dd1c350a725e02785c65bbc65",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Os ossos do braço humano e da asa das aves são estruturas homólogas: têm a mesma origem embrionária e o mesmo plano básico (úmero, rádio, ulna), herdado de ancestral comum. A diferença de função resulta da evolução divergente (irradiação adaptativa). Estruturas análogas têm função semelhante e origens diferentes, fruto da evolução convergente, como as asas de aves e de insetos."
  },
  {
   "hash": "f49b05fb5e6c0650c00dceb84c154592",
@@ -18681,6 +18748,46 @@
   "explicacao": "Gabarito: E. Converta a velocidade: 180 km/h ÷ 3,6 = 50 m/s. Como os dois carros estavam à mesma velocidade, quando o primeiro cruzou a linha o segundo ainda precisava percorrer a distância que leva 2,4 s: d = 50 m/s × 2,4 s = 120 m."
  },
  {
+  "hash": "73b6139544c91e0be34cb8d527da2f22",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A mesma pessoa pode estar vinculada obrigatoriamente ao RGPS e a um regime próprio ao mesmo tempo, quando exerce simultaneamente cargo efetivo e atividade privada, por exemplo (Lei 8.213/1991, art. 12, § 1º). A previdência pública é de repartição, não de capitalização obrigatória (A); servidor com regime próprio não pode filiar-se ao RGPS como facultativo (CF, art. 201, § 5º) (C); e os militares têm sistema de proteção próprio, fora da previdência social (B)."
+ },
+ {
+  "hash": "635f50561d1d75dc8f3957a3cbc2549f",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O MEI é contribuinte individual, segurado obrigatório do RGPS, e pode recolher pela alíquota reduzida de 5% sobre o salário mínimo (Lei 8.212/1991, art. 21, § 2º, II, a). Nessa opção, não tem direito à aposentadoria por tempo de contribuição, mas tem acesso aos benefícios por incapacidade, sem complemento (D). O MEI pode ter um empregado (LC 123/2006, art. 18-C) (C)."
+ },
+ {
+  "hash": "f6fd242adfa1ef21bbed783a33cd397c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O auxílio-acidente é devido, como indenização, quando, após a consolidação das lesões, restarem sequelas que reduzam a capacidade para o trabalho habitual, ainda que o segurado continue apto (Lei 8.213/1991, art. 86). O acidente de trajeto equipara-se ao do trabalho (art. 21, IV, d) (E); o empregador paga só os primeiros 15 dias (art. 60, § 3º) (A); e o empregado não depende da regularidade das contribuições do empregador (art. 34) (C)."
+ },
+ {
+  "hash": "c08cd684f8b21608bf14719e13caa1f1",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A aposentadoria especial é devida ao segurado que trabalha exposto de modo permanente a agentes químicos, físicos ou biológicos prejudiciais à saúde, acima dos limites de tolerância (CF, art. 201, § 1º, II; Lei 8.213/1991, art. 57). A aposentadoria por tempo de contribuição foi extinta pela EC 103/2019, e \"segurado especial\" é categoria de trabalhador rural, não espécie de aposentadoria."
+ },
+ {
+  "hash": "03ea9fcefb8d0da860e9975837ddf29e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O servidor titular de cargo efetivo é filiado obrigatoriamente ao regime próprio de previdência do ente que o nomeou (CF, art. 40), e a filiação decorre automaticamente da posse e do exercício. Se deixar de exercer a advocacia, sai do RGPS; se continuar com atividade privada compatível, terá dupla filiação. A aposentadoria compulsória ocorre aos 75 anos (art. 40, § 1º, II), mas a voluntária não exige essa idade (E)."
+ },
+ {
+  "hash": "6a6e3595a09563099be963d88d40d329",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o STF, o limite de idade para inscrição em concurso público só se legitima quando previsto em lei e justificado pela natureza das atribuições do cargo (Súmula 683; CF, arts. 7º, XXX, e 39, § 3º). Na carreira militar, a própria Constituição remete à lei os limites de idade (art. 142, § 3º, X), e não basta previsão em edital ou decreto (E)."
+ },
+ {
+  "hash": "86c138fa582553fe1ce92145ca05db4e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O cônjuge e o companheiro estão entre os dependentes de primeira classe, cuja dependência econômica é presumida (Lei 8.213/1991, art. 16, I e § 4º, regra seguida pelos regimes próprios). Comprovada a união estável, ainda que não formalizada em cartório, a companheira tem direito à pensão, e a renda própria não afasta a presunção. Não se exige sentença declaratória prévia (C)."
+ },
+ {
+  "hash": "b8ae547b2cc4ad09f6878b88e361723b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Com a EC 103/2019, o servidor que cumpre os requisitos da aposentadoria voluntária e opta por permanecer em atividade pode fazer jus a abono de permanência equivalente, no máximo, ao valor da sua contribuição previdenciária, conforme critérios da lei do ente (CF, art. 40, § 19). Antes era igual ao valor da contribuição; agora o ente pode fixá-lo em montante menor, e o abono não foi extinto (C)."
+ },
+ {
   "hash": "49f989576b30d52d828f4cc647aa1a3b",
   "correta": 4,
   "explicacao": "Gabarito: E. Decantação é a separação de mistura heterogênea sólido-líquido (ou líquido-líquido) pela diferença de densidade: deixa-se em repouso, o componente mais denso sedimenta e o líquido sobrenadante é vertido para outro frasco. Filtração retém o sólido num filtro; tamisação separa sólidos de tamanhos diferentes por peneira; destilação separa pelo ponto de ebulição; e separação magnética usa ímã."
@@ -19903,14 +20010,6 @@
   "hash": "137bb9bc107b15c4a870bb83edbcec9d",
   "materia": "Direito Penal",
   "assunto": "Aplicação da lei penal"
- },
- {
-  "hash": "75e3c506b592f607b1f0de8c1ee9196d",
-  "enunciado": "A taxonomia é o ramo da biologia que nomeia e classifica os seres vivos, ordenando-os em grupos de acordo com o maior ou o menor grau de características compartilhadas entre eles. Atualmente, as unidades de classificação dos seres vivos mais abrangentes são os reinos e os domínios. Com relação a essas unidades, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa. ( ) No sistema de classificação em cinco reinos, apenas um deles, o reino Protista, agrupa todos os organismos procariontes. ( ) Os domínios são categorias mais abrangentes do que os reinos. Um único domínio, Eukarya, inclui organismos de quatro reinos – Protista, Fungi, Plantae e Animalia. ( ) Nos domínios Bacteria e Archaea podem ser encontrados organismos autótrofos ou heterótrofos. Já o domínio Eukarya engloba apenas organismos heterótrofos. As afirmativas são, na ordem apresentada, respectivamente,"
- },
- {
-  "hash": "b6b11bde3f1ba11045d3a43434b06680",
-  "enunciado": "Se você nunca sofreu uma queimadura por água-viva, certamente conhece alguém que já passou por isso. \"Até abril é quando ocorre a maior quantidade de queimaduras deste tipo na orla das praias”, afirma uma capitã do GBMar (Grupamento de Bombeiros Marítimo), unidade operacional do Corpo de Bombeiros especializada em atividades aquáticas. (Adaptado de Revista Crescer, 28/01/2022) As águas-vivas apresentam em sua superfície corporal células urticantes com nematocistos em seu interior, responsáveis pelos acidentes mencionados acima. Esses animais pertencem ao filo"
  },
  {
   "hash": "0971f3f45bb379c5032b161650c92107",
