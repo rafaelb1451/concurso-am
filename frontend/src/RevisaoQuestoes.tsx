@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import AvisoDestaque from './AvisoDestaque'
 import { CheckCircle2, ChevronDown, CircleHelp, History, LoaderCircle, RotateCcw, XCircle } from 'lucide-react'
 import {
   api,
@@ -312,6 +313,7 @@ function Detalhe({ detalhe }: { detalhe: DetalheRevisao }) {
   return (
     <div className="space-y-3">
       <p className="whitespace-pre-line text-sm leading-relaxed text-ink-900">{detalhe.questao.enunciado}</p>
+      <AvisoDestaque enunciado={detalhe.questao.enunciado} />
       <ol className="space-y-1.5">
         {detalhe.questao.alternativas.map((alt, i) => {
           const certa = i === detalhe.correta

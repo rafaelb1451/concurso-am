@@ -128,12 +128,14 @@ if (comando === 'listar') {
   // comentários das provas oficiais (backend/comentarios/*.json), chave = hash
   const { questoesDoBanco, comentariosEscritos } = await import('./comentarios.mjs')
   const banco = questoesDoBanco()
+  const hashesDesativados = new Set([...desativados()].map((id) => hashDe(questao(id).enunciado)))
   let comentarios = 0
   for (const [h, item] of comentariosEscritos()) {
     const q = banco.get(h)
     // questões Certo/Errado: "Gabarito: Certo." ou "Gabarito: Errado." (alternativas 0 e 1)
     const ce = /^Gabarito:\s*(Certo|Errado)\b/.exec(item.e ?? '')
     const letra = ce ? [ce[0], ce[1] === 'Certo' ? 'A' : 'B'] : /^Gabarito:\s*([A-E])\b/.exec(item.e ?? '')
+    if (!q && hashesDesativados.has(h)) continue // comentário de questão tirada de circulação
     if (!q) { console.log(`✗ ${item.arquivo} ${h}: questão não está no banco`); erros++; continue }
     if (item.c !== q.correta) { console.log(`✗ ${item.arquivo} ${h}: c=${item.c}, banco=${q.correta}`); erros++; continue }
     if (!letra || 'ABCDE'.indexOf(letra[1]) !== q.correta) {
@@ -161,6 +163,21 @@ if (comando === 'listar') {
     reclass++
   }
   console.log(`reclassificadas: ${reclass}`)
+  // enunciados limpos (lixo de cabeçalho do caderno): backend/revisoes/enunciados.json
+  const arqEnunciados = join(dirRev, 'enunciados.json')
+  let limpos = 0
+  if (existsSync(arqEnunciados)) {
+    const forasDesativadas = desativados()
+    for (const [id, texto] of Object.entries(JSON.parse(readFileSync(arqEnunciados, 'utf8')))) {
+      if (forasDesativadas.has(id)) continue
+      const h = hashDe(questao(id).enunciado)
+      const existente = saida.find((x) => x.hash === h)
+      if (existente) existente.enunciado = texto
+      else saida.push({ hash: h, enunciado: texto })
+      limpos++
+    }
+  }
+  console.log(`enunciados limpos: ${limpos}`)
   writeFileSync(join(res, 'seed-revisoes.json'), JSON.stringify(saida, null, 1) + '\n')
   console.log(`revisões: ${saida.filter((r) => r.alternativas).length} · desativadas: ${saida.filter((r) => r.ativa === false).length} · ainda com a correta levemente mais longa: ${aindaMaisLonga} · erros: ${erros}`)
   process.exit(erros ? 1 : 0)

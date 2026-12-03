@@ -44,21 +44,43 @@ public class RevisaoLoader implements ApplicationRunner {
      * questão de circulação (sem apagar); nesse caso {@code alternativas} pode vir nulo.
      */
     public record Revisao(String hash, List<String> alternativas, Integer correta, String explicacao,
-                          Boolean ativa, String materia, String assunto) {
+                          Boolean ativa, String materia, String assunto, String enunciado) {
         public Revisao(String hash, List<String> alternativas, Integer correta, String explicacao) {
-            this(hash, alternativas, correta, explicacao, null, null, null);
+            this(hash, alternativas, correta, explicacao, null, null, null, null);
         }
 
         public Revisao(String hash, List<String> alternativas, Integer correta, String explicacao,
                        Boolean ativa) {
-            this(hash, alternativas, correta, explicacao, ativa, null, null);
+            this(hash, alternativas, correta, explicacao, ativa, null, null, null);
         }
 
-        /** Só reclassifica (matéria/assunto errados na extração do caderno). */
+        public Revisao(String hash, List<String> alternativas, Integer correta, String explicacao,
+                       Boolean ativa, String materia, String assunto) {
+            this(hash, alternativas, correta, explicacao, ativa, materia, assunto, null);
+        }
+
+        /**
+         * Só corrige metadados ou texto (matéria/assunto errados, lixo de cabeçalho do caderno no
+         * enunciado), sem mexer em alternativas, gabarito, comentário ou circulação.
+         */
         boolean soClassificacao() {
             return alternativas == null && ativa == null && (explicacao == null || explicacao.isBlank())
-                    && (materia != null || assunto != null);
+                    && (materia != null || assunto != null || enunciado != null);
         }
+    }
+
+    /**
+     * Corrige o texto do enunciado (lixo de cabeçalho/rodapé do caderno grudado na extração). O
+     * hash da questão NÃO muda: ele identifica a questão do seed e as tentativas já gravadas.
+     */
+    private static boolean corrigirEnunciado(Revisao rev, Question q) {
+        String novo = rev.enunciado();
+        if (novo == null || novo.isBlank() || novo.length() < 20 || novo.length() > 20_000
+                || novo.equals(q.getEnunciado())) {
+            return false;
+        }
+        q.setEnunciado(novo);
+        return true;
     }
 
     /** Corrige matéria/assunto (até 60/120 caracteres, limites das colunas); devolve se mudou. */
@@ -139,7 +161,7 @@ public class RevisaoLoader implements ApplicationRunner {
                 recusadas++;
                 continue;
             }
-            boolean reclassificou = reclassificar(rev, q);
+            boolean reclassificou = reclassificar(rev, q) | corrigirEnunciado(rev, q);
             if (rev.soClassificacao()) {
                 if (reclassificou) {
                     paraSalvar.add(q);

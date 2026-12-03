@@ -109,6 +109,24 @@ class RevisaoLoaderTest {
     }
 
     @Test
+    void limpaEnunciadoSemMudarOHash() {
+        Question q = questions.saveAndFlush(questao());
+        String hash = q.getHash();
+        String limpo = "Enunciado limpo, sem o cabeçalho do caderno grudado no começo.";
+        RevisaoLoader.Resultado r = loader().aplicar(List.of(new RevisaoLoader.Revisao(
+                hash, null, null, null, null, null, null, limpo)));
+        assertEquals(1, r.aplicadas());
+        Question depois = questions.findById(q.getId()).orElseThrow();
+        assertEquals(limpo, depois.getEnunciado());
+        assertEquals(hash, depois.getHash(), "o hash identifica a questão do seed e as tentativas");
+        assertEquals(1, loader().aplicar(List.of(new RevisaoLoader.Revisao(
+                hash, null, null, null, null, null, null, limpo))).jaAplicadas());
+        // texto curto demais (provável erro) é ignorado
+        assertEquals(0, loader().aplicar(List.of(new RevisaoLoader.Revisao(
+                hash, null, null, null, null, null, null, "curto"))).aplicadas());
+    }
+
+    @Test
     void arquivoReal_temGabaritoEQuantidadeValidos() throws Exception {
         // o arquivo publicado precisa ser lido sem erro (formato do record)
         RevisaoLoader.Revisao[] itens;
@@ -123,8 +141,9 @@ class RevisaoLoaderTest {
                 // comentário de prova oficial: precisa do gabarito (o loader confere com o banco)
                 assertTrue(rev.correta() != null && rev.explicacao().startsWith("Gabarito: "),
                         "comentário sem gabarito ou fora do padrão: " + rev.hash());
-            } else if (rev.materia() == null && rev.assunto() == null) {
-                assertEquals(Boolean.FALSE, rev.ativa(), "sem alternativas nem comentário, a revisão só pode desativar ou reclassificar");
+            } else if (rev.materia() == null && rev.assunto() == null && rev.enunciado() == null) {
+                assertEquals(Boolean.FALSE, rev.ativa(),
+                        "sem alternativas nem comentário, a revisão só pode desativar, reclassificar ou limpar o enunciado");
             }
         }
     }

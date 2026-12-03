@@ -1,4 +1,5 @@
 import { useEffect, useId, useState, type ReactNode } from 'react'
+import AvisoDestaque from './AvisoDestaque'
 import { ArrowRight, BookOpen, CircleHelp, Clock3, Highlighter, Pencil, Scissors, Sparkles } from 'lucide-react'
 import type { Answer, Banca, Concurso, Question } from './api'
 import PomodoroEstudo, { type ModoTempo } from './PomodoroEstudo'
@@ -388,6 +389,7 @@ export function EstudoQuestao(props: {
         ) : null}
 
         <MarcadorTexto texto={questao.enunciado} questaoId={questao.id} ativo={marcadorAtivo} />
+        <AvisoDestaque enunciado={questao.enunciado} />
 
         <ul className="mt-5 space-y-2.5">
           {questao.alternativas.map((texto, i) => {

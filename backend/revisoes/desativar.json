@@ -1,5 +1,5 @@
 {
- "motivo": "Questões geradas por modelo automático: enunciado genérico (\"Sobre X, indique a assertiva correta\"), afirmações triviais e distratores de outro assunto. Tiradas de circulação em 30/11/2026; o histórico de respostas é preservado. Em 30/11/2026 também saiu a segunda família gerada por modelo: enunciado com atribuição fictícia \"(ÓRGÃO [UF] — Banca X)\" em questão AUTORAL (\"Em prova objetiva aplicada no estado de...\", \"Em atuação funcional...\"), correta como resumo longo e distratores de outro assunto. Ainda em 30/11/2026: as variantes \"Sobre X, indique a assertiva incorreta\" da primeira família (que tinham ficado de fora) e a família \"(ÓRGÃO / Padrão BANCA)\" — atribuição fictícia, alternativas e itens Certo/Errado montados por template, muitas vezes de outro assunto. Também saem questões cujo enunciado depende de tabela ou imagem que não veio na extração do caderno (ex.: e3104 e e3105, PC-PR 2026, dados de escolaridade ausentes). Também sai e2079 (ALE-AM 2025, cargos em comissão): o gabarito extraído (A) contraria o Tema 1.010 do STF, que fala em proporcionalidade com os efetivos do ente, não de cada órgão; a alternativa D reproduz a tese. Saem ainda e2576 (TCE-RR 2024, polígono no quadriculado) e e3666 (CBM-RJ 2022, matriz 5x5), cuja figura não veio na extração. Pelo mesmo motivo (figura, gráfico, charge ou sublinhado perdidos na extração, ou alternativas truncadas) saem e2431 (TJ-TO), e2565 (TCE-RR), e2682 a e2684 (PGE-RO, charge) e e3669, e3672 e e3677 (CBM-RJ, gráficos e rampa).",
+ "motivo": "Questões geradas por modelo automático: enunciado genérico (\"Sobre X, indique a assertiva correta\"), afirmações triviais e distratores de outro assunto. Tiradas de circulação em 30/11/2026; o histórico de respostas é preservado. Em 30/11/2026 também saiu a segunda família gerada por modelo: enunciado com atribuição fictícia \"(ÓRGÃO [UF] — Banca X)\" em questão AUTORAL (\"Em prova objetiva aplicada no estado de...\", \"Em atuação funcional...\"), correta como resumo longo e distratores de outro assunto. Ainda em 30/11/2026: as variantes \"Sobre X, indique a assertiva incorreta\" da primeira família (que tinham ficado de fora) e a família \"(ÓRGÃO / Padrão BANCA)\" — atribuição fictícia, alternativas e itens Certo/Errado montados por template, muitas vezes de outro assunto. Também saem questões cujo enunciado depende de tabela ou imagem que não veio na extração do caderno (ex.: e3104 e e3105, PC-PR 2026, dados de escolaridade ausentes). Também sai e2079 (ALE-AM 2025, cargos em comissão): o gabarito extraído (A) contraria o Tema 1.010 do STF, que fala em proporcionalidade com os efetivos do ente, não de cada órgão; a alternativa D reproduz a tese. Saem ainda e2576 (TCE-RR 2024, polígono no quadriculado) e e3666 (CBM-RJ 2022, matriz 5x5), cuja figura não veio na extração. Pelo mesmo motivo (figura, gráfico, charge ou sublinhado perdidos na extração, ou alternativas truncadas) saem e2431 (TJ-TO), e2565 (TCE-RR), e2682 a e2684 (PGE-RO, charge) e e3669, e3672 e e3677 (CBM-RJ, gráficos e rampa). Em 03/12/2026 saem as questões que dependem de texto-base, figura, mapa ou gráfico que não veio na extração do caderno (TJ-TO \"texto 1/2\", PGE-RO Chernobyl, mapas e gráficos de geografia do AM, horóscopo da PC-PR, termos sublinhados sem o sublinhado) e a duplicata e2215 (= e2155); lista gerada com tools/auditar-referencias.mjs e conferida à mão. Também saem e1560, e1561, e1563 e e1564 (SEFAZ-AM: dependem do enunciado comum do empréstimo e da tabela da variável X, que não vieram) e e1403 (cópia de c100).",
  "ids": [
   "e568",
   "e570",
@@ -896,6 +896,28 @@
   "e2684",
   "e3669",
   "e3672",
-  "e3677"
+  "e3677",
+  "e1481",
+  "e1934",
+  "e1936",
+  "e2215",
+  "e2426",
+  "e2427",
+  "e2429",
+  "e2430",
+  "e2434",
+  "e2566",
+  "e2668",
+  "e2672",
+  "e2673",
+  "e2676",
+  "e2681",
+  "e3315",
+  "e3055",
+  "e1560",
+  "e1561",
+  "e1563",
+  "e1564",
+  "e1403"
  ]
 }

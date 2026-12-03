@@ -11,6 +11,7 @@ import {
 } from './api'
 import Rascunho from './Rascunho'
 import BotaoDuvida from './BotaoDuvida'
+import AvisoDestaque from './AvisoDestaque'
 import { Card, ErrorBanner, PageHeader } from './ui'
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E']
@@ -272,6 +273,7 @@ export default function Fixacao({
               <p className="whitespace-pre-line break-words text-[15px] leading-relaxed text-ink-900">
                 {atual.enunciado}
               </p>
+              <AvisoDestaque enunciado={atual.enunciado} />
 
               <ul className="mt-4 space-y-2.5">
                 {atual.alternativas.map((texto, i) => {

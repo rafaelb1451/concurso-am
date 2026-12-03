@@ -27,6 +27,15 @@ jobs:
       - name: Testes unitários e de integração
         working-directory: backend
         run: mvn -B -q test
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Conteúdo — questões sem o texto/figura que citam
+        run: node tools/auditar-referencias.mjs --conferir
+      - name: Conteúdo — revisões e comentários válidos
+        run: |
+          node tools/revisoes.mjs montar
+          git diff --exit-code backend/src/main/resources/seed-revisoes.json || (echo "seed-revisoes.json desatualizado: rode node tools/revisoes.mjs montar"; exit 1)
 
   migracoes:
     name: Migrations no PostgreSQL 16 (validate)

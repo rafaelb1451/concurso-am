@@ -144,6 +144,15 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   válido. A lista fica em `backend/revisoes/desativar.json` (hoje: 293 questões geradas por modelo
   automático no seed-extra — 77 enunciados distintos — com distratores de outro assunto).
 
+- **Questão sem o material que cita** (texto-base "texto 1/2", figura, mapa, gráfico, tabela): a
+  extração dos cadernos antigos não trouxe o texto compartilhado nem as imagens.
+  `node tools/auditar-referencias.mjs` lista os suspeitos; os conferidos à mão ficam em
+  `backend/revisoes/referencias-conferidas.json` e o CI (`--conferir`) falha se surgir caso novo.
+  Sem o material, a questão vai para `desativar.json`. Termos **sublinhados** perdem o destaque: o app
+  mostra um aviso (`AvisoDestaque.tsx`).
+- **Lixo de cabeçalho no enunciado** ("FGV Conhecimento", "CONCURSO PARA CABO…", "Cadete BM…"):
+  `node tools/limpar-enunciados.mjs gravar` gera `backend/revisoes/enunciados.json`; o `montar` leva
+  ao seed-revisoes e o `RevisaoLoader` troca o texto **sem mudar o hash**.
 - **Lote autoral em texto**: escrever em `backend/lotes/fontes/*.txt` (blocos `---`, correta marcada
   `C*)`), converter com `node tools/extrair/texto-para-lote.mjs fonte.txt lote.json --materia M --banca B
   --concursos A,B`, passar no `relatorio-dificuldade.mjs` e anexar com `anexar-lote.mjs`. Os JSON ficam

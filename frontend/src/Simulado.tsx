@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import AvisoDestaque from './AvisoDestaque'
 import { Clock3, Flag, PencilLine, Timer, Trophy } from 'lucide-react'
 import {
   api,
@@ -359,6 +360,7 @@ export default function Simulado({
         <p className="whitespace-pre-line break-words text-[15px] leading-relaxed text-ink-900">
           {atual.enunciado}
         </p>
+        <AvisoDestaque enunciado={atual.enunciado} />
 
         <ul className="mt-4 space-y-2.5">
           {atual.alternativas.map((texto, i) => {
