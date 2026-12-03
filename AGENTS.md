@@ -465,8 +465,8 @@ python concurso-am\tools\teste-pagamento.py
 1. `RateLimiter` é global por processo — precisa ser por usuário antes de virar multiusuário.
 2. Frontend: `localStorage` guarda o token (considerar cookie HttpOnly quando houver domínio próprio).
 3. Testar o botão do Google no navegador com `http://localhost:5173` nas *Authorized JavaScript origins*.
-4. Conta só-Google não pode **definir uma senha** ainda (só existe troca por e-mail/senha).
-   Caminho natural: `POST /api/usuario/definir-senha` confirmando com credencial do Google.
+4. ~~Conta só-Google não pode definir senha~~ — resolvido: `POST /api/usuario/senha`
+   (`senhaAtual` ou `credential` do Google + `novaSenha`); troca encerra as outras sessões.
 
 ## Git
 

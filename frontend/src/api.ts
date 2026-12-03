@@ -424,6 +424,8 @@ export const api = {
   // conta com senha: manda senha; conta so'-Google: manda credential (ID token)
   alterarEmail: (senha: string | null, novoEmail: string, credential?: string) =>
     post<{ ok: boolean }>('/usuario/alterar-email', { senha, novoEmail, credential }),
+  definirSenha: (senhaAtual: string | null, novaSenha: string, credential?: string) =>
+    post<Auth>('/usuario/senha', { senhaAtual, novaSenha, credential }),
   confirmarAlteracaoEmail: (token: string) =>
     post<{ ok: boolean }>('/usuario/confirmar-email', { token }),
   dadosPessoais: () => get<Record<string, unknown>>('/usuario/dados'),

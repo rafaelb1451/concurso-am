@@ -134,6 +134,16 @@ public class AuthController {
         return Map.of("ok", true);
     }
 
+    @PostMapping("/usuario/senha")
+    public Dtos.AuthView definirSenha(@RequestBody Dtos.DefinirSenhaRequest request,
+                                      @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId,
+                                      jakarta.servlet.http.HttpServletRequest requisicao,
+                                      jakarta.servlet.http.HttpServletResponse resposta) {
+        limiter.exigir("definir-senha:" + usuarioId, 5);
+        return comCookie(auth.definirSenha(usuarioId, request.senhaAtual(), request.credential(),
+                request.novaSenha()), requisicao, resposta);
+    }
+
     @PostMapping("/usuario/confirmar-email")
     public Map<String, Object> confirmarAlteracaoEmail(
             @Valid @RequestBody Dtos.VerificarEmailRequest request,

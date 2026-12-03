@@ -115,3 +115,38 @@ describe('ContaSeguranca — troca de certames', () => {
     expect(screen.queryByRole('button', { name: 'Trocar certames' })).not.toBeInTheDocument()
   })
 })
+
+describe('ContaSeguranca — senha', () => {
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('troca a senha com a senha atual e avisa que as outras sessões caíram', async () => {
+    const user = userEvent.setup()
+    const corpos: unknown[] = []
+    mockFetch((url, init) => {
+      if (url === '/api/usuario/senha') {
+        corpos.push(JSON.parse(String(init?.body)))
+        return jsonResponse({ token: null, usuario })
+      }
+      throw new Error(`rota não mockada: ${url}`)
+    })
+    const atualizado = vi.fn()
+    render(<ContaSeguranca usuario={usuario} onSair={() => undefined} onUsuarioAtualizado={atualizado} />)
+
+    const botao = screen.getByRole('button', { name: 'Trocar senha' })
+    expect(botao).toBeDisabled()
+    await user.type(screen.getByLabelText('Senha atual para trocar'), 'SenhaAntiga123')
+    await user.type(screen.getByLabelText('Nova senha'), 'SenhaNova456')
+    await user.type(screen.getByLabelText('Repita a nova senha'), 'SenhaNova456')
+    await user.click(botao)
+
+    expect(await screen.findByText(/Senha alterada/)).toBeInTheDocument()
+    expect(corpos[0]).toEqual({ senhaAtual: 'SenhaAntiga123', novaSenha: 'SenhaNova456' })
+    expect(atualizado).toHaveBeenCalled()
+  })
+
+  it('conta só-Google vê "Criar uma senha" e precisa confirmar com o Google', () => {
+    render(<ContaSeguranca usuario={{ ...usuario, temSenha: false }} onSair={() => undefined} />)
+    expect(screen.getByRole('heading', { name: 'Criar uma senha' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Criar senha' })).toBeDisabled()
+  })
+})

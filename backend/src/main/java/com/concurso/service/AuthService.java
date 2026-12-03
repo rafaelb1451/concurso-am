@@ -216,6 +216,31 @@ public class AuthService {
         }
     }
 
+    /**
+     * Troca a senha (conta com senha: confirma a atual) ou define a primeira senha de uma conta
+     * criada pelo Google (confirma com um ID token novo do Google). Encerra todas as sessões —
+     * uma sessão esquecida em outro aparelho deixa de valer — e devolve uma nova para este.
+     */
+    @Transactional
+    public Dtos.AuthView definirSenha(Long usuarioId, String senhaAtual, String credential, String novaSenha) {
+        Usuario usuario = usuarios.findById(usuarioId)
+                .orElseThrow(() -> new IllegalStateException("Usuário não encontrado."));
+        if (!politicaSenhaValida(novaSenha)) {
+            throw new IllegalArgumentException(
+                    "Use pelo menos 10 caracteres, incluindo uma letra maiúscula, uma minúscula e um número.");
+        }
+        confirmarIdentidade(usuario, senhaAtual, credential);
+        if (usuario.getSenhaHash() != null && SenhaHash.confere(novaSenha, usuario.getSenhaHash())) {
+            throw new IllegalArgumentException("A nova senha precisa ser diferente da atual.");
+        }
+        usuario.setSenhaHash(SenhaHash.gerar(novaSenha));
+        usuario.setSenhaAlteradaEm(Instant.now());
+        usuario.setTentativasFalhas(0);
+        usuario.setBloqueadoAte(null);
+        sessoes.deleteByUsuarioId(usuario.getId());
+        return new Dtos.AuthView(novaSessao(usuario.getId()), Dtos.UsuarioView.de(usuario));
+    }
+
     @Transactional
     public void solicitarAlteracaoEmail(Long usuarioId, String senha, String credential, String novoEmail) {
         Usuario usuario = usuarios.findById(usuarioId)

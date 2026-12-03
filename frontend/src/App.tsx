@@ -688,6 +688,7 @@ export default function App() {
               assinatura={assinatura}
               onAssinaturaAtualizada={setAssinatura}
               onIrPlanos={() => trocarAba('planos')}
+              onUsuarioAtualizado={setUsuario}
               onSair={() => {
                 localStorage.removeItem(TOKEN_LEGADO)
                 setUsuario(null)

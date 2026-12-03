@@ -35,8 +35,10 @@ export default function ContaSeguranca({
   assinatura = null,
   onAssinaturaAtualizada,
   onIrPlanos,
+  onUsuarioAtualizado,
 }: {
   usuario: Usuario
+  onUsuarioAtualizado?: (usuario: Usuario) => void
   onSair: () => void
   assinatura?: AssinaturaAtual | null
   onAssinaturaAtualizada?: (assinatura: AssinaturaAtual) => void
@@ -45,6 +47,12 @@ export default function ContaSeguranca({
   const [novoEmail, setNovoEmail] = useState('')
   const [senhaEmail, setSenhaEmail] = useState('')
   const [credEmail, setCredEmail] = useState<string | null>(null)
+  // senha: troca (conta local) ou primeira senha (conta criada pelo Google)
+  const [senhaAtual, setSenhaAtual] = useState('')
+  const [novaSenha, setNovaSenha] = useState('')
+  const [confirmaSenha, setConfirmaSenha] = useState('')
+  const [credSenha, setCredSenha] = useState<string | null>(null)
+  const [salvandoSenha, setSalvandoSenha] = useState(false)
   const [mensagem, setMensagem] = useState<string | null>(null)
   const [erro, setErro] = useState<string | null>(null)
 
@@ -104,6 +112,39 @@ export default function ContaSeguranca({
       setCredEmail(null)
     } catch (e) {
       setErro(e instanceof Error ? e.message : 'Não foi possível solicitar a alteração.')
+    }
+  }
+
+  const senhaForte = novaSenha.length >= 10 && /[A-Z]/.test(novaSenha) && /[a-z]/.test(novaSenha) && /\d/.test(novaSenha)
+
+  async function salvarSenha() {
+    setErro(null)
+    setMensagem(null)
+    if (novaSenha !== confirmaSenha) {
+      setErro('A confirmação não confere com a nova senha.')
+      return
+    }
+    setSalvandoSenha(true)
+    try {
+      const auth = await api.definirSenha(
+        temSenha ? senhaAtual : null,
+        novaSenha,
+        temSenha ? undefined : (credSenha ?? undefined),
+      )
+      setMensagem(
+        temSenha
+          ? 'Senha alterada. As sessões abertas em outros aparelhos foram encerradas.'
+          : 'Senha criada. Agora você também pode entrar com e-mail e senha.',
+      )
+      setSenhaAtual('')
+      setNovaSenha('')
+      setConfirmaSenha('')
+      setCredSenha(null)
+      onUsuarioAtualizado?.(auth.usuario)
+    } catch (e) {
+      setErro(e instanceof Error ? e.message : 'Não foi possível salvar a senha.')
+    } finally {
+      setSalvandoSenha(false)
     }
   }
 
@@ -487,6 +528,72 @@ export default function ContaSeguranca({
           className="qb-btn mt-3 w-full disabled:opacity-50 sm:w-auto"
         >
           Enviar confirmação
+        </button>
+      </Card>
+
+      <Card padded>
+        <h3 className="text-sm font-bold text-ink-900">{temSenha ? 'Trocar senha' : 'Criar uma senha'}</h3>
+        <p className="mt-1 text-xs leading-relaxed text-ink-500">
+          {temSenha
+            ? 'Ao trocar, as sessões abertas em outros aparelhos são encerradas.'
+            : 'Sua conta entra pelo Google. Crie uma senha para entrar também com e-mail e senha.'}
+        </p>
+        <div className="mt-3 grid gap-3 sm:grid-cols-3">
+          {temSenha ? (
+            <div className="min-w-0">
+              <label htmlFor="conta-senha-atual" className="sr-only">Senha atual para trocar</label>
+              <input
+                id="conta-senha-atual"
+                type="password"
+                value={senhaAtual}
+                onChange={(e) => setSenhaAtual(e.target.value)}
+                placeholder="Senha atual"
+                autoComplete="current-password"
+                className="qb-input"
+              />
+            </div>
+          ) : (
+            <div className="min-w-0 sm:col-span-3">
+              {confirmacao('', () => undefined, setCredSenha, Boolean(credSenha), 'normal')}
+            </div>
+          )}
+          <div className="min-w-0">
+            <label htmlFor="conta-nova-senha" className="sr-only">Nova senha</label>
+            <input
+              id="conta-nova-senha"
+              type="password"
+              value={novaSenha}
+              onChange={(e) => setNovaSenha(e.target.value)}
+              placeholder="Nova senha"
+              autoComplete="new-password"
+              className="qb-input"
+            />
+          </div>
+          <div className="min-w-0">
+            <label htmlFor="conta-confirma-senha" className="sr-only">Repita a nova senha</label>
+            <input
+              id="conta-confirma-senha"
+              type="password"
+              value={confirmaSenha}
+              onChange={(e) => setConfirmaSenha(e.target.value)}
+              placeholder="Repita a nova senha"
+              autoComplete="new-password"
+              className="qb-input"
+            />
+          </div>
+        </div>
+        <p className={`mt-2 text-xs ${novaSenha && !senhaForte ? 'text-err-700' : 'text-ink-500'}`}>
+          Pelo menos 10 caracteres, com letra maiúscula, minúscula e número.
+        </p>
+        <button
+          type="button"
+          onClick={() => void salvarSenha()}
+          disabled={
+            salvandoSenha || !senhaForte || !confirmaSenha || (temSenha ? !senhaAtual : !credSenha)
+          }
+          className="qb-btn mt-3 w-full disabled:opacity-50 sm:w-auto"
+        >
+          {temSenha ? 'Trocar senha' : 'Criar senha'}
         </button>
       </Card>
 

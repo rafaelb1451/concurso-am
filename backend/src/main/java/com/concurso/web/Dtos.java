@@ -299,4 +299,8 @@ public final class Dtos {
 
     public record EstudoRequest(String materia, int duracaoSegundos) {
     }
+
+    /** Conta com senha: senhaAtual obrigatória; conta só-Google: credential (ID token novo). */
+    public record DefinirSenhaRequest(String senhaAtual, String credential, String novaSenha) {
+    }
 }

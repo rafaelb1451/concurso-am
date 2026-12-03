@@ -161,4 +161,41 @@ class ContaSemSenhaTest {
         verify(usuarios).delete(contaComSenha);
         verify(identidades).deleteByUsuarioId(8L == 0L ? 0L : 8L);
     }
+
+    @Test
+    @DisplayName("conta Google define a primeira senha com credencial valida e encerra as outras sessoes")
+    void contaGoogleDefineSenha() {
+        when(google.verificar("token-dono"))
+                .thenReturn(new GoogleTokenVerifier.ContaGoogle("sub-dono-da-conta", "aluno@gmail.com", "Aluno", true));
+        when(identidades.findByUsuarioId(7L))
+                .thenReturn(List.of(identidade(7L, "sub-dono-da-conta")));
+
+        var view = service.definirSenha(7L, null, "token-dono", "NovaSenha123");
+
+        org.assertj.core.api.Assertions.assertThat(contaGoogle.getSenhaHash()).isNotNull();
+        org.assertj.core.api.Assertions.assertThat(SenhaHash.confere("NovaSenha123", contaGoogle.getSenhaHash())).isTrue();
+        org.assertj.core.api.Assertions.assertThat(view.token()).isNotBlank();
+        verify(sessoes).deleteByUsuarioId(7L);
+    }
+
+    @Test
+    @DisplayName("conta Google sem credencial nao define senha")
+    void contaGoogleSemCredencialNaoDefineSenha() {
+        assertThatThrownBy(() -> service.definirSenha(7L, null, null, "NovaSenha123"))
+                .isInstanceOf(AuthException.class);
+        org.assertj.core.api.Assertions.assertThat(contaGoogle.getSenhaHash()).isNull();
+    }
+
+    @Test
+    @DisplayName("troca de senha exige a senha atual correta, politica forte e senha diferente")
+    void trocaDeSenha() {
+        assertThatThrownBy(() -> service.definirSenha(8L, "errada", null, "NovaSenha123"))
+                .isInstanceOf(AuthException.class);
+        assertThatThrownBy(() -> service.definirSenha(8L, "SenhaForte123", null, "fraca"))
+                .isInstanceOf(IllegalArgumentException.class);
+        assertThatThrownBy(() -> service.definirSenha(8L, "SenhaForte123", null, "SenhaForte123"))
+                .isInstanceOf(IllegalArgumentException.class);
+        service.definirSenha(8L, "SenhaForte123", null, "OutraSenha456");
+        org.assertj.core.api.Assertions.assertThat(SenhaHash.confere("OutraSenha456", contaComSenha.getSenhaHash())).isTrue();
+    }
 }
