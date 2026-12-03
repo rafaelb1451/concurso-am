@@ -4926,6 +4926,142 @@
   "ativa": false
  },
  {
+  "hash": "6e92eb46883f03b517ce1cec670a7c03",
+  "ativa": false
+ },
+ {
+  "hash": "08baf3a6118cb1a3aeaf5c65ca75e588",
+  "ativa": false
+ },
+ {
+  "hash": "79e95ca9ea42b97c1d9eb0f307d9c0b3",
+  "ativa": false
+ },
+ {
+  "hash": "eed4638ef0f686605f9b3a985bd55f03",
+  "ativa": false
+ },
+ {
+  "hash": "f51df293d9651a14458a67af2b44c4db",
+  "ativa": false
+ },
+ {
+  "hash": "97379801ac6ac67032e01d13fdbd0b02",
+  "ativa": false
+ },
+ {
+  "hash": "2e9b2907f7b562f171232da1e3b811ed",
+  "ativa": false
+ },
+ {
+  "hash": "de3c92a5d8e0892a9fbe9868450519f1",
+  "ativa": false
+ },
+ {
+  "hash": "d421e9cf7534ac421769bacae1e87f50",
+  "ativa": false
+ },
+ {
+  "hash": "d2157e64d87751beb3542d755b0dcabc",
+  "ativa": false
+ },
+ {
+  "hash": "35820985bde4508fa9b5353f8a808ea6",
+  "ativa": false
+ },
+ {
+  "hash": "4e2b1db2210f79c57e19b599e1963f83",
+  "ativa": false,
+  "materia": "Direito Administrativo",
+  "assunto": "Agentes públicos"
+ },
+ {
+  "hash": "1f2f8d1889b380b42d37d956a1326088",
+  "ativa": false,
+  "materia": "Direito Penal",
+  "assunto": "Penas e extinção da punibilidade"
+ },
+ {
+  "hash": "137bb9bc107b15c4a870bb83edbcec9d",
+  "ativa": false,
+  "materia": "Direito Penal",
+  "assunto": "Aplicação da lei penal"
+ },
+ {
+  "hash": "0ad5262c5569d8c4f1d9802226febde6",
+  "ativa": false
+ },
+ {
+  "hash": "19bebef9ef493e09402edd2743f94d80",
+  "ativa": false
+ },
+ {
+  "hash": "704339072f5a5ef018e3ebda6a8be964",
+  "ativa": false
+ },
+ {
+  "hash": "2bcb463269c98ca92597749a657136b7",
+  "ativa": false
+ },
+ {
+  "hash": "5ed11fb40fae373a0d033659c045d4da",
+  "ativa": false,
+  "materia": "Legislação Estadual",
+  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
+ },
+ {
+  "hash": "c01d1b80ba5ed19fe12b5cb045e1d6e9",
+  "ativa": false,
+  "materia": "Auditoria",
+  "assunto": "Auditoria governamental"
+ },
+ {
+  "hash": "c0de42ee65430863e89c2a3559addf6e",
+  "ativa": false,
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
+ },
+ {
+  "hash": "2f9dfac3e7972a1be2e6182c7d573606",
+  "ativa": false
+ },
+ {
+  "hash": "50a160b07db8daf42adec1ae5b5bb339",
+  "ativa": false
+ },
+ {
+  "hash": "1375290cad7b527a7048e3fd2bae832a",
+  "ativa": false
+ },
+ {
+  "hash": "2fdd7fbb058185452416f36bc60eb5a8",
+  "ativa": false
+ },
+ {
+  "hash": "15989584b2c2aff9ccccc635023011fd",
+  "ativa": false
+ },
+ {
+  "hash": "2d87d6be6b0526e2b48df705ba1f13d3",
+  "ativa": false
+ },
+ {
+  "hash": "39f3d0fdc259c1326689f659c25652fb",
+  "ativa": false
+ },
+ {
+  "hash": "a215b21c76ef775413b6065aa84f447d",
+  "ativa": false
+ },
+ {
+  "hash": "a03e0883c1db0d30af507a74e3178ced",
+  "ativa": false
+ },
+ {
+  "hash": "11aabbd9713c05f4b035f4818404e4c3",
+  "ativa": false
+ },
+ {
   "hash": "e388f0f3f0cb40a089ef83e1401dde2e",
   "correta": 4,
   "explicacao": "Gabarito: E. O planejamento da auditoria serve para o auditor conhecer a natureza das operações e do negócio da entidade e, com isso, definir o alcance, a época e a direção do trabalho (NBC TA 300). Avaliar distorções identificadas ou não corrigidas (C, D) e decidir a forma da opinião (A) são etapas de execução e conclusão; a comunicação com a governança (B) é consequência, não o objetivo central do planejamento."
@@ -20152,37 +20288,5 @@
   "hash": "51444f8a970eeb7c6d39ecaa2b163b20",
   "correta": 3,
   "explicacao": "Gabarito: D. Há simulação quando os instrumentos contêm declaração não verdadeira, como o preço inferior ao efetivamente pago, combinado pelas partes para pagar menos tributo (CC, art. 167, § 1º, II). O negócio simulado é nulo, mas subsiste o que se dissimulou, se válido na substância e na forma: a compra e venda pelo preço real. O Fisco pode lançar a diferença de ofício (CTN, art. 149, VII)."
- },
- {
-  "hash": "5ed11fb40fae373a0d033659c045d4da",
-  "materia": "Legislação Estadual",
-  "assunto": "Controle externo e Lei Orgânica do TCE-RR"
- },
- {
-  "hash": "c01d1b80ba5ed19fe12b5cb045e1d6e9",
-  "materia": "Auditoria",
-  "assunto": "Auditoria governamental"
- },
- {
-  "hash": "c0de42ee65430863e89c2a3559addf6e",
-  "materia": "Língua Portuguesa",
-  "assunto": "Interpretação de texto",
-  "enunciado": "Texto 2\nNa madrugada do dia 26 de abril de 1986, uma sequência de explosões ocorrida na usina nuclear de Chernobyl, localizada na Ucrânia, República federada à URSS, resultou em um dos maiores acidentes químicos e nucleares que a história registra.\nUma primeira explosão de vapor no reator número 4, também conhecido como Chernobyl-4, e o incêndio resultante levaram a uma sequência de explosões químicas que gerou uma imensa nuvem radioativa de iodo-131 e césio-137 que alcançou a União Soviética, Europa Oriental, Escandinávia e Reino Unido. Ao contrário do que comumente se afirma, não houve explosão nuclear em Chernobyl.\nAs causas do acidente são tanto humanas quanto técnicas e ocorreram durante a realização de testes de segurança no reator. O reator foi destruído, matando no momento cerca de 30 trabalhadores que se encontravam no local, sendo que nos três meses seguintes vários trabalhadores morreram em decorrência do contato com os materiais radioativos.\nEntretanto, em virtude da propagação da nuvem radioativa, milhões de outras pessoas sofreram as consequências do contato com o iodo e o césio liberados na explosão, resultando em doenças e más-formações das pessoas nascidas de mães e pais contaminados. As áreas que mais foram afetadas foram a Rússia, Ucrânia e Bielorrússia, sendo que este último país concentrou 60% do pó radioativo em seu território. O acidente de Chernobyl foi mais radioativo que as duas bombas atômicas lançadas pelos EUA ao final da II Guerra Mundial nas cidades japonesas de Hiroshima e Nagasaki.\n(Mundo Educação)\n\nO texto 2 deve ser classificado como:",
-  "ativa": true
- },
- {
-  "hash": "4e2b1db2210f79c57e19b599e1963f83",
-  "materia": "Direito Administrativo",
-  "assunto": "Agentes públicos"
- },
- {
-  "hash": "1f2f8d1889b380b42d37d956a1326088",
-  "materia": "Direito Penal",
-  "assunto": "Penas e extinção da punibilidade"
- },
- {
-  "hash": "137bb9bc107b15c4a870bb83edbcec9d",
-  "materia": "Direito Penal",
-  "assunto": "Aplicação da lei penal"
  }
 ]
