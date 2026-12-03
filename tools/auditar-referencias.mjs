@@ -25,11 +25,15 @@ const VISUAL = /\b(?:charge|tirinha|quadrinhos?|cartum|figura|imagem|gr[aá]fico
 // trecho citado entre aspas longo o bastante para servir de texto-base
 const CITACAO = /[“"«][^”"»]{160,}[”"»]/
 
+// tabela anunciada e não reproduzida: "apresentava os seguintes balanços patrimoniais: Em 10/01..."
+const TABELA_AUSENTE = /(?:seguintes?|abaixo|a seguir|do seguinte modo)[^.:]{0,90}:\s+(?:Em |Assinale|Com base|Além|Considerando|Sabendo|Nesse|Ao |A partir|Os contadores|Após|Diante|De acordo|Qual|Analise)|(?:seguintes?|seguinte) balanços? patrimonia(?:l|is),? em [\d/X]+\.\s/i
+
 export function dependeDeMaterialAusente(q) {
   const en = q.enunciado || ''
   // o texto-base veio junto: "Texto 2 “...”" no início, ou citação longa
   if (/^\s*(?:FGV Conhecimento\s+)?Texto\s+(?:\d+|[IVX]+)\b/i.test(en) && en.length > 400) return null
   if (VISUAL.test(en)) return 'visual'
+  if (TABELA_AUSENTE.test(en)) return 'tabela ausente'
   if (TEXTO_NUMERADO.test(en)) return 'texto numerado'
   if (TEXTO_BASE.test(en) && !CITACAO.test(en) && !/\b(leia|observe)\b[^.]{0,40}(texto|trecho|fragmento)\b[^:]*:\s*\S{3}/i.test(en)) {
     return 'texto-base'

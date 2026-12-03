@@ -4886,6 +4886,30 @@
   "assunto": "Administração de materiais"
  },
  {
+  "hash": "4b62a641ffa8939c7fdf41eca626c8d2",
+  "ativa": false
+ },
+ {
+  "hash": "2fa103a288325344e6fd9b160fd8696e",
+  "ativa": false
+ },
+ {
+  "hash": "acfa5df805ec146569955f3ba6ea43e7",
+  "ativa": false
+ },
+ {
+  "hash": "b5ee805f2bf70b30b2db008ff447059c",
+  "ativa": false
+ },
+ {
+  "hash": "aadb26867df3e679980e2936e7c20737",
+  "ativa": false
+ },
+ {
+  "hash": "a5b11fc5441c373fa3c2639178c9f38c",
+  "ativa": false
+ },
+ {
   "hash": "e388f0f3f0cb40a089ef83e1401dde2e",
   "correta": 4,
   "explicacao": "Gabarito: E. O planejamento da auditoria serve para o auditor conhecer a natureza das operações e do negócio da entidade e, com isso, definir o alcance, a época e a direção do trabalho (NBC TA 300). Avaliar distorções identificadas ou não corrigidas (C, D) e decidir a forma da opinião (A) são etapas de execução e conclusão; a comunicação com a governança (B) é consequência, não o objetivo central do planejamento."
@@ -5577,6 +5601,91 @@
   "hash": "aa4230b8a9dd364d20cd7ba8ad54b833",
   "correta": 2,
   "explicacao": "Gabarito: C. O CC admite pluralidade de domicílios: quem tem várias residências onde vive alternadamente, ou vários centros de ocupações, pode ser demandado em qualquer deles (art. 71). O servidor público tem domicílio necessário onde exerce permanentemente suas funções (art. 76), mas isso não exclui os demais, e quanto às relações profissionais o domicílio é o lugar onde a profissão é exercida (art. 72). Por isso não há domicílio exclusivo em Rio Branco (A, B)."
+ },
+ {
+  "hash": "d76a10dc520ca8f2e58823d65837dbba",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pela Estrutura Conceitual (CPC 00 R2), os relatórios financeiros para fins gerais se destinam aos principais usuários, mas podem incluir informações adicionais úteis a um subconjunto específico deles. Não se destinam a mostrar o valor da entidade (A), baseiam-se em estimativas e julgamentos, não em representações exatas (B), não contêm toda a informação de que o usuário precisa, que deve considerar outras fontes (C), e a administração também se interessa por eles (E)."
+ },
+ {
+  "hash": "83f9cbfb1ca26582a5b6d0f71da458ae",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Terreno mantido para valorização de capital a longo prazo é propriedade para investimento (CPC 28). Após o reconhecimento inicial pelo custo, a entidade escolhe, como política contábil, o método do valor justo ou o método do custo, aplicando-o a todas as propriedades para investimento. Custo de reposição e valor presente (C, E) não são métodos previstos no pronunciamento."
+ },
+ {
+  "hash": "dcecf8b00d33b4534b173f5666f70171",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O lucro antes dos tributos é 500.000 − 200.000 − 100.000 − 50.000 = 150.000. Com o reconhecimento dos tributos diferidos (CPC 32) sobre as diferenças temporárias (provisão ainda não dedutível e prejuízo fiscal compensável), a despesa total de IR e CSLL corresponde a 34% do lucro contábil: 34% × 150.000 = 51.000. O lucro líquido é 150.000 − 51.000 = R$ 99.000."
+ },
+ {
+  "hash": "2201292bebc5e0c37a1761cea39512ae",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O empréstimo de R$ 100.000 é entrada de caixa nas atividades de financiamento. Os juros pagos no ano somam 4 × 10.000 = R$ 40.000. O CPC 03 (R2) encoraja classificar os juros pagos nas atividades operacionais; não seguindo esse encorajamento, a empresa os classifica como financiamento. Assim, o fluxo de financiamento aumenta 100.000 − 40.000 = R$ 60.000."
+ },
+ {
+  "hash": "052cfee8cf2abf9fe4beb9122f17d2d7",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 183, I, a, da Lei 6.404/1976 (redação da Lei 11.941/2009), as aplicações em instrumentos financeiros e em direitos e títulos de crédito são avaliadas pelo valor justo quando se tratar de aplicações destinadas à negociação ou disponíveis para venda; as demais, pelo custo de aquisição ou valor de emissão, ajustado ao valor provável de realização. Relevância, controladas, bancos ou clientes no exterior (B a E) não são critérios da lei."
+ },
+ {
+  "hash": "793519936bc33eafb5fabac74f7d59bf",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Ações próprias recompradas são ações em tesouraria, apresentadas como conta redutora do patrimônio líquido pelo custo de aquisição (Lei 6.404/1976, art. 182, § 5º). Os custos de transação diretamente ligados à recompra integram esse custo, e não são despesa do período (D, E). O lançamento é débito em Ações em tesouraria e crédito em Caixa, por R$ 115.000; o capital social não é baixado na recompra (A, C)."
+ },
+ {
+  "hash": "c3d11c5cd680332b1ca113f9686be133",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo CPC 23, a mudança de política contábil (troca do PEPS pelo custo médio para ganhar relevância) é aplicada retrospectivamente, e a retificação de erro de período anterior (a compra de estoques que não baixou o caixa) também. Nos dois casos, o efeito acumulado é ajustado no saldo inicial de lucros acumulados, evidenciado na Demonstração das Mutações do Patrimônio Líquido, e não no resultado do período."
+ },
+ {
+  "hash": "3f39d31c72142453940b610ff75bf469",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O CPC 12 determina que a taxa de desconto do ajuste a valor presente reflita as avaliações atuais de mercado do valor do dinheiro no tempo e os riscos do ativo ou passivo, e seja aplicada antes dos tributos sobre o lucro. Por isso não é líquida de efeitos fiscais (A), não se usa taxa subsidiada (D) e não segue necessariamente a diretriz do valor justo (E)."
+ },
+ {
+  "hash": "fac9d71ead82f98e7569a1031bc4c10f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O galpão será usado de junho a dezembro, prazo inferior a 12 meses. O CPC 06 (R2) permite que o arrendatário não reconheça direito de uso e passivo de arrendamento em arrendamentos de curto prazo, registrando os pagamentos como despesa, de forma linear, ao longo do prazo do contrato. A escolha é coerente com a restrição de custo da Estrutura Conceitual, já que o valor é irrelevante diante de um ativo de R$ 400 milhões."
+ },
+ {
+  "hash": "13afaffb20b9840cf4dac977c260416f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo CPC 46, a mensuração do valor justo presume que a transação ocorre no mercado principal para o ativo ou passivo ou, na ausência dele, no mercado mais vantajoso, aquele que maximiza o valor recebido pela venda do ativo, considerados os custos de transação e de transporte. Mercado similar, internacional, histórico ou de compra (A, B, D, E) não são os critérios."
+ },
+ {
+  "hash": "c2bd321fd5d02ead2e537dd908549c62",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo CPC 07 (R1), a subvenção governamental relacionada a ativos, incluindo ativos não monetários mensurados ao valor justo, deve ser apresentada no balanço como receita diferida no passivo ou como redução do valor contábil do ativo relacionado. As duas formas são admitidas, o que afasta A e B, e a subvenção não vai diretamente para o patrimônio líquido (C, E); só depois, já reconhecida no resultado, pode ser destinada a reserva."
+ },
+ {
+  "hash": "593bae362ab18d9415582cbd46f30041",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Custos são os gastos da produção; os do escritório e de vendas são despesas. Somando: matéria-prima 40.000 + salários da fábrica 50.000 + depreciação das máquinas 35.000 + gastos gerais da fábrica 32.000 = R$ 157.000. Salários administrativos, depreciação do escritório, gastos gerais do escritório, comissões e entregas são despesas do período."
+ },
+ {
+  "hash": "c7e7571792442e6c7174e1424145a294",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O custo-padrão corrente é a meta fixada para o próximo período considerando as deficiências que a empresa reconhecidamente não conseguirá eliminar no curto prazo (equipamentos, qualidade de materiais, mão de obra). O custo-padrão ideal considera a máxima eficiência e os melhores materiais (B, C); partir da média passada com ajustes (A) descreve o custo estimado."
+ },
+ {
+  "hash": "2b1d440f03d24c536e61592e558856d1",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Custo dos bonés: matéria-prima 20.000 + mão de obra direta 27.000 + custos indiretos rateados pela mão de obra (60.000 × 27.000/45.000 = 36.000) = R$ 83.000. Os chapéus ficam com 30.000 + 18.000 + 24.000 = R$ 72.000, fechando o total de R$ 155.000 gasto no mês."
+ },
+ {
+  "hash": "bd25e9eab4474e2b18d8b27673e034cc",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A margem de contribuição unitária é 300 − 30 (comissão de 10%) − 50 = R$ 220. No ponto de equilíbrio financeiro excluem-se os gastos que não saem do caixa, como a depreciação da máquina (300.000/60 = 5.000 por mês). Os gastos fixos desembolsáveis são 80.000 + 40.000 = 120.000; 120.000 ÷ 220 = 545,45, ou seja, 546 unidades."
+ },
+ {
+  "hash": "a1994601685662260766a8b50922f6a6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O grau de alavancagem operacional mede a variação percentual do lucro operacional para cada 1% de variação nas vendas: GAO = variação % do lucro ÷ variação % das vendas. Com GAO de 5, um aumento de 1% nas vendas aumenta o lucro em 5%, por causa dos custos fixos. Receita e caixa (A, C, E) não são a medida."
+ },
+ {
+  "hash": "e61f943f69e0df20a31753ab62450b84",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A margem de contribuição unitária é 1.000 − 400 = R$ 600. Os gastos fixos são 90.000 + 30.000 = 120.000, e o ponto de equilíbrio é 120.000 ÷ 600 = 200 bicicletas. A margem de segurança é (vendas − ponto de equilíbrio) ÷ vendas = (240 − 200) ÷ 240 = 16,67%."
  },
  {
   "hash": "2f007cae04dfd259dc560d1670a16cea",
