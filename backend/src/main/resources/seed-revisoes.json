@@ -4926,6 +4926,147 @@
   "ativa": false
  },
  {
+  "hash": "0384d34184cd882d298fb179cd234bba",
+  "ativa": false,
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "e388f0f3f0cb40a089ef83e1401dde2e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O planejamento da auditoria serve para o auditor conhecer a natureza das operações e do negócio da entidade e, com isso, definir o alcance, a época e a direção do trabalho (NBC TA 300). Avaliar distorções identificadas ou não corrigidas (C, D) e decidir a forma da opinião (A) são etapas de execução e conclusão; a comunicação com a governança (B) é consequência, não o objetivo central do planejamento."
+ },
+ {
+  "hash": "a2965fd1e558a20fb954438f0d1881e6",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Planejar é definir objetivos e os meios para alcançá-los. Em recursos humanos, estabelecer metas de desempenho para os funcionários é planejamento; em finanças, elaborar projetos de investimento também. Definir organograma é organizar (A); implementar políticas é dirigir ou executar (B, C); avaliar desempenho financeiro é controlar (C); aplicar recursos é execução (E)."
+ },
+ {
+  "hash": "32f1f1c85171e7c208e88c8e2107d475",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No modelo racional, multiplica-se cada nota pelo peso do critério e soma-se: F1 = 70 + 50 + 56 + 80 = 256; F2 = 80 + 90 + 63 + 40 = 273; F3 = 100 + 80 + 42 + 48 = 270; F4 = 80 + 60 + 70 + 64 = 274; F5 = 90 + 90 + 35 + 48 = 263. A maior pontuação ponderada é a do fabricante F4.",
+  "materia": "Administração Geral",
+  "assunto": "Processo decisório"
+ },
+ {
+  "hash": "d9add8abea042003ca48966165dbfe9d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Para montar um histograma, calcula-se a amplitude total dos dados (maior menos menor valor), define-se o número e a largura das classes e constrói-se a tabela de frequências, que dá a altura de cada barra. Desvio padrão (B, E) não é necessário para o gráfico, e ordenar categorias por frequência decrescente com frequência acumulada (C, D) é a construção do diagrama de Pareto."
+ },
+ {
+  "hash": "d97d2e7a01a285c95f7a3215b6d44462",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O custo de manutenção (carregamento) do estoque incide sobre o estoque médio e soma armazenagem, riscos e custo de capital: 9% + 5% + 12% = 26% ao ano. Logo, 26% × R$ 2.000.000,00 = R$ 520.000,00. O estoque mínimo não entra na conta, porque a base é o estoque médio mantido ao longo do ano.",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "a661cf45d4fedba69d631c0c9abb1641",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Para Pollitt e Bouckaert, o Estado Neoweberiano mantém os pilares weberianos (Estado como ator central, direito administrativo, serviço público profissional) e incorpora elementos da Nova Gestão Pública, como foco no cidadão, orientação a resultados e consulta à sociedade. Não é oposto ao modelo weberiano (A, D), nem cópia do NPM (C), e surgiu justamente da experiência da Europa continental (E).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "956fe50e084ac7d768664601f853e769",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Weber via a burocracia como a forma mais racional de administração, mas alertava para o risco de os especialistas dominarem o processo e se isolarem do controle político, o que exigiria controle democrático sobre a burocracia. As demais alternativas não correspondem a essa preocupação central do autor.",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "91c610bf0ea473a68f8e5e0d78acb361",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Uma crítica ao ciclo de políticas públicas é que a realidade não segue fases lineares: no modelo da lata do lixo (garbage can, de Cohen, March e Olsen), soluções podem existir antes dos problemas e se juntar a eles quando surge oportunidade. As alternativas A, B e D descrevem justamente a visão linear criticada, e E exagera a utilidade descritiva do modelo, que é uma simplificação.",
+  "materia": "Administração Geral",
+  "assunto": "Políticas públicas"
+ },
+ {
+  "hash": "6be0ac672f74f03b81f3fc1f94dce99a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A teoria das falhas de mercado e de governo explica o surgimento das organizações da sociedade civil: elas atendem demandas por bens públicos que nem o mercado (que não lucra com eles) nem o governo (que atende o eleitor médio) satisfazem. OSCs não buscam lucro (A), não representam só o eleitor médio (C) e atuam com bens públicos, não privados (B, D)."
+ },
+ {
+  "hash": "f77694039fbd9d331b9d0e228bc3206e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A capacidade das OSCs de captar recursos depende da confiança da sociedade e dos financiadores; escassez de recursos e desconfiança se reforçam e limitam a atuação. Por isso transparência e prestação de contas são centrais para a legitimidade dessas organizações, ao contrário do que dizem A, B e E. O capital social influencia, sim, a atuação nas políticas públicas (C).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "96f13f7c5d9c3c127d241412cb6acdae",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na gestão por competências, cada competência é descrita por indicadores de comportamento observável. Para administração de conflitos, o indicador típico é conciliar interesses em busca de resultados comuns. Priorizar o urgente (B) e cumprir prazos (C) indicam organização ou planejamento; avaliar o próprio trabalho (D) é autodesenvolvimento; administrar recursos (E) é gestão de recursos.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "20903473d65ab671d0694e0a23d72388",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na governança com olhar ESG, o compliance deixa de tratar só de fraude e corrupção (D) e passa a gerir também riscos socioambientais: ao integrar a questão ambiental, desenvolve ações para reduzir os riscos de danos ambientais das atividades da organização. O aspecto ambiental não se limita a setores ligados ao meio ambiente (A), não é mera exigência regulatória (C) nem é tratado à parte da governança (E).",
+  "materia": "Administração Geral",
+  "assunto": "Governança pública"
+ },
+ {
+  "hash": "1b30c8b854a70fa491dfa99eacbb07b2",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Transferências incondicionadas deixam as unidades subnacionais decidirem o uso do dinheiro, o que amplia sua autonomia; transferências condicionadas (vinculadas a programas definidos pelo governo central) tendem a centralizar decisões. A composição das transferências tem impacto, portanto (D). Decisões judiciais não fortalecem sempre a descentralização (A), leis menos restritivas descentralizam (B), e tratados internacionais podem afetar a autonomia local (C)."
+ },
+ {
+  "hash": "cc7a2b31ce36bbbdf19806f06f93c30b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A literatura sobre controle da corrupção aponta que leis e sanções são necessárias, mas não bastam: é preciso mudar os valores que sustentam a aplicação das normas e contar com participação ativa dos cidadãos (controle social). Por isso erram as alternativas que apostam só em punição (A), só no gerencialismo (B, E) ou só em mecanismos burocráticos sem a sociedade (D)."
+ },
+ {
+  "hash": "f3cca0c7471d71e5df85f5dff510af6a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Administração Pública Weberiana virou um rótulo geral para a administração pública tradicional, hierárquica, baseada em regras e na capacidade técnica dos servidores, aplicado também fora da Europa e além do período de Weber. Não é exclusiva do Brasil (A) nem da Prússia (C), não deriva só de rascunhos do autor (B) e não se opõe à hierarquia (E).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "8146241961a5ddbceae625978459a228",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na teoria da Administração Pública, a herança de Weber é a burocracia racional-legal como base da administração, e a de Wilson é a separação entre política e administração (o que torna A e D erradas). Nenhum dos dois propõe organizações informais (B) nem a substituição pela Nova Gestão Pública (E), que surgiu depois e em reação a esse modelo.",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "bc092ce43bb04ca3579f7ec594414761",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A agenda formal (ou institucional, governamental) é o conjunto de problemas que o poder público já decidiu enfrentar. A agenda política ou sistêmica é o conjunto de temas que a comunidade política percebe como merecedores de intervenção (A); a agenda da mídia reúne os temas destacados pelos meios de comunicação (B).",
+  "materia": "Administração Geral",
+  "assunto": "Políticas públicas"
+ },
+ {
+  "hash": "4f520ed3df8da0b1eaec14ff93fc5426",
+  "correta": 0,
+  "explicacao": "Gabarito: A. As parcerias entre governo e OSCs se justificam pela legitimidade política das organizações e pela necessidade de compensar falhas dos dois lados: as falhas voluntárias (recursos insuficientes, particularismo, amadorismo) e as falhas do setor público. OSCs não têm recursos ilimitados (B), não são totalmente independentes do Estado (C), o governo não é incapaz em qualquer contexto (D) e o paternalismo é justamente uma das falhas voluntárias (E).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "020426a7272525253a3950cb0ae0c98c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Avaliações sobre governo aberto no Brasil (inclusive da OCDE) recomendam consolidar a legislação dispersa num compêndio único, desenvolver estratégias integradas entre as esferas de governo e formar um ecossistema de governo aberto. As alternativas A, B, C e D propõem o oposto: normas fragmentadas, foco só federal, dados dispersos e metas menos ambiciosas.",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "06f4b7658ceba6711825c460b3677977",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A gestão de pessoas por competências define comportamentos observáveis e critérios objetivos de avaliação, o que reduz a subjetividade e favorece a meritocracia nas decisões sobre evolução funcional. Ela envolve os colaboradores (A), usa linguagem objetiva (C), não ignora critérios como formação (D) e não substitui os gestores por sistemas automáticos (E).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "4629ab1fd4e0378e169077d7354b8074",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No trabalho em equipe, a comunicação eficaz faz a informação circular de forma clara e reduz os ruídos da comunicação informal. A equipe aproveita as diferenças individuais em vez de eliminá-las (A), busca metas comuns e não pessoais (B), e o compromisso nasce do consenso e da participação, não de simples votação (E).",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
   "hash": "f49b05fb5e6c0650c00dceb84c154592",
   "correta": 4,
   "explicacao": "Gabarito: E. Em “sou tão inteligente que às vezes não entendo uma palavra”, a oração introduzida por “que”, em correlação com “tão”, exprime a CONSEQUÊNCIA do que se afirmou antes: é oração subordinada adverbial consecutiva. Em E ocorre o mesmo: as ideias são “tão difíceis..., tão frágeis, que nunca são esquecidas”. Nas demais alternativas, as orações destacadas exprimem outras relações (explicação, finalidade, qualificação de um nome)."
@@ -17142,36 +17283,6 @@
   "assunto": "Ciência de dados e aprendizado de máquina"
  },
  {
-  "hash": "a661cf45d4fedba69d631c0c9abb1641",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "956fe50e084ac7d768664601f853e769",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "91c610bf0ea473a68f8e5e0d78acb361",
-  "materia": "Administração Geral",
-  "assunto": "Políticas públicas"
- },
- {
-  "hash": "f77694039fbd9d331b9d0e228bc3206e",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "96f13f7c5d9c3c127d241412cb6acdae",
-  "materia": "Administração Geral",
-  "assunto": "Gestão de pessoas"
- },
- {
-  "hash": "20903473d65ab671d0694e0a23d72388",
-  "materia": "Administração Geral",
-  "assunto": "Governança pública"
- },
- {
   "hash": "b06173e0780eb62ad8454f97671a700b",
   "materia": "Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
@@ -17270,41 +17381,6 @@
   "hash": "bc1e400fe96a5b9c48952bcc74fed449",
   "materia": "Auditoria",
   "assunto": "Auditoria governamental"
- },
- {
-  "hash": "f3cca0c7471d71e5df85f5dff510af6a",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "8146241961a5ddbceae625978459a228",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "bc092ce43bb04ca3579f7ec594414761",
-  "materia": "Administração Geral",
-  "assunto": "Políticas públicas"
- },
- {
-  "hash": "4f520ed3df8da0b1eaec14ff93fc5426",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "020426a7272525253a3950cb0ae0c98c",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "06f4b7658ceba6711825c460b3677977",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "4629ab1fd4e0378e169077d7354b8074",
-  "materia": "Administração Geral",
-  "assunto": "Gestão de pessoas"
  },
  {
   "hash": "df1af608b410fc6520559fface23a8dc",
@@ -17525,21 +17601,6 @@
   "hash": "4e2b1db2210f79c57e19b599e1963f83",
   "materia": "Direito Administrativo",
   "assunto": "Agentes públicos"
- },
- {
-  "hash": "32f1f1c85171e7c208e88c8e2107d475",
-  "materia": "Administração Geral",
-  "assunto": "Processo decisório"
- },
- {
-  "hash": "0384d34184cd882d298fb179cd234bba",
-  "materia": "Administração Geral",
-  "assunto": "Administração de materiais"
- },
- {
-  "hash": "d97d2e7a01a285c95f7a3215b6d44462",
-  "materia": "Administração Geral",
-  "assunto": "Administração de materiais"
  },
  {
   "hash": "8e04277c81c973e59e1d37be79633d0e",
