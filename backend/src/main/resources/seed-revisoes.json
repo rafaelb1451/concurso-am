@@ -10875,6 +10875,131 @@
   "explicacao": "Gabarito: C. Nomear parente para cargo em comissão (nepotismo) e frustrar o caráter concorrencial de concurso público são atos que atentam contra os princípios da administração (art. 11, XI e V, da Lei 8.429/1992). A sanção inclui multa civil de até 24 vezes a remuneração (art. 12, III) (C)."
  },
  {
+  "hash": "e029bde2867a27687ce17e9bcebc3e4e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Verificada a irregularidade de representação, o juiz suspende o processo e marca prazo para saná-la; descumprida a determinação pelo réu, na instância originária, ele será considerado revel (CPC, art. 76, § 1º, II). Com a revelia, presumem-se verdadeiros os fatos alegados pelo autor (art. 344), e o juiz pode julgar antecipadamente, acolhendo o pedido (art. 355, II). Curador especial é para réu preso ou citado de forma ficta (art. 72, II) (A)."
+ },
+ {
+  "hash": "2b0ca7f31ef0739fd1bd33e873055b48",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O Ministério Público, como fiscal da ordem jurídica, tem legitimidade para recorrer (CPC, art. 996) e prazo em dobro, contado da intimação pessoal (art. 180): os embargos de declaração, de 5 dias, chegam a 10 dias, e foram opostos em 7. Como podem ter efeito modificativo (reconhecer a prescrição), o juiz deve intimar o embargado para responder em 5 dias antes de decidir (art. 1.023, § 2º)."
+ },
+ {
+  "hash": "e2a49f8db1c4c2c78595d5f84440e27e",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A existência de título executivo extrajudicial não impede a parte de optar pelo processo de conhecimento para obter título judicial (CPC, art. 785). A execução se extingue por sentença (arts. 924 e 925) (A); o credor pode desistir sem concordância do executado, salvo quanto a embargos de mérito (art. 775) (B); cálculos aritméticos não retiram a liquidez (art. 786, parágrafo único) (D); e a cumulação de execuções exige o mesmo procedimento (art. 780) (E)."
+ },
+ {
+  "hash": "9a3c52900ff51aa2337583f352747e47",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A ação de cumprimento do contrato e a de nulidade do mesmo contrato são conexas e devem ser reunidas para evitar decisões conflitantes (CPC, art. 55, § 1º). A reunião se dá no juízo prevento, e a prevenção é determinada pelo registro ou distribuição da petição inicial (arts. 58 e 59), não mais pela citação (A). Não há litispendência, porque pedido e causa de pedir são diferentes (E)."
+ },
+ {
+  "hash": "0a535430bc3484a328c1d94c15a80925",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A ação possessória imobiliária deve ser proposta no foro da situação da coisa, cujo juízo tem competência absoluta (CPC, art. 47, § 2º). Por ser absoluta, a incompetência é declarada de ofício (art. 64, § 1º), com remessa ao juízo competente, Laranjal do Jari, e não extinção do processo (E). O domicílio do réu ou do autor é irrelevante aqui (B, C, D)."
+ },
+ {
+  "hash": "e1fc2c835a6fbd5eda6aa7f7507cc00a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No Juizado Especial Cível, o incapaz não pode ser parte (Lei 9.099/1995, art. 8º), e o reconhecimento da incompetência territorial leva à extinção do processo sem resolução do mérito (art. 51, III), e não à remessa a outro juízo (A, E). Diante dos dois vícios, o juiz deve extinguir o feito."
+ },
+ {
+  "hash": "22edbbc6e276fa6a30fd94581ac4e71f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A conversão da separação litigiosa em divórcio consensual passa para a jurisdição voluntária, em que o juiz não é obrigado a observar critério de legalidade estrita e pode adotar a solução que considerar mais conveniente ou oportuna (CPC, art. 723, parágrafo único). Com o acordo das partes, a alteração é admitida mesmo após o saneamento (A, B), e as partes poderiam até usar a via extrajudicial (D)."
+ },
+ {
+  "hash": "26e14ac504819338c44ccbc02098a6f6",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Ao julgar antecipadamente o pedido de dano material, o juiz proferiu decisão parcial de mérito (CPC, art. 356), impugnável por agravo de instrumento (§ 5º). Sem recurso, ela transitou em julgado. Contra a sentença que julgou o dano moral cabe apelação, apenas quanto a esse capítulo. O fracionamento do mérito é permitido pelo CPC (D)."
+ },
+ {
+  "hash": "11384fa3bee90a642beead1e2c3b4c7e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Cabe ao juiz, de ofício ou a requerimento da parte, determinar as provas necessárias ao julgamento do mérito (CPC, art. 370). O poder instrutório do juiz não viola a inércia, que diz respeito à iniciativa de propor a ação (B), e não o impede de buscar provas (C). A distribuição do ônus da prova é regra de julgamento e não exclui esse poder (D, E)."
+ },
+ {
+  "hash": "6a80aba9c32ffc5dc5a6d64ecabd5b7f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Litisconsortes com procuradores de escritórios distintos têm prazos em dobro (CPC, art. 229), mas a regra não se aplica a processos em autos eletrônicos (§ 2º). Por isso nenhum prazo é dobrado (A, D, E). O revel pode apelar, pois a presunção da revelia é relativa (B)."
+ },
+ {
+  "hash": "fdca3031fcca3afff86508554e61119e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O exequente pode cumular várias execuções contra o mesmo executado, ainda que fundadas em títulos diferentes, quando o juízo for competente para todas e o procedimento for o mesmo (CPC, art. 780). Não depende da concordância do devedor (D), nem de processo de conhecimento prévio, já que há título extrajudicial (C), e na execução não há julgamento de procedência (E)."
+ },
+ {
+  "hash": "ab0125bd305d1c5d69afec4d6e5a0857",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O recurso adesivo (CPC, art. 997, § 1º) serve para a parte que não recorreu de forma independente. Quem já apelou de forma autônoma exerceu o direito de recorrer e não pode usar a via adesiva para ampliar ou complementar o recurso: há preclusão consumativa. A adesão não depende do consentimento da outra parte (B) e cabe na apelação (D)."
+ },
+ {
+  "hash": "41201b3ef0599ba52c723c05fcb6352b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A demarcação tem duas fases. Na primeira, a sentença de procedência determina o traçado da linha demarcanda (CPC, art. 581) e é impugnável por apelação. Transitada em julgado, começa a fase executiva, com o trabalho técnico dos peritos, que termina com a sentença homologatória da demarcação (art. 587), também apelável."
+ },
+ {
+  "hash": "ebf3271fe61a4e8aed06d8a02076df20",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A tutela provisória conserva sua eficácia na pendência do processo e, salvo decisão judicial em contrário, durante o período de suspensão, podendo ser revogada ou modificada a qualquer tempo (CPC, art. 296). A tutela provisória incidental independe do pagamento de custas (art. 295), o que afasta A e E."
+ },
+ {
+  "hash": "659f0dc8d85d91b484db0cfc99a13cfa",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A liquidação por arbitramento cabe quando determinada pela sentença, convencionada pelas partes ou exigida pela natureza do objeto (CPC, art. 509, I), como na avaliação técnica dos danos. A liquidação pelo procedimento comum é a que exige alegar e provar fato novo (inciso II) (D). Ela ocorre no mesmo processo (A) e pode ser requerida pelo credor ou pelo devedor (art. 509, caput) (E)."
+ },
+ {
+  "hash": "ca166de06e35c7d13b83630d0ee5dbd6",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Feita a denunciação pelo réu, se o denunciado contestar o pedido do autor, o processo prossegue tendo, na ação principal, em litisconsórcio, denunciante e denunciado (CPC, art. 128, I). A seguradora pode impugnar o pedido do autor (B, C), não há substituição processual (E) e a denunciação não suspende o processo até o julgamento da regressiva, que é decidida na mesma sentença (D)."
+ },
+ {
+  "hash": "86a2e564d3c4aadd2fcc8a066db0f9d7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Cabe ação rescisória quando o autor obtiver, posteriormente ao trânsito em julgado, prova nova cuja existência ignorava ou de que não pôde fazer uso, capaz, por si só, de lhe assegurar pronunciamento favorável (CPC, art. 966, VII). O depósito é de 5% do valor da causa (art. 968, II) (A), e a propositura não impede o cumprimento da decisão, salvo tutela provisória (art. 969) (B)."
+ },
+ {
+  "hash": "bf43787cf1a7471d096d7519c535eb7b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Havendo litisconsórcio, o desinteresse na audiência de conciliação deve ser manifestado por todos os litisconsortes (CPC, art. 334, § 6º); como Karla ficou em silêncio, a audiência foi mantida corretamente (A, D). A ausência injustificada do autor é ato atentatório à dignidade da justiça, com multa de até 2% revertida à União ou ao Estado (§ 8º), e não à parte ré (E), nem leva à extinção (C)."
+ },
+ {
+  "hash": "d0c42d7bd2fb9894f49f304c68410d01",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Contra a decisão do presidente ou vice-presidente do tribunal de origem que inadmite recurso extraordinário ou especial cabe agravo, salvo quando fundada em precedente de repercussão geral ou repetitivo (CPC, art. 1.042). A petição é dirigida ao presidente ou vice do tribunal de origem (§ 2º), e o agravado é intimado para responder em 15 dias antes da remessa (§ 3º) (B, C)."
+ },
+ {
+  "hash": "8dfc3e94efb4747f87ea54ace1de6df8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na execução de título extrajudicial contra a Fazenda Pública, não opostos embargos ou transitada em julgado a decisão que os rejeitar, expede-se precatório ou requisição de pequeno valor (CPC, art. 910, § 1º; CF, art. 100); não há penhora on-line de bens públicos (B). A multa do art. 523 não se aplica à Fazenda (art. 534, § 2º) (C), e nos embargos a Fazenda pode alegar qualquer matéria de defesa, inclusive excesso de execução (art. 910, § 2º) (D, E)."
+ },
+ {
+  "hash": "dfe6a492c3e39fbfcb48f78946d48764",
+  "correta": 1,
+  "explicacao": "Gabarito: B. É nulo o processo quando o membro do Ministério Público não for intimado para acompanhar feito em que deva intervir (CPC, art. 279), mas a nulidade só pode ser decretada após a intimação do MP, que se manifestará sobre a existência ou inexistência de prejuízo (§ 2º). Não há nulidade automática de todo o processo (A), nem dependência exclusiva de provocação das partes (C, E)."
+ },
+ {
+  "hash": "d30d186c5be88ac277f93293550d1078",
+  "correta": 1,
+  "explicacao": "Gabarito: B. É competente o foro da sede da serventia notarial ou de registro para a ação de reparação de dano por ato praticado em razão do ofício (CPC, art. 53, III, f). A regra especial afasta o foro do domicílio do autor (A, D), o da capital (C) e o do local do prejuízo (E)."
+ },
+ {
+  "hash": "413c485c209e7ae8ceda7519c90be349",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Oferecida a contestação, o autor não pode desistir da ação sem o consentimento do réu (CPC, art. 485, § 4º), e a desistência pode ser apresentada até a sentença (§ 5º). Não depende de anuência do Ministério Público (B); a oposição do réu impede a homologação, mas não autoriza resolver o mérito por perda de interesse (C), nem obriga sentença de mérito pelo tema da saúde (D)."
+ },
+ {
+  "hash": "fb8ece4dc1b1de7f2cedd7733665fad7",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na ação de improbidade, oferecida a contestação e, se for o caso, ouvido o autor, o juiz pode desmembrar o litisconsórcio, com vistas a otimizar a instrução processual (Lei 8.429/1992, art. 17, § 10-B, II). Depois da réplica, o juiz profere decisão indicando com precisão a tipificação do ato (§ 10-C), sem ficar preso à capitulação do autor (C) e sem esperar a sentença (D); não há audiência obrigatória de saneamento (A)."
+ },
+ {
+  "hash": "2bfeb1a5c3c2a79a001db51545aa862b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Ao declarar a inconstitucionalidade em ADI, o STF pode restringir os efeitos ou decidir que só tenha eficácia a partir do trânsito em julgado ou de outro momento, por maioria de dois terços de seus membros e por razões de segurança jurídica ou de excepcional interesse social (Lei 9.868/1999, art. 27). A decisão é irrecorrível, ressalvados os embargos de declaração (art. 26), o que afasta A, C e D; a modulação também vale para a ADI (E)."
+ },
+ {
   "hash": "069639b68f19483e4b933d31b4c0e47b",
   "correta": 2,
   "explicacao": "Gabarito: C. Para o STJ, a fraude para desviar valores do auxílio emergencial já creditados na conta do beneficiário configura furto mediante fraude cujo prejuízo recai sobre o particular titular da conta, e não sobre a União ou a Caixa. Por isso a competência é da Justiça Estadual de primeiro grau (C)."
