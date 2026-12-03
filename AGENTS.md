@@ -148,7 +148,9 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   extração dos cadernos antigos não trouxe o texto compartilhado nem as imagens.
   `node tools/auditar-referencias.mjs` lista os suspeitos; os conferidos à mão ficam em
   `backend/revisoes/referencias-conferidas.json` e o CI (`--conferir`) falha se surgir caso novo.
-  Sem o material, a questão vai para `desativar.json`. Termos **sublinhados** perdem o destaque: o app
+  Sem o material, a questão vai para `desativar.json`; se o texto for recuperado do caderno oficial,
+  ele entra em `backend/revisoes/textos-base.json` (texto + questões que o usam), o
+  `limpar-enunciados.mjs` o põe antes do enunciado e o `montar` reativa a questão. Termos **sublinhados** perdem o destaque: o app
   mostra um aviso (`AvisoDestaque.tsx`).
 - **Lixo de cabeçalho no enunciado** ("FGV Conhecimento", "CONCURSO PARA CABO…", "Cadete BM…"):
   `node tools/limpar-enunciados.mjs gravar` gera `backend/revisoes/enunciados.json`; o `montar` leva

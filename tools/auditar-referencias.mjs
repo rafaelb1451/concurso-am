@@ -38,11 +38,14 @@ export function dependeDeMaterialAusente(q) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  // questões que receberam o texto-base recuperado do caderno já estão completas
+  const { textosBase } = await import('./limpar-enunciados.mjs')
+  const comTexto = new Set(Object.keys(textosBase().questoes))
   const achados = []
   for (const [p, arr] of Object.entries(seeds)) {
     arr.forEach((q, i) => {
       const id = p + i
-      if (fora.has(id)) return
+      if (fora.has(id) || comTexto.has(id)) return
       const motivo = dependeDeMaterialAusente(q)
       if (motivo) achados.push({ id, motivo, q })
     })

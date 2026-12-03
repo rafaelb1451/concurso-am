@@ -34,6 +34,16 @@ const MANUAIS = {
   e3651: 'Assinale a frase que mostra uma inadequação semântica entre as palavras sublinhadas.',
 }
 
+/** Textos-base recuperados dos cadernos oficiais (backend/revisoes/textos-base.json). */
+export function textosBase() {
+  const arq = join(raiz, 'backend/revisoes/textos-base.json')
+  try {
+    return JSON.parse(readFileSync(arq, 'utf8'))
+  } catch {
+    return { textos: {}, questoes: {} }
+  }
+}
+
 export function enunciadosLimpos() {
   const saida = { ...MANUAIS }
   for (const [p, arr] of Object.entries(seeds)) {
@@ -41,6 +51,15 @@ export function enunciadosLimpos() {
       const novo = limpar(q.enunciado || '')
       if (novo !== q.enunciado && novo.length >= 20) saida[p + i] = novo
     })
+  }
+  const { textos, questoes } = textosBase()
+  for (const [id, chaves] of Object.entries(questoes)) {
+    const q = seeds[id[0]][Number(id.slice(1))]
+    const base = chaves.map((c) => {
+      if (!textos[c]) throw new Error(`texto-base inexistente: ${c}`)
+      return textos[c]
+    })
+    saida[id] = [...base, limpar(saida[id] ?? q.enunciado)].join('\n\n')
   }
   return saida
 }

@@ -168,12 +168,17 @@ if (comando === 'listar') {
   let limpos = 0
   if (existsSync(arqEnunciados)) {
     const forasDesativadas = desativados()
+    const { textosBase } = await import('./limpar-enunciados.mjs')
+    const comTextoBase = new Set(Object.keys(textosBase().questoes))
     for (const [id, texto] of Object.entries(JSON.parse(readFileSync(arqEnunciados, 'utf8')))) {
       if (forasDesativadas.has(id)) continue
       const h = hashDe(questao(id).enunciado)
       const existente = saida.find((x) => x.hash === h)
       if (existente) existente.enunciado = texto
       else saida.push({ hash: h, enunciado: texto })
+      // questão que voltou porque o texto-base foi recuperado: reativa explicitamente (no banco
+      // de produção ela está com ativa = false desde que entrou em desativar.json)
+      if (comTextoBase.has(id)) (existente ?? saida[saida.length - 1]).ativa = true
       limpos++
     }
   }
