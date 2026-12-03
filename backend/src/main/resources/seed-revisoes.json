@@ -5608,6 +5608,126 @@
   "explicacao": "Gabarito: D. Pelo parágrafo único do art. 84 da Constituição, o Presidente da República pode delegar apenas as atribuições dos incisos VI (dispor, por decreto, sobre organização da administração federal e extinção de cargos vagos), XII (conceder indulto e comutar penas) e XXV, primeira parte (prover cargos públicos federais), aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União. Não se exige lei nem autorização do Congresso."
  },
  {
+  "hash": "32460a8fbac01fbc20703dc0f40f4908",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A administração pode celebrar acordo de leniência também em relação aos ilícitos da lei de licitações, com isenção ou atenuação das sanções administrativas nela previstas (Lei 12.846/2013, art. 17). A proposta rejeitada não importa reconhecimento do ilícito (art. 16, § 7º) (A); além de admitir e cooperar, a empresa deve ser a primeira a manifestar interesse e cessar a conduta (art. 16, § 1º) (C, D); e o acordo não exime da obrigação de reparar integralmente o dano (art. 16, § 3º) (E)."
+ },
+ {
+  "hash": "6f2ebb878e8985c05bff7d532081e09e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Estatuto dos servidores do Amapá (Lei estadual 66/1993), em linha com a garantia constitucional do salário mínimo aplicada aos servidores (CF, art. 39, § 3º, c/c art. 7º, IV), proíbe vencimento inferior ao salário mínimo. Adicionais e gratificações não são indenizações (B) e podem se incorporar nos casos previstos em lei (C); a diária recebida sem afastamento da sede deve ser restituída (D); e o subsídio não é o regime de todas as carreiras (E)."
+ },
+ {
+  "hash": "0fc8994f84e0120383eb04c179d5eb47",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Em regra, o poder público não pode transferir a entidades privadas dados pessoais de suas bases, mas a LGPD admite exceções, entre elas quando houver previsão legal ou a transferência for respaldada em contratos, convênios ou instrumentos congêneres (Lei 13.709/2018, art. 26, § 1º, IV). O compartilhamento não é irrestrito (A), não é sempre vedado (B), entidades do terceiro setor são privadas (C) e o consentimento não é a única base (E)."
+ },
+ {
+  "hash": "f6d0576951ce5f99d620e13e4330934c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Poder Judiciário é órgão da Administração Pública direta, sem personalidade jurídica própria (integra a pessoa jurídica do Estado). Seus servidores ocupam cargos efetivos, sob regime estatutário, e podem adquirir estabilidade após três anos de efetivo exercício e avaliação especial de desempenho (CF, art. 41). Não há emprego público celetista (B, C, D), e o regime estatutário é compatível com a estabilidade (E)."
+ },
+ {
+  "hash": "9024c637f6802ec6bcf3cf0cf9db4ecf",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O direito da Administração de anular atos de que decorram efeitos favoráveis aos destinatários decai em cinco anos, salvo má-fé (Lei 9.784/1999, art. 54). Considera-se exercício desse direito qualquer medida de autoridade que importe impugnação à validade do ato (§ 2º): o processo foi instaurado em fevereiro de 2023, antes de julho de 2023, quando os cinco anos se completariam. O prazo é decadencial, não prescricional (A, C), e não há imprescritibilidade (E)."
+ },
+ {
+  "hash": "b355b2ba92facaeb6fad005064698b33",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O Código de Organização e Divisão Judiciárias do Amapá (Decreto 69/1991) fixa requisitos mínimos de população, eleitorado, movimento forense e estrutura física para criar comarcas, e admite, excepcionalmente, população mínima de 2.500 habitantes quando se trata de localidade de difícil acesso. Os números e exigências das demais alternativas não correspondem à norma, que inclui prédios para o fórum, a cadeia pública e residências para juiz e promotor."
+ },
+ {
+  "hash": "9138966255934df31a8b2e794797a269",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o STF, o processamento de precatórios pela presidência do tribunal é atividade administrativa, não jurisdicional: é função atípica do Judiciário. Julgar ação civil pública, conceder mandado de segurança e invalidar ato do Executivo por sentença (B, D, E) são funções típicas, jurisdicionais; o registro de aposentadorias é atribuição do Tribunal de Contas (C)."
+ },
+ {
+  "hash": "8c985ce6649a0e5f1ca622e38fa47da2",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela Lei de Acesso à Informação (Lei 12.527/2011, art. 4º, VIII), integridade é a qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino. Disponibilidade é estar acessível e utilizável (VI); autenticidade é ter sido produzida, expedida ou modificada por quem se diz (VII); primariedade é ser coletada na fonte, com o máximo detalhamento (IX)."
+ },
+ {
+  "hash": "64fef6b83dd4b970bf854f198c0c4d20",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A Lei Anticorrupção (Lei 12.846/2013, arts. 1º e 2º) responsabiliza objetivamente as pessoas jurídicas, nas esferas administrativa e civil, pelos atos lesivos contra a Administração. Improbidade exige dolo (B), abuso de autoridade exige dolo específico (C), a ação regressiva contra o agente depende de dolo ou culpa (CF, art. 37, § 6º) (D), e a responsabilidade disciplinar é subjetiva (E)."
+ },
+ {
+  "hash": "b862bf26fbed7d84e5e911489423b51c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A proteção da confiança legítima é reconhecida pelo STF como princípio implícito, derivado do Estado de Direito, e corresponde à dimensão subjetiva da segurança jurídica: protege a expectativa do particular que agiu de boa-fé confiando em atos do Poder Público. Eficiência é princípio expresso (A), e supremacia e indisponibilidade do interesse público (D, E) são pilares do regime administrativo, não a face subjetiva da segurança jurídica."
+ },
+ {
+  "hash": "fa2c6d450f203287d48c992a0eeaa5c3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na teoria da agência aplicada ao setor público, a sociedade é o principal, dona do poder e dos recursos, e delega a gestão a representantes eleitos e gestores, que são os agentes. O conflito surge quando os agentes perseguem interesses próprios; a governança existe para alinhar esses interesses e permitir o controle pelos cidadãos."
+ },
+ {
+  "hash": "abbd4ec1cb7201082be50e1be5d4cd8c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No BPMN, o losango é o gateway, elemento que representa decisões, divergências e convergências de fluxo, inclusive caminhos alternativos (exclusivos) ou paralelos. O círculo representa eventos (A), o retângulo de cantos arredondados representa atividades (D), e as setas, o fluxo de sequência (E)."
+ },
+ {
+  "hash": "c2905987ed687c375ebffe49c2361bf5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na matriz GUT, multiplicam-se gravidade, urgência e tendência: a = 3 × 3 × 3 = 27; b = 4 × 5 × 2 = 40; c = 4 × 4 × 5 = 80; d = 4 × 4 × 4 = 64; e = 3 × 3 × 4 = 36. Em ordem decrescente: c (80), d (64), b (40), e (36) e a (27)."
+ },
+ {
+  "hash": "57a6a241759942a36241915a2ebee75e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Na análise SWOT, forças e fraquezas são fatores internos, e oportunidades e ameaças, externos. A ausência de profissionais especializados é uma fraqueza interna (W, weaknesses), e o aumento de concursos públicos no ambiente é uma oportunidade externa (O, opportunities)."
+ },
+ {
+  "hash": "633299f4580f60544c61a0e35e1476a9",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O método Delphi reúne especialistas heterogêneos que respondem em rodadas, de forma anônima e com retorno controlado das respostas, justamente para evitar a dominância de personalidades fortes e a pressão da maioria até chegar a um consenso. SWOT, Ishikawa, SIPOC e 5W2H (A, B, C, E) são ferramentas de diagnóstico ou planejamento, sem esse mecanismo."
+ },
+ {
+  "hash": "c188dd2870f0ad27728989b69951caf6",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Na fórmula Risco = Probabilidade × Impacto, pode ser necessário acrescentar operador exponencial a um ou a ambos os componentes, para dar mais peso, por exemplo, a eventos de impacto extremo ou probabilidade alta (é o que preveem os referenciais de avaliação de riscos do TCU). Não há razão técnica para restringir a ponderação ou o expoente a um único componente (B, C, D)."
+ },
+ {
+  "hash": "52df5725f60d1a0f05bdf54f40675d2c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No modelo das Três Linhas (IIA), a auditoria interna é a terceira linha: fornece avaliação e assessoria independentes e objetivas sobre a adequação e a eficácia da governança e do gerenciamento de riscos. A primeira linha é a gestão operacional, dona dos riscos (A), e a segunda, as funções de supervisão de riscos e conformidade (C, E)."
+ },
+ {
+  "hash": "72af9e5bd3d07bb618f1d448464e39d2",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo COSO (Controle Interno – Estrutura Integrada), o controle interno é um processo conduzido por pessoas, voltado a objetivos de operações, divulgação e conformidade (não um só, A), adaptável à estrutura da entidade e flexível na aplicação. É um meio para um fim, não um fim em si (B); não é manual ou formulário (C); e oferece segurança razoável, não absoluta (D)."
+ },
+ {
+  "hash": "7989baa483f839d6190e0bac8a2f1a71",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Aceitar (reter) o risco é não tomar, deliberadamente, nenhuma medida para alterar sua probabilidade ou consequência, normalmente porque está dentro do apetite a risco ou o custo de tratá-lo supera o benefício. Evitar é não iniciar ou descontinuar a atividade (A); reduzir é mitigar probabilidade ou impacto (C); transferir ou compartilhar é repassar parte do risco, como em seguros e terceirização (D, E)."
+ },
+ {
+  "hash": "09a5298920a6aff5ed4044bad198c835",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Se a despesa com pessoal exceder 95% do limite (limite prudencial), fica vedado ao Poder ou órgão o provimento de cargo público, ressalvada a reposição decorrente de aposentadoria ou falecimento de servidores das áreas de educação, saúde e segurança (LRF, art. 22, parágrafo único, IV). A reposição de servidores do Judiciário não está nessa exceção (C, D), e a vedação não depende do tipo de cargo (E)."
+ },
+ {
+  "hash": "6d3396701d37d24c0fcb17de01439bda",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A LRF exige compensação para a criação de despesa obrigatória de caráter continuado (art. 17), mas, para os benefícios da seguridade social, dispensa a compensação quando o aumento decorre do reajustamento do valor do benefício para preservar o seu valor real (art. 24, § 1º, III). Por isso a justificativa da administração está equivocada; a lei não é absoluta (B, C, E)."
+ },
+ {
+  "hash": "c9635c4e7f2e780d4430aa3d0ad43c8f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O Relatório Resumido da Execução Orçamentária referente ao último bimestre do exercício deve ser acompanhado de demonstrativo do atendimento da regra de ouro (CF, art. 167, III), comparando as receitas de operações de crédito com as despesas de capital (LRF, art. 53, § 1º, I). O Relatório de Gestão Fiscal (A) trata dos limites de pessoal, dívida e garantias."
+ },
+ {
+  "hash": "57de493d5b7f748756cb427eccb1fcd6",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo MCASP, a receita orçamentária é classificada segundo três critérios: natureza, fonte ou destinação de recursos e indicador de resultado primário. A Lei 4.320/1964 continua plenamente aplicável (B), devoluções de ingressos extraorçamentários não dependem de autorização legislativa (C), e a transferência voluntária é despesa para o ente que transfere, não dedução de receita (E)."
+ },
+ {
+  "hash": "d6ea76d8e3b28468ef781568e26fb259",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O equilíbrio orçamentário é princípio doutrinário, sem enunciado expresso na Constituição (que traz apenas regras relacionadas, como a regra de ouro do art. 167, III). Já estão na CF a exclusividade (art. 165, § 8º), a legalidade orçamentária (art. 165 e art. 167, I e II), a publicidade (art. 37 e art. 165, § 3º) e a não afetação da receita de impostos (art. 167, IV)."
+ },
+ {
   "hash": "74100ca2ad43c71ea895bbb27be55a54",
   "correta": 0,
   "explicacao": "Gabarito: A. Havendo dois credores de obrigação indivisível, o devedor se desobriga pagando a todos conjuntamente ou a um deles, desde que este dê caução de ratificação dos demais (CC, art. 260, II). Cristina pagou a Paula, que prestou a caução de ratificação de Tereza, e o adiantamento estava previsto no contrato. O pagamento é válido e eficaz, e Tereza não pode exigir novo pagamento nem perdas e danos (B a E)."
