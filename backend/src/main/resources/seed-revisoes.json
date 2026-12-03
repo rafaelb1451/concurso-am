@@ -6101,6 +6101,128 @@
   "explicacao": "Gabarito: A. A margem de contribuição unitária é 1.000 − 400 = R$ 600. Os gastos fixos são 90.000 + 30.000 = 120.000, e o ponto de equilíbrio é 120.000 ÷ 600 = 200 bicicletas. A margem de segurança é (vendas − ponto de equilíbrio) ÷ vendas = (240 − 200) ÷ 240 = 16,67%."
  },
  {
+  "hash": "6c39d7d7977e6994fee2d9c8d09b2479",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Custos estimados partem da média dos custos passados, ajustada pelas melhorias e expectativas para o futuro. O custo-padrão é mais rigoroso: é fixado com base técnica (engenharia de produção) para condições eficientes, como meta. Custos controláveis e não controláveis, ou por responsabilidade, classificam o custo pela autoridade do gestor sobre ele, não pela base de comparação."
+ },
+ {
+  "hash": "7cdc736ebb490a652bd133fe818e4708",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O custeio por absorção, que atribui aos produtos todos os custos de produção, fixos e variáveis, é o aceito pelos princípios contábeis e pela legislação societária (CPC 16) e também pelo Fisco para apurar o lucro tributável. O custeio variável é ferramenta gerencial, não aceito nas demonstrações oficiais nem para fins fiscais, e o custo-padrão é instrumento de controle."
+ },
+ {
+  "hash": "419c15c0da14cd938074793b31c71420",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pela NBC TSP Estrutura Conceitual, os RCPGs atendem às necessidades COMUNS de informação dos usuários (de propósito geral), e não a necessidades específicas, por isso a primeira é falsa. São componentes centrais da transparência (segunda, verdadeira) e apoiam a prestação de contas e a tomada de decisão, embora seja improvável que forneçam todas as informações de que os usuários precisam (terceira, verdadeira)."
+ },
+ {
+  "hash": "33fa33659fd0adf84bec2ff1ef516a13",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Quando a entidade perde a influência significativa e descontinua o método da equivalência patrimonial, a participação remanescente que passa a ser ativo financeiro é mensurada ao valor justo naquela data (NBC TSP 18 – Investimento em Coligada e em Empreendimento Controlado em Conjunto). Esse valor justo é tratado como o valor de reconhecimento inicial do ativo financeiro; o valor contábil na data da mudança não é mantido."
+ },
+ {
+  "hash": "54211a8793062814d3a17ff58b389218",
+  "correta": 1,
+  "explicacao": "Gabarito: B. As carteiras são bens do imobilizado, e o pagamento à vista para adquiri-los é saída de caixa das atividades de investimento no período em que ocorreu, 2024, pelo valor efetivamente pago, R$ 50.000. O preço a prazo de R$ 60.000 é hipotético e não afeta a DFC, e o início do uso em 2025 não muda a data do desembolso."
+ },
+ {
+  "hash": "a0f75bc5db291a455f0f7189f4a2750a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A entidade pode divulgar em notas explicativas, ainda que os valores não sejam relevantes, as circunstâncias que dão origem a itens de VPA e VPD, como a redução ao valor recuperável (impairment) e sua reversão, a reversão de provisões e as baixas de investimentos, entre outras listadas pelo MCASP para a DVP. Os três fatos estão nessa lista."
+ },
+ {
+  "hash": "194a364a6728036969a3f1e9d30903b8",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A LRF, art. 50, VI, determina que a demonstração das variações patrimoniais dê destaque à origem e ao destino dos recursos provenientes da alienação de ativos, para controlar a regra do art. 44 (vedação de usar essa receita em despesa corrente). As operações inter e intragovernamentais, os passivos contingentes e as receitas e despesas previdenciárias aparecem em outros dispositivos (art. 50, III e IV)."
+ },
+ {
+  "hash": "dd91097c61b600d11f5d64fceb5ca0e5",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O RREO é publicado até 30 dias após o encerramento de cada bimestre (CF, art. 165, § 3º; LRF, art. 52), e os demonstrativos dos resultados primário e nominal o acompanham bimestralmente (art. 53, III). Os demonstrativos de receitas de operações de crédito e despesas de capital, da projeção atuarial e da alienação de ativos acompanham apenas o relatório do último bimestre (art. 53, § 1º)."
+ },
+ {
+  "hash": "6f0e1d7f8f64df3646bb57392aa613d1",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo MCASP, a dedução de receita orçamentária é o procedimento padrão para restituir receitas recebidas a maior ou indevidamente (I) e para registrar recursos que o ente arrecada mas que pertencem a outro ente, como as transferências constitucionais (III). A atualização monetária não é dedução da receita (II)."
+ },
+ {
+  "hash": "fe9c9c697d51f09f5e48268c26a7d57f",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pela NBC TSP 07 (propriedade para investimento), a entidade que mensura a propriedade pelo valor justo deve continuar a fazê-lo até a baixa ou mudança de uso, mesmo que transações comparáveis se tornem menos frequentes ou os preços de mercado fiquem menos disponíveis. Por isso o terreno segue mensurado pelo último valor justo, R$ 450.000, sem voltar ao custo."
+ },
+ {
+  "hash": "984f99e660b6e3f45a97ff9d3519689d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na análise de Porter, a liderança em custo protege a empresa contra a rivalidade: quando a concorrência reduz preços e consome as margens dos rivais, o produtor de menor custo ainda tem lucro. A escala pode dificultar a entrada, mas a assertiva B não descreve a vantagem do custo em si; a liderança em custo não garante lucro crescente (C) e combiná-la com foco não decorre da logística (E)."
+ },
+ {
+  "hash": "2ed10f3605ee3848a1a79d6914874871",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Produzir internamente custa 15.000 + 3q, e comprar custa 6q. A indiferença ocorre em 15.000 + 3q = 6q, ou seja, q = 5.000 unidades. Acima disso, o custo fixo é diluído e a fabricação interna fica mais barata (economia de R$ 3,00 por unidade). Com as 1.500 unidades estimadas hoje, comprar do fornecedor é a opção econômica."
+ },
+ {
+  "hash": "d9c55a2baf8c0ccbb0ca0ace4716c01d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A margem de contribuição unitária é 0,60 − 0,40 = R$ 0,20. O ponto de equilíbrio contábil em quantidade é custos fixos ÷ margem: 6.000 ÷ 0,20 = 30.000 unidades. Em valor, 30.000 × R$ 0,60 = R$ 18.000. Nesse volume a receita cobre exatamente custos variáveis (R$ 12.000) e fixos (R$ 6.000).",
+  "materia": "Contabilidade de Custos",
+  "assunto": "Contabilidade de custos"
+ },
+ {
+  "hash": "1c8f8d47504f6cb76c84e1f504a7df68",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Custo variável unitário padrão: 40 + 4 + 5 = R$ 49; real: 48 + 5 + 4,50 = R$ 57,50. A variação de volume é (2.400 − 2.000) × 49 = R$ 19.600 desfavorável (mais unidades, mais custo). A variação de preço, englobando a mista, é (57,50 − 49) × 2.400 = R$ 20.400 desfavorável. Somadas, explicam a diferença total de R$ 40.000."
+ },
+ {
+  "hash": "2b4b2cff27f31d7838ff25a231e738f7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A provisão é reconhecida quando há obrigação presente resultante de evento passado, saída provável de recursos e estimativa confiável (CPC 25). O processo já comunicado cumpre os requisitos: debita-se despesa de provisão no resultado e credita-se provisão trabalhista de R$ 100 mil no passivo circulante (saída em até 12 meses). A ação apenas esperada de outros ex-empregados, sem demanda concreta, não entra no valor, e provisão não se lança contra reserva de contingência."
+ },
+ {
+  "hash": "c2790649184e9c122cf4957b2aa4f419",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo CPC 27, o custo do imobilizado inclui os gastos para colocá-lo em condição de operar (preparação do local 10, frete 3, instalação e montagem 40, testes 1) e o valor presente da estimativa de desmontagem e remoção (4): total de R$ 58 milhões. Os gastos de transferência de atividades e treinamento (2) são despesa, e a estimativa nominal de 8 não é usada."
+ },
+ {
+  "hash": "ed5626a76105bf7f4ec0cba0de4cd1f8",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O CPC 28 cita expressamente como propriedade para investimento o terreno mantido para uso futuro ainda indeterminado: se a entidade não definiu se o usará como propriedade ocupada pelo proprietário ou para venda no curso ordinário dos negócios, considera-se que o terreno é mantido para valorização do capital. Não é imobilizado nem ativo mantido para venda."
+ },
+ {
+  "hash": "1f884e65d35589d63c39372e7d8ce08f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Com ajuste a valor presente, a receita é reconhecida por 100.000 ÷ 1,10 = R$ 90.909,09 (a diferença é receita financeira ao longo do prazo). A perda estimada de 1% recai sobre esse valor: 1% × 90.909,09 = R$ 909,09, debitada em despesa de perdas estimadas com créditos de liquidação duvidosa."
+ },
+ {
+  "hash": "4f351813487b88e4820866d7ca875898",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei 6.404/1976, art. 115, § 3º, prevê que o acionista responde pelos danos causados pelo exercício abusivo do direito de voto, ainda que seu voto não haja prevalecido. A prioridade em dividendos é típica das preferenciais (art. 17) (A); o estatuto pode suprimir o voto das preferenciais (art. 111) (C); e é vedada a emissão de ações por preço inferior ao valor nominal (art. 13) (D)."
+ },
+ {
+  "hash": "517d73574900209c278642db6b697c1f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Ativo não circulante: tributos diferidos ativos 7.000 + investimentos em controladas 51.000 + imobilizado 80.000 = R$ 138.000. Os demais: ativo circulante 32.000 (caixa, contas a receber, estoques); passivo circulante 20.000; passivo não circulante 35.000 (empréstimos e tributos diferidos); patrimônio líquido 115.000 (capital, reservas e ORA menos ações em tesouraria)."
+ },
+ {
+  "hash": "48310dfa0a0582561c23e3cf846faf30",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A reserva legal visa assegurar a integridade do capital social e é obrigatória: 5% do lucro líquido até 20% do capital (Lei 6.404/1976, art. 193). O ajuste de avaliação patrimonial não é reserva de lucros (A); ações em tesouraria reduzem o PL (C); a reserva de contingências compensa perda provável em exercício FUTURO (art. 195) (D); e a reserva de lucros a realizar é facultativa (art. 197, \"poderá\") (E)."
+ },
+ {
+  "hash": "a0ee465725283e76b9034f0b20773253",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Os membros do conselho fiscal respondem pelos danos resultantes de omissão no cumprimento de seus deveres e de atos praticados com culpa ou dolo, ou com violação da lei ou do estatuto (Lei 6.404/1976, art. 165). O conselho de administração tem no mínimo 3 membros, destituíveis a qualquer tempo (art. 140) (A); a revelação depende de pedido de acionistas com 5% do capital (art. 157, § 1º) (B); o administrador não responde por atos regulares de gestão (art. 158) (C); e a ação depende de deliberação da assembleia geral (art. 159) (D)."
+ },
+ {
+  "hash": "83906a7de442ad84bd933d0bad2de952",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Empenho global é usado para despesa de valor certo paga em parcelas, como a obra de doze meses; ordinário, para despesa de valor certo paga de uma só vez, como a entrega em lote único do material didático; e estimativo, para despesa cujo montante não se pode determinar previamente, como as contas de energia (Lei 4.320/1964, art. 60, §§ 2º e 3º)."
+ },
+ {
+  "hash": "89dad839c89a450a8f90a12eb7e4ee9b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O lançamento do crédito tributário do IPTU, na ocorrência do fato gerador e antes da arrecadação, é reconhecimento da receita pelo regime de competência: gera um ativo (crédito a receber) e uma variação patrimonial aumentativa, informação de natureza patrimonial no PCASP. A receita orçamentária só é registrada na arrecadação (Lei 4.320/1964, art. 35)."
+ },
+ {
   "hash": "2f007cae04dfd259dc560d1670a16cea",
   "correta": 3,
   "explicacao": "Gabarito: D. Pelo art. 6º da Lei 4.950-A/1966, nas atividades com exigência de mais de 6 horas diárias, o salário-base mínimo é calculado sobre o custo da hora fixado no art. 5º, acrescidas de 25% as horas excedentes das 6 diárias. Os demais percentuais não constam da lei."
@@ -18338,11 +18460,6 @@
   "assunto": "Interpretação de texto",
   "enunciado": "Texto 2\nNa madrugada do dia 26 de abril de 1986, uma sequência de explosões ocorrida na usina nuclear de Chernobyl, localizada na Ucrânia, República federada à URSS, resultou em um dos maiores acidentes químicos e nucleares que a história registra.\nUma primeira explosão de vapor no reator número 4, também conhecido como Chernobyl-4, e o incêndio resultante levaram a uma sequência de explosões químicas que gerou uma imensa nuvem radioativa de iodo-131 e césio-137 que alcançou a União Soviética, Europa Oriental, Escandinávia e Reino Unido. Ao contrário do que comumente se afirma, não houve explosão nuclear em Chernobyl.\nAs causas do acidente são tanto humanas quanto técnicas e ocorreram durante a realização de testes de segurança no reator. O reator foi destruído, matando no momento cerca de 30 trabalhadores que se encontravam no local, sendo que nos três meses seguintes vários trabalhadores morreram em decorrência do contato com os materiais radioativos.\nEntretanto, em virtude da propagação da nuvem radioativa, milhões de outras pessoas sofreram as consequências do contato com o iodo e o césio liberados na explosão, resultando em doenças e más-formações das pessoas nascidas de mães e pais contaminados. As áreas que mais foram afetadas foram a Rússia, Ucrânia e Bielorrússia, sendo que este último país concentrou 60% do pó radioativo em seu território. O acidente de Chernobyl foi mais radioativo que as duas bombas atômicas lançadas pelos EUA ao final da II Guerra Mundial nas cidades japonesas de Hiroshima e Nagasaki.\n(Mundo Educação)\n\nO texto 2 deve ser classificado como:",
   "ativa": true
- },
- {
-  "hash": "d9c55a2baf8c0ccbb0ca0ace4716c01d",
-  "materia": "Contabilidade de Custos",
-  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "9d537aa3000d0262edbde7d6d68659c2",
