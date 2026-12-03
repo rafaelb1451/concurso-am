@@ -17390,6 +17390,151 @@
   "explicacao": "Gabarito: E. O art. 226, § 5º, da Constituição determina que os direitos e deveres referentes à sociedade conjugal sejam exercidos igualmente pelo homem e pela mulher. Uma lei que dê preeminência às decisões da mãe sobre a educação dos filhos viola essa igualdade. A Constituição admite ações afirmativas para promover a igualdade material, mas não autoriza criar hierarquia entre os pais (A, B, C); e o problema não é a espécie normativa (D)."
  },
  {
+  "hash": "0ebd486c166659a09098af01d35fbe8c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. As três características dos dados abertos (Open Knowledge Foundation) são disponibilidade e acesso, reuso e redistribuição e participação universal. As afirmativas I e II trocam as definições: estar disponível por inteiro e a custo razoável de reprodução é disponibilidade e acesso; poder reusar, redistribuir e recombinar com outros dados é reuso e redistribuição. Só a III, participação universal, está correta.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Dados abertos"
+ },
+ {
+  "hash": "69aa86b07d036a137e0d3136583dad1e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O Power BI Report Builder é a ferramenta para criar relatórios paginados, com layout fixo e pronto para impressão. O Power BI Desktop cria relatórios interativos, e o Power BI Service é o serviço em nuvem para publicar e compartilhar. Report Maker e Reporting Manager não são componentes do Power BI.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Business Intelligence (Power BI)"
+ },
+ {
+  "hash": "a4743c8f92fbc09d682a49a915ec8dd7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A árvore B (e sua variação B+) é a estrutura usada em índices multiníveis dinâmicos: mantém-se sempre balanceada nas inserções e exclusões e controla o espaço desperdiçado, garantindo que cada nó fique ao menos parcialmente ocupado. A árvore binária comum pode desbalancear; hash e bitmap são outros tipos de índice; fila não é estrutura de índice.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Banco de dados"
+ },
+ {
+  "hash": "983b4478deb53e410c7c143603984d90",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Drill-down é a operação OLAP que desce na hierarquia, passando de dados agregados para níveis mais detalhados (por exemplo, de ano para mês). Roll-up faz o caminho inverso, agregando; pivot gira os eixos do cubo; drill-across consulta mais de um cubo; slice and dice filtra e recorta dimensões.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Data warehouse"
+ },
+ {
+  "hash": "50acfafecd325baa5e90520f9e888d1e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O CRISP-DM tem seis fases: entendimento do negócio, compreensão (entendimento) dos dados, preparação dos dados, modelagem, avaliação e implantação. As demais alternativas usam etapas que não fazem parte do modelo.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "90a586ca0c79cb5db7f2bd84be3f323a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No aprendizado não supervisionado, o algoritmo trabalha com dados sem rótulo e descobre padrões ocultos, agrupando registros por semelhança, como no clustering. No supervisionado, o treino usa dados rotulados (D); no aprendizado por reforço, o agente aprende por recompensas e punições (C).",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "dec3739770251ba22c94ecef7bf87f14",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O mapa coroplético (choropleth) colore ou sombreia regiões geográficas em proporção a um valor, do claro (menor) ao escuro (maior), e está entre as visualizações do Power BI. ArcGIS é um produto de mapas (A), e mapa de árvore (treemap) mostra hierarquias por retângulos (C).",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Business Intelligence (Power BI)"
+ },
+ {
+  "hash": "40d2e15be1d25e564ceac813888e70b7",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O Balanced Scorecard de Kaplan e Norton tem quatro perspectivas: financeira, do cliente, dos processos internos e de aprendizado e crescimento. O módulo da Oracle adota essas mesmas perspectivas padrão; parceiros, materiais, custos ou fluxo de trabalho (A a D) não são perspectivas do BSC.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Business Intelligence (Power BI)"
+ },
+ {
+  "hash": "3742b793d2fe3eecc1348891778da1b7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No K-means, escolhem-se k centroides iniciais (em geral aleatoriamente, não de modo quadrático), cada registro é associado ao centroide mais próximo (e não ao centroide de um vizinho), e os centroides são recalculados como a média dos registros de cada grupo, repetindo-se até estabilizar. Só a última afirmativa descreve corretamente o algoritmo.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "49698a5bf501fb9f3afba40c4c4e58dd",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A detecção de anomalias pode ser tratada como classificação binária (anômalo ou normal), em geral muito desbalanceada. Deixar de detectar uma anomalia é um falso negativo, normalmente mais custoso do que apontar um objeto normal como anômalo, que é um falso positivo.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina"
+ },
+ {
+  "hash": "e5966c96243b19c861866746ab9f0c6b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O prefixo /29 indica 29 bits de rede: os três primeiros octetos completos (24 bits, 255.255.255) e mais 5 bits no último octeto (11111000 = 248). A máscara é 255.255.255.248, que deixa 3 bits para hosts (8 endereços, 6 utilizáveis). As outras máscaras correspondem a /20 (A), /28 (B), /26 (C) e /27 (D)."
+ },
+ {
+  "hash": "b0db886aa65e269c2adb6c1b07c10791",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O WEP foi o primeiro mecanismo de segurança das redes sem fio e hoje é considerado frágil, porque sua criptografia é quebrada facilmente; seu uso deve ser evitado. WPA e WPA2 vieram depois para corrigir essas falhas (B, C), e Bluetooth e modem ADSL não são mecanismos de segurança de Wi-Fi (D, E)."
+ },
+ {
+  "hash": "6d0a959fd9c16153df8f17abacb97f18",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O endereço MAC tem 48 bits, normalmente escritos em 12 dígitos hexadecimais, e pertence à camada 2 do modelo OSI, a de enlace de dados (subcamada MAC). Endereços de 32 bits são do IPv4, na camada de rede (A, D); 64 bits é o tamanho do identificador de interface no IPv6."
+ },
+ {
+  "hash": "c1ac0c4c944057e581a12751b57a372a",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Uma rede local que cobre sala, escritório ou prédio sem cabos, por radiofrequência, é a WLAN, padronizada pela família IEEE 802.11 (Wi-Fi). O IEEE 802.3 é a Ethernet cabeada (E); PAN cobre o alcance de uma pessoa (A); WAN cobre grandes distâncias (B); e LAN, sem mais nada, não caracteriza o meio sem fio (C)."
+ },
+ {
+  "hash": "fd459354115a82d9c080ffd42e05ab03",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O 10Base-FL foi o padrão Ethernet a 10 Mbps sobre fibra óptica multimodo na janela de 850 nm (0,85 mícron). 100Base-FX é Fast Ethernet a 100 Mbps (B), e os padrões 10GBase são de 10 Gbps (C, D, E)."
+ },
+ {
+  "hash": "968fa441ac82a1095b6a3f387a23b65f",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O modelo TCP/IP tem quatro camadas: interface com a rede (acesso à rede), internet (rede), transporte e aplicação. Apresentação e sessão são camadas do modelo OSI, absorvidas pela aplicação no TCP/IP (B, E), e física e enlace ficam juntas na interface com a rede (C, D)."
+ },
+ {
+  "hash": "869f417a47158c54a24e49ad6651be42",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Para que a camada de rede ofereça serviço orientado a conexões, é preciso estabelecer caminhos antes do envio, como fazem os circuitos rotulados do MPLS (LSPs) e a segmentação lógica das VLANs. Redes de datagramas e o UDP são não orientados a conexão, o que elimina as alternativas B, C, D e E, que incluem pelo menos um deles."
+ },
+ {
+  "hash": "5e404d3598fdfa2504d196072b260563",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Portas padrão: DNS 53, HTTPS 443, DHCP 67 (servidor; o cliente usa a 68) e SSH 22. A porta 80 é do HTTP, 21 do FTP, 143 do IMAP e 79 do Finger, o que torna as demais sequências erradas."
+ },
+ {
+  "hash": "e60fe83a84e1dc44b8031e9653bbe76e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Sem opções, o cabeçalho IPv4 tem 20 bytes (cinco palavras de 32 bits, campo IHL = 5). Com opções, pode chegar a 60 bytes (IHL = 15), que é o máximo (E)."
+ },
+ {
+  "hash": "1b2dac7f15e7334d870d474b35fcfc51",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Com /25, a máscara é 255.255.255.128 e o último octeto se divide em dois blocos de 128: 0–127 e 128–255. O host 10.2.3.4 está no primeiro bloco, cuja rede é 10.2.3.0 (A) e cujo broadcast é o último endereço, 10.2.3.127. 10.2.3.255 seria o broadcast de uma /24 (D), e 256 não existe num octeto (E)."
+ },
+ {
+  "hash": "f53a3e869d2a081a30b8264ff35d1879",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O ICMP é usado por hospedeiros e roteadores para trocar informações da camada de rede, sobretudo mensagens de erro (destino inalcançável, tempo excedido) e diagnóstico, como no ping e no traceroute. Resolver nomes é papel do DNS (A, E), descobrir o endereço físico é do ARP (C), e definir rotas é dos protocolos de roteamento (B)."
+ },
+ {
+  "hash": "10f112e14cce117053582c1066ed3b11",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na nomenclatura brasileira de cabos ópticos, CFOI é cabo de fibra óptica para uso interno, e SM (single mode) indica fibra monomodo; MM indicaria multimodo (A, B). Cabo aéreo dielétrico autossustentado é o CFOA-AS (C), e baixa emissão de fumaça é indicada por LSZH (A, E)."
+ },
+ {
+  "hash": "a6761846f01a79d24c32a833ede09d7e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O loopback representa a própria máquina e é usado em testes internos: no IPv4, 127.0.0.1 (bloco 127.0.0.0/8); no IPv6, 0:0:0:0:0:0:0:1, abreviado ::1. O endereço todo zerado (0.0.0.0 e ::) é o não especificado, que indica ausência de endereço (A, E)."
+ },
+ {
+  "hash": "b43a8c3bc6f41974afa293048af79063",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O Zigbee (IEEE 802.15.4) é protocolo sem fio de baixo consumo, voltado a pequenos pacotes de dados e a redes em malha entre dispositivos de casa inteligente, sem depender do Wi-Fi. Gateway e relé são equipamentos (B, C), Tuya é uma plataforma comercial (E), e o 6LoWPAN é uma camada de adaptação do IPv6, não o protocolo descrito (D)."
+ },
+ {
+  "hash": "63f2d36ab74b91896f6958be0df29127",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No IPv6, roteadores intermediários não fragmentam pacotes: a fragmentação é feita só na origem, após a descoberta do MTU do caminho, e a remontagem no destino. O IPv6 tem endereços de 128 bits (E), não 2^32 = 4.294.967.296 endereços, que é o espaço do IPv4 (A); o NAT foi criado para aliviar o esgotamento do IPv4 (B); e os dois protocolos não interoperam diretamente, exigindo pilha dupla ou tradução (D)."
+ },
+ {
   "hash": "69ea39cfad23d14e89c398f5cd187cd7",
   "correta": 3,
   "explicacao": "Gabarito: D. A LC 160/2017 autorizou convênio do CONFAZ para remitir os créditos de ICMS decorrentes de benefícios concedidos sem o convênio exigido pela CF (art. 155, § 2º, XII, g). Pelo art. 2º da LC, o convênio é aprovado e ratificado com o voto favorável de, no mínimo, 2/3 das unidades federadas e 1/3 das unidades de cada uma das cinco regiões do país. Os prazos e requisitos de A, B, C e E não estão na lei, que inclusive exige publicação dos atos concessivos."
@@ -17503,56 +17648,6 @@
   "hash": "72418313b8e37489d6a2ff245a289eb9",
   "correta": 1,
   "explicacao": "Gabarito: B. Transferências legais, previstas em lei infraconstitucional (como as do FNDE e do SUS fundo a fundo), são obrigatórias: o ente repassador executa os valores conforme critérios da lei. FPE e FPM são constitucionais e obrigatórias, não voluntárias (A). As voluntárias exigem convênio ou instrumento congênere e as condições do art. 25 da LRF (C), que não se aplicam às constitucionais (D). A autonomia não impede transferências obrigatórias (E)."
- },
- {
-  "hash": "0ebd486c166659a09098af01d35fbe8c",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Dados abertos"
- },
- {
-  "hash": "69aa86b07d036a137e0d3136583dad1e",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Business Intelligence (Power BI)"
- },
- {
-  "hash": "a4743c8f92fbc09d682a49a915ec8dd7",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Banco de dados"
- },
- {
-  "hash": "983b4478deb53e410c7c143603984d90",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Data warehouse"
- },
- {
-  "hash": "50acfafecd325baa5e90520f9e888d1e",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Ciência de dados e aprendizado de máquina"
- },
- {
-  "hash": "90a586ca0c79cb5db7f2bd84be3f323a",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Ciência de dados e aprendizado de máquina"
- },
- {
-  "hash": "dec3739770251ba22c94ecef7bf87f14",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Business Intelligence (Power BI)"
- },
- {
-  "hash": "40d2e15be1d25e564ceac813888e70b7",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Business Intelligence (Power BI)"
- },
- {
-  "hash": "3742b793d2fe3eecc1348891778da1b7",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Ciência de dados e aprendizado de máquina"
- },
- {
-  "hash": "49698a5bf501fb9f3afba40c4c4e58dd",
-  "materia": "Tecnologia da Informação",
-  "assunto": "Ciência de dados e aprendizado de máquina"
  },
  {
   "hash": "b06173e0780eb62ad8454f97671a700b",
