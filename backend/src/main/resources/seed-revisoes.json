@@ -13790,6 +13790,11 @@
   "explicacao": "Gabarito: E. A lei estadual pode fixar o ICMS por estimativa para determinado período, conforme o porte ou a atividade do contribuinte (LC 87/1996, art. 26, III), e o Amazonas prevê esse regime para quem recolhe abaixo da média do setor. O contribuinte pode impugnar o enquadramento administrativamente, com efeito suspensivo, sem precisar ir ao Judiciário (B)."
  },
  {
+  "hash": "2cd5b0a7d947cd1bfa843f9564734550",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A taxa nominal de 10% ao ano com capitalização semestral equivale a 5% ao semestre, ou seja, taxa efetiva anual de 1,05² − 1 = 10,25%, maior que os 10% da alternativa 2. Descontando o mesmo valor por uma taxa maior, o valor presente fica menor: 40.000 ÷ 1,1025 ≈ R$ 36.281, contra 40.000 ÷ 1,10 ≈ R$ 36.364. Ambos ficam entre R$ 36.000 e R$ 37.000, o que afasta C e D."
+ },
+ {
   "hash": "c4ad8e9011300f5f623f45fc29fcde70",
   "correta": 3,
   "explicacao": "Gabarito: D. \"Latest\" é o superlativo de \"late\" no sentido de \"mais novo, mais atual\": \"the latest intelligence and knowledge\" é \"as informações e o conhecimento mais recentes\", logo \"most recent\". \"Earliest\" significa o oposto (o mais antigo); \"best\", \"sharpest\" e \"most precise\" falam de qualidade ou precisão, não de atualidade."
