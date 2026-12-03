@@ -5045,6 +5045,167 @@
   "assunto": "Gestão de pessoas"
  },
  {
+  "hash": "df1af608b410fc6520559fface23a8dc",
+  "correta": 4,
+  "explicacao": "Gabarito: E. No pilar social do ESG, as áreas de compliance e integridade ampliam o escopo para além de fraude e corrupção e passam a prevenir condutas que violem direitos humanos e a dignidade da pessoa humana, em linha com a governança pública do Decreto 9.203/2017. As demais alternativas restringem o compliance a fraude, temas trabalhistas ou finanças, o oposto dessa tendência.",
+  "materia": "Administração Geral",
+  "assunto": "Governança pública"
+ },
+ {
+  "hash": "73c4482e536bbcf3d06d18b45a2a66b5",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A literatura sobre federalismo associa a dinâmica de descentralização às expectativas crescentes dos cidadãos por serviços sociais uniformes, tendência de longo prazo que é amplificada por choques de curto prazo, como guerras e crises econômicas. As demais alternativas isolam um único fator (B, E), negam a ligação com tendências históricas (C) ou afirmam um consenso que não existe (D).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "6ae78aa659d4c545f2b286c643cc5fd0",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Participação não basta: o controle social efetivo exige instrumentos institucionais que viabilizem a fiscalização (transparência, canais de denúncia, conselhos) e protejam quem denuncia. A inexistência desses instrumentos é o obstáculo apontado. As demais alternativas trazem generalizações (A, E), culpam apenas o desinteresse da população (C) ou tratam de foco temático (D).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "aa0c40c8da30deb01605965452a8461b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Um desafio das instituições participativas (conselhos, orçamento participativo) é conciliar a participação cidadã com os efeitos distributivos das decisões tomadas em diferentes escalas, local ou mais ampla. Elas complementam, e não eliminam, a representação política (A); nem toda deliberação é vinculante (B); o desenho depende do projeto político (C); e as arenas precisam se articular (D).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "e19e3ee876f1c728c6ae0ef61ab78b35",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Teoria da Escolha Pública parte do pressuposto de que agentes públicos e privados agem por interesse próprio; a corrupção surge do comportamento caçador de renda (rent seeking), favorecido por regras imperfeitas na relação entre agentes econômicos e governo. Ela não supõe decisões só pelo interesse público (B), nem que a corrupção dependa só da falta de eleições (A, E) ou seja inevitável (D).",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "0a6c8643567326fa77445c0b62e685aa",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No arranjo físico posicional (de posição fixa), o produto permanece parado e os recursos (pessoas, máquinas, materiais) vão até ele, caso de navios, aviões e grandes obras. No layout por produto, o produto percorre uma linha (A); no por processo, os recursos similares ficam agrupados (D); no celular, há células dedicadas a famílias de produtos (B).",
+  "materia": "Administração Geral",
+  "assunto": "Administração da produção"
+ },
+ {
+  "hash": "852623cbf694df2f4ab585aa1a924dd2",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Nos papéis gerenciais de Mintzberg, representar a organização em cerimônias e solenidades é o papel interpessoal de símbolo (figura de proa). Líder (D) também é interpessoal, mas trata de motivar e dirigir a equipe; porta-voz, disseminador e monitor (A, C, E) são papéis informacionais.",
+  "materia": "Administração Geral",
+  "assunto": "Teorias da administração"
+ },
+ {
+  "hash": "57dde3ff447fab7964ab20dc7b491ed8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A Gestão da Qualidade Total se apoia, entre outros elementos, em parcerias de longo prazo com fornecedores, que garantem a qualidade dos insumos, e no empowerment dos funcionários, que dá autonomia a quem executa para melhorar os processos. Normas ISO, PERT/CPM, gestão de projetos e inovação de produto (C, D, E) não são elementos centrais do TQM.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos e qualidade"
+ },
+ {
+  "hash": "96cff7252592d99f3b2ca2f29ef2414c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Estruturar o departamento e alocar a força de vendas por região é organizar (divisão do trabalho e dos recursos); atribuir bônus e prêmios aos vendedores é dirigir, pois envolve motivação e liderança. Nenhuma das tarefas define objetivos (planejamento) ou compara resultados com padrões (controle).",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico"
+ },
+ {
+  "hash": "33b84ed0a7906eb88c2f3014bac4eb85",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Para reduzir a competição prejudicial entre vendedores, metas de desempenho grupais estimulam a cooperação; para reter talentos no longo prazo, a participação acionária alinha o interesse do empregado ao futuro da empresa. As demais combinações não atacam os dois problemas ao mesmo tempo.",
+  "materia": "Administração Geral",
+  "assunto": "Comportamento organizacional"
+ },
+ {
+  "hash": "df685f59e467db0d2bf83a1e483814cc",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A estrutura matricial combina a estrutura funcional com projetos: pessoas de produção e finanças continuam ligadas às suas áreas, mas trabalham no projeto de inovação sob a coordenação do gerente de marketing, que exerce autoridade de projeto. A estrutura em linha, staff ou divisional (B, C, D) não organiza um grupo multifuncional temporário desse tipo."
+ },
+ {
+  "hash": "ea107b9917fdbff2db6824ee0a170191",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A heurística da disponibilidade leva a julgar a probabilidade de um evento pela facilidade com que exemplos vêm à memória: o fracasso recente do concorrente pesou mais do que deveria. Ancoragem é fixar-se numa informação inicial (A); representatividade é julgar por semelhança com um estereótipo (B); framing é ser influenciado pela forma de apresentação (C)."
+ },
+ {
+  "hash": "f840c92244d6e39b929b92d1d08116ee",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na tipologia de estilos de decisão (Rowe), o estilo conceitual tem foco no longo prazo, considera muitas alternativas e informações, é criativo e participativo e se preocupa com o desenvolvimento das pessoas. O diretivo é rápido e com poucas informações (E); o analítico considera muitas informações, mas é mais técnico e individual (B); o comportamental foca no relacionamento e no consenso (D)."
+ },
+ {
+  "hash": "06d6c142145a44ea7464858ee4085b26",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No método de pesquisa de campo, um especialista em avaliação entrevista os gerentes sobre o desempenho de cada subordinado e preenche um formulário que serve de base para o planejamento e o acompanhamento. Incidentes críticos registram comportamentos extremos (A); escolha forçada usa blocos de frases (B); escala gráfica usa fatores graduados (D)."
+ },
+ {
+  "hash": "0019ef9d0c7bcdd2535d6243f938a951",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Medidas orientadas para o método de recrutamento avaliam a eficiência da fonte usada: número de candidatos qualificados apresentados, tempo para gerar candidatos e custo por candidato. Indicadores de adequação, cargos preenchidos e despesas de pessoal (B a E) medem os resultados do processo como um todo ou da seleção.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "4d24c126a2aa34816678d53f4291db7e",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na classificação dos riscos ocupacionais (NR-5 e mapa de riscos), ritmo acelerado e levantamento de peso excessivo são riscos ergonômicos; gases insalubres são riscos químicos; e arranjo físico inadequado é risco de acidente (mecânico). Riscos físicos seriam ruído, calor ou radiação, e biológicos, microrganismos.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "8c5f8fb3feba2f497af9d7cfac432cf5",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Controles preventivos atuam antes do problema: testes de seleção evitam contratar pessoas sem a qualificação exigida (reduzindo a necessidade de treinamento), a inspeção de matérias-primas evita produtos defeituosos e as regras de alçada limitam gastos antes que ocorram. Avaliação de desempenho, controle estatístico de processos e demonstrativos financeiros são controles concomitantes ou posteriores."
+ },
+ {
+  "hash": "84cc0638579ab1e5995adf9fe5606961",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O lote econômico de compra é LEC = √(2 × D × Cp ÷ Ca), com demanda anual D = 4.000, custo de pedido Cp = R$ 10 e custo de posse Ca = R$ 2 por unidade ao ano: √(2 × 4.000 × 10 ÷ 2) = √40.000 = 200 unidades. O preço unitário de R$ 15 não entra nessa fórmula, porque o custo de posse já foi dado por unidade.",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "ebefe38779a5847c19fda7e0aa6ff2ed",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Folga livre é o atraso máximo de uma atividade que não altera a data mais cedo de início das atividades seguintes. A folga total é o atraso que não altera a data de término do projeto. O caminho crítico (C) é a sequência de atividades sem folga."
+ },
+ {
+  "hash": "f1db8367c49ef22fd4a585f3e5d6af2d",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O estoque máximo é o estoque de segurança mais o lote de compra: 9.000 + 15.000 = 24.000 kg. O estoque médio é o estoque de segurança mais metade do lote: 9.000 + 15.000/2 = 16.500 kg. O consumo semanal de 3.000 kg e o prazo de 3 semanas definem o ponto de pedido, mas não alteram o máximo e o médio.",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "1f8fabfe0f578cc832dc50a99e60c166",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O estoque mínimo deve cobrir o aumento de consumo durante o tempo de reposição e o atraso na entrega: (4.000 − 2.500) × 1 mês + 4.000 × 0,5 mês (15 dias de atraso) = 1.500 + 2.000 = 3.500 unidades. Assim o item não zera mesmo com consumo maior e reposição atrasada.",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
+ },
+ {
+  "hash": "8946b814bed66fd11d40af0e282bf0eb",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A reforma gerencial dos anos 1990 (Plano Diretor da Reforma do Aparelho do Estado, de 1995) buscou estruturas descentralizadas, foco em resultados, eficiência e profissionalização do núcleo estratégico, com agências executivas e organizações sociais. Funções definidas por regras, rotinas padronizadas e especialização estável (A, C, E) caracterizam o modelo burocrático.",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "9b65a3e8d55747a50489f79fa6cbf37b",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Introduzir competição entre fornecedores e substituir órgãos públicos de baixo desempenho por provedores privados é a lógica de quase-mercado, própria da Nova Gestão Pública: o Estado financia e regula, mas a provisão é disputada. Estatização (B) e neoweberianismo (C) vão no sentido de fortalecer o Estado."
+ },
+ {
+  "hash": "d137cbacd3bcd44f5a2c8d69679343e8",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No modelo racional-legal, a administração pública é vista como instrumento técnico: busca os meios mais eficientes para atingir fins definidos pela política, separando política e administração. Foco em valores societários, compreensão fenomenológica e critérios como liberdade e justiça (B, D, E) caracterizam abordagens críticas e do novo serviço público.",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
+  "hash": "2b702d81e56bc298f102fc5dda68b067",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Uma administração atrelada a trocas políticas, que serve à formação das elites e não a fins administrativos, corresponde ao Estado oligárquico e patrimonial, em que o público se confunde com o privado. O modelo autoritário-burocrático (A) e o profissional pós-burocrático (D) supõem uma burocracia com outra lógica, e o Estado empreendedor e regulador (E) é próprio da Nova Gestão Pública.",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
+ },
+ {
   "hash": "8216acfe3dbef716d3da9729bcee8e91",
   "correta": 4,
   "explicacao": "Gabarito: E. Pela NBC TA 530, quanto menor o risco de amostragem que o auditor aceita, maior deve ser a amostra. O risco de amostragem pode ser reduzido, mas não eliminado (A); a definição da amostra considera a finalidade do procedimento e as características da população, não o orçamento (B); a escolha entre amostragem estatística e não estatística é questão de julgamento, não do tamanho (C); e todas as unidades devem ter chance de seleção (D)."
@@ -17827,31 +17988,6 @@
   "assunto": "Auditoria governamental"
  },
  {
-  "hash": "df1af608b410fc6520559fface23a8dc",
-  "materia": "Administração Geral",
-  "assunto": "Governança pública"
- },
- {
-  "hash": "73c4482e536bbcf3d06d18b45a2a66b5",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "6ae78aa659d4c545f2b286c643cc5fd0",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "aa0c40c8da30deb01605965452a8461b",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "e19e3ee876f1c728c6ae0ef61ab78b35",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
   "hash": "c0de42ee65430863e89c2a3559addf6e",
   "materia": "Língua Portuguesa",
   "assunto": "Interpretação de texto",
@@ -17859,74 +17995,9 @@
   "ativa": true
  },
  {
-  "hash": "0a6c8643567326fa77445c0b62e685aa",
-  "materia": "Administração Geral",
-  "assunto": "Administração da produção"
- },
- {
-  "hash": "852623cbf694df2f4ab585aa1a924dd2",
-  "materia": "Administração Geral",
-  "assunto": "Teorias da administração"
- },
- {
-  "hash": "57dde3ff447fab7964ab20dc7b491ed8",
-  "materia": "Administração Geral",
-  "assunto": "Gestão de processos e qualidade"
- },
- {
-  "hash": "96cff7252592d99f3b2ca2f29ef2414c",
-  "materia": "Administração Geral",
-  "assunto": "Planejamento estratégico"
- },
- {
-  "hash": "33b84ed0a7906eb88c2f3014bac4eb85",
-  "materia": "Administração Geral",
-  "assunto": "Comportamento organizacional"
- },
- {
-  "hash": "0019ef9d0c7bcdd2535d6243f938a951",
-  "materia": "Administração Geral",
-  "assunto": "Gestão de pessoas"
- },
- {
-  "hash": "4d24c126a2aa34816678d53f4291db7e",
-  "materia": "Administração Geral",
-  "assunto": "Gestão de pessoas"
- },
- {
-  "hash": "84cc0638579ab1e5995adf9fe5606961",
-  "materia": "Administração Geral",
-  "assunto": "Administração de materiais"
- },
- {
-  "hash": "f1db8367c49ef22fd4a585f3e5d6af2d",
-  "materia": "Administração Geral",
-  "assunto": "Administração de materiais"
- },
- {
-  "hash": "1f8fabfe0f578cc832dc50a99e60c166",
-  "materia": "Administração Geral",
-  "assunto": "Administração de materiais"
- },
- {
   "hash": "d9c55a2baf8c0ccbb0ca0ace4716c01d",
   "materia": "Contabilidade de Custos",
   "assunto": "Contabilidade de custos"
- },
- {
-  "hash": "8946b814bed66fd11d40af0e282bf0eb",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "d137cbacd3bcd44f5a2c8d69679343e8",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
- },
- {
-  "hash": "2b702d81e56bc298f102fc5dda68b067",
-  "materia": "Administração Geral",
-  "assunto": "Administração pública"
  },
  {
   "hash": "9d537aa3000d0262edbde7d6d68659c2",
