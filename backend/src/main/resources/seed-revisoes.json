@@ -5162,6 +5162,14 @@
   "ativa": false
  },
  {
+  "hash": "11980dc2ffacab4da187db8af0cbe5ff",
+  "ativa": false
+ },
+ {
+  "hash": "9508fae4f483d3404f8045c01b6146ed",
+  "ativa": false
+ },
+ {
   "hash": "e388f0f3f0cb40a089ef83e1401dde2e",
   "correta": 4,
   "explicacao": "Gabarito: E. O planejamento da auditoria serve para o auditor conhecer a natureza das operações e do negócio da entidade e, com isso, definir o alcance, a época e a direção do trabalho (NBC TA 300). Avaliar distorções identificadas ou não corrigidas (C, D) e decidir a forma da opinião (A) são etapas de execução e conclusão; a comunicação com a governança (B) é consequência, não o objetivo central do planejamento."
@@ -23026,6 +23034,355 @@
   "hash": "6172142f218e2dbcdb57317832bd211d",
   "correta": 3,
   "explicacao": "Gabarito: D. Mesclar células une as células selecionadas em uma única célula maior, que exibe apenas um valor — o da célula superior esquerda (D). Não combina formatos (A), não desenha linhas de grade (B), não ordena (C) nem apenas uniformiza a formatação (E)."
+ },
+ {
+  "hash": "7a5e993715bb1f57a1884cbc257ba666",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O trecho B reúne o maior número de adjetivos: \"amplas\", \"talhadas\" (particípio com valor adjetivo), \"fácil\", \"fechado\", \"raivoso\" e \"dilaceradores\". Os demais têm bem menos: A tem \"rústica\"; C, \"vistoso\" e \"garranchentas\"; D, \"desinsofrido\", \"largas\", \"russilhonas\" e \"encarnado\"; E, \"enormes\", \"flexíveis\", \"jovial\" e \"forte\"."
+ },
+ {
+  "hash": "304638a422dcaaf6e95f733393899af6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O primeiro parágrafo descreve o cenário (noite fria de lua cheia, estrelas, cidade quieta, silêncio, ar leve), com verbos no imperfeito que indicam estado. O segundo narra ações do personagem, que se prepara para correr até a igreja e recebe ordens do coronel. Logo, descritivo e narrativo (B).",
+  "enunciado": "Leia o segmento inicial da Trilogia O Tempo e o Vento, do escritor gaúcho Érico Veríssimo.\n\nEra uma noite fria de lua cheia. As estrelas cintilavam sobre a cidade de Santa Fé, que de tão quieta e deserta parecia um cemitério abandonado. Era tanto o silêncio e tão leve o ar, que se alguém aguçasse o ouvido talvez pudesse até escutar o sereno na solidão.\n\nAgachado atrás dum muro, José Lírio preparava-se para a última corrida. Quantos passos dali até a igreja? Talvez uns dez ou doze, bem puxados. Recebera ordens para revezar o companheiro que estava de vigia no alto duma das torres da matriz. “Tenente Liroca”, dissera-lhe o coronel, havia poucos minutos, “suba pro alto do campanário e fique de olho firme no quintal do sobrado. Se alguém aparecer pra tirar água do poço, faça fogo sem piedade.”\n\nA tipologia textual predominante no primeiro e no segundo parágrafo é, respectivamente,"
+ },
+ {
+  "hash": "d1ce757577039a5c5f52d047120960b2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Passando o trecho para o presente, \"Era\" vira \"É\", \"aguçasse\" (pretérito imperfeito do subjuntivo) vira \"aguça\" e \"pudesse\" vira \"possa\": \"É tanto o silêncio [...] que se alguém aguça o ouvido talvez possa até escutar\" (C). A e D mantêm \"Era\"; B mantém \"aguçasse\"; E usa \"aguce\" e \"pode\", que não combinam com \"se\" e \"talvez\"."
+ },
+ {
+  "hash": "d2f2037cb20c881fce03daf20f34b93a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Em E, o modificador (\"pela TV\") está junto do termo a que se refere (\"a notícia dada\"), sem ambiguidade. Nas demais o modificador está mal colocado: em A não se sabe se o médico disse frequentemente ou se o colírio deve ser posto frequentemente; em B, se a pressa é de atender ou de tocar; em C, se o útil é a ferramenta ou o amigo; em D, quem está de boca aberta (o menino, o cachorro ou o dono)."
+ },
+ {
+  "hash": "fb2ba1d70c81184ccd84677dfcbc89ca",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Ordem direta é sujeito + verbo + complementos + adjuntos: \"Francisco, filho do porteiro, entregou o dinheiro que levava para um morador de rua\" (A). Em B o advérbio abre a frase; em C e E há adjunto intercalado entre verbo e objeto ou entre sujeito e verbo; em D o objeto vem antes do sujeito."
+ },
+ {
+  "hash": "9d63c2fb8723d1ab454064240208aa89",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Em A, o segundo \"o operário\" simplesmente desaparece: é a omissão (elipse) do termo repetido. Nas demais a repetição foi evitada por substituição: pelo nome civil (B), pela sigla (C), por nominalização, \"fácil\" > \"a facilidade\" (D), e por expressão equivalente, \"ideias da Bíblia\" > \"ideias religiosas\" (E)."
+ },
+ {
+  "hash": "c4b4bca31a5fbbb4e39b6a191619807b",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Em C, \"enjoado\" logo depois de \"passageiro\" pode indicar o estado dele naquele momento (abandonou a viagem por estar enjoado) ou uma característica (o passageiro chato); deslocar a palavra (\"Enjoado, o passageiro abandonou a viagem\") desfaz a dúvida, de modo que a ambiguidade vem da colocação (C). Nas demais a causa é outra: o nome \"nomeação\" pode ter o Ministro como agente ou paciente (A), \"casar-se\" pode ser recíproco ou não (B), e o pronome relativo tem dois antecedentes possíveis (D, E)."
+ },
+ {
+  "hash": "4e1952fc3a2f31316632e3a6732efaf8",
+  "correta": 3,
+  "explicacao": "Gabarito: D. \"De todo dia\" equivale a \"cotidianas\" (D). As outras trocas falham: \"sem qualquer reação\" seria \"inerte\", não \"inativo\" (A); o que é do Nordeste é \"nordestino\", não \"nortista\" (B); acordos entre Japão e Brasil são \"nipo-brasileiros\", pois \"sino\" se refere à China (C); e o que está \"por um fio\" é \"iminente\", não \"eminente\" (E)."
+ },
+ {
+  "hash": "dfeec5bf25b01ad22c3da120b31bee2c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. \"Pelo aspecto emocional\" equivale a \"afetivamente\" (D). \"Muitas vezes\" não significa \"diariamente\" (A); \"sem que se entendesse a razão\" seria \"inexplicavelmente\", não \"racionalmente\" (B); \"sem dizer nada\" é \"silenciosamente\", e \"tacitamente\" significa \"de modo implícito\" (C); \"sem estudo aprofundado\" seria \"superficialmente\", não \"imperceptivelmente\" (E)."
+ },
+ {
+  "hash": "f4e677c9ae32c5983e58fc6c943d41d0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Enxame é o coletivo de abelhas; a relação se repetiria com \"constelação está para estrelas\", e não para céu, que é o lugar onde elas aparecem (E). As demais mantêm a relação: problema e quem o resolve (A), parte inicial e todo (B), sentido e órgão (C), opostos (D)."
+ },
+ {
+  "hash": "8f58f3bc1ec9ee4ffc737974b639a953",
+  "correta": 0,
+  "explicacao": "Gabarito: A. \"Meter a mão na massa\" vem do trabalho manual de quem prepara massa, como o pedreiro ou o padeiro, e não tem relação com o sociólogo (A). As demais associações são adequadas: a \"colher de chá\" ao remédio dado por médicos e enfermeiros (B), a \"lona\" ao pneu gasto do mecânico (C), o \"cru\" ao cozinheiro (D) e \"apagar o fogo\" ao bombeiro (E)."
+ },
+ {
+  "hash": "b61bd15095bb8b014ac381b7b854a9a4",
+  "correta": 4,
+  "explicacao": "Gabarito: E. \"Acumular\" riqueza (reunir progressivamente) é mais preciso que \"amontoar\" (pôr em monte, desordenadamente), por isso o primeiro termo é o melhor em E. Nas outras frases o segundo termo é mais adequado: \"abster-se\" de bebida (A), \"recuperar\" as forças, já que \"reaver\" se aplica a bens (B), \"exibir\" joias valiosas (C) e \"imaginação\" nos romances de terror (D)."
+ },
+ {
+  "hash": "2d151fbe4448e96c668c43fb4e63c02d",
+  "correta": 1,
+  "explicacao": "Gabarito: B. \"Cerca de\" significa aproximadamente: \"cerca de cinco mil assistentes\" está correto (B). Em A deveria ser \"cerca de cinquenta\"; em C, de distância, \"A cerca de dez ou oito léguas\"; em D, \"reflexão acerca das condições\" (a respeito de); em E, \"rampa de cerca de vinte graus\". \"Há cerca de\" indica tempo decorrido.",
+  "enunciado": "Os parônimos trazem problemas a quem escreve, pois são palavras de grafia semelhante, mas de significados distintos. É o caso de “cerca de”, “acerca de” e “há cerca de”. O uso adequado desses termos ocorre quando cada um deles é empregado de acordo com o seu sentido próprio. A esse respeito, leia as frases a seguir, extraídas do livro Os Sertões, de Euclides da Cunha, e assinale a opção em que um desses parônimos foi usado corretamente."
+ },
+ {
+  "hash": "fa5c0edb4c8daa4b34967ca2d9716445",
+  "correta": 0,
+  "explicacao": "Gabarito: A. \"Costumar\" significa ter o hábito de; \"acostumar\" significa habituar alguém ou habituar-se a algo. Em A, o personagem tinha o hábito de ficar na charutaria, então o correto seria \"costumava ficar\". Em B, C e E \"costumava\" está correto, e em D \"a tudo se acostuma\" (habitua-se) também.",
+  "enunciado": "Leia as frases a seguir, retiradas do romance O Cortiço, de Aluísio Azevedo, e assinale a que apresenta a troca indevida entre os verbos “costumar” e “acostumar”."
+ },
+ {
+  "hash": "6e758f11b228384c9826abb163de4712",
+  "correta": 3,
+  "explicacao": "Gabarito: D. \"Aonde\" é usado com verbos de movimento que pedem a preposição \"a\": quem vai, vai a algum lugar. Em D, \"onde ela gostaria de ir\" deveria ser \"aonde ela gostaria de ir\". Nas demais não há movimento (\"põe\", \"há\", \"estiver\", \"ficou firme\"), e \"onde\" está correto."
+ },
+ {
+  "hash": "880052abd95708df8e332fa66d3c449b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Em \"lugar de encontro favorito\", o adjetivo parece qualificar \"encontro\", quando se refere a \"lugar\"; deslocá-lo (\"lugar favorito de encontro\") é necessário para a clareza (D). Nas outras alternativas a mudança é apenas estilística, sem ganho de clareza."
+ },
+ {
+  "hash": "1adb31fd3f28dd5ce8be8e230061d1aa",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O passado narra a entrevista, fato anterior ao momento em que o cronista escreve (\"A moça era bonita [...] me perguntou\"); o presente expressa verdades permanentes ou habituais sobre a criação da crônica (\"Qualquer coisa pode originar uma crônica\", \"Acontece muito\"), o que corresponde a C. Não são eventos simultâneos (A), e o presente não indica processo em curso (E)."
+ },
+ {
+  "hash": "a09b14a2ee253f4a9395b1d6db87af6f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Em frases como \"Você chama e elas não se aproximam\" e \"Você espreme o cérebro e não pinga nada\", \"você\" não designa o leitor nem a repórter, mas qualquer pessoa: é um sujeito genérico, que indetermina o agente (D). Não há convocação do leitor (A), nem hierarquia (B), nem simulação da entrevista (E)."
+ },
+ {
+  "hash": "bdd13c575cb0f00d6194876d05b0a840",
+  "correta": 1,
+  "explicacao": "Gabarito: B. \"Se chamava\" e \"me perguntou\" têm o pronome antes do verbo (próclise) sem palavra atrativa que o justifique; a norma tradicional pediria \"chamava-se\" e \"perguntou-me\". É um uso informal, comum no português do Brasil (B). Não há ênclise (A, D), e a conjunção \"e\" não atrai o pronome (E)."
+ },
+ {
+  "hash": "dee37fa5cbe50493ec0cb365a32a164a",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No sentido de \"existir\", \"haver\" é impessoal: não tem sujeito e fica sempre na 3ª pessoa do singular (C). \"Um assunto\" é objeto direto, não sujeito (A, D), e não há ideia de tempo decorrido (E)."
+ },
+ {
+  "hash": "df83e6decbb51ca2c516b366fe665621",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A pontuação com períodos curtos é marca de estilo e de ritmo coloquial, e não indica um leitor apressado e alheio à literatura, nem é estratégia argumentativa do texto (A). As outras estão presentes: o exemplo da entrevista (B), a aproximação com o cotidiano (C), a ironia final de quem critica o parágrafo de introdução (D) e o tom descontraído que cria cumplicidade com o leitor (E)."
+ },
+ {
+  "hash": "9a83d9c4e1b99463c5e613850fadae07",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Sem vírgulas, \"que se respeite\" é oração adjetiva restritiva: limita a afirmação aos cronistas que se respeitam, os quais não podem recorrer ao truque da falta de assunto (E). A, B e D tratam a oração como se se referisse a todos os cronistas (o que seria a explicativa), e C inverte o sentido (\"pode\" em vez de \"não pode\").",
+  "enunciado": "Atenção: o texto a seguir deve ser usado para responder às próximas nove questões. Nasce uma crônica A moça era bonita, se chamava Fabíola e me perguntou como nascia uma crônica. Entre outras coisas. Ela era repórter do jornal da universidade de Ouro Preto e estava me entrevistando, uma tarefa que eu não desejo a ninguém, enquanto uma câmera de TV gravava tudo. Dei a resposta de sempre. Qualquer coisa pode originar uma crônica. Às vezes, há um assunto em evidência que você é obrigado a comentar. Às vezes, é uma coisa, assim, impressionista; às vezes, é pura invenção, uma frase que sugere uma história, ou um cheiro no ar, ou um incidente banal... Os mistérios, enfim, da criação. Etcetera, etcetera. Não há vezes em que as ideias simplesmente não vêm? Há, há. Acontece muito. Com os anos, as ideias parecem que vão ficando cada vez mais longe, enquanto o seu poder de convocá-las diminui. Você chama e elas não se aproximam. Você grita por socorro e elas continuam longe, lixando as unhas. Você espreme o cérebro e não pinga nada. E hoje nenhum cronista que se respeite pode recorrer ao velho truque de, não tendo assunto, escrever sobre a falta de assunto. Ou desperdiçar papel caro e o tempo do leitor com um parágrafo inteiro só de introdução. VERISSIMO, Luis Fernando. \"Nasce uma crônica\". São Paulo. O Estado de São Paulo, caderno 2, p. 49, 01/05/2003. Leia o trecho a seguir. “E hoje nenhum cronista que se respeite pode recorrer ao velho truque de, não tendo assunto, escrever sobre a falta de assunto”. Assinale a afirmativa correta sobre o trecho sublinhado"
+ },
+ {
+  "hash": "110ef1800c10dec9d8b03eb26cbc7b1f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. \"Pinga\" é formada pelo radical \"ping-\" e pela vogal temática \"-a\" (1ª conjugação). No presente do indicativo, 3ª pessoa do singular, as desinências modo-temporal e número-pessoal são zero (C). Há vogal temática (A), o radical não marca tempo e modo (B), e a forma é de 3ª pessoa do indicativo (D, E)."
+ },
+ {
+  "hash": "75ee519bc878b1c45385bd5e840ae5d6",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo Acordo Ortográfico de 1990, os ditongos abertos \"éi\" e \"ói\" das palavras paroxítonas deixaram de levar acento: \"ideia\", \"ideias\", \"assembleia\" (A). \"Ideias\" não é proparoxítona (B, D), não termina em hiato (C), e o ditongo aberto fica na penúltima sílaba, não no fim da palavra (E)."
+ },
+ {
+  "hash": "b2a5d41074b0d18317b5d3caa622e644",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O cronista trata com humor e ironia a dificuldade de encontrar assunto: as ideias ficam \"longe, lixando as unhas\", o cérebro espremido \"não pinga nada\" (B). O texto não faz apelo aos cronistas (A), não critica o gênero (C, D) e não pretende enaltecer os cronistas (E)."
+ },
+ {
+  "hash": "ac4b7e0ae7abbe3d05201f6fc6099937",
+  "correta": 1,
+  "explicacao": "Gabarito: B. \"Todo juiz deve fundamentar suas decisões\" afirma a propriedade para todos os elementos do domínio (os juízes): é quantificação universal (B). As demais afirmam a existência de pelo menos um caso (\"há\", \"existe\", \"em certos casos\", \"algumas\"), o que corresponde ao quantificador existencial."
+ },
+ {
+  "hash": "4e0b13a218afcfcfe69aa5a72bd02596",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Proposição é sentença declarativa que pode ser julgada verdadeira ou falsa. I é pergunta e II é ordem, e nenhuma das duas admite valor lógico; só III é declarativa, sendo proposição (E)."
+ },
+ {
+  "hash": "a850c2a65a8d120eabe54e761b5710a6",
+  "correta": 3,
+  "explicacao": "Gabarito: D. \"Se, e somente se\" expressa a bicondicional (p ↔ q): o advogado defende o cliente exatamente quando o cliente segue as orientações (D). A condicional (B) seria apenas \"se... então\", sem a recíproca."
+ },
+ {
+  "hash": "d45b5b561860a21482ad2b9914a10683",
+  "correta": 2,
+  "explicacao": "Gabarito: C. As duas sequências têm cinco ações paralelas. Em I, \"modifica a consistência do solo\" é a ação de alterar o meio em que o rio corre; em II, a ação equivalente é \"altera a rotina do fórum\" (C). As outras expressões correspondem a outros elementos de I: \"despachos sucessivos\" à \"umidade contínua\" (prolongar-se), \"arquivos reservados\" aos \"lençóis ocultos\" (concentrar-se) e \"movimentações judiciais\" às \"fendas da rocha\" (irromper/emergir)."
+ },
+ {
+  "hash": "3cf77d97a52a271d4b783048c94ae53f",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Consumo novo = 3.600 × 0,75 = 2.700 folhas/mês. Estoque ideal = 2 × 2.700 = 5.400; com a margem de 10%, 5.400 × 1,1 = 5.940. Como já há 390 folhas, será preciso comprar 5.940 − 390 = 5.550 (B)."
+ },
+ {
+  "hash": "477a3eeac5fc604ce0ec6548504d49ae",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O comentarista conclui que, por ter vindo depois das faixas exclusivas, a piora do trânsito foi causada só por elas, ignorando outros fatores: é a falácia da falsa causa (post hoc) (B). Não há generalização para outras cidades (A), apelo à tradição (C), dilema (D) ou conclusão pressuposta nas premissas (E)."
+ },
+ {
+  "hash": "bdc2bae9822380fb9d89c564a0fd7171",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O raciocínio tem a forma \"se p, então q; não q; logo, não p\" (modus tollens), um argumento dedutivo válido: a conclusão decorre necessariamente da estrutura das premissas (E). A erra ao falar em conclusão que \"parece\" verdadeira e ao confundir validade com veracidade; B, C e D descrevem raciocínios não dedutivos."
+ },
+ {
+  "hash": "df66ed5e21a473d9b0690145d1ae1949",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Uma condicional só é falsa com antecedente verdadeiro e consequente falso. Assim, José é alto, e \"Maria é alta ou Pedro é alto\" é falsa, o que exige que os dois componentes da disjunção sejam falsos: Maria não é alta e Pedro não é alto (C)."
+ },
+ {
+  "hash": "98ca204294e5d15c3398d8144c2a804b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. \"Se G, então (R ou I)\" equivale a \"não G ou R ou I\". A alternativa B, \"se não R, então (não G ou I)\", também equivale a \"R ou não G ou I\", logo é equivalente (B). A inverte a condicional sem garantir equivalência; C, D e E trocam a disjunção por conjunção ou alteram as posições."
+ },
+ {
+  "hash": "24f84bd96af74aaf480fa2686823d812",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O jogador de basquete é mais novo que o gaúcho e que o paulista, então é o carioca, e o carioca é o mais novo. Como o paulista não é o mais velho, o gaúcho é o mais velho e o paulista é o do meio. O futebol é mais novo que o tênis, então o gaúcho joga tênis e o paulista, futebol: o gaúcho é o jogador de tênis (C)."
+ },
+ {
+  "hash": "7718b1220d4d98f645c8c69f838c99e7",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Suponha que Ramiro goste de alface. Pela 2ª premissa, ele gostaria de churrasco; pela 1ª, gostar de churrasco implica não gostar de alface, o que é contradição. Logo, ele não gosta de alface (A). As premissas não permitem concluir nada sobre chimarrão nem sobre churrasco."
+ },
+ {
+  "hash": "3c65b1fc787e50f4fb235f713c48969d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Com 6 saltos, sendo L os longos (2 m) e 6 − L os curtos (1 m), a distância é 6 + L. Para que 6 + L > 9, L > 3, ou seja, pelo menos 4 saltos longos (E). B e D descrevem só um dos casos possíveis (L = 5 ou L = 4)."
+ },
+ {
+  "hash": "ff0599fbfe3b6d512701f56151062b7b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. TIJUCA tem 3 consoantes (T, J, C) e 3 vogais (I, U, A). Permutam-se as consoantes (3! = 6), o que cria 4 espaços entre e ao lado delas; as vogais ocupam 3 desses espaços, cada uma em um, de modo ordenado: 4 × 3 × 2 = 24. Total: 6 × 24 = 144 (D)."
+ },
+ {
+  "hash": "ffc17927f9e78c69264829b913292077",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Norma fica em casa se sair cara duas vezes (1/2 × 1/2 = 1/4) e o dado der par ou maior que 4, isto é, 2, 4, 5 ou 6 (4/6 = 2/3). P(casa) = 1/4 × 2/3 = 1/6. Logo P(praia) = 1 − 1/6 = 5/6 (E)."
+ },
+ {
+  "hash": "18cde05f5b9374e499a91cf6de28977c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Há 8 + 7 + 5 = 20 bolas, das quais 8 + 5 = 13 não são amarelas (brancas ou vermelhas). P = 13/20 = 0,65 = 65% (C). Outra forma: P(amarela) = 7/20 = 35%, e o complementar é 100% − 35% = 65%."
+ },
+ {
+  "hash": "6832b6b4847216804f7728153906cbed",
+  "correta": 2,
+  "explicacao": "Gabarito: C. \"Todo deputado conhece bem a língua\" equivale a \"se é deputado, então conhece bem a língua\", cuja contrapositiva é \"se não conhece bem a língua, então não é deputado\" (C). A e B são a recíproca e a inversa, que não são equivalentes; D contradiz a premissa; E afirma que só deputados conhecem a língua."
+ },
+ {
+  "hash": "84ae07e3a76f45eeb7d6d867567eaeb3",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo princípio da casa dos pombos, distribuindo 50 lançamentos entre 6 números, algum número aparece pelo menos ⌈50/6⌉ = 9 vezes, pois 6 × 8 = 48 < 50 (E). C é impossível, já que 50 não é múltiplo de 6; A, B e D são apenas possíveis, não necessárias."
+ },
+ {
+  "hash": "c01bfbe3286e06641c8b8ff6c72bac9e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Sejam x os atletas em cada um dos três pares de esportes. Então 40 = 8 + 7 + 4 + 3x, logo x = 7. Natação = só N + (F e N) + (V e N) = 4 + 7 + 7 = 18 (A)."
+ },
+ {
+  "hash": "24beff2c5314de3811da4656e6a06ec7",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Há 50 − 28 = 22 mulheres; como 7 delas não falam inglês, 15 falam. Dos 32 que falam inglês, 32 − 15 = 17 são homens (B)."
+ },
+ {
+  "hash": "5418324492288820ee94b0988085e0e3",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Elias está em 1 ou 2, e Carla no dobro: 2 ou 4. Se Elias estivesse em 2, Carla iria para 4 e Bruno, que ocupa posição par, ficaria sem lugar. Logo Elias = 1, Carla = 2 e Bruno = 4. Alice não está no centro, então fica em 5, e Dário ocupa a posição 3 (C)."
+ },
+ {
+  "hash": "4a1763f47d9eef66442408c7b1a471d7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Consomem T: 150 − 65 = 85; consomem Y: 150 − 55 = 95. Como T + Y conta duas vezes quem consome ambas, 85 + 95 = 60 + 2 × ambas, logo ambas = 60 (D). Confere: 60 + 60 + 30 que não consomem nenhuma = 150."
+ },
+ {
+  "hash": "c5756976bd227c3844a37f801b757355",
+  "correta": 2,
+  "explicacao": "Gabarito: C. P(homem de A e mulher de B) = 8/10 × 5/12 = 40/120; P(mulher de A e homem de B) = 2/10 × 7/12 = 14/120. Soma: 54/120 = 45% (C)."
+ },
+ {
+  "hash": "e69e39f72ac929a8391c5a42f3ccf392",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A soberania é fundamento da República (art. 1º, I, da CF), ao lado da cidadania, da dignidade da pessoa humana, dos valores sociais do trabalho e da livre iniciativa e do pluralismo político (E). Cooperação entre os povos, solução pacífica dos conflitos, não intervenção e defesa da paz são princípios das relações internacionais (art. 4º)."
+ },
+ {
+  "hash": "52361e36b41cd6014600bcacdc7ed384",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 109, § 5º, da CF, nas hipóteses de grave violação de direitos humanos, o Procurador-Geral da República pode suscitar, perante o Superior Tribunal de Justiça, o incidente de deslocamento de competência para a Justiça Federal (D)."
+ },
+ {
+  "hash": "350ebd9f1eb3980c16f5bae5019746eb",
+  "correta": 0,
+  "explicacao": "Gabarito: A. As três afirmativas são falsas (A). A empresa pública é pessoa jurídica de direito privado, embora integre a Administração Indireta; sua criação é descentralização (outra pessoa jurídica), e não desconcentração; e ela é instituída mediante autorização em lei específica (art. 37, XIX, da CF), não por decreto."
+ },
+ {
+  "hash": "3b1f22bbdb95ff980f1ca9f3224e264e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Só a II está correta (B): o Regimento Interno do TJ-RS atribui ao Órgão Especial deliberar sobre as propostas orçamentárias do Poder Judiciário. A III erra porque a ordenação dos trabalhos do Órgão Especial segue a antiguidade, e não o merecimento; e a I não reproduz a regra regimental sobre a composição e a substituição do Presidente."
+ },
+ {
+  "hash": "b350d45beb46f66fc64cb79654b60ac6",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A primeira é falsa: pelo art. 17, § 2º, da Lei 14.133/2021, as licitações são preferencialmente eletrônicas, admitida a presencial se motivada. A segunda é verdadeira (art. 17, § 4º). A terceira é falsa: na forma presencial a sessão \"deverá ser gravada em áudio e vídeo\" (§§ 2º e 5º), e não \"poderá, a critério da Administração\". Sequência F – V – F (A)."
+ },
+ {
+  "hash": "4bbd82a6c9e1935d1a09eda459217f2d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I e III reproduzem o Estatuto dos Servidores do RS (LC 10.098/1994): a indicação do órgão observa as atribuições do cargo, as atividades da repartição e as características do servidor, e nos cargos em comissão e funções gratificadas a lotação está no próprio ato. II está errada porque a lotação e a relotação podem ocorrer de ofício ou a pedido do servidor. Correto: I e III (D)."
+ },
+ {
+  "hash": "1e8494d42fd3a4a4e3f9ba0674175471",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 12, I, \"b\", da CF, é brasileiro nato o nascido no estrangeiro de pai ou mãe brasileiros, desde que qualquer deles esteja a serviço da República Federativa do Brasil. Maria está a serviço do Brasil, então João é brasileiro nato, sem necessidade de registro ou residência (E)."
+ },
+ {
+  "hash": "8185807486da74afb15364514eff105c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 102, I, \"c\", da CF, o STF processa e julga, nas infrações penais comuns, os chefes de missão diplomática de caráter permanente (D). Como os fatos têm relação com o cargo e João ainda o ocupa, o foro se mantém mesmo diante da restrição fixada pelo STF na AP 937."
+ },
+ {
+  "hash": "6c51c233d15e2c0117d78fbd2bc95953",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I e II reproduzem o Código de Ética dos servidores do TJ-RS: o Código fica disponível nas unidades de 1º e 2º graus e na intranet e internet, e o compromisso de observá-lo integra o termo de posse e os contratos de estágio e de prestação de serviços. III está errada porque o Código não impõe aos gestores reuniões e palestras mensais. Correto: I e II (D)."
+ },
+ {
+  "hash": "8fd3e8a5b6867c3d1fdd589d48639e7d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. I está correta (art. 24 da Lei 9.784/1999: cinco dias, salvo força maior) e II também (art. 23: dias úteis, no horário normal da repartição). III está errada: o parágrafo único do art. 23 diz que os atos já iniciados serão concluídos \"depois do horário normal\", e não no dia seguinte. Correto: I e II (D)."
+ },
+ {
+  "hash": "59b63d874b06eee6a7e83aabed4293ed",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A primeira é verdadeira (art. 27, § 1º, da CF) e a segunda também (art. 27, § 3º). A terceira é falsa: o § 4º diz que \"a lei disporá sobre a iniciativa popular no processo legislativo estadual\", isto é, lei ordinária, e não complementar. Sequência V – V – F (B)."
+ },
+ {
+  "hash": "365c4ed4dadf688c75f790799be1fc41",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 128, § 5º, II, \"d\", da CF veda ao membro do MP exercer, ainda que em disponibilidade, qualquer outra função pública, \"salvo uma de magistério\". Por isso B, que proíbe também o magistério, não é vedação. As demais estão nas alíneas \"a\" (honorários e custas), \"c\" (sociedade comercial), \"e\" (atividade político-partidária) e \"b\" (advocacia)."
+ },
+ {
+  "hash": "bbd8db573d9308a8cfb171fd77c210f0",
+  "correta": 3,
+  "explicacao": "Gabarito: D. As três são verdadeiras e reproduzem a Lei 14.133/2021: a arbitragem será sempre de direito e observará a publicidade (art. 152); os contratos podem ser aditados para adotar os meios alternativos (art. 153); e a escolha de árbitros, colegiados e comitês observará critérios isonômicos, técnicos e transparentes (art. 154). Sequência V – V – V (D)."
+ },
+ {
+  "hash": "751336a1a02b7fc510609ca678810b93",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Permitir o uso de veículos públicos em serviço particular é ato que causa prejuízo ao erário (art. 10, XIII, da Lei 8.429/1992). Entre as sanções do art. 12, II, está a perda dos bens ou valores acrescidos ilicitamente, \"se concorrer esta circunstância\" (B). Os prazos de 14 anos (A, D) são do art. 9º; a multa de até 24 vezes a remuneração (C) é do art. 11; e a lei não prevê \"suspensão da função pública\" (E)."
+ },
+ {
+  "hash": "2d8ae9aa1ee68f0acd57f2bfe6644029",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A idade mínima para deputado estadual é de 21 anos, e não 30 (art. 14, § 3º, VI, \"c\", da CF); 30 anos é a exigência para governador. As demais são condições de elegibilidade previstas no § 3º: nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento eleitoral e domicílio eleitoral na circunscrição."
+ },
+ {
+  "hash": "92ab645e20026e1608c505b966c87f48",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 58, § 3º, da CF, as CPIs são criadas mediante requerimento de um terço dos membros, para apuração de fato determinado e por prazo certo, e suas conclusões são encaminhadas ao Ministério Público para promover a responsabilidade civil ou criminal (D). A CF não exige metade dos membros nem fixa prazo de 180 ou 360 dias, e o destinatário não é a Polícia Federal."
+ },
+ {
+  "hash": "4a4dfa14429551095dd21c468dd4c0c1",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O Power Automate trabalha com três tipos de fluxo: fluxos da nuvem (automatizados, instantâneos e agendados), fluxos da área de trabalho (automação robótica de processos em computador local) e fluxos do processo empresarial (C). As demais listas misturam nomes inexistentes ou subtipos de fluxo da nuvem."
+ },
+ {
+  "hash": "23fa299bff2c15d97e796e79516fa41c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pharming é o redirecionamento do usuário para um site falso mesmo quando ele digita o endereço correto, por envenenamento de DNS ou alteração do arquivo hosts, como no caso (C). Typosquatting explora erro de digitação no endereço (A); tabnabbing troca o conteúdo de uma aba inativa (B); worm se propaga sozinho pela rede (D); bot é máquina controlada remotamente (E)."
+ },
+ {
+  "hash": "663aa2ac8f0d54a891ea40f175c4f526",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Só o primeiro passo está correto: no Chrome, abre-se o menu Mais (três pontos) e entra-se em Configurações. A página \"Cookies de terceiros\" só controla o bloqueio, e a exclusão é feita em \"Excluir dados de navegação\", marcando \"Cookies e outros dados do site\", sem botão \"Salvar\" e sem precisar reiniciar o navegador. Sequência V – F – F (C)."
+ },
+ {
+  "hash": "c62e206d3e63237ce7af79d840ecc41a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. E está incorreta: a LGPD não exige requerimento registrado em cartório, e o acesso aos dados é pedido ao controlador, mediante requerimento expresso do titular ou de seu representante legal (art. 18). As demais reproduzem a lei: objetivo da LGPD (art. 1º), livre acesso (art. 9º), relatório de impacto exigido pela ANPD (art. 38) e dados em formato interoperável no poder público (art. 25)."
+ },
+ {
+  "hash": "c82404f7d40dbc33da87e18bf27a8e70",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Só a II está correta (B): a banda baixa opera abaixo de 1 GHz, perto das faixas do 4G, a média ocupa a faixa de 1 a 6 GHz, e a latência do 5G é bem menor que a do 4G. A I erra ao dividir o 5G em quatro bandas (o usual são três: baixa, média e alta). A III erra nas faixas, pois a banda alta (ondas milimétricas) fica acima de 24 GHz."
+ },
+ {
+  "hash": "f2216805cb241be0344b10da396e8ee8",
+  "correta": 4,
+  "explicacao": "Gabarito: E. FLAC é codec de áudio sem perdas e H.263 é codec de vídeo (E). DV e VC-1 são ambos de vídeo (A); AAC é áudio e M4A é contêiner de áudio (B); 3GP é contêiner de vídeo e WAV é áudio, na ordem trocada (C); MP3 e AMR são ambos de áudio (D)."
  },
  {
   "hash": "49f989576b30d52d828f4cc647aa1a3b",
