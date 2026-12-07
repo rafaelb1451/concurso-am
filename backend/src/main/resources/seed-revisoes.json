@@ -5110,6 +5110,14 @@
   "ativa": false
  },
  {
+  "hash": "57dbc55822f9bd53e8362b757959411c",
+  "ativa": false
+ },
+ {
+  "hash": "716d7946d900d7066857bc5cee1ca381",
+  "ativa": false
+ },
+ {
   "hash": "e388f0f3f0cb40a089ef83e1401dde2e",
   "correta": 4,
   "explicacao": "Gabarito: E. O planejamento da auditoria serve para o auditor conhecer a natureza das operações e do negócio da entidade e, com isso, definir o alcance, a época e a direção do trabalho (NBC TA 300). Avaliar distorções identificadas ou não corrigidas (C, D) e decidir a forma da opinião (A) são etapas de execução e conclusão; a comunicação com a governança (B) é consequência, não o objetivo central do planejamento."
@@ -19749,6 +19757,221 @@
   "hash": "dfee6a64777429ebc0df512f5153a055",
   "correta": 4,
   "explicacao": "Gabarito: E. É brasileiro nato o nascido no estrangeiro de pai ou mãe brasileira, desde que registrado em repartição brasileira competente ou que venha a residir no Brasil e opte, a qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira (CF, art. 12, I, c) (E). Não há aquisição automática (A), o registro não tem prazo de doze meses (B), e não se trata de naturalização (C, D)."
+ },
+ {
+  "hash": "a76cda829eb39d235d3865fb20fd3dc2",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A responsabilidade civil do Estado por omissão segue a regra objetiva do art. 37, § 6º, da Constituição, mas exige nexo causal direto. O STF fixou que, em regra, o Estado não responde por crime praticado por foragido, salvo quando demonstrado nexo causal direto entre a fuga e o dano (Tema 362, RE 608.880). Ausente esse nexo no caso narrado, a responsabilidade não deve ser reconhecida (A)."
+ },
+ {
+  "hash": "642307113e67a560e1184748eacb65c3",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O sigilo da correspondência (CF, art. 5º, XII) não é absoluto, mas sua quebra depende de autorização judicial ou das hipóteses previstas em lei. O STF fixou que, sem autorização judicial ou fora das hipóteses legais, é ilícita a prova obtida pela abertura de carta, telegrama, pacote ou meio análogo (Tema 1.041) (C)."
+ },
+ {
+  "hash": "c2da49530fe542737dbd5d497408b489",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A definição dos crimes de responsabilidade e das respectivas normas de processo e julgamento é da competência legislativa privativa da União (Súmula Vinculante 46). A emenda à Constituição estadual que disciplina essas infrações do Governador é formalmente inconstitucional (E)."
+ },
+ {
+  "hash": "2d8fd6612fa8b817aa5227efc4c4e3db",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A narrativa erra em três pontos: medida provisória não pode tratar de direito penal e processual penal, como o julgamento de crimes de racismo (CF, art. 62, § 1º, I, b); a votação começa na Câmara dos Deputados (art. 62, § 8º); e, aprovada sem alterações, a MP é convertida em lei e promulgada pelo Congresso, sem sanção presidencial (C). A edição no início da sessão legislativa, a comissão mista e o prazo de 60 dias são compatíveis."
+ },
+ {
+  "hash": "25e034de17c45b82c9c65fc11b6dde34",
+  "correta": 0,
+  "explicacao": "Gabarito: A. É direito do defensor, no interesse do representado, ter acesso amplo aos elementos de prova que, já documentados em procedimento investigatório realizado por órgão com competência de polícia judiciária, digam respeito ao exercício do direito de defesa (Súmula Vinculante 14). O sigilo protege apenas as diligências em andamento, não as já documentadas (A)."
+ },
+ {
+  "hash": "307560af67d16ee46305121841551f0c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na hermenêutica constitucional contemporânea, a pré-compreensão do intérprete é condição da compreensão, mas não pode se sobrepor ao texto, às circunstâncias e às exigências metódicas: ela é ponto de partida, não conclusão prévia. A narrativa está correta (B). A pré-compreensão não é proibida (A), e o intérprete participa da construção do sentido (C, D)."
+ },
+ {
+  "hash": "5f8a5a6020f26083fecf0785e1e95613",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Contra lei que contraria súmula vinculante não cabe reclamação, que se dirige a ato administrativo ou decisão judicial (CF, art. 103-A, § 3º); a súmula não vincula o Legislativo na função legislativa. A lei federal pode ser impugnada por ação direta de inconstitucionalidade, e, sendo cabível a ADI, não cabe ADPF, que é subsidiária (Lei 9.882/1999, art. 4º, § 1º) (D)."
+ },
+ {
+  "hash": "536a92773004463e980410de5e7271d1",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A imunidade material do vereador alcança apenas as opiniões, palavras e votos no exercício do mandato e na circunscrição do Município (CF, art. 29, VIII). Em comício em Brasília, fora do Município, João não está protegido; e vereadores não têm imunidade formal, de modo que podem ser processados sem autorização da Câmara (E)."
+ },
+ {
+  "hash": "b9aac876878556150f36bf7a1449db46",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A competência dos Tribunais de Justiça deve ser definida na Constituição do Estado (CF, art. 125, § 1º). A lei estadual que fixa a competência do TJ para mandados de segurança contra certas autoridades é inconstitucional (C)."
+ },
+ {
+  "hash": "bb41773f5be49ae37f9b8d1d42d82e41",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A decisão do STF que declara a inconstitucionalidade de lei não desconstitui automaticamente a sentença já transitada em julgado: para isso é preciso ação rescisória, observado o prazo (STF, Tema 733; CPC, art. 525, §§ 12 a 15) (B)."
+ },
+ {
+  "hash": "cc7cc751fdf447d77e02ef79738e59f9",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A inabilitação para o exercício de função pública, aplicada ao Presidente condenado por crime de responsabilidade (CF, art. 52, parágrafo único), impede o exercício de qualquer função pública, eletiva ou não, pelo prazo fixado — restrição mais ampla que a inelegibilidade, que só impede candidatar-se (C). Ela não suspende os direitos políticos (E), não é proibição de contratar (B) nem se confunde com a perda do cargo (D)."
+ },
+ {
+  "hash": "c6e403bade3b7e7793f66b9c743318bf",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A proteção e a integração social das pessoas com deficiência são matéria de competência legislativa concorrente (CF, art. 24, XIV), e o Estado pode exigir carteiras adaptadas em escolas públicas e privadas. A medida é proporcional ao fim de inclusão, sendo a lei formal e materialmente constitucional (D)."
+ },
+ {
+  "hash": "e9c2d83d90b21880a0d8926f1f3d5eea",
+  "correta": 2,
+  "explicacao": "Gabarito: C. No mandado de injunção coletivo, a decisão não beneficia o impetrante de mandado individual que não pedir a desistência em 30 dias da ciência do coletivo (Lei 13.300/2016, art. 13, parágrafo único). A norma regulamentadora superveniente produz efeitos ex nunc em relação aos beneficiados pela decisão, salvo se mais favorável (art. 11) (C)."
+ },
+ {
+  "hash": "aa4ed17c2c4596dc57ea3c75791f1f46",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A EC 103/2019 permite que lei complementar do respectivo ente federativo estabeleça idade e tempo de contribuição diferenciados para a aposentadoria de policiais civis e de outros agentes de segurança (CF, art. 40, § 4º-B). Logo, lei complementar estadual pode atender ao pleito (D)."
+ },
+ {
+  "hash": "ed7599aec54789fda5f746a53d0ec8a2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Causa entre organismo internacional e Município é julgada pelo juiz federal (CF, art. 109, II), e da sentença cabe recurso ordinário para o Superior Tribunal de Justiça (art. 105, II, c) — não para o TRF (C)."
+ },
+ {
+  "hash": "1659f054fab167b88cea22d4cbf0ecf9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A extinção da punibilidade pela prescrição da pretensão executória não apaga os efeitos secundários da condenação, como a reincidência. O período depurador de cinco anos (CP, art. 64, I) conta-se da data de extinção da pena (20/02/2020), por isso Gerson é reincidente; a mesma condenação não pode ser usada também como maus antecedentes, sob pena de bis in idem (A)."
+ },
+ {
+  "hash": "b379a3ccc0b466af2a88cbeedf0c779c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Lidiane assumiu a responsabilidade de impedir o resultado ao prometer socorro, tornando-se garantidora (CP, art. 13, § 2º, b). Mas a omissão só é penalmente relevante quando o omitente \"podia agir\" para evitar o resultado; arrastada pela correnteza, ela estava impossibilitada de agir e não responde pela morte (C)."
+ },
+ {
+  "hash": "eecc8588e1e280915dfdcd0479493870",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Tereza consumou o furto ao ter a posse do celular. A devolução voluntária antes do recebimento da denúncia, em crime sem violência ou grave ameaça, configura arrependimento posterior, que reduz a pena de um a dois terços (CP, art. 16) (D). Basta que o ato seja voluntário, ainda que sugerido por terceiro; não há desistência ou arrependimento eficaz, que pressupõem crime não consumado."
+ },
+ {
+  "hash": "018128ec58135f9e3f9fcbb0bb974d04",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Rogério reagiu a uma agressão injusta e iminente de Jonas, que sacou arma e partiu em sua direção, usando meio necessário: há legítima defesa, que exclui a ilicitude (CP, arts. 23, II, e 25) (E). A agressão do dia anterior não impede a defesa contra o novo ataque, e a legítima defesa não é excludente de culpabilidade (C)."
+ },
+ {
+  "hash": "c213aad5aeba557be74a4eb0b64d9cba",
+  "correta": 4,
+  "explicacao": "Gabarito: E. É isento de pena quem comete crime patrimonial sem violência contra descendente ou ascendente, seja o parentesco legítimo ou ilegítimo, civil ou natural (CP, art. 181, II), o que inclui o pai adotivo. A escusa não se estende ao estranho que participa do crime (art. 183, II): Patrick responde por furto qualificado pelo concurso de pessoas (E)."
+ },
+ {
+  "hash": "b22310187477069fced89c95a95c8d08",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A obediência hierárquica (CP, art. 22) só existe em relação de direito público; ordem de chefe em empresa privada não exclui a culpabilidade. Vanda agiu ciente da ilicitude e sem coação, e Eric determinou a conduta: ambos respondem pelo transporte ilegal de arma de fogo, em concurso de pessoas (A)."
+ },
+ {
+  "hash": "cdb9ee8c02b20c3b62856b9908f4405e",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A lesão corporal da qual resulta aborto é lesão gravíssima (CP, art. 129, § 2º, V), crime preterdoloso: dolo na lesão e culpa no aborto, sendo o estado gravídico evidente (B). Não houve dolo de abortar (C), e o resultado aborto qualifica a lesão em vez de concorrer com ela."
+ },
+ {
+  "hash": "93d6cfbf38a6d59e584b9cec5b6be4e4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Wesley sabia que a TV não lhe pertencia e induziu Sidney a retirá-la. Sidney agiu em erro de tipo determinado por terceiro (CP, art. 20, § 2º): o erro afasta o dolo, e como não existe furto culposo, sua conduta é atípica. Responde pelo crime quem determinou o erro, Wesley (D)."
+ },
+ {
+  "hash": "31173dd9264e16bbb7a0d92689108290",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O estelionato se consumou com a obtenção da vantagem. O arrependimento posterior (CP, art. 16) exige reparação integral do dano ou restituição da coisa, voluntária e até o recebimento da denúncia; a devolução de parte do dinheiro não autoriza a redução. Ambos respondem por estelionato, sem a causa de diminuição (E)."
+ },
+ {
+  "hash": "716c460c92a91931d3780b890ede99d2",
+  "correta": 0,
+  "explicacao": "Gabarito: A. I está correta: nos crimes permanentes, a prescrição começa a correr do dia em que cessou a permanência (CP, art. 111, III). II está errada: o acórdão condenatório interrompe a prescrição da pretensão punitiva (art. 117, IV), não a executória. III também: a pronúncia interrompe a prescrição ainda que o Júri venha a desclassificar o crime (Súmula 191 do STJ) (A)."
+ },
+ {
+  "hash": "1aaa45d8debe9fe0cf6366d1dde79912",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Conjunção carnal com menor de 14 anos é estupro de vulnerável, irrelevante o consentimento da vítima, sua experiência sexual anterior ou a autorização dos pais (CP, art. 217-A, § 5º). Joana, que incentivou o ato, concorre para o crime, e incidem as majorantes do concurso de duas ou mais pessoas e da condição de ascendente (art. 226, I e II) (A)."
+ },
+ {
+  "hash": "86b55dae3d3a0588b75bed897ca105f3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Exigir vantagem indevida, ainda que fora da função, mas em razão dela, ameaçando usar o poder do cargo (chamar a guarda para apreender a mercadoria e lavrar auto), é concussão (CP, art. 316) (B). Na corrupção passiva o agente \"solicita\" ou \"recebe\"; na concussão ele \"exige\". O crime contra a administração não admite a insignificância (Súmula 599 do STJ)."
+ },
+ {
+  "hash": "b00a2a9a2f9040d1d9aed947d5df374d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A qualificadora do feminicídio, criada pela Lei 13.104/2015, não retroage para alcançar fato de 2014, por ser lei mais grave (CF, art. 5º, XL). Mas o homicídio doloso contra vítima maior de 60 anos tem a pena aumentada de um terço (CP, art. 121, § 4º, parte final), já vigente em 2014 (A). Desde a Lei 14.994/2024, o feminicídio é crime autônomo (CP, art. 121-A), igualmente sem retroatividade."
+ },
+ {
+  "hash": "327b4c7853b78f4b18c84f77bb1f4ae9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. É típica a conduta de atribuir-se falsa identidade perante autoridade policial, ainda que em situação de alegada autodefesa (Súmula 522 do STJ) (A). O silêncio não pode fundamentar indiciamento (B), provas que exigem comportamento passivo podem ser produzidas sem concordância (C), alterar a cena do crime é fraude processual (D) e o direito ao silêncio vale para qualquer investigado (E)."
+ },
+ {
+  "hash": "66db507ba3558957d96dd808a564022f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A busca e apreensão domiciliar depende de ordem judicial (CF, art. 5º, XI). Faltando prova imprescindível, o promotor não oferece denúncia nem arquiva: requer ao juiz a diligência, já que não pode realizá-la diretamente nem requisitá-la sem mandado (C)."
+ },
+ {
+  "hash": "823f8325c83867cf8b905b7e8b927996",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A denúncia anônima, por si só, não autoriza instaurar inquérito: a autoridade deve fazer diligências preliminares para verificar a procedência das informações e, só então, instaurar o procedimento (STF e STJ; CPP, art. 5º, § 3º) (C)."
+ },
+ {
+  "hash": "ab23655b1367b07953ebfe8c5c598f71",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O acordo de não persecução penal não cabe em infração cometida com violência ou grave ameaça à pessoa (CPP, art. 28-A, caput), como a lesão corporal gravíssima. Além disso, é proposto pelo Ministério Público, não pelo delegado, e depende de homologação judicial (B)."
+ },
+ {
+  "hash": "2de26339f4610a703a7958333fbb72c5",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A testemunha intimada deve comparecer e, em regra, tem o dever de dizer a verdade (CPP, arts. 203 e 206), mas ninguém é obrigado a produzir prova contra si (CF, art. 5º, LXIII): Pedro pode deixar de responder às perguntas que possam incriminá-lo (E). Parentes em linha reta podem recusar-se a depor (art. 206), o que afasta B."
+ },
+ {
+  "hash": "e1ff70383670018519d119615122f2af",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Ninguém é obrigado a fornecer material genético que exija comportamento ativo, mas o STF e o STJ admitem o exame de DNA feito em material descartado pelo investigado (copo, guimba de cigarro), independentemente de sua concordância, por não violar o nemo tenetur se detegere (D)."
+ },
+ {
+  "hash": "511b64facf5fa8f96b843ac5867ac335",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O delegado pode conceder fiança nas infrações com pena máxima de até 4 anos (CPP, art. 322), como o furto simples, mas não será concedida fiança quando presentes os motivos que autorizam a prisão preventiva (art. 324, IV), como a reiteração delitiva (D). O delegado não concede liberdade provisória sem fiança nem impõe outras cautelares (A, B)."
+ },
+ {
+  "hash": "f4b8582dde9850a23b38a9bc95e5609c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O incidente de insanidade mental pode ser instaurado ainda no inquérito, mediante representação da autoridade policial ao juiz (CPP, art. 149, § 1º) (C). Só o juiz o determina, e o delegado não o instaura de ofício (B, D)."
+ },
+ {
+  "hash": "387eb266bcccef92a76cd4c1c6f6e884",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Na conexão entre crimes de competência de juízes da mesma categoria, prevalece o foro do lugar da infração à qual for cominada a pena mais grave (CPP, art. 78, II, a). A extorsão qualificada (6 a 12 anos) praticada em Natal atrai os demais delitos conexos (A)."
+ },
+ {
+  "hash": "c2eb483cf95561e131c288dab1b1bcdc",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Os policiais apenas aguardaram, sem provocar a ação, a chegada do veículo roubado para prender os receptadores: é flagrante esperado, válido. No flagrante preparado (provocado), o agente é induzido a agir e há crime impossível (Súmula 145 do STF); no forjado, o crime é inventado (C)."
+ },
+ {
+  "hash": "e84dd18c7485ea01131beafe491cf2ff",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O mandado de busca deve indicar com a maior precisão possível a casa em que será realizada a diligência (CPP, art. 243, I). Entrar em outro endereço, com base em conta de luz encontrada, sem nova ordem judicial, viola a inviolabilidade do domicílio (CF, art. 5º, XI) e torna nula a prova (D)."
+ },
+ {
+  "hash": "8e10de0ebc177fb7cf619d42f7f203e5",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O habeas corpus é o meio para trancar inquérito policial instaurado sem justa causa, e, sendo a autoridade coatora o delegado, a competência é do juiz de primeiro grau (B). Contra ato do delegado não cabe recurso em sentido estrito, nem recurso administrativo com esse efeito."
+ },
+ {
+  "hash": "ef65a39baa24b76bf155ebca847fa061",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na injúria (ação penal privada), a vítima pode oferecer queixa pessoalmente ou por procurador com poderes especiais (CPP, art. 44) (C). O prazo decadencial de seis meses conta da data em que a vítima soube quem é o autor do crime (art. 38): em 25/01/2021 ainda estava aberto."
+ },
+ {
+  "hash": "d228f07c31ca89e3b99b46d5360cd72c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O sequestro dos bens imóveis adquiridos com os proventos do crime cabe mesmo que já tenham sido transferidos a terceiro (CPP, art. 125) e pode ser ordenado em qualquer fase do processo ou ainda antes da denúncia, inclusive mediante representação da autoridade policial (art. 127) (B). O terceiro pode opor embargos (art. 129), o que afasta D."
+ },
+ {
+  "hash": "32c835955e8dd16fa91c2d82d94562c2",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Nas ações penais públicas condicionadas à representação da ofendida de que trata a Lei Maria da Penha, a renúncia à representação só é admitida perante o juiz, em audiência especialmente designada para esse fim, antes do recebimento da denúncia e ouvido o Ministério Público (Lei 11.340/2006, art. 16) (C)."
  },
  {
   "hash": "8913368deffce246e335f82106d29525",
