@@ -3,7 +3,7 @@
 # O jar (com o SPA embutido) é compilado no runner x86 — Java é independente de arquitetura —
 # e aqui só entra na imagem ARM da VM. Assim a VM não compila nada: o deploy só baixa e troca.
 # O estágio de runtime precisa ficar igual ao do Dockerfile (usado no build local, `deploy.sh --local`).
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 RUN apk add --no-cache curl tzdata \
     && addgroup -S app && adduser -S -G app app
 WORKDIR /app

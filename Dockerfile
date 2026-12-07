@@ -20,7 +20,7 @@ COPY --from=web /web/dist ./src/main/resources/static
 RUN mvn -B -q -DskipTests package
 
 # ---------- 3) runtime ----------
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:25-jre-alpine
 RUN apk add --no-cache curl tzdata \
     && addgroup -S app && adduser -S -G app app
 WORKDIR /app
