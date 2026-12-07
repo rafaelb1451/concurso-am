@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# Técnicos de tribunal e MP (FGV) baixados em 07/12/2026 de conhecimento.fgv.br: TJDFT 2022, TJ-SE 2023,
+# TJ-AP 2024, TRT-13 e TRT-16 2022, MP-GO 2022, TJ-SC 2024, TJ-RS 2025, MP-SC 2022, MP-ES 2026, DPE-RO 2025.
+# Esses cadernos não têm subtítulo dentro de "Conhecimentos Específicos": a matéria de cada questão foi
+# decidida por palavra-chave e conferida à mão. Ficaram fora regimentos/leis internas do TJDFT, TJ-SE,
+# TJ-AP e TJ-SC e a "Legislação Institucional" da DPE-RO.
+# Uso: tools/extrair/tribunais-2026-12.sh <pasta-com-os-pdfs> <pasta-de-saida> <nome>
+set -uo pipefail
+D="$1"; O="$2"; X="python3 $(dirname "$0")/fgv-caderno.py"; set -- "$3"
+r(){ local cad=$1 gab=$2 sec=$3 org=$4 ano=$5 cargo=$6 conc=$7 nome=$8; shift 8; local args=(); for x in "$@"; do args+=(--rodape "$x"); done
+  $X --caderno "$D/$cad" --gabarito "$D/$gab" --secao "$sec" --orgao "$org" --ano $ano --cargo "$cargo" --concurso $conc "${args[@]}" --saida "$O/$nome.json"; }
+case $1 in
+tjdft) r tjdft22--tecnico_judiciario_-_area_administrativanm-aa_tipo_1.pdf tjdft22--tjdft2022_gabarito_definitivo.pdf "Técnico Judiciário - Área Administrativa – Tipo 1" TJDFT 2022 "Técnico Judiciário (Área Administrativa)" TJDFT tjdft "FGV Conhecimento" "Tribunal de Justiça do Distrito Federal e dos Territórios" "Técnico Judiciário - Área Administrativa" "Tipo 1";;
+tjse) r tjseservidor23--tecnico-judiciario-especialidade-area-administrativa-judiciariatj-jud-tipo-1.pdf tjseservidor23--tj-se-gabarito-definitivo-nivel-medio-e-superior.pdf "Técnico Judiciário - Área Administrativa - Judiciária - TIPO 1" TJ-SE 2023 "Técnico Judiciário (Área Administrativa-Judiciária)" TJ-SE tjse "Técnico Judiciário - Especialidade - Área Administrativa - Judiciária" "Tribunal de Justiça do Estado de Sergipe" "FGV Conhecimento";;
+tjap) r tjap23--tecnico-judiciario-area-judiciaria-administrativatec-jud-adm-tipo-1.pdf tjap23--tjap2024_gabarito_definitivo.pdf "Técnico Judiciário - Área Judiciária/Administrativa – TIPO 1" TJ-AP 2024 "Técnico Judiciário (Área Judiciária/Administrativa)" TJ-AP tjap "FGV Conhecimento" "Tribunal de Justiça do Estado do Amapá" "Técnico Judiciário - Área Judiciária - Administrativa";;
+trt13) r trt13--cnm201_-_tecnico_judiciario_area_administrativa_-_sem_especialidadecnm201_tipo_1.pdf trt13--trtpb2022_gabarito_definitivo_-_atualizado_2023-01-12.pdf "Técnico Judiciário - Administrativa - TIPO 1" TRT-13 2022 "Técnico Judiciário (Área Administrativa)" TRT-13 trt13 "TRIBUNAL REGIONAL DO TRABALHO 13ª REGIÃO (PARAÍBA)" "Técnico Judiciário (Área Administrativa - Sem Especialidade)";;
+trt16) r trt16--tecnico_judiciario_area_administrativa_-_qualquer_areacnmt001_tipo_1.pdf trt16--trt_-_16_2022_-_gabarito_definitivo_8913849131354864.pdf "Técnico Judiciário - Administrativa – TIPO 1" TRT-16 2022 "Técnico Judiciário (Área Administrativa)" TRT-16 trt16 "TRT 16ª REGIÃO – MARANHÃO" "Técnico Judiciário (Área Administrativa - Qualquer Área)";;
+mpgo) r mpgo22--assistente_administrativompgo-nm001_tipo_1.pdf mpgo22--mpgo2022serv_gabarito_definitivo.pdf "Assistente Administrativo – Tipo 1" MP-GO 2022 "Assistente Administrativo" MP-GO mpgo "CONCURSO PÚBLICO PARA O MINISTÉRIO PÚBLICO DE GOIÁS" "Assistente Administrativo";;
+tjsc) r tjscservidor24--tecnico-judiciario-auxiliartec-jur-tipo-1.pdf tjscservidor24--tjscservidor2024_gabarito_definitivo.pdf "Técnico Judiciário Auxiliar - Tipo 1" TJ-SC 2024 "Técnico Judiciário Auxiliar" TJ-SC tjsc "FGV Conhecimento" "Técnico Judiciário Auxiliar" "Tribunal de Justiça do Estado de Santa Catarina";;
+tjrs) r tjrs25--tecnico-do-poder-judiciario-area-administrativo-judiciaria-cns200-tipo-1.pdf tjrs25--tjrs-edital-gabarito-definitivo.pdf "Técnico do Poder Judiciário - Área administrativo-judiciária - 1 - Turno Tarde" TJ-RS 2025 "Técnico do Poder Judiciário (Área Administrativo-Judiciária)" TJ-RS tjrs "TRIBUNAL DE JUSTIÇA DO ESTADO DO RIO GRANDE DO SUL" "TÉCNICO DO PODER JUDICIÁRIO – ÁREA ADMINISTRATIVO - JUDICIÁRIA – TARDE";;
+mpsc) r mpsc22--mp_sc_2022_auxiliar_do_ministerio_publico_tipo_1.pdf mpsc22--mpsc2022_gabarito_definitivo_retificado_25.07.2022.pdf "Auxiliar do Ministério Público – Tipo 1" MP-SC 2022 "Auxiliar do Ministério Público" MP-SC mpsc "Auxiliar do Ministério Público" "FGV Conhecimento" "Ministério Público do Estado de Santa Catarina";;
+mpes) r mpes26--agente-de-apoio-administrativa-cnm001-tipo-1.pdf mpes26--gabarito-definitivo-mpes-servidor-31082026.pdf "Agente de Apoio – Administrativa - Tipo 1 - Turno Tarde" MP-ES 2026 "Agente de Apoio (Administrativa)" MP-ES mpes "AGENTE DE APOIO - ADMINISTRATIVA - TARDE" "MINISTÉRIO PÚBLICO DO ESTADO DO ESPÍRITO SANTO";;
+dpero) r dpero25--tecnico-administrativo-classe-acnm001-tipo-1.pdf dpero25--gabarito-defintivo-dpe-ro_0.pdf "Técnico Administrativo - Classe A - Prova Tipo 1" DPE-RO 2025 "Técnico Administrativo" DPE-RO dpero "DEFENSORIA PÚBLICA DO ESTADO DE RONDÔNIA" "TÉCNICO ADMINISTRATIVO - CLASSE A – MANHÃ";;
+esac

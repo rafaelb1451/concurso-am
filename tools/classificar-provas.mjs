@@ -156,6 +156,11 @@ const MATERIA = {
   'Legislação Específica do Estado do Amazonas': 'Legislação Tributária Estadual',
   'Contabilidade Aplicada ao Setor Público': 'Contabilidade Pública',
   'Raciocínio Lógico e Matemático': 'Raciocínio Lógico-Matemático',
+  // técnicos de tribunal e MP (TJDFT, TJ-SE, TJ-AP, TRT-13/16, MP-GO, TJ-SC, TJ-RS, MP-SC, MP-ES, DPE-RO)
+  'Legislação Básica': null,
+  'Raciocínio Lógico-Quantitativo': 'Raciocínio Lógico-Matemático',
+  'Noções de análise de dados e IA': 'Noções de Informática',
+  'História, Geografia e Atualidades de Rondônia': 'História e Geografia de Rondônia',
 }
 
 // [matéria canônica, assunto, regex]. A ordem importa: a primeira que casa vence.
@@ -385,7 +390,7 @@ const NORMALIZA_MATERIA_GERAL = new Set([
   'Noções de Direito', 'Conhecimentos Básicos', 'Legislação e Noções de Direito', 'Legislação Específica',
   'Direito Constitucional, Administrativo e Tributário',
   'Legislação Especial', 'Legislação', 'Direito', 'Conhecimentos Jurídicos', 'Segurança Pública',
-  'Noções de Administração Pública', 'Administração Pública - Ética',
+  'Noções de Administração Pública', 'Administração Pública - Ética', 'Legislação Básica', 'Legislação Específica',
 ])
 
 function classificar(q) {
