@@ -218,6 +218,8 @@ Rodar o relatório na mão, sem enviar: `sudo /root/concurso-am/scripts/saude-di
 | Status do app | CRÍTICO: `/api/publico/status` não responde ou `ok=false`. ATENÇÃO: falta e-mail, pagamento, token do webhook ou Google, ou pagamento fora de `producao` | `docker compose ps`, `docker compose logs --tail=200 app`; conferir o `.env` e recriar com `docker compose up -d app` (restart não relê o `.env`) |
 | Disco `/` | ATENÇÃO ≥ 80%, CRÍTICO ≥ 90% | `sudo scripts/limpar-docker.sh`; ver `docker system df`; logs em `/root/backups` |
 | Memória | ATENÇÃO < 10% disponível, CRÍTICO < 5% | `docker stats --no-stream`; a VM não tem swap |
+| CPU (24 h) | ATENÇÃO: média ≥ 50% ou ≥ 1 h acima de 90%; CRÍTICO: média ≥ 80% | vem do `sysstat` (amostras de 10 min). Pico de ~25–35% na hora do deploy é a compilação; média alta fora de deploy = hora de subir OCPU (ver 5.5) |
+| Memória (24 h) | ATENÇÃO: mínimo < 10% disponível; CRÍTICO < 5% | idem; sem swap, faltar memória = OOM killer derrubando app ou banco |
 | Containers | CRÍTICO: parado, `unhealthy` ou morto por falta de memória. ATENÇÃO: reinícios pelo Docker | logs do container; "no ar há 0 h" no app é normal depois de deploy |
 | Vigia (24 h) | ATENÇÃO: o vigia reiniciou o app ou > 2 falhas | ver o e-mail do incidente e `/root/backups/vigia.log` |
 | Erros no log do app | ATENÇÃO ≥ 1 linha `ERROR`, CRÍTICO ≥ 50 | o relatório lista as 5 mensagens mais frequentes; o log zera a cada deploy |
@@ -269,3 +271,15 @@ imagens recuperáveis, disco em 77%). `scripts/limpar-docker.sh` roda no fim de 
 sucedido e no cron semanal: `docker builder prune --keep-storage 5GB` + `docker image prune`
 (só imagens `<none>`). **Nunca** `docker image prune -a` nem `docker system prune --volumes`: o
 primeiro apaga a imagem de rollback, o segundo apaga o banco.
+
+### 5.5 Capacidade da VM (retrato de 07/12/2026)
+
+`VM.Standard.A2.Flex` (Ampere ARM), **0,5 OCPU = 1 vCPU**, **6 GB** de RAM, sem swap, rede 0,5 Gbps,
+disco de 45 GB. Uso real: CPU média ~2% (pico ~25–35% nos deploys), ~1,5 GB de RAM usados
+(app ~370 MB, Postgres ~200 MB, Caddy ~30 MB), disco 22% depois da limpeza, banco 28 MB,
+~3 mil requisições/dia. Folga grande para o tráfego de hoje.
+
+O primeiro limite a chegar é a **CPU única**: o build (Maven + Vite) roda na própria VM e disputa o
+núcleo com o app — é daí o minuto de 502 em cada deploy. Sinais de que é hora de crescer: o item
+"CPU (24 h)" em ATENÇÃO fora de dia de deploy, ou tempo de resposta subindo. Na Oracle, Flex muda de
+OCPU/memória pelo console (*Edit shape*) com um reboot.

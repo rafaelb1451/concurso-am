@@ -86,6 +86,43 @@ elif [ "$PCT_DISP" -lt 10 ]; then n=1
 else n=0; fi
 item "$n" "Memória" "${MEM_DISP} MB disponíveis de ${MEM_TOTAL} MB (${PCT_DISP}%)"
 
+# ------------------------------------------------------------------ 3b. capacidade nas 24 h (sysstat)
+# O sysstat amostra a cada 10 min; a VM está em UTC, como o timestamp do sadf.
+SA_ARQS=()
+for d in "$(date -d yesterday +%d)" "$(date +%d)"; do
+  [ -f "/var/log/sysstat/sa$d" ] && SA_ARQS+=("/var/log/sysstat/sa$d")
+done
+if [ ${#SA_ARQS[@]} -gt 0 ] && command -v sadf >/dev/null; then
+  cpu24="$(for f in "${SA_ARQS[@]}"; do sadf -d "$f" -- -u 2>/dev/null; done \
+    | awk -F';' -v d="$DESDE_24H" '$3 >= d && $4 == "-1" {u = 100 - $10; s += u; c++; if (u > m) {m = u; t = substr($3, 12, 5)}; if (u >= 90) a++}
+        END {if (c) printf "%.0f %.0f %s %d", s/c, m, t, a+0}')"
+  mem24="$(for f in "${SA_ARQS[@]}"; do sadf -d "$f" -- -r 2>/dev/null; done \
+    | awk -F';' -v d="$DESDE_24H" '$3 >= d && $5 ~ /^[0-9]+$/ {if (!c || $5 < m) m = $5; if ($11 > k) k = $11; c++}
+        END {if (c) printf "%d %.0f", m/1024, k}')"
+  load24="$(for f in "${SA_ARQS[@]}"; do sadf -d "$f" -- -q 2>/dev/null; done \
+    | awk -F';' -v d="$DESDE_24H" '$3 >= d && $7 ~ /^[0-9.]+$/ {if ($7 > m) m = $7} END {printf "%.2f", m}')"
+  if [ -n "$cpu24" ]; then
+    read -r cpu_med cpu_pico cpu_hora cpu_quentes <<<"$cpu24"
+    if   [ "$cpu_med" -ge 80 ]; then n=2
+    elif [ "$cpu_med" -ge 50 ] || [ "$cpu_quentes" -ge 6 ]; then n=1
+    else n=0; fi
+    item "$n" "CPU (24 h)" "média ${cpu_med}%, pico ${cpu_pico}% às ${cpu_hora} UTC (média de 10 min; deploy compila na VM), $(( cpu_quentes * 10 )) min acima de 90%, load (5 min) máx. ${load24} em $(nproc) vCPU"
+  fi
+  if [ -n "$mem24" ]; then
+    read -r mem_min_disp mem_commit <<<"$mem24"
+    pct_min=$(( mem_min_disp * 100 / MEM_TOTAL ))
+    if   [ "$pct_min" -lt 5 ];  then n=2
+    elif [ "$pct_min" -lt 10 ]; then n=1
+    else n=0; fi
+    item "$n" "Memória (24 h)" "mínimo de ${mem_min_disp} MB disponíveis (${pct_min}%); compromisso máx. ${mem_commit}% (a VM não tem swap)"
+  fi
+else
+  item 1 "Capacidade (24 h)" "sysstat sem dados (pacote sysstat instalado e habilitado?)"
+fi
+FORMA="$(curl -fsS -m 3 -H 'Authorization: Bearer Oracle' http://169.254.169.254/opc/v2/instance/ 2>/dev/null \
+  | jq -r '"\(.shape), \(.shapeConfig.ocpus) OCPU, \(.shapeConfig.memoryInGBs) GB, rede \(.shapeConfig.networkingBandwidthInGbps) Gbps"' 2>/dev/null)"
+[ -n "$FORMA" ] && detalhe "VM: $FORMA ($(nproc) vCPU visível; disco / de $(df -h --output=size / | tail -1 | tr -d ' '))"
+
 # ------------------------------------------------------------------ 4. containers
 pior_c=0; txt_c=()
 for c in "$APP" "$DB" "$CADDY"; do

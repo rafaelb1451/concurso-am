@@ -228,7 +228,7 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   cópia fora da VM (`scripts/puxar-backups.sh`, roda na máquina local).
 - **Monitoramento** (detalhes e o que fazer em cada alerta: `docs/runbook.md` §5):
   `scripts/saude-diaria.sh` (cron 10:00 UTC = 07:00 de Brasília) manda por e-mail um relatório com
-  semáforo OK/ATENÇÃO/CRÍTICO (status, disco, memória, containers, vigia, ERROR do app, 5xx do Caddy,
+  semáforo OK/ATENÇÃO/CRÍTICO (status, disco, memória, CPU/memória das 24 h via sysstat, containers, vigia, ERROR do app, 5xx do Caddy,
   backup, restauração, certificado, banco, uso e assinaturas do dia; `--sem-enviar` só imprime);
   o `vigia.sh` manda e-mail na hora quando reinicia o app e quando ele volta. Envio por
   `scripts/enviar-alerta.sh` (SMTP do `.env`; destino `ALERTA_EMAIL` → `SUPORTE_EMAIL` → `SMTP_FROM`).
