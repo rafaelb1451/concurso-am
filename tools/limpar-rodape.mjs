@@ -26,7 +26,8 @@ const MARCADORES = [
   // cabeçalho em caixa mista: "... Tribunal de Justiça do Estado do Tocantins FGV Conhecimento ..."
   /(?<=[.;:)?!”"\d])\s+[^.;]{3,160}?\sFGV\b/,
   /\sTCE ?-?[A-Z]{2}\s*[–-]/,
-  /\sTexto \d+\b/i,
+  // só "Texto 2" com maiúscula (título do próximo texto); "citado no texto 1" é da alternativa
+  /\sTexto \d+\b/,
   /\s(?:Tribunal de Justi[çc]a|Defensoria P[úu]blica|Procuradoria-Geral|Assembleia Legislativa|Tribunal de Contas|Secretaria de Estado) [^.;]{0,60}?(?:–|-) ?\d{4}\b/,
 ]
 
@@ -39,7 +40,11 @@ function limpar(alt) {
   if (corte === alt.length) return alt
   const novo = alt.slice(0, corte).trim()
   // se sobrar quase nada, a "alternativa" era só o marcador: melhor não mexer
-  return novo.length >= 1 ? novo : alt
+  if (novo.length < 1) return alt
+  // o rodapé gruda DEPOIS do fim da alternativa (";" ou "."): corte que deixa a frase no meio
+  // ("Compete ao" + "TÉCNICO DE NÍVEL SUPERIOR ou TECNÓLOGO ...") é falso positivo
+  if (!/[.;:!?)”"\d]$/.test(novo) && /[.;:!?)”"]$/.test(alt.trim())) return alt
+  return novo
 }
 
 let questoes = 0

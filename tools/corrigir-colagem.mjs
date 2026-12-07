@@ -75,8 +75,9 @@ function partir(w, minimo) {
   if (/^[A-ZÀ-Ö]+$/.test(w)) return w
   const p = segmentar(w)
   // "antijuridicidade" não é "anti juridicidade": prefixo solto no começo invalida a separação
-  // nem advérbio em -mente ("argumentativa mente")
-  if (!p || PREFIXOS.test(p.split(' ')[0]) || /^mente$/i.test(p.split(' ').at(-1))) return w
+  // nem advérbio em -mente ("argumentativa mente") nem sufixo de derivação solto no fim
+  // ("intermunicipal idade", "transnacional ização", "transversal idade")
+  if (!p || PREFIXOS.test(p.split(' ')[0]) || /^(mente|idade|idades|iza[çc][ãa]o|iza[çc][õo]es|izad[oa]s?|ismo|ista)$/i.test(p.split(' ').at(-1))) return w
   return p
 }
 

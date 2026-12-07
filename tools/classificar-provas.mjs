@@ -149,6 +149,13 @@ const MATERIA = {
   'Atualidades - História do Ceará': 'Atualidades',
   'Conhecimentos de Administração': 'Administração Geral',
   'Criminalística': 'Criminalística',
+  // cadernos do AM (PM-AM saúde, CBM-AM, SSP-AM, SEFAZ-AM, ALE-AM)
+  'História e Geografia do Amazonas': null,
+  'Legislação e SUS': 'Legislação do SUS',
+  'Legislação Pertinente ao CBMAM': 'Legislação do Estado do Amazonas',
+  'Legislação Específica do Estado do Amazonas': 'Legislação Tributária Estadual',
+  'Contabilidade Aplicada ao Setor Público': 'Contabilidade Pública',
+  'Raciocínio Lógico e Matemático': 'Raciocínio Lógico-Matemático',
 }
 
 // [matéria canônica, assunto, regex]. A ordem importa: a primeira que casa vence.
@@ -333,6 +340,7 @@ const COMPOSTA = {
   'Noções de Direito Penal e Processual Penal': ['Legislação Penal Especial', 'Direito Processual Penal', 'Direito Penal'],
   'Direito Penal e Processual Penal': ['Legislação Penal Especial', 'Direito Processual Penal', 'Direito Penal'],
   'Geografia e História do Amazonas': ['História do Amazonas', 'Geografia do Amazonas'],
+  'História e Geografia do Amazonas': ['História do Amazonas', 'Geografia do Amazonas'],
   'Raciocínio Lógico Matemático, Estatístico e Contábil': ['Contabilidade', 'Matemática Financeira e Estatística', 'Raciocínio Lógico-Matemático'],
   'Direito Penal (incluindo Legislação Penal Extravagante)': ['Legislação Penal Especial', 'Direito Penal'],
   'Direito Penal e Leis Especiais': ['Legislação Penal Especial', 'Direito Penal'],
