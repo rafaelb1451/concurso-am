@@ -2962,6 +2962,19 @@
   "explicacao": "Gabarito: A. Em \"Quanto menos tempo se tem, mais tempo se encontra\" há correlação proporcional (quanto menos... mais). Nas demais a relação está mal identificada: \"mas\" marca oposição, não comparação (B); \"enquanto\" marca tempo, não condição (C); \"de vez que\" introduz a justificativa do conselho, uma explicação, e não um par de causa e consequência entre fatos (D); e \"como diz um amigo meu\" indica conformidade, não modo (E)."
  },
  {
+  "hash": "46d69f158954499c81a61ff46ee9c63e",
+  "alternativas": [
+   "D- Capital Social: R$115.000; C- Ações em tesouraria: R$115.000.",
+   "D- Ações em tesouraria: R$115.000; C- Caixa: R$115.000.",
+   "D- Despesas: R$115.000; C- Capital Social: R$115.000.",
+   "D- Ações em tesouraria: R$100.000; D- Despesas: R$15.000; C- Caixa: R$115.000.",
+   "D- Despesas: R$15.000; D- Capital Social: R$100.000; C- Caixa: R$15.000; C- Ações em tesouraria: R$100.000."
+  ],
+  "correta": 1,
+  "explicacao": "Gabarito: B. Ações em tesouraria são conta redutora do patrimônio líquido e registradas pelo custo de aquisição. Os custos de transação diretamente atribuíveis à recompra também são tratados no patrimônio líquido, e não como despesa do resultado. Por isso debita-se Ações em Tesouraria por 115.000 e credita-se Caixa.",
+  "enunciado": "Em 01/12/X0, uma sociedade empresária adquiriu ações de emissão própria para mantê-las em tesouraria por R$100.000. Na aquisição, incorreu em custos de transação de R$15.000. Assinale a opção que indica a contabilização da aquisição pela sociedade empresária."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
@@ -24594,6 +24607,356 @@
   "hash": "46f47b30a9bc8bcf1c1798be68e8a838",
   "correta": 2,
   "explicacao": "Gabarito: C. Cabe à Comissão Interamericana estimular a consciência dos direitos humanos nos povos da América (CADH, art. 41, a) (C). A Corte Interamericana tem sete juízes (art. 52), o Brasil aderiu em 1992 (com declaração interpretativa), e qualquer pessoa, grupo ou ONG pode peticionar à Comissão (art. 44)."
+ },
+ {
+  "hash": "932e56e019809845a00cbe0c5905d5eb",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O texto contrapõe a empresa, que corta 20% dos membros em crise, à família, que divide o que tem e não demite os filhos. A ideia central é que as relações entre os membros de uma e de outra são diferentes. Não se discute contratar parentes, empresas familiares nem crueldade do capitalismo.",
+  "enunciado": "“Empresa não é família. Aliás, não conheço nenhuma família que corte 20% dos membros quando entre em crise. Família divide o bife, põe mais água no feijão e não demite os filhos.” A ideia básica defendida nesse texto é a de que"
+ },
+ {
+  "hash": "e6aecea12fbd854a8abf8b20b17eacd8",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O habeas data serve para assegurar o conhecimento de informações sobre a pessoa constantes de registros de entidades governamentais ou de caráter público e para retificar esses dados (CF, art. 5º, LXXII). João quer corrigir seus próprios dados cadastrais, depois de negativa administrativa, e por isso cabe o habeas data. O mandado de segurança é residual, e não há livre escolha entre os dois.",
+  "enunciado": "João, pessoa com deficiência, compareceu à Secretaria de Assistência Social do Município Alfa e solicitou o acesso ao seu cadastro. Ato contínuo, constatou que seus dados estavam incorretos, principalmente em relação à sua deficiência, o que o impedia de participar dos programas assistenciais existentes. Ao solicitar a retificação dos seus dados, foi surpreendido com a negativa do Diretor, sob o argumento escrito de que não estavam sendo apreciados requerimentos de pessoas não filiadas ao mesmo partido político do Prefeito Municipal. A decisão foi mantida, pelo próprio Prefeito, após a interposição do recurso hierárquico cabível. Por entender que a decisão era manifestamente ilegal, havendo prova pré-constituída de sua existência, João consultou um(a) advogado(a) a respeito da ação constitucional passível de ser ajuizada. O(A) advogado(a) respondeu, corretamente, que a referida ação é"
+ },
+ {
+  "hash": "a483ad4e9eac6e5a608e312749f1760c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O art. 52, III, \"f\", da Constituição atribui ao Senado aprovar previamente a escolha dos titulares de outros cargos que a lei determinar. A lei ordinária pode, então, exigir a aprovação do Senado para os dirigentes de autarquias especiais, como as agências reguladoras. Não é preciso lei complementar.",
+  "enunciado": "Para permitir a ingerência do Poder Legislativo na escolha dos titulares dos cargos que integram os órgãos de cúpula de determinadas autarquias especiais, foi aprovada a Lei federal nº XX. De acordo com esse diploma normativo, o Senado Federal deveria aprovar previamente a escolha desses agentes, que seria realizada pelo Presidente da República. A Lei federal nº XX é"
+ },
+ {
+  "hash": "4cc3116c26cc789961955cd0e9ad27b4",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Súmula Vinculante 21 do STF declara inconstitucional exigir depósito ou arrolamento prévios de dinheiro ou bens para admitir recurso administrativo. A exigência afronta o direito de petição, que é gratuito (CF, art. 5º, XXXIV), e a ampla defesa. Por isso a lei estadual é inconstitucional, mesmo que admitisse arrolamento de bens.",
+  "enunciado": "A Lei nº XX, do Estado Alfa, foi editada com o objetivo de disseminar responsabilidade no manejo dos recursos administrativos pela população em geral, o que se devia à alarmante estatística de que 90% das irresignações eram infundadas. Para tanto, exigiu que, nos processos administrativos em que ocorresse a aplicação de multa aos administrados, a admissibilidade do recurso estava condicionada ao depósito prévio de 50% do valor da penalidade. Irresignada com o teor da Lei nº XX, a Associação dos Comerciantes do Estado Alfa consultou um(a) advogado(a) a respeito da sua compatibilidade com a ordem constitucional, sendo-lhe respondido, corretamente, que o referido diploma normativo é"
+ },
+ {
+  "hash": "5f61405e5ddb6715fc15701f2e63e4d3",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A anistia é concedida por lei do Congresso Nacional, com sanção do Presidente da República (CF, art. 48, VIII). Mas o art. 5º, XLIII, torna o tráfico ilícito de entorpecentes inafiançável e insuscetível de graça ou anistia. Assim, João não pode ser beneficiado, apesar do clamor popular."
+ },
+ {
+  "hash": "1f6b617502092b708f7d1cd89c285dd6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A CPI é criada a requerimento de um terço dos membros da Casa, para apurar fato determinado e por prazo certo (CF, art. 58, § 3º). Preenchidos os requisitos, é direito da minoria, sem avaliação de conveniência pela Mesa. \"Razões do aumento da criminalidade no Brasil\" não é fato determinado; não fosse isso, a CPI poderia quebrar sigilo bancário e convocar depoentes, pois tem poderes de investigação próprios das autoridades judiciais."
+ },
+ {
+  "hash": "ade45baaacdbda0832dd8867a5e1e92f",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O recurso extraordinário cabe contra causas decididas em única ou última instância (CF, art. 102, III), o que inclui decisões de juízos de primeira instância quando não há recurso a tribunal, como turmas recursais e execuções fiscais de pequeno valor. Cabe também contra tribunais de segundo grau e Tribunais Superiores, e o recurso ordinário (art. 102, II) alcança decisões dos Tribunais Superiores."
+ },
+ {
+  "hash": "5847f6b33940dd46c33d958d4355ca72",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Os projetos de lei de iniciativa do Presidente da República começam na Câmara dos Deputados, não no Senado (CF, art. 64, caput). E a urgência constitucional não se aplica a projetos de código (art. 64, § 4º). O estado de defesa não impede a tramitação de projetos de lei; só a emenda constitucional fica vedada nesse período (art. 60, § 1º).",
+  "enunciado": "O Presidente da República apresentou ao Senado Federal um projeto de Código Penal, isto em um momento em que o país se encontrava em estado de defesa, havendo grande turbulência política e social. Considerando as dificuldades a serem enfrentadas e a necessidade da nova legislação, o Chefe do Poder Executivo requereu urgência na sua tramitação, sob pena de sobrestamento das demais deliberações legislativas caso descumpridos os prazos constitucionais. À luz da sistemática constitucional, é correto afirmar que essa narrativa"
+ },
+ {
+  "hash": "a851175f7606d9894d4b7dab60b2dc45",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Para o STF, aplica-se o princípio da intranscendência subjetiva das sanções: o Estado não pode sofrer restrições, como a proibição de operações de crédito e de transferências, por descumprimento da LRF praticado pelo Legislativo ou outro Poder autônomo. O Executivo não tem como interferir na gestão de pessoal da Assembleia, que tem autonomia constitucional.",
+  "enunciado": "A Assembleia Legislativa do Estado Alfa descumpriu os limites de gastos com seu pessoal. Diante disso, a União proibiu o Estado Alfa de realizar operações de crédito e de receber transferências de recursos federais, com base na Lei de Responsabilidade Fiscal. De acordo com a jurisprudência do Supremo Tribunal Federal sobre a matéria, a União agiu"
+ },
+ {
+  "hash": "b7b7df07ab677c397654d2768565f265",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pela Lei nº 8.987/1995 (arts. 32 e 33), a intervenção é decretada por decreto do poder concedente, sem processo prévio. Declarada a intervenção, o poder concedente deve, em trinta dias, instaurar processo administrativo para comprovar as causas e apurar responsabilidades, assegurada ampla defesa. O contraditório é posterior, e o STJ não exige processo antes do decreto.",
+  "enunciado": "O Estado X, após regular licitação, celebrou com a concessionária Beta contrato de concessão para prestação do serviço público de transporte intermunicipal de passageiros. Durante a execução contratual, o poder concedente verificou uma série de irregularidades graves que estavam comprometendo a adequada prestação do serviço. Assim, o Estado X decretou ontem a intervenção no contrato de concessão, com o fim de assegurar a adequação na prestação do serviço, bem como o fiel cumprimento das normas contratuais, regulamentares e legais pertinentes. Inconformada, a concessionária Beta impetrou mandado de segurança, hoje, pleiteando a nulidade da intervenção, diante da inexistência de contraditório e a ampla defesa, mediante a instauração de processo administrativo prévio à intervenção. No caso em tela, de acordo com o texto da Lei nº 8.987/95 e a jurisprudência do Superior Tribunal de Justiça,"
+ },
+ {
+  "hash": "3dc1fd9c353b7687c193c7253210b37a",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O art. 46 da Lei nº 14.133/2021 admite, na execução indireta de obras e serviços de engenharia, os regimes de empreitada por preço unitário, empreitada por preço global, empreitada integral, contratação por tarefa, contratação integrada, contratação semi-integrada e fornecimento e prestação de serviço associado. Os três regimes listados são compatíveis.",
+  "enunciado": "Em matéria de licitações, observe que, na execução indireta de obras e serviços, são admitidos alguns regimes, como: I. empreitada por preço unitário; II. empreitada por preço global; III. empreitada integral. De acordo com a nova Lei de Licitações (Lei nº 14.133/2021), assinale a opção que indica o(s) regime(s) compatível(is) com a execução indireta de obras e serviços de engenharia."
+ },
+ {
+  "hash": "ff957c56302d3b9d43628262db16f86b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Exigir tributo que sabe indevido é excesso de exação (CP, art. 316, § 1º), punido com reclusão de três a oito anos e multa. A concussão (caput) é exigir vantagem indevida para si ou para outrem. Corrupção ativa é crime de particular, e emprego irregular de rendas públicas não corresponde à conduta.",
+  "enunciado": "João, servidor público da Secretaria de Fazenda do Estado Alfa, no exercício da função, de forma dolosa, livre e consciente, exigiu tributo que sabia indevido. De acordo com o Código Penal, João, em tese, praticou crime de"
+ },
+ {
+  "hash": "37477c7095d0c450b30976ebd519f9ea",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 16 da Lei nº 12.846/2013, o acordo de leniência exige que a colaboração resulte na identificação dos demais envolvidos, quando couber, e na obtenção célere de informações e documentos que comprovem o ilícito. Confissão e cooperação plena são requisitos para celebrar o acordo (art. 16, § 1º), não resultados; as demais opções misturam sanções da lei de improbidade."
+ },
+ {
+  "hash": "f906b4dfbd7c34e3522617480e1aadd4",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei nº 12.850/2013 (art. 3º) permite colaboração premiada, acesso a registros e dados cadastrais, infiltração de agentes, ação controlada e interceptação telefônica e telemática. O § 1º do mesmo artigo permite justamente dispensar licitação para contratar serviços ou equipamentos destinados ao rastreamento e à obtenção de provas, havendo necessidade justificada de sigilo. Dizer que é vedada a dispensa torna E incorreta.",
+  "enunciado": "A Lei nº 12.850/2013 define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal. De acordo com o citado diploma legal, em qualquer fase da persecução penal, serão permitidos, sem prejuízo de outros já previstos em lei, alguns meios de obtenção da prova. As opções a seguir apresentam esses meios, à exceção de uma. Assinale-a."
+ },
+ {
+  "hash": "be2aed2f0f2e80a7766f8c6ceed079c9",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Imobiliárias estão sujeitas aos deveres de identificação de clientes e cadastro da Lei nº 9.613/1998, e o descumprimento gera responsabilidade administrativa, não crime de lavagem. O art. 12 prevê advertência, multa, inabilitação temporária e cassação, e a advertência é aplicada a irregularidades no cumprimento das instruções de identificação e cadastro. A inabilitação pode ir a até dez anos."
+ },
+ {
+  "hash": "d71b0da0772f98688a03c73cf4c8348c",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 4º da Lei de Abuso de Autoridade, a inabilitação para cargo, mandato ou função pública por 1 a 5 anos e a perda do cargo são efeitos da condenação condicionados à reincidência em crime de abuso de autoridade, não automáticos, e devem ser declarados motivadamente na sentença. Prestação de serviços e suspensão do cargo são penas restritivas de direitos (art. 5º)."
+ },
+ {
+  "hash": "6cac490b89d21cc4ab3ff98140513f8d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A Convenção das Nações Unidas contra a Corrupção (art. 9º) prevê, para a transparência na gestão da fazenda pública, a apresentação oportuna de informação sobre gastos e ingressos, sistemas eficazes de controle interno e de gestão de riscos, procedimentos para aprovação do orçamento e medidas corretivas. Critérios de contratação devem ser objetivos e predeterminados, e o sistema de apelação deve ser eficaz."
+ },
+ {
+  "hash": "94fa49c380c7e1ed63562e355cb1774f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Houve evicção: Adriana perdeu o bem por causa de direito anterior do verdadeiro dono, e a apreensão por ato de autoridade também a caracteriza. Pelo art. 450 do Código Civil, o evicto tem direito à restituição integral do preço, à indenização dos frutos, das despesas do contrato e dos prejuízos, e às custas judiciais e honorários do advogado. A garantia existe por lei, ainda que o contrato não a mencione.",
+  "enunciado": "Guilherme Santos alienou o veículo importado da marca Porshe, modelo 911, à Adriana Martins em 20 de dezembro de 2020, tendo o valor sido integralmente pago quando da tradição, ocorrida no mesmo dia da formalização do pacto. o Em 1 de fevereiro de 2021, o veículo foi apreendido por autoridade policial em razão de ter sido furtado do seu verdadeiro proprietário, José, em outubro de 2020. Inconformada com o ocorrido e pretendendo ser ressarcida dos prejuízos sofridos, Adriana procura Guilherme, que apenas afirma não ter qualquer responsabilidade, pois o veículo havia sido devidamente entregue à Adriana na data acordada. Diante da situação hipotética, é correto afirmar que Adriana"
+ },
+ {
+  "hash": "b36449bf8de5a2c8424ab0e87dc3ab30",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pela LINDB, a lei começa a vigorar em 45 dias após publicada, salvo disposição em contrário (art. 1º): V. A lei nova que estabelece disposições gerais ou especiais a par das existentes não revoga nem modifica a anterior (art. 2º, § 2º): F. Se houver nova publicação para correção antes da vigência, o prazo começa a correr da nova publicação (art. 1º, § 3º): F."
+ },
+ {
+  "hash": "887c44cb31daf487891707c0c6b79ddd",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 666 do Código Civil, o maior de 16 e menor de 18 anos não emancipado pode ser mandatário. Os atos praticados dentro dos poderes conferidos obrigam o mandante (art. 679). O mandato e o contrato com a ABC são válidos, e a aceitação pode ser tácita, resultando do começo de execução.",
+  "enunciado": "João da Silva, solteiro, plenamente capaz, com o intuito de angariar parceiros comerciais para um novo empreendimento, celebrou contrato de mandato com Mário, solteiro, estudante de 17 anos, outorgando-o poderes para representá-lo na negociação e aquisição de insumos para a sua atividade empresária, junto aos potenciais fornecedores indicados pelo próprio João da Silva. A outorga de poderes foi formalizada por instrumento particular, contendo a indicação do lugar onde foi passado, a qualificação do outorgante e do outorgado, a data e o objetivo da outorga com a designação e a extensão dos poderes conferidos. Fato seguinte, Mário, em conformidade com os poderes a ele conferidos, celebra contrato de fornecimento de determinada mercadoria com a sociedade empresária ABC pelo prazo de 12 meses, informando, imediatamente ao mandante sobre o contrato celebrado. Diante da situação narrada, assinale a afirmativa correta."
+ },
+ {
+  "hash": "ce8c902ba0cd30fc237b51f1e2240d89",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Os três itens reproduzem o art. 26 da LC nº 123/2006: as optantes do Simples devem manter em boa ordem os documentos que fundamentaram a apuração dos tributos; o MEI comprova a receita bruta por registro de vendas ou de prestação de serviços, na forma do CGSN; e as demais ME e EPP devem manter livro-caixa com a movimentação financeira e bancária.",
+  "enunciado": "Em observância a dispositivos constitucionais que determinam a concessão de tratamento diferenciado e favorecido às microempresas e empresas de pequeno porte, foi promulgada a Lei Complementar nº 123, em 2006. Este diploma legal contém normas que disciplinam tal tratamento especial no que se refere à apuração e ao recolhimento dos impostos e das contribuições da União, dos Estados, do Distrito Federal e dos Municípios, mediante regime único de arrecadação, inclusive obrigações acessórias – o Simples Nacional. No que se refere às Obrigações Fiscais Acessórias previstas na Lei Complementar nº 123, analise as afirmativas a seguir. I. As microempresas e empresas de pequeno porte optantes pelo Simples Nacional são obrigadas a manter em boa ordem e guarda os documentos que fundamentaram a apuração dos impostos e das contribuições devidos. II. O microempreendedor individual (MEI) deverá comprovar a receita bruta mediante apresentação do registro de vendas ou de prestação de serviços, na forma estabelecida pelo Comitê Gestor do Simples Nacional (CGSN). III. As microempresas e as empresas de pequeno porte optantes pelo Simples Nacional deverão manter o livro-caixa em que será escriturada sua movimentação financeira e bancária. Está correto o que se afirma em"
+ },
+ {
+  "hash": "9b5116006a5f96e4f4b9608eb2a6f47d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 1.146 do Código Civil, o adquirente responde pelos débitos anteriores regularmente contabilizados, e o alienante continua solidariamente obrigado pelo prazo de um ano. Esse prazo conta-se da publicação (30/09/2021) para os créditos já vencidos, como o da Fiação Anori, e da data do vencimento (31/08/2022) para os demais, como o da Cooperativa.",
+  "enunciado": "No dia 9 de setembro de 2021, o empresário individual Ramsés Borba alienou para Silves Modas Ltda. o estabelecimento empresarial situado em Itacoatiara, sendo o contrato referente ao negócio jurídico arquivado na Junta Comercial do Estado do Amazonas, no dia 11 de setembro de 2021, e publicado, na imprensa oficial, no dia 30 de setembro do mesmo ano. Dentre os credores do alienante, cujos créditos estão regularmente contabilizados, destacam-se Fiação Anori Ltda. e Cooperativa do Vale do Solimões. O crédito da Fiação Anori Ltda. em face de Ramsés Borba, no valor de R$ 15.500,00 (quinze mil e quinhentos reais) já estava vencido na data da alienação do estabelecimento e o crédito da Cooperativa do Vale do Solimões, no valor de R$ 19.000,00 (dezenove mil reais), terá vencimento no dia 31 de agosto de 2022. Considerando a solidariedade legal entre o adquirente do estabelecimento e o alienante em relação ao pagamento dos débitos anteriores à transferência, assinale a afirmativa correta."
+ },
+ {
+  "hash": "b432979ec2417f79817454f66757b6e0",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na transformação, a sociedade só muda de tipo, sem se extinguir nem criar outra. Na incorporação, uma ou mais sociedades são absorvidas por outra já existente, que lhes sucede. Na fusão nasce sociedade nova, e na cisão o patrimônio pode ser vertido para sociedade criada na operação."
+ },
+ {
+  "hash": "e6ddcb40a5a0090bdf585d43210253d3",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela Lei nº 8.934/1994, o arquivamento dos atos de transformação, incorporação, fusão e cisão de sociedades empresárias está sujeito ao regime de decisão colegiada (art. 41, I). O colegiado é formado por turmas de vogais, e a constituição de sociedade limitada segue o regime de decisão singular. Os prazos de decisão previstos na lei são diferentes dos indicados em D."
+ },
+ {
+  "hash": "3f187cd77f79a1c644ece8d989d521f7",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A desconsideração inversa alcança bens da pessoa jurídica para pagar dívidas do sócio, o contrário do descrito no item I. Ela tem previsão legal (CC, art. 50, § 3º, e CPC, art. 133, § 2º), o que torna o item III falso. O incidente cabe em todas as fases do processo de conhecimento, no cumprimento de sentença e na execução de título extrajudicial (CPC, art. 134): o item II está certo."
+ },
+ {
+  "hash": "0d6a94b7ac625bd353d69a17d71c26bb",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Lei nº 14.230/2021 eliminou a improbidade culposa: só há ato de improbidade com dolo. O STF (Tema 1.199) decidiu que a nova regra se aplica aos atos culposos praticados na vigência da lei anterior, quando não houver condenação transitada em julgado. Como a ação de Túlio está em curso, ele não poderá ser responsabilizado por ato culposo.",
+  "enunciado": "Túlio é Auditor Fiscal estadual e responde a uma ação de improbidade administrativa ajuizada em 2020, por ter concorrido culposamente para a conduta de colega que se apropriou de bens apreendidos, cuja posse ele detinha em razão do seu cargo. Com as mudanças feitas na Lei de Improbidade Administrativa (Lei nº 8.429/1992) pela Lei nº 14.230/2021, assinale a afirmativa correta."
+ },
+ {
+  "hash": "510b6c87786b28c0f53627a890218de9",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Os crimes contra a ordem tributária (Lei nº 8.137/1990) pressupõem a supressão ou redução de tributo mediante condutas fraudulentas, e toda essa conduta também é infração à legislação tributária. O inverso não vale: nem toda infração fiscal é crime. A infração pode decorrer de obrigação principal ou acessória, e a responsabilidade por infrações independe da intenção do agente (CTN, art. 136)."
+ },
+ {
+  "hash": "08c4163060409730797b755b44917926",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Terreno mantido para valorização de capital é propriedade para investimento (CPC 28). A entidade pode escolher, como política contábil, o método do valor justo ou o método do custo, aplicando-o a todas as propriedades para investimento. Custo de reposição e valor presente não são as opções previstas.",
+  "enunciado": "Uma sociedade empresária que presta serviços de auditoria possui um terreno que é mantido para valorização de capital a longo prazo. Em relação à mensuração do terreno no balanço patrimonial da sociedade empresária, ela deve"
+ },
+ {
+  "hash": "165b26562dda68b3aeeb131a98f62123",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O lucro antes do IR é 500.000 − 200.000 − 100.000 − 50.000 = 150.000. Com o reconhecimento de tributos diferidos, a despesa total de IR e CSLL corresponde a 34% do resultado contábil: 51.000, e o lucro líquido é 150.000 − 51.000 = 99.000. A provisão indedutível gera ativo diferido, e a compensação do prejuízo fiscal consome o crédito já registrado."
+ },
+ {
+  "hash": "160fa3cd271192275b7502ff0c2dcb31",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o gabarito, as receitas financeiras são juros auferidos (50.000), receita de títulos do mercado aberto (21.000) e prêmio de resgate de debêntures (16.000), somando 87.000. As despesas financeiras são descontos concedidos (15.000), comissões bancárias (8.000) e variações monetárias das obrigações (18.000), somando 41.000. O resultado financeiro é 46.000; equivalência patrimonial e abatimentos ficam fora.",
+  "enunciado": "Uma sociedade empresária, que presta serviços de consultoria, apresentou os seguintes saldos em sua Demonstração do Resultado do Exercício, em 31/12/X0: Receita de serviços: R$500.000; Descontos concedidos: R$15.000; Abatimentos: R$10.000; Juros auferidos: R$50.000; Prêmio de resgate de debêntures: R$16.000; Receita com equivalência patrimonial: R$20.000; Receita de títulos vinculados ao mercado aberto: R$21.000; Custo dos Serviços Prestados: R$200.000; Despesas gerais: R$80.000; Comissões e despesas bancárias: R$8.000; e Variações monetárias das obrigações: R$18.000. Assinale a opção que indica o resultado financeiro da sociedade empresária, em 31/12/X0."
+ },
+ {
+  "hash": "23a5b1cdf5168828922a5004589ee752",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Com preços subindo, o custo médio ponderado atribui às saídas custos mais altos que o PEPS, que baixa primeiro as compras mais antigas e baratas. O CMV fica maior, o lucro bruto e o lucro líquido menores e, consequentemente, a despesa com IR e CSLL menor. A receita de vendas não muda com o método de custeio."
+ },
+ {
+  "hash": "c8bb5173cdab59cb74f0f1bb037c46d7",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo CPC 26, as demonstrações são elaboradas no pressuposto da continuidade. Quando não forem elaboradas nesse pressuposto, a entidade deve divulgar esse fato, a base de elaboração adotada e a razão pela qual não é considerada em continuidade. Competência também é base, mas a divulgação específica exigida é a da descontinuidade."
+ },
+ {
+  "hash": "b9193fae615577a1928a8d8d564a4bca",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O ICMS recuperável incluído no preço de compra não integra o custo do estoque. Dos R$ 50.000 pagos, 18% (R$ 9.000) vão para ICMS a recuperar, e o estoque é registrado por R$ 41.000. Lançamento: D – Estoque 41.000; D – ICMS a recuperar 9.000; C – Caixa 50.000."
+ },
+ {
+  "hash": "9b3b14134dcd9d595c2b5cdf99f4cb52",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A Estrutura Conceitual do setor público aponta que os usuários precisam de informações para avaliar, entre outros pontos, se a entidade prestou serviços de forma eficiente e eficaz, se a capacidade de prestar serviços melhorou ou piorou, se os recursos disponíveis bastam para gastos futuros e se a carga tributária futura mudou. A comparação da qualidade com outras entidades não está entre essas questões."
+ },
+ {
+  "hash": "165c4ff9f3334d463ee3f4fbbe214e9f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Na NBC TSP Estrutura Conceitual, o preço presumido é o montante que a entidade racionalmente aceitaria em troca da assunção de um passivo existente. O custo de cumprimento é o custo de liquidar a obrigação, e o custo de liberação é o valor para se livrar imediatamente dela. Custo histórico e valor de mercado são outras bases."
+ },
+ {
+  "hash": "a3d8ca90bb6449a2ab0447d58c7c6ee0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Promessa de campanha não gera obrigação presente da entidade nem decorre de evento passado que a vincule. Não há passivo nem despesa a reconhecer, nem durante a campanha nem na posse. Se houver construção, os gastos serão registrados quando ocorrerem os fatos geradores."
+ },
+ {
+  "hash": "9a33bf69ea97c7a7831374f9e56b8ba2",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A NBC TSP 11 admite que, em circunstâncias excepcionais, a entidade altere a data-base de apresentação, por exemplo para alinhar o período contábil ao ciclo orçamentário, divulgando a razão e o fato de os valores não serem comparáveis. As demonstrações são, no mínimo, anuais, e sua utilidade diminui se não forem disponibilizadas em prazo razoável."
+ },
+ {
+  "hash": "acf82da168cd32ad7b2c29c22d35fdbb",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pela NBC TSP 11, a regra é separar ativos e passivos em circulantes e não circulantes, exceto quando a apresentação por liquidez proporcionar informação fidedigna e mais relevante, como em instituições financeiras. Nesse caso, ativos e passivos são apresentados em ordem crescente ou decrescente de liquidez."
+ },
+ {
+  "hash": "33849de6ae7408db7625c906cfedad8c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. As atividades de financiamento envolvem a captação e a amortização de recursos de terceiros e do capital. Recebimentos de caixa pela emissão de debêntures, notas promissórias e títulos, e por empréstimos contraídos, são entradas de financiamento. O pagamento do arrendamento é saída de financiamento, e a venda de instrumentos de outras entidades e o recebimento de empréstimos concedidos são atividades de investimento."
+ },
+ {
+  "hash": "b1f8049f0405ce94e0abf1d73be5e163",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O PCASP trouxe a segregação entre informações orçamentárias e patrimoniais e o registro de procedimentos contábeis alinhados às normas internacionais. Os fatos que afetam o patrimônio são registrados pelo regime de competência, não pelo de caixa, e por isso o item II está errado.",
+  "enunciado": "De acordo com o MCASP, o Plano de Contas aplicado ao Setor Público (PCASP) representa uma das maiores conquistas da contabilidade aplicada ao setor público. Em relação às inovações proporcionadas pelo PCASP, analise os itens a seguir. I. A segregação das informações orçamentárias e patrimoniais. II. O registro dos fatos que afetam o patrimônio público segundo o regime de caixa. III. O registro de procedimentos contábeis gerais em observância às normas internacionais. Está correto o que se afirma em"
+ },
+ {
+  "hash": "07b7fea93ff87afccc3a18ca6ce59e8e",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O PCASP tem oito classes: 1 e 2 (ativo e passivo/PL) e 3 e 4 (VPD e VPA) são de natureza patrimonial; 5 e 6 (controles da aprovação e da execução do planejamento e orçamento) são orçamentárias; e 7 e 8 (controles devedores e controles credores) são de controle."
+ },
+ {
+  "hash": "1743ed05270c5ed0f1ea62a3c6d8552c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela NBC TSP 13, quando o orçamento e as demonstrações não são elaborados em base comparável e o orçamento adota o regime de competência, os valores realizados em base comparável devem ser conciliados com os das demonstrações quanto às receitas totais, às despesas totais e aos fluxos de caixa líquidos das atividades operacionais, de investimento e de financiamento."
+ },
+ {
+  "hash": "2e8ec7a7862cf00c2cf13ed7cf4db007",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pela NBC T 16.11, os principais objetos de custo são identificados a partir de informações dos subsistemas orçamentário e patrimonial: o orçamentário fornece os programas e ações, e o patrimonial, os bens e serviços consumidos. Os subsistemas monetário, financeiro ou econômico não são os indicados pela norma."
+ },
+ {
+  "hash": "e74a26a4244ddc247e8b474eeb3f5e9e",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A função estabilizadora usa as políticas fiscal, monetária e cambial para controlar a inflação, manter o nível de emprego e promover o crescimento, atuando sobre a demanda agregada. A alocativa trata da oferta de bens públicos e da correção de falhas de mercado, e a distributiva, da redistribuição de renda."
+ },
+ {
+  "hash": "989e68de1732f8669dcb3422d77bc18b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A função distributiva busca ajustar a distribuição de renda e riqueza, combatendo desigualdades sociais e regionais, por meio de tributação progressiva e transferências. Corrigir externalidades e imperfeições de mercado e oferecer bens públicos são objetivos da função alocativa."
+ },
+ {
+  "hash": "77fb9535bd565f3926bf623f6b2f1dc3",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O orçamento-programa vincula os recursos a objetivos, metas e programas, e seu controle avalia a eficiência, a eficácia e a efetividade das ações de governo. Estrutura voltada para aspectos financeiros e decisões com base nos exercícios anteriores são marcas do orçamento tradicional e do incremental. O elo entre orçamento e planejamento é o PPA, não a execução."
+ },
+ {
+  "hash": "48b18141655d59cce0a0f1465ccce863",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 2º da Lei nº 4.320/1964, a Lei do Orçamento conterá a discriminação da receita e da despesa de forma a evidenciar a política econômico-financeira e o programa de trabalho do governo, obedecidos os princípios de unidade, universalidade e anualidade. Os demais princípios citados são reconhecidos pela doutrina, mas não constam desse dispositivo.",
+  "enunciado": "De acordo com a Lei nº 4.320/1964, a Lei do Orçamento conterá a discriminação da receita e da despesa de modo a evidenciar a política econômica- financeira e o programa de trabalho do Governo, obedecidos os seguintes princípios:"
+ },
+ {
+  "hash": "0f7327e0a43eb38ccbfbcbf664204104",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pela Lei nº 4.320/1964 (art. 6º, § 1º), as cotas de receitas que uma entidade pública deva transferir a outra serão incluídas como despesa no orçamento da entidade obrigada à transferência e como receita no orçamento da que as deva receber. É o princípio do orçamento bruto aplicado às transferências."
+ },
+ {
+  "hash": "7f43453889659e1c89c77eb71f5d266b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 38 da Lei nº 4.320/1964, a importância da despesa anulada no exercício reverte à dotação, e a anulação após o encerramento do exercício é receita do ano em que se efetivar. Pertencem ao exercício as receitas nele arrecadadas e as despesas nele legalmente empenhadas, não liquidadas (art. 35). A receita da dívida ativa inclui atualização monetária, multa, juros e encargos."
+ },
+ {
+  "hash": "ba6f28957934ed89b71c844cff804f64",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 59 da Lei nº 4.320/1964 proíbe os Municípios de empenhar, no último mês do mandato do Prefeito, mais que o duodécimo da despesa prevista e de assumir compromissos para depois do mandato. O próprio artigo afasta essas restrições nos casos comprovados de calamidade pública."
+ },
+ {
+  "hash": "26ab274954bac963cf391896908e2069",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pelo art. 165, § 5º, da Constituição, a lei orçamentária anual compreende o orçamento fiscal dos Poderes, fundos, órgãos e entidades da Administração direta e indireta; o orçamento de investimento das empresas em que a União detenha a maioria do capital com direito a voto; e o orçamento da seguridade social. Os três itens estão corretos."
+ },
+ {
+  "hash": "410a4cb5aa202bb087c6a7ca0abc1b77",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O PPA tem vigência de quatro anos e é encaminhado no primeiro ano do mandato, vigorando do segundo ano do mandato até o primeiro ano do mandato seguinte (ADCT, art. 35, § 2º, I). Por isso não coincide com o mandato presidencial."
+ },
+ {
+  "hash": "824abb58084ecc65438728c1c87ae775",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A LDO estabelece metas e prioridades e orienta a elaboração da LOA (CF, art. 165, § 2º). O PPA define o planejamento de médio prazo, a LDO faz a ponte e a LOA traz o orçamento anual. Os projetos têm prazos de envio diferentes."
+ },
+ {
+  "hash": "1e6890995f5d48be23a101761ab44d03",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 5º, III, \"b\", da LRF, o projeto de lei orçamentária conterá reserva de contingência, com montante definido com base na receita corrente líquida e forma de utilização fixada na LDO, destinada ao atendimento de passivos contingentes e outros riscos e eventos fiscais imprevistos.",
+  "enunciado": "De acordo com a Lei Complementar nº 101/2000, o projeto de lei orçamentária anual, elaborado de forma compatível com o plano plurianual, com a lei de diretrizes orçamentárias e com as normas da Lei Complementar irá conter reserva de contingência, cuja forma de utilização e montante, definido com base na receita corrente líquida, serão estabelecidos na lei de diretrizes orçamentárias, destinada à(ao)"
+ },
+ {
+  "hash": "25579c1287fdee70be87c8f1078bfc1c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo a LC estadual nº 175/2017 do Amazonas, conforme o gabarito oficial, receita é qualquer ingresso de caráter originário ou derivado, ordinário ou extraordinário e de natureza orçamentária ou extraorçamentária. O conceito é amplo justamente para que todos os ingressos do Executivo passem pela Conta Única do Tesouro. As demais opções restringem o conceito com \"apenas\"."
+ },
+ {
+  "hash": "4b4b60cdd1056ca471a9bca8d975f384",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Nos princípios de dados abertos, \"disponibilidade e acesso\" exige que os dados estejam disponíveis integralmente, em formato conveniente e modificável, a custo razoável de reprodução; \"reuso e redistribuição\" exige condições que permitam reutilizar e recombinar os dados. Os itens I e II trocaram as definições. O item III, participação universal, está correto.",
+  "enunciado": "Com relação às características de dados abertos, analise as afirmativas a seguir. I. Reuso e redistribuição: os dados precisam estar disponíveis integralmente, devendo estar em um formato conveniente e modificável e sob custo não maior que um custo razoável de reprodução. II. Disponibilidade e acesso: os dados precisam ser fornecidos em condições de reuso e redistribuição, podendo ser recombinados com outros dados. III. Participação universal: todos os usuários podem usar, reusar e redistribuir o dado sem restrições de áreas de atuação, pessoas ou grupos. Está correto o que se afirma em"
+ },
+ {
+  "hash": "07622b8d9f9b29d01b336c174f092a1d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O CRISP-DM tem seis fases: entendimento do negócio, compreensão dos dados, preparação dos dados, modelagem, avaliação e implantação. Mineração, raspagem, limpeza e testagem não são nomes das fases do modelo.",
+  "enunciado": "Leia o fragmento a seguir. “CRISP-DM é um modelo de referência não proprietário, neutro, documentado e disponível na Internet, sendo amplamente utilizado para descrever o ciclo de vida de projetos de Ciência de Dados. O modelo é composto por seis fases: 1. entendimento do negócio; 2. _____; 3. _____; 4. Modelagem; 5. _____ ; e 6. implantação”. Assinale a opção cujos itens completam corretamente as lacunas do fragmento acima, na ordem apresentada."
+ },
+ {
+  "hash": "8ad9520b8bb7c5c48658009786856295",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 155, § 6º, da Constituição, o IPVA terá alíquotas mínimas fixadas pelo Senado Federal e poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental. A Constituição não manda o Senado fixar alíquota máxima nem limita a diferença entre alíquotas.",
+  "enunciado": "Um importante tributo da competência dos Estados é o Imposto sobre Propriedade de Veículos Automotores (IPVA ). Sobre o IPVA, assinale a afirmativa correta."
+ },
+ {
+  "hash": "3c3122eacb071dbe4a96043e7a8e922d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 155, § 2º, X, \"b\", da Constituição, o ICMS não incide sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes e combustíveis dele derivados, e energia elétrica. A imunidade vale quando o destino é industrialização ou comercialização, conforme a lei e a jurisprudência. O ICMS incide sobre importação, alimentação em bares e fornecimento com serviços não sujeitos ao ISS.",
+  "enunciado": "O ICMS é uma grande fonte de receita dos Estados da Federação, sendo normal que estes busquem sempre mais arrecadação para custear os serviços oferecidos à população. Sobre o ICMS, é correto afirmar que ele não incide sobre"
+ },
+ {
+  "hash": "b80e0106e1c5302fd4209eccf5fc1e81",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 108, § 1º, do CTN, o emprego da analogia não pode resultar na exigência de tributo não previsto em lei. O IPVA de bicicleta elétrica só poderia ser cobrado se a lei o previsse expressamente; decisão administrativa ou decreto não bastam, pela legalidade tributária (CF, art. 150, I)."
+ },
+ {
+  "hash": "098184568474a5bef70ce38ce97dad9b",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A EC nº 41/2003 passou a cobrar contribuição previdenciária dos servidores inativos sobre a parcela dos proventos que excede o teto do RGPS. O STF considerou a cobrança constitucional, inclusive para quem já estava aposentado, por entender que não há direito adquirido a não ser tributado. Por isso eles também passaram a contribuir."
+ },
+ {
+  "hash": "aa011b3c770c6f04f0dd76b35a2367f0",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo Decreto-Lei nº 288/1967, a entrada de mercadorias estrangeiras na Zona Franca de Manaus é isenta dos impostos de importação e sobre produtos industrializados, com exceções expressas: armas e munições, fumo, bebidas alcoólicas, automóveis de passageiros e produtos de perfumaria ou de toucador. Produtos de pesca não estão excluídos e, por isso, são isentos.",
+  "enunciado": "A Zona Franca de Manaus é uma área de livre comércio de importação e exportação e de incentivos fiscais especiais, estabelecida com a finalidade de criar no interior da Amazônia um centro industrial, comercial e agropecuário dotado de condições econômicas que permitam seu desenvolvimento. Assinale a opção que indica os produtos que estão isentos, quando provenientes do exterior."
+ },
+ {
+  "hash": "748ee7ccbf315752c8a2b54fa658b357",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o gabarito, a legislação do Amazonas condiciona o benefício na aquisição para o ativo imobilizado à permanência do bem no estabelecimento por cinco anos. Vendida a máquina depois de três anos, a indústria deve recolher o ICMS proporcional aos dois anos restantes, isto é, 40%. Não se paga o imposto integral, nem se fica dispensado."
+ },
+ {
+  "hash": "d688fcbf28dcf276452624e85bbf49ef",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Segundo o gabarito oficial, a legislação tributária do Amazonas aponta como princípios específicos para a concessão de benefícios fiscais a reciprocidade (contrapartidas do beneficiário), a transitoriedade (prazo certo) e a regressividade (redução progressiva do benefício). As demais opções reúnem princípios gerais da Administração ou do direito tributário."
+ },
+ {
+  "hash": "f63005df9302bdb6c9f0d7cc5645bb03",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Segundo o gabarito oficial, a legislação do IPVA do Amazonas isenta apenas as ambulâncias de entidades sem fins lucrativos. Prejuízo financeiro não é causa de isenção, que precisa de previsão em lei (CTN, art. 176). Como o hospital é particular, não tem direito à isenção."
  },
  {
   "hash": "a7f5524c245fd5b37974b016487fe72f",
