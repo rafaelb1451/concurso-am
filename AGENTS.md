@@ -68,6 +68,8 @@ cd backend && JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 mvn test
 | `ASAAS_BASE_URL` | backend | sandbox `https://api-sandbox.asaas.com/v3` ou produção `https://api.asaas.com/v3` |
 | `ASAAS_WEBHOOK_TOKEN` | backend | token que o Asaas manda no header `asaas-access-token`; sem ele o webhook recusa tudo |
 | `POSTGRES_*`, `DB_POOL_SIZE`, `DDL_AUTO`, `FLYWAY_ENABLED` | compose | banco de produção |
+| `ALERTA_EMAIL` (opcional) | `.env` da VM | destino dos alertas de monitoramento (padrão: `SUPORTE_EMAIL`, depois `SMTP_FROM`) |
+| `HC_PING_URL` (opcional) | `.env` da VM | ping do Healthchecks.io no fim do relatório diário (dead-man switch) |
 
 `frontend/.env.example` é versionado; `frontend/.env.local` **não**.
 Arquivos `.env.local` gravados com BOM (PowerShell 5.1 `Set-Content`) quebram o Vite — gravar sem BOM.
@@ -224,6 +226,16 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
 - Servidor: backup diário (`scripts/backup-postgres.sh`, cron 03:10), teste semanal de restauração
   (`scripts/testar-restore.sh`), vigia a cada 5 min que reinicia o app travado (`scripts/vigia.sh`) e
   cópia fora da VM (`scripts/puxar-backups.sh`, roda na máquina local).
+- **Monitoramento** (detalhes e o que fazer em cada alerta: `docs/runbook.md` §5):
+  `scripts/saude-diaria.sh` (cron 10:00 UTC = 07:00 de Brasília) manda por e-mail um relatório com
+  semáforo OK/ATENÇÃO/CRÍTICO (status, disco, memória, containers, vigia, ERROR do app, 5xx do Caddy,
+  backup, restauração, certificado, banco, uso e assinaturas do dia; `--sem-enviar` só imprime);
+  o `vigia.sh` manda e-mail na hora quando reinicia o app e quando ele volta. Envio por
+  `scripts/enviar-alerta.sh` (SMTP do `.env`; destino `ALERTA_EMAIL` → `SUPORTE_EMAIL` → `SMTP_FROM`).
+  Monitor de fora da VM: UptimeRobot (keyword `"ok":true` em `/api/publico/status`) e Healthchecks.io
+  (`HC_PING_URL` no `.env`, pingado pelo relatório diário).
+- **Disco do Docker**: `scripts/limpar-docker.sh` (fim de todo deploy + cron semanal) limpa build cache
+  acima de 5 GB e imagens `<none>`. **Nunca `docker image prune -a`**: apaga a `qb-concurso:rollback`.
 
 ## Banco e migrations
 

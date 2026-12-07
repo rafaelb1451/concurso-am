@@ -6,7 +6,8 @@
 #   2. backup do banco antes de trocar a imagem;
 #   3. guarda a imagem anterior para rollback;
 #   4. build ANTES de recriar (não derruba o app durante a compilação);
-#   5. espera o healthcheck e, se falhar, volta para a imagem anterior.
+#   5. espera o healthcheck e, se falhar, volta para a imagem anterior;
+#   6. no sucesso, limpa build cache e imagens órfãs (scripts/limpar-docker.sh).
 #
 # Uso (na VM):
 #   cd /root/concurso-am && ./scripts/deploy.sh
@@ -105,6 +106,13 @@ for i in $(seq 1 60); do
   fi
   sleep 2
 done
+
+# ------------------------------------------------------------------ disco
+# Cada build deixa ~1 GB de cache e imagem órfã. Preserva qb-concurso:rollback (ver o script).
+if [ -x scripts/limpar-docker.sh ]; then
+  echo "== limpando cache de build e imagens órfãs"
+  scripts/limpar-docker.sh || echo "AVISO: limpeza do Docker falhou; o deploy está ok."
+fi
 
 echo "== deploy concluído"
 "${COMPOSE[@]}" ps

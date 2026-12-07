@@ -178,3 +178,94 @@ ORDER BY recurso, permitido;
 
 > Lembrete LGPD: a exclusão da conta (`DELETE /api/conta`) apaga também a trilha de auditoria do
 > usuário (`acessos_auditoria.deleteByUsuarioId`). Veja `docs/lgpd.md`.
+
+---
+
+## 5. Monitoramento diário da produção
+
+Três camadas, cada uma cobrindo a falha que a anterior não vê:
+
+| Camada | Onde roda | Pega | Avisa |
+|---|---|---|---|
+| `scripts/vigia.sh` (a cada 5 min) | cron da VM | app travado/fora do ar | e-mail **na hora** ao reiniciar o app (3 falhas = 15 min) e outro quando volta |
+| `scripts/saude-diaria.sh` (07:00 de Brasília) | cron da VM | disco, memória, backup, certificado, erros, 5xx, uso, pagamento | e-mail diário com semáforo |
+| Monitor externo (UptimeRobot + Healthchecks.io) | fora da VM | **VM inteira fora**, rede, Caddy, cron morto | e-mail/app do serviço |
+
+Os e-mails saem pelo SMTP do `.env` (o mesmo do app) via `scripts/enviar-alerta.sh`. Destino:
+`ALERTA_EMAIL`, senão `SUPORTE_EMAIL`, senão `SMTP_FROM` (hoje `contato@qbconcurso.online`). A
+senha do SMTP chega ao `curl` pela entrada padrão — não aparece em `ps` nem em log. Logs locais em
+`/root/backups/{vigia,saude,prune}.log`.
+
+### 5.1 Crons da VM (`sudo crontab -l`)
+
+```cron
+10 3 * * *   /root/concurso-am/scripts/backup-postgres.sh >> /root/backups/backup.log 2>&1
+*/5 * * * *  /root/concurso-am/scripts/vigia.sh >> /root/backups/vigia.log 2>&1
+30 4 * * 0   /root/concurso-am/scripts/testar-restore.sh >> /root/backups/restore.log 2>&1
+0 10 * * *   /root/concurso-am/scripts/saude-diaria.sh >> /root/backups/saude.log 2>&1
+0 5 * * 0    /root/concurso-am/scripts/limpar-docker.sh >> /root/backups/prune.log 2>&1
+```
+
+A VM roda em **UTC** (10:00 UTC = 07:00 de Brasília). O antigo `docker image prune -af` mensal saiu:
+ele apagava a `qb-concurso:rollback` (nenhum container a usa) e deixava o deploy sem rollback.
+
+Rodar o relatório na mão, sem enviar: `sudo /root/concurso-am/scripts/saude-diaria.sh --sem-enviar`.
+
+### 5.2 O que cada item do relatório significa e o que fazer
+
+| Item | ATENÇÃO / CRÍTICO quando | O que fazer |
+|---|---|---|
+| Status do app | CRÍTICO: `/api/publico/status` não responde ou `ok=false`. ATENÇÃO: falta e-mail, pagamento, token do webhook ou Google, ou pagamento fora de `producao` | `docker compose ps`, `docker compose logs --tail=200 app`; conferir o `.env` e recriar com `docker compose up -d app` (restart não relê o `.env`) |
+| Disco `/` | ATENÇÃO ≥ 80%, CRÍTICO ≥ 90% | `sudo scripts/limpar-docker.sh`; ver `docker system df`; logs em `/root/backups` |
+| Memória | ATENÇÃO < 10% disponível, CRÍTICO < 5% | `docker stats --no-stream`; a VM não tem swap |
+| Containers | CRÍTICO: parado, `unhealthy` ou morto por falta de memória. ATENÇÃO: reinícios pelo Docker | logs do container; "no ar há 0 h" no app é normal depois de deploy |
+| Vigia (24 h) | ATENÇÃO: o vigia reiniciou o app ou > 2 falhas | ver o e-mail do incidente e `/root/backups/vigia.log` |
+| Erros no log do app | ATENÇÃO ≥ 1 linha `ERROR`, CRÍTICO ≥ 50 | o relatório lista as 5 mensagens mais frequentes; o log zera a cada deploy |
+| Respostas 5xx | 500/504 (erro do app): ATENÇÃO ≥ 10, CRÍTICO ≥ 50 e ≥ 5%. 502/503 (app fora): ATENÇÃO > 5 minutos distintos, CRÍTICO > 15 | um deploy gera 502 em ~1–2 minutos — isso é esperado e fica OK |
+| Backup | CRÍTICO: último dump > 26 h ou < 100 KB | `sudo scripts/backup-postgres.sh`; ver `/root/backups/backup.log` |
+| Teste de restauração | CRÍTICO: última execução falhou. ATENÇÃO: > 8 dias sem rodar | `sudo scripts/testar-restore.sh` |
+| Certificado TLS | ATENÇÃO < 20 dias, CRÍTICO < 7 | o Caddy renova a ~30 dias do fim; se não renovou: `docker compose logs caddy \| grep -i acme`, portas 80/443 abertas na Oracle |
+| Assinaturas | ATENÇÃO: alguma `EM_ATRASO` | só informativo; eventos do dia vêm de `eventos_pagamento` |
+
+### 5.3 Monitor externo (dead-man switch) — configuração única, feita pelo dono da conta
+
+Se a VM cair inteira, nenhum cron dela avisa ninguém. Por isso dois serviços gratuitos de fora:
+
+**A. UptimeRobot — site fora do ar (verifica a cada 5 min)**
+
+1. Criar conta em https://uptimerobot.com (plano Free) com o e-mail que deve receber o alerta.
+2. *Add New Monitor* → tipo **Keyword**.
+3. URL: `https://qbconcurso.com.br/api/publico/status` · Keyword: `"ok":true` · alertar quando a
+   palavra **não existir** (*Keyword Not Exists*). Intervalo: 5 minutos.
+4. *Alert contacts*: o e-mail (e, se quiser, o app do UptimeRobot no celular).
+5. Opcional: um segundo monitor tipo **HTTP(s)** em `https://qbconcurso.com.br/` e o aviso de
+   expiração de SSL (*SSL expiry reminder*).
+
+Isso cobre: VM desligada, rede da Oracle, Caddy parado, certificado inválido e banco fora.
+
+**B. Healthchecks.io — o relatório diário parou de rodar**
+
+1. Criar conta em https://healthchecks.io (plano Hobbyist, grátis).
+2. *Add Check* → nome `qb-saude-diaria`, *Schedule* tipo **Cron**: `0 10 * * *`, fuso **UTC**,
+   *Grace Time* **2 horas**.
+3. Copiar a *ping URL* (`https://hc-ping.com/<uuid>`) e gravar no `.env` da VM (é um segredo: quem
+   tem a URL consegue "pingar"):
+
+   ```bash
+   sudo bash -c 'echo "HC_PING_URL=https://hc-ping.com/<uuid>" >> /root/concurso-am/.env'
+   ```
+
+   Não precisa recriar o app: só o `saude-diaria.sh` lê essa variável.
+4. Testar: `sudo /root/concurso-am/scripts/saude-diaria.sh` → o check fica verde em segundos.
+
+O script pinga no fim de cada execução; se o resultado for CRÍTICO ele pinga `/fail` (o
+Healthchecks avisa na hora). Se a VM, o cron ou o SMTP morrerem, o ping não chega e o Healthchecks
+manda e-mail depois das 2 h de tolerância — é o "relatório que não chegou".
+
+### 5.4 Disco do Docker
+
+Cada deploy deixa ~1 GB de build cache e imagem órfã (em 06/12/2026: 29 GB de cache e 19 GB de
+imagens recuperáveis, disco em 77%). `scripts/limpar-docker.sh` roda no fim de todo deploy bem
+sucedido e no cron semanal: `docker builder prune --keep-storage 5GB` + `docker image prune`
+(só imagens `<none>`). **Nunca** `docker image prune -a` nem `docker system prune --volumes`: o
+primeiro apaga a imagem de rollback, o segundo apaga o banco.
