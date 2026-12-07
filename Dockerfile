@@ -10,7 +10,7 @@ ENV VITE_GOOGLE_CLIENT_ID=$VITE_GOOGLE_CLIENT_ID
 RUN npm run build
 
 # ---------- 2) backend (com o front embutido) ----------
-FROM maven:3.9-eclipse-temurin-21 AS api
+FROM maven:3.10.0-eclipse-temurin-27 AS api
 WORKDIR /api
 COPY backend/pom.xml ./
 RUN mvn -B -q dependency:go-offline
