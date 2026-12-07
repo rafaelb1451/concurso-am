@@ -204,7 +204,10 @@ public class SeoController {
     public ResponseEntity<String> materia(@PathVariable String slug) {
         Optional<SeoService.Materia> encontrada = seo.materia(slug);
         if (encontrada.isEmpty()) {
-            return naoEncontrada();
+            // matéria unificada/reclassificada: o slug antigo continua no índice do Google e
+            // virava 404 ("nocoes-de-direito-constitucional" -> "direito-constitucional")
+            Optional<SeoService.Materia> parecida = seo.materiaParecida(slug);
+            return parecida.isPresent() ? redirecionar("/materias/" + parecida.get().slug()) : naoEncontrada();
         }
         SeoService.Materia m = encontrada.get();
         String caminho = "/materias/" + m.slug();
@@ -473,6 +476,14 @@ public class SeoController {
                 .contentType(HTML)
                 .header("Cache-Control", "public, max-age=600")
                 .body(pagina);
+    }
+
+    /** 301 permanente: o Google troca a URL antiga pela nova no índice. */
+    private ResponseEntity<String> redirecionar(String caminho) {
+        return ResponseEntity.status(HttpStatus.MOVED_PERMANENTLY)
+                .header("Location", baseUrl + caminho)
+                .header("Cache-Control", "public, max-age=3600")
+                .build();
     }
 
     private ResponseEntity<String> naoEncontrada() {

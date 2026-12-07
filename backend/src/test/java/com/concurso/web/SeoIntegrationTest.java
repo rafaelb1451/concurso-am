@@ -131,6 +131,18 @@ class SeoIntegrationTest {
     }
 
     @Test
+    void slugAntigoDeMateriaRedirecionaParaAAtual() throws Exception {
+        HttpClient semSeguir = HttpClient.newBuilder().followRedirects(HttpClient.Redirect.NEVER).build();
+        HttpResponse<String> antiga = semSeguir.send(HttpRequest.newBuilder(
+                URI.create("http://localhost:" + porta + "/materias/nocoes-de-lingua-portuguesa")).GET().build(),
+                HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
+        assertEquals(301, antiga.statusCode());
+        assertEquals("https://qbconcurso.com.br/materias/lingua-portuguesa",
+                antiga.headers().firstValue("location").orElse(""));
+        assertEquals(404, get("/materias/astrofisica-quantica").statusCode());
+    }
+
+    @Test
     void hubDeMateriaisListaOsSlugs() throws Exception {
         HttpResponse<String> resposta = get("/materiais");
 

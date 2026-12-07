@@ -65,6 +65,46 @@ public class SeoService {
         return materias().stream().filter(m -> m.slug().equals(alvo)).findFirst();
     }
 
+    private static final java.util.Set<String> VAZIAS = java.util.Set.of(
+            "de", "da", "do", "das", "dos", "e", "a", "o", "em", "nocoes", "basicas", "basicos", "conhecimentos");
+
+    /**
+     * Matéria atual mais parecida com um slug que deixou de existir (nome unificado ou
+     * reclassificado: "nocoes-de-direito-constitucional" -> "direito-constitucional"). Vazio se
+     * nenhuma tem ao menos metade das palavras em comum — aí o chamador manda para a lista.
+     */
+    @Transactional(readOnly = true)
+    public Optional<Materia> materiaParecida(String slug) {
+        java.util.Set<String> alvo = palavras(slug);
+        if (alvo.isEmpty()) {
+            return Optional.empty();
+        }
+        Materia melhor = null;
+        double nota = 0;
+        for (Materia m : materias()) {
+            java.util.Set<String> p = palavras(m.slug());
+            long comuns = p.stream().filter(alvo::contains).count();
+            java.util.Set<String> uniao = new java.util.HashSet<>(p);
+            uniao.addAll(alvo);
+            double jaccard = uniao.isEmpty() ? 0 : (double) comuns / uniao.size();
+            if (jaccard > nota) {
+                nota = jaccard;
+                melhor = m;
+            }
+        }
+        return nota >= 0.5 ? Optional.of(melhor) : Optional.empty();
+    }
+
+    private static java.util.Set<String> palavras(String slug) {
+        java.util.Set<String> s = new java.util.HashSet<>();
+        for (String p : (slug == null ? "" : slug.toLowerCase(Locale.ROOT)).split("-")) {
+            if (!p.isBlank() && !VAZIAS.contains(p)) {
+                s.add(p);
+            }
+        }
+        return s;
+    }
+
     /** Amostra sem gabarito: enunciado e alternativas apenas. */
     @Transactional(readOnly = true)
     public List<Amostra> amostras(String materia, int limite) {
