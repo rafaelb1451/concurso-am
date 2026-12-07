@@ -23,6 +23,10 @@ updates:
     groups:
       actions: { patterns: ["*"] }
 
+  # imagens base: Java 21 (LTS do projeto) e Node 22 (LTS) — troca de versão maior é decisão, não PR
   - package-ecosystem: docker
     directory: /
     schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
