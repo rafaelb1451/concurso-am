@@ -77,7 +77,7 @@ if [ "${1:-}" = "--testar" ]; then
 fi
 
 # --------------------------------------------------------------- envio
-ULT="$(ls -t "$DIR"/qb-*.dump 2>/dev/null | head -1)"
+ULT="$(ls -t "$DIR"/qb-*.dump 2>/dev/null | head -1 || true)"   # || true: SIGPIPE do ls + pipefail
 [ -n "$ULT" ] || falhar "nenhum dump em $DIR"
 idade_h=$(( ($(date +%s) - $(stat -c %Y "$ULT")) / 3600 ))
 [ "$idade_h" -le 26 ] || falhar "o dump mais recente tem ${idade_h} h — o backup-postgres.sh está rodando?"
