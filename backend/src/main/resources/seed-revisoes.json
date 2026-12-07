@@ -20905,6 +20905,271 @@
   "explicacao": "Gabarito: A. O art. 33, § 1º, da LC 359/2008 diz que, nos eventos de caso fortuito e força maior, \"as horas trabalhadas serão pagas sem qualquer acréscimo e não se caracterizarão horas excedentes\" (A). O RETG tem horário e local variáveis (B); a gratificação é de 65%, não 75% (C); ela se incorpora para aposentadoria de forma progressiva (§ 3º) (D); e a função compatível é exigida aos 65 anos, não aos 60 (art. 34) (E)."
  },
  {
+  "hash": "78b7d32e06f9ebe777cc567f242c1894",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O narrador, irritado, critica o texto de Gondim por ninguém falar daquela forma, e se espanta com a ideia de que um artista não pode escrever como fala. Daí se infere que, para ele, a literatura deveria aproximar-se da língua falada. Gondim é quem defende uma linguagem literária distinta da fala; ninguém trata da preferência do público."
+ },
+ {
+  "hash": "a1dbe5738b6080803514656af4e763da",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Em \"uma célebre tarde de novembro [...] aquela nunca se me apagou do espírito\", o demonstrativo \"aquela\" é adequado porque remete a um tempo passado e distante do narrador. Nas demais, o uso foge à norma: \"agora\" pede \"esta monotonia\"; a vida antiga, distante, pede \"aquela\"; e, para retomar o que acabou de ser dito, o adequado seria \"disso\" e \"isso\", não \"daquilo\" e \"aquilo\"."
+ },
+ {
+  "hash": "f8b950fbfa9346bdcec3739991ef1eea",
+  "correta": 2,
+  "explicacao": "Gabarito: C. \"Provisão\" significa abastecimento, reserva de mantimentos para a viagem; não tem relação com \"previsto\". O autor diz que os livros são a melhor provisão porque o acompanham e o ajudam ao longo da vida, a \"humana viagem\". As demais afirmações estão corretas, inclusive a de que \"deles\" retoma os livros."
+ },
+ {
+  "hash": "6e1e8abee95a141674e8adabe4961966",
+  "correta": 1,
+  "explicacao": "Gabarito: B. \"Que nunca o livro fique longe de tua mão e de teus olhos\" é só elogio: recomenda ter sempre o livro por perto. As demais misturam aspectos negativos: livros maus ou ruins (A e D), livros que levam à insânia (C) e livros enfadonhos ou cheios de erros (E)."
+ },
+ {
+  "hash": "975ffc605e55fd4a500d3b689c5958d6",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A frase critica o modo como o poema era usado na escola: como exercício de análise sintática, à procura do sujeito em versos de ordem inversa, o que tornou a leitura um pesadelo. Por isso a crítica se dirige ao mau aproveitamento didático. \"Nós\" são os alunos, não os brasileiros em geral, e \"versos retorcidos\" não é elogio."
+ },
+ {
+  "hash": "953c100bcdb067eca5dddd918b118fb0",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A frase final \"jamais capitularemos\" retoma, com outras palavras, a ideia inicial de não esmorecer nem falhar: é a mesma disposição de resistir até o fim. O \"nós\" refere-se aos ingleses, não a todos os aliados; mares e oceanos não incluem combates em terra; e o objetivo do discurso é animar, não mostrar dificuldades."
+ },
+ {
+  "hash": "b4d0fb9be0abee74dee26ad80928580f",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Na frase do Marquês de Maricá, \"mesmo\" significa \"igual\", da mesma intensidade, e não \"o próprio\". Em D, os convidados comeram pratos iguais aos da semana anterior, e não os próprios pratos já consumidos. Nas demais, \"mesmo\" indica identidade, a própria coisa: as mesmas palavras, o mesmo pente, a mesma passagem, as mesmas roupas emprestadas."
+ },
+ {
+  "hash": "f53ef3afae14a34e66cb190d306b2448",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Em \"como anda o nosso mundo\", o verbo \"andar\" tem o sentido de \"estar\", \"encontrar-se\", indicando estado; não atribui ação humana ao mundo. Por isso a afirmação C é a incorreta. As demais estão certas: \"Se\" é condicional, \"os mortos\" é sujeito dos dois verbos, \"Mas\" indica oposição e \"de susto\" é a causa da segunda morte."
+ },
+ {
+  "hash": "98d38f84901ef9899182e8548f0bcba2",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Em \"Os que negam liberdade aos outros\", \"Os\" é pronome demonstrativo (equivale a \"aqueles\") e é especificado pela oração \"que negam liberdade aos outros\". \"Este\" refere-se ao país, \"outros\" são as demais pessoas, \"a\" retoma \"liberdade\" e \"si mesmos\" retoma os que negam liberdade, não escravos."
+ },
+ {
+  "hash": "0fbbbad5243523a95bbdc6704603aecc",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Em \"veloz e voa com asas ligeiras\", \"veloz\" e \"ligeiras\" são sinônimos, pois ambos indicam rapidez. Nas outras frases, as palavras se opõem ou são apenas diferentes: desjejum e jantar, breve e longa, alimento e veneno; em A, esperança, socorro e remédio não são sinônimos."
+ },
+ {
+  "hash": "9130df3d8cc93bad7705c3b0850b7f17",
+  "correta": 2,
+  "explicacao": "Gabarito: C. O serviço exige 3 × 4 = 12 horas de trabalho, já que a produtividade por hora é constante. Distribuindo essas 12 horas em 2 dias, a jornada diária será de 12 ÷ 2 = 6 horas."
+ },
+ {
+  "hash": "650547d1ec7376f97e1c7207e537ab19",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A caixa tem 1 + 2 + N bolas, e a probabilidade de preta é 2/(3 + N) = 1/4. Então 3 + N = 8, e N = 5, um número menor que 6."
+ },
+ {
+  "hash": "6a1bc2b23cd8c4f4b8dcc0c46996ba7d",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Somando as duas informações: 3 pacotes de lentilha e 3 de grão-de-bico pesam 1100 + 1150 = 2250 g. Dividindo por 3, um pacote de cada pesa 750 g. Não é preciso descobrir o peso de cada um."
+ },
+ {
+  "hash": "698c108a3cd2dd50a6a9e377203d42ca",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A embalagem corresponde a 20% de 175 g, isto é, 35 g; sardinha e azeite somam 175 − 35 = 140 g. Como o azeite tem 30 g, a sardinha corresponde a 140 − 30 = 110 g."
+ },
+ {
+  "hash": "7773fe5aecda2946b397e2ea84c09e22",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo a Lei Orgânica do MPES (LC estadual nº 95/1997), conforme o gabarito oficial, o controle interno dos atos de ordenação de despesa, quanto à legalidade, à legitimidade e à economicidade, cabe à Assessoria de Auditoria Interna e Controle. Tribunal de Contas e Assembleia Legislativa fazem o controle externo, e as demais opções trazem nomes que não constam da lei."
+ },
+ {
+  "hash": "53084a8703535194eb216b14dad04036",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Pela Lei nº 8.625/1993 (art. 8º), as Promotorias e Procuradorias de Justiça são órgãos auxiliares ou de administração, e Ouvidoria, Corregedoria e núcleos não são órgãos de execução. Segundo o gabarito, a LC estadual nº 95/1997 inclui o Conselho Superior do Ministério Público e os Subprocuradores-Gerais de Justiça entre os órgãos de execução, e por isso a opção E é a correta."
+ },
+ {
+  "hash": "e6bbd34c2fc7515c22fc4aea66d7b9e8",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Segundo a Constituição do Espírito Santo, conforme o gabarito oficial, o conselho estadual de defesa do consumidor integra o sistema estadual de defesa do consumidor e deve ter composição paritária entre representantes de órgãos públicos e de entidades da sociedade civil. As demais opções contrariam essa estrutura, atribuindo-lhe personalidade privada, vínculo ao Ministério Público ou papel só consultivo."
+ },
+ {
+  "hash": "b389d5d3c44ba97f4eb69e0aec8811a5",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Os membros do Ministério Público adquirem vitaliciedade após dois anos de exercício (CF, art. 128, § 5º, I, \"a\"), regra reproduzida pela Constituição estadual. Com doze meses no cargo, o promotor ainda não é vitalício, e a perda do cargo não depende de sentença judicial transitada em julgado. Depois de vitalício, só a sentença transitada em julgado o retira do cargo."
+ },
+ {
+  "hash": "01e3ab406ccc00a6d194923a1a572f36",
+  "correta": 0,
+  "explicacao": "Gabarito: A. No plano de cargos dos servidores do MPES, conforme o gabarito oficial, o nível é o escalonamento do cargo efetivo, representado por letra, dentro do mesmo grupo de referências salariais. Classe e padrão designam outras divisões da carreira, e \"padrão de referência\" não é o termo usado para esse escalonamento."
+ },
+ {
+  "hash": "c81c70d48356a0f1e516b53fb2d8bc6b",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo as normas de jornada do MPES, conforme o gabarito oficial, as horas que excedem a jornada ordinária podem, em certas hipóteses, ser compensadas com redução correspondente em dias seguintes, sem pagamento. O serviço extraordinário não autoriza ultrapassar 44 horas de trabalho ordinário, não dispensa a autorização da chefia institucional, não gera folga automática no dia seguinte nem contagem em dobro para aposentadoria."
+ },
+ {
+  "hash": "ce9f2c23347cf749628da10717ca0e00",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo o plano de carreira dos servidores do MPES, conforme o gabarito oficial, a promoção horizontal pressupõe interstício mínimo de dois anos sem avanço por promoção, por isso a conclusão II está certa. A I erra ao tratar a pontuação mínima como critério da promoção horizontal, e a III erra ao restringir a avaliação ao fator desempenho."
+ },
+ {
+  "hash": "f45fd47ae2496d3f7afaba2a59bc98d9",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Pelo art. 4º, I, da LGPD, a lei não se aplica ao tratamento de dados pessoais feito por pessoa natural para fins exclusivamente particulares e não econômicos. É exatamente o caso de João. A exceção jornalística (inciso II) não é necessária aqui, e as demais opções partem da premissa errada de que a lei se aplica."
+ },
+ {
+  "hash": "5505e3824e91de5a85b2a95aa6062f3c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. No modelo de planejamento estratégico do MPES, conforme o gabarito oficial, iniciativa é a ação temporária de baixa complexidade, com início, meio e fim, destinada a criar um produto ou serviço. Projeto envolve maior complexidade, programa reúne projetos relacionados, e portfólio é o conjunto de programas e projetos geridos em conjunto."
+ },
+ {
+  "hash": "59a0c508e5c596b193088e4c0dc6b2e9",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Segundo a estrutura organizacional do MPES, conforme o gabarito oficial, o Conselho Superior do Ministério Público figura como unidade de direção superior, a Procuradoria-Geral de Justiça, como de gerência, e a Corregedoria-Geral, como de execução. As demais combinações não correspondem à classificação adotada pelo órgão."
+ },
+ {
+  "hash": "7d0bdd78456d3703f73837b7be379f4c",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pedro nasceu no exterior, filho de brasileiros que não estavam a serviço da República Federativa do Brasil, mas de uma empresa privada, então não se aplica o art. 12, I, \"b\", da Constituição. Pelo art. 12, I, \"c\", ele será brasileiro nato se vier a residir no Brasil e optar, em qualquer tempo, depois da maioridade, pela nacionalidade brasileira. Enquanto não fizer a opção, não é considerado brasileiro."
+ },
+ {
+  "hash": "743ffae6886916fdd5b514328b8a4f3b",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 26, I, da Constituição, incluem-se entre os bens dos Estados as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas, nesse caso, as decorrentes de obras da União. Como o depósito decorreu de causas naturais, pertence ao Estado."
+ },
+ {
+  "hash": "2de39561a6dc55f61c408fb1ea0799f7",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O art. 6º, parágrafo único, da Constituição, incluído pela EC nº 114/2021, prevê renda básica familiar para quem está em situação de vulnerabilidade social, garantida em programa permanente de transferência de renda. As normas e os requisitos de acesso são determinados em lei, observada a legislação fiscal e orçamentária. O programa não é temporário, contributivo nem individual."
+ },
+ {
+  "hash": "be4136c0ca59f70266031b344011ef85",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O decreto que regula matéria reservada à lei exorbita do poder regulamentar. Pela Constituição Federal (art. 49, V), compete ao Congresso sustar os atos normativos do Executivo que exorbitem do poder regulamentar, e as constituições estaduais reproduzem essa competência para a Assembleia Legislativa. A Assembleia pode sustar o decreto, mas não decretar sua nulidade, papel do Judiciário."
+ },
+ {
+  "hash": "8ecddde0b1d5fa5276c8022ffdff1c75",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Pelo art. 5º, XXXI, da Constituição, a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do falecido. Por isso aplica-se a lei brasileira aos bens no Brasil, salvo se a lei alemã for mais favorável a Maria e Priscilla."
+ },
+ {
+  "hash": "881e7ecdd986913f39d34deaed508768",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 127, § 4º, da Constituição, se o Ministério Público não encaminhar sua proposta orçamentária no prazo da LDO, o Poder Executivo considerará, para consolidar a proposta anual, os valores aprovados na lei orçamentária vigente, ajustados de acordo com os limites da LDO. Não há reajuste pela inflação nem impedimento da tramitação."
+ },
+ {
+  "hash": "ee4e4fc675473054817c34f1bcc3249c",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Pelo art. 129, VI, da Constituição, é função do Ministério Público expedir notificações nos procedimentos administrativos de sua competência, requisitando informações e documentos para instruí-los, na forma da lei complementar respectiva. O inquérito civil é instrumento do próprio MP (art. 129, III) e não depende de controle prévio do Judiciário."
+ },
+ {
+  "hash": "f675f4598f6d30199bff0d7400b7c7cf",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Pelo art. 159 da Lei nº 14.133/2021, os atos que configurem infração administrativa nessa lei e também ato lesivo na Lei nº 12.846/2013 serão apurados e julgados conjuntamente, nos mesmos autos, observados o rito procedimental e a autoridade competente definidos na Lei Anticorrupção. Por isso o procedimento é o da Lei nº 12.846/2013."
+ },
+ {
+  "hash": "d5d0bf3202b13c1de6de7aeafdc99629",
+  "correta": 0,
+  "explicacao": "Gabarito: A. Para a Administração, a legalidade é estrita: ela só pode agir quando a lei autoriza (CF, art. 37, caput). A ideia de que é permitido tudo o que a lei não proíbe vale para o particular. Por isso conceder benefício sem previsão legal viola a legalidade, ainda que não haja vedação expressa."
+ },
+ {
+  "hash": "85496b3bbb43b80fca8f1ae4f0118c2f",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A Lei nº 14.133/2021 (art. 34, § 1º) admite que, no critério de menor preço, sejam considerados custos indiretos ligados a manutenção, utilização, reposição, depreciação e impacto ambiental, desde que objetivamente mensuráveis e previstos no edital. Isso concretiza o desenvolvimento nacional sustentável (art. 5º). Critérios fora do edital, porém, não podem ser usados."
+ },
+ {
+  "hash": "c16d9fe55aeb674b3769aec72a9a830d",
+  "correta": 3,
+  "explicacao": "Gabarito: D. A motivação deve ser explícita, clara e congruente; pode remeter a pareceres anteriores, mas eles precisam conter os fundamentos (Lei nº 9.784/1999, art. 50, § 1º). Um parecer genérico, sem indicar os requisitos descumpridos, não motiva a desclassificação e impede o controle e a defesa. Mesmo com juízo técnico, o ato fica viciado."
+ },
+ {
+  "hash": "d67a96cc335e2b8462c98e21a99be450",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Órgãos públicos não têm personalidade jurídica, mas alguns órgãos independentes e autônomos, como a Presidência da República e as Mesas das Casas Legislativas, têm capacidade processual para defender suas prerrogativas em juízo. As demais estão erradas: órgãos não respondem por danos, a desconcentração é a regra, a Administração Indireta integra a Administração Pública e é a ela que cabe a especialização."
+ },
+ {
+  "hash": "aeb2f389dff11ba28aaed4d61fdd539d",
+  "correta": 0,
+  "explicacao": "Gabarito: A. A LC estadual nº 46/1994 institui o Regime Jurídico Único dos servidores públicos civis do Espírito Santo, abrangendo a Administração direta, as autarquias e as fundações públicas. Júlio, ocupante de cargo efetivo em fundação pública, é agente e servidor público, submetido aos deveres funcionais e ao regime disciplinar dessa lei."
+ },
+ {
+  "hash": "f705f695c9613c032eb5393afc2840b3",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Determinar a cessação da conduta impõe uma obrigação ao particular independentemente de sua concordância: é imperatividade. A multa é meio indireto de compelir ao cumprimento, típico da exigibilidade. A interdição e a remoção das mesas são execução direta pela própria Administração, sem ordem judicial, o que caracteriza autoexecutoriedade."
+ },
+ {
+  "hash": "ea82811c58e9b2f4260be746e625fc55",
+  "correta": 0,
+  "explicacao": "Gabarito: A. O novo sistema reduziu o tempo de autuação de 15 para 4 minutos, o que mostra eficiência, melhor uso de recursos e tempo. Mas os processos continuaram indo ao setor errado, e o resultado esperado, a resposta correta e rápida ao cidadão, não foi alcançado: falta eficácia. A gestão é eficiente, mas não eficaz."
+ },
+ {
+  "hash": "250d7c05175814438e3ff9064e8c0af2",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Segundo o Manual de Redação da Presidência da República, nas comunicações oficiais o emissor é sempre o serviço público, que fala em nome do órgão, e não o servidor como pessoa. O conteúdo deve se limitar a assuntos ligados às atribuições do órgão. O destinatário pode ser o público, inclusive o cidadão, e a padronização não admite adaptações de estilo pessoal."
+ },
+ {
+  "hash": "d08eb9956f70c61cb44e91d44af94b9c",
+  "correta": 4,
+  "explicacao": "Gabarito: E. O arquivo corrente reúne documentos em curso ou consultados com frequência, ligados às atividades rotineiras, com valor primário. O segundo conjunto descrito é o arquivo intermediário, que aguarda a destinação final, e o terceiro é o permanente, de valor histórico. Iconográfico e especial são classificações por suporte, não por idade."
+ },
+ {
+  "hash": "b2e6a8717f35e3734eb2ad1a49e8d974",
+  "correta": 4,
+  "explicacao": "Gabarito: E. A Curva ABC classifica os itens pelo valor consumido: poucos itens da classe A respondem pela maior parte do gasto e merecem controle mais rigoroso, enquanto muitos itens de classe C representam pouco valor. É a ferramenta para priorizar o controle. Kanban, JIT, PEPS e LEC tratam de reposição, aquisição, saída e quantidade de compra."
+ },
+ {
+  "hash": "7bfb9794c0b887bd3b4181905c37ec03",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Dar prioridade a um requerente por ser vizinho é favorecimento pessoal, incompatível com o tratamento igualitário que a Administração deve dar a todos. Isso viola o princípio da impessoalidade (CF, art. 37, caput). A boa-fé do servidor não afasta a violação."
+ },
+ {
+  "hash": "4b033d8fe51efe06e06ddf1490fe80a8",
+  "correta": 1,
+  "explicacao": "Gabarito: B. O Código de Ética do Servidor Público Civil Federal (Decreto nº 1.171/1994) proíbe o uso de bens e recursos públicos em proveito particular, e a Lei nº 8.112/1990 também veda usar recursos materiais da repartição em atividades particulares (art. 117, XVI). As demais opções descrevem deveres do servidor: presteza, comunicação de irregularidades, zelo com o patrimônio e atualização."
+ },
+ {
+  "hash": "7fd0e37a4bba8d02fa639e305ddcce44",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Simplificar processos é mapear os fluxos, eliminar etapas redundantes e reduzir o tempo de resposta. As demais opções vão no sentido contrário: concentrar decisões, exigir do cidadão documentos que o órgão já tem, manter rotinas que geram retrabalho e multiplicar etapas de aprovação."
+ },
+ {
+  "hash": "b889f48fd2887a3e69c6f38284dff4a7",
+  "correta": 1,
+  "explicacao": "Gabarito: B. No SEI, os documentos são assinados eletronicamente com login e senha pessoais do usuário, o que garante integridade, autoria e autenticidade e dá validade jurídica ao documento. O sistema é usado para processos administrativos, em meio eletrônico como regra, com numeração gerada automaticamente, não definida por cada unidade."
+ },
+ {
+  "hash": "8bcbefa3092b0aa05b3a74abe163016c",
+  "correta": 1,
+  "explicacao": "Gabarito: B. Na concessão de serviço público, o poder concedente transfere a execução do serviço a um particular, que o explora por sua conta e risco e é remunerado por tarifas, enquanto o poder público mantém a titularidade, a regulação e a fiscalização. A outorga transfere a titularidade a entidade da Administração Indireta, e na privatização o serviço deixa de ser público."
+ },
+ {
+  "hash": "4fea0cf9cf0efb3499559c36d6e50a69",
+  "correta": 3,
+  "explicacao": "Gabarito: D. Documentos com prazo de guarda cumprido e sem valor permanente podem ser eliminados, mas segundo a tabela de temporalidade e com os procedimentos formais de eliminação, nunca por decisão isolada do servidor. Documentos de valor histórico são recolhidos ao arquivo permanente, e os processos em andamento ficam no arquivo corrente. Digitalizar não autoriza eliminar documento de guarda permanente."
+ },
+ {
+  "hash": "98a1fec2d05dbe3eea42b1b08f97d99f",
+  "correta": 4,
+  "explicacao": "Gabarito: E. Na governança em rede, a autoridade é dispersa e os atores são interdependentes, então o gestor não comanda; ele coordena por meio de negociação, mediação e construção de confiança. As redes não dispensam objetivos e responsabilidades, não reproduzem o comando único e continuam exigindo prestação de contas, que fica justamente mais difícil."
+ },
+ {
+  "hash": "58aa2c1acb635598a0c4635a31d24316",
+  "correta": 1,
+  "explicacao": "Gabarito: B. A crítica clássica ao modelo racional, associada a Herbert Simon e à racionalidade limitada, é que ele supõe uma capacidade de processar informações e decidir que as pessoas não têm, e ignora os limites cognitivos e os valores que influenciam o comportamento. As outras críticas não correspondem ao modelo racional, que não prioriza participação nem se apoia só em empirismo."
+ },
+ {
+  "hash": "eb1a5b3fe023e17449a1a60480dac079",
+  "correta": 3,
+  "explicacao": "Gabarito: D. O diagnóstico aponta que a gestão de pessoas no serviço civil brasileiro foi tratada, sobretudo, como administração de folha de pagamento e negociação salarial, e não como gestão estratégica baseada em mérito, competências e resultados. Concurso público e estabilidade não são, em si, obstáculos, e as demais opções trazem exageros."
+ },
+ {
+  "hash": "8f4cda89532384d272567460ba153d37",
+  "correta": 2,
+  "explicacao": "Gabarito: C. A LAI adota a publicidade como regra e o sigilo como exceção (art. 3º, I). O art. 8º, § 1º, IV, impõe a divulgação, independentemente de pedido, de informações sobre licitações e de todos os contratos celebrados. Chamar a informação de \"uso interno\" não é hipótese legal de sigilo, e a lei não distingue o requerente."
+ },
+ {
+  "hash": "f9b0c574914af87f2d36cb52494bd244",
+  "correta": 2,
+  "explicacao": "Gabarito: C. Sem informação clara e acessível, os cidadãos não conseguem acompanhar, avaliar e cobrar os gestores, e o controle social fica restrito a quem tem acesso privilegiado. Por isso a desigualdade de acesso enfraquece o controle social. Publicar dados ou criar conselhos não basta por si só, e o controle não depende só de organizações especializadas."
+ },
+ {
   "hash": "3c8c5e9f967fb9810ede0f3311cb53ba",
   "correta": 4,
   "explicacao": "Gabarito: E. O demonstrativo \"neste\" situa o momento da leitura, e não o da escrita: o autor fala do instante em que \"você está lendo\", isto é, o tempo do leitor. Por isso a afirmação sobre \"neste\" é a incorreta. As demais estão certas: \"sobre\" introduz o tema, \"mais importantes\" é juízo do autor, \"a ideia do alfabeto\" especifica a ideia citada e \"você\" é um leitor qualquer."
