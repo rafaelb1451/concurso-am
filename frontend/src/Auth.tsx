@@ -3,6 +3,7 @@ import { ArrowLeft, LockKeyhole, Mail, ShieldCheck } from 'lucide-react'
 import GoogleBotao from './GoogleBotao'
 import { api, type Auth, type ResumoBanco } from './api'
 import Logo from './Logo'
+import { registrarEvento } from './funil'
 import { ErrorBanner, SuccessBanner } from './ui'
 
 /**
@@ -136,6 +137,7 @@ export default function Auth({
   }
 
   function trocarModo() {
+    if (modo === 'login') registrarEvento('cadastro_aberto')
     setModo((atual) => (atual === 'login' ? 'cadastro' : 'login'))
     setErro(null)
     setMensagem(null)

@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { ArrowRight, Mail, Menu, UserRound } from 'lucide-react'
 import Logo from './Logo'
 import Sheet from './Sheet'
+import { registrarEvento } from './funil'
 
 export type PaginaPublica = 'inicio' | 'pratica' | 'planos'
 
@@ -23,6 +24,8 @@ export default function SiteHeader({
   onEntrar: () => void
   onCriarConta: () => void
 }) {
+  // o cabeçalho público só aparece para visitante: é a "visita" do funil (1 por sessão)
+  useEffect(() => registrarEvento('visita'), [])
   const [menuAberto, setMenuAberto] = useState(false)
 
   function irPara(pagina: PaginaPublica) {

@@ -3,6 +3,7 @@ import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, GraduationCap, Sparkles 
 import { api, type MateriaResumo, type QuestaoPublica, type RespostaPublica } from './api'
 import type { PaginaPublica } from './SiteHeader'
 import { Card, EmptyState, ErrorBanner, LoadingState, PageHeader, ProgressBar } from './ui'
+import { registrarEvento } from './funil'
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E']
 function certoErrado(alternativas: string[]): boolean {
@@ -58,6 +59,7 @@ export default function PraticaGratis({
         setMateria(null)
         return
       }
+      registrarEvento('pratica_iniciada')
       setQuestoes(lista)
       setIndice(0)
       setEscolhida(null)
@@ -92,6 +94,9 @@ export default function PraticaGratis({
 
   const atual = questoes[indice]
   const terminou = questoes.length > 0 && indice >= questoes.length
+  useEffect(() => {
+    if (terminou) registrarEvento('pratica_concluida')
+  }, [terminou])
   const progresso = questoes.length > 0 ? (indice / questoes.length) * 100 : 0
   const totalMaterias = useMemo(
     () => materias.reduce((soma, m) => soma + m.questoes, 0),

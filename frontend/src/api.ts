@@ -385,6 +385,13 @@ export interface ContatoSuporte {
   site?: string
 }
 
+/** Funil de conversão (GET /api/admin/funil). */
+export interface FunilResumo {
+  dias: number
+  etapas: { chave: string; rotulo: string; total: number }[]
+  origens: { origem: string; visitantes: number }[]
+}
+
 export const api = {
   // ---------------------------------------------------------------- pratica gratis
   publicoMaterias: () => get<MateriaResumo[]>('/publico/materias'),
@@ -415,6 +422,7 @@ export const api = {
   trocarCertames: (certames: string[]) =>
     put<{ ok: boolean }>('/assinatura/certames', { certames }),
 
+  adminFunil: (dias: number) => get<FunilResumo>(`/admin/funil?dias=${dias}`),
   adminUsuarios: (busca?: string) =>
     get<AdminUsuario[]>(`/admin/usuarios${busca ? `?q=${encodeURIComponent(busca)}` : ''}`),
   adminConceder: (email: string, plano: string, dias: number) =>

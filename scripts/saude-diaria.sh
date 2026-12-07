@@ -261,6 +261,21 @@ else
   item 1 "Banco" "consulta falhou: ${SQL:0:150}"
 fi
 
+# funil anônimo (tabela da V11; antes do deploy dela a consulta só falha e o item some)
+FUNIL="$(docker exec -i "$DB" psql -X -q -At -F '|' -U "$PGU" -d "$PGB" 2>/dev/null <<'EOF2'
+BEGIN TRANSACTION READ ONLY;
+SELECT count(DISTINCT visitante) FILTER (WHERE tipo = 'visita'),
+       count(DISTINCT visitante) FILTER (WHERE tipo = 'pratica_iniciada'),
+       count(DISTINCT visitante) FILTER (WHERE tipo = 'planos_visto'),
+       count(DISTINCT visitante) FILTER (WHERE tipo = 'checkout_iniciado')
+  FROM eventos_funil WHERE criado_em >= now() - interval '24 hours';
+ROLLBACK;
+EOF2
+)"
+if IFS='|' read -r f_vis f_prat f_planos f_check <<<"$(grep '|' <<<"$FUNIL")" && [ -n "$f_vis" ]; then
+  item 0 "Funil (24 h)" "$f_vis visitante(s), $f_prat começaram a prática grátis, $f_planos viram os planos, $f_check abriram o checkout (detalhes: Admin → Funil)"
+fi
+
 # ------------------------------------------------------------------ relatório
 DIA="$(TZ=America/Sao_Paulo date '+%d/%m/%Y %H:%M')"
 ASSUNTO="[QB] ${ROTULO[$PIOR]} — saúde diária $(TZ=America/Sao_Paulo date '+%d/%m')"

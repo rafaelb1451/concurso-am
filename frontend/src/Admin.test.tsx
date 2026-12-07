@@ -62,3 +62,31 @@ describe('Admin — alunos', () => {
     expect(screen.getByLabelText('E-mail do aluno')).toHaveValue('lia@exemplo.com')
   })
 })
+
+describe('Admin — funil', () => {
+  it('abre o funil sob demanda e mostra etapas com conversão', async () => {
+    mockFetch((url) => {
+      if (url.startsWith('/api/admin/usuarios')) return jsonResponse(usuarios)
+      if (url === '/api/planos') return jsonResponse([])
+      if (url === '/api/concursos?catalogo=true') return jsonResponse(concursos)
+      if (url === '/api/admin/funil?dias=30') {
+        return jsonResponse({
+          dias: 30,
+          etapas: [
+            { chave: 'visita', rotulo: 'Visitantes', total: 200 },
+            { chave: 'pratica_iniciada', rotulo: 'Começaram a prática grátis', total: 50 },
+            { chave: 'pagamento', rotulo: 'Pagaram', total: 2 },
+          ],
+          origens: [{ origem: 'google.com', visitantes: 120 }],
+        })
+      }
+      throw new Error(`rota não mockada: ${url}`)
+    })
+    render(<Admin />)
+    await userEvent.click(await screen.findByRole('button', { name: 'Ver funil' }))
+    expect(await screen.findByText('Visitantes')).toBeInTheDocument()
+    expect(screen.getByText(/25% da etapa anterior/)).toBeInTheDocument()
+    expect(screen.getByText(/4,0% da etapa anterior · 1,0% do total/)).toBeInTheDocument()
+    expect(screen.getByText('google.com')).toBeInTheDocument()
+  })
+})

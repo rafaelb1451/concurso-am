@@ -9,6 +9,7 @@ import {
 } from './api'
 import PlanoBadge from './PlanoBadge'
 import SeletorCertames from './SeletorCertames'
+import { registrarEvento } from './funil'
 import {
   certamesDaAssinatura,
   ehPlanoBasico,
@@ -156,6 +157,8 @@ export default function Planos({
   const [metodo, setMetodo] = useState<'CARTAO' | 'PIX'>('CARTAO')
   const [cliente, setCliente] = useState({ cpfCnpj: '', telefone: '', cep: '', endereco: '', numero: '', bairro: '' })
 
+  useEffect(() => registrarEvento('planos_visto'), [])
+
   useEffect(() => {
     let ativo = true
     setCarregando(true)
@@ -291,6 +294,7 @@ export default function Planos({
     }
 
     setEnviando(true)
+    registrarEvento('checkout_iniciado')
     try {
       const resposta = await api.iniciarCheckout(
         ofertaSelecionada.plano.codigo,

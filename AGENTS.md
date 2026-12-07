@@ -175,6 +175,20 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   em Admin → "Reportes de erro" (`GET|POST /api/admin/reportes`). Tabela `reportes_questao` (V7); ao
   excluir a conta o reporte é anonimizado.
 
+## Funil de conversão (Admin → "Funil de conversão")
+
+- Etapas antes da conta vêm do navegador (`frontend/src/funil.ts` → `POST /api/publico/evento`,
+  `FunilController`/`FunilService`, tabela `eventos_funil` da V11): `visita` (cabeçalho público),
+  `pratica_iniciada`, `pratica_concluida`, `planos_visto`, `cadastro_aberto`, `checkout_iniciado`.
+  Uma vez por sessão do navegador, com id **aleatório** de visitante no `localStorage` e origem
+  (`utm_source` ou domínio de quem indicou). **Sem IP, sem e-mail, sem ligação com a conta**, sem
+  ferramenta de terceiros; respeita Do Not Track/GPC; retenção de 180 dias (job diário 04:20).
+  Tipo fora da lista ou visitante inválido é descartado em silêncio (sempre 204); 30/min por IP.
+- Cadastro, checkout criado (assinatura não manual) e pagamento (`PAYMENT_CONFIRMED`/`RECEIVED`)
+  saem das tabelas próprias. `GET /api/admin/funil?dias=7|30|90` (só admin). O relatório diário
+  traz a linha "Funil (24 h)". Ao criar etapa nova: lista `TIPOS` no serviço + tipo em `funil.ts`.
+  Política de privacidade já descreve a coleta (seção 4).
+
 ## Planejamento de estudos (editais, cronograma, revisões)
 
 Detalhes em `docs/planejamento-estudos.md`. Resumo:
@@ -249,7 +263,8 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   schema validado no Postgres 16), `V2` (materiais de estudo), `V3` (cache do tutor),
   `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`), `V7` (`reportes_questao`) e
   `V8` (planejamento de estudos: editais, tópicos, progresso, plano, revisões) e `V9`
-  (`marcacoes_questao`: "tive dúvida") e `V10` (índices de attempts e sessões por aluno e data). A `V1` foi provada em banco vazio com
+  (`marcacoes_questao`: "tive dúvida") e `V10` (índices de attempts e sessões por aluno e data) e `V11`
+  (`eventos_funil`: funil de conversão anônimo). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),
