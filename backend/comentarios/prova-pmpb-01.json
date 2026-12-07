@@ -1,0 +1,382 @@
+[
+ {
+  "h": "d894b926fad087aeb0955b501fb542ce",
+  "c": 0,
+  "e": "Gabarito: A. A multa não é a finalidade da operação, mas uma consequência dela: a finalidade era coibir a poluição sonora que perturbava o sossego dos moradores. Por isso a identificação em A é a inadequada. Os bairros (B) localizam a ação no espaço, \"na noite dessa última sexta-feira\" (C) a situa no tempo, a perturbação do sossego (D) é a causa e as conduções e autuações (E) são consequências."
+ },
+ {
+  "h": "14f8015b497b2ada52f39388ed523007",
+  "c": 4,
+  "e": "Gabarito: E. O jornalismo informativo registra a data exata — \"(02)\" — para dar precisão ao relato, o que confirma E. A ação é \"conjunta\" por reunir as Polícias Militar e Civil da Paraíba e a Civil de Pernambuco, não por ocorrer em vários estados (A); a balança de precisão sugere tráfico, não fabricação de projéteis (B); Manaíra é o único local citado (C); e nada indica que as munições fossem fabricadas pelos criminosos (D)."
+ },
+ {
+  "h": "2c0966ab7cde1e70febad9c503eec880",
+  "c": 4,
+  "e": "Gabarito: E. Mandado é ordem judicial; mandato é o período ou a delegação de um cargo eletivo ou de representação. Conselheiros do CNJ exercem mandato, de modo que \"o fim do mandado de 12 conselheiros\" (E) troca indevidamente os parônimos. Em A e B \"mandado\" (judicial, de prisão) está correto, e em C e D \"mandato\" (de senador, de presidente) também."
+ },
+ {
+  "h": "01452e374b262b7a4068c9733220b43b",
+  "c": 1,
+  "e": "Gabarito: B. A operação busca coibir \"a circulação irregular de veículos, principalmente os que usam o cano de escape alterado\": o advérbio \"principalmente\" mostra que o escapamento é o foco, mas não o único problema fiscalizado (B). A manchete fala em veículos com escape barulhento, não em qualquer veículo (A); as denúncias não se limitam aos estabelecimentos (C); os colchetes com reticências indicam trecho suprimido, não alterado (D); e blitzen, rondas e denúncias são meios da operação, não causas (E)."
+ },
+ {
+  "h": "cd1e904c4ab2290d6c0a0ea7b79ef017",
+  "c": 4,
+  "e": "Gabarito: E. \"Operação Sossego\" e \"Operação Moto Segura\" nomeiam a operação pelo resultado que se quer alcançar (o sossego, a segurança). Seguindo o padrão, a ação do texto 2, que apreendeu armas e drogas, poderia chamar-se \"Operação Tranquilidade\" (E). \"Conjunta\" (A) descreve o modo de execução; armas de fogo (B), sertão (C) e tráfico (D) nomeiam objeto, lugar ou crime, e não o objetivo."
+ },
+ {
+  "h": "b38d2ce61e3b3040becd2baf7d126bb8",
+  "c": 1,
+  "e": "Gabarito: B. Em \"circulação irregular de veículos\", os veículos é que circulam: o termo preposicionado é o agente da ação expressa pelo substantivo (B). Nos demais casos ele é o paciente: as informações são levantadas (D), o cano é modificado (E), os pontos são previstos (C), e em \"objetivo de coibir\" o termo apenas especifica o objetivo (A)."
+ },
+ {
+  "h": "b812125578ad0c6d2b04ca151db48746",
+  "c": 2,
+  "e": "Gabarito: C. \"Acompanhar mais de perto\" significa acompanhar com mais proximidade e atenção, sem a ideia de \"severa vigilância\", que daria ao texto um sentido repressivo contrário à \"filosofia de polícia solidária\". Por isso C traz a explicação equivocada. As demais estão corretas: quilombolas vêm de quilombos (A), interação é relação mútua (B), solidária é a que apoia (D) e prevenção é a preparação antecipada contra um mal (E)."
+ },
+ {
+  "h": "b62ac055f17729db0ca234bf0b0ff08d",
+  "c": 0,
+  "e": "Gabarito: A. O texto descreve o reforço da segurança nas comunidades quilombolas (prevenção a furtos de animais e danos aos roçados) e a Patrulha de Apoio à Integração Social, voltada aos grupos mais vulneráveis: são as áreas de segurança e de proteção social (A). Não há referência a ações políticas (B, C) nem ambientais (C, D), e o patrimônio aparece só como objeto da prevenção, não como área de atuação."
+ },
+ {
+  "h": "38a74b3d128538acc290026d44861fa4",
+  "c": 0,
+  "e": "Gabarito: A. Na busca do Google, # procura hashtags, @ procura em redes sociais e $ indica preço; o hífen (-) também é operador (exclui um termo). \"NOT\" não tem função no Google: a exclusão se faz com o sinal de menos. Por isso só a lista A (# @ $) contém apenas caracteres com função específica; todas as outras incluem NOT."
+ },
+ {
+  "h": "f7ff99904876f355a7577850c1b29206",
+  "c": 1,
+  "e": "Gabarito: B. Uma fórmula não pode ser digitada em célula que ela mesma referencia, sob pena de referência circular. A1 e B3 estão no intervalo A1:B3; C1 e C5 estão em C1:D5. A única opção fora dos dois intervalos é A5 (B)."
+ },
+ {
+  "h": "2df711cb275bc651136149c8e8f1bce6",
+  "c": 3,
+  "e": "Gabarito: D. O Gerenciador de Tarefas (Ctrl+Shift+Esc) mostra os processos ativos e o consumo de CPU, memória, disco e rede de cada um, permitindo identificar a causa da lentidão (D). Assistência Rápida é suporte remoto (A), o desfragmentador reorganiza o disco (B), o Explorador gerencia arquivos (C) e o Firewall filtra conexões de rede (E)."
+ },
+ {
+  "h": "28280ed7ba27e5d411ab638371d35a23",
+  "c": 0,
+  "e": "Gabarito: A. I e II são verdadeiras: \"Título 1\" é estilo da Galeria de Estilos Rápidos, e o estilo padrão de um documento novo é o Normal. III e IV são falsas: um estilo pode ser modificado a qualquer momento (botão direito > Modificar), e a alteração se propaga aos trechos que o usam; os estilos da galeria também podem ser alterados. Correto: I e II (A)."
+ },
+ {
+  "h": "8f94763ba91bb13440e353c39ee09933",
+  "c": 3,
+  "e": "Gabarito: D. Sejam a < b < c. Então b − a = 5, c − b = 8 e a + c = 17. Somando as duas primeiras, c − a = 13; com a + c = 17, vem c = 15 e a = 2, logo b = 7. A soma é 2 + 7 + 15 = 24 (D)."
+ },
+ {
+  "h": "dc9508367183f2791ef2485fcf1fe1ec",
+  "c": 4,
+  "e": "Gabarito: E. As restrições só envolvem pares opostos: A e C precisam ter cores diferentes (5 × 4 = 20 maneiras), e B e D também (5 × 4 = 20), de forma independente. Total: 20 × 20 = 400 (E)."
+ },
+ {
+  "h": "cbd2f1079b99c4f05f80817e16eb8abb",
+  "c": 1,
+  "e": "Gabarito: B. A primeira é verdadeira: \"tapuia\" foi a designação genérica, de origem tupi, para os povos do sertão tidos como bárbaros e indomáveis. A segunda é falsa: os conflitos decorreram da expansão da pecuária e das sesmarias sobre as terras indígenas no sertão, e a Companhia de Comércio de Pernambuco e Paraíba só foi criada em meados do século XVIII. A terceira é verdadeira: a Coroa recorreu a bandeirantes paulistas, como Domingos Jorge Velho, interessados em escravizar os índios pela \"guerra justa\". Sequência V – F – V (B)."
+ },
+ {
+  "h": "4b347e10709569c1aa5cc12ce28d67b9",
+  "c": 0,
+  "e": "Gabarito: A. Marx e Durkheim explicam o crime por fatores sociais, e não por motivos individuais (A): para Marx, pelas relações de produção e pela luta de classes; para Durkheim, pela consciência coletiva — o crime é fato social normal, que ofende estados fortes dessa consciência. B atribui a Durkheim a visão marxista; D atribui a Marx a visão durkheimiana; C e E não valem para nenhum dos dois, já que Durkheim rejeita ver o crime como patologia."
+ },
+ {
+  "h": "42c04334fa77c1319b67ad6b50f5f4b8",
+  "c": 3,
+  "e": "Gabarito: D. O paradigma da segurança humana/cidadã, descrito no texto, foca a prevenção, a redução da violência e a qualidade de vida (II) e liga segurança à vida, à dignidade e à democracia (III). I está errada porque descreve o paradigma anterior, o da segurança nacional, centrado na defesa do Estado contra inimigos externos e internos. Correto: II e III (D)."
+ },
+ {
+  "h": "731da774394db91c9aabe52831ae1e03",
+  "c": 1,
+  "e": "Gabarito: B. A primeira é falsa: quanto maior a independência do funcionalismo em relação a pressões políticas, melhor e mais democrática é a governança, e não o contrário. A segunda é verdadeira: TCU e Ministério Público exercem controle institucional sobre os agentes públicos. A terceira é verdadeira: as corregedorias são controle interno das polícias, apurando desvios funcionais. Sequência F – V – V (B)."
+ },
+ {
+  "h": "c98c9b1bfcd8a7bd88615ccb203800a5",
+  "c": 2,
+  "e": "Gabarito: C. Na classificação de Libâneo, os saberes específicos são os conteúdos das disciplinas; os pedagógicos, os das ciências da educação; os da ação pedagógica, os da prática docente (didática, técnicas de ensino, relação professor-aluno); e os de experiência, os do cotidiano, atitudes e valores. A ordem é a de C."
+ },
+ {
+  "h": "5c12d4cfe2195d638b310dfa020411f2",
+  "c": 0,
+  "e": "Gabarito: A. O item I descreve os procedimentos e estratégias usados para mediar a aprendizagem, ou seja, a metodologia de ensino; o item II descreve o que os alunos deverão ser capazes de fazer ao final, ou seja, os objetivos (A). Avaliação, conteúdos, recursos, ementa, currículo, justificativa e referências são outros elementos do plano."
+ },
+ {
+  "h": "eb517e473b9d9d6d537c411aea3aa5f4",
+  "c": 4,
+  "e": "Gabarito: E. Diante de estressores (trânsito, dívidas, trabalho), o organismo libera adrenalina e cortisol, que preparam a reação de \"luta ou fuga\" característica do estresse (E). Remédios que só aliviam sintomas não tratam a causa (A); álcool não é recurso terapêutico de relaxamento (B); o estresse familiar não pesa menos que o do trabalho (C); e o estresse pós-traumático decorre de trauma psicológico (violência, ameaça grave), não necessariamente físico (D)."
+ },
+ {
+  "h": "0a2216ee0f540b92a05497d92d4d184f",
+  "c": 0,
+  "e": "Gabarito: A. O exercício melhora o controle glicêmico e a sensibilidade à insulina, prevenindo o diabetes tipo II (A). Atividade em grupo não traz resultados piores (B); a aptidão física protege mais do que o peso normal isolado, de modo que obesos aptos podem ter menor mortalidade cardiovascular que magros sedentários (C); a dieta sozinha não mantém os ganhos do exercício (D); e a obesidade é multifatorial, não só resultado da falta de atividade (E)."
+ },
+ {
+  "h": "b25da7eefaa9996aa12a3e8201973b06",
+  "c": 2,
+  "e": "Gabarito: C. O art. 10-A, § 1º, da Lei 11.340/2006 lista como diretrizes da inquirição a salvaguarda da integridade da vítima (A), a garantia de que ela não terá contato com o agressor e a não revitimização, \"evitando sucessivas inquirições sobre o mesmo fato nos âmbitos criminal, cível e administrativo, bem como questionamentos sobre a vida privada\". C é o oposto dessa diretriz. B, D e E reproduzem o procedimento do § 2º (recinto próprio, profissional especializado, registro em meio eletrônico)."
+ },
+ {
+  "h": "8bd108a3f656abff7508e44dc79d7b6c",
+  "c": 0,
+  "e": "Gabarito: A. O art. 26, III, do Estatuto da Igualdade Racial (Lei 12.288/2010) prevê, entre as medidas contra a intolerância às religiões de matrizes africanas, assegurar a participação proporcional de seus representantes, ao lado das demais religiões, em comissões, conselhos e órgãos vinculados ao poder público (A). B e E distorcem o art. 5º, VIII, da CF (a escusa de consciência não vale para fugir de obrigação legal se a pessoa recusar a prestação alternativa); C inventa vedação a doações; e D cria exceção inexistente ao inciso I do art. 26."
+ },
+ {
+  "h": "e7a8a29a3e813c9724d3b255e561bc03",
+  "c": 3,
+  "e": "Gabarito: D. No julgamento da ADO 26 e do MI 4.733 (2019), o STF reconheceu a mora do Congresso e determinou que condutas homofóbicas e transfóbicas sejam enquadradas nos tipos da Lei 7.716/1989 até que sobrevenha lei específica (D). Não se trata de mero ilícito civil (A, B), nem de analogia com os crimes contra a honra do CP (C), e a lei aplicada é a do racismo, não a de Contravenções Penais (E)."
+ },
+ {
+  "h": "a5aa26f465a4a7f8264e1978a468a62f",
+  "c": 0,
+  "e": "Gabarito: A. Pelo art. 12, I, \"a\", da CF, é brasileiro nato quem nasce no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país. Os pais de Ana trabalhavam para empresa privada, não para o Estado italiano; logo Ana é brasileira nata, sem necessidade de opção ou registro (A)."
+ },
+ {
+  "h": "97a2a74fcd818d08472dfd4d43c77db8",
+  "c": 2,
+  "e": "Gabarito: C. Pelo art. 14, § 8º, da CF, o militar alistável é elegível: com menos de dez anos de serviço, deve afastar-se da atividade; com mais de dez, \"será agregado pela autoridade superior\" e, se eleito, passará à inatividade na diplomação. João tem doze anos de serviço e 33 de idade (acima dos 21 exigidos para deputado federal), então é elegível mediante agregação (C). E descreve a regra de quem tem menos de dez anos."
+ },
+ {
+  "h": "3584325d8f647cf030731a2de2d12b66",
+  "c": 0,
+  "e": "Gabarito: A. O habeas data serve para assegurar o conhecimento e a retificação de dados da pessoa em bancos de entidades governamentais (art. 5º, LXXII, da CF), e é gratuito (art. 5º, LXXVII). Maria quer retificar seu endereço e teve o pedido negado, de modo que cabe habeas data (A). O mandado de segurança é residual (só quando não couber HC ou HD), e o direito de petição não é ação judicial."
+ },
+ {
+  "h": "422079575ddf1680454d5b5cbca0a0f4",
+  "c": 4,
+  "e": "Gabarito: E. O art. 42, § 3º, da CF (EC 101/2019) estende aos militares dos estados o art. 37, XVI, com prevalência da atividade militar. Assim, o oficial médico pode acumular cargo ou emprego civil privativo de profissional de saúde com profissão regulamentada (E). Não há proibição total (A), nem acumulação livre (B), nem restrição apenas a professor (C) ou dependência de ir para a reserva (D)."
+ },
+ {
+  "h": "67c0b5fdc59087912b26f3c3ed232963",
+  "c": 1,
+  "e": "Gabarito: B. O art. 84, VI, \"b\", da CF permite ao Presidente dispor, mediante decreto, sobre a \"extinção de funções ou cargos públicos, quando vagos\" (B). Como os cargos estão vagos, não é preciso lei nem medida provisória (A, C), e a extinção não ocorre automaticamente com a vacância (E)."
+ },
+ {
+  "h": "362b1993fa5bb4ea1221c9f64cf2266c",
+  "c": 3,
+  "e": "Gabarito: D. O art. 227, § 3º, IV e V, da CF assegura ao adolescente \"pleno e formal conhecimento da atribuição de ato infracional\", igualdade na relação processual e defesa técnica por profissional habilitado, e sujeita a medida privativa de liberdade aos princípios de \"brevidade, excepcionalidade e respeito à condição peculiar de pessoa em desenvolvimento\" (D). Não há limite pela metade da pena (A), a defesa é técnica e não dos pais (B, C), e não há equiparação às penas dos imputáveis."
+ },
+ {
+  "h": "60dd90c16042022ac943fd94070aa9d8",
+  "c": 1,
+  "e": "Gabarito: B. Só a medida (1) é constitucional (B): as instituições privadas podem participar de forma complementar do SUS mediante contrato ou convênio (art. 199, § 1º, da CF). A (2) viola o § 2º, que veda recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos; a (3) viola o § 3º, que veda a participação de empresas ou capitais estrangeiros na assistência à saúde, salvo nos casos previstos em lei."
+ },
+ {
+  "h": "b1a01e7617561035ad83debe18c91b8e",
+  "c": 0,
+  "e": "Gabarito: A. O art. 142, § 3º, IV, da CF proíbe ao militar a sindicalização e a greve, e o art. 42, § 1º, estende essa regra aos militares dos estados. Por isso a iniciativa não pode prosperar (A). O STF também já afirmou que a greve é vedada a todos os integrantes das carreiras de segurança pública, sem possibilidade de serviço mínimo (D, E)."
+ },
+ {
+  "h": "c74125eee5e3a445ad5dcad48fff4c5d",
+  "c": 2,
+  "e": "Gabarito: C. A resolução do comandante complementa a LGPD para dar-lhe execução, com caráter geral e abstrato: é manifestação do poder normativo (regulamentar) da Administração (C). Poder de polícia limita direitos de particulares em favor do interesse público (A, E); o disciplinar pune infrações de servidores (B); e o hierárquico ordena e revê a atuação dos subordinados em situações concretas (D)."
+ },
+ {
+  "h": "7dee60b481760a27b1b9ecacbeb69b93",
+  "c": 2,
+  "e": "Gabarito: C. Extinguir um ato válido por razões de oportunidade e conveniência é revogação, ato discricionário da Administração (C). Anulação ou invalidação (A, B) retira ato ilegal; cassação (D) ocorre quando o beneficiário descumpre as condições do ato; e caducidade (E) decorre de norma superveniente incompatível com o ato."
+ },
+ {
+  "h": "868801b2058e0db16cbed0edb1c79d09",
+  "c": 1,
+  "e": "Gabarito: B. Pelo princípio da simetria (arts. 70, 71 e 75 da CF), o controle externo da Administração estadual cabe à Assembleia Legislativa, com o auxílio do Tribunal de Contas do Estado (B). Controladoria é controle interno; Ministério Público, Defensoria e Procuradoria não exercem o controle externo contábil-financeiro."
+ },
+ {
+  "h": "b1dd912bde2b9835655a595e829804b0",
+  "c": 0,
+  "e": "Gabarito: A. Criar um órgão dentro da mesma pessoa jurídica (a Polícia Militar), redistribuindo competências internamente, é desconcentração, que decorre do poder hierárquico (A). Descentralização (B, C) transfere a atividade a outra pessoa jurídica; delegação (D, E) é a transferência temporária do exercício de uma competência a outro agente."
+ },
+ {
+  "h": "f53c360555c9da88c272d2fceaa62ca3",
+  "c": 0,
+  "e": "Gabarito: A. O Estatuto dos Policiais Militares da Paraíba, como o estatuto federal, garante ao policial militar preso, antes ou depois da condenação, o cumprimento da prisão somente em organização policial militar cujo comandante, chefe ou diretor tenha precedência hierárquica sobre ele (A). A lei não prevê prisão em unidade da Polícia Civil (B), conversão em prisão administrativa (C, D) nem em domiciliar (E)."
+ },
+ {
+  "h": "c2332530c64baa06ba64b85c6efb5626",
+  "c": 4,
+  "e": "Gabarito: E. Receber vantagem para deixar de agir é enriquecimento ilícito (art. 9º, I, da Lei 8.429/1992), que dispensa dano ao erário (A) e não admite insignificância (B). O particular que induz ou concorre dolosamente para o ato também responde (art. 3º), o que afasta C e D. Entre as sanções do art. 12, I, estão a perda da função pública e a multa civil (E); a CF veda cassação de direitos políticos, admitindo apenas suspensão (D)."
+ },
+ {
+  "h": "2e9399589ef292d2350564b8bda8b54b",
+  "c": 3,
+  "e": "Gabarito: D. O STJ, no Tema 1.060 dos repetitivos, firmou que a desobediência a ordem legal de parada, emanada de agentes públicos em policiamento ostensivo para prevenção e repressão de crimes, configura o crime do art. 330 do CP. Basta a vontade livre e consciente de desobedecer (D); a intenção de fugir do flagrante não afasta o tipo (A, B, C), e não se exige dolo específico (E)."
+ },
+ {
+  "h": "046d518be5ae6de93a62c7b0ba6d2430",
+  "c": 4,
+  "e": "Gabarito: E. O art. 229 do CP pune manter estabelecimento \"em que ocorra exploração sexual\", haja ou não intuito de lucro ou mediação direta do proprietário (afasta A e B). Após a Lei 12.015/2009, manter casa para fins libidinosos, por si só, sem exploração sexual, não configura o crime (E). A jurisprudência rejeita a tese da adequação social (C), e manter menores para comércio sexual é justamente exploração (D)."
+ },
+ {
+  "h": "39e1a1e805905631fbe8f8177e76e198",
+  "c": 2,
+  "e": "Gabarito: C. O art. 311 do CP pune adulterar ou remarcar sinal identificador de veículo, de seus componentes ou equipamentos, sem exigir finalidade específica: basta o dolo de modificar o sinal (C). Por isso D está errada; B contraria o texto legal; e o crime é formal, consumando-se com a adulteração, sem depender de uso do veículo (E)."
+ },
+ {
+  "h": "b9672aa46f4b4279207d7687fed408d6",
+  "c": 0,
+  "e": "Gabarito: A. A Súmula 567 do STJ diz que o sistema de vigilância ou monitoramento, por si só, não torna impossível a configuração do furto, afastando B, C e D. E a Súmula 582 adota a teoria da amotio: o roubo (e, pela mesma lógica, o furto) se consuma com a inversão da posse, ainda que por breve tempo e com perseguição imediata. O agente saiu da loja com as garrafas, de modo que o furto está consumado (A), e não tentado (E)."
+ },
+ {
+  "h": "582eac9e00ae29a242f0be28873a2aa9",
+  "c": 1,
+  "e": "Gabarito: B. Os valores foram retirados sem que a vítima entregasse nada: a fraude (cartão emitido sem pedido e endereço alterado) serviu para burlar a vigilância e permitir a subtração, o que é furto mediante fraude (art. 155, § 4º, II, do CP), e não estelionato, em que a própria vítima entrega o bem enganada. O crime se consumou onde ocorreu o saque, em João Pessoa (B)."
+ },
+ {
+  "h": "cfcdf772f153fafe35c471ca9657e9d7",
+  "c": 3,
+  "e": "Gabarito: D. A guarnição deixou de cumprir a missão de policiamento que lhe fora confiada, ficando parada e ocupada com outras atividades: é o descumprimento de missão (art. 196 do CPM), e não abandono de posto (A), que exige afastar-se do posto ou lugar de serviço sem ordem. Deserção (B) é ausência por mais de oito dias; retenção indevida (C) e omissão de eficiência da força (E) são crimes de outra natureza."
+ },
+ {
+  "h": "7abafbf30503457571027d11746dcd68",
+  "c": 4,
+  "e": "Gabarito: E. O CP aplica ao crime continuado a exasperação (art. 71: a pena de um só crime aumentada de 1/6 a 2/3), enquanto o CPM manda aplicar a regra do concurso de crimes, com unificação das penas (art. 80, que remete ao art. 79): a regra é diferente nos dois códigos (E). D está errada porque o CPM prevê o crime continuado; e a regra do concurso formal também difere, pois o CPM não adota a exasperação (A, B)."
+ },
+ {
+  "h": "683f2670a83a4395f65655e221bdbf30",
+  "c": 3,
+  "e": "Gabarito: D. Ao julgar o Tema 280, o STF afirmou que o ingresso forçado sem mandado só é lícito com fundadas razões, justificadas a posteriori, e que a falta de qualquer controle judicial, ainda que posterior, esvaziaria o núcleo da garantia da inviolabilidade do domicílio (D). Não basta constatar o flagrante depois do ingresso (B) nem encontrar bens ilícitos (E): as fundadas razões devem existir antes. No flagrante não se exige controle judicial prévio (C)."
+ },
+ {
+  "h": "0875f17fa967af8f9f6692046a217472",
+  "c": 4,
+  "e": "Gabarito: E. O acesso ao conteúdo de mensagens do celular apreendido depende de autorização judicial; havendo ordem judicial que determinou a apreensão e o acesso, a prova é válida (E). Sem essa ordem, o STJ considera ilícita a devassa dos dados e das conversas obtidas no momento da prisão, inclusive o espelhamento do aplicativo de mensagens (D), que permitiria acompanhar e até interferir nas conversas."
+ },
+ {
+  "h": "ef12f11a178944d657542886b57a154b",
+  "c": 0,
+  "e": "Gabarito: A. A busca e apreensão em infrações comuns pode ser realizada pelas polícias Civil, Federal ou Militar: o STF e o STJ entendem que a execução de mandado judicial ou a apreensão em flagrante pela PM não usurpa a função de polícia judiciária (A). Por isso B, C, D e E, que reservam a atividade à polícia judiciária, estão erradas."
+ },
+ {
+  "h": "4b4a892b8e623f7076aaeefaabce603f",
+  "c": 1,
+  "e": "Gabarito: B. Nos crimes sexuais, geralmente praticados sem testemunhas, a jurisprudência do STJ dá especial relevância à palavra da vítima, desde que coerente com os demais elementos (B). A falta de exame de corpo de delito não gera nulidade absoluta se a materialidade se prova por outros meios (A); não se exige repetição idêntica das declarações (C) nem reconhecimento formal (D); e a palavra da vítima pode, sim, embasar a denúncia (E)."
+ },
+ {
+  "h": "c95064843ff9af4da57577b7fadb4cec",
+  "c": 4,
+  "e": "Gabarito: E. A conversa informal com o investigado durante a busca, sem advertência sobre o direito ao silêncio (art. 5º, LXIII, da CF), não tem validade. A jurisprudência admite o chamado interrogatório de campo apenas se o declarante for informado de suas garantias e concordar com a gravação do ato (E). Por isso A e C, que lhe dão valor probatório sem essas condições, estão erradas."
+ },
+ {
+  "h": "236cbb81a286d5a1d7a0e5e60086ef09",
+  "c": 2,
+  "e": "Gabarito: C. Pelo art. 125, § 4º, da CF, a Justiça Militar estadual julga os crimes militares dos militares do estado, \"ressalvada a competência do júri quando a vítima for civil\". Crime doloso contra a vida praticado por PM em serviço contra outro militar é crime militar da competência da Justiça Militar estadual (C). Sendo civil a vítima, a competência é do Tribunal do Júri (A, B, D, E)."
+ },
+ {
+  "h": "43b0489fa5ecdb86c32282c4acd977b0",
+  "c": 3,
+  "e": "Gabarito: D. A Corte Especial do STJ (APn 686) firmou que a posse de arma de fogo de uso permitido com registro vencido não é crime (art. 12 da Lei 10.826/2003), mas mera irregularidade administrativa (D), afastando A. O entendimento não se estende ao porte: portar arma com registro vencido continua típico, seja de uso permitido (E), seja restrito (C), e ser policial não torna a conduta atípica (B)."
+ },
+ {
+  "h": "378c963bc494f951aeb29338a4dfbac3",
+  "c": 4,
+  "e": "Gabarito: E. O art. 5º da Lei 11.340/2006 abrange a violência no âmbito da unidade doméstica, da família e de \"qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação\". Sem coabitação ou relação familiar, a conduta precisa estar ligada à relação íntima de afeto (E). O tempo desde a separação não afasta, por si só, a competência (A), e a lei não exige coabitação (B)."
+ },
+ {
+  "h": "5b3e7ac66b9c1e217d4f7e3a575b1564",
+  "c": 0,
+  "e": "Gabarito: A. A Lei de Tortura (Lei 9.455/1997), art. 1º, § 5º, prevê que a condenação acarreta a perda do cargo, função ou emprego público, como efeito automático, inclusive para militares, conforme a jurisprudência do STF e do STJ (A). Nas demais leis citadas a perda do cargo depende de fundamentação ou segue o regime geral do art. 92 do CP."
+ },
+ {
+  "h": "f51a32ea7e07159dc315f90819770b24",
+  "c": 1,
+  "e": "Gabarito: B. O art. 18 da Lei 12.850/2013 pune \"revelar a identidade, fotografar ou filmar o colaborador, sem sua prévia autorização por escrito\" (B). O PM divulgou dados e imagens do capturado que negociava colaboração premiada, o que se ajusta a esse tipo, e não aos de abuso de autoridade (A, C, E) ou ao descumprimento de sigilo da investigação (D, art. 20)."
+ },
+ {
+  "h": "a637f17ebceb9e512e4b6bc1751a2c52",
+  "c": 1,
+  "e": "Gabarito: B. Teoria Clássica, Burocracia e Relações Humanas analisam a organização só por dentro, sem considerar o ambiente externo: é a visão de sistema fechado (B). A abertura ao ambiente (A), a visão sociotécnica (C) e o papel da tecnologia (D) vêm com as teorias de sistemas e da contingência; e o homem movido só por dinheiro (E) é premissa da Clássica, rejeitada pelas Relações Humanas."
+ },
+ {
+  "h": "bd333e3cfe0aead89de2e46f2e872d2a",
+  "c": 3,
+  "e": "Gabarito: D. Fayol definiu as funções administrativas prever, organizar, comandar, coordenar e controlar, e propôs 14 princípios, entre eles a centralização (D). \"Informação\" e \"orçamentação\" não estão entre os princípios (A, C); \"dirigir\" não é a nomenclatura de Fayol e controle é função, não princípio (B); e preparo dos trabalhadores é princípio de Taylor (E)."
+ },
+ {
+  "h": "5e983394c7889acf3ef0497e864282a8",
+  "c": 2,
+  "e": "Gabarito: C. A Escola de Relações Humanas supunha que o trabalhador satisfeito seria mais produtivo, correlação que pesquisas posteriores não confirmaram (C). As demais alternativas não descrevem limitações da Escola: a autoridade técnica (A) é ideia clássica; decisão participativa nos escalões superiores (B) contraria a própria Escola; e a visão positiva do conflito (D) e os papéis interpessoais do gerente (E) vieram de autores posteriores."
+ },
+ {
+  "h": "23ad9ab8e231b18e64b900984405d6a8",
+  "c": 0,
+  "e": "Gabarito: A. Entre as disfunções da burocracia apontadas por Merton estão o excesso de formalismo e papelório (A), a internalização das regras, a resistência a mudanças, a despersonalização e a superconformidade. As outras alternativas não decorrem do modelo burocrático: descentralização (D) e foco em coalizões externas (E) são até opostos a ele."
+ },
+ {
+  "h": "aac5b2f9b9cb57d879ca49dd2c035be7",
+  "c": 4,
+  "e": "Gabarito: E. Weber apontou como características da burocracia o caráter legal das normas e regulamentos, o caráter formal das comunicações, a racionalidade na divisão do trabalho, a impessoalidade, a hierarquia, as rotinas padronizadas, a competência técnica e a profissionalização (E). Publicidade e moralidade (A, B, C) são princípios constitucionais da Administração, e Weber fala em racionalidade formal, não substantiva (D)."
+ },
+ {
+  "h": "f26e2ce3218b92c0e700c57161bcc356",
+  "c": 2,
+  "e": "Gabarito: C. Uma crítica recorrente à Teoria Comportamental é ser mais descritiva e explicativa do que prescritiva: estuda o comportamento, mas oferece poucas receitas para a prática (C). A visão do homem social (D) é da Escola de Relações Humanas, e o ser humano passivo e resistente (E) é a Teoria X, que a própria abordagem comportamental criticou."
+ },
+ {
+  "h": "cf999a849c374f6909982dc075232f6d",
+  "c": 0,
+  "e": "Gabarito: A. Na Teoria de Sistemas, o \"homem funcional\" é aquele que se comporta como um sistema aberto e desempenha papéis na organização, relacionando-se com os demais e ajustando suas expectativas (A). \"Homem social\" é a concepção das Relações Humanas (C); \"homem administrativo\" é a da Teoria Comportamental (D); \"homem organizacional\" é a da Estruturalista (B); e \"homem complexo\" é a da Contingência (E)."
+ },
+ {
+  "h": "da766c45acb5107665a8245de9edeefc",
+  "c": 1,
+  "e": "Gabarito: B. Os custos primários da rotatividade incluem os de recrutamento e seleção, registro, integração e desligamento, este último formado principalmente pelas verbas rescisórias (B). A divulgação de vagas é custo de recrutamento, não de seleção (A); integração é categoria própria (C); a queda de produtividade é custo secundário (D); e trilhas de carreira não são custo de recrutamento (E)."
+ },
+ {
+  "h": "c6d9412f36e0f61dffa7d82acc95729f",
+  "c": 1,
+  "e": "Gabarito: B. No modelo de Dave Ulrich, o RH como agente de transformação e mudança atua no futuro e nas pessoas, e seu resultado é a criação de uma organização renovada (B). O foco no cotidiano operacional (A) é do papel de infraestrutura; o alinhamento da estratégia de RH à da empresa (D) é do papel de parceiro estratégico; e o maior envolvimento dos funcionários (E) é do papel de defensor dos funcionários."
+ },
+ {
+  "h": "ef10c8ede02c5ddfe4ae041828c8e714",
+  "c": 4,
+  "e": "Gabarito: E. A tendência central é o erro do avaliador que evita notas extremas e atribui a todos avaliações médias (E). O efeito halo (A) é generalizar uma característica do avaliado para todos os critérios; o efeito de proximidade (D) é dar mais peso aos fatos recentes."
+ },
+ {
+  "h": "0a901a4ece5e21cc868bda12927c3ad9",
+  "c": 2,
+  "e": "Gabarito: C. Na classificação de Chiavenato, os resultados do treinamento no nível organizacional incluem a melhoria da imagem da organização e do clima organizacional (C), além do aumento da eficácia organizacional. Absenteísmo e rotatividade (A, D) são indicadores do nível dos recursos humanos; retrabalho e eficácia individual (E) são do nível das tarefas; e o alcance dos objetivos de treinamento (B) mede o próprio treinamento."
+ },
+ {
+  "h": "a6b0b25b1eacb8b7c58216a9009dd01c",
+  "c": 4,
+  "e": "Gabarito: E. Segundo Robbins, a coesão do grupo aumenta quando seus membros concordam com os objetivos do grupo (E), quando o grupo é menor, quando há mais tempo de convivência, quando seu status cresce e quando há competição com outros grupos. Por isso reduzir o status (A), reduzir a competição externa (C) e ampliar o número de membros (D) diminuiriam a coesão."
+ },
+ {
+  "h": "65107156cfd51a28f0e6cc9a3053fac6",
+  "c": 4,
+  "e": "Gabarito: E. Consumo diário = 120 / 30 = 4 unidades. Ponto de pedido = consumo diário × tempo de ressuprimento + estoque de segurança = 4 × 9 + 30 = 66 unidades (E). Os custos de pedido e o preço não entram no cálculo."
+ },
+ {
+  "h": "dd2e653e09255f5911d45b3a6a2c3885",
+  "c": 4,
+  "e": "Gabarito: E. Estoque máximo = estoque de segurança + lote de compra = 50 + 130 = 180. Estoque médio = estoque de segurança + lote / 2 = 50 + 65 = 115 (E). O tempo de entrega e o consumo semanal não alteram esses dois valores."
+ },
+ {
+  "h": "3d12435f314c34f8a0a9291267458f84",
+  "c": 2,
+  "e": "Gabarito: C. Lote econômico = √(2 × D × Cp / Ca) = √(2 × 600 × 6 / (0,20 × 10)) = √(7.200 / 2) = √3.600 = 60 unidades. Número de pedidos no ano = 600 / 60 = 10 (C)."
+ },
+ {
+  "h": "e2e06fd5373741c12aaa1d54c4630616",
+  "c": 4,
+  "e": "Gabarito: E. Pelo art. 2º, IV, da LRF, nos estados se deduzem das receitas correntes as parcelas entregues aos municípios por determinação constitucional e as contribuições dos servidores para o custeio do seu sistema de previdência, o que inclui as contribuições dos militares para as pensões militares (E). PIS/PASEP e as contribuições do art. 195 da CF (C, D) são deduzidas apenas na União."
+ },
+ {
+  "h": "5462d34e7f0d2ce355b2bd37e4af10ec",
+  "c": 3,
+  "e": "Gabarito: D. O art. 169, § 1º, II, da CF exige autorização específica na LDO para a concessão de vantagem ou aumento de remuneração (D). O orçamento fiscal está na LOA (A); a forma de utilização e o montante da reserva de contingência são definidos com base na LDO (art. 5º, III, da LRF) (C); e os investimentos das estatais estão no orçamento de investimento da LOA (E)."
+ },
+ {
+  "h": "e6262983852aa966abfb77beb2ae5505",
+  "c": 1,
+  "e": "Gabarito: B. O art. 158 da CF entrega aos municípios 50% do IPVA dos veículos licenciados em seu território (inciso III) e 25% do ICMS (inciso IV). Assim, ICMS e IPVA são repartidos em 25% e 50% (B)."
+ },
+ {
+  "h": "d0426df5b7366d141c3828b29823553e",
+  "c": 0,
+  "e": "Gabarito: A. O primeiro estágio da despesa é o empenho, que reserva a dotação; ele pode ser feito por estimativa quando não se pode determinar o montante exato (art. 60, § 2º, da Lei 4.320/1964) (A). O empenho pode ser anulado (B); a verificação do direito adquirido pelo credor, com base nos documentos comprobatórios, é a liquidação (D, E); e C trata da receita, não da despesa."
+ },
+ {
+  "h": "c9064e2f28ccdf774bd3f69d0394eb01",
+  "c": 3,
+  "e": "Gabarito: D. O RREO é bimestral (art. 165, § 3º, da CF), consolidado e publicado pelo Executivo, e traz entre seus demonstrativos os restos a pagar detalhados por Poder e órgão (art. 53, V, da LRF) (D). Publicação quadrimestral (A), publicação por Poder (B), limites de pessoal (C) e disponibilidade de caixa no fim do exercício (E) são características do Relatório de Gestão Fiscal."
+ }
+]
