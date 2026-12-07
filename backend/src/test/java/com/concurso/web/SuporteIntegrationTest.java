@@ -109,7 +109,8 @@ class SuporteIntegrationTest {
         assertEquals(200, r.statusCode(), r.body());
         JsonNode j = mapper.readTree(r.body());
         assertTrue(j.get("envioDisponivel").asBoolean());
-        assertEquals("suporte@qb.test", j.get("email").asString());
+        assertEquals("robo@qb.test", j.get("email").asString(), "mostra o endereço do site, não o destino");
+        assertTrue(!r.body().contains("suporte@qb.test"), "o destino do suporte não pode vazar");
         assertTrue(!r.body().contains("password") && !r.body().contains("\"x\""));
     }
 

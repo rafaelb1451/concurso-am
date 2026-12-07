@@ -68,7 +68,8 @@ public class SuporteController {
     public Map<String, Object> info() {
         Map<String, Object> r = new LinkedHashMap<>();
         r.put("envioDisponivel", email.configurado() && email.emailSuporte() != null);
-        r.put("email", email.emailSuporte());
+        // o destino (SUPORTE_EMAIL) pode ser pessoal: o público só vê o endereço do site
+        r.put("email", email.emailContatoPublico());
         return r;
     }
 

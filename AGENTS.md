@@ -226,7 +226,8 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   `/api/publico/**`, então **não houve rota nova no interceptor**):
   `GET /api/publico/suporte` → `{envioDisponivel, email}` · `POST /api/publico/suporte/contato`
   `{nome?, email, assunto, mensagem, site}`.
-- O e-mail vai em texto puro para `concurso.suporte.email` (`SUPORTE_EMAIL`, padrão `SMTP_FROM`) com
+- O e-mail vai em texto puro para `concurso.suporte.email` (`SUPORTE_EMAIL`, padrão `SMTP_FROM`; em produção é uma caixa pessoal e **nunca é exposta** — o `GET` e
+  o `mailto:` mostram o `SMTP_FROM`) com
   `Reply-To` do aluno (`EmailService.contatoSuporte`). Logado (Bearer, ou cookie **com** `X-QB`), leva
   id, e-mail da conta e plano. Anti-abuso: 3/min por IP e por usuário (429), assunto ≤ 120 sem
   quebra de linha, mensagem 10–4.000, honeypot `site` (preenchido → 200 e descarta).

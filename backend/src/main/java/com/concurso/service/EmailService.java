@@ -84,6 +84,14 @@ public class EmailService {
                         + "Para parar, desmarque a opção em Hoje → Ajustar plano.");
     }
 
+    /**
+     * Endereço mostrado ao público (link {@code mailto:} da central de ajuda): o remetente do site.
+     * O destino real ({@link #emailSuporte()}) pode ser uma caixa pessoal e nunca é exposto.
+     */
+    public String emailContatoPublico() {
+        return preenchido(remetente) ? remetente.strip() : null;
+    }
+
     /** Endereço que recebe o contato da central de ajuda: {@code concurso.suporte.email} ou o remetente. */
     public String emailSuporte() {
         return preenchido(emailSuporte) ? emailSuporte.strip() : (preenchido(remetente) ? remetente.strip() : null);
