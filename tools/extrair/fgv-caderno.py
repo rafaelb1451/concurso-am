@@ -76,6 +76,11 @@ def gabarito(texto, secao):
         t = l.split()
         if not t:
             continue
+        # formato do Diário Oficial (PM-SP 2025): "1-C  2-A ... 10 - C"
+        pares = re.findall(r'(?<!\d)(\d{1,3})\s*-\s*([A-E*])(?![A-Za-z])', l)
+        if pares and len(pares) * 2 >= len(t) / 2 and re.fullmatch(r'[\s\dA-E*-]+', l):
+            gab.update((int(n), r) for n, r in pares)
+            continue
         if all(re.fullmatch(r'\d{1,3}', x) for x in t):
             nums = [int(x) for x in t]
         elif nums and all(re.fullmatch(r'[A-E*]', x) for x in t):
@@ -104,6 +109,11 @@ def eh_lixo(l, rodapes):
 
 def questoes(texto, rodapes):
     linhas = [l.strip().replace('\f', '') for l in texto.splitlines()]
+    # duas opções na mesma linha ("(A) # @ $ (B) # @ $ NOT"): separa
+    sep = []
+    for l in linhas:
+        sep.extend(re.split(r'\s+(?=\([B-E]\)\s)', l) if OPCAO.match(l) else [l])
+    linhas = sep
     # pula a capa: começa no primeiro cabeçalho de matéria seguido de questão
     out, materia, texto_base = [], None, None
     divergencias = []

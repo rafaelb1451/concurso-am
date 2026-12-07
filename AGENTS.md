@@ -3,7 +3,7 @@
 Plataforma de questões para os concursos de **Soldado PM-AM** e **Investigador PC-AM**, no estilo da
 banca **FGV**. O nome é **QB de "Quebrando a Banca"** — não de "question bank".
 
-Banco ativo (30/11/2026): **~3.260 questões** — 1.992 de **prova oficial FGV** (29 cadernos, ainda
+Banco ativo (30/11/2026): **~3.260 questões** (06/12: ~5.560 ativas no seed, com 887 de prova ainda sem comentário) — 1.992 de **prova oficial FGV** (29 cadernos, ainda
 sem comentário) e 1.268 autorais comentadas. Números reais: `GET /api/publico/resumo`.
 
 ## Identidade visual
@@ -116,6 +116,12 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   `node tools/extrair/anexar-lote.mjs lote.json` (anexa sem duplicar e **sem reordenar** — as
   revisões referenciam questões do seed-extra pelo índice). Exemplo completo:
   `tools/extrair/policia-2026-11.sh`. PDFs baixados ficam fora do repositório.
+  Segundo lote (06/12/2026, +887): PM-CE, PM-RJ, PM-PB, PM-SP (soldado 2022/24/25, sargento),
+  CBM-RJ 2024, PC-RN delegado, SEJUSP-MG, SEAP-BA, guardas de Vitória e São José dos Campos e
+  papiloscopista do AP — `tools/extrair/pm-guarda-2026-12.sh`. Cadernos de matéria composta
+  ("Conhecimentos Gerais/Jurídicos", "Legislação") saem mal do `classificar-provas`: conferir
+  matéria/assunto à mão antes de anexar. O `limpar-rodape` corta alternativa que cita "texto 3"
+  e o `corrigir-colagem` às vezes quebra palavra longa ("intermunicipal idade"): rever o diff.
 - `tools/consolidar-seed.py` regenera o `seed-completo.json` a partir de `backend/lotes/*.json`.
   **Rodar de novo a cada lote novo.**
 - **Só o `seed-extra.json` chega a um banco já populado (produção):** o `SeedExtraLoader` roda em

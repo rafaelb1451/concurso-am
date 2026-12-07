@@ -127,6 +127,28 @@ const MATERIA = {
   'Geografia e História de Rondônia': 'História e Geografia de Rondônia',
   'História e Geografia do Acre': 'História e Geografia do Acre',
   'História e Geografia do Tocantins': 'História e Geografia do Tocantins',
+  // cadernos de PM, guarda e penitenciário (PM-CE, PM-RJ, PM-PB, PM-SP, CBM-RJ, GM, SEJUSP-MG, SEAP-BA, PC-RN)
+  'Língua Portuguesa e Interpretação de Texto': 'Língua Portuguesa',
+  'Língua Portuguesa e INTERPRETAÇÃO DE TEXTO': 'Língua Portuguesa',
+  'Linguagens e Códigos': 'Língua Portuguesa',
+  'Língua Estrangeira (Inglês)': 'Inglês',
+  'Raciocínio Lógico Matemático': 'Raciocínio Lógico-Matemático',
+  'Raciocínio Lógico-Analítico': 'Raciocínio Lógico-Matemático',
+  'Noções Básicas de Informática': 'Noções de Informática',
+  'Legislação Extravagante': 'Legislação Penal Especial',
+  'Legislação Penal e Processual': 'Legislação Penal Especial',
+  'Legislação Especial': null,
+  'Legislação': null,
+  'Direito': null,
+  'Conhecimentos Jurídicos': null,
+  'Segurança Pública': null,
+  'Noções de Administração Pública': null,
+  'Direito Constitucional –': 'Direito Constitucional',
+  'Direito Penal Militar e Processual Militar': 'Direito Penal Militar',
+  'Administração Pública - Ética': null,
+  'Atualidades - História do Ceará': 'Atualidades',
+  'Conhecimentos de Administração': 'Administração Geral',
+  'Criminalística': 'Criminalística',
 }
 
 // [matéria canônica, assunto, regex]. A ordem importa: a primeira que casa vence.
@@ -354,6 +376,8 @@ const NORMALIZA_MATERIA_GERAL = new Set([
   'Direito e Legislação Específica', 'Conhecimentos Gerais', 'Conhecimentos Específicos',
   'Noções de Direito', 'Conhecimentos Básicos', 'Legislação e Noções de Direito', 'Legislação Específica',
   'Direito Constitucional, Administrativo e Tributário',
+  'Legislação Especial', 'Legislação', 'Direito', 'Conhecimentos Jurídicos', 'Segurança Pública',
+  'Noções de Administração Pública', 'Administração Pública - Ética',
 ])
 
 function classificar(q) {
