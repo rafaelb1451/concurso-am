@@ -21,6 +21,8 @@ const REGRAS = [
   [/CONCURSO PARA CABO DA POL[IÍ]CIA MILITAR DO ESTADO DE S[AÃ]O(?:\s+PAULO)?/g, ' '],
   [/Cadete BM do 1º ano do Curso de Formação de Oficiais\s+O\s+–\s+CBMERJ/g, ' '],
   [/Atenção:\s*o texto a seguir refere-se às \S+ próximas questões\.?/gi, 'Leia o texto a seguir.'],
+  [/ATENÇÃO:\s*o enunciado a seguir refere-se às \S+ próximas questões\.?/gi, 'Leia o texto a seguir.'],
+  [/^AS - SSPAM\s+/, ''],
 ]
 
 export function limpar(texto) {
@@ -44,14 +46,28 @@ export function textosBase() {
   }
 }
 
+/**
+ * Correções pontuais em arquivo (backend/revisoes/enunciados-manuais.json, { id: texto }): texto-base
+ * que a extração grudou na questão errada, fragmento de outra questão. Vencem a regra geral.
+ */
+function manuaisDoArquivo() {
+  try {
+    const { enunciados } = JSON.parse(readFileSync(join(raiz, 'backend/revisoes/enunciados-manuais.json'), 'utf8'))
+    return enunciados ?? {}
+  } catch {
+    return {}
+  }
+}
+
 export function enunciadosLimpos() {
-  const saida = { ...MANUAIS }
+  const saida = {}
   for (const [p, arr] of Object.entries(seeds)) {
     arr.forEach((q, i) => {
       const novo = limpar(q.enunciado || '')
       if (novo !== q.enunciado && novo.length >= 20) saida[p + i] = novo
     })
   }
+  Object.assign(saida, MANUAIS, manuaisDoArquivo())
   const { textos, questoes } = textosBase()
   for (const [id, chaves] of Object.entries(questoes)) {
     const q = seeds[id[0]][Number(id.slice(1))]

@@ -1,0 +1,6 @@
+{
+ "motivo": "Enunciados corrigidos à mão quando a extração grudou texto-base ou fragmento de outra questão. O tools/limpar-enunciados.mjs aplica por cima da regra geral; o hash não muda.",
+ "enunciados": {
+  "e5616": "“Algumas vezes o melhor meio de convencer alguém que está errado é deixá-lo seguir seu caminho”. Abaixo foram propostas substituições para termos desse pensamento; a substituição adequada é:"
+ }
+}
