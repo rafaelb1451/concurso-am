@@ -9,8 +9,9 @@ permissions:
   contents: read
 
 concurrency:
-  group: ci-${{ github.ref }}
-  # na main cada commit precisa da sua imagem (o deploy espera a do HEAD): nao cancela
+  # na main cada commit precisa da sua imagem (o deploy espera a do HEAD): um grupo por commit,
+  # nada e' cancelado nem fica na fila; em PR, o push novo cancela o anterior
+  group: ci-${{ github.ref == 'refs/heads/main' && github.sha || github.ref }}
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
