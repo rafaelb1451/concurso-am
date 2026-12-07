@@ -219,6 +219,22 @@ else
   item "$n" "Teste de restauração" "há ${dias_r} dia(s): ${ULT_RESTORE#* * }"
 fi
 
+# cópia externa (scripts/backup-externo.sh): envio diário e teste semanal no mesmo log
+ULT_EXT="$(grep -E 'externo ok|FALHA' "$BACKUPS/externo.log" 2>/dev/null | grep -v 'teste ok' | tail -1)"
+ULT_EXT_TESTE="$(grep -E 'externo teste ok' "$BACKUPS/externo.log" 2>/dev/null | tail -1)"
+if [ -z "$(valor BACKUP_EXT_BUCKET)" ]; then
+  item 1 "Cópia externa" "não configurada: se a VM se perder, os backups vão junto (docs/runbook.md §6)"
+elif [ -z "$ULT_EXT" ]; then
+  item 1 "Cópia externa" "configurada, mas ainda não rodou"
+else
+  idade_e=$(( (AGORA - $(date -d "$(awk '{print $1" "$2}' <<<"$ULT_EXT")" +%s 2>/dev/null || echo 0)) / 3600 ))
+  if   grep -q FALHA <<<"$ULT_EXT" || [ "$idade_e" -gt 26 ]; then n=2
+  else n=0; fi
+  teste="nunca testada"
+  [ -n "$ULT_EXT_TESTE" ] && teste="último teste de restauração em ${ULT_EXT_TESTE%% *}"
+  item "$n" "Cópia externa" "há ${idade_e} h: ${ULT_EXT#* * }; $teste"
+fi
+
 # ------------------------------------------------------------------ 8. certificado TLS
 FIM_CERT="$(echo | timeout 20 openssl s_client -connect "$DOMINIO:443" -servername "$DOMINIO" 2>/dev/null \
   | openssl x509 -noout -enddate 2>/dev/null | cut -d= -f2)"

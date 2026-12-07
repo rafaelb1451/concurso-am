@@ -69,6 +69,7 @@ cd backend && JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 mvn test
 | `ASAAS_WEBHOOK_TOKEN` | backend | token que o Asaas manda no header `asaas-access-token`; sem ele o webhook recusa tudo |
 | `POSTGRES_*`, `DB_POOL_SIZE`, `DDL_AUTO`, `FLYWAY_ENABLED` | compose | banco de produção |
 | `ALERTA_EMAIL` (opcional) | `.env` da VM | destino dos alertas de monitoramento (padrão: `SUPORTE_EMAIL`, depois `SMTP_FROM`) |
+| `BACKUP_EXT_TIPO` / `_ID` / `_CHAVE` / `_BUCKET` / `_SENHA` | `.env` da VM | cópia externa criptografada dos backups (B2); a senha do GPG também fica fora da VM |
 | `HC_PING_URL` (opcional) | `.env` da VM | ping do Healthchecks.io no fim do relatório diário (dead-man switch) |
 
 `frontend/.env.example` é versionado; `frontend/.env.local` **não**.
@@ -240,7 +241,9 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   **Falta**: razão social/CNPJ e endereço (Decreto 7.962/2013) e revisão por advogado.
 - Servidor: backup diário (`scripts/backup-postgres.sh`, cron 03:10), teste semanal de restauração
   (`scripts/testar-restore.sh`), vigia a cada 5 min que reinicia o app travado (`scripts/vigia.sh`) e
-  cópia fora da VM (`scripts/puxar-backups.sh`, roda na máquina local).
+  cópia fora da VM: `scripts/backup-externo.sh` (cron 03:40 UTC; GPG AES-256 + rclone para o Backblaze B2,
+  teste de restauração semanal com `--testar`; `BACKUP_EXT_*` no `.env`; runbook §6) e, à mão,
+  `scripts/puxar-backups.sh` (roda na máquina local).
 - **Monitoramento** (detalhes e o que fazer em cada alerta: `docs/runbook.md` §5):
   `scripts/saude-diaria.sh` (cron 10:00 UTC = 07:00 de Brasília) manda por e-mail um relatório com
   semáforo OK/ATENÇÃO/CRÍTICO (status, disco, memória, CPU/memória das 24 h via sysstat, containers, vigia, ERROR do app, 5xx do Caddy,

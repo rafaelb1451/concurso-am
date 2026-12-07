@@ -216,6 +216,8 @@ senha do SMTP chega ao `curl` pela entrada padrão — não aparece em `ps` nem 
 30 4 * * 0   /root/concurso-am/scripts/testar-restore.sh >> /root/backups/restore.log 2>&1
 0 10 * * *   /root/concurso-am/scripts/saude-diaria.sh >> /root/backups/saude.log 2>&1
 0 5 * * 0    /root/concurso-am/scripts/limpar-docker.sh >> /root/backups/prune.log 2>&1
+40 3 * * *   /root/concurso-am/scripts/backup-externo.sh >> /root/backups/externo.log 2>&1
+50 4 * * 0   /root/concurso-am/scripts/backup-externo.sh --testar >> /root/backups/externo.log 2>&1
 ```
 
 A VM roda em **UTC** (10:00 UTC = 07:00 de Brasília). O antigo `docker image prune -af` mensal saiu:
@@ -238,6 +240,7 @@ Rodar o relatório na mão, sem enviar: `sudo /root/concurso-am/scripts/saude-di
 | Respostas 5xx | 500/504 (erro do app): ATENÇÃO ≥ 10, CRÍTICO ≥ 50 e ≥ 5%. 502/503 (app fora): ATENÇÃO > 5 minutos distintos, CRÍTICO > 15 | um deploy gera 502 em ~1–2 minutos — isso é esperado e fica OK |
 | Backup | CRÍTICO: último dump > 26 h ou < 100 KB | `sudo scripts/backup-postgres.sh`; ver `/root/backups/backup.log` |
 | Teste de restauração | CRÍTICO: última execução falhou. ATENÇÃO: > 8 dias sem rodar | `sudo scripts/testar-restore.sh` |
+| Cópia externa | ATENÇÃO: não configurada. CRÍTICO: falhou ou > 26 h sem enviar | `sudo scripts/backup-externo.sh`; ver `/root/backups/externo.log` e §6 |
 | Certificado TLS | ATENÇÃO < 20 dias, CRÍTICO < 7 | o Caddy renova a ~30 dias do fim; se não renovou: `docker compose logs caddy \| grep -i acme`, portas 80/443 abertas na Oracle |
 | Assinaturas | ATENÇÃO: alguma `EM_ATRASO` | só informativo; eventos do dia vêm de `eventos_pagamento` |
 
@@ -300,3 +303,62 @@ OCPU/memória pelo console (*Edit shape*) com um reboot.
 disso como heap, ~1,5 GB), Postgres 1 GB, Caddy 256 MB. Um vazamento no app passa a matar e
 reiniciar só o app, em vez de a VM inteira ficar sem memória. Se o relatório mostrar o app morto
 por falta de memória ("OOM"), suba o `mem_limit` dele antes de procurar bug.
+
+---
+
+## 6. Cópia externa dos backups (Backblaze B2)
+
+O `backup-postgres.sh` grava os dumps só no disco da VM. Se a VM ou a conta Oracle se perderem, os
+backups vão junto. O `scripts/backup-externo.sh` (cron 03:40 UTC) pega o dump do dia, **criptografa
+com GPG (AES-256)** e envia para um bucket do Backblaze B2. O provedor só vê bytes cifrados. Todo
+domingo (04:50 UTC) o mesmo script, com `--testar`, baixa a cópia mais recente, decifra e confere
+com `pg_restore --list`. O relatório diário tem o item "Cópia externa".
+
+**A senha do GPG** (`BACKUP_EXT_SENHA` no `.env` da VM) também fica em
+`~/qb-backups/senha-backup-externo.txt` na máquina local. **Guarde-a também num gerenciador de
+senhas**: sem ela, as cópias externas não servem para nada.
+
+### 6.1 Criar o bucket (uma vez, pelo dono da conta)
+
+1. Criar conta em https://www.backblaze.com/sign-up/cloud-storage (10 GB grátis, sem cartão).
+2. *Buckets* → *Create a Bucket*: nome único (ex.: `qb-backups-` + algo aleatório), **Private**,
+   *Default Encryption* **Enable**, *Object Lock* **Enable**.
+3. No bucket criado: *Object Lock* → *Default retention* **Governance**, **30 dias**. Assim nenhum
+   arquivo pode ser apagado por 30 dias, nem por quem roubar a chave da VM.
+4. *Lifecycle Settings* → *Use custom lifecycle rules*: prefixo `qb/`, *days from uploading to
+   hiding* **90**, *days from hiding to deleting* **1**. Mantém ~90 dias (~220 MB).
+5. *Application Keys* → *Add a New Application Key*: nome `qb-vm`, acesso **só a esse bucket**,
+   *Type of Access* **Read and Write**. Copie o `keyID` e o `applicationKey` (só aparece uma vez).
+
+### 6.2 Configurar na VM
+
+```bash
+sudo bash -c 'cat >> /root/concurso-am/.env <<EOF
+BACKUP_EXT_TIPO=b2
+BACKUP_EXT_ID=<keyID>
+BACKUP_EXT_CHAVE=<applicationKey>
+BACKUP_EXT_BUCKET=<nome-do-bucket>
+EOF'
+sudo /root/concurso-am/scripts/backup-externo.sh && sudo /root/concurso-am/scripts/backup-externo.sh --testar
+```
+
+Crons (já listados em §5.1):
+
+```cron
+40 3 * * *  /root/concurso-am/scripts/backup-externo.sh >> /root/backups/externo.log 2>&1
+50 4 * * 0  /root/concurso-am/scripts/backup-externo.sh --testar >> /root/backups/externo.log 2>&1
+```
+
+### 6.3 Restaurar a partir da cópia externa (VM perdida)
+
+Numa máquina com `rclone`, `gpg` e Postgres 16:
+
+```bash
+export RCLONE_CONFIG_QBEXT_TYPE=b2 RCLONE_CONFIG_QBEXT_ACCOUNT=<keyID> RCLONE_CONFIG_QBEXT_KEY=<applicationKey>
+rclone lsf qbext:<bucket>/qb | sort | tail -3          # escolha o arquivo
+rclone copyto qbext:<bucket>/qb/<arquivo>.dump.gpg ./qb.dump.gpg
+gpg --decrypt --output qb.dump qb.dump.gpg             # pede a senha (BACKUP_EXT_SENHA)
+createdb -U qb qb && pg_restore -U qb -d qb --no-owner qb.dump
+```
+
+Depois, subir a VM nova com `scripts/deploy-fresh.sh`, apontando para esse banco restaurado.
