@@ -248,6 +248,11 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   `scripts/enviar-alerta.sh` (SMTP do `.env`; destino `ALERTA_EMAIL` → `SUPORTE_EMAIL` → `SMTP_FROM`).
   Monitor de fora da VM: UptimeRobot (keyword `"ok":true` em `/api/publico/status`) e Healthchecks.io
   (`HC_PING_URL` no `.env`, pingado pelo relatório diário).
+- **Deploy sem compilar na VM**: o job `imagem` do CI (só em push na `main`, depois dos testes) publica
+  `ghcr.io/rafaelb1451/concurso-am:<sha>` para ARM a partir do `Dockerfile.ci`; o `deploy.sh` espera
+  essa imagem e aborta sem trocar nada se ela não vier. `deploy.sh --local` compila na VM. Variável
+  de repositório `VITE_GOOGLE_CLIENT_ID` alimenta o build. VM com 2 GB de swap e `mem_limit` por
+  container (app 2g, db 1g, caddy 256m). Detalhes: `docs/runbook.md` §3 e §5.5.
 - **Disco do Docker**: `scripts/limpar-docker.sh` (fim de todo deploy + cron semanal) limpa build cache
   acima de 5 GB e imagens `<none>`. **Nunca `docker image prune -a`**: apaga a `qb-concurso:rollback`.
 

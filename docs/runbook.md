@@ -109,7 +109,19 @@ Quando a emergência passar, volte `ACESSO_ESCOPO_POR_CERTAME=true` e reimplante
 
 ---
 
-## 3. Reverter um deploy
+## 3. Deploy e como reverter
+
+Desde 07/12/2026 a VM **não compila**: a cada push na `main`, o CI roda os testes e, se passarem,
+o job `imagem` monta a imagem ARM e publica em `ghcr.io/rafaelb1451/concurso-am:<sha>` (pública,
+como o repositório). O `scripts/deploy.sh` espera essa imagem do commit de `origin/main` (até
+20 min; o CI leva ~10), só então avança o código e troca o container. Se a imagem não vier
+(testes falharam), ele **aborta sem tocar em nada** e aponta o link do Actions.
+
+- `./scripts/deploy.sh --local` compila na VM como antes (GitHub fora do ar, hotfix urgente).
+- O Client ID do Google do build vem da variável de repositório `VITE_GOOGLE_CLIENT_ID`
+  (Settings → Secrets and variables → Actions → Variables). Trocou no `.env`, troque lá também.
+- `Dockerfile` (build completo, usado no `--local`) e `Dockerfile.ci` (só o runtime) precisam ter o
+  mesmo estágio final.
 
 `scripts/deploy.sh` já guarda a imagem anterior como `qb-concurso:rollback` **antes** do build e,
 se o healthcheck falhar (~120s), ele mesmo restaura a imagem anterior e sobe o app de volta.
@@ -275,11 +287,16 @@ primeiro apaga a imagem de rollback, o segundo apaga o banco.
 ### 5.5 Capacidade da VM (retrato de 07/12/2026)
 
 `VM.Standard.A2.Flex` (Ampere ARM), **0,5 OCPU = 1 vCPU**, **6 GB** de RAM, sem swap, rede 0,5 Gbps,
-disco de 45 GB. Uso real: CPU média ~2% (pico ~25–35% nos deploys), ~1,5 GB de RAM usados
+disco de 45 GB, **2 GB de swap** (`/swapfile`, `vm.swappiness=10`, desde 07/12/2026). Uso real: CPU média ~2% (pico ~25–35% nos deploys), ~1,5 GB de RAM usados
 (app ~370 MB, Postgres ~200 MB, Caddy ~30 MB), disco 22% depois da limpeza, banco 28 MB,
 ~3 mil requisições/dia. Folga grande para o tráfego de hoje.
 
-O primeiro limite a chegar é a **CPU única**: o build (Maven + Vite) roda na própria VM e disputa o
-núcleo com o app — é daí o minuto de 502 em cada deploy. Sinais de que é hora de crescer: o item
+O primeiro limite a chegar é a **CPU única**. O build saiu da VM (vai pelo CI, §3), então ela só
+atende tráfego. Sinais de que é hora de crescer: o item
 "CPU (24 h)" em ATENÇÃO fora de dia de deploy, ou tempo de resposta subindo. Na Oracle, Flex muda de
 OCPU/memória pelo console (*Edit shape*) com um reboot.
+
+**Teto de memória por container** (`mem_limit` no `docker-compose.yml`): app 2 GB (a JVM usa 75%
+disso como heap, ~1,5 GB), Postgres 1 GB, Caddy 256 MB. Um vazamento no app passa a matar e
+reiniciar só o app, em vez de a VM inteira ficar sem memória. Se o relatório mostrar o app morto
+por falta de memória ("OOM"), suba o `mem_limit` dele antes de procurar bug.

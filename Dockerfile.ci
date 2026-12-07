@@ -1,0 +1,19 @@
+# Imagem de produção montada no GitHub Actions (.github/workflows/ci.yml, job "imagem").
+#
+# O jar (com o SPA embutido) é compilado no runner x86 — Java é independente de arquitetura —
+# e aqui só entra na imagem ARM da VM. Assim a VM não compila nada: o deploy só baixa e troca.
+# O estágio de runtime precisa ficar igual ao do Dockerfile (usado no build local, `deploy.sh --local`).
+FROM eclipse-temurin:21-jre-alpine
+RUN apk add --no-cache curl tzdata \
+    && addgroup -S app && adduser -S -G app app
+WORKDIR /app
+COPY app.jar app.jar
+RUN mkdir -p /dados/segredos && chown -R app:app /dados /app
+USER app
+ENV TZ=America/Sao_Paulo \
+    SPRING_PROFILES_ACTIVE=prod \
+    JAVA_TOOL_OPTIONS="-XX:MaxRAMPercentage=75 -Duser.timezone=America/Sao_Paulo -Djava.io.tmpdir=/tmp"
+EXPOSE 8080
+HEALTHCHECK --interval=30s --timeout=5s --start-period=60s --retries=3 \
+  CMD curl -fsS http://localhost:8080/api/publico/materias > /dev/null || exit 1
+ENTRYPOINT ["java", "-jar", "/app/app.jar"]

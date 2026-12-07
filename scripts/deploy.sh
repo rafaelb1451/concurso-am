@@ -5,12 +5,15 @@
 #   1. pré-checagem do .env (não sobe com pagamento/cadastro quebrados);
 #   2. backup do banco antes de trocar a imagem;
 #   3. guarda a imagem anterior para rollback;
-#   4. build ANTES de recriar (não derruba o app durante a compilação);
+#   4. imagem pronta ANTES de recriar: por padrão baixa a imagem que o GitHub Actions montou e
+#      testou para o commit (ghcr.io, job "imagem" do CI) — a VM não compila nada; com --local,
+#      compila aqui como antes (sem depender do GitHub);
 #   5. espera o healthcheck e, se falhar, volta para a imagem anterior;
 #   6. no sucesso, limpa build cache e imagens órfãs (scripts/limpar-docker.sh).
 #
 # Uso (na VM):
-#   cd /root/concurso-am && ./scripts/deploy.sh
+#   cd /root/concurso-am && ./scripts/deploy.sh           # imagem do CI (espera até 20 min por ela)
+#   cd /root/concurso-am && ./scripts/deploy.sh --local   # compila na VM (CI fora do ar, hotfix)
 #
 # Não use `docker compose restart` para mudanças de .env: restart não recarrega env.
 set -euo pipefail
@@ -20,6 +23,10 @@ cd "$(dirname "$0")/.."
 COMPOSE=(docker compose)
 APP_IMAGE="qb-concurso:latest"
 ROLLBACK_IMAGE="qb-concurso:rollback"
+REGISTRO="${QB_IMAGEM_CI:-ghcr.io/rafaelb1451/concurso-am}"
+ESPERA_IMAGEM="${QB_ESPERA_IMAGEM:-1200}"   # segundos; o CI leva ~10 min depois do push
+LOCAL=0
+[ "${1:-}" = "--local" ] && LOCAL=1
 
 falhar() { echo "ERRO: $*" >&2; exit 1; }
 
@@ -62,22 +69,45 @@ else
   echo "AVISO: scripts/backup-postgres.sh não encontrado; sem backup antes do deploy."
 fi
 
+# ------------------------------------------------------------------ código
+echo "== atualizando código"
+git fetch -q origin
+git checkout -q main
+ALVO="$(git rev-parse origin/main)"
+
+# ------------------------------------------------------------------ imagem do CI
+# Espera ANTES de tocar em qualquer coisa: se a imagem não vier (CI falhou ou demorou), aborta
+# com o app antigo no ar e o código ainda na versão anterior.
+if [ "$LOCAL" -eq 0 ]; then
+  echo "== aguardando a imagem do CI para ${ALVO:0:12} ($REGISTRO)"
+  inicio=$(date +%s)
+  until docker pull -q "$REGISTRO:$ALVO" >/dev/null 2>&1; do
+    if [ $(( $(date +%s) - inicio )) -ge "$ESPERA_IMAGEM" ]; then
+      falhar "a imagem $REGISTRO:${ALVO:0:12} não apareceu em ${ESPERA_IMAGEM}s.
+  Veja o CI: https://github.com/rafaelb1451/concurso-am/actions (testes falharam?).
+  Nada foi trocado. Para compilar na VM mesmo assim: ./scripts/deploy.sh --local"
+    fi
+    sleep 20
+  done
+  echo "OK: imagem baixada em $(( $(date +%s) - inicio ))s"
+fi
+
 # ------------------------------------------------------------------ rollback
 if docker image inspect "$APP_IMAGE" >/dev/null 2>&1; then
   docker tag "$APP_IMAGE" "$ROLLBACK_IMAGE"
   echo "== imagem atual guardada como $ROLLBACK_IMAGE"
 fi
 
-# ------------------------------------------------------------------ código
-echo "== atualizando código"
-git fetch -q origin
-git checkout -q main
-git pull -q --ff-only
+# avança exatamente para o commit da imagem (não para o que chegou depois na main)
+git merge -q --ff-only "$ALVO"
 
-# ------------------------------------------------------------------ build
-# Build antes de recriar: o container antigo continua atendendo durante a compilação.
-echo "== build da aplicação"
-"${COMPOSE[@]}" build app
+if [ "$LOCAL" -eq 0 ]; then
+  docker tag "$REGISTRO:$ALVO" "$APP_IMAGE"
+else
+  # Build antes de recriar: o container antigo continua atendendo durante a compilação.
+  echo "== build da aplicação na VM (--local)"
+  "${COMPOSE[@]}" build app
+fi
 
 # ------------------------------------------------------------------ sobe
 echo "== subindo containers"

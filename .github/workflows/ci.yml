@@ -102,3 +102,61 @@ jobs:
         run: npx vitest run
       - working-directory: frontend
         run: npx vite build
+
+  imagem:
+    # Só em push na main e só se os três jobs acima passaram: imagem publicada = commit testado.
+    name: Imagem de produção (ARM, GHCR)
+    needs: [backend, migracoes, frontend]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Build do frontend
+        working-directory: frontend
+        env:
+          # Client ID do Google é público (vai no HTML); fica em Settings → Variables → Actions
+          VITE_GOOGLE_CLIENT_ID: ${{ vars.VITE_GOOGLE_CLIENT_ID }}
+        run: |
+          npm ci
+          npm run build
+      - name: Jar com o SPA embutido
+        run: |
+          rm -rf backend/src/main/resources/static
+          cp -r frontend/dist backend/src/main/resources/static
+          (cd backend && mvn -B -q -DskipTests package)
+          mkdir -p imagem
+          cp backend/target/concurso-backend-*.jar imagem/app.jar
+          cp Dockerfile.ci imagem/Dockerfile
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Montar e publicar (linux/arm64)
+        uses: docker/build-push-action@v6
+        with:
+          context: imagem
+          platforms: linux/arm64
+          push: true
+          tags: |
+            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/${{ github.repository }}:main
+          labels: |
+            org.opencontainers.image.source=https://github.com/${{ github.repository }}
+            org.opencontainers.image.revision=${{ github.sha }}

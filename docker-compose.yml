@@ -3,6 +3,8 @@ services:
   db:
     image: postgres:16-alpine
     restart: unless-stopped
+    # teto de memoria: um vazamento num container nao derruba os outros (VM de 6 GB + 2 GB de swap)
+    mem_limit: 1g
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-qb}
       POSTGRES_USER: ${POSTGRES_USER:-qb}
@@ -33,6 +35,9 @@ services:
         VITE_GOOGLE_CLIENT_ID: ${VITE_GOOGLE_CLIENT_ID:-}
     image: qb-concurso:latest
     restart: unless-stopped
+    # a JVM le este limite: MaxRAMPercentage=75 (Dockerfile) => heap maximo de ~1,5 GB.
+    # Uso real em 12/2026: ~370 MB. Sem limite, o heap podia chegar a ~4,3 GB da VM inteira.
+    mem_limit: 2g
     depends_on:
       db:
         condition: service_healthy
@@ -87,6 +92,7 @@ services:
   caddy:
     image: caddy:2-alpine
     restart: unless-stopped
+    mem_limit: 256m
     depends_on:
       app:
         condition: service_healthy
