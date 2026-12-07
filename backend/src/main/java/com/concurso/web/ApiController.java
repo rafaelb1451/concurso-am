@@ -90,7 +90,9 @@ public class ApiController {
         limiter.exigir("responder:" + usuarioId, 120);
         // limite diario do plano FREE (429 com mensagem de upsell)
         acesso.exigirDireitoDeResponder(usuarioId);
-        return questoes.responder(usuarioId, id, request.alternativa());
+        Dtos.AnswerView resposta = questoes.responder(usuarioId, id, request.alternativa());
+        // o app avisa o FREE quando faltam poucas (sem precisar de outra chamada)
+        return resposta.comRestantes(acesso.restantesHoje(usuarioId));
     }
 
     @GetMapping("/desempenho")

@@ -28,6 +28,7 @@ beforeEach(() => {
 function rotearApi(
   responder = () => answer(),
   assinatura: AssinaturaAtual | null = null,
+  respostaHttp?: () => Response,
 ) {
   return mockFetch((url, init) => {
     if (url === '/api/usuario') {
@@ -47,7 +48,7 @@ function rotearApi(
     }
     if (url === `/api/materiais/${material.slug}`) return jsonResponse(material)
     if (url.startsWith('/api/questoes/') && init?.method === 'POST') {
-      return jsonResponse(responder())
+      return respostaHttp ? respostaHttp() : jsonResponse(responder())
     }
     if (url.startsWith('/api/questoes?')) {
       return jsonResponse([
@@ -60,6 +61,28 @@ function rotearApi(
 }
 
 describe('App', () => {
+  it('avisa o plano gratuito quando faltam poucas questões no dia', async () => {
+    const user = userEvent.setup()
+    rotearApi(() => answer({ restantesHoje: 3 }))
+    render(<App />)
+    await user.click(await screen.findByRole('button', { name: 'Começar sessão' }))
+    await user.click(await screen.findByRole('button', { name: /Alternativa A/ }))
+    expect(await screen.findByText('Restam 3 questões hoje no plano gratuito.')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Ver planos' })).toBeInTheDocument()
+  })
+
+  it('no limite diário mostra a mensagem do servidor com o caminho para os planos', async () => {
+    const user = userEvent.setup()
+    const msg = 'Você atingiu o limite de 20 questões por dia do plano Gratuito. Assine o Básico ou o Plus para responder sem limite.'
+    rotearApi(undefined, null, () => jsonResponse({ message: msg }, false, 429))
+    render(<App />)
+    await user.click(await screen.findByRole('button', { name: 'Começar sessão' }))
+    await user.click(await screen.findByRole('button', { name: /Alternativa A/ }))
+    expect(await screen.findByText(msg)).toBeInTheDocument()
+    expect(screen.queryByText('Erro ao registrar a resposta.')).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Ver planos' })).toBeInTheDocument()
+  })
+
   it('percorre uma sessão completa: montar, responder e ver o resultado', async () => {
     const user = userEvent.setup()
     rotearApi()

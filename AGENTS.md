@@ -190,6 +190,16 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   traz a linha "Funil (24 h)". Ao criar etapa nova: lista `TIPOS` no serviço + tipo em `funil.ts`.
   Política de privacidade já descreve a coleta (seção 4).
 
+## Celular (PWA) e dependências
+
+- O site é instalável ("Adicionar à tela inicial"): `frontend/public/manifest.json` + ícones em
+  `frontend/public/icons/` (gerados a partir do selo do `Logo`; `maskable` com margem de segurança).
+  **Sem service worker** de propósito: nada de versão velha presa em cache depois de deploy.
+  `start_url` leva `?utm_source=app`, então o funil separa quem abre pelo ícone.
+- Dependabot (`.github/dependabot.yml`): PR semanal agrupado de patch/minor para Maven e npm; mensal
+  para Actions e Docker. Alertas e correções de segurança automáticas ligados no repositório. O CI
+  roda `npm audit --omit=dev --audit-level=high` no frontend.
+
 ## Planejamento de estudos (editais, cronograma, revisões)
 
 Detalhes em `docs/planejamento-estudos.md`. Resumo:
@@ -273,7 +283,7 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`), `V7` (`reportes_questao`) e
   `V8` (planejamento de estudos: editais, tópicos, progresso, plano, revisões) e `V9`
   (`marcacoes_questao`: "tive dúvida") e `V10` (índices de attempts e sessões por aluno e data) e `V11`
-  (`eventos_funil`: funil de conversão anônimo). A `V1` foi provada em banco vazio com
+  (`eventos_funil`: funil de conversão anônimo) e `V12` (`assinaturas.lembrete_checkout_em`). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),
@@ -399,6 +409,14 @@ prioridades P0/P1/P2).
   acima do limite diário recebe **429** com mensagem de upsell; PRO passa direto.
 - O limite do FREE é contado a partir de `attempts` do dia (`America/Sao_Paulo`) — não existe
   contador paralelo para dessincronizar.
+- A resposta do `responder` traz `restantesHoje` (null = ilimitado). O app mostra "Restam N questões
+  hoje" a partir de 5 e, no 429, a mensagem do servidor com o botão "Ver planos"
+  (`AvisoLimiteFree` em `App.tsx`; `LimiteFreeIntegrationTest`).
+- **Checkout abandonado** (`CheckoutAbandonadoService`, V12 `assinaturas.lembrete_checkout_em`): de hora
+  em hora, entre 9h e 20h de Brasília, quem tem assinatura `PENDENTE` (gateway real) criada entre 24 e
+  72 h atrás, e-mail confirmado e nenhum plano pago recebe **um** e-mail com link `/?aba=planos`
+  (o app abre na aba Planos). No máximo 1 por aluno a cada 30 dias. Desliga com
+  `concurso.checkout.lembrete.habilitado=false`.
 - Tela `frontend/src/Planos.tsx` (aba **Planos**): plano atual, medidor de uso do FREE, cards de
   PRO mensal/anual com economia, formulário de dados exigidos pelo checkout e redirecionamento
   para a página hospedada do Asaas. Se `pagamentoConfigurado` for false, o botão fica desabilitado.

@@ -42,8 +42,14 @@ public final class Dtos {
             String assunto,
             String origem,
             String precedente,
-            java.time.LocalDate verificadoEm
+            java.time.LocalDate verificadoEm,
+            /** Questões que ainda restam hoje no plano com limite (FREE); null = ilimitado. */
+            Integer restantesHoje
     ) {
+        public AnswerView comRestantes(Integer restantes) {
+            return new AnswerView(acertou, correta, gabarito, explicacao, fundamento, assunto, origem,
+                    precedente, verificadoEm, restantes);
+        }
     }
 
     public record TopicoView(String materia, String assunto, long total) {

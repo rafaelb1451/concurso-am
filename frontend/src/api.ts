@@ -135,6 +135,8 @@ export interface Answer {
   origem: 'PROVA' | 'AUTORAL'
   precedente: string | null
   verificadoEm: string | null
+  /** Questões que ainda restam hoje no plano gratuito; null/ausente = ilimitado. */
+  restantesHoje?: number | null
 }
 
 export interface Topico {

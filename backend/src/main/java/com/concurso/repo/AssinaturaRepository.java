@@ -16,5 +16,13 @@ public interface AssinaturaRepository extends JpaRepository<Assinatura, Long> {
 
     Optional<Assinatura> findByGatewayAndGatewayCheckoutId(String gateway, String gatewayCheckoutId);
 
+    /** Checkouts pagos (não manuais) que ficaram pendentes na janela e ainda não foram lembrados. */
+    @org.springframework.data.jpa.repository.Query("select a from Assinatura a where a.status = "
+            + "com.concurso.domain.StatusAssinatura.PENDENTE and a.gateway <> 'manual' "
+            + "and a.lembreteCheckoutEm is null and a.criadaEm between :desde and :ate order by a.criadaEm")
+    java.util.List<Assinatura> pendentesSemLembrete(
+            @org.springframework.data.repository.query.Param("desde") java.time.Instant desde,
+            @org.springframework.data.repository.query.Param("ate") java.time.Instant ate);
+
     void deleteByUsuarioId(Long usuarioId);
 }

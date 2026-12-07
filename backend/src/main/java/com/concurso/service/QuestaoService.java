@@ -117,7 +117,8 @@ public class QuestaoService {
                 questao.getAssunto(),
                 questao.getOrigem().name(),
                 questao.getPrecedente(),
-                questao.getVerificadoEm());
+                questao.getVerificadoEm(),
+                null);
     }
 
     public List<Dtos.TopicoView> topicos(String concurso, String banca) {

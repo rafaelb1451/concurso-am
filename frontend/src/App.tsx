@@ -22,7 +22,7 @@ import SiteHeader, { SiteFooter, type PaginaPublica } from './SiteHeader'
 import Landing from './Inicio'
 import PraticaGratis from './PraticaGratis'
 import { certamesDaAssinatura, tutorIaDaAssinatura } from './plano'
-import { ErrorBanner, LoadingState } from './ui'
+import { ErrorBanner, InfoBanner, LoadingState } from './ui'
 
 // Abas pesadas só carregam quando o aluno abre a seção (code splitting).
 const Fixacao = lazy(() => import('./Fixacao'))
@@ -70,6 +70,9 @@ export default function App() {
   const [maisAberto, setMaisAberto] = useState(false)
   const [carregando, setCarregando] = useState(false)
   const [erro, setErro] = useState<string | null>(null)
+  /** Limite diário do FREE: quantas restam (null = ilimitado) e a mensagem do 429 ao estourar. */
+  const [restantesHoje, setRestantesHoje] = useState<number | null>(null)
+  const [limiteAtingido, setLimiteAtingido] = useState<string | null>(null)
   const [carregandoFiltros, setCarregandoFiltros] = useState(true)
   const [bancasIndisponiveis, setBancasIndisponiveis] = useState(false)
   const [concursosIndisponiveis, setConcursosIndisponiveis] = useState(false)
@@ -123,14 +126,22 @@ export default function App() {
     }
   }, [usuario])
 
-  // Tira o ?assinatura= da barra de endereço (recarregar a página não repete o aviso).
+  /** Link direto para os planos (ex.: e-mail de checkout abandonado: `/?aba=planos`). */
+  const [abaDaUrl] = useState(() => new URLSearchParams(window.location.search).get('aba'))
+
+  // Tira ?assinatura= e ?aba= da barra de endereço (recarregar a página não repete o efeito).
   useEffect(() => {
     const url = new URL(window.location.href)
-    if (url.searchParams.has('assinatura')) {
+    if (url.searchParams.has('assinatura') || url.searchParams.has('aba')) {
       url.searchParams.delete('assinatura')
+      url.searchParams.delete('aba')
       window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
     }
   }, [])
+
+  useEffect(() => {
+    if (usuario?.id && abaDaUrl === 'planos') setAba('planos')
+  }, [usuario?.id, abaDaUrl])
 
   // Depois do checkout: consulta a assinatura até o webhook liberar o plano (~2 min no máximo).
   useEffect(() => {
@@ -438,6 +449,7 @@ export default function App() {
   async function comecar() {
     setCarregando(true)
     setErro(null)
+    setLimiteAtingido(null)
     try {
       const limite = modoTempo === 'livre' ? 50 : quantidade
       const qs = await api.questoes(
@@ -474,9 +486,14 @@ export default function App() {
       try {
         const resultado = await api.responder(atual.id, alternativa)
         setResposta(resultado)
+        setRestantesHoje(resultado.restantesHoje ?? null)
         if (resultado.acertou) setAcertos((n) => n + 1)
-      } catch {
-        setErro('Erro ao registrar a resposta.')
+      } catch (e) {
+        if (e instanceof ApiError && e.status === 429 && /limite/i.test(e.message)) {
+          setLimiteAtingido(e.message)
+        } else {
+          setErro('Erro ao registrar a resposta.')
+        }
         setEscolhida(null)
       }
     },
@@ -746,6 +763,14 @@ export default function App() {
             />
           ) : null}
 
+          {aba === 'treino' && fase === 'estudando' ? (
+            <AvisoLimiteFree
+              restantes={restantesHoje}
+              bloqueio={limiteAtingido}
+              onVerPlanos={() => trocarAba('planos')}
+            />
+          ) : null}
+
           {aba === 'treino' && fase === 'estudando' && atual ? (
             <EstudoQuestao
               questao={atual}
@@ -797,5 +822,34 @@ export default function App() {
       </div>
       <CentralAjuda usuario={usuario} acimaDaNavInferior />
     </div>
+  )
+}
+
+/**
+ * Aviso do plano gratuito: a partir de 5 restantes no dia, e o bloqueio (429) com o caminho
+ * para os planos — antes o aluno via só "Erro ao registrar a resposta".
+ */
+function AvisoLimiteFree({
+  restantes,
+  bloqueio,
+  onVerPlanos,
+}: {
+  restantes: number | null
+  bloqueio: string | null
+  onVerPlanos: () => void
+}) {
+  if (!bloqueio && (restantes === null || restantes > 5)) return null
+  const texto = bloqueio
+    ? bloqueio
+    : restantes === 0
+      ? 'Você usou as questões de hoje do plano gratuito. Amanhã libera de novo — ou assine para seguir sem limite.'
+      : `Resta${restantes === 1 ? '' : 'm'} ${restantes} ${restantes === 1 ? 'questão' : 'questões'} hoje no plano gratuito.`
+  return (
+    <InfoBanner className="mb-4">
+      <span>{texto}</span>{' '}
+      <button type="button" className="font-semibold text-brand-700 underline underline-offset-2" onClick={onVerPlanos}>
+        Ver planos
+      </button>
+    </InfoBanner>
   )
 }

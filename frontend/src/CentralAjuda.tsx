@@ -24,6 +24,12 @@ export const PERGUNTAS: Pergunta[] = [
       'Não para experimentar: na Prática grátis você escolhe uma matéria e responde até 10 questões sem conta. Para o app completo (questões ilimitadas por filtro, simulado, revisão, evolução e plano de estudos) crie a conta com e-mail e senha ou com o Google.',
   },
   {
+    tema: 'Primeiros passos',
+    pergunta: 'Dá para instalar o QB no celular?',
+    resposta:
+      'Sim, sem loja de aplicativos. No Android (Chrome), abra qbconcurso.com.br, toque no menu ⋮ e em "Instalar app" ou "Adicionar à tela inicial". No iPhone (Safari), toque em Compartilhar e depois em "Adicionar à Tela de Início". O ícone do QB aparece com os outros apps e abre em tela cheia, já logado.',
+  },
+  {
     tema: 'Abas do app',
     pergunta: 'Para que serve a aba Hoje?',
     resposta:

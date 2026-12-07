@@ -84,6 +84,18 @@ public class EmailService {
                         + "Para parar, desmarque a opção em Hoje → Ajustar plano.");
     }
 
+    /** Aviso único para quem abriu o checkout e não pagou (CheckoutAbandonadoService). */
+    public void checkoutAbandonado(String email, String nome, String plano) {
+        enviar(email, "Sua assinatura ficou pela metade — QB Concurso",
+                "Olá, " + nome + "! Você começou a assinar o plano " + plano + ", mas o pagamento não foi concluído.",
+                "Se algo travou no caminho (o Pix expirou, o cartão foi recusado ou ficou alguma dúvida sobre os "
+                        + "planos), é só voltar: escolha o plano de novo e um pagamento novo é gerado na hora. "
+                        + "Se precisar de ajuda, responda este e-mail.",
+                appUrl + "/?aba=planos&utm_source=email-checkout",
+                "Enviamos este aviso uma única vez porque você iniciou um pagamento no QB Concurso. "
+                        + "Se já resolveu, pode ignorá-lo.");
+    }
+
     /**
      * Endereço mostrado ao público (link {@code mailto:} da central de ajuda): o remetente do site.
      * O destino real ({@link #emailSuporte()}) pode ser uma caixa pessoal e nunca é exposto.

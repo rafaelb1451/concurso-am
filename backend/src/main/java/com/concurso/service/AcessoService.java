@@ -393,6 +393,15 @@ public class AcessoService {
     // ------------------------------------------------------------------
 
     /** Lança 429 quando o aluno FREE esgotou o limite do dia (uma resposta). */
+    /** Questões que restam hoje no plano com limite; {@code null} quando o plano é ilimitado. */
+    public Integer restantesHoje(Long usuarioId) {
+        Plano plano = planoDe(usuarioId);
+        if (plano.ilimitado()) {
+            return null;
+        }
+        return (int) Math.max(0, plano.getLimiteDiarioQuestoes() - respondidasHoje(usuarioId));
+    }
+
     public void exigirDireitoDeResponder(Long usuarioId) {
         exigirDireitoDeResponder(usuarioId, 1);
     }

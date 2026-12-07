@@ -16,8 +16,13 @@
       rel="stylesheet"
     />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="apple-touch-icon" href="/og-image.png" />
-    <link rel="icon" type="image/png" href="/og-image.png" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/qb-192.png" />
+    <!-- instalável no celular ("Adicionar à tela inicial"); sem service worker: nada de cache velho -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="QB Concurso" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <title>QB Concurso — Questões comentadas para concursos públicos</title>
     <link rel="canonical" href="https://qbconcurso.com.br/" />
     <meta property="og:type" content="website" />

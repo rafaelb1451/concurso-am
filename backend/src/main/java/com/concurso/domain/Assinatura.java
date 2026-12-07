@@ -72,6 +72,10 @@ public class Assinatura {
     @Column(name = "atualizada_em", nullable = false)
     private Instant atualizadaEm = Instant.now();
 
+    /** Quando o e-mail de checkout abandonado foi enviado (nulo = nunca). */
+    @Column(name = "lembrete_checkout_em")
+    private Instant lembreteCheckoutEm;
+
     /** O acesso PRO está liberado agora? */
     public boolean liberaPro() {
         if (!status.liberaPro()) {
@@ -193,5 +197,18 @@ public class Assinatura {
 
     public Instant getAtualizadaEm() {
         return atualizadaEm;
+    }
+
+    public Instant getLembreteCheckoutEm() {
+        return lembreteCheckoutEm;
+    }
+
+    public void setLembreteCheckoutEm(Instant lembreteCheckoutEm) {
+        this.lembreteCheckoutEm = lembreteCheckoutEm;
+    }
+
+    /** Só para testes e migrações de dados: a data de criação nasce com o objeto. */
+    public void setCriadaEm(Instant criadaEm) {
+        this.criadaEm = criadaEm;
     }
 }
