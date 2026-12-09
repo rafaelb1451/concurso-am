@@ -180,8 +180,10 @@ public class RevisaoLoader implements ApplicationRunner {
                 paraSalvar.add(q);
             }
             boolean mudaAtiva = rev.ativa() != null && rev.ativa() != q.isAtiva();
-            if (rev.alternativas() == null && rev.ativa() != null) {
-                // revisão só de circulação (ex.: tirar questão defeituosa do ar)
+            if (rev.alternativas() == null && rev.ativa() != null
+                    && (rev.explicacao() == null || rev.explicacao().isBlank())) {
+                // revisão só de circulação (ex.: tirar questão defeituosa do ar); com comentário
+                // junto (questão reativada), quem trata é o bloco seguinte
                 if (mudaAtiva) {
                     q.setAtiva(rev.ativa());
                     paraSalvar.add(q);

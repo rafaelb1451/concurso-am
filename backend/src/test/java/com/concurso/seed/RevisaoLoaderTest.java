@@ -82,6 +82,22 @@ class RevisaoLoaderTest {
     }
 
     @Test
+    void questaoReativadaRecebeTambemOComentario() {
+        Question q = questao();
+        q.setAtiva(false);
+        q = questions.saveAndFlush(q);
+
+        RevisaoLoader.Revisao rev = new RevisaoLoader.Revisao(
+                q.getHash(), null, q.getCorreta(), "Comentário da questão que voltou ao ar.", true);
+        assertEquals(1, loader().aplicar(List.of(rev)).aplicadas());
+
+        Question salva = questions.findById(q.getId()).orElseThrow();
+        assertEquals(true, salva.isAtiva());
+        assertEquals("Comentário da questão que voltou ao ar.", salva.getExplicacao());
+        assertEquals(1, loader().aplicar(List.of(rev)).jaAplicadas());
+    }
+
+    @Test
     void recusaRevisaoQueMudaOGabaritoOuAQuantidade() {
         Question q = questions.saveAndFlush(questao());
         RevisaoLoader loader = loader();
