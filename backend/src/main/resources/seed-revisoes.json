@@ -20201,27 +20201,37 @@
  {
   "hash": "7253e3d0e4b09d05087a06bc1a586ffd",
   "correta": 2,
-  "explicacao": "Gabarito: C. Partir de casos particulares observados (a chuva sempre que o vento sopra num sentido) para uma conclusão geral (\"sempre que venta assim, chove\") é raciocínio indutivo (C). A dedução vai do geral para o particular, com conclusão necessária."
+  "explicacao": "Gabarito: C. Partir de casos particulares observados (a chuva sempre que o vento sopra num sentido) para uma conclusão geral (\"sempre que venta assim, chove\") é raciocínio indutivo (C). A dedução vai do geral para o particular, com conclusão necessária.",
+  "materia": "Filosofia",
+  "assunto": "Filosofia"
  },
  {
   "hash": "c9ad579841c53c3b9e433dce1be59cb3",
   "correta": 4,
-  "explicacao": "Gabarito: E. O utilitarismo (Bentham, Mill) avalia as ações por suas consequências e considera correta a que produz o maior bem-estar para o maior número de pessoas (E). A é a ética das virtudes (Aristóteles), B é existencialista, C é relativismo, e D descreve uma ética deontológica, que ignora as consequências."
+  "explicacao": "Gabarito: E. O utilitarismo (Bentham, Mill) avalia as ações por suas consequências e considera correta a que produz o maior bem-estar para o maior número de pessoas (E). A é a ética das virtudes (Aristóteles), B é existencialista, C é relativismo, e D descreve uma ética deontológica, que ignora as consequências.",
+  "materia": "Filosofia",
+  "assunto": "Filosofia"
  },
  {
   "hash": "b19d12be0e3e22f01fdd15452f885c65",
   "correta": 3,
-  "explicacao": "Gabarito: D. Tomás de Aquino buscou conciliar razão e fé: a razão natural pode conhecer o mundo e até demonstrar verdades como a existência de Deus, sem contradizer a revelação (D). Essa harmonia legitimou a investigação racional da natureza."
+  "explicacao": "Gabarito: D. Tomás de Aquino buscou conciliar razão e fé: a razão natural pode conhecer o mundo e até demonstrar verdades como a existência de Deus, sem contradizer a revelação (D). Essa harmonia legitimou a investigação racional da natureza.",
+  "materia": "Filosofia",
+  "assunto": "Filosofia"
  },
  {
   "hash": "f4b1489dc69c3472976febaf12805162",
   "correta": 0,
-  "explicacao": "Gabarito: A. Para Heráclito, tudo flui: a realidade é transformação constante e tensão entre contrários (dia e noite, quente e frio) (A). Os átomos no vazio são de Demócrito (B), os quatro elementos de Empédocles (C), forma e matéria de Aristóteles (D) e o ápeiron (o ilimitado) de Anaximandro (E)."
+  "explicacao": "Gabarito: A. Para Heráclito, tudo flui: a realidade é transformação constante e tensão entre contrários (dia e noite, quente e frio) (A). Os átomos no vazio são de Demócrito (B), os quatro elementos de Empédocles (C), forma e matéria de Aristóteles (D) e o ápeiron (o ilimitado) de Anaximandro (E).",
+  "materia": "Filosofia",
+  "assunto": "Filosofia"
  },
  {
   "hash": "fed855c1f9be1718c858831d5c829d4d",
   "correta": 1,
-  "explicacao": "Gabarito: B. Diferentemente do mito, que se funda na autoridade da tradição e nas narrativas, a filosofia busca o conhecimento pela argumentação racional, que pode ser discutida e criticada (B). A busca de sentido (A) e a reflexão sobre a existência e a natureza (D) aparecem também nos mitos; narrativas ilustrativas (C) são justamente traço do mito."
+  "explicacao": "Gabarito: B. Diferentemente do mito, que se funda na autoridade da tradição e nas narrativas, a filosofia busca o conhecimento pela argumentação racional, que pode ser discutida e criticada (B). A busca de sentido (A) e a reflexão sobre a existência e a natureza (D) aparecem também nos mitos; narrativas ilustrativas (C) são justamente traço do mito.",
+  "materia": "Filosofia",
+  "assunto": "Filosofia"
  },
  {
   "hash": "516bf032a123c1286342759b91ab9f17",
@@ -21092,7 +21102,9 @@
  {
   "hash": "d5d0bf3202b13c1de6de7aeafdc99629",
   "correta": 0,
-  "explicacao": "Gabarito: A. Para a Administração, a legalidade é estrita: ela só pode agir quando a lei autoriza (CF, art. 37, caput). A ideia de que é permitido tudo o que a lei não proíbe vale para o particular. Por isso conceder benefício sem previsão legal viola a legalidade, ainda que não haja vedação expressa."
+  "explicacao": "Gabarito: A. Para a Administração, a legalidade é estrita: ela só pode agir quando a lei autoriza (CF, art. 37, caput). A ideia de que é permitido tudo o que a lei não proíbe vale para o particular. Por isso conceder benefício sem previsão legal viola a legalidade, ainda que não haja vedação expressa.",
+  "materia": "Direito Administrativo",
+  "assunto": "Princípios da administração"
  },
  {
   "hash": "85496b3bbb43b80fca8f1ae4f0118c2f",
@@ -21162,7 +21174,9 @@
  {
   "hash": "8bcbefa3092b0aa05b3a74abe163016c",
   "correta": 1,
-  "explicacao": "Gabarito: B. Na concessão de serviço público, o poder concedente transfere a execução do serviço a um particular, que o explora por sua conta e risco e é remunerado por tarifas, enquanto o poder público mantém a titularidade, a regulação e a fiscalização. A outorga transfere a titularidade a entidade da Administração Indireta, e na privatização o serviço deixa de ser público."
+  "explicacao": "Gabarito: B. Na concessão de serviço público, o poder concedente transfere a execução do serviço a um particular, que o explora por sua conta e risco e é remunerado por tarifas, enquanto o poder público mantém a titularidade, a regulação e a fiscalização. A outorga transfere a titularidade a entidade da Administração Indireta, e na privatização o serviço deixa de ser público.",
+  "materia": "Direito Administrativo",
+  "assunto": "Serviços públicos"
  },
  {
   "hash": "4fea0cf9cf0efb3499559c36d6e50a69",
@@ -21242,7 +21256,9 @@
  {
   "hash": "d0ca30775f773bc3bb563626ec3cada7",
   "correta": 1,
-  "explicacao": "Gabarito: B. Millôr compara o desenho das letras a outras coisas: o A tem \"sótão\", o B é um l \"apaixonado\" por um 3, o b minúsculo é \"grávida\", o Ç \"não tira a gravata\". O humor nasce da semelhança visual entre as letras e outras realidades. Não há explicação de significado nem histórica do formato das letras."
+  "explicacao": "Gabarito: B. Millôr compara o desenho das letras a outras coisas: o A tem \"sótão\", o B é um l \"apaixonado\" por um 3, o b minúsculo é \"grávida\", o Ç \"não tira a gravata\". O humor nasce da semelhança visual entre as letras e outras realidades. Não há explicação de significado nem histórica do formato das letras.",
+  "materia": "Língua Portuguesa",
+  "assunto": "Interpretação de texto"
  },
  {
   "hash": "79b5f84546984d3cd60568243866b03f",
@@ -21457,7 +21473,9 @@
  {
   "hash": "ea8a8fd20b6038ddfccc38df17fd03be",
   "correta": 0,
-  "explicacao": "Gabarito: A. A troca de governos e de cargos de confiança faz a gestão pública ter maior rotatividade nas chefias, enquanto na privada as gerências tendem a ser mais estáveis. As demais opções invertem as diferenças: na pública a ação é mais rígida, e o gestor só pode fazer o que a lei autoriza (legalidade estrita), ao passo que o particular pode fazer tudo o que a lei não proíbe."
+  "explicacao": "Gabarito: A. A troca de governos e de cargos de confiança faz a gestão pública ter maior rotatividade nas chefias, enquanto na privada as gerências tendem a ser mais estáveis. As demais opções invertem as diferenças: na pública a ação é mais rígida, e o gestor só pode fazer o que a lei autoriza (legalidade estrita), ao passo que o particular pode fazer tudo o que a lei não proíbe.",
+  "materia": "Administração Geral",
+  "assunto": "Administração pública"
  },
  {
   "hash": "60e2a51da55f1f57edca79dee82cb135",
@@ -21617,7 +21635,9 @@
  {
   "hash": "f8409d8946a6ff09aacc538d2687f454",
   "correta": 2,
-  "explicacao": "Gabarito: C. Dividir a empresa em biscoitos, cafés e chocolates é departamentalização por produtos. Como cada divisão tende a ter seus próprios recursos e funções, há duplicação de estruturas e custos operacionais mais altos. Em compensação, ela favorece a inovação, a adaptação ao ambiente e o controle do desempenho de cada produto, que as outras opções apontam como problemas."
+  "explicacao": "Gabarito: C. Dividir a empresa em biscoitos, cafés e chocolates é departamentalização por produtos. Como cada divisão tende a ter seus próprios recursos e funções, há duplicação de estruturas e custos operacionais mais altos. Em compensação, ela favorece a inovação, a adaptação ao ambiente e o controle do desempenho de cada produto, que as outras opções apontam como problemas.",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional"
  },
  {
   "hash": "97846a5c54907c58eae640fa5cf8be99",
@@ -21627,7 +21647,9 @@
  {
   "hash": "e8205583da960a0dce9b0c3b0e03cd57",
   "correta": 3,
-  "explicacao": "Gabarito: D. A queixa de que a avaliação não é transparente diz respeito aos procedimentos usados para decidir, isto é, à justiça processual; a distributiva trata do resultado repartido. A valorização da cooperação e de um ambiente amigável corresponde à necessidade de afiliação, na teoria de McClelland. As outras opções erram em uma das duas partes."
+  "explicacao": "Gabarito: D. A queixa de que a avaliação não é transparente diz respeito aos procedimentos usados para decidir, isto é, à justiça processual; a distributiva trata do resultado repartido. A valorização da cooperação e de um ambiente amigável corresponde à necessidade de afiliação, na teoria de McClelland. As outras opções erram em uma das duas partes.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
  },
  {
   "hash": "1b6cdf00a7bbad876577c52fa1dd1508",
@@ -21642,7 +21664,9 @@
  {
   "hash": "36b2156405230480eb99994b62ba7af8",
   "correta": 4,
-  "explicacao": "Gabarito: E. No sistema de reposição contínua, o estoque médio é o estoque de segurança somado à metade do lote de compra: EM = ES + Q/2. Com ES = 60 e Q = 220, EM = 60 + 110 = 170 unidades. Preço unitário, custo de pedido e tempo de ressuprimento não entram nesse cálculo."
+  "explicacao": "Gabarito: E. No sistema de reposição contínua, o estoque médio é o estoque de segurança somado à metade do lote de compra: EM = ES + Q/2. Com ES = 60 e Q = 220, EM = 60 + 110 = 170 unidades. Preço unitário, custo de pedido e tempo de ressuprimento não entram nesse cálculo.",
+  "materia": "Administração Geral",
+  "assunto": "Administração de materiais"
  },
  {
   "hash": "11529b3dc6a57f238831c956f9a8c3ff",
@@ -21677,7 +21701,9 @@
  {
   "hash": "0e8e4cffcf955d6ce64f36941dfebbcf",
   "correta": 0,
-  "explicacao": "Gabarito: A. Na redação dada pela Lei nº 14.230/2021, o art. 13, § 3º, da Lei de Improbidade Administrativa determina que será apenado com demissão, sem prejuízo de outras sanções, o agente público que se recusar a prestar a declaração de bens no prazo ou que a prestar falsa. Advertência, suspensão e suspensão dos vencimentos não são as consequências previstas."
+  "explicacao": "Gabarito: A. Na redação dada pela Lei nº 14.230/2021, o art. 13, § 3º, da Lei de Improbidade Administrativa determina que será apenado com demissão, sem prejuízo de outras sanções, o agente público que se recusar a prestar a declaração de bens no prazo ou que a prestar falsa. Advertência, suspensão e suspensão dos vencimentos não são as consequências previstas.",
+  "materia": "Direito Administrativo",
+  "assunto": "Improbidade administrativa"
  },
  {
   "hash": "eac1660eecd21e82e5870d30e02fd6a1",
@@ -21687,7 +21713,9 @@
  {
   "hash": "a64a3e536891c585c1903de4fab1de75",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pelo art. 41, § 2º, da Constituição, invalidada por sentença judicial a demissão do servidor estável, ele será reintegrado. O eventual ocupante da vaga, se estável, será reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. Readaptação é outra coisa: aproveitamento em cargo compatível com limitação física ou mental."
+  "explicacao": "Gabarito: E. Pelo art. 41, § 2º, da Constituição, invalidada por sentença judicial a demissão do servidor estável, ele será reintegrado. O eventual ocupante da vaga, se estável, será reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. Readaptação é outra coisa: aproveitamento em cargo compatível com limitação física ou mental.",
+  "materia": "Direito Administrativo",
+  "assunto": "Agentes públicos"
  },
  {
   "hash": "6fa11784bf7b2506bfcf8eabc16bd0dd",
@@ -21697,12 +21725,16 @@
  {
   "hash": "5fe933c3d8666419f31162eda4b11f39",
   "correta": 1,
-  "explicacao": "Gabarito: B. A casa é asilo inviolável, mas o art. 5º, XI, da Constituição admite o ingresso sem consentimento do morador em caso de flagrante delito, a qualquer hora. Além disso, o art. 301 do Código de Processo Penal dispõe que qualquer do povo pode prender quem esteja em flagrante. Logo, João pode entrar no imóvel, mesmo contra a vontade do morador, e prender o agressor."
+  "explicacao": "Gabarito: B. A casa é asilo inviolável, mas o art. 5º, XI, da Constituição admite o ingresso sem consentimento do morador em caso de flagrante delito, a qualquer hora. Além disso, o art. 301 do Código de Processo Penal dispõe que qualquer do povo pode prender quem esteja em flagrante. Logo, João pode entrar no imóvel, mesmo contra a vontade do morador, e prender o agressor.",
+  "materia": "Direito Constitucional",
+  "assunto": "Direitos e garantias fundamentais"
  },
  {
   "hash": "390a67c3bbb09ccc1c973c8f40257062",
   "correta": 1,
-  "explicacao": "Gabarito: B. A ação cabível para proteger o meio ambiente é a ação popular, que só pode ser proposta por cidadão (CF, art. 5º, LXXIII), isto é, quem está no gozo dos direitos políticos. A Lei nº 4.717/1965 exige prova da cidadania com o título eleitoral. Por isso Jean teria de se naturalizar e se alistar como eleitor, pois a naturalização, sozinha, não comprova a cidadania exigida."
+  "explicacao": "Gabarito: B. A ação cabível para proteger o meio ambiente é a ação popular, que só pode ser proposta por cidadão (CF, art. 5º, LXXIII), isto é, quem está no gozo dos direitos políticos. A Lei nº 4.717/1965 exige prova da cidadania com o título eleitoral. Por isso Jean teria de se naturalizar e se alistar como eleitor, pois a naturalização, sozinha, não comprova a cidadania exigida.",
+  "materia": "Direito Constitucional",
+  "assunto": "Remédios constitucionais"
  },
  {
   "hash": "e8f42a9ba50f02a60b6869c5aff35db2",
@@ -21712,7 +21744,9 @@
  {
   "hash": "0ef221aa87241d6f01f15770e427155c",
   "correta": 0,
-  "explicacao": "Gabarito: A. Pelo art. 17, II, da Constituição, os partidos políticos são proibidos de receber recursos financeiros de entidade ou governo estrangeiros, ou de se subordinar a eles. A vedação alcança ONGs estrangeiras, organizações internacionais e governos estrangeiros. Por isso não podem receber recursos de nenhum dos três nem se subordinar a eles."
+  "explicacao": "Gabarito: A. Pelo art. 17, II, da Constituição, os partidos políticos são proibidos de receber recursos financeiros de entidade ou governo estrangeiros, ou de se subordinar a eles. A vedação alcança ONGs estrangeiras, organizações internacionais e governos estrangeiros. Por isso não podem receber recursos de nenhum dos três nem se subordinar a eles.",
+  "materia": "Direito Constitucional",
+  "assunto": "Direitos políticos e nacionalidade"
  },
  {
   "hash": "cb7b41a801617d23889cd19a25e509d1",
@@ -24479,7 +24513,9 @@
  {
   "hash": "6622d33cc1f5583f15ec84ac2fdb0214",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pelo art. 158 do CPP, quando a infração deixar vestígios, é indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão. O parágrafo único, incluído pela Lei nº 13.721/2018, dá prioridade ao exame nos crimes de violência doméstica e familiar contra a mulher e de violência contra criança, adolescente, idoso ou pessoa com deficiência. Os três itens estão certos."
+  "explicacao": "Gabarito: E. Pelo art. 158 do CPP, quando a infração deixar vestígios, é indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão. O parágrafo único, incluído pela Lei nº 13.721/2018, dá prioridade ao exame nos crimes de violência doméstica e familiar contra a mulher e de violência contra criança, adolescente, idoso ou pessoa com deficiência. Os três itens estão certos.",
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
  },
  {
   "hash": "7eb76dd008e85b93df60394f0e6942df",
@@ -25015,17 +25051,23 @@
   "hash": "f906b4dfbd7c34e3522617480e1aadd4",
   "correta": 4,
   "explicacao": "Gabarito: E. A Lei nº 12.850/2013 (art. 3º) permite colaboração premiada, acesso a registros e dados cadastrais, infiltração de agentes, ação controlada e interceptação telefônica e telemática. O § 1º do mesmo artigo permite justamente dispensar licitação para contratar serviços ou equipamentos destinados ao rastreamento e à obtenção de provas, havendo necessidade justificada de sigilo. Dizer que é vedada a dispensa torna E incorreta.",
+  "materia": "Legislação Penal Especial",
+  "assunto": "Organizações criminosas",
   "enunciado": "A Lei nº 12.850/2013 define organização criminosa e dispõe sobre a investigação criminal, os meios de obtenção da prova, infrações penais correlatas e o procedimento criminal. De acordo com o citado diploma legal, em qualquer fase da persecução penal, serão permitidos, sem prejuízo de outros já previstos em lei, alguns meios de obtenção da prova. As opções a seguir apresentam esses meios, à exceção de uma. Assinale-a."
  },
  {
   "hash": "be2aed2f0f2e80a7766f8c6ceed079c9",
   "correta": 2,
-  "explicacao": "Gabarito: C. Imobiliárias estão sujeitas aos deveres de identificação de clientes e cadastro da Lei nº 9.613/1998, e o descumprimento gera responsabilidade administrativa, não crime de lavagem. O art. 12 prevê advertência, multa, inabilitação temporária e cassação, e a advertência é aplicada a irregularidades no cumprimento das instruções de identificação e cadastro. A inabilitação pode ir a até dez anos."
+  "explicacao": "Gabarito: C. Imobiliárias estão sujeitas aos deveres de identificação de clientes e cadastro da Lei nº 9.613/1998, e o descumprimento gera responsabilidade administrativa, não crime de lavagem. O art. 12 prevê advertência, multa, inabilitação temporária e cassação, e a advertência é aplicada a irregularidades no cumprimento das instruções de identificação e cadastro. A inabilitação pode ir a até dez anos.",
+  "materia": "Legislação Penal Especial",
+  "assunto": "Lavagem de dinheiro"
  },
  {
   "hash": "d71b0da0772f98688a03c73cf4c8348c",
   "correta": 0,
-  "explicacao": "Gabarito: A. Pelo art. 4º da Lei de Abuso de Autoridade, a inabilitação para cargo, mandato ou função pública por 1 a 5 anos e a perda do cargo são efeitos da condenação condicionados à reincidência em crime de abuso de autoridade, não automáticos, e devem ser declarados motivadamente na sentença. Prestação de serviços e suspensão do cargo são penas restritivas de direitos (art. 5º)."
+  "explicacao": "Gabarito: A. Pelo art. 4º da Lei de Abuso de Autoridade, a inabilitação para cargo, mandato ou função pública por 1 a 5 anos e a perda do cargo são efeitos da condenação condicionados à reincidência em crime de abuso de autoridade, não automáticos, e devem ser declarados motivadamente na sentença. Prestação de serviços e suspensão do cargo são penas restritivas de direitos (art. 5º).",
+  "materia": "Legislação Penal Especial",
+  "assunto": "Abuso de autoridade"
  },
  {
   "hash": "6cac490b89d21cc4ab3ff98140513f8d",
@@ -25236,12 +25278,16 @@
   "hash": "4b4b60cdd1056ca471a9bca8d975f384",
   "correta": 2,
   "explicacao": "Gabarito: C. Nos princípios de dados abertos, \"disponibilidade e acesso\" exige que os dados estejam disponíveis integralmente, em formato conveniente e modificável, a custo razoável de reprodução; \"reuso e redistribuição\" exige condições que permitam reutilizar e recombinar os dados. Os itens I e II trocaram as definições. O item III, participação universal, está correto.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Dados abertos",
   "enunciado": "Com relação às características de dados abertos, analise as afirmativas a seguir. I. Reuso e redistribuição: os dados precisam estar disponíveis integralmente, devendo estar em um formato conveniente e modificável e sob custo não maior que um custo razoável de reprodução. II. Disponibilidade e acesso: os dados precisam ser fornecidos em condições de reuso e redistribuição, podendo ser recombinados com outros dados. III. Participação universal: todos os usuários podem usar, reusar e redistribuir o dado sem restrições de áreas de atuação, pessoas ou grupos. Está correto o que se afirma em"
  },
  {
   "hash": "07622b8d9f9b29d01b336c174f092a1d",
   "correta": 3,
   "explicacao": "Gabarito: D. O CRISP-DM tem seis fases: entendimento do negócio, compreensão dos dados, preparação dos dados, modelagem, avaliação e implantação. Mineração, raspagem, limpeza e testagem não são nomes das fases do modelo.",
+  "materia": "Tecnologia da Informação",
+  "assunto": "Ciência de dados e aprendizado de máquina",
   "enunciado": "Leia o fragmento a seguir. “CRISP-DM é um modelo de referência não proprietário, neutro, documentado e disponível na Internet, sendo amplamente utilizado para descrever o ciclo de vida de projetos de Ciência de Dados. O modelo é composto por seis fases: 1. entendimento do negócio; 2. _____; 3. _____; 4. Modelagem; 5. _____ ; e 6. implantação”. Assinale a opção cujos itens completam corretamente as lacunas do fragmento acima, na ordem apresentada."
  },
  {
@@ -26287,12 +26333,16 @@
  {
   "hash": "b60e66eed4adedea675dd7387782a1c6",
   "correta": 2,
-  "explicacao": "Gabarito: C. No método de comparação por pares, cada funcionário é comparado com cada um dos demais, e a ordenação final resulta da quantidade de vezes em que foi considerado melhor. É método tradicional, adequado a grupos pequenos. Na ordenação simples, os avaliados são classificados diretamente, sem comparações dois a dois."
+  "explicacao": "Gabarito: C. No método de comparação por pares, cada funcionário é comparado com cada um dos demais, e a ordenação final resulta da quantidade de vezes em que foi considerado melhor. É método tradicional, adequado a grupos pequenos. Na ordenação simples, os avaliados são classificados diretamente, sem comparações dois a dois.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
  },
  {
   "hash": "b9a1d38ea34232a11ebd40eb8d026f30",
   "correta": 3,
-  "explicacao": "Gabarito: D. Na teoria da expectativa de Vroom, a motivação depende de três relações: esforço-desempenho (expectância), desempenho-recompensa (instrumentalidade) e valor da recompensa (valência). O gerente acredita que, mesmo se esforçando, não alcançará as metas com a equipe reduzida: percebe como fraca a relação esforço-desempenho."
+  "explicacao": "Gabarito: D. Na teoria da expectativa de Vroom, a motivação depende de três relações: esforço-desempenho (expectância), desempenho-recompensa (instrumentalidade) e valor da recompensa (valência). O gerente acredita que, mesmo se esforçando, não alcançará as metas com a equipe reduzida: percebe como fraca a relação esforço-desempenho.",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
  },
  {
   "hash": "f1fa5b390454f8da0471f5b37bc1ef05",
@@ -26317,7 +26367,9 @@
  {
   "hash": "ed1cbbc680a78318a0a476b7c58ce55a",
   "correta": 1,
-  "explicacao": "Gabarito: B. Pelo art. 5º, XXV, da Constituição, no caso de iminente perigo público, a autoridade competente pode usar a propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano. É a requisição administrativa, que dispensa autorização prévia do proprietário e processo administrativo prévio. A propriedade não é direito absoluto."
+  "explicacao": "Gabarito: B. Pelo art. 5º, XXV, da Constituição, no caso de iminente perigo público, a autoridade competente pode usar a propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano. É a requisição administrativa, que dispensa autorização prévia do proprietário e processo administrativo prévio. A propriedade não é direito absoluto.",
+  "materia": "Direito Constitucional",
+  "assunto": "Direitos e garantias fundamentais"
  },
  {
   "hash": "a83595ead23af696c88b0f573fe6923b",
@@ -26397,7 +26449,9 @@
  {
   "hash": "1c89a95c02dba4d38d614b04a3a40392",
   "correta": 4,
-  "explicacao": "Gabarito: E. A citação é indispensável para a validade do processo (CPC, art. 239). Sem ela não se forma a relação processual em relação ao réu, e a condenação de quem nunca foi citado é nula. O processo administrativo é independente e não supre a citação no processo judicial."
+  "explicacao": "Gabarito: E. A citação é indispensável para a validade do processo (CPC, art. 239). Sem ela não se forma a relação processual em relação ao réu, e a condenação de quem nunca foi citado é nula. O processo administrativo é independente e não supre a citação no processo judicial.",
+  "materia": "Direito Processual Civil",
+  "assunto": "Direito Processual Civil"
  },
  {
   "hash": "51c563c3dbd1c5028c5a56f847a11686",
@@ -26432,7 +26486,9 @@
  {
   "hash": "5b43bf37b15c4a75b05caf34c11e1dd6",
   "correta": 3,
-  "explicacao": "Gabarito: D. Pelo art. 9º do Código Penal, a sentença estrangeira só precisa ser homologada para obrigar à reparação do dano e a outros efeitos civis e para sujeitar o condenado a medida de segurança. Outros efeitos, como reincidência, obstáculo ao sursis e revogação do livramento condicional, decorrem da sentença estrangeira sem homologação."
+  "explicacao": "Gabarito: D. Pelo art. 9º do Código Penal, a sentença estrangeira só precisa ser homologada para obrigar à reparação do dano e a outros efeitos civis e para sujeitar o condenado a medida de segurança. Outros efeitos, como reincidência, obstáculo ao sursis e revogação do livramento condicional, decorrem da sentença estrangeira sem homologação.",
+  "materia": "Direito Penal",
+  "assunto": "Aplicação da lei penal"
  },
  {
   "hash": "4dcac1ce60800b2fa620dc5d545d52b2",
@@ -27453,7 +27509,9 @@
  {
   "hash": "78c5a7350b37af83a4ed83ee3f7bdf80",
   "correta": 4,
-  "explicacao": "Gabarito: E. Na frase sobre o \"pequeno iate\", o \"pequeno rolex\" e a \"pequena mansão\", há ironia: diz-se \"pequenas coisas\" para falar de bens caros e luxuosos. Não é paradoxo, que reúne ideias contraditórias em uma afirmação aparentemente absurda. As demais estão bem identificadas: metáfora, pleonasmo (\"a pessoas... lhes\"), elipse do particípio e antítese entre chorar e rir."
+  "explicacao": "Gabarito: E. Na frase sobre o \"pequeno iate\", o \"pequeno rolex\" e a \"pequena mansão\", há ironia: diz-se \"pequenas coisas\" para falar de bens caros e luxuosos. Não é paradoxo, que reúne ideias contraditórias em uma afirmação aparentemente absurda. As demais estão bem identificadas: metáfora, pleonasmo (\"a pessoas... lhes\"), elipse do particípio e antítese entre chorar e rir.",
+  "materia": "Língua Portuguesa",
+  "assunto": "Semântica e figuras de linguagem"
  },
  {
   "hash": "1c0f3dd19b75353520294bd8da5a1e6c",
@@ -27540,7 +27598,9 @@
  {
   "hash": "4af8856776b540f26e95a60950c6ea51",
   "correta": 1,
-  "explicacao": "Gabarito: B. Coletar e classificar dados é tratamento, pois a LGPD define tratamento como toda operação com dados pessoais, incluindo coleta e classificação (art. 5º, X). Mas o art. 7º, § 4º, dispensa o consentimento para dados tornados manifestamente públicos pelo titular, resguardados os direitos dele e os princípios da lei. Assim, a atividade é lícita, independe de autorização e caracteriza tratamento."
+  "explicacao": "Gabarito: B. Coletar e classificar dados é tratamento, pois a LGPD define tratamento como toda operação com dados pessoais, incluindo coleta e classificação (art. 5º, X). Mas o art. 7º, § 4º, dispensa o consentimento para dados tornados manifestamente públicos pelo titular, resguardados os direitos dele e os princípios da lei. Assim, a atividade é lícita, independe de autorização e caracteriza tratamento.",
+  "materia": "Noções de Informática",
+  "assunto": "LGPD"
  },
  {
   "hash": "b94c183277fcdd5b792e61d8edcf31f6",
@@ -27550,7 +27610,9 @@
  {
   "hash": "384ced2fe82856cf60561ed96ed88bea",
   "correta": 0,
-  "explicacao": "Gabarito: A. A ajuda de custo compensa as despesas de instalação do servidor que muda de domicílio em caráter permanente no interesse do serviço (Lei nº 8.112/1990, art. 53). O § 1º do mesmo artigo veda o duplo pagamento de indenização quando o cônjuge, também servidor, vier a ter exercício na mesma sede. Assim, só um deles recebe."
+  "explicacao": "Gabarito: A. A ajuda de custo compensa as despesas de instalação do servidor que muda de domicílio em caráter permanente no interesse do serviço (Lei nº 8.112/1990, art. 53). O § 1º do mesmo artigo veda o duplo pagamento de indenização quando o cônjuge, também servidor, vier a ter exercício na mesma sede. Assim, só um deles recebe.",
+  "materia": "Direito Administrativo",
+  "assunto": "Agentes públicos"
  },
  {
   "hash": "4086eb6e5734d500aa621d59ac160407",
@@ -27655,7 +27717,9 @@
  {
   "hash": "02d3ab3f684d418b21415d3c6a659f84",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pelo art. 37, § 6º, da Constituição, a responsabilidade é objetiva e recai sobre a pessoa jurídica: no caso, a União, pois os TRTs são órgãos federais sem personalidade jurídica. A União pode cobrar em regresso de Márcia se ela agiu com dolo ou culpa, e o erro por distração é culposo. O STF não admite ação direta contra o servidor (Tema 940)."
+  "explicacao": "Gabarito: E. Pelo art. 37, § 6º, da Constituição, a responsabilidade é objetiva e recai sobre a pessoa jurídica: no caso, a União, pois os TRTs são órgãos federais sem personalidade jurídica. A União pode cobrar em regresso de Márcia se ela agiu com dolo ou culpa, e o erro por distração é culposo. O STF não admite ação direta contra o servidor (Tema 940).",
+  "materia": "Direito Administrativo",
+  "assunto": "Responsabilidade civil do Estado"
  },
  {
   "hash": "3a3921fa00184914ee061557da66c679",
@@ -28172,12 +28236,16 @@
  {
   "hash": "4cc1ad5fc31c5863ba4fc4b4d12fd0fe",
   "correta": 4,
-  "explicacao": "Gabarito: E. A soberania é fundamento da República (CF, art. 1º, I), ao lado da cidadania, da dignidade da pessoa humana, dos valores sociais do trabalho e da livre iniciativa e do pluralismo político. Repúdio ao terrorismo e ao racismo, prevalência dos direitos humanos, solução pacífica dos conflitos e igualdade entre os Estados são princípios das relações internacionais (art. 4º)."
+  "explicacao": "Gabarito: E. A soberania é fundamento da República (CF, art. 1º, I), ao lado da cidadania, da dignidade da pessoa humana, dos valores sociais do trabalho e da livre iniciativa e do pluralismo político. Repúdio ao terrorismo e ao racismo, prevalência dos direitos humanos, solução pacífica dos conflitos e igualdade entre os Estados são princípios das relações internacionais (art. 4º).",
+  "materia": "Direito Constitucional",
+  "assunto": "Teoria da Constituição"
  },
  {
   "hash": "4e4b00aa96954d513cfab12f8980419f",
   "correta": 2,
-  "explicacao": "Gabarito: C. O art. 5º, IX, da Constituição garante que é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença. Nas outras opções há erros: a entrada por ordem judicial só durante o dia (inciso XI), a reunião não depende de autorização (XVI), a liberdade de não se associar não tem ressalva (XX) e o anonimato é vedado (IV)."
+  "explicacao": "Gabarito: C. O art. 5º, IX, da Constituição garante que é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença. Nas outras opções há erros: a entrada por ordem judicial só durante o dia (inciso XI), a reunião não depende de autorização (XVI), a liberdade de não se associar não tem ressalva (XX) e o anonimato é vedado (IV).",
+  "materia": "Direito Constitucional",
+  "assunto": "Direitos e garantias fundamentais"
  },
  {
   "hash": "31d9fb4e1cd5f0043b0ab25aa1b1d128",
@@ -28187,7 +28255,9 @@
  {
   "hash": "5540780da6f3c05443f80fd64e2733b5",
   "correta": 2,
-  "explicacao": "Gabarito: C. Pelo art. 18, § 4º, da Constituição, a criação, a incorporação, a fusão e o desmembramento de Municípios se fazem por lei estadual, dentro do período determinado por lei complementar federal. Dependem de consulta prévia, por plebiscito, às populações dos Municípios envolvidos, após a divulgação dos Estudos de Viabilidade Municipal."
+  "explicacao": "Gabarito: C. Pelo art. 18, § 4º, da Constituição, a criação, a incorporação, a fusão e o desmembramento de Municípios se fazem por lei estadual, dentro do período determinado por lei complementar federal. Dependem de consulta prévia, por plebiscito, às populações dos Municípios envolvidos, após a divulgação dos Estudos de Viabilidade Municipal.",
+  "materia": "Direito Constitucional",
+  "assunto": "Organização do Estado"
  },
  {
   "hash": "955bbd9f88f52ce571745907e3e84c8d",
@@ -28227,7 +28297,9 @@
  {
   "hash": "ef5e97d87785f4472264febc7e5c3598",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pelo art. 157 do Código Penal, há roubo quando a subtração é feita mediante grave ameaça ou violência, ou depois de reduzir a vítima, por qualquer meio, à impossibilidade de resistência. Drogar a vítima para subtrair seus bens é essa violência imprópria, e configura roubo, não furto."
+  "explicacao": "Gabarito: E. Pelo art. 157 do Código Penal, há roubo quando a subtração é feita mediante grave ameaça ou violência, ou depois de reduzir a vítima, por qualquer meio, à impossibilidade de resistência. Drogar a vítima para subtrair seus bens é essa violência imprópria, e configura roubo, não furto.",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
  },
  {
   "hash": "bbde2d7c1ae5fd4381796e463135eb98",
@@ -28237,7 +28309,9 @@
  {
   "hash": "4ec86deacad0c8cfbdaa9630902d83f0",
   "correta": 3,
-  "explicacao": "Gabarito: D. Daniel omitiu, em documento público, declaração que dele devia constar, com o fim de alterar a verdade sobre fato juridicamente relevante. Isso é falsidade ideológica (CP, art. 299): o documento é verdadeiro na forma, mas falso no conteúdo. Não há falsificação material nem atribuição de identidade falsa."
+  "explicacao": "Gabarito: D. Daniel omitiu, em documento público, declaração que dele devia constar, com o fim de alterar a verdade sobre fato juridicamente relevante. Isso é falsidade ideológica (CP, art. 299): o documento é verdadeiro na forma, mas falso no conteúdo. Não há falsificação material nem atribuição de identidade falsa.",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a fé pública"
  },
  {
   "hash": "6489568985dfb2242460413746f2221d",
@@ -28247,27 +28321,37 @@
  {
   "hash": "41133354073c8bdb698163471ca1bee6",
   "correta": 1,
-  "explicacao": "Gabarito: B. Pelo art. 16 do CPP, o Ministério Público não pode requerer a devolução do inquérito à autoridade policial, senão para novas diligências imprescindíveis ao oferecimento da denúncia. A autoridade policial não pode mandar arquivar o inquérito (art. 17), os autos de crime de ação privada vão ao juízo competente (art. 19), e o inquérito é sigiloso (art. 20)."
+  "explicacao": "Gabarito: B. Pelo art. 16 do CPP, o Ministério Público não pode requerer a devolução do inquérito à autoridade policial, senão para novas diligências imprescindíveis ao oferecimento da denúncia. A autoridade policial não pode mandar arquivar o inquérito (art. 17), os autos de crime de ação privada vão ao juízo competente (art. 19), e o inquérito é sigiloso (art. 20).",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
  },
  {
   "hash": "6467f9dea03be17e60c89d02d455b965",
   "correta": 3,
-  "explicacao": "Gabarito: D. Pelo art. 155 do CPP, o juiz forma sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar a decisão exclusivamente nos elementos informativos da investigação. Ficam ressalvadas as provas cautelares, não repetíveis e antecipadas, que têm contraditório diferido ou antecipado."
+  "explicacao": "Gabarito: D. Pelo art. 155 do CPP, o juiz forma sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar a decisão exclusivamente nos elementos informativos da investigação. Ficam ressalvadas as provas cautelares, não repetíveis e antecipadas, que têm contraditório diferido ou antecipado.",
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
  },
  {
   "hash": "c75152f6d1ff8f5445d198122a03b981",
   "correta": 3,
-  "explicacao": "Gabarito: D. O art. 282, § 5º, do CPP prevê que o juiz pode, de ofício ou a pedido das partes, revogar ou substituir a medida cautelar quando faltar motivo para que subsista, e voltar a decretá-la se surgirem razões. Desde a Lei nº 13.964/2019, o juiz não decreta cautelar de ofício, o prazo de manifestação é de 5 dias, e a preventiva por descumprimento é último recurso."
+  "explicacao": "Gabarito: D. O art. 282, § 5º, do CPP prevê que o juiz pode, de ofício ou a pedido das partes, revogar ou substituir a medida cautelar quando faltar motivo para que subsista, e voltar a decretá-la se surgirem razões. Desde a Lei nº 13.964/2019, o juiz não decreta cautelar de ofício, o prazo de manifestação é de 5 dias, e a preventiva por descumprimento é último recurso.",
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
  },
  {
   "hash": "fbbf6c8bbbcf44539c67e998cd229dab",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pelo art. 11 do CPP, os instrumentos do crime e os objetos que interessarem à prova acompanham os autos do inquérito. Os prazos do art. 10 são de 10 dias para preso e 30 para solto, a comunicação de qualquer do povo só vale para crimes de ação pública, e o relatório é enviado com os autos ao juiz competente."
+  "explicacao": "Gabarito: E. Pelo art. 11 do CPP, os instrumentos do crime e os objetos que interessarem à prova acompanham os autos do inquérito. Os prazos do art. 10 são de 10 dias para preso e 30 para solto, a comunicação de qualquer do povo só vale para crimes de ação pública, e o relatório é enviado com os autos ao juiz competente.",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
  },
  {
   "hash": "9deba6255b1c7e593d3699cb6ae43690",
   "correta": 1,
-  "explicacao": "Gabarito: B. Pelo art. 306, § 1º, do CPP, o auto de prisão em flagrante é encaminhado ao juiz em até 24 horas após a prisão, e não \"imediatamente\"; no mesmo prazo vai cópia à Defensoria se o preso não indicar advogado. A comunicação imediata ao juiz, ao MP e à família (caput), as informações sobre filhos e as regras de assinatura e de escrivão designado estão corretas."
+  "explicacao": "Gabarito: B. Pelo art. 306, § 1º, do CPP, o auto de prisão em flagrante é encaminhado ao juiz em até 24 horas após a prisão, e não \"imediatamente\"; no mesmo prazo vai cópia à Defensoria se o preso não indicar advogado. A comunicação imediata ao juiz, ao MP e à família (caput), as informações sobre filhos e as regras de assinatura e de escrivão designado estão corretas.",
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
  },
  {
   "hash": "f7d53c2b6cf566d94b1ae4af31e277f9",
