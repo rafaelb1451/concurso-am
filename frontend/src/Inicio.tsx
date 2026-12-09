@@ -169,7 +169,7 @@ export default function Inicio({
           <ol className="mt-8 grid gap-8 md:grid-cols-4 md:gap-6">
             <Passo n={1} titulo="Escolha o edital" texto="O conteúdo do seu concurso matéria a matéria, tópico a tópico, na ordem em que a banca cobra." />
             <Passo n={2} titulo="Receba o cronograma" texto="Diga quanto tempo tem por dia. O QB distribui os tópicos e encaixa as revisões de 1, 7 e 30 dias." />
-            <Passo n={3} titulo="Resolva e confira" texto="Errou? O comentário mostra o artigo, o inciso e por que cada distrator está errado." />
+            <Passo n={3} titulo="Resolva e confira" texto="Errou? O comentário explica o gabarito com o artigo de lei ou a regra que resolve a questão." />
             <Passo n={4} titulo="Revise e simule" texto="Refaça o que errou ou marcou como dúvida e faça a prova cronometrada no formato da banca." />
           </ol>
         </div>

@@ -37,6 +37,14 @@ describe('Auth', () => {
     expect(await screen.findByText(/Confira seu e-mail/)).toBeInTheDocument()
   })
 
+  it('abre direto no cadastro para quem clicou em criar conta', () => {
+    mockFetch(() => jsonResponse({}))
+    render(<Auth modoInicial="cadastro" onAutenticado={() => {}} />)
+
+    expect(screen.getByPlaceholderText('Seu nome')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Criar minha conta' })).toBeInTheDocument()
+  })
+
   it('volta ao site pelo botão de voltar em tela cheia', async () => {
     const user = userEvent.setup()
     const onVoltar = vi.fn()

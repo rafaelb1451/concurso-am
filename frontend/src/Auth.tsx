@@ -14,11 +14,14 @@ import { ErrorBanner, SuccessBanner } from './ui'
 export default function Auth({
   onAutenticado,
   onVoltar,
+  modoInicial = 'login',
 }: {
   onAutenticado: (auth: Auth) => void
   onVoltar?: () => void
+  /** Quem clicou em "Criar conta" já cai no formulário de cadastro. */
+  modoInicial?: 'login' | 'cadastro'
 }) {
-  const [modo, setModo] = useState<'login' | 'cadastro'>('login')
+  const [modo, setModo] = useState<'login' | 'cadastro'>(modoInicial)
   const [nome, setNome] = useState('')
   const [email, setEmail] = useState('')
   const [senha, setSenha] = useState('')
@@ -45,6 +48,10 @@ export default function Auth({
       ativo = false
     }
   }, [])
+
+  useEffect(() => {
+    if (modoInicial === 'cadastro') registrarEvento('cadastro_aberto')
+  }, [modoInicial])
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search)

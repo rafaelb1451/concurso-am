@@ -21,7 +21,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Primeiros passos',
     pergunta: 'Preciso criar conta para usar?',
     resposta:
-      'Não para experimentar: na Prática grátis você escolhe uma matéria e responde até 10 questões sem conta. Para o app completo (questões ilimitadas por filtro, simulado, revisão, evolução e plano de estudos) crie a conta com e-mail e senha ou com o Google.',
+      'Não para experimentar: na Prática grátis você escolhe uma matéria e responde até 10 questões sem conta. Para o app completo (questões por banca, certame, matéria e assunto, simulado, revisão, evolução e plano de estudos) crie a conta com e-mail e senha ou com o Google.',
   },
   {
     tema: 'Primeiros passos',
@@ -39,7 +39,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Abas do app',
     pergunta: 'Como monto uma sessão na aba Questões?',
     resposta:
-      'Escolha certame, matéria, assunto e quantidade e comece. Cada questão mostra a procedência (prova oficial FGV ou autoral), o gabarito e o comentário com o fundamento legal depois que você responde. Use "Tive dúvida" para guardar a questão no filtro Dúvida da Revisão.',
+      'Escolha certame, matéria, assunto e quantidade e comece. Cada questão mostra a procedência (prova oficial, com a banca, ou autoral), o gabarito e o comentário com o fundamento legal depois que você responde. Use "Tive dúvida" para guardar a questão no filtro Dúvida da Revisão.',
   },
   {
     tema: 'Abas do app',
@@ -51,7 +51,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Abas do app',
     pergunta: 'Como funciona o Simulado?',
     resposta:
-      'É uma prova cronometrada no formato do caderno da banca: você responde tudo e só vê a correção no fim, com o resultado por matéria.',
+      'É uma prova cronometrada no formato do caderno da banca: você responde tudo e só vê a correção no fim, com o resultado por matéria. Na conta grátis, cada questão respondida no simulado entra nas 10 do dia.',
   },
   {
     tema: 'Abas do app',
@@ -117,7 +117,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Questões',
     pergunta: 'Qual a diferença entre questão de prova e autoral?',
     resposta:
-      'Questão de prova vem de caderno oficial da FGV, com banca, ano, órgão e cargo. Questão autoral foi escrita no estilo da banca e sempre traz o fundamento (artigo de lei, súmula ou item do edital). A procedência aparece em todas as questões.',
+      'Questão de prova vem de caderno oficial (a maior parte da FGV), com banca, ano, órgão e cargo. Questão autoral foi escrita no estilo da banca e sempre traz o fundamento (artigo de lei, súmula ou item do edital). A procedência aparece em todas as questões.',
   },
   {
     tema: 'Conta',

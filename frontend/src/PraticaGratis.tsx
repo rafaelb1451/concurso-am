@@ -119,7 +119,7 @@ export default function PraticaGratis({
           actions={
             <span className="qb-chip bg-brand-50 text-brand-800 ring-1 ring-inset ring-brand-200">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              {totalMaterias} questões no banco
+              {totalMaterias.toLocaleString('pt-BR')} questões no banco
             </span>
           }
         />
@@ -157,7 +157,7 @@ export default function PraticaGratis({
               >
                 <span className="min-w-0">
                   <span className="block break-words text-sm font-bold text-ink-900">{m.materia}</span>
-                  <span className="block text-[12px] text-ink-500">{m.questoes} questões no banco</span>
+                  <span className="block text-[12px] text-ink-500">{m.questoes.toLocaleString('pt-BR')} questões no banco</span>
                 </span>
                 <ArrowRight className="h-4 w-4 shrink-0 text-brand-700" aria-hidden="true" />
               </button>

@@ -365,8 +365,8 @@ public class SeoController {
                 "url", baseUrl + "/planos"));
 
         return html("Planos e preços — QB Concurso",
-                "Comece grátis com 10 questões por dia. Planos Básico e Plus com questões ilimitadas, "
-                        + "cronograma e tutor de IA. Pagamento por Pix ou cartão.",
+                "Comece grátis com 10 questões por dia. Planos Básico e Plus com questões ilimitadas "
+                        + "e tutor de IA no Plus.Pagamento por Pix ou cartão.",
                 "/planos", jsonLd, corpo.toString());
     }
 
@@ -390,9 +390,9 @@ public class SeoController {
                                 + "e fundamento, além da prática aberta sem cadastro."},
                 new String[]{"O QB Concurso tem tutor de IA?",
                         "Sim. O tutor responde dúvidas sobre a questão em estudo, com foco na letra "
-                                + "da lei, e fica disponível na área de fixação."},
+                                + "da lei. Ele faz parte do plano Plus e fica na área de fixação."},
                 new String[]{"Como funciona o pagamento?",
-                        "O pagamento é processado pelo Asaas (Pix ou cartão de crédito). O acesso PRO é "
+                        "O pagamento é processado pelo Asaas (Pix ou cartão de crédito). O plano é "
                                 + "liberado automaticamente após a confirmação do pagamento."});
 
         StringBuilder corpo = new StringBuilder();

@@ -60,6 +60,7 @@ export default function App() {
   const [mostrarAuth, setMostrarAuth] = useState(false)
   /** Se o login foi aberto pelo botão "Assinar", volta direto para Planos. */
   const [intentAuth, setIntentAuth] = useState<'planos' | null>(null)
+  const [modoAuth, setModoAuth] = useState<'login' | 'cadastro'>('login')
   const [topico, setTopico] = useState<Topico[]>([])
   const [desempenho, setDesempenho] = useState<Desempenho | null>(null)
   const [bancas, setBancas] = useState<Banca[]>([])
@@ -540,8 +541,9 @@ export default function App() {
     )
   }
 
-  function abrirAuth(intent?: 'planos') {
-    setIntentAuth(intent === 'planos' ? 'planos' : null)
+  function abrirAuth(modo: 'login' | 'cadastro', intent?: 'planos') {
+    setModoAuth(modo)
+    setIntentAuth(intent ?? null)
     window.history.pushState({ t: 'auth' }, '')
     setMostrarAuth(true)
   }
@@ -552,6 +554,7 @@ export default function App() {
       return (
         <>
           <AuthScreen
+            modoInicial={modoAuth}
             onAutenticado={onAutenticado}
             onVoltar={() => window.history.back()}
           />
@@ -564,20 +567,20 @@ export default function App() {
         <SiteHeader
           atual={paginaPublica}
           onNavegar={trocarPaginaPublica}
-          onEntrar={abrirAuth}
-          onCriarConta={abrirAuth}
+          onEntrar={() => abrirAuth('login')}
+          onCriarConta={() => abrirAuth('cadastro')}
         />
         <main id="conteudo" className="flex-1">
           {paginaPublica === 'inicio' ? (
-            <Landing onNavegar={trocarPaginaPublica} onCriarConta={abrirAuth} />
+            <Landing onNavegar={trocarPaginaPublica} onCriarConta={() => abrirAuth('cadastro')} />
           ) : null}
           {paginaPublica === 'pratica' ? (
-            <PraticaGratis onNavegar={trocarPaginaPublica} onCriarConta={abrirAuth} />
+            <PraticaGratis onNavegar={trocarPaginaPublica} onCriarConta={() => abrirAuth('cadastro')} />
           ) : null}
           {paginaPublica === 'planos' ? (
             <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
               <Suspense fallback={<LoadingState label="Carregando planos…" />}>
-                <Planos anonimo onAssinar={() => abrirAuth('planos')} />
+                <Planos anonimo onAssinar={() => abrirAuth('cadastro', 'planos')} />
               </Suspense>
             </div>
           ) : null}

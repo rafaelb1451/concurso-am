@@ -9,7 +9,7 @@ import {
   type Simulado as SimuladoTipo,
 } from './api'
 import Rascunho from './Rascunho'
-import { Card, ErrorBanner, PageHeader, ProgressBar } from './ui'
+import { Card, ErrorBanner, InfoBanner, PageHeader, ProgressBar } from './ui'
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E']
 function certoErrado(alternativas: string[]): boolean {
@@ -65,6 +65,26 @@ export default function Simulado({
   const [tempoGasto, setTempoGasto] = useState(0)
   const [rascunhoAberto, setRascunhoAberto] = useState(false)
   const finalizando = useRef(false)
+  /** Questões que restam hoje no plano com limite; null = ilimitado (ou uso indisponível). */
+  const [restantesHoje, setRestantesHoje] = useState<number | null>(null)
+  const quantidadeEscolhida = useRef(false)
+
+  // A correção conta no limite diário: quem tem limite precisa saber antes de fazer a prova.
+  useEffect(() => {
+    if (etapa !== 'inicio') return
+    let ativo = true
+    api
+      .usoPlano()
+      .then((uso) => {
+        if (!ativo || uso.ilimitado) return
+        setRestantesHoje(Math.max(0, uso.limiteDiarioQuestoes - uso.respondidasHoje))
+        if (!quantidadeEscolhida.current) setQuantidade(10)
+      })
+      .catch(() => undefined)
+    return () => {
+      ativo = false
+    }
+  }, [etapa])
 
   const finalizar = useCallback(async () => {
     if (!simulado || finalizando.current) return
@@ -182,7 +202,14 @@ export default function Simulado({
               ))}
             </Campo>
 
-            <Campo rotulo="Quantidade" valor={String(quantidade)} onChange={(valor) => setQuantidade(Number(valor))}>
+            <Campo
+              rotulo="Quantidade"
+              valor={String(quantidade)}
+              onChange={(valor) => {
+                quantidadeEscolhida.current = true
+                setQuantidade(Number(valor))
+              }}
+            >
               {[10, 20, 30, 40, 50].map((n) => (
                 <option key={n} value={n}>
                   {n} questões
@@ -202,6 +229,14 @@ export default function Simulado({
             comentários no fim.
           </p>
 
+          {restantesHoje !== null && restantesHoje < quantidade ? (
+            <InfoBanner className="mt-4">
+              {restantesHoje === 0
+                ? 'Você já usou as questões de hoje do plano gratuito. Amanhã o simulado libera de novo; nos planos pagos não há limite.'
+                : `O simulado conta no limite do plano gratuito: hoje você pode responder até ${restantesHoje} ${restantesHoje === 1 ? 'questão' : 'questões'}. Se responder mais do que isso, a correção não é liberada.`}
+            </InfoBanner>
+          ) : null}
+
           {erro ? (
             <ErrorBanner className="mt-4">{erro}</ErrorBanner>
           ) : null}
@@ -209,7 +244,7 @@ export default function Simulado({
           <button
             type="button"
             onClick={() => void iniciar()}
-            disabled={carregando}
+            disabled={carregando || restantesHoje === 0}
             className="qb-btn mt-5 min-h-12 w-full text-sm sm:w-auto sm:px-7"
           >
             {carregando ? 'Montando…' : 'Iniciar simulado'}

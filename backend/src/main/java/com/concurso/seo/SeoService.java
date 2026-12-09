@@ -65,6 +65,18 @@ public class SeoService {
         return materias().stream().filter(m -> m.slug().equals(alvo)).findFirst();
     }
 
+    /**
+     * Matérias unificadas em 09/12/2026 (backend/revisoes/unificar-materias.json) cujo nome novo não
+     * lembra o antigo: sem isto, o endereço já indexado pelo Google vira 404.
+     */
+    private static final Map<String, String> UNIFICADAS = Map.of(
+            "nocoes-de-administracao-publica", "direito-administrativo",
+            "etica-no-servico-publico", "direito-administrativo",
+            "saude-publica", "legislacao-do-sus",
+            "jurisprudencia-previdenciaria", "direito-previdenciario",
+            "auditoria", "controle-interno-e-auditoria",
+            "direito-penal-e-processual-penal", "direito-penal");
+
     private static final java.util.Set<String> VAZIAS = java.util.Set.of(
             "de", "da", "do", "das", "dos", "e", "a", "o", "em", "nocoes", "basicas", "basicos", "conhecimentos");
 
@@ -75,6 +87,13 @@ public class SeoService {
      */
     @Transactional(readOnly = true)
     public Optional<Materia> materiaParecida(String slug) {
+        String unificada = UNIFICADAS.get(slug == null ? "" : slug.toLowerCase(Locale.ROOT));
+        if (unificada != null) {
+            Optional<Materia> atual = materia(unificada);
+            if (atual.isPresent()) {
+                return atual;
+            }
+        }
         java.util.Set<String> alvo = palavras(slug);
         if (alvo.isEmpty()) {
             return Optional.empty();

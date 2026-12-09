@@ -55,7 +55,7 @@ export function TreinoInicio(props: {
       <PageHeader
         eyebrow="Estudo por banca"
         title="Escolha a banca e o que estudar"
-        description={`${props.totalQuestoes} questões disponíveis com os filtros atuais. Combine banca, certame, matéria e assunto — ou resolva tudo.`}
+        description={`${props.totalQuestoes.toLocaleString('pt-BR')} questões disponíveis com os filtros atuais. Combine banca, certame, matéria e assunto — ou resolva tudo.`}
       />
 
       <Card padded>

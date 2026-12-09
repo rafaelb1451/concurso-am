@@ -548,7 +548,7 @@ export default function Certames({
                   {selecionado}
                 </h1>
                 <p className="mt-1 text-sm text-ink-500">
-                  {dados?.total ?? 0} questões no banco
+                  {(dados?.total ?? 0).toLocaleString('pt-BR')} questões no banco
                   {quantidade === undefined
                     ? ' · carregando materiais…'
                     : quantidade === 0
@@ -717,7 +717,7 @@ export default function Certames({
 
               <div className="mt-4 flex items-end justify-between gap-3">
                 <div>
-                  <p className="text-2xl font-bold leading-none text-ink-900">{concurso.total}</p>
+                  <p className="text-2xl font-bold leading-none text-ink-900">{concurso.total.toLocaleString('pt-BR')}</p>
                   <p className="mt-1 text-[11px] font-medium text-ink-500">
                     questões
                   </p>
@@ -779,7 +779,7 @@ export default function Certames({
 
                 <div className="mt-4 flex items-end justify-between gap-3">
                   <div>
-                    <p className="text-2xl font-bold leading-none text-ink-600">{concurso.total}</p>
+                    <p className="text-2xl font-bold leading-none text-ink-600">{concurso.total.toLocaleString('pt-BR')}</p>
                     <p className="mt-1 text-[11px] font-medium text-ink-500">
                       questões
                     </p>

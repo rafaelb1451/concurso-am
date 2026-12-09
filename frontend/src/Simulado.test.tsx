@@ -79,6 +79,28 @@ describe('Simulado', () => {
     )
   })
 
+  it('no plano com limite começa em 10 e avisa quando a prova passa do que resta no dia', async () => {
+    const user = userEvent.setup()
+    let respondidasHoje = 4
+    mockFetch((url) => {
+      if (url === '/api/assinatura/uso') {
+        return jsonResponse({ plano: {}, limiteDiarioQuestoes: 10, ilimitado: false, respondidasHoje })
+      }
+      throw new Error(`rota não mockada: ${url}`)
+    })
+    const { unmount } = render(<Simulado bancas={bancas} concursos={concursos} />)
+    expect(await screen.findByText(/pode responder até 6 questões/)).toBeInTheDocument()
+    expect(screen.getByLabelText('Quantidade')).toHaveValue('10')
+    await user.selectOptions(screen.getByLabelText('Quantidade'), '50')
+    expect(screen.getByRole('button', { name: 'Iniciar simulado' })).toBeEnabled()
+    unmount()
+
+    respondidasHoje = 10
+    render(<Simulado bancas={bancas} concursos={concursos} />)
+    expect(await screen.findByText(/já usou as questões de hoje/)).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Iniciar simulado' })).toBeDisabled()
+  })
+
   it('envia banca, certame e quantidade escolhidos', async () => {
     const user = userEvent.setup()
     const fetchMock = mockSimulado('/api/simulado?banca=FGV&concurso=CREA-AM&quantidade=20')

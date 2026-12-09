@@ -139,6 +139,13 @@ class SeoIntegrationTest {
         assertEquals(301, antiga.statusCode());
         assertEquals("https://qbconcurso.com.br/materias/lingua-portuguesa",
                 antiga.headers().firstValue("location").orElse(""));
+        // nome unificado que não lembra o antigo: vem do mapa, não da semelhança
+        HttpResponse<String> unificada = semSeguir.send(HttpRequest.newBuilder(
+                URI.create("http://localhost:" + porta + "/materias/etica-no-servico-publico")).GET().build(),
+                HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
+        assertEquals(301, unificada.statusCode());
+        assertEquals("https://qbconcurso.com.br/materias/direito-administrativo",
+                unificada.headers().firstValue("location").orElse(""));
         assertEquals(404, get("/materias/astrofisica-quantica").statusCode());
     }
 
