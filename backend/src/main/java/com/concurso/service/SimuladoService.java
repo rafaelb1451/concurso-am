@@ -62,6 +62,17 @@ public class SimuladoService {
         GRADE.put("PC-AM", pc);
     }
 
+    /**
+     * Disciplina do edital que reúne mais de uma matéria do banco: o caderno cobra uma cota só,
+     * sorteada entre todas elas. Disciplina ausente daqui tem o mesmo nome no banco.
+     */
+    private static final Map<String, List<String>> FONTES = Map.of(
+            "História e Geografia do Amazonas", List.of("História do Amazonas", "Geografia do Amazonas"),
+            "Direito Penal e Processual Penal",
+            List.of("Direito Penal", "Direito Processual Penal", "Legislação Penal Especial"),
+            "Noções de Administração", List.of("Administração Geral"),
+            "Noções de Contabilidade", List.of("Contabilidade"));
+
     public SimuladoService(QuestionRepository questions, com.concurso.repo.AttemptRepository attempts,
                            AcessoService acesso) {
         this.questions = questions;
@@ -218,9 +229,10 @@ public class SimuladoService {
     /** Sorteia até {@code desejadas} questões da matéria e avisa quando faltar. */
     private void selecionarDaMateria(List<Question> elegiveis, String materia, int desejadas,
                                      List<Dtos.QuestionView> selecionadas, List<String> avisos) {
+        List<String> fontes = FONTES.getOrDefault(materia, List.of(materia));
         List<Question> daMateria = new ArrayList<>();
         for (Question q : elegiveis) {
-            if (materia.equals(q.getMateria())) {
+            if (fontes.contains(q.getMateria())) {
                 daMateria.add(q);
             }
         }

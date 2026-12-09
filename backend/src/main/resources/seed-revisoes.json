@@ -8,7 +8,9 @@
    "2 anos e 8 meses, pois o prazo se reduz em um terço após o trânsito",
    "6 anos, pois a reincidência aumenta o prazo prescricional pela metade"
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Direito Penal",
+  "assunto": "Prescrição penal"
  },
  {
   "hash": "ab55bdf39e9e81dbe5b201d74e79be3b",
@@ -30,7 +32,9 @@
    "é de 30 dias em todos os crimes, prorrogável por igual período em caso de extrema e comprovada necessidade",
    "não há prazo legal fixo, cabendo ao juiz defini-lo conforme a complexidade da investigação"
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisão temporária"
  },
  {
   "hash": "c28313753e67e241a109d931123dc352",
@@ -41,7 +45,9 @@
    "reincidência do agente, que é o único critério previsto em lei, sendo irrelevantes a quantidade e a natureza da droga",
    "quantidade apreendida, presumindo-se o tráfico sempre que a droga ultrapassar 10 gramas"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Legislação Penal Especial",
+  "assunto": "Lei de Drogas"
  },
  {
   "hash": "e8f46d2903c452b8e165fd97ab97c3e5",
@@ -63,7 +69,9 @@
    "varia de 1 a 100 salários mínimos se a pena máxima não passa de 4 anos, e de 10 a 200 se passa",
    "não pode ultrapassar 10 salários mínimos, ainda que a situação econômica do preso permita valor maior"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Direito Processual Penal",
+  "assunto": "Fiança"
  },
  {
   "hash": "9308cb63d7756561ee3426b690428575",
@@ -74,7 +82,9 @@
    "os peritos oficiais são obrigados a responder a quesitos formulados por qualquer pessoa interessada no caso",
    "as partes e o ofendido podem formular quesitos e indicar assistente técnico, que atua após a conclusão dos exames oficiais"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
  },
  {
   "hash": "e86edc0d538698f4fc912af96b33cf39",
@@ -118,7 +128,9 @@
    "decretar a prisão temporária para aprofundar as investigações, ainda que não haja representação da autoridade policial",
    "conceder fiança em qualquer hipótese, inclusive nos crimes inafiançáveis, quando o preso comprovar bons antecedentes"
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
  },
  {
   "hash": "becff8d54d07d23460a4c01158acef80",
@@ -228,7 +240,9 @@
    "mantido sem registro, pois o exercício de 2024 já foi encerrado e as demonstrações já foram publicadas e aprovadas.",
    "reclassificado como despesa antecipada no ativo de 2025, a ser apropriada nos meses seguintes."
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Contabilidade",
+  "assunto": "DRE"
  },
  {
   "hash": "e17c616adf8349cb9df0fd5480af8682",
@@ -261,7 +275,9 @@
    "pode ser decretada diretamente pela autoridade policial, com comunicação ao juiz em 24 horas",
    "só cabe na fase de inquérito, mediante representação da autoridade policial ou requerimento do MP"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisão temporária"
  },
  {
   "hash": "b83e7eb8811b5636376ddf51ff57613c",
@@ -294,7 +310,9 @@
    "o racismo é afiançável, mas imprescritível, assim como a ação de grupos armados contra a ordem constitucional",
    "a fiança é vedada apenas nos crimes cometidos com violência ou grave ameaça à pessoa, conforme a Constituição"
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Direito Processual Penal",
+  "assunto": "Fiança"
  },
  {
   "hash": "ee6671d21e472d882e8c732146cc03ad",
@@ -338,7 +356,9 @@
    "lugar da consumação da infração ou, na tentativa, do último ato de execução",
    "domicílio da vítima, quando ela for a autora da notícia do crime"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Direito Processual Penal",
+  "assunto": "Competência"
  },
  {
   "hash": "56ae0111d50d4e6944bffcb68620814b",
@@ -426,7 +446,9 @@
    "a fiança concedida pelo delegado depende de homologação judicial em 72 horas, sob pena de perder o efeito",
    "nos crimes com pena máxima superior a 4 anos, a fiança é vedada em qualquer hipótese, inclusive pelo juiz"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Processual Penal",
+  "assunto": "Fiança"
  },
  {
   "hash": "fde161816bc6a770e3a3d3c35886ac37",
@@ -558,7 +580,9 @@
    "apropriação indébita, com aumento de um terço por ter recebido a coisa em razão da profissão",
    "peculato, pois o advogado exerce função essencial à justiça e havia confiança entre as partes"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
  },
  {
   "hash": "5abe6a8395ef59bb65d22c0789bcb940",
@@ -591,7 +615,9 @@
    "somente após o oferecimento da denúncia, para complementar a prova",
    "apenas por determinação do juiz, vedada a iniciativa da autoridade policial"
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
  },
  {
   "hash": "3812a8d68d88e9c1a25b42572ffb16a9",
@@ -635,7 +661,9 @@
    "reconhecer provisão para o processo de perda possível e também reconhecer no ativo o direito contingente provável.",
    "reconhecer provisão para o processo remoto, por prudência, e não divulgar os demais itens."
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Contabilidade",
+  "assunto": "Provisões"
  },
  {
   "hash": "10e75c6e6b1eb3479c0f1439cac4f66d",
@@ -657,7 +685,9 @@
    "é a cautela em julgamentos sob incerteza, sem superavaliar ativos e receitas nem subavaliar passivos e despesas.",
    "é sinônimo do regime de caixa, pois só reconhece receitas efetivamente recebidas."
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Contabilidade",
+  "assunto": "Estrutura conceitual"
  },
  {
   "hash": "1599c9110d46da6833805700061963ac",
@@ -723,7 +753,9 @@
    "seja primário, tenha bons antecedentes, não se dedique a atividades criminosas nem integre organização criminosa",
    "seja usuário de drogas, comprovadamente, e aceite submeter-se a tratamento de desintoxicação"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Legislação Penal Especial",
+  "assunto": "Lei de Drogas"
  },
  {
   "hash": "9b2e74b1c4c35639425915c180be0b56",
@@ -778,7 +810,9 @@
    "substituem obrigatoriamente a prisão preventiva em todos os casos, ainda que inadequadas ao caso",
    "podem ser decretadas de ofício pelo juiz em qualquer fase da investigação, sem requerimento das partes"
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
  },
  {
   "hash": "3363fe2d85405d2feb284df47f29065a",
@@ -800,7 +834,9 @@
    "territorial",
    "por processo"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional – departamentalização"
  },
  {
   "hash": "3d51c020a97922387c10cd031cfed66e",
@@ -833,7 +869,9 @@
    "a reincidência não está prevista em lei como causa interruptiva da prescrição em nenhuma hipótese",
    "o recebimento da denúncia, a pronúncia e a sentença condenatória recorrível interrompem a prescrição"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Direito Penal",
+  "assunto": "Prescrição penal"
  },
  {
   "hash": "70f663b5390202c8ef50a8482fb3bf14",
@@ -866,7 +904,9 @@
    "não há crime, pois a receptação exige o emprego de violência ou grave ameaça",
    "há crime apenas se Jorge tiver participado do furto, como coautor ou partícipe"
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
  },
  {
   "hash": "2cfe0ce565d681513d35851b2bc18acb",
@@ -888,7 +928,9 @@
    "concussão, pois o servidor exigiu vantagem indevida em razão da função pública",
    "apropriação indébita, pois o veículo estava sob a guarda da repartição"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
  },
  {
   "hash": "cae5e4ab9f6e462c03c6a5bd13d7adad",
@@ -899,7 +941,9 @@
    "o agente tiver agido com dolo eventual, pois a omissão culposa nunca é punível",
    "o fato tiver sido praticado em local público, sob a vigilância do poder público"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Penal",
+  "assunto": "Crime: fato típico"
  },
  {
   "hash": "c2aadcf8676ccb3ef299836e89e65826",
@@ -921,7 +965,9 @@
    "estelionato, pois houve induzimento da vítima em erro para obter a vantagem",
    "latrocínio tentado, pois houve ameaça de morte para obter o dinheiro"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
  },
  {
   "hash": "6e8c69bebb6e4a41c911ff2c4c57e363",
@@ -943,7 +989,9 @@
    "Livro diário, balancete de verificação e demonstração do resultado abrangente.",
    "Demonstração do valor adicionado, livro caixa e balanço patrimonial do exercício."
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Contabilidade",
+  "assunto": "Estrutura conceitual básica: conjunto de demonstrações contábeis"
  },
  {
   "hash": "3f8a2f7b7edd5897586a64ebc2bb6793",
@@ -987,7 +1035,9 @@
    "depende de requerimento exclusivo da defesa, vedada a iniciativa do Ministério Público ou do ofendido",
    "exige crime com violência ou grave ameaça, perícia de inimputabilidade ou semi-imputabilidade e risco de reiteração"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
  },
  {
   "hash": "d6b44c58370306920d970ad16b5f8b5c",
@@ -1031,7 +1081,9 @@
    "reconhecer provisão de R$ 50.000,00 no passivo, com despesa no resultado, e divulgá-la.",
    "registrar a provisão somente quando houver sentença definitiva desfavorável à empresa."
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Contabilidade",
+  "assunto": "Provisões"
  },
  {
   "hash": "49f1a84303bebcf88d17b3d12e2d24ed",
@@ -1053,7 +1105,9 @@
    "a prisão será comunicada de imediato ao juiz, ao MP e à família, e a nota de culpa entregue em 24 horas",
    "o preso somente terá acesso a advogado depois de ouvido pelo juiz na audiência de custódia"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
  },
  {
   "hash": "46868c20a0854ffc108484cfc3d9b6d7",
@@ -1075,7 +1129,9 @@
    "são reconhecidos apenas se a empresa tiver prejuízo no exercício em que surgirem.",
    "se a saída de recursos for possível, mas não provável, apenas são divulgados em nota."
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Contabilidade",
+  "assunto": "Provisões"
  },
  {
   "hash": "05b76b9243ac350abd7731b6223f2f9c",
@@ -1130,7 +1186,9 @@
    "a rede informal existe em toda organização e deve ser acompanhada, não suprimida, com canais formais ágeis",
    "a comunicação oficial deve ser sempre transmitida apenas por escrito, vedada a comunicação verbal"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Administração Geral",
+  "assunto": "Comunicação"
  },
  {
   "hash": "85e84bfc8269b7d25f81cb741000151d",
@@ -1229,7 +1287,9 @@
    "comunicação descendente, do chefe para a equipe",
    "registro formal da norma em boletim interno"
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Administração Geral",
+  "assunto": "Comunicação – feedback e barreiras"
  },
  {
   "hash": "f278fa2434d067ec927e15d117919e17",
@@ -1240,7 +1300,9 @@
    "Os veículos e os computadores não são depreciados, pois são substituídos com frequência.",
    "Nenhum dos bens é depreciável, pois todos estão em uso próprio da empresa."
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Contabilidade",
+  "assunto": "Depreciação: bens não depreciáveis"
  },
  {
   "hash": "7246145835b56893d9b93906f71256b4",
@@ -1273,7 +1335,9 @@
    "substitui a avaliação de desempenho e dispensa a adoção de indicadores internos de qualidade",
    "certifica a qualidade do produto final entregue, e não o sistema de gestão que o produz"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Administração Geral",
+  "assunto": "Gestão da qualidade"
  },
  {
   "hash": "74eaf6cd78e9419e839444716697cfbc",
@@ -1328,7 +1392,9 @@
    "compete ao Tribunal Regional Federal processar e julgar juízes estaduais nos crimes de responsabilidade",
    "membros do Ministério Público estadual não têm foro por prerrogativa de função em nenhum crime"
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Direito Processual Penal",
+  "assunto": "Competência"
  },
  {
   "hash": "46ae084b5f2e4eb6701276475b5049fa",
@@ -1339,7 +1405,9 @@
    "individuais e coletivas, independentemente do grau de estruturação",
    "programadas e não programadas, respectivamente"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Administração Geral",
+  "assunto": "Tomada de decisão"
  },
  {
   "hash": "7dfcbe81bb436c26d5dc08d9a98a1a4b",
@@ -1450,7 +1518,9 @@
    "crime impossível, pois o veículo não foi subtraído nem retirado do local",
    "dano qualificado pela violência à pessoa, sem prejuízo da pena correspondente à violência"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
  },
  {
   "hash": "30dca33ddac26c36e9af2d15a93ebd2d",
@@ -1483,7 +1553,9 @@
    "dano qualificado, pois houve destruição de coisa alheia com uso de força",
    "apropriação indébita, pois o bem estava em poder da vítima e foi retirado"
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
  },
  {
   "hash": "be976d327b4ad41656dd2ca7a5abe7c6",
@@ -1505,7 +1577,9 @@
    "é válida apenas se a vítima tivesse oferecido resistência à privação da liberdade",
    "configura flagrante preparado, vedado pelo ordenamento por induzir a prática do crime"
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
  },
  {
   "hash": "fdde59a3780c365c94ff5c0ad2bb65e7",
@@ -1637,7 +1711,9 @@
    "6 anos, prazo mínimo previsto no Código Penal para a prescrição",
    "1 ano, metade do prazo, contado da pena máxima de 2 anos"
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Direito Penal",
+  "assunto": "Prescrição penal"
  },
  {
   "hash": "40b788a5187ffcc29f6ef5d2e0dc31d8",
@@ -1714,7 +1790,9 @@
    "responde por estupro de vulnerável; o consentimento e a experiência anterior são irrelevantes",
    "responde por ato libidinoso diverso, punido com pena menor por ter havido consentimento"
   ],
-  "correta": 3
+  "correta": 3,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a dignidade sexual"
  },
  {
   "hash": "d548c07df4d9795aaf019ec581c94d08",
@@ -1813,7 +1891,9 @@
    "inadequada, pois o estilo autocrático é sempre superior em organizações hierarquizadas",
    "inadequada, pois o estilo de liderança não exerce influência sobre os resultados da equipe"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Administração Geral",
+  "assunto": "Liderança – abordagem contingencial"
  },
  {
   "hash": "2abdc69a3d6952bdfc0f51abbe7110fe",
@@ -1846,7 +1926,9 @@
    "a prova derivada da ilícita é sempre admissível, pois tem origem diversa da original",
    "a prova ilícita pode ser usada livremente no inquérito, vedado apenas o seu uso para fundamentar a sentença"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
  },
  {
   "hash": "f74161d0e639d5da7617730bed075adb",
@@ -1890,7 +1972,9 @@
    "ato obsceno, por se tratar de proposta de natureza sexual no local de trabalho e em horário de expediente",
    "fato atípico, pois não houve violência nem grave ameaça contra a subordinada"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a dignidade sexual"
  },
  {
   "hash": "885d2162e6cca7bb0ef654b531a6ceb7",
@@ -2066,7 +2150,9 @@
    "O razonete tem quatro colunas e, por isso, substitui o balanço patrimonial.",
    "O razonete é um livro obrigatório de escrituração, exigido pela legislação comercial."
   ],
-  "correta": 0
+  "correta": 0,
+  "materia": "Contabilidade",
+  "assunto": "Escrituração: razonete"
  },
  {
   "hash": "abbbeecb5138474eeadadbc7c404d4b9",
@@ -2110,7 +2196,9 @@
    "o prêmio de seguro deve ser sempre classificado no ativo não circulante, como investimento.",
    "a despesa só pode ser apropriada no encerramento do exercício social, em lançamento único."
   ],
-  "correta": 2
+  "correta": 2,
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência"
  },
  {
   "hash": "7f94b3adc13643bdee3128dbb382b749",
@@ -2121,7 +2209,9 @@
    "a pena do crime menos grave é reduzida de um a dois terços, por se tratar de participação de menor importância",
    "ele não responde por crime algum, pois agiu sem dolo em relação ao resultado efetivamente produzido"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Penal",
+  "assunto": "Concurso de pessoas"
  },
  {
   "hash": "fe1a829e5e5b5baa4a4e0119b9d55527",
@@ -2132,7 +2222,9 @@
    "transferir toda a responsabilidade pelo processo ao setor de atendimento ao cidadão",
    "reduzir a integração entre as áreas para evitar conflitos de competência e retrabalho"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos"
  },
  {
   "hash": "a24b2bccc3719f71ff76e4158f6d9859",
@@ -2385,7 +2477,9 @@
    "BSC, por ser exclusivo da área financeira e dos indicadores contábeis",
    "5W2H, por detalhar planos de ação operacionais com responsáveis e prazos"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Administração Geral",
+  "assunto": "Governança"
  },
  {
   "hash": "afef9711093690f6a4e0a331a8720c5d",
@@ -2418,7 +2512,9 @@
    "O Diário é organizado por conta e o Razão em ordem cronológica dos lançamentos.",
    "O Diário registra as operações em ordem cronológica; o Razão as organiza por conta."
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Contabilidade",
+  "assunto": "Escrituração"
  },
  {
   "hash": "1f50b934ad7007f34ef037e4da05a467",
@@ -2583,7 +2679,9 @@
    "responde por latrocínio tentado, pois a subtração das joias não chegou a se completar",
    "responde por latrocínio consumado, pois a morte se consumou, ainda que sem subtração"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
  },
  {
   "hash": "6dcc668054b8675812343acd6df9698e",
@@ -2638,7 +2736,9 @@
    "a matriz SWOT",
    "o diagrama de causa e efeito"
   ],
-  "correta": 4
+  "correta": 4,
+  "materia": "Administração Geral",
+  "assunto": "Gestão da qualidade – ferramentas"
  },
  {
   "hash": "89a28703351a702adb5a8d00351ce2b9",
@@ -2737,7 +2837,9 @@
    "aplicam-se ao servidor público, no que couber, as regras do regime geral sobre aposentadoria por idade, independentemente da edição de lei complementar específica",
    "cabe ao servidor impetrar mandado de injunção individual, sendo vedada a aplicação genérica das regras do regime geral pela Administração"
   ],
-  "correta": 1
+  "correta": 1,
+  "materia": "Direito Previdenciário",
+  "assunto": "Súmulas Vinculantes"
  },
  {
   "hash": "313c0ffd60bcd9fa9d6b7b529191a576",
@@ -3084,11 +3186,15 @@
  },
  {
   "hash": "b89e336d4de9dafdf78d11d5d6d4212e",
-  "ativa": false
+  "ativa": false,
+  "materia": "Legislação do SUS",
+  "assunto": "SUS"
  },
  {
   "hash": "a4df8ea355e9e180b3e20f122b361b6f",
-  "ativa": false
+  "ativa": false,
+  "materia": "Legislação do SUS",
+  "assunto": "SUS"
  },
  {
   "hash": "b970d9295ef41256311e2b3647ab76ea",
@@ -4764,11 +4870,15 @@
  },
  {
   "hash": "2810ef36f367ec26f86b8a845cb9c5a7",
-  "ativa": false
+  "ativa": false,
+  "materia": "Legislação do SUS",
+  "assunto": "SUS"
  },
  {
   "hash": "2f8483cfbdc509a4b31bd917678765d1",
-  "ativa": false
+  "ativa": false,
+  "materia": "Legislação do SUS",
+  "assunto": "SUS"
  },
  {
   "hash": "a5ab6a0106aaa0b01271fbf71ff0c441",
@@ -4944,7 +5054,9 @@
  },
  {
   "hash": "a5b11fc5441c373fa3c2639178c9f38c",
-  "ativa": false
+  "ativa": false,
+  "materia": "Contabilidade",
+  "assunto": "Depreciação"
  },
  {
   "hash": "97bf8bf4f60e6ed66fec20d947419499",
@@ -4952,7 +5064,9 @@
  },
  {
   "hash": "6e92eb46883f03b517ce1cec670a7c03",
-  "ativa": false
+  "ativa": false,
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "08baf3a6118cb1a3aeaf5c65ca75e588",
@@ -5037,7 +5151,7 @@
  {
   "hash": "c01d1b80ba5ed19fe12b5cb045e1d6e9",
   "ativa": false,
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
@@ -5284,6 +5398,1626 @@
  },
  {
   "hash": "d56e58a47059c6ab56b7d83a25e11f0b",
+  "ativa": false
+ },
+ {
+  "hash": "80adac4cb32df1ef231cf9420a1fc9ee",
+  "ativa": false
+ },
+ {
+  "hash": "ab0a0fc3ed279f1ad9b4d277cbb01c44",
+  "ativa": false
+ },
+ {
+  "hash": "52b60ec12859a2c16e2c5c9083e97010",
+  "ativa": false
+ },
+ {
+  "hash": "9978d1f185bc4e699bb621dec60f7d45",
+  "ativa": false
+ },
+ {
+  "hash": "6e0c2283ac166d92c27b687b2e2ab456",
+  "ativa": false
+ },
+ {
+  "hash": "2bc2364b0f5d7b20ed3577ff5eed9681",
+  "ativa": false
+ },
+ {
+  "hash": "162de2e04057feab118fdc35805dbc33",
+  "ativa": false
+ },
+ {
+  "hash": "f33d09c1d2f89b7fb8e4f0c2623fc69a",
+  "ativa": false
+ },
+ {
+  "hash": "300ab7658822386c4154b7040eeb6e7e",
+  "ativa": false
+ },
+ {
+  "hash": "a947c42e95179c2a3bac2e9f44644e7f",
+  "ativa": false
+ },
+ {
+  "hash": "26da4836bc2331ba497005ec6fe0176d",
+  "ativa": false
+ },
+ {
+  "hash": "71b4b4ab35e483ff57403743aec1fad3",
+  "ativa": false
+ },
+ {
+  "hash": "aaed3aada630f4ac92b0434cd26ce8ee",
+  "ativa": false
+ },
+ {
+  "hash": "7b67f2c689967bb6f37854b5b715d7ba",
+  "ativa": false
+ },
+ {
+  "hash": "843a6ef5066288e7982c097ea2c737e8",
+  "ativa": false
+ },
+ {
+  "hash": "ac0a414f2b4fcb8a90dacad2c2030217",
+  "ativa": false
+ },
+ {
+  "hash": "01d4dc29f2921aa2532cecb16deb1cc4",
+  "ativa": false
+ },
+ {
+  "hash": "31021998a49fd38a0c2ada5adfda0944",
+  "ativa": false
+ },
+ {
+  "hash": "c865cde405ebc4d6bfe7a61e1dfaa956",
+  "ativa": false
+ },
+ {
+  "hash": "c1767ab3527ae9ae8c79020ba0ffe9ff",
+  "ativa": false
+ },
+ {
+  "hash": "e80474df556e567f2735797eb7843751",
+  "ativa": false
+ },
+ {
+  "hash": "fb284b41c7c87af9d5444ddac8c743ee",
+  "ativa": false
+ },
+ {
+  "hash": "14f092103da716c816702b63000b1700",
+  "ativa": false
+ },
+ {
+  "hash": "ef2946f986b63e21c4763be14282ed2a",
+  "ativa": false
+ },
+ {
+  "hash": "0762b2027cf22e49e58b300e5f71703e",
+  "ativa": false
+ },
+ {
+  "hash": "7c36a8701c2413bd64a6e063459077fa",
+  "ativa": false
+ },
+ {
+  "hash": "a915c78f503a9a7faabc6d8775b4259d",
+  "ativa": false
+ },
+ {
+  "hash": "e8da14a517fbfe65d69243ab4b30a5ab",
+  "ativa": false
+ },
+ {
+  "hash": "7cb628a471f07566c9a4947153b6a1c7",
+  "ativa": false
+ },
+ {
+  "hash": "78aa161c2d1784f6e447a864a1d72dd9",
+  "ativa": false
+ },
+ {
+  "hash": "14e4cba662860f07e1e3e3870e33a4bf",
+  "ativa": false
+ },
+ {
+  "hash": "67b8adddac3eb1aef0ea0d862ab63f4d",
+  "ativa": false
+ },
+ {
+  "hash": "9f27a9d862117039573f32101121781c",
+  "ativa": false
+ },
+ {
+  "hash": "b6243795d9b40ee82ad2f6dbb4728b0c",
+  "ativa": false
+ },
+ {
+  "hash": "f28c9e7c88ae5f6f13d8ad2cc54b98f7",
+  "ativa": false
+ },
+ {
+  "hash": "e74f978350a6159b1f3c439c24b851c1",
+  "ativa": false
+ },
+ {
+  "hash": "b3da9663a963f982def2021ad7290fd1",
+  "ativa": false
+ },
+ {
+  "hash": "5729b1ecd07bb1516922bb21629fd890",
+  "ativa": false
+ },
+ {
+  "hash": "2677ec5c419b5993bbc78416ed6e6e6f",
+  "ativa": false
+ },
+ {
+  "hash": "a59915a23de75a03be49370fba0cb049",
+  "ativa": false
+ },
+ {
+  "hash": "978c63b17d5f874b60e167dc5ee208db",
+  "ativa": false
+ },
+ {
+  "hash": "5a696832d6e53fc7327bfa94bc10ee4b",
+  "ativa": false
+ },
+ {
+  "hash": "ff91a86a9ae860d6f6e9693d547c63a5",
+  "ativa": false
+ },
+ {
+  "hash": "360788e33d7bfce4a9627e2afe6531cc",
+  "ativa": false
+ },
+ {
+  "hash": "e80887d332634ab41e12b3bcae6946a7",
+  "ativa": false
+ },
+ {
+  "hash": "6436309ca57840ec695e0095ce4c1f97",
+  "ativa": false
+ },
+ {
+  "hash": "b62018d02769f0fcacce07f11fcd8746",
+  "ativa": false
+ },
+ {
+  "hash": "43cffcdf9dd18abc48899900575b2ad5",
+  "ativa": false
+ },
+ {
+  "hash": "81d62a66b86efd4ed6856bc5457ed5ee",
+  "ativa": false
+ },
+ {
+  "hash": "9dd9a5e722ec6007b7451efc38b87d11",
+  "ativa": false
+ },
+ {
+  "hash": "3b72765c2ce3a70126cd80485d79fb15",
+  "ativa": false
+ },
+ {
+  "hash": "31744c7595d816cbf3d43015a5285b50",
+  "ativa": false
+ },
+ {
+  "hash": "6f33cfa7cf821399a072fc074655da2a",
+  "ativa": false
+ },
+ {
+  "hash": "0cd38b1f9ae9204ab4368a7e88f51316",
+  "ativa": false
+ },
+ {
+  "hash": "0e9b56c2e74f3b52a49af797466552a2",
+  "ativa": false
+ },
+ {
+  "hash": "50e6e880355c655b875718aef561bae8",
+  "ativa": false
+ },
+ {
+  "hash": "25a9b7a9b699a7a94716f80dacb8a3e6",
+  "ativa": false
+ },
+ {
+  "hash": "4f0286b2646a12dc7024f968e4cd05fb",
+  "ativa": false
+ },
+ {
+  "hash": "417a0fb1f5a61bb55feabff4e91c643e",
+  "ativa": false
+ },
+ {
+  "hash": "8b3fe61da47dcbf8e93cbcc6df05ca4e",
+  "ativa": false
+ },
+ {
+  "hash": "d658547e5785cfe43ee8bc211a1c7835",
+  "ativa": false
+ },
+ {
+  "hash": "03fcb3530d709a255c7278aabe7d7f42",
+  "ativa": false
+ },
+ {
+  "hash": "b5f8aa166190810e4e51ea07c6e6bc80",
+  "ativa": false
+ },
+ {
+  "hash": "79a278fbd5e305b4c0842e4b25ec1935",
+  "ativa": false
+ },
+ {
+  "hash": "58f349189c9388b105cdef5004e17e33",
+  "ativa": false
+ },
+ {
+  "hash": "539aad1fd0d4781a8473e269fa183158",
+  "ativa": false
+ },
+ {
+  "hash": "14cb210643149c8f2edccfb7b314e815",
+  "ativa": false
+ },
+ {
+  "hash": "7d558e1b6b30ece4ec3f68479501a725",
+  "ativa": false
+ },
+ {
+  "hash": "8cf8fe20829323290e906dc2c5218a61",
+  "ativa": false
+ },
+ {
+  "hash": "1f0c9d16fb499f5322cbce9acdd78974",
+  "ativa": false
+ },
+ {
+  "hash": "5c91b58417e236c61d33aa3941fed1c9",
+  "ativa": false
+ },
+ {
+  "hash": "0ea1f5a2aa07f997f0822eabe0ce711c",
+  "ativa": false
+ },
+ {
+  "hash": "93eaf3774bb99ad8a1cf8ee40c42e4cc",
+  "ativa": false
+ },
+ {
+  "hash": "90b4ac4d1f3fed7d3baf9bd57b346dba",
+  "ativa": false
+ },
+ {
+  "hash": "c7d734e3f02374cfb6d93868bdbc5b65",
+  "ativa": false
+ },
+ {
+  "hash": "67630981b60e5f5aca6236d2c82f0eb3",
+  "ativa": false
+ },
+ {
+  "hash": "4fdf84aab470bfd124912dacbeeefc42",
+  "ativa": false
+ },
+ {
+  "hash": "5ef8b8db1fef3bb0356983649525e2b7",
+  "ativa": false
+ },
+ {
+  "hash": "ef0855484007f14691bf5c7aa6a43946",
+  "ativa": false
+ },
+ {
+  "hash": "77c638901d370f5217e71230b5f73781",
+  "ativa": false
+ },
+ {
+  "hash": "5f8a656d2ce795715a911fe235eefc58",
+  "ativa": false
+ },
+ {
+  "hash": "563e0f135b6bb969bcec996125808fe3",
+  "ativa": false
+ },
+ {
+  "hash": "4ad464561bab3940a59cbd78db235534",
+  "ativa": false
+ },
+ {
+  "hash": "cc37987759398808268dd17c51c0e9be",
+  "ativa": false
+ },
+ {
+  "hash": "4b6187c49c2317882af3ae6c56460454",
+  "ativa": false
+ },
+ {
+  "hash": "7c10481b8863dfe211804fc7aa6c64ca",
+  "ativa": false
+ },
+ {
+  "hash": "f93d0e5ab45b765850571f8310724029",
+  "ativa": false
+ },
+ {
+  "hash": "385c4d67ab0f3f429d1c524b251a6440",
+  "ativa": false
+ },
+ {
+  "hash": "3ae39cf198e6d4bd26de9e17560103ba",
+  "ativa": false
+ },
+ {
+  "hash": "c037d48fd853b20c77b489027ec20083",
+  "ativa": false
+ },
+ {
+  "hash": "ad5138207d9b46621851c3a386847d23",
+  "ativa": false
+ },
+ {
+  "hash": "6a53c886eaa52b31954b6b8486c3b9fb",
+  "ativa": false
+ },
+ {
+  "hash": "f6f5df577a5093389591cd95c48f63eb",
+  "ativa": false
+ },
+ {
+  "hash": "07c0209efd77297edcd9fa11840c7914",
+  "ativa": false
+ },
+ {
+  "hash": "35270a288af5f6e94b0e9e1c6118832a",
+  "ativa": false
+ },
+ {
+  "hash": "840d2ff5edf5eb47c5c75a416d5bc50c",
+  "ativa": false
+ },
+ {
+  "hash": "75e2ba51b04b9e37e3dbd5c2ee64b613",
+  "ativa": false
+ },
+ {
+  "hash": "71bee0e384f24a421e72cdaeb6033bbe",
+  "ativa": false
+ },
+ {
+  "hash": "101d756ac9e658191a10a431b97bd608",
+  "ativa": false
+ },
+ {
+  "hash": "a41963db66f90259faee9b9c3a7ce1b8",
+  "ativa": false
+ },
+ {
+  "hash": "c5873c81fdf12ca9fcd5be1fc1341856",
+  "ativa": false
+ },
+ {
+  "hash": "e3d6ac48e54bb39abfe9a221b8f3c1b6",
+  "ativa": false
+ },
+ {
+  "hash": "25ac05e877e32163ad145140c2c38732",
+  "ativa": false
+ },
+ {
+  "hash": "6fa8452d30ac73c8fdf420f0b9a5bf7d",
+  "ativa": false
+ },
+ {
+  "hash": "42e753b22469523264b2eb4a4da634bd",
+  "ativa": false
+ },
+ {
+  "hash": "513826113199a9f4848d6f8ad295f575",
+  "ativa": false
+ },
+ {
+  "hash": "0a626a665d26a5c64c1f2b1ee6dd5498",
+  "ativa": false
+ },
+ {
+  "hash": "f12fd4ef403f7925fb7d59efc0aba162",
+  "ativa": false
+ },
+ {
+  "hash": "7aac3406234f31df6fa1699236d2613d",
+  "ativa": false
+ },
+ {
+  "hash": "dd827de02c39d244baafc63f70f171eb",
+  "ativa": false
+ },
+ {
+  "hash": "2a68fbda2c95cb4ee97373175a0dc4bf",
+  "ativa": false
+ },
+ {
+  "hash": "161ffbb74158a7598d84d0d3f9757ff8",
+  "ativa": false
+ },
+ {
+  "hash": "7b88a49d7c202e2227f0844f796a21e1",
+  "ativa": false
+ },
+ {
+  "hash": "4d92782662191fa0be7c313acb39e556",
+  "ativa": false
+ },
+ {
+  "hash": "f3978910d6d01ef5122483d848af4fd9",
+  "ativa": false
+ },
+ {
+  "hash": "c4e6d31a7b54bdc9101d6127cdcb2756",
+  "ativa": false
+ },
+ {
+  "hash": "4d9ae4ecaf5616a70348c2103fb5e408",
+  "ativa": false
+ },
+ {
+  "hash": "7aeff96fae36682515d9de6844ea9525",
+  "ativa": false
+ },
+ {
+  "hash": "cef09e4a006f02b0968ee7d728b11040",
+  "ativa": false
+ },
+ {
+  "hash": "e95234acc1dd93d552bc59181ba62ede",
+  "ativa": false
+ },
+ {
+  "hash": "bedb127db788ce57f7816666f51ed574",
+  "ativa": false
+ },
+ {
+  "hash": "1603c33ed63c1fcbace5df250f0b62ef",
+  "ativa": false
+ },
+ {
+  "hash": "b4579c3ff378eb3cb24afeeecc34c985",
+  "ativa": false
+ },
+ {
+  "hash": "aabf4365685e878b2b165e72b5a76440",
+  "ativa": false
+ },
+ {
+  "hash": "c1a459a3b0d76f5bffbc622cde2d234f",
+  "ativa": false
+ },
+ {
+  "hash": "7ab7fab34bbfe439bf48567cf2e3ed59",
+  "ativa": false
+ },
+ {
+  "hash": "f426624fefb5cb957fc5c0aa4a6d54e3",
+  "ativa": false
+ },
+ {
+  "hash": "f401f4441fd77b92384223c56e0ac664",
+  "ativa": false
+ },
+ {
+  "hash": "b2213e3ebbc5e4fa9c0fef639ed12321",
+  "ativa": false
+ },
+ {
+  "hash": "ae505237352f508dbbc7c2bc87a97d1b",
+  "ativa": false
+ },
+ {
+  "hash": "b4d975a418e4a34a33eb74d9771f557c",
+  "ativa": false
+ },
+ {
+  "hash": "6f7f639cf96a7564fa618dbdacf3b248",
+  "ativa": false
+ },
+ {
+  "hash": "9661eb4ca12bbd61ca44bd1650856a63",
+  "ativa": false
+ },
+ {
+  "hash": "3a5bad1b53e43af354e849e178529d99",
+  "ativa": false
+ },
+ {
+  "hash": "8db0c7357a693385785e6cbc404b9631",
+  "ativa": false
+ },
+ {
+  "hash": "5fff5f01415b6be64ce167f34b4fbc23",
+  "ativa": false
+ },
+ {
+  "hash": "cd583da76c0506f517246a7b5be31059",
+  "ativa": false
+ },
+ {
+  "hash": "f395e601bd9d345b98341e444282d498",
+  "ativa": false
+ },
+ {
+  "hash": "60b8b6487523d192f8ef3f8f519ee5cd",
+  "ativa": false
+ },
+ {
+  "hash": "f3a9f0056a1c3c61f62abb8431bb8edb",
+  "ativa": false
+ },
+ {
+  "hash": "892ac77566d93636e11b3f81b8caf022",
+  "ativa": false
+ },
+ {
+  "hash": "59c173a862e26c142933d109e870c59f",
+  "ativa": false
+ },
+ {
+  "hash": "4929d38367e9beaa1775bd47c84cab4e",
+  "ativa": false
+ },
+ {
+  "hash": "87b5e2d11ebfdd2fbb611e838696f9f9",
+  "ativa": false
+ },
+ {
+  "hash": "a96b61b777e4e2bfacf4ee03bea03674",
+  "ativa": false
+ },
+ {
+  "hash": "26696bb47aef023bca58c568ff3f86d0",
+  "ativa": false
+ },
+ {
+  "hash": "f8bdf37cad334cdefede695dab8d99cc",
+  "ativa": false
+ },
+ {
+  "hash": "0f50a9968f177749ba88b74b63fb3316",
+  "ativa": false
+ },
+ {
+  "hash": "f14b9bbd5c6318d026fab2e897345c58",
+  "ativa": false
+ },
+ {
+  "hash": "3717532bf2d16d3f5b3496f16df1cf8e",
+  "ativa": false
+ },
+ {
+  "hash": "f61608d6db9e88edee3a83bb9b583cdf",
+  "ativa": false
+ },
+ {
+  "hash": "60cbd310d5a25d3d19535a2069f939b2",
+  "ativa": false
+ },
+ {
+  "hash": "12bcc3b01a65e914ac0c3b184bd286ca",
+  "ativa": false
+ },
+ {
+  "hash": "ded691bc296bf7268d60bac82f2a67ce",
+  "ativa": false
+ },
+ {
+  "hash": "719f0857003cb6aa57522dfba77314f9",
+  "ativa": false
+ },
+ {
+  "hash": "5f9a2b20a6de15f4b03e485015997f4c",
+  "ativa": false
+ },
+ {
+  "hash": "c96e6619491ad09c5bcc73dc1f75be7e",
+  "ativa": false
+ },
+ {
+  "hash": "ea9584514289cc92715d988ba000a114",
+  "ativa": false
+ },
+ {
+  "hash": "f4fff1f4c65758b58c15d5ac2eb12aaf",
+  "ativa": false
+ },
+ {
+  "hash": "ee8faa926a2773c9c09cc75d54123211",
+  "ativa": false
+ },
+ {
+  "hash": "325e9b6ebab14dc9fece4e1054c4f66a",
+  "ativa": false
+ },
+ {
+  "hash": "61218f27b86733769f03cc8f9cb15afb",
+  "ativa": false
+ },
+ {
+  "hash": "de9eab2ac391497a26660b47aba5f4b2",
+  "ativa": false
+ },
+ {
+  "hash": "a77951ce98a2be1f15d76492e8bc9f81",
+  "ativa": false
+ },
+ {
+  "hash": "aed23126760e0963c3f85707ca97b3ab",
+  "ativa": false
+ },
+ {
+  "hash": "cd35e22c01df2a5d95ec2bbea5acdcaa",
+  "ativa": false
+ },
+ {
+  "hash": "aa5131484b810fa05ccb6001c2278a09",
+  "ativa": false
+ },
+ {
+  "hash": "4d6d296cff9e2e8468a18282930b07ea",
+  "ativa": false
+ },
+ {
+  "hash": "796deb79dbe5fc2d89da847d354a4579",
+  "ativa": false
+ },
+ {
+  "hash": "0ee222b7ed05c1aae2a34e57ecd5f488",
+  "ativa": false
+ },
+ {
+  "hash": "9a9efb39a8a9c4cc4479f537c611e9e8",
+  "ativa": false
+ },
+ {
+  "hash": "11d86732bc2d530c31899ecf5c73d9da",
+  "ativa": false
+ },
+ {
+  "hash": "ba963e9a6f76baa1cca34effb3c491af",
+  "ativa": false
+ },
+ {
+  "hash": "86a706a7bb2207da171270420854723b",
+  "ativa": false
+ },
+ {
+  "hash": "995c7f23c332e23d5cb0207f6a1d7541",
+  "ativa": false
+ },
+ {
+  "hash": "20feabafe5eb4dda39b3df9aedc2c5fc",
+  "ativa": false
+ },
+ {
+  "hash": "09c07a1df399f058f19509000963bf31",
+  "ativa": false
+ },
+ {
+  "hash": "1df01642f601a143d2177eb809ae3ed9",
+  "ativa": false
+ },
+ {
+  "hash": "971628af2ca1ad6a637ce0f2b7af1b0f",
+  "ativa": false
+ },
+ {
+  "hash": "a496e995e49b73815243a80ca8f0c57c",
+  "ativa": false
+ },
+ {
+  "hash": "fe4fcf807d749d90dcdbdf5fce6a9bc5",
+  "ativa": false
+ },
+ {
+  "hash": "8cb5a4cb52b6c0875fc75ab292c99c59",
+  "ativa": false
+ },
+ {
+  "hash": "b5eda75ff50092c8ff059f71d6d47852",
+  "ativa": false
+ },
+ {
+  "hash": "24805d59ff3fdece97c91b1e119b737c",
+  "ativa": false
+ },
+ {
+  "hash": "69559027861d939007c17300055442c1",
+  "ativa": false
+ },
+ {
+  "hash": "e2a8e77b5ebe0f40430784010210b5a2",
+  "ativa": false
+ },
+ {
+  "hash": "ab6bc886fc3b37c29cf0c3a2fa3c4596",
+  "ativa": false
+ },
+ {
+  "hash": "bd10a246a9e4784c82cd7959461404ac",
+  "ativa": false
+ },
+ {
+  "hash": "e60279d4078aec741135b44d0d9dbe3b",
+  "ativa": false
+ },
+ {
+  "hash": "d0e18cdf8e4ed73b2eacee13a63f2d1b",
+  "ativa": false
+ },
+ {
+  "hash": "466ab8d5b54895e83ee88c24b8ccc2d2",
+  "ativa": false
+ },
+ {
+  "hash": "0a88cd0d7cc3b2c023e2677918573838",
+  "ativa": false
+ },
+ {
+  "hash": "61a2cec07ce7bbc8513ce8964775a3b0",
+  "ativa": false
+ },
+ {
+  "hash": "f9493b3047ca12d192e6c4a9f753185b",
+  "ativa": false
+ },
+ {
+  "hash": "cd7437a775126781781d816fda1944c5",
+  "ativa": false
+ },
+ {
+  "hash": "65d701457e9bd1e1104381f99efce601",
+  "ativa": false
+ },
+ {
+  "hash": "b8b02ba288656d393433200fc0b6629c",
+  "ativa": false
+ },
+ {
+  "hash": "45b8d7dffa57295a3a615904be88bace",
+  "ativa": false
+ },
+ {
+  "hash": "8f2193356ee3cb00a053b86e49ad8dcb",
+  "ativa": false
+ },
+ {
+  "hash": "88c07ef4f0c249bef8369d6607f90947",
+  "ativa": false
+ },
+ {
+  "hash": "fd62de54985220e6dfa2aa1acf50174f",
+  "ativa": false
+ },
+ {
+  "hash": "28eec421a4550931dabbe6fb3a7f7529",
+  "ativa": false
+ },
+ {
+  "hash": "ad67d2a365ec5c9feee0e529452479d9",
+  "ativa": false
+ },
+ {
+  "hash": "043ed582d196da18e0d41958fe91259e",
+  "ativa": false
+ },
+ {
+  "hash": "e74e926c1c62968340871e9b22faa882",
+  "ativa": false
+ },
+ {
+  "hash": "59224819e87b4833b3e030a3c6e8d009",
+  "ativa": false
+ },
+ {
+  "hash": "ea739b2884565b40627c5d901c51bb21",
+  "ativa": false
+ },
+ {
+  "hash": "e9011492bac3952f5d5f0b6aea341c14",
+  "ativa": false
+ },
+ {
+  "hash": "33705290e4a71a6713ff13e35514c168",
+  "ativa": false
+ },
+ {
+  "hash": "d205b3a2dee5a2e177a1e58c6b09ae45",
+  "ativa": false
+ },
+ {
+  "hash": "016168de382c67027e13aa703c01197d",
+  "ativa": false
+ },
+ {
+  "hash": "0fd3ab7d97db4d4948d88ca569ca9d00",
+  "ativa": false
+ },
+ {
+  "hash": "8d253db6e3fecaf872913a999a8b5157",
+  "ativa": false
+ },
+ {
+  "hash": "1a18a033d09f52c7f3bb57246c63077e",
+  "ativa": false
+ },
+ {
+  "hash": "3a6e66fb380062c65d7b41f00bbc3398",
+  "ativa": false
+ },
+ {
+  "hash": "02b5b3c71121b68ce9ad4b681c5be7b3",
+  "ativa": false
+ },
+ {
+  "hash": "529d4a2c283cf7f0ee7b5b74e961c3fd",
+  "ativa": false
+ },
+ {
+  "hash": "6dd93fe8d53db58831e5106260753694",
+  "ativa": false
+ },
+ {
+  "hash": "3f111233adee9c3afb313d3d1f86d27a",
+  "ativa": false
+ },
+ {
+  "hash": "436769a101a08777b1b83e2bda42af6f",
+  "ativa": false
+ },
+ {
+  "hash": "e84465dfcc938c6ee9508053b1069425",
+  "ativa": false
+ },
+ {
+  "hash": "0403ab7db923fb52075f3f9be436a26c",
+  "ativa": false
+ },
+ {
+  "hash": "9f8ad932df6e309459bc33c1f93de60b",
+  "ativa": false
+ },
+ {
+  "hash": "4274f2c93416ff34d4e73e53e7f9c937",
+  "ativa": false
+ },
+ {
+  "hash": "05a3d97d4b7de36fa9759c0e893bbf6e",
+  "ativa": false
+ },
+ {
+  "hash": "d7ae8e22883b257d61d6ec18c67b92e4",
+  "ativa": false
+ },
+ {
+  "hash": "272f0d24e7cc9d3d0a1c530b8f3aa2b7",
+  "ativa": false
+ },
+ {
+  "hash": "bd6a32c9223a227b1c4611299242646e",
+  "ativa": false
+ },
+ {
+  "hash": "5b74bfd6ef6096ac4a1039a01ede3779",
+  "ativa": false
+ },
+ {
+  "hash": "696abd11a3a345a601f52d9db5e7887c",
+  "ativa": false
+ },
+ {
+  "hash": "aed14aca74bf8b608a014ac171b1e0ad",
+  "ativa": false
+ },
+ {
+  "hash": "1f9fcdaf7419cf5b59afd986c462305b",
+  "ativa": false
+ },
+ {
+  "hash": "6b1453f4edb86b516b0425b7917ee3fd",
+  "ativa": false
+ },
+ {
+  "hash": "25546159a45bf18aed7f90554c018252",
+  "ativa": false
+ },
+ {
+  "hash": "30509052e58e0e1b23a7d2d4a1e5f7af",
+  "ativa": false
+ },
+ {
+  "hash": "5a6cd9bafacfd218d4e7232bcd2f9333",
+  "ativa": false
+ },
+ {
+  "hash": "44c5e43dca6d5f48eb28665177066b9a",
+  "ativa": false
+ },
+ {
+  "hash": "ba4ff3b7da6ec38a9236a606073554b4",
+  "ativa": false
+ },
+ {
+  "hash": "923487f0a5bc930ed200ae56af1a23f4",
+  "ativa": false
+ },
+ {
+  "hash": "d089826868cba78638189ac6965581a5",
+  "ativa": false
+ },
+ {
+  "hash": "4b3d728903932e180a26c74fa8ca1032",
+  "ativa": false
+ },
+ {
+  "hash": "15aa39cb55c01ff77669f0236e9c0e01",
+  "ativa": false
+ },
+ {
+  "hash": "bc5914fe3146f808d017280884635100",
+  "ativa": false
+ },
+ {
+  "hash": "8b87f76355b657f161a135d08dbf23f9",
+  "ativa": false
+ },
+ {
+  "hash": "26ddf2430d2ecec30d5136faa619f068",
+  "ativa": false
+ },
+ {
+  "hash": "fb092f2c8ca59e5bc52b478789c198bc",
+  "ativa": false
+ },
+ {
+  "hash": "682d9ad66e039ab6bfe6b14d032e570e",
+  "ativa": false
+ },
+ {
+  "hash": "91940c080debb9db0b414a23a122cfed",
+  "ativa": false
+ },
+ {
+  "hash": "d07309572359d9e7cf2de3fff8e47300",
+  "ativa": false
+ },
+ {
+  "hash": "4e0722d86bdeb51a8b6815023c41e7a6",
+  "ativa": false
+ },
+ {
+  "hash": "0d2615116433f4418446f037c31e3f09",
+  "ativa": false
+ },
+ {
+  "hash": "7bf8d47bd90489770c57af1e6a25b5f0",
+  "ativa": false
+ },
+ {
+  "hash": "bf5c7244ae9a445838275683d6283dc8",
+  "ativa": false
+ },
+ {
+  "hash": "cd4d184cb8f148aa1c4fa3bd3f9e0402",
+  "ativa": false
+ },
+ {
+  "hash": "913cad26af89317370c84a6f71c9f15c",
+  "ativa": false
+ },
+ {
+  "hash": "f54e7f34fd809a78ac2c48909009f85a",
+  "ativa": false
+ },
+ {
+  "hash": "7226008cb234bb88add3c1d8e75bb118",
+  "ativa": false
+ },
+ {
+  "hash": "4631b0ee0cac334a9693aecc35795637",
+  "ativa": false
+ },
+ {
+  "hash": "beceb3c5b06db9bfe4b2df1751336447",
+  "ativa": false
+ },
+ {
+  "hash": "343bc7d2966f00c7f800b0a197411c15",
+  "ativa": false
+ },
+ {
+  "hash": "6963674c85d6ef123d61d0a1f8b82bf6",
+  "ativa": false
+ },
+ {
+  "hash": "5971d0550344a9da13b7f2ac082b4341",
+  "ativa": false
+ },
+ {
+  "hash": "5c3da55df05c4d298aad737d9b7dd3e6",
+  "ativa": false
+ },
+ {
+  "hash": "64e1e27ba48b50128df741f79e904cdd",
+  "ativa": false
+ },
+ {
+  "hash": "c13c5e6f441e5c73817b4d486a9d4ba2",
+  "ativa": false
+ },
+ {
+  "hash": "c5c06d16f4cdeb12e7c0b4a5daf8a467",
+  "ativa": false
+ },
+ {
+  "hash": "bcea4c7e633c983078912f742c30736a",
+  "ativa": false
+ },
+ {
+  "hash": "5f1ccb3068c552dd429a25409dea1193",
+  "ativa": false
+ },
+ {
+  "hash": "1aa0b96f1aadeed0a3329dfdbf5351a3",
+  "ativa": false
+ },
+ {
+  "hash": "ec08a0fcc13b5ecf82e80db913eda09f",
+  "ativa": false
+ },
+ {
+  "hash": "68272a775c7e25a20fc6f5c4e59263b7",
+  "ativa": false
+ },
+ {
+  "hash": "ecc24052613c78b27a054a9e8fd1fb41",
+  "ativa": false
+ },
+ {
+  "hash": "06c6f0092fd2c29de364ed1d8d7a5c10",
+  "ativa": false
+ },
+ {
+  "hash": "ba501411fcae261cb4e7161334b9e6c7",
+  "ativa": false
+ },
+ {
+  "hash": "fcdc690a304ad381ec646d9cfd247205",
+  "ativa": false
+ },
+ {
+  "hash": "a503e99ed03f6b0cfc65d4738e68c7ab",
+  "ativa": false
+ },
+ {
+  "hash": "821de1dfdf7b5d6104be1105b7eb9c0f",
+  "ativa": false
+ },
+ {
+  "hash": "9253ed4623fe0a97e34013591641678d",
+  "ativa": false
+ },
+ {
+  "hash": "7ab83b649cec58ae32f68fa13d698ddd",
+  "ativa": false
+ },
+ {
+  "hash": "addd209857b6c05f48d00df498fac3a2",
+  "ativa": false
+ },
+ {
+  "hash": "e247d33ef242b77eaa416be13fa169b7",
+  "ativa": false
+ },
+ {
+  "hash": "829fbf250f6126e01cb660d3ef0c1b9d",
+  "ativa": false
+ },
+ {
+  "hash": "e19021a81a30613c8bb4df51aff63d54",
+  "ativa": false
+ },
+ {
+  "hash": "544a246a4e5a569f33ec4d9f7e2e3d3f",
+  "ativa": false
+ },
+ {
+  "hash": "5f48c9469dae9aca11e750c76b5ad103",
+  "ativa": false
+ },
+ {
+  "hash": "ff6b12a2e01a9bcc59beaaf5d89dab39",
+  "ativa": false
+ },
+ {
+  "hash": "5d06cd951fc37da427d84795768294ae",
+  "ativa": false
+ },
+ {
+  "hash": "6798d48a1b82752a0052288ed5b4eea1",
+  "ativa": false
+ },
+ {
+  "hash": "3c4eb7d5ee0ed9ca1f9aaac6761bc39c",
+  "ativa": false
+ },
+ {
+  "hash": "64525c7b447393474c0bed7dd3179b01",
+  "ativa": false
+ },
+ {
+  "hash": "9e77e248a99707fd56a7ed8b5859187e",
+  "ativa": false
+ },
+ {
+  "hash": "004041a4a84e07127468514e1885ad85",
+  "ativa": false
+ },
+ {
+  "hash": "548d9184e63114ab43bc0763ba82ac84",
+  "ativa": false
+ },
+ {
+  "hash": "112ab80443b9e8ac9c1fe6353007697c",
+  "ativa": false
+ },
+ {
+  "hash": "3fbf0386f2b98fa73ddea11129bfe17f",
+  "ativa": false
+ },
+ {
+  "hash": "f4c9a3548e8267665aad75ae0f40e2e2",
+  "ativa": false
+ },
+ {
+  "hash": "c7544daacfc5c9cf2394875688b93c90",
+  "ativa": false
+ },
+ {
+  "hash": "aab5e6d023bbb7f5f0e630e9dc08380b",
+  "ativa": false
+ },
+ {
+  "hash": "639f4eeef2d4f7b4c116cb7c9b7a78c8",
+  "ativa": false
+ },
+ {
+  "hash": "651971254c83e72f8262b304c0cb40e7",
+  "ativa": false
+ },
+ {
+  "hash": "0fb95c17e2a097cd420b58fb541a336d",
+  "ativa": false
+ },
+ {
+  "hash": "813ddde3bac6a2703c4734d10de258c3",
+  "ativa": false
+ },
+ {
+  "hash": "6740a86025e503a1aa80dc3f473a211c",
+  "ativa": false
+ },
+ {
+  "hash": "af79d20069f1d7f495dee0f077af491d",
+  "ativa": false
+ },
+ {
+  "hash": "5b95c0e7d425ef6770b6da2a64089c93",
+  "ativa": false
+ },
+ {
+  "hash": "87b39f6d5f42ef16102328b3d4db72c4",
+  "ativa": false
+ },
+ {
+  "hash": "43b037160ad5e5e40c255ac0c073deff",
+  "ativa": false
+ },
+ {
+  "hash": "5f25a104aaf32612956bfaf32fb96fa6",
+  "ativa": false
+ },
+ {
+  "hash": "3892e559552c81b547f92b7a50ffe35d",
+  "ativa": false
+ },
+ {
+  "hash": "cfff44653b99f6d1190ea8ce4f5db958",
+  "ativa": false
+ },
+ {
+  "hash": "ec61b8b83ea830fd168d90619828974a",
+  "ativa": false
+ },
+ {
+  "hash": "598d05ee2f52ea707bc1b466d79b2edc",
+  "ativa": false
+ },
+ {
+  "hash": "4dd4b2c2ee687c1840b530aa9ab0f75c",
+  "ativa": false
+ },
+ {
+  "hash": "8df3386e806d97dad9023b8969bcda19",
+  "ativa": false
+ },
+ {
+  "hash": "3ec9b1b85f39b02e36b68c7601ace887",
+  "ativa": false
+ },
+ {
+  "hash": "b51744177aa629768c54a6c986a3018a",
+  "ativa": false
+ },
+ {
+  "hash": "8c1560a5969d486986b0a91403ed0a09",
+  "ativa": false
+ },
+ {
+  "hash": "c93fb9b47c3d3e29407cbd408e2ac205",
+  "ativa": false
+ },
+ {
+  "hash": "b3226cd3b8a432307a97b3d247cbc526",
+  "ativa": false
+ },
+ {
+  "hash": "436cc5326c025594893ab8105efa479a",
+  "ativa": false
+ },
+ {
+  "hash": "c0ef0c0e46b78dc554ba735b2c3e7b95",
+  "ativa": false
+ },
+ {
+  "hash": "e5b28f42ceae364bcf0dcc4d011c49df",
+  "ativa": false
+ },
+ {
+  "hash": "ae4b8be81984e286bbaea2c0f3fb8105",
+  "ativa": false
+ },
+ {
+  "hash": "bd8cfa8bfb05198d70613955762a862d",
+  "ativa": false
+ },
+ {
+  "hash": "012d4f1e0b7ef1af024f240544c179e7",
+  "ativa": false
+ },
+ {
+  "hash": "0203f7dadb3d2c322d4d8ce16eade7a7",
+  "ativa": false
+ },
+ {
+  "hash": "d3f9cd73e4ea28df1435548c3b78cfe7",
+  "ativa": false
+ },
+ {
+  "hash": "74f1d2478185a52edc1824210ee633eb",
+  "ativa": false
+ },
+ {
+  "hash": "7bae097f2c04af9730bc5af63efb88f2",
+  "ativa": false
+ },
+ {
+  "hash": "de578025e5596d135f64fc0369f211a9",
+  "ativa": false
+ },
+ {
+  "hash": "c7e770c9541f52bc6ed03840312f1c5a",
+  "ativa": false
+ },
+ {
+  "hash": "3856b03dc162b0aec579158d4988b86b",
+  "ativa": false
+ },
+ {
+  "hash": "e7b28a03ee97136674e9c9d896c882c0",
+  "ativa": false
+ },
+ {
+  "hash": "7b7d53f0b9179c978c8d1b878f94566b",
+  "ativa": false
+ },
+ {
+  "hash": "c905a4944e2817d138d7edf229417cc4",
+  "ativa": false
+ },
+ {
+  "hash": "f8c1dfa35a906195877cb5c204137b04",
+  "ativa": false
+ },
+ {
+  "hash": "3b83b3a58a777c057cbddeb253b76e95",
+  "ativa": false
+ },
+ {
+  "hash": "48883810d331f5feb2f9e077633f823e",
+  "ativa": false
+ },
+ {
+  "hash": "91ec998ef9dca1d02805ad56792b8bb3",
+  "ativa": false
+ },
+ {
+  "hash": "ce624eb0b7c44ac17f49973e80336807",
+  "ativa": false
+ },
+ {
+  "hash": "d7d39f6b19eaaf89cb270cd9ea6e0435",
+  "ativa": false
+ },
+ {
+  "hash": "3159ebb8c4a3a7674b61dbef24afdef4",
+  "ativa": false
+ },
+ {
+  "hash": "8913f05ec55bcb073b8d04ddf38529c7",
+  "ativa": false
+ },
+ {
+  "hash": "fe586c2db96f0bb2e5b0450298941342",
+  "ativa": false
+ },
+ {
+  "hash": "fdec4ccf729796f7d86ceb0781e7cca5",
+  "ativa": false
+ },
+ {
+  "hash": "9632f5d632b6430b12329a2dca72b527",
+  "ativa": false
+ },
+ {
+  "hash": "7a3da3470adb500a5ac3151fc6f1a7de",
+  "ativa": false
+ },
+ {
+  "hash": "cc5e1f26db1680982ab923da60fb68cb",
+  "ativa": false
+ },
+ {
+  "hash": "579fe82a10f526da1efeed633a42b770",
+  "ativa": false
+ },
+ {
+  "hash": "644f534d23439e77761906da1bfa5fd8",
+  "ativa": false
+ },
+ {
+  "hash": "a0a2b94eac789ac072d551d68c3cf51d",
+  "ativa": false
+ },
+ {
+  "hash": "37af9496557c8daaddac65054097c3b8",
+  "ativa": false
+ },
+ {
+  "hash": "889694ff482740bfb1afe8e7820339f5",
+  "ativa": false
+ },
+ {
+  "hash": "8834ab919d24e8160c33ee4cdf37979c",
+  "ativa": false
+ },
+ {
+  "hash": "330841d47dc146e6bf2f47a1ac1a9589",
+  "ativa": false
+ },
+ {
+  "hash": "1882fbc3d5db9c123313e6d5ed5cb448",
+  "ativa": false
+ },
+ {
+  "hash": "ffd63c38f428d41ef1e9404f90b3594f",
+  "ativa": false
+ },
+ {
+  "hash": "ef8342ba035df67f193c1073c256a2dc",
+  "ativa": false
+ },
+ {
+  "hash": "ad872f56564c071028c04a5f074c5c08",
+  "ativa": false
+ },
+ {
+  "hash": "8d4e8233ec2f0fdc7778be5e48d3280a",
+  "ativa": false
+ },
+ {
+  "hash": "62e8fe8d31a12158668fe497c8cdfc53",
+  "ativa": false
+ },
+ {
+  "hash": "1f7e85a46f179e12837fdba97bdb5fef",
+  "ativa": false
+ },
+ {
+  "hash": "1c8a81cfd9116424ae67a7ee970a3a1d",
+  "ativa": false
+ },
+ {
+  "hash": "e8edb76105c06685b35eb5f2e452b296",
+  "ativa": false
+ },
+ {
+  "hash": "722f40fb967b2070a2ae7d72f1e5ef94",
+  "ativa": false
+ },
+ {
+  "hash": "3727c2e7d3dcc25b4439f36aece63219",
+  "ativa": false
+ },
+ {
+  "hash": "3c9f58b276c2479f513395ba7eddbd1a",
+  "ativa": false
+ },
+ {
+  "hash": "5d3208f7b23dcbfef82746363e81ab58",
+  "ativa": false
+ },
+ {
+  "hash": "b3e7e102c65d21c76458661d17579d95",
+  "ativa": false
+ },
+ {
+  "hash": "f94ed4e61899281b9324611fb4d06b88",
+  "ativa": false
+ },
+ {
+  "hash": "d598739d25345f8dc0667d67cc722779",
+  "ativa": false
+ },
+ {
+  "hash": "382a1f59186b38f496a6339c0b31a166",
+  "ativa": false
+ },
+ {
+  "hash": "17e34568c2e4f1a5ebd60116737a067e",
+  "ativa": false
+ },
+ {
+  "hash": "ccd04674e32779bd64b2e69a3f7e70b4",
+  "ativa": false
+ },
+ {
+  "hash": "2d3241598ca023ed6c40702c36ca82a4",
+  "ativa": false
+ },
+ {
+  "hash": "7313ecdd107b7ff522d55d817ad6e721",
+  "ativa": false
+ },
+ {
+  "hash": "f196ed1a7dc2288fb0c7cf975233d51a",
+  "ativa": false
+ },
+ {
+  "hash": "2a08d57e35556b964c1cf39d01ba66d1",
+  "ativa": false
+ },
+ {
+  "hash": "57efb3ae89471b74604e48e2fcb1ef7a",
+  "ativa": false
+ },
+ {
+  "hash": "283133bb91c7118518e867072e351106",
+  "ativa": false
+ },
+ {
+  "hash": "54687932409418ead565c01bf22d51b9",
+  "ativa": false
+ },
+ {
+  "hash": "b903bc6aecbc305da70c8197e3bf61c7",
+  "ativa": false
+ },
+ {
+  "hash": "63c33465532558b8d877d07ab061e5b6",
+  "ativa": false
+ },
+ {
+  "hash": "c00f69348adf0427c823e9f6e25ad680",
+  "ativa": false
+ },
+ {
+  "hash": "58335ee626cd2fd02eca8bfd8057b541",
+  "ativa": false
+ },
+ {
+  "hash": "dfdb85ddcff744f90f29ccbc8bebb119",
+  "ativa": false
+ },
+ {
+  "hash": "24fbb53c3ec7361ab0b6dcb92fb6c6a9",
+  "ativa": false
+ },
+ {
+  "hash": "a9413b2ef9c08028ce213d93987c2d76",
+  "ativa": false
+ },
+ {
+  "hash": "ed76d386b127be4442acba8adea48f1d",
+  "ativa": false
+ },
+ {
+  "hash": "d103ddd85f625a1a9c192d2cdf36f115",
+  "ativa": false
+ },
+ {
+  "hash": "ed27a7a6bba7a5d502b946861cb01aaa",
+  "ativa": false
+ },
+ {
+  "hash": "0882c647485fdb84c0f7cab3bba7272c",
+  "ativa": false
+ },
+ {
+  "hash": "c5a8dab9d6f87c83de3d51eceadb1104",
+  "ativa": false
+ },
+ {
+  "hash": "f43a1afeb3351d10942acb3b29c34929",
+  "ativa": false
+ },
+ {
+  "hash": "8e7d91be8e8087c373ecea170976d8a7",
+  "ativa": false
+ },
+ {
+  "hash": "1ccdd4e6764c8f44919421cf19dcbce5",
+  "ativa": false
+ },
+ {
+  "hash": "2a63cc5e1c6fe6a3276fb25f16217657",
+  "ativa": false
+ },
+ {
+  "hash": "1dc391df784d8eb7b3edb3d62a90adff",
+  "ativa": false
+ },
+ {
+  "hash": "3c16be4d83d0437366d77ab69126c79c",
+  "ativa": false
+ },
+ {
+  "hash": "9ad8ee2b5e841e214cfe7fad742d9c38",
+  "ativa": false
+ },
+ {
+  "hash": "64370d519d7e95e0d1a4a6143ca39175",
+  "ativa": false
+ },
+ {
+  "hash": "3ac49eaf16d93614d07b4576a50aa80e",
+  "ativa": false
+ },
+ {
+  "hash": "6340a416ef0b54d6e364ead8b2a6e8c6",
+  "ativa": false
+ },
+ {
+  "hash": "79ada436f3aa7c6f8370c69b27f09f5f",
+  "ativa": false
+ },
+ {
+  "hash": "6c96a0e880c41fb2a34e9159d52a85b9",
   "ativa": false
  },
  {
@@ -5918,123 +7652,141 @@
  {
   "hash": "8216acfe3dbef716d3da9729bcee8e91",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pela NBC TA 530, quanto menor o risco de amostragem que o auditor aceita, maior deve ser a amostra. O risco de amostragem pode ser reduzido, mas não eliminado (A); a definição da amostra considera a finalidade do procedimento e as características da população, não o orçamento (B); a escolha entre amostragem estatística e não estatística é questão de julgamento, não do tamanho (C); e todas as unidades devem ter chance de seleção (D)."
+  "explicacao": "Gabarito: E. Pela NBC TA 530, quanto menor o risco de amostragem que o auditor aceita, maior deve ser a amostra. O risco de amostragem pode ser reduzido, mas não eliminado (A); a definição da amostra considera a finalidade do procedimento e as características da população, não o orçamento (B); a escolha entre amostragem estatística e não estatística é questão de julgamento, não do tamanho (C); e todas as unidades devem ter chance de seleção (D).",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "010c674a76c2337d24811de89a9b1f85",
   "correta": 4,
-  "explicacao": "Gabarito: E. Nos testes de observância (testes de controle), o auditor verifica se os controles internos funcionam usando inspeção de registros, documentos e ativos, observação da execução dos procedimentos e investigação e confirmação junto a pessoas que conhecem as transações, dentro ou fora da entidade. As três técnicas descritas são aplicáveis."
+  "explicacao": "Gabarito: E. Nos testes de observância (testes de controle), o auditor verifica se os controles internos funcionam usando inspeção de registros, documentos e ativos, observação da execução dos procedimentos e investigação e confirmação junto a pessoas que conhecem as transações, dentro ou fora da entidade. As três técnicas descritas são aplicáveis.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "25dcd9a9811c4e256ab04b93c59b9224",
   "correta": 2,
-  "explicacao": "Gabarito: C. Pelas normas de auditoria interna (NBC TI 01), a informação obtida deve ser suficiente (factual e convincente), adequada (confiável, a melhor evidência alcançável), relevante (sustenta conclusões e recomendações) e útil (ajuda a entidade a atingir metas). Ser tempestiva, conservadora e livre de erros não é um desses atributos, o que torna C a exceção."
+  "explicacao": "Gabarito: C. Pelas normas de auditoria interna (NBC TI 01), a informação obtida deve ser suficiente (factual e convincente), adequada (confiável, a melhor evidência alcançável), relevante (sustenta conclusões e recomendações) e útil (ajuda a entidade a atingir metas). Ser tempestiva, conservadora e livre de erros não é um desses atributos, o que torna C a exceção.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "c88f6f95b3922498880edd183885fac9",
   "correta": 3,
-  "explicacao": "Gabarito: D. O objetivo da NBC TA 500 (R1) é que o auditor defina e execute procedimentos para obter evidência de auditoria apropriada e suficiente, que permita conclusões razoáveis para fundamentar a opinião. Suficiência é a medida da quantidade; adequação (apropriada) é a medida da qualidade, ou seja, relevância e confiabilidade."
+  "explicacao": "Gabarito: D. O objetivo da NBC TA 500 (R1) é que o auditor defina e execute procedimentos para obter evidência de auditoria apropriada e suficiente, que permita conclusões razoáveis para fundamentar a opinião. Suficiência é a medida da quantidade; adequação (apropriada) é a medida da qualidade, ou seja, relevância e confiabilidade.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "41e487470d34515ad30b8130e4cf9077",
   "correta": 2,
-  "explicacao": "Gabarito: C. Pela NBC TA 500 (R1), a indagação consiste em buscar informações com pessoas de dentro ou fora da entidade, e avaliar as respostas é parte integrante do processo. Ela é usada ao longo de toda a auditoria (B), pode ser formal ou informal, escrita ou verbal (A), pode trazer informação diferente da já obtida (D) e, sozinha, normalmente não fornece evidência suficiente sobre a ausência de distorção relevante (E)."
+  "explicacao": "Gabarito: C. Pela NBC TA 500 (R1), a indagação consiste em buscar informações com pessoas de dentro ou fora da entidade, e avaliar as respostas é parte integrante do processo. Ela é usada ao longo de toda a auditoria (B), pode ser formal ou informal, escrita ou verbal (A), pode trazer informação diferente da já obtida (D) e, sozinha, normalmente não fornece evidência suficiente sobre a ausência de distorção relevante (E).",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "9376a60a872ff4232fe2187aaffe4902",
   "correta": 0,
-  "explicacao": "Gabarito: A. Pela NBC TA 520, se os procedimentos analíticos revelam flutuações ou relações inconsistentes ou que diferem significativamente do esperado, o auditor deve investigá-las indagando a administração e obtendo evidência apropriada e relevante para as respostas, além de executar outros procedimentos quando necessário. As demais alternativas não descrevem essa exigência da norma."
+  "explicacao": "Gabarito: A. Pela NBC TA 520, se os procedimentos analíticos revelam flutuações ou relações inconsistentes ou que diferem significativamente do esperado, o auditor deve investigá-las indagando a administração e obtendo evidência apropriada e relevante para as respostas, além de executar outros procedimentos quando necessário. As demais alternativas não descrevem essa exigência da norma.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "671ad939a8d4ccaddef8401e4807bb3c",
   "correta": 3,
-  "explicacao": "Gabarito: D. No imobilizado, a vida útil e o valor residual são estimativas da administração que determinam a despesa de depreciação e, portanto, o resultado do período. Por envolverem julgamento e afetarem diretamente o lucro, merecem a maior atenção do auditor. Procedência, se o bem era novo ou usado, forma de pagamento e uso do caixa gerado (A, B, C, E) não afetam o cálculo do resultado da mesma forma."
+  "explicacao": "Gabarito: D. No imobilizado, a vida útil e o valor residual são estimativas da administração que determinam a despesa de depreciação e, portanto, o resultado do período. Por envolverem julgamento e afetarem diretamente o lucro, merecem a maior atenção do auditor. Procedência, se o bem era novo ou usado, forma de pagamento e uso do caixa gerado (A, B, C, E) não afetam o cálculo do resultado da mesma forma.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "9ba06b84811ded890a23b0637b239753",
   "correta": 1,
-  "explicacao": "Gabarito: B. A Demonstração do Valor Adicionado é exigida pela legislação brasileira (Lei 6.404/1976, art. 176, V, para companhias abertas), mas não pelas normas internacionais (IFRS). Por isso, no relatório sobre demonstrações em IFRS, o auditor a menciona em parágrafo de Outros Assuntos, como informação suplementar. A DRA e a DFC integram o conjunto completo exigido pelas normas internacionais."
+  "explicacao": "Gabarito: B. A Demonstração do Valor Adicionado é exigida pela legislação brasileira (Lei 6.404/1976, art. 176, V, para companhias abertas), mas não pelas normas internacionais (IFRS). Por isso, no relatório sobre demonstrações em IFRS, o auditor a menciona em parágrafo de Outros Assuntos, como informação suplementar. A DRA e a DFC integram o conjunto completo exigido pelas normas internacionais.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "9ebb0872ef5d5e9e06e25db4b2729f73",
   "correta": 1,
-  "explicacao": "Gabarito: B. A LC 105/2001 (art. 5º, § 1º) lista como operações financeiras, entre outras, os descontos de duplicatas e títulos de crédito, as aquisições e vendas de títulos de renda fixa ou variável, as operações de arrendamento mercantil e as transferências de moeda e valores para o exterior. A aquisição, por companhia aberta, de suas próprias ações não está nessa lista."
+  "explicacao": "Gabarito: B. A LC 105/2001 (art. 5º, § 1º) lista como operações financeiras, entre outras, os descontos de duplicatas e títulos de crédito, as aquisições e vendas de títulos de renda fixa ou variável, as operações de arrendamento mercantil e as transferências de moeda e valores para o exterior. A aquisição, por companhia aberta, de suas próprias ações não está nessa lista.",
+  "materia": "Controle Interno e Auditoria",
+  "assunto": "Auditoria"
  },
  {
   "hash": "b06173e0780eb62ad8454f97671a700b",
   "correta": 3,
   "explicacao": "Gabarito: D. A NBASP 140 (baseada na ISSAI 140) aponta como elementos de um sistema de controle de qualidade, entre outros, a responsabilidade da liderança, as exigências éticas, a aceitação e continuidade dos trabalhos, os recursos humanos, o desempenho das auditorias e o monitoramento. Das alternativas, só D combina dois desses elementos; tecnologia da informação e gestão de processos não estão na lista.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
  },
  {
   "hash": "5a2487931978752d8a5535d79fbc7999",
   "correta": 2,
   "explicacao": "Gabarito: C. Diante de inconsistências, o auditor deve obter evidências adicionais, com testes de detalhe e entrevistas, para concluir se representam distorções relevantes, mantendo o ceticismo profissional. Não deve ignorá-las (A), presumir fraude sem evidência para interromper o trabalho ou modificar a opinião (B, D), nem se apoiar no parecer de outro órgão sem trabalho próprio (E).",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "c4e7c1618fb810685ed4eb146d1197b7",
   "correta": 1,
   "explicacao": "Gabarito: B. A auditoria operacional (de desempenho) examina se programas, ações e organizações operam segundo os princípios de economicidade, eficiência e efetividade (e eficácia), analisa as causas dos desvios e faz recomendações de aperfeiçoamento (NBASP 300). A auditoria financeira opina sobre demonstrações (A), e a de conformidade verifica a aderência a normas (E).",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "d594e090334bec74c3a3e6ac5a9fd74e",
   "correta": 4,
   "explicacao": "Gabarito: E. No modelo de risco de auditoria, o risco final é o produto dos componentes: RA = RI × RC × RD. Como o risco inerente e o de controle existem independentemente do auditor, ele controla o risco de detecção, com a natureza, a época e a extensão dos procedimentos, para manter o risco de auditoria em nível aceitavelmente baixo.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "2da0d42ea7e767b73a903ed8f73a60cf",
   "correta": 2,
   "explicacao": "Gabarito: C. Uma auditoria eficiente baseada em risco define escopo e critérios a partir de normas legais e regulatórias aplicáveis e concentra o esforço nas áreas de maior materialidade e risco significativo. Critérios só internos (A), ignorar riscos inerentes e de detecção (B), revisar tudo sem considerar o risco (D) ou priorizar valores imateriais (E) contrariam a estratégia global de auditoria.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "b719924bcce4f6a69b21fe28eb4a8e8c",
   "correta": 0,
   "explicacao": "Gabarito: A. Pelas normas de auditoria (NBC TA 315 e equivalentes do setor público), os procedimentos de avaliação de riscos incluem indagações à administração e a outros, procedimentos analíticos e observação e inspeção. Testes substantivos, testes de controle, confirmações e testes de detalhe (B a E) são respostas aos riscos já avaliados.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "67c20a193d02f5ed5d674f789a29878e",
   "correta": 0,
   "explicacao": "Gabarito: A. A matriz de planejamento organiza, a partir do objetivo da auditoria, as questões de auditoria, os critérios, as informações requeridas e fontes, os procedimentos e os possíveis achados, considerando os riscos identificados. Das alternativas, a A reúne os elementos próprios da matriz; recursos humanos, cronograma e forma do relatório (B, C, E) são itens do plano de trabalho, e D mistura elementos da matriz com evidências, que pertencem à execução.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "e755926fc38faba60f295cbdfd686a6c",
   "correta": 1,
   "explicacao": "Gabarito: B. Circularização (confirmação externa) é o envio de pedido de confirmação diretamente pelo auditor a terceiros, como fornecedores e credores, com a resposta retornando diretamente a ele, sem passar pela entidade auditada. A conciliação compara fontes de dados (A); inspeção e observação examinam documentos, ativos ou processos (C, D, E).",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "9ec4e88f23a7c545da9ea875fd4c6fac",
   "correta": 4,
   "explicacao": "Gabarito: E. Procedimentos analíticos avaliam informações financeiras a partir de relações plausíveis entre dados, como as análises vertical e horizontal, índices e comparações com períodos anteriores e orçamentos. Recálculo, conciliação, reexecução e observação direta (A a D) são outros procedimentos de auditoria.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "6adbcae0c700b21b7e44e9298ec29bb3",
   "correta": 3,
   "explicacao": "Gabarito: D. A NBC TA 500 (R1) exige que o auditor execute procedimentos para obter evidência de auditoria apropriada e suficiente. Suficiência é a quantidade de evidência; adequação (apropriada) é a qualidade, que reúne relevância e confiabilidade. Por isso C descreve componentes da adequação, mas não o par exigido pela norma.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
   "hash": "bc1e400fe96a5b9c48952bcc74fed449",
   "correta": 4,
   "explicacao": "Gabarito: E. Pela NBC TA 230 (Documentação de Auditoria), o auditor documenta a natureza, a época e a extensão dos procedimentos executados, os resultados e a evidência obtida, e os assuntos significativos identificados durante a auditoria, com as conclusões a que chegou. Ao documentar os procedimentos, registra as características que identificam os itens ou assuntos testados. As três afirmativas estão corretas.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
@@ -7049,104 +8801,142 @@
  {
   "hash": "593bae362ab18d9415582cbd46f30041",
   "correta": 3,
-  "explicacao": "Gabarito: D. Custos são os gastos da produção; os do escritório e de vendas são despesas. Somando: matéria-prima 40.000 + salários da fábrica 50.000 + depreciação das máquinas 35.000 + gastos gerais da fábrica 32.000 = R$ 157.000. Salários administrativos, depreciação do escritório, gastos gerais do escritório, comissões e entregas são despesas do período."
+  "explicacao": "Gabarito: D. Custos são os gastos da produção; os do escritório e de vendas são despesas. Somando: matéria-prima 40.000 + salários da fábrica 50.000 + depreciação das máquinas 35.000 + gastos gerais da fábrica 32.000 = R$ 157.000. Salários administrativos, depreciação do escritório, gastos gerais do escritório, comissões e entregas são despesas do período.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "c7e7571792442e6c7174e1424145a294",
   "correta": 4,
-  "explicacao": "Gabarito: E. O custo-padrão corrente é a meta fixada para o próximo período considerando as deficiências que a empresa reconhecidamente não conseguirá eliminar no curto prazo (equipamentos, qualidade de materiais, mão de obra). O custo-padrão ideal considera a máxima eficiência e os melhores materiais (B, C); partir da média passada com ajustes (A) descreve o custo estimado."
+  "explicacao": "Gabarito: E. O custo-padrão corrente é a meta fixada para o próximo período considerando as deficiências que a empresa reconhecidamente não conseguirá eliminar no curto prazo (equipamentos, qualidade de materiais, mão de obra). O custo-padrão ideal considera a máxima eficiência e os melhores materiais (B, C); partir da média passada com ajustes (A) descreve o custo estimado.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "2b1d440f03d24c536e61592e558856d1",
   "correta": 4,
-  "explicacao": "Gabarito: E. Custo dos bonés: matéria-prima 20.000 + mão de obra direta 27.000 + custos indiretos rateados pela mão de obra (60.000 × 27.000/45.000 = 36.000) = R$ 83.000. Os chapéus ficam com 30.000 + 18.000 + 24.000 = R$ 72.000, fechando o total de R$ 155.000 gasto no mês."
+  "explicacao": "Gabarito: E. Custo dos bonés: matéria-prima 20.000 + mão de obra direta 27.000 + custos indiretos rateados pela mão de obra (60.000 × 27.000/45.000 = 36.000) = R$ 83.000. Os chapéus ficam com 30.000 + 18.000 + 24.000 = R$ 72.000, fechando o total de R$ 155.000 gasto no mês.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "bd25e9eab4474e2b18d8b27673e034cc",
   "correta": 2,
-  "explicacao": "Gabarito: C. A margem de contribuição unitária é 300 − 30 (comissão de 10%) − 50 = R$ 220. No ponto de equilíbrio financeiro excluem-se os gastos que não saem do caixa, como a depreciação da máquina (300.000/60 = 5.000 por mês). Os gastos fixos desembolsáveis são 80.000 + 40.000 = 120.000; 120.000 ÷ 220 = 545,45, ou seja, 546 unidades."
+  "explicacao": "Gabarito: C. A margem de contribuição unitária é 300 − 30 (comissão de 10%) − 50 = R$ 220. No ponto de equilíbrio financeiro excluem-se os gastos que não saem do caixa, como a depreciação da máquina (300.000/60 = 5.000 por mês). Os gastos fixos desembolsáveis são 80.000 + 40.000 = 120.000; 120.000 ÷ 220 = 545,45, ou seja, 546 unidades.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "a1994601685662260766a8b50922f6a6",
   "correta": 1,
-  "explicacao": "Gabarito: B. O grau de alavancagem operacional mede a variação percentual do lucro operacional para cada 1% de variação nas vendas: GAO = variação % do lucro ÷ variação % das vendas. Com GAO de 5, um aumento de 1% nas vendas aumenta o lucro em 5%, por causa dos custos fixos. Receita e caixa (A, C, E) não são a medida."
+  "explicacao": "Gabarito: B. O grau de alavancagem operacional mede a variação percentual do lucro operacional para cada 1% de variação nas vendas: GAO = variação % do lucro ÷ variação % das vendas. Com GAO de 5, um aumento de 1% nas vendas aumenta o lucro em 5%, por causa dos custos fixos. Receita e caixa (A, C, E) não são a medida.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "e61f943f69e0df20a31753ab62450b84",
   "correta": 0,
-  "explicacao": "Gabarito: A. A margem de contribuição unitária é 1.000 − 400 = R$ 600. Os gastos fixos são 90.000 + 30.000 = 120.000, e o ponto de equilíbrio é 120.000 ÷ 600 = 200 bicicletas. A margem de segurança é (vendas − ponto de equilíbrio) ÷ vendas = (240 − 200) ÷ 240 = 16,67%."
+  "explicacao": "Gabarito: A. A margem de contribuição unitária é 1.000 − 400 = R$ 600. Os gastos fixos são 90.000 + 30.000 = 120.000, e o ponto de equilíbrio é 120.000 ÷ 600 = 200 bicicletas. A margem de segurança é (vendas − ponto de equilíbrio) ÷ vendas = (240 − 200) ÷ 240 = 16,67%.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "6c39d7d7977e6994fee2d9c8d09b2479",
   "correta": 1,
-  "explicacao": "Gabarito: B. Custos estimados partem da média dos custos passados, ajustada pelas melhorias e expectativas para o futuro. O custo-padrão é mais rigoroso: é fixado com base técnica (engenharia de produção) para condições eficientes, como meta. Custos controláveis e não controláveis, ou por responsabilidade, classificam o custo pela autoridade do gestor sobre ele, não pela base de comparação."
+  "explicacao": "Gabarito: B. Custos estimados partem da média dos custos passados, ajustada pelas melhorias e expectativas para o futuro. O custo-padrão é mais rigoroso: é fixado com base técnica (engenharia de produção) para condições eficientes, como meta. Custos controláveis e não controláveis, ou por responsabilidade, classificam o custo pela autoridade do gestor sobre ele, não pela base de comparação.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "7cdc736ebb490a652bd133fe818e4708",
   "correta": 4,
-  "explicacao": "Gabarito: E. O custeio por absorção, que atribui aos produtos todos os custos de produção, fixos e variáveis, é o aceito pelos princípios contábeis e pela legislação societária (CPC 16) e também pelo Fisco para apurar o lucro tributável. O custeio variável é ferramenta gerencial, não aceito nas demonstrações oficiais nem para fins fiscais, e o custo-padrão é instrumento de controle."
+  "explicacao": "Gabarito: E. O custeio por absorção, que atribui aos produtos todos os custos de produção, fixos e variáveis, é o aceito pelos princípios contábeis e pela legislação societária (CPC 16) e também pelo Fisco para apurar o lucro tributável. O custeio variável é ferramenta gerencial, não aceito nas demonstrações oficiais nem para fins fiscais, e o custo-padrão é instrumento de controle.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "419c15c0da14cd938074793b31c71420",
   "correta": 3,
-  "explicacao": "Gabarito: D. Pela NBC TSP Estrutura Conceitual, os RCPGs atendem às necessidades COMUNS de informação dos usuários (de propósito geral), e não a necessidades específicas, por isso a primeira é falsa. São componentes centrais da transparência (segunda, verdadeira) e apoiam a prestação de contas e a tomada de decisão, embora seja improvável que forneçam todas as informações de que os usuários precisam (terceira, verdadeira)."
+  "explicacao": "Gabarito: D. Pela NBC TSP Estrutura Conceitual, os RCPGs atendem às necessidades COMUNS de informação dos usuários (de propósito geral), e não a necessidades específicas, por isso a primeira é falsa. São componentes centrais da transparência (segunda, verdadeira) e apoiam a prestação de contas e a tomada de decisão, embora seja improvável que forneçam todas as informações de que os usuários precisam (terceira, verdadeira).",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "33fa33659fd0adf84bec2ff1ef516a13",
   "correta": 0,
-  "explicacao": "Gabarito: A. Quando a entidade perde a influência significativa e descontinua o método da equivalência patrimonial, a participação remanescente que passa a ser ativo financeiro é mensurada ao valor justo naquela data (NBC TSP 18 – Investimento em Coligada e em Empreendimento Controlado em Conjunto). Esse valor justo é tratado como o valor de reconhecimento inicial do ativo financeiro; o valor contábil na data da mudança não é mantido."
+  "explicacao": "Gabarito: A. Quando a entidade perde a influência significativa e descontinua o método da equivalência patrimonial, a participação remanescente que passa a ser ativo financeiro é mensurada ao valor justo naquela data (NBC TSP 18 – Investimento em Coligada e em Empreendimento Controlado em Conjunto). Esse valor justo é tratado como o valor de reconhecimento inicial do ativo financeiro; o valor contábil na data da mudança não é mantido.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "54211a8793062814d3a17ff58b389218",
   "correta": 1,
-  "explicacao": "Gabarito: B. As carteiras são bens do imobilizado, e o pagamento à vista para adquiri-los é saída de caixa das atividades de investimento no período em que ocorreu, 2024, pelo valor efetivamente pago, R$ 50.000. O preço a prazo de R$ 60.000 é hipotético e não afeta a DFC, e o início do uso em 2025 não muda a data do desembolso."
+  "explicacao": "Gabarito: B. As carteiras são bens do imobilizado, e o pagamento à vista para adquiri-los é saída de caixa das atividades de investimento no período em que ocorreu, 2024, pelo valor efetivamente pago, R$ 50.000. O preço a prazo de R$ 60.000 é hipotético e não afeta a DFC, e o início do uso em 2025 não muda a data do desembolso.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "a0f75bc5db291a455f0f7189f4a2750a",
   "correta": 4,
-  "explicacao": "Gabarito: E. A entidade pode divulgar em notas explicativas, ainda que os valores não sejam relevantes, as circunstâncias que dão origem a itens de VPA e VPD, como a redução ao valor recuperável (impairment) e sua reversão, a reversão de provisões e as baixas de investimentos, entre outras listadas pelo MCASP para a DVP. Os três fatos estão nessa lista."
+  "explicacao": "Gabarito: E. A entidade pode divulgar em notas explicativas, ainda que os valores não sejam relevantes, as circunstâncias que dão origem a itens de VPA e VPD, como a redução ao valor recuperável (impairment) e sua reversão, a reversão de provisões e as baixas de investimentos, entre outras listadas pelo MCASP para a DVP. Os três fatos estão nessa lista.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "194a364a6728036969a3f1e9d30903b8",
   "correta": 4,
-  "explicacao": "Gabarito: E. A LRF, art. 50, VI, determina que a demonstração das variações patrimoniais dê destaque à origem e ao destino dos recursos provenientes da alienação de ativos, para controlar a regra do art. 44 (vedação de usar essa receita em despesa corrente). As operações inter e intragovernamentais, os passivos contingentes e as receitas e despesas previdenciárias aparecem em outros dispositivos (art. 50, III e IV)."
+  "explicacao": "Gabarito: E. A LRF, art. 50, VI, determina que a demonstração das variações patrimoniais dê destaque à origem e ao destino dos recursos provenientes da alienação de ativos, para controlar a regra do art. 44 (vedação de usar essa receita em despesa corrente). As operações inter e intragovernamentais, os passivos contingentes e as receitas e despesas previdenciárias aparecem em outros dispositivos (art. 50, III e IV).",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "dd91097c61b600d11f5d64fceb5ca0e5",
   "correta": 1,
-  "explicacao": "Gabarito: B. O RREO é publicado até 30 dias após o encerramento de cada bimestre (CF, art. 165, § 3º; LRF, art. 52), e os demonstrativos dos resultados primário e nominal o acompanham bimestralmente (art. 53, III). Os demonstrativos de receitas de operações de crédito e despesas de capital, da projeção atuarial e da alienação de ativos acompanham apenas o relatório do último bimestre (art. 53, § 1º)."
+  "explicacao": "Gabarito: B. O RREO é publicado até 30 dias após o encerramento de cada bimestre (CF, art. 165, § 3º; LRF, art. 52), e os demonstrativos dos resultados primário e nominal o acompanham bimestralmente (art. 53, III). Os demonstrativos de receitas de operações de crédito e despesas de capital, da projeção atuarial e da alienação de ativos acompanham apenas o relatório do último bimestre (art. 53, § 1º).",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "6f0e1d7f8f64df3646bb57392aa613d1",
   "correta": 2,
-  "explicacao": "Gabarito: C. Pelo MCASP, a dedução de receita orçamentária é o procedimento padrão para restituir receitas recebidas a maior ou indevidamente (I) e para registrar recursos que o ente arrecada mas que pertencem a outro ente, como as transferências constitucionais (III). A atualização monetária não é dedução da receita (II)."
+  "explicacao": "Gabarito: C. Pelo MCASP, a dedução de receita orçamentária é o procedimento padrão para restituir receitas recebidas a maior ou indevidamente (I) e para registrar recursos que o ente arrecada mas que pertencem a outro ente, como as transferências constitucionais (III). A atualização monetária não é dedução da receita (II).",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "fe9c9c697d51f09f5e48268c26a7d57f",
   "correta": 0,
-  "explicacao": "Gabarito: A. Pela NBC TSP 07 (propriedade para investimento), a entidade que mensura a propriedade pelo valor justo deve continuar a fazê-lo até a baixa ou mudança de uso, mesmo que transações comparáveis se tornem menos frequentes ou os preços de mercado fiquem menos disponíveis. Por isso o terreno segue mensurado pelo último valor justo, R$ 450.000, sem voltar ao custo."
+  "explicacao": "Gabarito: A. Pela NBC TSP 07 (propriedade para investimento), a entidade que mensura a propriedade pelo valor justo deve continuar a fazê-lo até a baixa ou mudança de uso, mesmo que transações comparáveis se tornem menos frequentes ou os preços de mercado fiquem menos disponíveis. Por isso o terreno segue mensurado pelo último valor justo, R$ 450.000, sem voltar ao custo.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "984f99e660b6e3f45a97ff9d3519689d",
   "correta": 3,
-  "explicacao": "Gabarito: D. Na análise de Porter, a liderança em custo protege a empresa contra a rivalidade: quando a concorrência reduz preços e consome as margens dos rivais, o produtor de menor custo ainda tem lucro. A escala pode dificultar a entrada, mas a assertiva B não descreve a vantagem do custo em si; a liderança em custo não garante lucro crescente (C) e combiná-la com foco não decorre da logística (E)."
+  "explicacao": "Gabarito: D. Na análise de Porter, a liderança em custo protege a empresa contra a rivalidade: quando a concorrência reduz preços e consome as margens dos rivais, o produtor de menor custo ainda tem lucro. A escala pode dificultar a entrada, mas a assertiva B não descreve a vantagem do custo em si; a liderança em custo não garante lucro crescente (C) e combiná-la com foco não decorre da logística (E).",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "2ed10f3605ee3848a1a79d6914874871",
   "correta": 2,
-  "explicacao": "Gabarito: C. Produzir internamente custa 15.000 + 3q, e comprar custa 6q. A indiferença ocorre em 15.000 + 3q = 6q, ou seja, q = 5.000 unidades. Acima disso, o custo fixo é diluído e a fabricação interna fica mais barata (economia de R$ 3,00 por unidade). Com as 1.500 unidades estimadas hoje, comprar do fornecedor é a opção econômica."
+  "explicacao": "Gabarito: C. Produzir internamente custa 15.000 + 3q, e comprar custa 6q. A indiferença ocorre em 15.000 + 3q = 6q, ou seja, q = 5.000 unidades. Acima disso, o custo fixo é diluído e a fabricação interna fica mais barata (economia de R$ 3,00 por unidade). Com as 1.500 unidades estimadas hoje, comprar do fornecedor é a opção econômica.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "d9c55a2baf8c0ccbb0ca0ace4716c01d",
   "correta": 3,
   "explicacao": "Gabarito: D. A margem de contribuição unitária é 0,60 − 0,40 = R$ 0,20. O ponto de equilíbrio contábil em quantidade é custos fixos ÷ margem: 6.000 ÷ 0,20 = 30.000 unidades. Em valor, 30.000 × R$ 0,60 = R$ 18.000. Nesse volume a receita cobre exatamente custos variáveis (R$ 12.000) e fixos (R$ 6.000).",
-  "materia": "Contabilidade de Custos",
+  "materia": "Contabilidade",
   "assunto": "Contabilidade de custos"
  },
  {
   "hash": "1c8f8d47504f6cb76c84e1f504a7df68",
   "correta": 4,
-  "explicacao": "Gabarito: E. Custo variável unitário padrão: 40 + 4 + 5 = R$ 49; real: 48 + 5 + 4,50 = R$ 57,50. A variação de volume é (2.400 − 2.000) × 49 = R$ 19.600 desfavorável (mais unidades, mais custo). A variação de preço, englobando a mista, é (57,50 − 49) × 2.400 = R$ 20.400 desfavorável. Somadas, explicam a diferença total de R$ 40.000."
+  "explicacao": "Gabarito: E. Custo variável unitário padrão: 40 + 4 + 5 = R$ 49; real: 48 + 5 + 4,50 = R$ 57,50. A variação de volume é (2.400 − 2.000) × 49 = R$ 19.600 desfavorável (mais unidades, mais custo). A variação de preço, englobando a mista, é (57,50 − 49) × 2.400 = R$ 20.400 desfavorável. Somadas, explicam a diferença total de R$ 40.000.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade de custos"
  },
  {
   "hash": "2b4b2cff27f31d7838ff25a231e738f7",
@@ -11952,7 +13742,7 @@
   "hash": "e86ceec56e70102b23d6abb07ef74430",
   "correta": 1,
   "explicacao": "Gabarito: B. Invalidada a demissão por sentença judicial, o servidor estável é reintegrado ao cargo, com ressarcimento de todas as vantagens e contagem do tempo de serviço (art. 41, § 2º, da CF) (B). Reversão é o retorno do aposentado; aproveitamento, do servidor em disponibilidade; recondução, o retorno ao cargo anterior.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
@@ -12795,28 +14585,28 @@
   "hash": "101e5e99bb56d826d8bb79475555cc7a",
   "correta": 2,
   "explicacao": "Gabarito: C. Na etapa de planejamento, os auditores estabelecem claramente os termos da auditoria (I) e obtêm entendimento da entidade ou do programa auditado (II). Avaliar a evidência e tirar conclusões (III) pertence à fase de execução e conclusão (C).",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
  },
  {
   "hash": "a3f386a7d589f0e6f361e36e25a7f950",
   "correta": 3,
   "explicacao": "Gabarito: D. Pelos princípios fundamentais de auditoria do setor público (NBASP 100/ISSAI 100), no trabalho de relatório direto o próprio auditor mede ou avalia o objeto e apresenta, no relatório, os objetivos, a abordagem, os achados, as conclusões e eventuais recomendações (D). Na certificação (atestação), a responsável apresenta a informação e o auditor a avalia.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
  },
  {
   "hash": "53ed8165b792b22e953d3c2c4c85e6f0",
   "correta": 0,
   "explicacao": "Gabarito: A. A documentação de auditoria deve incluir a estratégia e o plano de auditoria (I), ser suficientemente detalhada para que um auditor experiente, sem conhecimento prévio, entenda a natureza, a época, o escopo e os resultados dos procedimentos (II), e registrar os procedimentos, a evidência e o apoio à comunicação dos resultados (III) (A).",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
  },
  {
   "hash": "bb124d360835b25c2e8747a982b7aaf8",
   "correta": 4,
   "explicacao": "Gabarito: E. Identificar e avaliar os riscos de fraude relevantes para os objetivos da auditoria é orientação da fase de planejamento (E). Executar procedimentos e obter evidência (A), avaliar a evidência e concluir (D), elaborar o relatório (B) e decidir sobre a opinião (C) pertencem às fases seguintes.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
  },
  {
@@ -12844,7 +14634,7 @@
   "hash": "387926ed12149cf7a6d6db3fa03dcf1e",
   "correta": 0,
   "explicacao": "Gabarito: A. Na NBASP 12 (valor e benefícios dos Tribunais de Contas), o princípio de assegurar transparência e accountability inclui que o tribunal gerencie suas operações com economicidade, eficiência, efetividade e conformidade com as leis e informe publicamente sobre isso (A).",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental (NBASP)"
  },
  {
@@ -13438,56 +15228,56 @@
   "hash": "34a9a313a873636cd9cae3da0e77ca19",
   "correta": 3,
   "explicacao": "Gabarito: D. A LC estadual 620/2011, Lei Orgânica da PGE-RO, prevê que o Procurador-Geral do Estado é escolhido e nomeado pelo Governador entre integrantes estáveis da carreira de Procurador do Estado, sem formação de lista tríplice ou sêxtupla pela carreira ou pelo Conselho Superior. As demais alternativas inventam etapas de eleição que a lei não prevê.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "86dc5215b18ab72afdfe3423ba805dd9",
   "correta": 4,
   "explicacao": "Gabarito: E. Pela LC estadual 620/2011, compete ao Conselho Superior da PGE-RO julgar os processos administrativos disciplinares instaurados contra Procuradores do Estado, encaminhando a deliberação ao Procurador-Geral para aplicação da penalidade ou arquivamento, ressalvados os casos de competência do Governador. Organizar assentamentos e acompanhar o estágio probatório são atribuições ligadas à Corregedoria, e nomear e propor nulidade de atos cabem ao Procurador-Geral.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "153a953bc58881b893f7ba716363e764",
   "correta": 4,
   "explicacao": "Gabarito: E. A LC estadual 620/2011 gradua a competência disciplinar conforme a gravidade da pena: a advertência é aplicada pelo Corregedor-Geral, a repreensão pelo Procurador-Geral do Estado e a demissão pelo Governador do Estado, autoridade que nomeia os Procuradores. Por isso a sequência correta é Corregedor-Geral, Procurador-Geral e Governador.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "2cec96ecfbabd06c7b35202c1e12640a",
   "correta": 1,
   "explicacao": "Gabarito: B. Entre as atribuições do Procurador-Geral do Estado previstas na LC estadual 620/2011 está avocar a defesa de entidade da Administração Indireta, de acordo com o interesse público. Publicar estatísticas, apresentar dados dos trabalhos dos Procuradores e atuar nos procedimentos disciplinares são atribuições de outros órgãos da PGE-RO, como a Corregedoria e o Conselho Superior.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "c95d7cc1494d9fa10d9f5318d880d02d",
   "correta": 2,
   "explicacao": "Gabarito: C. Pela LC estadual 620/2011, o Conselho Superior da PGE-RO é presidido pelo Procurador-Geral e tem como membros natos o Procurador-Geral Adjunto, o Corregedor-Geral e o Presidente da Associação dos Procuradores do Estado, além de sete membros da Classe Especial eleitos pelos pares, por escrutínio secreto, para mandato de dois anos.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "de34ad8236b69e24f34681263b6843cf",
   "correta": 3,
   "explicacao": "Gabarito: D. Na estrutura da PGE-RO (LC estadual 620/2011), a Procuradoria de Controle dos Direitos do Servidor tem atribuição consultiva: opinar nos processos administrativos disciplinares de servidores públicos e agentes militares em que houver recurso ao Governador do Estado. A representação judicial do Estado nas ações movidas por servidores cabe a outras procuradorias setoriais.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "4e354121f727c167f6e0853c3a1bdd3d",
   "correta": 4,
   "explicacao": "Gabarito: E. A LC estadual 620/2011 concede ao Procurador do Estado licença-paternidade de cinco dias consecutivos, pelo nascimento ou adoção de filho, mediante apresentação da certidão. As demais alternativas alteram prazos e condições das licenças: a licença para tratar de interesse particular, por exemplo, é sem remuneração, e a licença-prêmio não é de um mês por triênio.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
   "hash": "3903957bfe2ed41374a4bcb09b84b3dc",
   "correta": 3,
   "explicacao": "Gabarito: D. Pela LC estadual 620/2011, a incontinência pública e escandalosa no exercício das funções, como a conduta indecorosa praticada no expediente e na repartição, com repercussão pública, sujeita o Procurador à suspensão, que não excederá noventa dias. Advertência e repreensão destinam-se a faltas leves, e exoneração não é penalidade disciplinar.",
-  "materia": "Legislação Estadual de Rondônia",
+  "materia": "Legislação Estadual",
   "assunto": "LC 620/2011 (Lei Orgânica da PGE-RO)"
  },
  {
@@ -14215,7 +16005,7 @@
   "hash": "0d7527298194c76376ef50a748eff3e5",
   "correta": 0,
   "explicacao": "Gabarito: A. No ciclo de auditoria do setor público (ISSAI 100 e NBASP): no planejamento, estabelecem-se os termos da auditoria e faz-se a avaliação de risco ou análise do problema (II); na execução, realizam-se os procedimentos planejados para obter evidências e avaliam-se as evidências para extrair conclusões (I); e, no relatório e monitoramento, elabora-se o relatório e acompanham-se as questões relatadas (III). Sequência: III – I – II – II – I – III.",
-  "materia": "Auditoria",
+  "materia": "Controle Interno e Auditoria",
   "assunto": "Auditoria governamental"
  },
  {
@@ -25164,53 +26954,73 @@
  {
   "hash": "9b3b14134dcd9d595c2b5cdf99f4cb52",
   "correta": 1,
-  "explicacao": "Gabarito: B. A Estrutura Conceitual do setor público aponta que os usuários precisam de informações para avaliar, entre outros pontos, se a entidade prestou serviços de forma eficiente e eficaz, se a capacidade de prestar serviços melhorou ou piorou, se os recursos disponíveis bastam para gastos futuros e se a carga tributária futura mudou. A comparação da qualidade com outras entidades não está entre essas questões."
+  "explicacao": "Gabarito: B. A Estrutura Conceitual do setor público aponta que os usuários precisam de informações para avaliar, entre outros pontos, se a entidade prestou serviços de forma eficiente e eficaz, se a capacidade de prestar serviços melhorou ou piorou, se os recursos disponíveis bastam para gastos futuros e se a carga tributária futura mudou. A comparação da qualidade com outras entidades não está entre essas questões.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "165c4ff9f3334d463ee3f4fbbe214e9f",
   "correta": 2,
-  "explicacao": "Gabarito: C. Na NBC TSP Estrutura Conceitual, o preço presumido é o montante que a entidade racionalmente aceitaria em troca da assunção de um passivo existente. O custo de cumprimento é o custo de liquidar a obrigação, e o custo de liberação é o valor para se livrar imediatamente dela. Custo histórico e valor de mercado são outras bases."
+  "explicacao": "Gabarito: C. Na NBC TSP Estrutura Conceitual, o preço presumido é o montante que a entidade racionalmente aceitaria em troca da assunção de um passivo existente. O custo de cumprimento é o custo de liquidar a obrigação, e o custo de liberação é o valor para se livrar imediatamente dela. Custo histórico e valor de mercado são outras bases.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "a3d8ca90bb6449a2ab0447d58c7c6ee0",
   "correta": 4,
-  "explicacao": "Gabarito: E. Promessa de campanha não gera obrigação presente da entidade nem decorre de evento passado que a vincule. Não há passivo nem despesa a reconhecer, nem durante a campanha nem na posse. Se houver construção, os gastos serão registrados quando ocorrerem os fatos geradores."
+  "explicacao": "Gabarito: E. Promessa de campanha não gera obrigação presente da entidade nem decorre de evento passado que a vincule. Não há passivo nem despesa a reconhecer, nem durante a campanha nem na posse. Se houver construção, os gastos serão registrados quando ocorrerem os fatos geradores.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "9a33bf69ea97c7a7831374f9e56b8ba2",
   "correta": 3,
-  "explicacao": "Gabarito: D. A NBC TSP 11 admite que, em circunstâncias excepcionais, a entidade altere a data-base de apresentação, por exemplo para alinhar o período contábil ao ciclo orçamentário, divulgando a razão e o fato de os valores não serem comparáveis. As demonstrações são, no mínimo, anuais, e sua utilidade diminui se não forem disponibilizadas em prazo razoável."
+  "explicacao": "Gabarito: D. A NBC TSP 11 admite que, em circunstâncias excepcionais, a entidade altere a data-base de apresentação, por exemplo para alinhar o período contábil ao ciclo orçamentário, divulgando a razão e o fato de os valores não serem comparáveis. As demonstrações são, no mínimo, anuais, e sua utilidade diminui se não forem disponibilizadas em prazo razoável.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "acf82da168cd32ad7b2c29c22d35fdbb",
   "correta": 0,
-  "explicacao": "Gabarito: A. Pela NBC TSP 11, a regra é separar ativos e passivos em circulantes e não circulantes, exceto quando a apresentação por liquidez proporcionar informação fidedigna e mais relevante, como em instituições financeiras. Nesse caso, ativos e passivos são apresentados em ordem crescente ou decrescente de liquidez."
+  "explicacao": "Gabarito: A. Pela NBC TSP 11, a regra é separar ativos e passivos em circulantes e não circulantes, exceto quando a apresentação por liquidez proporcionar informação fidedigna e mais relevante, como em instituições financeiras. Nesse caso, ativos e passivos são apresentados em ordem crescente ou decrescente de liquidez.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "33849de6ae7408db7625c906cfedad8c",
   "correta": 3,
-  "explicacao": "Gabarito: D. As atividades de financiamento envolvem a captação e a amortização de recursos de terceiros e do capital. Recebimentos de caixa pela emissão de debêntures, notas promissórias e títulos, e por empréstimos contraídos, são entradas de financiamento. O pagamento do arrendamento é saída de financiamento, e a venda de instrumentos de outras entidades e o recebimento de empréstimos concedidos são atividades de investimento."
+  "explicacao": "Gabarito: D. As atividades de financiamento envolvem a captação e a amortização de recursos de terceiros e do capital. Recebimentos de caixa pela emissão de debêntures, notas promissórias e títulos, e por empréstimos contraídos, são entradas de financiamento. O pagamento do arrendamento é saída de financiamento, e a venda de instrumentos de outras entidades e o recebimento de empréstimos concedidos são atividades de investimento.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "b1f8049f0405ce94e0abf1d73be5e163",
   "correta": 2,
   "explicacao": "Gabarito: C. O PCASP trouxe a segregação entre informações orçamentárias e patrimoniais e o registro de procedimentos contábeis alinhados às normas internacionais. Os fatos que afetam o patrimônio são registrados pelo regime de competência, não pelo de caixa, e por isso o item II está errado.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública",
   "enunciado": "De acordo com o MCASP, o Plano de Contas aplicado ao Setor Público (PCASP) representa uma das maiores conquistas da contabilidade aplicada ao setor público. Em relação às inovações proporcionadas pelo PCASP, analise os itens a seguir. I. A segregação das informações orçamentárias e patrimoniais. II. O registro dos fatos que afetam o patrimônio público segundo o regime de caixa. III. O registro de procedimentos contábeis gerais em observância às normas internacionais. Está correto o que se afirma em"
  },
  {
   "hash": "07b7fea93ff87afccc3a18ca6ce59e8e",
   "correta": 0,
-  "explicacao": "Gabarito: A. O PCASP tem oito classes: 1 e 2 (ativo e passivo/PL) e 3 e 4 (VPD e VPA) são de natureza patrimonial; 5 e 6 (controles da aprovação e da execução do planejamento e orçamento) são orçamentárias; e 7 e 8 (controles devedores e controles credores) são de controle."
+  "explicacao": "Gabarito: A. O PCASP tem oito classes: 1 e 2 (ativo e passivo/PL) e 3 e 4 (VPD e VPA) são de natureza patrimonial; 5 e 6 (controles da aprovação e da execução do planejamento e orçamento) são orçamentárias; e 7 e 8 (controles devedores e controles credores) são de controle.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "1743ed05270c5ed0f1ea62a3c6d8552c",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pela NBC TSP 13, quando o orçamento e as demonstrações não são elaborados em base comparável e o orçamento adota o regime de competência, os valores realizados em base comparável devem ser conciliados com os das demonstrações quanto às receitas totais, às despesas totais e aos fluxos de caixa líquidos das atividades operacionais, de investimento e de financiamento."
+  "explicacao": "Gabarito: E. Pela NBC TSP 13, quando o orçamento e as demonstrações não são elaborados em base comparável e o orçamento adota o regime de competência, os valores realizados em base comparável devem ser conciliados com os das demonstrações quanto às receitas totais, às despesas totais e aos fluxos de caixa líquidos das atividades operacionais, de investimento e de financiamento.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "2e8ec7a7862cf00c2cf13ed7cf4db007",
   "correta": 1,
-  "explicacao": "Gabarito: B. Pela NBC T 16.11, os principais objetos de custo são identificados a partir de informações dos subsistemas orçamentário e patrimonial: o orçamentário fornece os programas e ações, e o patrimonial, os bens e serviços consumidos. Os subsistemas monetário, financeiro ou econômico não são os indicados pela norma."
+  "explicacao": "Gabarito: B. Pela NBC T 16.11, os principais objetos de custo são identificados a partir de informações dos subsistemas orçamentário e patrimonial: o orçamentário fornece os programas e ações, e o patrimonial, os bens e serviços consumidos. Os subsistemas monetário, financeiro ou econômico não são os indicados pela norma.",
+  "materia": "Contabilidade",
+  "assunto": "Contabilidade pública"
  },
  {
   "hash": "e74a26a4244ddc247e8b474eeb3f5e9e",
@@ -26362,7 +28172,9 @@
  {
   "hash": "75032e3a8f080b7894dc36496605d051",
   "correta": 4,
-  "explicacao": "Gabarito: E. Operações intraorçamentárias são as realizadas entre órgãos e entidades que integram os orçamentos fiscal e da seguridade social do mesmo ente. Se um Estado contrata a ENAP, entidade federal, a operação envolve entes diferentes e não é intraorçamentária. As demais ocorrem dentro do mesmo ente: contribuição patronal ao RPPS, tributos pagos por estatal dependente, autarquia federal que paga a Imprensa Nacional e Câmara que contrata fundação federal."
+  "explicacao": "Gabarito: E. Operações intraorçamentárias são as realizadas entre órgãos e entidades que integram os orçamentos fiscal e da seguridade social do mesmo ente. Se um Estado contrata a ENAP, entidade federal, a operação envolve entes diferentes e não é intraorçamentária. As demais ocorrem dentro do mesmo ente: contribuição patronal ao RPPS, tributos pagos por estatal dependente, autarquia federal que paga a Imprensa Nacional e Câmara que contrata fundação federal.",
+  "materia": "Contabilidade",
+  "assunto": "MCASP"
  },
  {
   "hash": "ed1cbbc680a78318a0a476b7c58ce55a",
@@ -29589,5 +31401,1290 @@
   "hash": "51444f8a970eeb7c6d39ecaa2b163b20",
   "correta": 3,
   "explicacao": "Gabarito: D. Há simulação quando os instrumentos contêm declaração não verdadeira, como o preço inferior ao efetivamente pago, combinado pelas partes para pagar menos tributo (CC, art. 167, § 1º, II). O negócio simulado é nulo, mas subsiste o que se dissimulou, se válido na substância e na forma: a compra e venda pelo preço real. O Fisco pode lançar a diferença de ofício (CTN, art. 149, VII)."
+ },
+ {
+  "hash": "b254909b405194b2bfc71eb064a45018",
+  "materia": "Direito Constitucional",
+  "assunto": "Segurança pública na Constituição"
+ },
+ {
+  "hash": "f665642b19dafc6d4f2fb0e5c0cdb52b",
+  "materia": "Direito Administrativo",
+  "assunto": "Princípios da Administração Pública"
+ },
+ {
+  "hash": "f0eb7d7f9034b83c98d6a7c565d07bb4",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
+ },
+ {
+  "hash": "44159a421c256b700ba816ab5fbd6111",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "81ab298d29d8ee3dd90712dec575f448",
+  "materia": "História do Amazonas",
+  "assunto": "Colonização e drogas do sertão"
+ },
+ {
+  "hash": "505b3cc06c5c82dc7bf37738cf6bad95",
+  "materia": "História do Amazonas",
+  "assunto": "Zona Franca de Manaus"
+ },
+ {
+  "hash": "56dfb6d15b3324e17fb4757e3284d379",
+  "materia": "História do Amazonas",
+  "assunto": "Colonização e drogas do sertão"
+ },
+ {
+  "hash": "c21cf82db5c5e5bdf02682ef8104c685",
+  "materia": "História do Amazonas",
+  "assunto": "Cabanagem"
+ },
+ {
+  "hash": "1bbb7e9385453e169114af59ae2a1f78",
+  "materia": "História do Amazonas",
+  "assunto": "Clube da Madrugada"
+ },
+ {
+  "hash": "710854fb55a4311db6dfd5adc23f2748",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos"
+ },
+ {
+  "hash": "2ed3533d804b17531df7575131705fbf",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "d1df30f7cc42e5d3ef18b7d564cea172",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas"
+ },
+ {
+  "hash": "8ecc6f76d2276270da0ff9288e30aa0c",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração"
+ },
+ {
+  "hash": "f93d3d2fb7fe9a5e2ac4c9ba6b3a5910",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas"
+ },
+ {
+  "hash": "ced573fff19914779c2b0a04c7c61652",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional"
+ },
+ {
+  "hash": "09f2d20ecd289be3af6359756ff65e51",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico"
+ },
+ {
+  "hash": "aae7e1e3337da50c18a0360783246e84",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "c5630fa6612c8b3aa62f2a834b3f405c",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "213fbcaa2bf91b8f9c4f4fc5b2359ec2",
+  "materia": "Administração Geral",
+  "assunto": "Comunicação"
+ },
+ {
+  "hash": "f0c8e8a69a01896df4cf970e08412cbc",
+  "materia": "Contabilidade",
+  "assunto": "Patrimônio"
+ },
+ {
+  "hash": "f177f4eacbe140a7bec328f97702f468",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental"
+ },
+ {
+  "hash": "e359acc16d4bb1ee0c1a571aaa1d7a60",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial"
+ },
+ {
+  "hash": "26421288b78682eb6195948bfae815b9",
+  "materia": "Contabilidade",
+  "assunto": "Estrutura conceitual"
+ },
+ {
+  "hash": "13346c7562c539d33b685243ea9d3e61",
+  "materia": "Contabilidade",
+  "assunto": "Depreciação"
+ },
+ {
+  "hash": "9e10b7cbfb8941e03ba16f744474df53",
+  "materia": "Contabilidade",
+  "assunto": "DRE"
+ },
+ {
+  "hash": "9dac184b7ed8eb0ed0e6ae7fed8cd981",
+  "materia": "Contabilidade",
+  "assunto": "Fluxo de caixa"
+ },
+ {
+  "hash": "9d5ceef482a605cab0963f1a0251ae08",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial"
+ },
+ {
+  "hash": "bb220576dabe75934aeaefde42299efa",
+  "materia": "Contabilidade",
+  "assunto": "Estrutura conceitual"
+ },
+ {
+  "hash": "3ab1f24a12f0e2a29d65a411f81981cd",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "599dce40811a23610c8a4a4976a2c783",
+  "materia": "Direito Processual Penal",
+  "assunto": "Ação penal"
+ },
+ {
+  "hash": "91f08c6005ad6368c461bebd88f15b82",
+  "materia": "Direito Penal",
+  "assunto": "Imputabilidade"
+ },
+ {
+  "hash": "7101d5354caf561f92c492468af1afee",
+  "materia": "Direito Penal",
+  "assunto": "Penas e dosimetria"
+ },
+ {
+  "hash": "a2df0697ea51d39f726c77a63bd55e64",
+  "materia": "Direito Penal",
+  "assunto": "Penas e dosimetria"
+ },
+ {
+  "hash": "90b6c6cf505745a2483644c17d84cae3",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "d20a734bf913bbb0cf6215045229b8b9",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a dignidade sexual"
+ },
+ {
+  "hash": "54189ba6e79cb8f4a46f1e25bbb157f0",
+  "materia": "Direito Penal",
+  "assunto": "Extinção da punibilidade"
+ },
+ {
+  "hash": "e5ffcb5151ac1d3f6e417f7fddf11acd",
+  "materia": "Direito Penal",
+  "assunto": "Penas e dosimetria"
+ },
+ {
+  "hash": "4a412f145635d8dd83b08f3ec09d50e6",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a saúde pública"
+ },
+ {
+  "hash": "c9dc80e223a4bb30856cee775299f509",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
+ },
+ {
+  "hash": "603198f7dd10f5174eb81a3fc347b145",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
+ },
+ {
+  "hash": "15090b61b4f2a22ac896834ec73c1cf7",
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e cautelares"
+ },
+ {
+  "hash": "eb7865891fa6f76a034aeb2c252fe618",
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e cautelares"
+ },
+ {
+  "hash": "9dd0be06a0a92e93eb4e359fd6ca4d29",
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
+ },
+ {
+  "hash": "bea262cce769600166a74ee76d58f479",
+  "materia": "Direito Penal",
+  "assunto": "Aplicação da lei penal"
+ },
+ {
+  "hash": "f1afb8f8f81a4e29576427458eb70b05",
+  "materia": "Direito Penal",
+  "assunto": "Aplicação da lei penal"
+ },
+ {
+  "hash": "158b48e7a2919d3067f3ea5b57ea700a",
+  "materia": "Direito Penal",
+  "assunto": "Aplicação da lei penal"
+ },
+ {
+  "hash": "ddb3b9833e93cbbc2e4d37b155cba266",
+  "materia": "Direito Penal",
+  "assunto": "Crime: tentativa"
+ },
+ {
+  "hash": "ad3825322a6a232fb52b4d1b0b1a27b6",
+  "materia": "Direito Penal",
+  "assunto": "Arrependimento posterior"
+ },
+ {
+  "hash": "b9528c045f2b75e9271b7c9da92f7980",
+  "materia": "Direito Penal",
+  "assunto": "Crime impossível"
+ },
+ {
+  "hash": "5b6b358941056fd37a8f72d3cc3c8131",
+  "materia": "Direito Penal",
+  "assunto": "Erro de tipo"
+ },
+ {
+  "hash": "de966711aedd111ccd409296052d3e17",
+  "materia": "Direito Penal",
+  "assunto": "Excludentes de ilicitude"
+ },
+ {
+  "hash": "47de4c57f110907200daaf14d5f67bf2",
+  "materia": "Direito Penal",
+  "assunto": "Imputabilidade penal"
+ },
+ {
+  "hash": "98d5babe45bb0a08d2552b4d869467ad",
+  "materia": "Direito Penal",
+  "assunto": "Imputabilidade penal"
+ },
+ {
+  "hash": "ab1f803fe6b35cd299a1a81ce05a4cb9",
+  "materia": "Direito Penal",
+  "assunto": "Concurso de pessoas"
+ },
+ {
+  "hash": "d5b5bba6d592f9b9e26ad8a48e8d061c",
+  "materia": "Direito Penal",
+  "assunto": "Penas: substituição por restritivas de direitos"
+ },
+ {
+  "hash": "e9ecc5cd6643babf5437bf03bc92ec0d",
+  "materia": "Direito Penal",
+  "assunto": "Dosimetria da pena"
+ },
+ {
+  "hash": "73ff418adb0329d5b91fbfcedca69de5",
+  "materia": "Direito Penal",
+  "assunto": "Extinção da punibilidade"
+ },
+ {
+  "hash": "593c89c66df6d50a22f09f9a4e1fa4fd",
+  "materia": "Direito Penal",
+  "assunto": "Prescrição penal"
+ },
+ {
+  "hash": "b7bd13fbf0a48501e9eb91b494b8dca7",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "73a4ddc749eb38ff6d0d4856b066b742",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "d16f7028db48f165cbd016fe68277a3a",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
+ },
+ {
+  "hash": "e8617732679875fa51fa3888f2186c65",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
+ },
+ {
+  "hash": "7a5cd122790ad79997a2e1532010088d",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
+ },
+ {
+  "hash": "ca5cda2959cc76ba906c11e64579fbb2",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a dignidade sexual"
+ },
+ {
+  "hash": "0d3d77a9409f32075877848ac0a6102e",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "f61813ba67211c70a36043bce6888521",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "0740db12099aeb750e5e5ce8e03f7c10",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "e73347981d2362b945ce69d51aaf1dcf",
+  "materia": "Legislação Penal Especial",
+  "assunto": "Estatuto do Desarmamento"
+ },
+ {
+  "hash": "7916b88791d574f3de6574498b93cc99",
+  "materia": "Legislação Penal Especial",
+  "assunto": "Estatuto do Desarmamento"
+ },
+ {
+  "hash": "3cf145119556fd95ac696bd3bf107464",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
+ },
+ {
+  "hash": "1d6b1e444c90d43018a260a5e63aa41f",
+  "materia": "Direito Processual Penal",
+  "assunto": "Ação penal"
+ },
+ {
+  "hash": "a1e3591fa59990c6a94d026e620c13be",
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
+ },
+ {
+  "hash": "e25c349e0155382fa91f5164bc9f4a84",
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
+ },
+ {
+  "hash": "48da3c6e5dc0208607afeebf3e156eb3",
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
+ },
+ {
+  "hash": "fcf0f1d1e3fc3946de990e07dc2b6544",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração – Administração Científica"
+ },
+ {
+  "hash": "2968a99f2a098b5f69ad02efe87f86b7",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração – princípios de Fayol"
+ },
+ {
+  "hash": "46edd4c156465543fdf494891fe859d5",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração – Teoria da Burocracia"
+ },
+ {
+  "hash": "f922ff168375d4fbab51454bb1b31898",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração – Escola das Relações Humanas"
+ },
+ {
+  "hash": "ec4722ae4b599f232b30994d745cf396",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração – Teoria Sistêmica"
+ },
+ {
+  "hash": "19b7613bca1716620c921f2bfbd3ea27",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração – Teoria Contingencial"
+ },
+ {
+  "hash": "a2a74d18ccac09856d23ebf9427bd0e9",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas – planejamento"
+ },
+ {
+  "hash": "c5ae65201e6b7884f94fedcc874bb564",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas – organização"
+ },
+ {
+  "hash": "8c59f7accf62848332af47f0c4f1d79f",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas – direção"
+ },
+ {
+  "hash": "bf520b0fff22611da66ce98b2ef10fcb",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas – etapas do controle"
+ },
+ {
+  "hash": "14bb581134e071bc1a6263238668365a",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas – momentos do controle"
+ },
+ {
+  "hash": "d69529384028b070efc5079764149a4f",
+  "materia": "Administração Geral",
+  "assunto": "Níveis organizacionais – nível tático"
+ },
+ {
+  "hash": "77eeb45038488822648adba275cf094c",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional – órgãos de linha e de staff"
+ },
+ {
+  "hash": "115f089a036f0b2408d32cc973b68c2b",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional – centralização e descentralização"
+ },
+ {
+  "hash": "c7482d68d271efa929ee352955e56f42",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional – amplitude de controle"
+ },
+ {
+  "hash": "4183a8bf30aab131053595219a8240cd",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional – estrutura matricial"
+ },
+ {
+  "hash": "2395f32185ec57dd639517bef1d5e62b",
+  "materia": "Administração Geral",
+  "assunto": "Motivação – hierarquia das necessidades de Maslow"
+ },
+ {
+  "hash": "c9fdc50b34051aa20b08501810610029",
+  "materia": "Administração Geral",
+  "assunto": "Motivação – teoria dos dois fatores de Herzberg"
+ },
+ {
+  "hash": "83e1e554e5f875864890926303060f35",
+  "materia": "Administração Geral",
+  "assunto": "Motivação – teorias X e Y de McGregor"
+ },
+ {
+  "hash": "6281def2c1a485e1352e435eb461efb7",
+  "materia": "Administração Geral",
+  "assunto": "Liderança – estilos de liderança"
+ },
+ {
+  "hash": "d1f21f5f41d68091da8e9bb7f91b7cd8",
+  "materia": "Administração Geral",
+  "assunto": "Comunicação – fluxos organizacionais"
+ },
+ {
+  "hash": "69df7b63d93517c5b6346eec96cdffb0",
+  "materia": "Administração Geral",
+  "assunto": "Tomada de decisão – decisões programadas e não programadas"
+ },
+ {
+  "hash": "06c3f3dda8c655fa374d43e93924cd8a",
+  "materia": "Administração Geral",
+  "assunto": "Tomada de decisão – racionalidade limitada"
+ },
+ {
+  "hash": "164549d5ad16cce13c437032dbb1ec5b",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos – visão por processos"
+ },
+ {
+  "hash": "34b6efd703e0953f08d4bdfa4ecaf2ca",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos – eficiência, eficácia e efetividade"
+ },
+ {
+  "hash": "7f9bf86eeaac67af61d38f344e4ef083",
+  "materia": "Administração Geral",
+  "assunto": "Gestão da qualidade – ciclo PDCA"
+ },
+ {
+  "hash": "e3a88aa25010014b63ebd4f1c647aa86",
+  "materia": "Administração Geral",
+  "assunto": "Governança – conceito e princípios"
+ },
+ {
+  "hash": "07b2c739095124ee36a4112b779a7bdc",
+  "materia": "Administração Geral",
+  "assunto": "Governança – accountability"
+ },
+ {
+  "hash": "bc33e80e081d1d7a5cc6dc4decb5e4aa",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico – matriz SWOT"
+ },
+ {
+  "hash": "06ee5e97afb8d67077c5c9999f546e97",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico – matriz cruzada SWOT"
+ },
+ {
+  "hash": "ed5358b7d8a6245cd892617135989b4e",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico – missão, visão e valores"
+ },
+ {
+  "hash": "48bd660ee14e431adba88c5ce486f403",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas – recrutamento interno"
+ },
+ {
+  "hash": "655c325a54cb545406ba0d8b113b8709",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas – gestão por competências"
+ },
+ {
+  "hash": "743e8a78eb7dd37cd56e41984530fe6f",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de projetos – projeto e operação"
+ },
+ {
+  "hash": "164f2c73e027c5db85db43f27425ec12",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de projetos – grupos de processos"
+ },
+ {
+  "hash": "56b267479fa419bcbd51e68aca932d6d",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de projetos – restrições do projeto"
+ },
+ {
+  "hash": "8f490564abde2afb95955eca4c2fe538",
+  "materia": "Contabilidade",
+  "assunto": "Patrimônio: ativo, passivo e patrimônio líquido"
+ },
+ {
+  "hash": "28b8244a13c0ae3c510ccf0be87ffa5c",
+  "materia": "Contabilidade",
+  "assunto": "Patrimônio: ativo, passivo e patrimônio líquido"
+ },
+ {
+  "hash": "050385c289d09c9d4dca7a40557270c2",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental da contabilidade"
+ },
+ {
+  "hash": "821cc26b9854fcb0f1fdb7e364d1acd3",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental da contabilidade"
+ },
+ {
+  "hash": "c98150819a0b34df8774db197e64ea26",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental da contabilidade"
+ },
+ {
+  "hash": "b352bb70b49c505825a712ea9d306c6e",
+  "materia": "Contabilidade",
+  "assunto": "Fatos contábeis e variações do patrimônio líquido"
+ },
+ {
+  "hash": "4f0d8c002959e648dc6a02f5396dac90",
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência e regime de caixa"
+ },
+ {
+  "hash": "5de145799cda6751018e27d443cb3e36",
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência e regime de caixa"
+ },
+ {
+  "hash": "ad0202c075b6519611d369d33eab8f0a",
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência e regime de caixa"
+ },
+ {
+  "hash": "b19c6eb52e95fd023c8f2a2506b8e01e",
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência e regime de caixa"
+ },
+ {
+  "hash": "4533db03f167637205b49de3722d25b7",
+  "materia": "Contabilidade",
+  "assunto": "Escrituração: método das partidas dobradas"
+ },
+ {
+  "hash": "ec28a424eed5cbd9c12438b5153e2f5b",
+  "materia": "Contabilidade",
+  "assunto": "Escrituração: livro diário"
+ },
+ {
+  "hash": "8e5077e89e9f83ed4ff5b98a39661f63",
+  "materia": "Contabilidade",
+  "assunto": "Escrituração: livro razão"
+ },
+ {
+  "hash": "570124ce12ff9305e834694df0639f0b",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial: grupos e ordem de apresentação"
+ },
+ {
+  "hash": "b54d5ea072f3454fd4c0556fa0319e67",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial: grupos e ordem de apresentação"
+ },
+ {
+  "hash": "2f2563cdbe70dab2c34cf5780167da89",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial: classificação de contas"
+ },
+ {
+  "hash": "d9eef9f1144ca1e831d53bb24a48e0c5",
+  "materia": "Contabilidade",
+  "assunto": "Demonstração do Resultado do Exercício: estrutura"
+ },
+ {
+  "hash": "45315363b6762609d14eb787cb7e5394",
+  "materia": "Contabilidade",
+  "assunto": "Demonstração do Resultado do Exercício: lucro bruto"
+ },
+ {
+  "hash": "adc22ef3c705415dda7ac89df4a61643",
+  "materia": "Contabilidade",
+  "assunto": "Demonstração do Resultado do Exercício: apuração do resultado"
+ },
+ {
+  "hash": "5d1c775cf84daa6fb7ee0a5b9004e242",
+  "materia": "Contabilidade",
+  "assunto": "Demonstração do Resultado do Exercício: custos e despesas"
+ },
+ {
+  "hash": "66029afa08071882b0130dcee8c7138e",
+  "materia": "Contabilidade",
+  "assunto": "Lançamentos típicos: compra a prazo"
+ },
+ {
+  "hash": "5dcdb82c902f249660ab29e1820e46e3",
+  "materia": "Contabilidade",
+  "assunto": "Lançamentos típicos: venda com baixa de estoque"
+ },
+ {
+  "hash": "244afcbd7b1ced623ca9b4343d324357",
+  "materia": "Contabilidade",
+  "assunto": "Princípios contábeis: continuidade"
+ },
+ {
+  "hash": "499c1a0932dd54afe8cb972ad7eb3bb4",
+  "materia": "Contabilidade",
+  "assunto": "Lançamentos típicos: despesa incorrida a prazo"
+ },
+ {
+  "hash": "b3ca09d986f83b4302a2adbfdb8dd810",
+  "materia": "Contabilidade",
+  "assunto": "Contas redutoras: depreciação acumulada"
+ },
+ {
+  "hash": "810af3ab3fa167a28800563749198429",
+  "materia": "Contabilidade",
+  "assunto": "Contas redutoras: provisão para créditos de liquidação duvidosa"
+ },
+ {
+  "hash": "264838ed9e0dbb8492ddc9222abe52e0",
+  "materia": "Contabilidade",
+  "assunto": "Contas redutoras: conceito e natureza"
+ },
+ {
+  "hash": "487e653e30b45101f6b2eed775faea06",
+  "materia": "Contabilidade",
+  "assunto": "Depreciação: método linear com valor residual"
+ },
+ {
+  "hash": "bcd2e75172d5a1fb39a71aee975f5402",
+  "materia": "Contabilidade",
+  "assunto": "Depreciação: cálculo proporcional ao período"
+ },
+ {
+  "hash": "8c643d301bf19a380eb44532b49b4d07",
+  "materia": "Contabilidade",
+  "assunto": "Provisões: reconhecimento de perda provável"
+ },
+ {
+  "hash": "4dbda87ddcb013b23bac869fef1bc663",
+  "materia": "Contabilidade",
+  "assunto": "Provisões: contingência possível"
+ },
+ {
+  "hash": "385008e3d1fcb49a250eb08571c379b8",
+  "materia": "Contabilidade",
+  "assunto": "Provisões: ativo contingente"
+ },
+ {
+  "hash": "7473d0835e41d143984597764f31a782",
+  "materia": "Contabilidade",
+  "assunto": "Demonstração dos Fluxos de Caixa: atividades de investimento"
+ },
+ {
+  "hash": "35cc075e0a021a86ce117fbfd7c4fa84",
+  "materia": "Contabilidade",
+  "assunto": "Demonstração dos Fluxos de Caixa: atividades de financiamento"
+ },
+ {
+  "hash": "d94c23a4f5bd98c10ee320bc28af38e4",
+  "materia": "Contabilidade",
+  "assunto": "Demonstração dos Fluxos de Caixa: método indireto"
+ },
+ {
+  "hash": "83273a7c13c78e424858853d52532e94",
+  "materia": "Contabilidade",
+  "assunto": "Princípios contábeis: entidade"
+ },
+ {
+  "hash": "6c584563f9dbae32bf6e8f3358a7c08c",
+  "materia": "Contabilidade",
+  "assunto": "Estrutura conceitual básica: características qualitativas"
+ },
+ {
+  "hash": "bbc9e537805679e1e1cf557461ed8bfc",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "b9df277d71c4438d3c8945c2491deaa4",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "9e0dc24cc1200dcdff87f9238d3a79b1",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "46fa564554803ae5676b49e2775e0ff2",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "bcf15376a44faeb26fc047503e005537",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a pessoa"
+ },
+ {
+  "hash": "711696f8b3cd332ec1345fdf0dac95ff",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "9512ae278ded9ea367bab52ed5dc2db5",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "cf8065d232169e0d738862674fc02d82",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "5b7aba78ce8d282ed4dca897aa69db9e",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "4281506c3fa865fb28029098ba9b6835",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a dignidade sexual"
+ },
+ {
+  "hash": "7270a01ec962c5884e0f73d76d3c2b83",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a dignidade sexual"
+ },
+ {
+  "hash": "8ab31f3d1b74e781f68888db1c296042",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a dignidade sexual"
+ },
+ {
+  "hash": "2403b181d2b9482f6f4145efaeda4000",
+  "materia": "Direito Penal",
+  "assunto": "Prescrição penal"
+ },
+ {
+  "hash": "a855363f91292eaef1e546582d7973b5",
+  "materia": "Direito Penal",
+  "assunto": "Prescrição penal"
+ },
+ {
+  "hash": "acdbb790dfa982ae4593aa6a0f0abb84",
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
+ },
+ {
+  "hash": "c051d31f2c5123ecf91170588fed5410",
+  "materia": "Direito Processual Penal",
+  "assunto": "Provas"
+ },
+ {
+  "hash": "acec3dd23d12e18090facacf377f026d",
+  "materia": "Direito Processual Penal",
+  "assunto": "Competência"
+ },
+ {
+  "hash": "2ec30b0c7b6081de5b66483b0e7643f4",
+  "materia": "Direito Processual Penal",
+  "assunto": "Competência"
+ },
+ {
+  "hash": "3c5882524043da2d00ceeea723651914",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração"
+ },
+ {
+  "hash": "fa46b744dd8c311184bac6f527483da3",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração"
+ },
+ {
+  "hash": "6c3f1ac9190ff5a965205dc30015c524",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração"
+ },
+ {
+  "hash": "43d63e02cb7d4915dd89531418285a68",
+  "materia": "Administração Geral",
+  "assunto": "Evolução da administração"
+ },
+ {
+  "hash": "93d24a1b1bfc8ae0221c448a46b187da",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas"
+ },
+ {
+  "hash": "0c0aee464ac7be3c95870284ab1f3b44",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas"
+ },
+ {
+  "hash": "5f9fd49a9155b510ca8101d9d4694309",
+  "materia": "Administração Geral",
+  "assunto": "Funções administrativas"
+ },
+ {
+  "hash": "cde355c655b668349acc2e46e2cad8f6",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional"
+ },
+ {
+  "hash": "cb8dfab9c6bb5fbce929cf1e647d0838",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional"
+ },
+ {
+  "hash": "67fbde6727598acac70e17b3f4e3faca",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional"
+ },
+ {
+  "hash": "e008fb6a2548aa008cc78c38c050c86b",
+  "materia": "Administração Geral",
+  "assunto": "Estrutura organizacional"
+ },
+ {
+  "hash": "bad926c6c90a88f2ab67eab5deb49801",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "749021cb38d924a00b1fce14c5ad55f2",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "768b5cd4838f3dfb74f60920345d08c2",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "8852b599140910ba850d0c1db3375d5b",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "6345a53b93a9ea1566c827b93f406d23",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "7ceff9d957c102bdb0a4034bdf7656d8",
+  "materia": "Administração Geral",
+  "assunto": "Motivação e liderança"
+ },
+ {
+  "hash": "c39c91eb20e73a88df6aa32fcfef6e8c",
+  "materia": "Administração Geral",
+  "assunto": "Comunicação"
+ },
+ {
+  "hash": "cb33223fae33e44abc0ec894c2bdd459",
+  "materia": "Administração Geral",
+  "assunto": "Comunicação"
+ },
+ {
+  "hash": "c6ebba588fd911c532e76f5b65522b4c",
+  "materia": "Administração Geral",
+  "assunto": "Tomada de decisão"
+ },
+ {
+  "hash": "58339b2df7d6ce5633521d087740727d",
+  "materia": "Administração Geral",
+  "assunto": "Tomada de decisão"
+ },
+ {
+  "hash": "5a379dcfdd64aab1f0f6d34d75ef8b56",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos"
+ },
+ {
+  "hash": "339b66f0656aff8ee5e2af9f40e31236",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de processos"
+ },
+ {
+  "hash": "52fceff229d71a0029ecde395d8ab303",
+  "materia": "Administração Geral",
+  "assunto": "Gestão da qualidade"
+ },
+ {
+  "hash": "64874cc9ee41ab1ff3be1a8bb35a4763",
+  "materia": "Administração Geral",
+  "assunto": "Gestão da qualidade"
+ },
+ {
+  "hash": "6082e4cc407da79487af0dc87e06edb5",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico"
+ },
+ {
+  "hash": "e40d165104228f451a2ca5b186b54272",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico"
+ },
+ {
+  "hash": "179d867ed75b97eae7869e05d58dc1b9",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico"
+ },
+ {
+  "hash": "364ce4da3e399c0876e72f0c511666a4",
+  "materia": "Administração Geral",
+  "assunto": "Planejamento estratégico"
+ },
+ {
+  "hash": "971a913346af9d1aaab3948338913ee3",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "c56270573ce7da96720ec6b6ad8a5c32",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "486c44dcaabb792c7b358b748d1fed09",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "0f0a959f57c6cfc4507f0e4fe7bc6e21",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "fc1778edb392dd69b5bd506ea1798d58",
+  "materia": "Administração Geral",
+  "assunto": "Governança"
+ },
+ {
+  "hash": "873edea982c1400f3965d29b640c1ffa",
+  "materia": "Administração Geral",
+  "assunto": "Governança"
+ },
+ {
+  "hash": "6deff2fcd72096f1b420f11f1f0d676c",
+  "materia": "Contabilidade",
+  "assunto": "Patrimônio"
+ },
+ {
+  "hash": "ef5768c6b320ff0e518463d275d9300f",
+  "materia": "Contabilidade",
+  "assunto": "Patrimônio"
+ },
+ {
+  "hash": "9bf12ba54b94357ed5e932e62d8bb761",
+  "materia": "Contabilidade",
+  "assunto": "Patrimônio"
+ },
+ {
+  "hash": "c56d4c387aef9a7e20d002fd8b75dea1",
+  "materia": "Contabilidade",
+  "assunto": "Patrimônio"
+ },
+ {
+  "hash": "ceb134dd48f5ac6406ef0615b0efb034",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental"
+ },
+ {
+  "hash": "ecdfe1907ca3e954ed73a5c401f1232d",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental"
+ },
+ {
+  "hash": "d27acc19190957a24e58b4daf9da9866",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental"
+ },
+ {
+  "hash": "3102266d56e9a1d61224ebfad317d84a",
+  "materia": "Contabilidade",
+  "assunto": "Equação fundamental"
+ },
+ {
+  "hash": "57bdfb766e9ee9314fc3afe21900fb06",
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência"
+ },
+ {
+  "hash": "69bf988949cb1567d187212e4a1f5ec9",
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência"
+ },
+ {
+  "hash": "10f1712df7658ffa8a940a3d247ea913",
+  "materia": "Contabilidade",
+  "assunto": "Regime de competência"
+ },
+ {
+  "hash": "19c89dcde619982e81351836617a78a3",
+  "materia": "Contabilidade",
+  "assunto": "Escrituração"
+ },
+ {
+  "hash": "9814286a5ca3cc5caafd8b9bfbdb090f",
+  "materia": "Contabilidade",
+  "assunto": "Escrituração"
+ },
+ {
+  "hash": "03761dca9819ff9a2944926273997dd3",
+  "materia": "Contabilidade",
+  "assunto": "Escrituração"
+ },
+ {
+  "hash": "6bf3e453424a2df3410574486f736d8f",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial"
+ },
+ {
+  "hash": "f6238f2e2e9dc30b988128283517336b",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial"
+ },
+ {
+  "hash": "2bd7bf19235f49ef98b630571a98b187",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial"
+ },
+ {
+  "hash": "4b53115f95158c3125a2c62f70225ad9",
+  "materia": "Contabilidade",
+  "assunto": "Balanço patrimonial"
+ },
+ {
+  "hash": "c843f45f60a7ddf3c1d1724f73dc51a4",
+  "materia": "Contabilidade",
+  "assunto": "DRE"
+ },
+ {
+  "hash": "c883287efb6e8f46b24f3b8f32b9bbfd",
+  "materia": "Contabilidade",
+  "assunto": "DRE"
+ },
+ {
+  "hash": "7d2a956067b085677ac9eb1d87c70982",
+  "materia": "Contabilidade",
+  "assunto": "DRE"
+ },
+ {
+  "hash": "e1c48d587fdf4eb155375a099fb698b1",
+  "materia": "Contabilidade",
+  "assunto": "Lançamentos contábeis"
+ },
+ {
+  "hash": "3d9457c2ed619f588560bc663a04e1af",
+  "materia": "Contabilidade",
+  "assunto": "Lançamentos contábeis"
+ },
+ {
+  "hash": "7f78f24b4ee1e8fd92274f0d4c5eb1b6",
+  "materia": "Contabilidade",
+  "assunto": "Lançamentos contábeis"
+ },
+ {
+  "hash": "47ec03b893729b55f48d5ce5fb77713d",
+  "materia": "Contabilidade",
+  "assunto": "Contas redutoras"
+ },
+ {
+  "hash": "94c1de62a4f292a4d822e44c5449770a",
+  "materia": "Contabilidade",
+  "assunto": "Contas redutoras"
+ },
+ {
+  "hash": "e4ee176dff3b020fa6695ba14ccab0fd",
+  "materia": "Contabilidade",
+  "assunto": "Contas redutoras"
+ },
+ {
+  "hash": "dddaf59ef0e36c72810fff65cbb31342",
+  "materia": "Contabilidade",
+  "assunto": "Depreciação"
+ },
+ {
+  "hash": "3252f17a3fc86ca9fd623d14e9cb3955",
+  "materia": "Contabilidade",
+  "assunto": "Depreciação"
+ },
+ {
+  "hash": "b2d7b96fdc361f215d0e4fba2bb79088",
+  "materia": "Contabilidade",
+  "assunto": "Depreciação"
+ },
+ {
+  "hash": "fbe1328a177699547a37e87f527ff252",
+  "materia": "Contabilidade",
+  "assunto": "Fluxo de caixa"
+ },
+ {
+  "hash": "2fd60afd1e6310ffcc41aa68c64219ec",
+  "materia": "Contabilidade",
+  "assunto": "Fluxo de caixa"
+ },
+ {
+  "hash": "904978b518324c407810f3b569fb3a95",
+  "materia": "Contabilidade",
+  "assunto": "Estrutura conceitual"
+ },
+ {
+  "hash": "02204f3baeedb4f4cecf0d802a2d89f0",
+  "materia": "Administração Geral",
+  "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "cefa63ab0b67b41af6f9f58b30f9fb00",
+  "materia": "Direito Administrativo",
+  "assunto": "Moralidade administrativa"
+ },
+ {
+  "hash": "15104da0ac60c0f5eedd1acf33d4bc8a",
+  "materia": "Direito Previdenciário",
+  "assunto": "Súmulas Vinculantes"
+ },
+ {
+  "hash": "faac4e0b61c866c9766d912dbd28b247",
+  "materia": "Matemática Financeira e Estatística",
+  "assunto": "Juros compostos"
+ },
+ {
+  "hash": "938c277ece274b6490d9878e780cf06d",
+  "materia": "Matemática Financeira e Estatística",
+  "assunto": "Desconto simples comercial"
+ },
+ {
+  "hash": "92f89d044daf7f12b4e0b14a0a91e001",
+  "materia": "Matemática Financeira e Estatística",
+  "assunto": "Juros simples"
+ },
+ {
+  "hash": "5ec93feebc0319a23a603523f5d46064",
+  "materia": "Matemática Financeira e Estatística",
+  "assunto": "Taxas equivalentes"
+ },
+ {
+  "hash": "05c9dd881ce33c8ec1900c067060e725",
+  "materia": "Matemática Financeira e Estatística",
+  "assunto": "Sistemas de amortização"
+ },
+ {
+  "hash": "1f3b41cedaed1ab0360aa4cb88e1bf80",
+  "materia": "Geografia do Amazonas",
+  "assunto": "Fronteiras internacionais"
+ },
+ {
+  "hash": "f130e5c87de31f6a76b371c48c97fc5f",
+  "materia": "História do Amazonas",
+  "assunto": "Formação político-administrativa"
+ },
+ {
+  "hash": "d941bbc56b4da936bb733852431a616a",
+  "materia": "Medicina Legal",
+  "assunto": "Traumatologia forense"
+ },
+ {
+  "hash": "7cf3334d3bc5447b0a2ce6f5207a63c1",
+  "materia": "Medicina Legal",
+  "assunto": "Cronotanatognose"
+ },
+ {
+  "hash": "e7f41cbe46c2d4053800a551582499bb",
+  "materia": "História e Geografia de Rondônia",
+  "assunto": "História e geografia de Rondônia"
+ },
+ {
+  "hash": "fb087a33e985cf0528d2ea42285f1b74",
+  "materia": "Legislação Estadual",
+  "assunto": "Estatuto dos servidores — estabilidade (TO)"
+ },
+ {
+  "hash": "d73befa52b1281d0806ba119ce2b6639",
+  "materia": "Direito Administrativo",
+  "assunto": "Princípios da administração pública"
+ },
+ {
+  "hash": "412d253506a8988aa9feebebef695561",
+  "materia": "Legislação do SUS",
+  "assunto": "Vigilância epidemiológica"
+ },
+ {
+  "hash": "3072c5e892ee29aab893eb5241f0cd92",
+  "materia": "Legislação do SUS",
+  "assunto": "Indicadores de saúde"
+ },
+ {
+  "hash": "dd7b67cbd3d72ab96cb970dc389fb1be",
+  "materia": "Legislação Estadual",
+  "assunto": "Estabilidade no serviço público (PA)"
+ },
+ {
+  "hash": "97c44bbb2450d9eeff7aa831d07e00fe",
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões e medidas cautelares"
+ },
+ {
+  "hash": "2722077adca69915cd75b3f5e204dece",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
+ },
+ {
+  "hash": "c4e144a4e4e637e7a0a84fb2eddda286",
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial"
+ },
+ {
+  "hash": "8bf1606b87106e3b49feb9ef40afb7cd",
+  "materia": "Direito Penal",
+  "assunto": "Teoria do crime"
+ },
+ {
+  "hash": "b306f85e8af0f76a34d24b17225b80a4",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra o patrimônio"
+ },
+ {
+  "hash": "013d459694c53855d4f2e4618d2c7342",
+  "materia": "Direito Penal",
+  "assunto": "Crimes contra a Administração Pública"
  }
 ]

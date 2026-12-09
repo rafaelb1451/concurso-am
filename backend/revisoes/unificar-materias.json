@@ -1,0 +1,121 @@
+[
+ {
+  "de": "Direito Penal e Processual Penal",
+  "assuntos": {
+   "Crimes contra a Administração Pública": "Direito Penal",
+   "Imputabilidade": "Direito Penal",
+   "Penas e dosimetria": "Direito Penal",
+   "Crimes contra a pessoa": "Direito Penal",
+   "Crimes contra a dignidade sexual": "Direito Penal",
+   "Extinção da punibilidade": "Direito Penal",
+   "Crimes contra a saúde pública": "Direito Penal",
+   "Aplicação da lei penal": "Direito Penal",
+   "Crime: fato típico": "Direito Penal",
+   "Crime: tentativa": "Direito Penal",
+   "Arrependimento posterior": "Direito Penal",
+   "Crime impossível": "Direito Penal",
+   "Erro de tipo": "Direito Penal",
+   "Excludentes de ilicitude": "Direito Penal",
+   "Imputabilidade penal": "Direito Penal",
+   "Concurso de pessoas": "Direito Penal",
+   "Penas: substituição por restritivas de direitos": "Direito Penal",
+   "Dosimetria da pena": "Direito Penal",
+   "Prescrição penal": "Direito Penal",
+   "Crimes contra o patrimônio": "Direito Penal",
+   "Teoria do crime": "Direito Penal",
+   "Inquérito policial": "Direito Processual Penal",
+   "Ação penal": "Direito Processual Penal",
+   "Prisões e cautelares": "Direito Processual Penal",
+   "Provas": "Direito Processual Penal",
+   "Prisões e medidas cautelares": "Direito Processual Penal",
+   "Competência": "Direito Processual Penal",
+   "Prisão temporária": "Direito Processual Penal",
+   "Fiança": "Direito Processual Penal",
+   "Lei de Drogas": "Legislação Penal Especial",
+   "Estatuto do Desarmamento": "Legislação Penal Especial"
+  }
+ },
+ {
+  "de": "História e Geografia do Amazonas",
+  "assuntos": {
+   "Colonização e drogas do sertão": "História do Amazonas",
+   "Zona Franca de Manaus": "História do Amazonas",
+   "Cabanagem": "História do Amazonas",
+   "Clube da Madrugada": "História do Amazonas",
+   "Formação político-administrativa": "História do Amazonas",
+   "Fronteiras internacionais": "Geografia do Amazonas"
+  }
+ },
+ {
+  "de": "Noções de Direito",
+  "assuntos": {
+   "Segurança pública na Constituição": "Direito Constitucional",
+   "Princípios da Administração Pública": "Direito Administrativo"
+  }
+ },
+ {
+  "de": "Noções de Administração",
+  "para": "Administração Geral"
+ },
+ {
+  "de": "Noções de Administração Pública",
+  "para": "Direito Administrativo"
+ },
+ {
+  "de": "Ética no Serviço Público",
+  "para": "Direito Administrativo"
+ },
+ {
+  "de": "Noções de Contabilidade",
+  "para": "Contabilidade"
+ },
+ {
+  "de": "Contabilidade de Custos",
+  "para": "Contabilidade"
+ },
+ {
+  "de": "Contabilidade Pública",
+  "para": "Contabilidade"
+ },
+ {
+  "de": "Matemática Financeira",
+  "para": "Matemática Financeira e Estatística"
+ },
+ {
+  "de": "Medicina Legal e Criminalística",
+  "para": "Medicina Legal"
+ },
+ {
+  "de": "Saúde Pública",
+  "para": "Legislação do SUS"
+ },
+ {
+  "de": "Jurisprudência Previdenciária",
+  "para": "Direito Previdenciário"
+ },
+ {
+  "de": "Auditoria",
+  "para": "Controle Interno e Auditoria"
+ },
+ {
+  "de": "Legislação Estadual de Rondônia",
+  "assuntos": {
+   "LC 620/2011 (Lei Orgânica da PGE-RO)": "Legislação Estadual",
+   "História e geografia de Rondônia": "História e Geografia de Rondônia"
+  }
+ },
+ {
+  "de": "Legislação Estadual do Pará",
+  "para": "Legislação Estadual",
+  "renomearAssunto": {
+   "Estabilidade no serviço público": "Estabilidade no serviço público (PA)"
+  }
+ },
+ {
+  "de": "Legislação Estadual do Tocantins",
+  "para": "Legislação Estadual",
+  "renomearAssunto": {
+   "Estatuto dos servidores — estabilidade": "Estatuto dos servidores — estabilidade (TO)"
+  }
+ }
+]

@@ -17,7 +17,7 @@ import { questoesDoBanco, comentariosEscritos, hashDe } from './comentarios.mjs'
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
 const saida = join(raiz, 'backend/src/main/resources/seed-certames.json')
 
-// Matérias do edital de cada certame (nomes como estão no banco).
+// Matérias do edital de cada certame (nomes como estão no banco, já unificados).
 const EDITAIS = {
   'PC-AM': {
     bancas: ['FGV'],
@@ -25,7 +25,7 @@ const EDITAIS = {
     materias: [
       'Língua Portuguesa', 'Raciocínio Lógico-Matemático', 'Noções de Informática',
       'Direito Constitucional', 'Direito Administrativo', 'Direito Penal', 'Direito Processual Penal',
-      'Direito Penal e Processual Penal', 'Legislação Penal Especial', 'Direitos Humanos',
+      'Legislação Penal Especial', 'Direitos Humanos',
       'Medicina Legal', 'Criminologia',
     ],
   },
@@ -36,7 +36,6 @@ const EDITAIS = {
       'Língua Portuguesa', 'Raciocínio Lógico-Matemático', 'Noções de Informática',
       'Direito Constitucional', 'Direitos Humanos', 'Direito Penal', 'Direito Penal Militar',
       'Direito Processual Penal Militar', 'História do Amazonas', 'Geografia do Amazonas',
-      'História e Geografia do Amazonas',
     ],
   },
   // CREA-AM (banca ACCESS): conhecimentos gerais do edital. Questões da ACCESS são raras;
@@ -59,16 +58,15 @@ const EDITAIS = {
 // polícia de outro Estado, RPPS de outro município) fica de fora — ver citaOutroEstado().
 const BASICO = ['Língua Portuguesa', 'Raciocínio Lógico-Matemático', 'Noções de Informática']
 const JURIDICO = ['Direito Constitucional', 'Direito Administrativo']
-const POLICIAL = ['Direito Penal', 'Direito Processual Penal', 'Direito Penal e Processual Penal',
+const POLICIAL = ['Direito Penal', 'Direito Processual Penal',
   'Legislação Penal Especial', 'Direitos Humanos']
-const PERICIAL = ['Medicina Legal', 'Medicina Legal e Criminalística']
+const PERICIAL = ['Medicina Legal']
 const MILITAR = ['Direito Penal Militar', 'Direito Processual Penal Militar']
-const PREVIDENCIA = ['Direito Previdenciário', 'Jurisprudência Previdenciária']
-const FAZENDA = ['Direito Tributário', 'Direito Financeiro', 'Contabilidade', 'Contabilidade Pública',
-  'Contabilidade de Custos', 'Administração Financeira e Orçamentária', 'Matemática Financeira e Estatística',
-  'Matemática Financeira']
+const PREVIDENCIA = ['Direito Previdenciário']
+const FAZENDA = ['Direito Tributário', 'Direito Financeiro', 'Contabilidade',
+  'Administração Financeira e Orçamentária', 'Matemática Financeira e Estatística']
 const EDUCACAO = ['Conhecimentos Pedagógicos', 'Legislação Educacional']
-const SAUDE = ['Legislação do SUS', 'Saúde Pública']
+const SAUDE = ['Legislação do SUS']
 
 const nacional = (uf, ...grupos) => ({ bancas: null, uf, materias: grupos.flat() })
 Object.assign(EDITAIS, {
@@ -80,10 +78,10 @@ Object.assign(EDITAIS, {
   'PM-RR': nacional('RR', BASICO, JURIDICO, POLICIAL, MILITAR),
   'PM-RR-SOLDADO': nacional('RR', BASICO, JURIDICO, POLICIAL, MILITAR),
   'TJ-AM': nacional('AM', BASICO, JURIDICO, 'Direito Civil', 'Direito Processual Civil', 'Direito Penal',
-    'Direito Processual Penal', 'Ética no Serviço Público'),
+    'Direito Processual Penal'),
   'TJ-AP': nacional('AP', BASICO, JURIDICO, 'Direito Civil', 'Direito Processual Civil', PREVIDENCIA),
-  'DPE-AM': nacional('AM', BASICO, JURIDICO, 'Noções de Administração', 'Administração Geral'),
-  'MANAUSPREV': nacional('AM', BASICO, JURIDICO, PREVIDENCIA, 'Matemática Financeira',
+  'DPE-AM': nacional('AM', BASICO, JURIDICO, 'Administração Geral'),
+  'MANAUSPREV': nacional('AM', BASICO, JURIDICO, PREVIDENCIA,
     'Matemática Financeira e Estatística'),
   'IPAM-PORTO-VELHO': nacional('RO', BASICO, JURIDICO, PREVIDENCIA),
   'ITERPA': nacional('PA', BASICO, JURIDICO, 'Direito Agrário', 'Direito Ambiental', 'Direito Civil'),

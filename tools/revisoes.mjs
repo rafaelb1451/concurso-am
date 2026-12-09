@@ -50,6 +50,12 @@ function desativados() {
   return existsSync(f) ? new Set(JSON.parse(readFileSync(f, 'utf8')).ids) : new Set()
 }
 
+/** hashes de questões que não estão mais nos seeds (removidas deles depois de importadas). */
+function desativadosPorHash() {
+  const f = join(dirRev, 'desativar.json')
+  return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')).hashes ?? [] : []
+}
+
 function carregarTrabalho() {
   const mapa = new Map()
   if (!existsSync(dirRev)) return mapa
@@ -125,6 +131,10 @@ if (comando === 'listar') {
     const h = hashDe(questao(id).enunciado)
     if (!saida.some((r) => r.hash === h)) saida.push({ hash: h, ativa: false })
   }
+  // questões que já saíram dos seeds, mas continuam no banco de produção: só o hash resta
+  for (const h of desativadosPorHash()) {
+    if (!saida.some((r) => r.hash === h)) saida.push({ hash: h, ativa: false })
+  }
   // comentários das provas oficiais (backend/comentarios/*.json), chave = hash
   const { questoesDoBanco, comentariosEscritos } = await import('./comentarios.mjs')
   const banco = questoesDoBanco()
@@ -163,6 +173,24 @@ if (comando === 'listar') {
     reclass++
   }
   console.log(`reclassificadas: ${reclass}`)
+  // nomes de matéria unificados (backend/revisoes/unificar-materias.json), depois da reclassificação
+  const { unificar } = await import('./unificar-materias.mjs')
+  const porHash = new Map(saida.map((x) => [x.hash, x]))
+  let unificadas = 0
+  for (const q of [...seeds.c, ...seeds.e]) {
+    const h = hashDe(q.enunciado)
+    const rev = porHash.get(h)
+    const novo = unificar(rev?.materia ?? q.materia, rev?.assunto ?? q.assunto)
+    if (!novo) continue
+    if (rev) Object.assign(rev, novo)
+    else {
+      const nova = { hash: h, ...novo }
+      saida.push(nova)
+      porHash.set(h, nova)
+    }
+    unificadas++
+  }
+  console.log(`matérias unificadas: ${unificadas}`)
   // enunciados limpos (lixo de cabeçalho do caderno): backend/revisoes/enunciados.json
   const arqEnunciados = join(dirRev, 'enunciados.json')
   let limpos = 0

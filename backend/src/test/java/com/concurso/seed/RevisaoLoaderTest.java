@@ -52,6 +52,14 @@ class RevisaoLoaderTest {
     }
 
     @Test
+    void desativarQuestaoQueEsteBancoNaoTemNaoERecusa() {
+        RevisaoLoader.Resultado r = loader().aplicar(List.of(
+                new RevisaoLoader.Revisao("0".repeat(32), null, null, null, false)));
+        assertEquals(0, r.recusadas());
+        assertEquals(1, r.jaAplicadas());
+    }
+
+    @Test
     void revisaoSoDeComentarioPreencheAExplicacaoSemTocarAlternativas() {
         Question q = questions.saveAndFlush(questao());
         List<String> antes = new ArrayList<>(q.getAlternativas());
@@ -197,6 +205,17 @@ class RevisaoLoaderTest {
         questions.findAll().forEach(q ->
                 assertEquals(gabaritoAntes.get(q.getId()), q.getCorreta(), "revisão não pode mudar gabarito"));
         assertEquals(0, loader().aplicar(List.of(itens)).aplicadas(), "reaplicar não muda nada");
+
+        // nomes de matéria unificados: os antigos somem do que o aluno vê, e nada fica misturado
+        java.util.Set<String> materias = new java.util.TreeSet<>();
+        questions.findByAtivaTrue().forEach(q -> materias.add(q.getMateria()));
+        try (var in = java.nio.file.Files.newInputStream(
+                java.nio.file.Path.of("..", "backend", "revisoes", "unificar-materias.json"))) {
+            for (var regra : new ObjectMapper().readTree(in)) {
+                assertTrue(!materias.contains(regra.get("de").asText()), regra.get("de").asText());
+            }
+        }
+        assertTrue(materias.stream().noneMatch(m -> m.contains(" / ")), materias::toString);
 
         // etiquetas de certame: todas casam com o banco e cada certame vendido passa de 1.000
         CertameLoader.Etiqueta[] etiquetas;

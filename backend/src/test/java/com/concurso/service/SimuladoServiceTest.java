@@ -68,6 +68,26 @@ class SimuladoServiceTest {
     }
 
     @Test
+    void disciplinaDoEditalSorteiaEntreAsMateriasDoBanco() {
+        List<Question> banco = new ArrayList<>();
+        long id = 1;
+        for (String materia : List.of("Direito Penal", "Direito Processual Penal", "Legislação Penal Especial",
+                "História do Amazonas", "Geografia do Amazonas", "Administração Geral", "Contabilidade")) {
+            for (int i = 0; i < 5; i++) {
+                banco.add(question(id++, materia, "PC-AM", "FGV"));
+            }
+        }
+        when(questions.findByAtivaTrue()).thenReturn(banco);
+
+        Dtos.SimuladoView simulado = service.montar("PC-AM", null, null);
+
+        // Penal e Processual 15 + História e Geografia 5 + Administração 5 + Contabilidade 5
+        assertEquals(30, simulado.totalGerado());
+        assertTrue(simulado.avisos().stream().noneMatch(a -> a.startsWith("Direito Penal")));
+        assertTrue(simulado.avisos().stream().noneMatch(a -> a.startsWith("História")));
+    }
+
+    @Test
     void montarRespeitaFiltroDeBanca() {
         List<Question> banco = new ArrayList<>();
         for (long id = 1; id <= 10; id++) {

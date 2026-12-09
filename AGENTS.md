@@ -149,10 +149,20 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   "Questões Confea/Crea por norma" (provas de várias bancas, gabarito conferido contra a norma, não o
   oficial) em lote; 716 entraram no seed-extra em 01/12/2026. Atenção aos limites de coluna
   (`cargo`/`orgao` 80, `banca` 40): valor maior derruba o boot.
+- **Nome de matéria unificado**: `backend/revisoes/unificar-materias.json` junta nomes da mesma
+  disciplina ("Noções de Contabilidade", "Contabilidade de Custos" → "Contabilidade") e separa os que
+  misturam duas ("Direito Penal e Processual Penal" → três, pelo assunto). Os seeds ficam como estão; o
+  `montar` aplica por cima da reclassificação e o `RevisaoLoader` leva ao banco.
+  `node tools/unificar-materias.mjs` mostra antes/depois. Assunto sem destino faz o `montar` falhar.
+  Regra nova que mude tópico de edital precisa de migration para o progresso do aluno (ver `V14`), porque
+  a chave é `slug(matéria)/slug(assunto)`. O simulado mantém as disciplinas do edital da PC-AM e sorteia
+  entre as matérias do banco (`SimuladoService.FONTES`).
 - **Tirar questão de circulação sem apagar**: coluna `questions.ativa` (V6). Listagens, simulado,
   prática grátis, contagens e SEO ignoram `ativa = false`; o histórico de tentativas continua
   válido. A lista fica em `backend/revisoes/desativar.json` (hoje: 293 questões geradas por modelo
   automático no seed-extra — 77 enunciados distintos — com distratores de outro assunto).
+  Tirar uma questão do `seed-extra` **não** a tira da produção (os seeds só inserem): se ela já foi
+  importada, o hash vai em `"hashes"` do mesmo arquivo (09/12/2026: 405 sobras dessas famílias).
 
 - **Questão sem o material que cita** (texto-base "texto 1/2", figura, mapa, gráfico, tabela): a
   extração dos cadernos antigos não trouxe o texto compartilhado nem as imagens.

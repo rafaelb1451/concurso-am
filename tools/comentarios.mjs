@@ -13,6 +13,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { unificar } from './unificar-materias.mjs'
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..')
 const res = join(raiz, 'backend/src/main/resources')
@@ -22,7 +23,8 @@ export const hashDe = (t) => createHash('sha256').update(t.normalize('NFD').repl
   .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim(), 'utf8').digest().subarray(0, 16).toString('hex')
 
 /** Questões que existem no banco (primeira ocorrência por hash), ativas, com origem. */
-export function questoesDoBanco() {
+/** Questões ativas por hash, com a matéria já unificada (backend/revisoes/unificar-materias.json). */
+export function questoesDoBanco({ unificado = true } = {}) {
   const completo = JSON.parse(readFileSync(join(res, 'seed-completo.json'), 'utf8'))
   const extra = JSON.parse(readFileSync(join(res, 'seed-extra.json'), 'utf8'))
   const rev = existsSync(join(res, 'seed-revisoes.json'))
@@ -31,7 +33,9 @@ export function questoesDoBanco() {
   const banco = new Map()
   for (const q of [...completo, ...extra]) {
     const h = hashDe(q.enunciado)
-    if (!banco.has(h) && !fora.has(h)) banco.set(h, q)
+    if (banco.has(h) || fora.has(h)) continue
+    const novo = unificado ? unificar(q.materia, q.assunto) : null
+    banco.set(h, novo ? { ...q, ...novo } : q)
   }
   return banco
 }

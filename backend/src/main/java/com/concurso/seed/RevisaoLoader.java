@@ -156,6 +156,11 @@ public class RevisaoLoader implements ApplicationRunner {
         List<Question> paraSalvar = new ArrayList<>();
         for (Revisao rev : itens) {
             Question q = rev == null || rev.hash() == null ? null : porHash.get(rev.hash());
+            if (q == null && rev != null && rev.hash() != null && Boolean.FALSE.equals(rev.ativa())) {
+                // tirar do ar uma questão que este banco nem tem: já está como deveria
+                jaAplicadas++;
+                continue;
+            }
             if (q == null) {
                 // questão ainda não importada neste banco (ou hash errado): nada a fazer
                 recusadas++;
