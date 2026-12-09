@@ -130,11 +130,14 @@ function criarOferta(tipo: TipoOferta, plano: Plano): Oferta {
 export default function Planos({
   anonimo = false,
   onAssinar,
+  onCriarConta,
   onCheckoutUrl,
   onAssinaturaAtualizada,
 }: {
   anonimo?: boolean
   onAssinar?: () => void
+  /** Visitante que escolhe o plano gratuito: só cadastro, sem voltar ao checkout. */
+  onCriarConta?: () => void
   /** Mantém o selo do cabeçalho em dia depois de verificar/cancelar. */
   onAssinaturaAtualizada?: (atual: AssinaturaAtual) => void
   /** Injeção usada nos testes para não navegar de verdade no jsdom. */
@@ -204,6 +207,7 @@ export default function Planos({
     return lista
   }, [planos])
 
+  const gratuito = planos.find((plano) => plano.codigo === 'FREE') ?? null
   const ofertaPlus = ofertas.find((oferta) => oferta.tipo === 'PLUS') ?? null
   const ofertaSelecionada = ofertas.find((oferta) => oferta.tipo === planoEscolhido) ?? null
 
@@ -363,7 +367,7 @@ export default function Planos({
         title="Planos"
         description={
           anonimo
-            ? 'Compare Básico e Plus, escolha o certame e assine quando quiser responder sem limite.'
+            ? 'Comece no Gratuito e passe para o Básico ou o Plus quando quiser responder sem limite.'
             : 'Compare Básico e Plus, veja seu escopo atual e escolha os certames do seu plano.'
         }
         actions={<span className="qb-chip bg-ink-100 text-ink-700">Asaas</span>}
@@ -488,9 +492,12 @@ export default function Planos({
       <section className="space-y-3" aria-labelledby="comparar-planos">
         <div>
           <h2 id="comparar-planos" className="qb-section-title">
-            Básico × Plus
+            {anonimo && gratuito ? 'Gratuito, Básico ou Plus' : 'Básico × Plus'}
           </h2>
           <p className="mt-1 max-w-2xl text-sm leading-relaxed text-ink-600">
+            {anonimo && gratuito
+              ? `No Gratuito você responde até ${gratuito.limiteDiarioQuestoes} questões por dia, com comentário. `
+              : ''}
             O Básico cobre 1 certame. O Plus cobre até 3 e libera o Tutor de IA. Questões e
             materiais seguem sempre o escopo contratado.
           </p>
@@ -504,7 +511,10 @@ export default function Planos({
             <p className="mt-1 text-xs text-ink-500">O plano gratuito continua ativo.</p>
           </div>
         ) : (
-          <div className="grid gap-4 md:grid-cols-2">
+          <div className={`grid gap-4 ${anonimo && gratuito ? 'md:grid-cols-3' : 'md:grid-cols-2'}`}>
+            {anonimo && gratuito ? (
+              <CartaoGratuito limite={gratuito.limiteDiarioQuestoes} onCriarConta={onCriarConta} />
+            ) : null}
             {ofertas.map((oferta) => {
               const atual = ofertaEhAtual(oferta)
               const escolhido = planoEscolhido === oferta.tipo
@@ -834,5 +844,34 @@ export default function Planos({
         ) : null}
       </div>
     </div>
+  )
+}
+
+/** Plano gratuito na página pública: mesmas linhas de comparação dos pagos. */
+function CartaoGratuito({ limite, onCriarConta }: { limite: number; onCriarConta?: () => void }) {
+  const linhas = [
+    ['Certames', 'sem certame fixo'],
+    ['Tutor de IA', 'só no Plus'],
+    ['Questões', 'de todo o banco'],
+    ['Limite diário', `${limite} questões/dia`],
+  ]
+  return (
+    <article aria-labelledby="plano-FREE-titulo" className="qb-card flex flex-col p-5">
+      <h3 id="plano-FREE-titulo" className="text-base font-bold text-ink-900">
+        Gratuito
+      </h3>
+      <p className="mt-2 text-2xl font-extrabold text-brand-800">R$ 0</p>
+      <dl className="mt-4 space-y-3 border-t border-ink-100 pt-4 text-sm">
+        {linhas.map(([rotulo, valor]) => (
+          <div key={rotulo} className="flex items-start justify-between gap-3">
+            <dt className="font-semibold text-ink-600">{rotulo}</dt>
+            <dd className="text-right font-semibold text-ink-900">{valor}</dd>
+          </div>
+        ))}
+      </dl>
+      <button type="button" onClick={onCriarConta} className="qb-btn-ghost mt-auto w-full">
+        Criar conta grátis
+      </button>
+    </article>
   )
 }

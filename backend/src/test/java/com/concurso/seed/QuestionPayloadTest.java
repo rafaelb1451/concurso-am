@@ -26,6 +26,18 @@ class QuestionPayloadTest {
     }
 
     @Test
+    void grafiasDaMesmaBancaViramUmNomeSo() {
+        assertEquals("CEBRASPE", QuestionPayload.bancaUnificada("CESPE/CEBRASPE"));
+        assertEquals("AOCP", QuestionPayload.bancaUnificada("Instituto AOCP"));
+        assertEquals("ACCESS", QuestionPayload.bancaUnificada("Instituto Access"));
+        assertEquals("Instituto Consulplan", QuestionPayload.bancaUnificada("Consulplan"));
+        // bancas diferentes de nome parecido continuam separadas
+        assertEquals("Instituto Acesso", QuestionPayload.bancaUnificada("Instituto Acesso"));
+        assertEquals("Instituto CONSULPAM", QuestionPayload.bancaUnificada("Instituto CONSULPAM"));
+        assertNull(QuestionPayload.bancaUnificada("A DEFINIR"));
+    }
+
+    @Test
     void hashDeNuloEhNulo() {
         assertNull(QuestionPayload.hashDe(null));
     }

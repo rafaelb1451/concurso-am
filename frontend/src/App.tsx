@@ -580,7 +580,11 @@ export default function App() {
           {paginaPublica === 'planos' ? (
             <div className="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
               <Suspense fallback={<LoadingState label="Carregando planos…" />}>
-                <Planos anonimo onAssinar={() => abrirAuth('cadastro', 'planos')} />
+                <Planos
+                  anonimo
+                  onAssinar={() => abrirAuth('cadastro', 'planos')}
+                  onCriarConta={() => abrirAuth('cadastro')}
+                />
               </Suspense>
             </div>
           ) : null}

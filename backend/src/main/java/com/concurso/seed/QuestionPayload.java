@@ -11,6 +11,7 @@ import java.util.ArrayList;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 
 /**
  * Formato de importacao de questoes (o mesmo do {@code questoes.json}) e a conversao para
@@ -35,13 +36,30 @@ public record QuestionPayload(
         String verificadoEm
 ) {
 
+    /** Grafias da mesma banca nos cadernos: um nome só, senão o filtro mostra a banca duas vezes. */
+    private static final Map<String, String> BANCAS = Map.of(
+            "CESPE/CEBRASPE", "CEBRASPE",
+            "CESPE", "CEBRASPE",
+            "INSTITUTO AOCP", "AOCP",
+            "INSTITUTO ACCESS", "ACCESS",
+            "CONSULPLAN", "Instituto Consulplan");
+
+    /** Nome único da banca; "A DEFINIR" (concurso ainda sem banca) vira nulo. */
+    static String bancaUnificada(String banca) {
+        if (banca == null || banca.isBlank() || "A DEFINIR".equalsIgnoreCase(banca.trim())) {
+            return null;
+        }
+        String nome = banca.trim();
+        return BANCAS.getOrDefault(nome.toUpperCase(Locale.ROOT), nome);
+    }
+
     public Question toEntity() {
         Question q = new Question();
         q.setMateria(materia);
         q.setAssunto(assunto);
         q.setOrigem(origem == null ? Origem.AUTORAL
                 : Origem.valueOf(origem.trim().toUpperCase(Locale.ROOT)));
-        q.setBanca(banca);
+        q.setBanca(bancaUnificada(banca));
         q.setAno(ano);
         q.setOrgao(orgao);
         q.setCargo(cargo);

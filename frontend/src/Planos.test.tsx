@@ -118,6 +118,20 @@ describe('Planos — Básico × Plus', () => {
     expect(screen.getByRole('button', { name: 'Assinar' })).toBeEnabled()
   })
 
+  it('mostra o plano Gratuito ao visitante e leva ao cadastro', async () => {
+    const user = userEvent.setup()
+    const onCriarConta = vi.fn()
+    const onAssinar = vi.fn()
+    rotear()
+    render(<Planos anonimo onAssinar={onAssinar} onCriarConta={onCriarConta} />)
+
+    const cartao = await screen.findByRole('article', { name: 'Gratuito' })
+    expect(within(cartao).getByText('10 questões/dia')).toBeInTheDocument()
+    await user.click(within(cartao).getByRole('button', { name: 'Criar conta grátis' }))
+    expect(onCriarConta).toHaveBeenCalledTimes(1)
+    expect(onAssinar).not.toHaveBeenCalled()
+  })
+
   it('envia plano e certames no checkout do Plus', async () => {
     const user = userEvent.setup()
     const fetchMock = rotear()
