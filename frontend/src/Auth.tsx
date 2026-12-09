@@ -157,7 +157,7 @@ export default function Auth({
       ? 'Informe o e-mail cadastrado para receber o link.'
       : modo === 'login'
         ? 'Continue estudando de onde parou.'
-        : 'Leva menos de um minuto — e o plano gratuito já começa com 20 questões por dia.'
+        : 'Leva menos de um minuto — e o plano gratuito já começa com 10 questões por dia.'
 
   const podeEnviar =
     !carregando &&

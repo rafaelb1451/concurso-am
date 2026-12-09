@@ -89,7 +89,7 @@ public class SeoController {
             corpo.append("</ul>");
         }
         corpo.append(caixaCta("Quer praticar com questões comentadas?",
-                "Crie uma conta gratuita e responda 20 questões por dia."));
+                "Crie uma conta gratuita e responda 10 questões por dia."));
 
         String jsonLd = json(mapa(
                 "@context", "https://schema.org",
@@ -186,7 +186,7 @@ public class SeoController {
         }
         corpo.append("</ul>");
         corpo.append(caixaCta("Pratique por matéria",
-                "O plano gratuito libera 20 questões por dia, com comentário e fundamento."));
+                "O plano gratuito libera 10 questões por dia, com comentário e fundamento."));
 
         String jsonLd = json(mapa(
                 "@context", "https://schema.org",
@@ -365,7 +365,7 @@ public class SeoController {
                 "url", baseUrl + "/planos"));
 
         return html("Planos e preços — QB Concurso",
-                "Comece grátis com 20 questões por dia. Planos Básico e Plus com questões ilimitadas, "
+                "Comece grátis com 10 questões por dia. Planos Básico e Plus com questões ilimitadas, "
                         + "cronograma e tutor de IA. Pagamento por Pix ou cartão.",
                 "/planos", jsonLd, corpo.toString());
     }
@@ -386,7 +386,7 @@ public class SeoController {
                                 + "em cada matéria. O QB distribui os tópicos, encaixa as revisões de 1, 7 "
                                 + "e 30 dias e reorganiza tudo conforme você avança."},
                 new String[]{"O que o plano gratuito inclui?",
-                        "A conta gratuita permite responder até 20 questões por dia, com comentário "
+                        "A conta gratuita permite responder até 10 questões por dia, com comentário "
                                 + "e fundamento, além da prática aberta sem cadastro."},
                 new String[]{"O QB Concurso tem tutor de IA?",
                         "Sim. O tutor responde dúvidas sobre a questão em estudo, com foco na letra "

@@ -73,7 +73,7 @@ describe('App', () => {
 
   it('no limite diário mostra a mensagem do servidor com o caminho para os planos', async () => {
     const user = userEvent.setup()
-    const msg = 'Você atingiu o limite de 20 questões por dia do plano Gratuito. Assine o Básico ou o Plus para responder sem limite.'
+    const msg = 'Você atingiu o limite de 10 questões por dia do plano Gratuito. Assine o Básico ou o Plus para responder sem limite.'
     rotearApi(undefined, null, () => jsonResponse({ message: msg }, false, 429))
     render(<App />)
     await user.click(await screen.findByRole('button', { name: 'Começar sessão' }))

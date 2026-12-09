@@ -194,7 +194,7 @@ export default function Admin() {
         <StatCard label="Alunos" value={String(contagem.TODOS)} hint="cadastrados" />
         <StatCard label="Com acesso pago" value={String(contagem.PRO)} hint="Básico ou Plus ativos" destaque />
         <StatCard label="Checkout pendente" value={String(contagem.PENDENTE)} hint="iniciaram e não pagaram" />
-        <StatCard label="Gratuitos" value={String(contagem.GRATUITO)} hint="limite de 20 questões/dia" />
+        <StatCard label="Gratuitos" value={String(contagem.GRATUITO)} hint="limite de 10 questões/dia" />
       </div>
 
       <Card padded>

@@ -283,7 +283,8 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   `V4` (acesso por certame), `V5` (preços dos planos), `V6` (`questions.ativa`), `V7` (`reportes_questao`) e
   `V8` (planejamento de estudos: editais, tópicos, progresso, plano, revisões) e `V9`
   (`marcacoes_questao`: "tive dúvida") e `V10` (índices de attempts e sessões por aluno e data) e `V11`
-  (`eventos_funil`: funil de conversão anônimo) e `V12` (`assinaturas.lembrete_checkout_em`). A `V1` foi provada em banco vazio com
+  (`eventos_funil`: funil de conversão anônimo), `V12` (`assinaturas.lembrete_checkout_em`) e `V13`
+  (limite do FREE: 10 questões por dia). A `V1` foi provada em banco vazio com
   `ddl-auto=validate` e seed carregando.
 - **Validado de verdade** (não por suposição): as queries nativas rodam no Postgres —
   `findTopicCounts` com parâmetro nulo, `findMateriaStats` (`SUM CASE WHEN` + `GROUP BY`),
@@ -360,7 +361,7 @@ Erro do provedor externo **nunca** volta para o cliente (vai para o log).
 - **Gateway de pagamento: Asaas** (checkout hospedado, webhook com token). O Mercado Pago foi
   **removido** do projeto: só existe `AsaasGateway`, bean `@Primary`. Formas de pagamento:
   **Pix** (cobrança avulsa) e **cartão de crédito** (recorrente).
-- Planos: **FREE** (20 questões/dia) · **BASICO** R$ 29,90/mês (ilimitado, 1 certame) ·
+- Planos: **FREE** (10 questões/dia) · **BASICO** R$ 29,90/mês (ilimitado, 1 certame) ·
   **PLUS** R$ 59,90/mês (3 certames + tutor de IA com cota diária).
 - Contas de usuário: Cookie/JWT — decisão tomada foi **token Bearer em localStorage** (simples para
   SPA mesma origem). Se houver app mobile, reavaliar.
@@ -420,7 +421,7 @@ prioridades P0/P1/P2).
 - Tela `frontend/src/Planos.tsx` (aba **Planos**): plano atual, medidor de uso do FREE, cards de
   PRO mensal/anual com economia, formulário de dados exigidos pelo checkout e redirecionamento
   para a página hospedada do Asaas. Se `pagamentoConfigurado` for false, o botão fica desabilitado.
-- Smoke test do limite: `python tools/teste-limite-plano.py` (responde 20, espera 429 na 21ª e
+- Smoke test do limite: `python tools/teste-limite-plano.py` (responde 10, espera 429 na 11ª e
   faz o checkout + webhook para confirmar a liberação do PRO).
 
 ## Área pública (sem conta)

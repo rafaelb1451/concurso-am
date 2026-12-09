@@ -34,7 +34,7 @@ public class PlanoSeeder implements ApplicationRunner {
         migrarCodigoAntigo(Plano.PRO_ANUAL, Plano.PLUS, "Plus", 3, true, 50);
 
         // FREE e' a amostra: sem escopo por certame e sem Tutor de IA.
-        criar(Plano.FREE, "Gratuito", 0, null, 20, 0, false, 0);
+        criar(Plano.FREE, "Gratuito", 0, null, 10, 0, false, 0);
         // Básico: exatamente 1 certame, sem tutor.
         criar(Plano.BASICO, "Básico", 2990, "MENSAL", -1, 1, false, 0);
         // Plus: ate 3 certames + Tutor de IA com cota diaria.

@@ -20,7 +20,7 @@ import java.nio.charset.StandardCharsets;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
-/** Limite diário do FREE: a resposta conta o que resta e a 21ª recebe 429 com upsell. */
+/** Limite diário do FREE: a resposta conta o que resta e a 11ª recebe 429 com upsell. */
 @SpringBootTest(
         webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT,
         properties = {
@@ -59,7 +59,7 @@ class LimiteFreeIntegrationTest {
     }
 
     @Test
-    void contaORestanteEBloqueiaNa21() throws Exception {
+    void contaORestanteEBloqueiaNa11() throws Exception {
         // o primeiro usuário vira admin; este teste precisa de um aluno comum
         Usuario primeiro = new Usuario();
         primeiro.setNome("Admin");
@@ -82,11 +82,11 @@ class LimiteFreeIntegrationTest {
         String token = mapper.readTree(login.body()).get("token").asString();
 
         Long id = questoes.findAll().getFirst().getId();
-        for (int i = 1; i <= 20; i++) {
+        for (int i = 1; i <= 10; i++) {
             HttpResponse<String> r = chamar("POST", "/api/questoes/" + id + "/responder", "{\"alternativa\":0}", token);
             assertEquals(200, r.statusCode(), r.body());
             JsonNode j = mapper.readTree(r.body());
-            assertEquals(20 - i, j.get("restantesHoje").asInt(), "depois da resposta " + i);
+            assertEquals(10 - i, j.get("restantesHoje").asInt(), "depois da resposta " + i);
         }
         HttpResponse<String> bloqueada = chamar("POST", "/api/questoes/" + id + "/responder", "{\"alternativa\":0}", token);
         assertEquals(429, bloqueada.statusCode());

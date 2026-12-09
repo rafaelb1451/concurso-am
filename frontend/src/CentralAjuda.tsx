@@ -81,7 +81,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Planos e pagamento',
     pergunta: 'Qual é o limite do plano gratuito?',
     resposta:
-      'O plano Free responde até 20 questões por dia (contadas no fuso de Brasília). Ao atingir o limite, o app avisa e você pode continuar no dia seguinte ou assinar um plano pago. O medidor de uso fica na aba Planos.',
+      'O plano Free responde até 10 questões por dia (contadas no fuso de Brasília). Ao atingir o limite, o app avisa e você pode continuar no dia seguinte ou assinar um plano pago. O medidor de uso fica na aba Planos.',
   },
   {
     tema: 'Planos e pagamento',

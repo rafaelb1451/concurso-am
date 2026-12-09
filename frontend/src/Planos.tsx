@@ -213,7 +213,7 @@ export default function Planos({
   const tutorLiberado = tutorIaDaAssinatura(assinatura)
   const tutorUso = assinatura?.tutorUso
   const limiteDiario =
-    uso?.limiteDiarioQuestoes ?? assinatura?.plano?.limiteDiarioQuestoes ?? 20
+    uso?.limiteDiarioQuestoes ?? assinatura?.plano?.limiteDiarioQuestoes ?? 10
   const respondidasHoje = uso?.respondidasHoje ?? 0
   const pagamentoConfigurado = assinatura?.pagamentoConfigurado !== false
 

@@ -5,7 +5,7 @@ import urllib.error
 import urllib.request
 
 BASE = "http://localhost:8080"
-LIMITE_ESPERADO = 20
+LIMITE_ESPERADO = 10
 
 
 def chamar(metodo, caminho, corpo=None, token=None):
@@ -51,7 +51,7 @@ print(f"  sucesso nas {LIMITE_ESPERADO} primeiras: {ok}/{LIMITE_ESPERADO}")
 
 st, corpo = chamar("POST", f"/api/questoes/{qid}/responder", {"alternativa": 0}, token=token)
 marca = "OK " if st == 429 else "FALHOU"
-print(f"\n  [{marca}] 21a resposta (espera 429)  HTTP {st}")
+print(f"\n  [{marca}] 11a resposta (espera 429)  HTTP {st}")
 if corpo:
     print(f"     mensagem: {json.dumps(corpo, ensure_ascii=False)[:160]}")
 

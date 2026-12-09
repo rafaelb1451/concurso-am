@@ -22,7 +22,7 @@ const PLANOS = [
     nome: 'Gratuito',
     valorCentavos: 0,
     ciclo: null,
-    limiteDiarioQuestoes: 20,
+    limiteDiarioQuestoes: 10,
     ilimitado: false,
     pago: false,
   },
@@ -386,7 +386,7 @@ export async function instalarApiFake(page: Page, opcoes: { admin?: boolean } = 
     if (path === '/api/assinatura/uso') {
       return responderJson(route, {
         plano: PLANOS[0],
-        limiteDiarioQuestoes: 20,
+        limiteDiarioQuestoes: 10,
         ilimitado: false,
         respondidasHoje: 3,
       })

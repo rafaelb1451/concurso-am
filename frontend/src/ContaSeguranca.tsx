@@ -347,7 +347,7 @@ export default function ContaSeguranca({
                   {atual?.periodoFim ? ` · acesso até ${formatarData(atual.periodoFim)}` : ''}
                 </>
               ) : (
-                <>plano gratuito · {atual?.plano?.limiteDiarioQuestoes ?? 20} questões por dia</>
+                <>plano gratuito · {atual?.plano?.limiteDiarioQuestoes ?? 10} questões por dia</>
               )}
             </p>
           </div>

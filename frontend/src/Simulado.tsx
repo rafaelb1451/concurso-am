@@ -183,7 +183,7 @@ export default function Simulado({
             </Campo>
 
             <Campo rotulo="Quantidade" valor={String(quantidade)} onChange={(valor) => setQuantidade(Number(valor))}>
-              {[20, 30, 40, 50].map((n) => (
+              {[10, 20, 30, 40, 50].map((n) => (
                 <option key={n} value={n}>
                   {n} questões
                 </option>

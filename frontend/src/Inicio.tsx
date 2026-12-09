@@ -191,7 +191,7 @@ export default function Inicio({
           <PlanoCard
             nome="Gratuito"
             preco="R$ 0"
-            itens={['20 questões por dia com comentário', 'Edital verticalizado e cronograma', 'Modo de revisão e evolução']}
+            itens={['10 questões por dia com comentário', 'Edital verticalizado e cronograma', 'Modo de revisão e evolução']}
             acao="Criar conta grátis"
             onAcao={onCriarConta}
           />
@@ -233,7 +233,7 @@ export default function Inicio({
               questões autorais aparecem marcadas como “Autoral” e sempre trazem o fundamento legal.
             </Pergunta>
             <Pergunta pergunta="O que o plano gratuito inclui?">
-              20 questões por dia com gabarito e comentário, em qualquer certame, e o acompanhamento
+              10 questões por dia com gabarito e comentário, em qualquer certame, e o acompanhamento
               da sua evolução. Sem cartão.
             </Pergunta>
             <Pergunta pergunta="Como funciona o tutor de IA?">

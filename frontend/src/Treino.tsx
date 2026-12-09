@@ -189,7 +189,7 @@ export function TreinoInicio(props: {
       <div className="grid gap-3 sm:grid-cols-3">
         <Dica
           icone={<BookOpen className="h-4 w-4" aria-hidden="true" />}
-          titulo="20 questões por dia"
+          titulo="10 questões por dia"
           texto="No plano gratuito você já pratica com comentário e gabarito."
         />
         <Dica

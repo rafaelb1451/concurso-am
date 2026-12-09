@@ -1,7 +1,7 @@
 # Controle de acesso por plano e certame — QB Concurso
 
 ## Decisão de produto
-- **FREE**: limite diário de questões (20/dia), sem escopo por certame, **sem Tutor de IA**.
+- **FREE**: limite diário de questões (10/dia), sem escopo por certame, **sem Tutor de IA**.
 - **BASICO**: **1 certame** contratado, sem Tutor de IA. Preço padrão R$ 29,90/mês (parametrizável).
 - **PLUS**: **até 3 certames**, Tutor de IA liberado (cota diária parametrizável). Preço padrão R$ 49,90/mês.
 - Tutoria de IA: **somente PLUS** (bloqueio 403 no backend).

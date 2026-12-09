@@ -11,7 +11,7 @@ const planoFree: Plano = {
   nome: 'Gratuito',
   valorCentavos: 0,
   ciclo: null,
-  limiteDiarioQuestoes: 20,
+  limiteDiarioQuestoes: 10,
   ilimitado: false,
   pago: false,
   certamesMaximos: 0,
@@ -63,7 +63,7 @@ const assinaturaFree: AssinaturaAtual = {
 
 const usoFree = {
   plano: planoFree,
-  limiteDiarioQuestoes: 20,
+  limiteDiarioQuestoes: 10,
   ilimitado: false,
   respondidasHoje: 3,
 }

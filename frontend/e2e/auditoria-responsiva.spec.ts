@@ -120,7 +120,7 @@ async function medir(page: Page): Promise<Medicao> {
 
 async function instalarApiPublica(page: Page) {
   const planos = [
-    { id: 1, codigo: 'FREE', nome: 'Gratuito', valorCentavos: 0, ciclo: null, limiteDiarioQuestoes: 20, ilimitado: false, pago: false },
+    { id: 1, codigo: 'FREE', nome: 'Gratuito', valorCentavos: 0, ciclo: null, limiteDiarioQuestoes: 10, ilimitado: false, pago: false },
     { id: 2, codigo: 'PRO_MENSAL', nome: 'PRO Mensal', valorCentavos: 2990, ciclo: 'MENSAL', limiteDiarioQuestoes: 0, ilimitado: true, pago: true },
     { id: 3, codigo: 'PRO_ANUAL', nome: 'PRO Anual', valorCentavos: 23990, ciclo: 'ANUAL', limiteDiarioQuestoes: 0, ilimitado: true, pago: true },
   ]

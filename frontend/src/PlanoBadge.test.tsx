@@ -40,7 +40,7 @@ describe('PlanoBadge', () => {
             nome: 'Gratuito',
             valorCentavos: 0,
             ciclo: null,
-            limiteDiarioQuestoes: 20,
+            limiteDiarioQuestoes: 10,
           },
           periodoFim: null,
           certames: [],
