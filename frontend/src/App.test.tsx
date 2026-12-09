@@ -333,3 +333,67 @@ describe('App', () => {
     ).toBeInTheDocument()
   })
 })
+
+describe('App — link direto para a prática grátis', () => {
+  const LINK = '/?aba=pratica&utm_source=meta-c3&utm_medium=paid-social&utm_campaign=qb-2026-12'
+
+  function rotearVisitante() {
+    return mockFetch((url) => {
+      if (url === '/api/usuario') return jsonResponse({ message: 'sem sessão' }, false, 401)
+      if (url === '/api/publico/materias') return jsonResponse([{ materia: 'Direito Penal', questoes: 10 }])
+      if (url === '/api/publico/evento') return jsonResponse({}, true, 204)
+      if (url.startsWith('/api/publico/')) return jsonResponse({ message: 'fora do teste' }, false, 404)
+      if (url === '/api/planos') return jsonResponse([])
+      throw new Error(`rota não mockada: ${url}`)
+    })
+  }
+
+  beforeEach(() => {
+    localStorage.clear()
+    sessionStorage.clear()
+    window.history.replaceState(null, '', LINK)
+  })
+
+  afterEach(() => {
+    vi.unstubAllEnvs()
+    sessionStorage.clear()
+    window.history.replaceState(null, '', '/')
+  })
+
+  it('abre a prática direto e registra uma visita com a origem do anúncio', async () => {
+    vi.stubEnv('MODE', 'production') // o funil não envia nada em modo de teste
+    const fetchMock = rotearVisitante()
+    render(<App />)
+
+    expect(await screen.findByRole('heading', { name: 'Prática gratuita' })).toBeInTheDocument()
+    expect(await screen.findByText('Direito Penal')).toBeInTheDocument()
+    expect(window.location.pathname + window.location.search).toBe(LINK)
+
+    const eventos = fetchMock.mock.calls
+      .filter(([url]) => url === '/api/publico/evento')
+      .map(([, init]) => JSON.parse(String(init?.body)) as Record<string, string>)
+    expect(eventos).toHaveLength(1)
+    expect(eventos[0]).toMatchObject({ tipo: 'visita', origem: 'meta-c3' })
+    expect(Object.keys(eventos[0]).sort()).toEqual(['origem', 'tipo', 'visitante'])
+  })
+
+  it('ao sair da prática o endereço perde só o ?aba= e o voltar retorna à prática', async () => {
+    rotearVisitante()
+    render(<App />)
+    await screen.findByRole('heading', { name: 'Prática gratuita' })
+
+    fireEvent.click(screen.getAllByRole('button', { name: 'Início' })[0])
+    await waitFor(() => expect(screen.queryByRole('heading', { name: 'Prática gratuita' })).not.toBeInTheDocument())
+    expect(window.location.search).toBe('?utm_source=meta-c3&utm_medium=paid-social&utm_campaign=qb-2026-12')
+
+    window.history.back()
+    expect(await screen.findByRole('heading', { name: 'Prática gratuita' })).toBeInTheDocument()
+  })
+
+  it('para quem está logado o link abre o app normalmente', async () => {
+    rotearApi()
+    render(<App />)
+    expect(await screen.findByRole('button', { name: 'Começar sessão' })).toBeInTheDocument()
+    expect(screen.queryByRole('heading', { name: 'Prática gratuita' })).not.toBeInTheDocument()
+  })
+})

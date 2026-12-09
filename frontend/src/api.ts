@@ -1,3 +1,5 @@
+import type { EventoFunil } from './funil'
+
 const BASE = '/api'
 
 /** Erro de API com o status HTTP, para o frontend tratar 404 com um estado próprio. */
@@ -391,7 +393,8 @@ export interface ContatoSuporte {
 export interface FunilResumo {
   dias: number
   etapas: { chave: string; rotulo: string; total: number }[]
-  origens: { origem: string; visitantes: number }[]
+  /** Visitantes distintos de cada origem em cada etapa do navegador (ver `EventoFunil`). */
+  origens: { origem: string; etapas: Record<EventoFunil, number> }[]
 }
 
 export const api = {

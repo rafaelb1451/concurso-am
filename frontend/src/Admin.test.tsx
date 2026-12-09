@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import Admin from './Admin'
@@ -77,7 +77,22 @@ describe('Admin — funil', () => {
             { chave: 'pratica_iniciada', rotulo: 'Começaram a prática grátis', total: 50 },
             { chave: 'pagamento', rotulo: 'Pagaram', total: 2 },
           ],
-          origens: [{ origem: 'google.com', visitantes: 120 }],
+          origens: [
+            {
+              origem: 'meta-c1',
+              etapas: {
+                visita: 120, pratica_iniciada: 30, pratica_concluida: 6,
+                planos_visto: 12, cadastro_aberto: 9, checkout_iniciado: 0,
+              },
+            },
+            {
+              origem: 'direto',
+              etapas: {
+                visita: 2, pratica_iniciada: 0, pratica_concluida: 0,
+                planos_visto: 5, cadastro_aberto: 0, checkout_iniciado: 0,
+              },
+            },
+          ],
         })
       }
       throw new Error(`rota não mockada: ${url}`)
@@ -87,6 +102,18 @@ describe('Admin — funil', () => {
     expect(await screen.findByText('Visitantes')).toBeInTheDocument()
     expect(screen.getByText(/25% da etapa anterior/)).toBeInTheDocument()
     expect(screen.getByText(/4,0% da etapa anterior · 1,0% do total/)).toBeInTheDocument()
-    expect(screen.getByText('google.com')).toBeInTheDocument()
+
+    const tabela = within(screen.getByRole('region', { name: 'Até onde cada origem chegou' }))
+    expect(tabela.getAllByRole('columnheader').map((c) => c.textContent)).toEqual([
+      'Origem', 'Visitou', 'Começou a prática', 'Terminou a prática',
+      'Viu os planos', 'Abriu o cadastro', 'Abriu o checkout',
+    ])
+    const celulas = (nome: string) =>
+      within(tabela.getByRole('row', { name: new RegExp(`^${nome}`) }))
+        .getAllByRole('cell')
+        .map((c) => c.textContent)
+    expect(celulas('meta-c1')).toEqual(['120', '3025%', '65,0%', '1210%', '97,5%', '0'])
+    // mais gente nos planos do que visitas (aluno logado): sem porcentagem acima de 100%
+    expect(celulas('direto')).toEqual(['2', '0', '0', '5', '0', '0'])
   })
 })

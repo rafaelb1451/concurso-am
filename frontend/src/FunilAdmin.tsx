@@ -1,7 +1,18 @@
 import { useState } from 'react'
 import { TrendingUp } from 'lucide-react'
 import { api, type FunilResumo } from './api'
+import type { EventoFunil } from './funil'
 import { Card, ErrorBanner } from './ui'
+
+/** Etapas gravadas pelo navegador, as únicas que têm origem. */
+const ETAPAS_ORIGEM: { chave: EventoFunil; rotulo: string }[] = [
+  { chave: 'visita', rotulo: 'Visitou' },
+  { chave: 'pratica_iniciada', rotulo: 'Começou a prática' },
+  { chave: 'pratica_concluida', rotulo: 'Terminou a prática' },
+  { chave: 'planos_visto', rotulo: 'Viu os planos' },
+  { chave: 'cadastro_aberto', rotulo: 'Abriu o cadastro' },
+  { chave: 'checkout_iniciado', rotulo: 'Abriu o checkout' },
+]
 
 const PERIODOS = [7, 30, 90] as const
 
@@ -112,20 +123,60 @@ export default function FunilAdmin() {
           </ol>
 
           <div>
-            <h3 className="qb-label">De onde vieram os visitantes</h3>
+            <h3 id="funil-origens" className="qb-label">Até onde cada origem chegou</h3>
             {dados.origens.length === 0 ? (
-              <p className="mt-1 text-sm text-ink-500">Nenhuma visita registrada no período.</p>
+              <p className="mt-1 text-sm text-ink-500">Nenhum evento registrado no período.</p>
             ) : (
-              <ul className="mt-1 flex flex-wrap gap-1.5">
-                {dados.origens.map((o) => (
-                  <li key={o.origem} className="qb-chip bg-ink-100 text-ink-700">
-                    {o.origem} <strong className="ml-1 tabular-nums">{o.visitantes}</strong>
-                  </li>
-                ))}
-              </ul>
+              <div
+                role="region"
+                aria-labelledby="funil-origens"
+                tabIndex={0}
+                className="mt-1 max-h-96 overflow-auto"
+              >
+                <table className="w-full min-w-[640px] border-collapse text-sm">
+                  <thead className="sticky top-0 bg-surface">
+                    <tr className="border-b border-ink-200 text-xs text-ink-500">
+                      <th scope="col" className="py-2 pr-3 text-left font-semibold">Origem</th>
+                      {ETAPAS_ORIGEM.map((e) => (
+                        <th key={e.chave} scope="col" className="px-2 py-2 text-right font-semibold">
+                          {e.rotulo}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {dados.origens.map((o) => (
+                      <tr key={o.origem} className="border-b border-ink-100">
+                        <th scope="row" className="min-w-28 max-w-48 break-words py-2 pr-3 text-left align-top font-medium text-ink-900">
+                          {o.origem}
+                        </th>
+                        {ETAPAS_ORIGEM.map(({ chave }) => {
+                          const total = o.etapas[chave]
+                          const visitas = o.etapas.visita
+                          return (
+                            <td key={chave} className="px-2 py-2 text-right align-top tabular-nums text-ink-900">
+                              {total}
+                              {/* acima das visitas (aluno logado vendo os planos) a taxa não diz nada */}
+                              {chave !== 'visita' && total > 0 && total <= visitas ? (
+                                <span className="block text-xs text-ink-500">{pct(total, visitas)}</span>
+                              ) : null}
+                            </td>
+                          )
+                        })}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
             )}
           </div>
 
+          <p className="text-xs leading-relaxed text-ink-500">
+            A origem é o <code>utm_source</code> do link ou o site de onde a pessoa veio, e vale para
+            aquela visita: quem volta depois por conta própria conta em “direto”. A porcentagem é
+            sobre quem visitou pela mesma origem; a lista mostra até 50. Conta criada e pagamento não
+            têm origem, por privacidade.
+          </p>
           <p className="text-xs leading-relaxed text-ink-500">
             Antes da conta, cada número é de pessoas distintas (id anônimo do navegador, sem IP nem
             cookie de terceiros; quem ativa “não rastrear” fica de fora). Conta, checkout criado e

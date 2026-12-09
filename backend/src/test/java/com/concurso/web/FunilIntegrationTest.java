@@ -1,5 +1,6 @@
 package com.concurso.web;
 
+import com.concurso.domain.EventoFunil;
 import com.concurso.domain.Usuario;
 import com.concurso.repo.EventoFunilRepository;
 import com.concurso.repo.UsuarioRepository;
@@ -21,6 +22,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 /** Funil de conversão: eventos anônimos do navegador e o resumo do admin. */
@@ -118,6 +120,55 @@ class FunilIntegrationTest {
         assertEquals(8, j.get("etapas").size());
         assertEquals(7, j.get("dias").asInt());
         assertTrue(r.body().contains("\"google.com\"") && r.body().contains("\"direto\""));
+    }
+
+    @Test
+    void separaCadaEtapaPorOrigemContandoVisitantesDistintos() throws Exception {
+        String ip = "10.9.4.1";
+        for (String v : new String[]{"visitante-c1-aaa", "visitante-c1-bbb", "visitante-c1-ccc"}) {
+            evento("visita", v, "meta-c1", ip);
+        }
+        evento("pratica_iniciada", "visitante-c1-aaa", "meta-c1", ip);
+        evento("pratica_iniciada", "visitante-c1-aaa", "meta-c1", ip); // repetiu: continua 1
+        evento("pratica_iniciada", "visitante-c1-bbb", "meta-c1", ip);
+        evento("pratica_concluida", "visitante-c1-aaa", "meta-c1", ip);
+        evento("cadastro_aberto", "visitante-c1-aaa", "meta-c1", ip);
+        evento("visita", "visitante-c3-ddd", "meta-c3", ip);
+        evento("planos_visto", "visitante-c3-ddd", "meta-c3", ip);
+        evento("checkout_iniciado", "visitante-c3-ddd", "meta-c3", ip);
+        evento("planos_visto", "visitante-direto-1", null, ip); // aluno logado: etapa sem visita
+
+        HttpResponse<String> r = chamar("GET", "/api/admin/funil?dias=7", null, login(true), "10.9.4.2");
+        assertEquals(200, r.statusCode(), r.body());
+        JsonNode origens = mapper.readTree(r.body()).get("origens");
+        assertEquals(3, origens.size());
+        conferirOrigem(origens.get(0), "meta-c1", 3, 2, 1, 0, 1, 0);
+        conferirOrigem(origens.get(1), "meta-c3", 1, 0, 0, 1, 0, 1);
+        conferirOrigem(origens.get(2), "direto", 0, 0, 0, 1, 0, 0);
+        // só números agregados: o id do visitante nunca sai do banco
+        assertFalse(r.body().contains("visitante-"), r.body());
+    }
+
+    private void conferirOrigem(JsonNode o, String nome, long visita, long iniciada, long concluida, long planos,
+                                long cadastro, long checkout) {
+        assertEquals(nome, o.get("origem").asString());
+        JsonNode e = o.get("etapas");
+        assertEquals(6, e.size());
+        assertEquals(visita, e.get("visita").asLong());
+        assertEquals(iniciada, e.get("pratica_iniciada").asLong());
+        assertEquals(concluida, e.get("pratica_concluida").asLong());
+        assertEquals(planos, e.get("planos_visto").asLong());
+        assertEquals(cadastro, e.get("cadastro_aberto").asLong());
+        assertEquals(checkout, e.get("checkout_iniciado").asLong());
+    }
+
+    @Test
+    void listaMaisDeDezOrigens() throws Exception {
+        for (int i = 0; i < 55; i++) {
+            eventos.save(new EventoFunil("visita", "visitante-origem-" + i, "anuncio-" + i));
+        }
+        HttpResponse<String> r = chamar("GET", "/api/admin/funil?dias=7", null, login(true), "10.9.5.1");
+        assertEquals(50, mapper.readTree(r.body()).get("origens").size());
     }
 
     @Test

@@ -11,8 +11,8 @@ import org.springframework.transaction.annotation.Transactional;
 import java.time.Duration;
 import java.time.Instant;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashMap;
-import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -36,6 +36,8 @@ public class FunilService {
             "visita", "pratica_iniciada", "pratica_concluida", "planos_visto", "cadastro_aberto", "checkout_iniciado");
 
     static final int RETENCAO_DIAS = 180;
+    /** Cada anúncio usa a própria origem (meta-c1, google-pm…), então o painel precisa de folga. */
+    static final int MAX_ORIGENS = 50;
     private static final Pattern VISITANTE = Pattern.compile("[A-Za-z0-9-]{8,36}");
     private static final Pattern ORIGEM = Pattern.compile("[a-z0-9._-]{1,60}");
     private static final Set<String> PAGAMENTO_CONFIRMADO = Set.of("PAYMENT_CONFIRMED", "PAYMENT_RECEIVED");
@@ -66,7 +68,8 @@ public class FunilService {
     public record Etapa(String chave, String rotulo, long total) {
     }
 
-    public record Origem(String origem, long visitantes) {
+    /** Visitantes distintos da origem em cada etapa de {@link #TIPOS} (zero quando ninguém chegou). */
+    public record Origem(String origem, Map<String, Long> etapas) {
     }
 
     public record Resumo(int dias, List<Etapa> etapas, List<Origem> origens) {
@@ -90,15 +93,25 @@ public class FunilService {
         etapas.add(new Etapa("checkout", "Checkouts criados no Asaas", eventos.checkoutsDesde(desde)));
         etapas.add(new Etapa("pagamento", "Pagaram", eventos.pagantesDesde(desde, PAGAMENTO_CONFIRMADO)));
 
-        Map<String, Long> origens = new LinkedHashMap<>();
-        for (Object[] linha : eventos.origens(desde)) {
-            if (origens.size() >= 10) {
-                break;
-            }
-            origens.put((String) linha[0], ((Number) linha[1]).longValue());
+        return new Resumo(d, etapas, origens(desde));
+    }
+
+    /** As origens com mais visitas primeiro; empate (ou etapa sem visita) decide pelo nome. */
+    private List<Origem> origens(Instant desde) {
+        Map<String, Map<String, Long>> porOrigem = new HashMap<>();
+        for (Object[] linha : eventos.visitantesPorOrigemETipo(desde)) {
+            porOrigem.computeIfAbsent((String) linha[0], o -> {
+                Map<String, Long> zeradas = new HashMap<>();
+                TIPOS.forEach(t -> zeradas.put(t, 0L));
+                return zeradas;
+            }).put((String) linha[1], ((Number) linha[2]).longValue());
         }
-        return new Resumo(d, etapas,
-                origens.entrySet().stream().map(e -> new Origem(e.getKey(), e.getValue())).toList());
+        return porOrigem.entrySet().stream()
+                .map(e -> new Origem(e.getKey(), e.getValue()))
+                .sorted(Comparator.comparingLong((Origem o) -> o.etapas().get("visita")).reversed()
+                        .thenComparing(Origem::origem))
+                .limit(MAX_ORIGENS)
+                .toList();
     }
 
     /** Retenção: apaga eventos antigos todo dia às 04:20 (horário de Brasília). */

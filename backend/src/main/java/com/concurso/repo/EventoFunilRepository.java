@@ -16,11 +16,10 @@ public interface EventoFunilRepository extends JpaRepository<EventoFunil, Long> 
     @Query("select e.tipo, count(distinct e.visitante) from EventoFunil e where e.criadoEm >= :desde group by e.tipo")
     List<Object[]> visitantesPorTipo(@Param("desde") Instant desde);
 
-    /** De onde vieram os visitantes (primeira origem registrada na visita): [origem, quantidade]. */
-    @Query("select coalesce(e.origem, 'direto'), count(distinct e.visitante) from EventoFunil e "
-            + "where e.criadoEm >= :desde and e.tipo = 'visita' group by coalesce(e.origem, 'direto') "
-            + "order by count(distinct e.visitante) desc")
-    List<Object[]> origens(@Param("desde") Instant desde);
+    /** Visitantes distintos por origem da sessão e etapa: [origem, tipo, quantidade]. Só agregados. */
+    @Query("select coalesce(e.origem, 'direto'), e.tipo, count(distinct e.visitante) from EventoFunil e "
+            + "where e.criadoEm >= :desde group by coalesce(e.origem, 'direto'), e.tipo")
+    List<Object[]> visitantesPorOrigemETipo(@Param("desde") Instant desde);
 
     @Query("select count(u) from Usuario u where u.criadaEm >= :desde")
     long cadastrosDesde(@Param("desde") Instant desde);

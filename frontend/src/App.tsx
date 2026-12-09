@@ -39,6 +39,14 @@ type Fase = 'inicio' | 'estudando' | 'fim'
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E']
 
+/** Endereço atual sem `?assinatura=` e `?aba=`; os parâmetros UTM ficam (o funil lê a origem deles). */
+function enderecoLimpo(): string {
+  const url = new URL(window.location.href)
+  url.searchParams.delete('assinatura')
+  url.searchParams.delete('aba')
+  return url.pathname + url.search + url.hash
+}
+
 export default function App() {
   const [usuario, setUsuario] = useState<Usuario | null>(null)
   const [checandoSessao, setChecandoSessao] = useState(true)
@@ -56,7 +64,13 @@ export default function App() {
     if (valor === 'cancelado') return 'cancelado'
     return null
   })
-  const [paginaPublica, setPaginaPublica] = useState<PaginaPublica>('inicio')
+  /**
+   * Link direto: `/?aba=pratica` abre a prática grátis para o visitante (anúncios) e `/?aba=planos`
+   * abre os planos para quem está logado (e-mail de checkout abandonado).
+   */
+  const [abaDaUrl] = useState(() => new URLSearchParams(window.location.search).get('aba'))
+  const paginaInicial: PaginaPublica = abaDaUrl === 'pratica' ? 'pratica' : 'inicio'
+  const [paginaPublica, setPaginaPublica] = useState<PaginaPublica>(paginaInicial)
   const [mostrarAuth, setMostrarAuth] = useState(false)
   /** Se o login foi aberto pelo botão "Assinar", volta direto para Planos. */
   const [intentAuth, setIntentAuth] = useState<'planos' | null>(null)
@@ -127,16 +141,13 @@ export default function App() {
     }
   }, [usuario])
 
-  /** Link direto para os planos (ex.: e-mail de checkout abandonado: `/?aba=planos`). */
-  const [abaDaUrl] = useState(() => new URLSearchParams(window.location.search).get('aba'))
-
   // Tira ?assinatura= e ?aba= da barra de endereço (recarregar a página não repete o efeito).
+  // ?aba=pratica fica até o visitante sair da tela: recarregar, ou abrir no navegador a partir
+  // do Instagram, precisa cair de novo na prática.
   useEffect(() => {
-    const url = new URL(window.location.href)
-    if (url.searchParams.has('assinatura') || url.searchParams.has('aba')) {
-      url.searchParams.delete('assinatura')
-      url.searchParams.delete('aba')
-      window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash)
+    const params = new URLSearchParams(window.location.search)
+    if (params.has('assinatura') || (params.has('aba') && params.get('aba') !== 'pratica')) {
+      window.history.replaceState(window.history.state, '', enderecoLimpo())
     }
   }, [])
 
@@ -202,11 +213,11 @@ export default function App() {
       setMostrarAuth(false)
       setIntentAuth(null)
       if (usuario) setAba(abaInicial)
-      else setPaginaPublica('inicio')
+      else setPaginaPublica(paginaInicial)
     }
     window.addEventListener('popstate', aoVoltarHistorico)
     return () => window.removeEventListener('popstate', aoVoltarHistorico)
-  }, [usuario])
+  }, [usuario, paginaInicial])
 
   /**
    * Quem já tem plano de estudos abre o app no painel "Hoje" (o cronograma é a tela central);
@@ -242,7 +253,7 @@ export default function App() {
 
   function trocarPaginaPublica(pagina: PaginaPublica) {
     setPaginaPublica(pagina)
-    window.history.pushState({ t: 'pub', p: pagina }, '')
+    window.history.pushState({ t: 'pub', p: pagina }, '', enderecoLimpo())
   }
 
   function onAutenticado(auth: AuthData) {
@@ -544,7 +555,7 @@ export default function App() {
   function abrirAuth(modo: 'login' | 'cadastro', intent?: 'planos') {
     setModoAuth(modo)
     setIntentAuth(intent ?? null)
-    window.history.pushState({ t: 'auth' }, '')
+    window.history.pushState({ t: 'auth' }, '', enderecoLimpo())
     setMostrarAuth(true)
   }
 

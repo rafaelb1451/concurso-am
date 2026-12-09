@@ -199,6 +199,16 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   saem das tabelas próprias. `GET /api/admin/funil?dias=7|30|90` (só admin). O relatório diário
   traz a linha "Funil (24 h)". Ao criar etapa nova: lista `TIPOS` no serviço + tipo em `funil.ts`.
   Política de privacidade já descreve a coleta (seção 4).
+- **Por origem**: `origens` no resumo traz, para cada origem, os visitantes distintos em cada uma das 6
+  etapas do navegador (`etapas`, por chave), com as 50 origens de mais visitas primeiro
+  (`FunilService.MAX_ORIGENS`); o painel mostra em tabela, com a taxa sobre as visitas da mesma origem.
+  A origem é a da sessão: quem volta depois por conta própria conta em "direto". Só `utm_source` é
+  gravado, então cada anúncio usa a sua (`meta-c1`, `google-pm`). Cadastro e pagamento **não** têm
+  origem, de propósito: ligar a origem à conta quebraria o que a política de privacidade promete.
+- **Link de anúncio**: `/?aba=pratica&utm_source=...` abre a prática grátis direto para o visitante e
+  registra a `visita` com a origem. O `?aba=pratica` fica no endereço até ele sair da tela (recarregar
+  volta à prática); os UTM nunca são removidos. Logado, o parâmetro é ignorado. `/?aba=planos` continua
+  valendo só para quem está logado.
 
 ## Celular (PWA) e dependências
 
