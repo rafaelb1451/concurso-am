@@ -124,3 +124,17 @@ Sem concorrente. Ângulo: feito para um concurso, não para todos. Certame pront
 **Texto principal:** Feito para o CREA-AM, não para todos os concursos. Seu certame vem pronto, com 2.791 questões e 20 materiais de legislação. Cada comentário cita o artigo. Plano Básico: 1 certame por R$ 29,90/mês. Antes, 10 questões grátis.
 **Título:** Feito para o CREA-AM
 **CTA:** Saiba mais
+
+## s01–s05 — Stories de questão (1080×1920): pergunta + gabarito
+Cada questão tem dois stories: `sNN-pergunta` (sem gabarito, com espaço livre abaixo do cartão para a figurinha) e `sNN-resposta` (gabarito, fundamento e CTA). Todas são **autorais** (selo visível). Fonte: `seed-extra.json` (índices 189, 2936, 2954, 2953) e a questão de ART do CREA-AM.
+| Peça | Certame | Matéria | Gabarito |
+|---|---|---|---|
+| s01 | PM-AM | Dir. Constitucional (art. 144, § 5º) | B |
+| s02 | PM-AM e PC-AM | Língua Portuguesa (concordância) | C |
+| s03 | PM-AM e PC-AM | Dir. Constitucional (militar candidato, art. 14, § 8º) | A |
+| s04 | PM-AM e PC-AM | Dir. Constitucional (cargos privativos de nato, art. 12, § 3º) | E |
+| s05 | CREA-AM | Legislação Profissional (Lei 6.496/77, art. 1º) | B |
+
+**Figurinha:** o quiz do Instagram aceita até 4 opções (serve para s05); nas de 5 alternativas use a caixa "Perguntas" ("Qual a letra?") ou uma enquete A-B-C × D-E.
+**Impulsionar:** figurinhas interativas costumam não funcionar em anúncio de story (confirmar no Gerenciador); as alternativas já estão na imagem. Usar a peça `pergunta` como anúncio e `resposta` como segunda sequência/remarketing.
+**Texto do anúncio:** Você acertaria esta questão? Treine com o artigo da lei em cada resposta. 10 questões grátis, sem cartão. **CTA:** Saiba mais
