@@ -118,3 +118,9 @@ Sem citar concorrente: só o que o QB tem (certame próprio com 2.791 questões,
 ## 15 — Três caminhos para estudar a lei do CREA (1080×1350)
 Comparação com Qconcursos e TEC. Verificado por busca em 10/12/2026: o Qconcursos TEM questões das Leis 5.194/66 e 6.496/77 e da legislação Confea/Crea; o TEC tem páginas de órgãos (CREA-MG, CREA-MA). Por isso **não** dizer que eles não têm legislação ou comentário. O diferencial real e verificável: o CREA-AM não aparece nas listas deles, e o QB entrega o certame pronto (questões + 20 materiais). Reconferir antes de subir.
 **Título:** Estudar a lei do CREA: 3 caminhos
+
+## 16 / 17 — Foco no CREA-AM (feed 1080×1350 e story 1080×1920)
+Sem concorrente. Ângulo: feito para um concurso, não para todos. Certame pronto (2.791 questões, 20 materiais), a letra da lei (Lei 5.194/66, Lei 6.496/77, resoluções do Confea, Regimento Interno), artigo em cada comentário, Plano Básico R$ 29,90/mês com 1 certame e 10 questões grátis.
+**Texto principal:** Feito para o CREA-AM, não para todos os concursos. Seu certame vem pronto, com 2.791 questões e 20 materiais de legislação. Cada comentário cita o artigo. Plano Básico: 1 certame por R$ 29,90/mês. Antes, 10 questões grátis.
+**Título:** Feito para o CREA-AM
+**CTA:** Saiba mais
