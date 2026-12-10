@@ -135,6 +135,8 @@ jobs:
         env:
           # Client ID do Google é público (vai no HTML); fica em Settings → Variables → Actions
           VITE_GOOGLE_CLIENT_ID: ${{ vars.VITE_GOOGLE_CLIENT_ID }}
+          # opcional: meta tag de verificação do AdSense na home (ca-pub-…, também pública)
+          VITE_ADSENSE_PUBLISHER_ID: ${{ vars.VITE_ADSENSE_PUBLISHER_ID }}
         run: |
           npm ci
           npm run build

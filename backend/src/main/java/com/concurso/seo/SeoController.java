@@ -2,6 +2,7 @@ package com.concurso.seo;
 
 import com.concurso.domain.MaterialEstudo;
 import com.concurso.domain.Plano;
+import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.MediaType;
@@ -45,13 +46,18 @@ public class SeoController {
     private final SeoService seo;
     private final com.concurso.service.planejamento.EditalService editais;
     private final ObjectMapper mapper;
+    private final Anuncios anuncios;
+    private final MateriaisUnificados unificados;
     private final String baseUrl;
 
     public SeoController(SeoService seo, com.concurso.service.planejamento.EditalService editais, ObjectMapper mapper,
+                         Anuncios anuncios, MateriaisUnificados unificados,
                          @Value("${concurso.seo.url:https://qbconcurso.com.br}") String baseUrl) {
         this.seo = seo;
         this.editais = editais;
         this.mapper = mapper;
+        this.anuncios = anuncios;
+        this.unificados = unificados;
         this.baseUrl = baseUrl.endsWith("/") ? baseUrl.substring(0, baseUrl.length() - 1) : baseUrl;
     }
 
@@ -59,13 +65,25 @@ public class SeoController {
 
     @GetMapping(value = "/materiais", produces = MediaType.TEXT_HTML_VALUE)
     public ResponseEntity<String> materiais() {
-        List<MaterialEstudo> lista = seo.materiais();
+        List<MaterialEstudo> lista = proprios();
+        List<MateriaisUnificados.Pagina> disciplinas = unificados.todas();
+        int total = lista.size() + disciplinas.size();
         StringBuilder corpo = new StringBuilder();
         corpo.append(migalha(List.of(new String[]{"Início", "/"}, new String[]{"Materiais", "/materiais"})));
         corpo.append("<h1>Materiais de estudo</h1>");
         corpo.append("<p class=\"sub\">Leis, normas e guias de estudo dos concursos da Região Norte e ")
-                .append("federais (PF e PRF), organizados por certame. ")
-                .append(lista.size()).append(" materiais publicados.</p>");
+                .append("federais (PF e PRF). Primeiro, as disciplinas que caem em quase todos; ")
+                .append("depois, o que é próprio de cada certame. ")
+                .append(total).append(" materiais publicados.</p>");
+        if (!disciplinas.isEmpty()) {
+            corpo.append("<h2>Por disciplina</h2><ul class=\"lista\">");
+            for (MateriaisUnificados.Pagina p : disciplinas) {
+                corpo.append("<li><a href=\"/materiais/").append(h(p.slug())).append("\">")
+                        .append(h(p.titulo())).append("</a><span>")
+                        .append(h(truncar(p.resumo(), 160))).append("</span></li>");
+            }
+            corpo.append("</ul>");
+        }
 
         String concurso = null;
         boolean aberto = false;
@@ -100,22 +118,33 @@ public class SeoController {
 
         return html("Materiais de estudo — leis comentadas | QB Concurso",
                 "Leis, normas e guias de estudo por concurso (PM, PC, PF, PRF, tribunais, fiscal e saúde): "
-                        + lista.size() + " materiais de estudo.",
+                        + total + " materiais de estudo.",
                 "/materiais", jsonLd, corpo.toString());
     }
 
     @GetMapping(value = "/materiais/{slug}", produces = MediaType.TEXT_HTML_VALUE)
-    public ResponseEntity<String> material(@PathVariable String slug) {
+    public ResponseEntity<String> material(@PathVariable String slug, HttpServletRequest req) {
+        Optional<MateriaisUnificados.Pagina> disciplina = unificados.pagina(slug);
+        if (disciplina.isPresent()) {
+            return unificado(disciplina.get(), req);
+        }
+        // o resumo de cada certame saiu do site publico: o endereco antigo leva 'a pagina da disciplina
+        Optional<MateriaisUnificados.Pagina> substituta = unificados.substituta(slug);
+        if (substituta.isPresent()) {
+            return redirecionar("/materiais/" + substituta.get().slug());
+        }
         Optional<MaterialEstudo> encontrado = seo.material(slug);
         if (encontrado.isEmpty()) {
             return naoEncontrada();
         }
         MaterialEstudo m = encontrado.get();
         String caminho = "/materiais/" + m.getSlug();
-        String titulo = m.getTitulo() + " comentada — QB Concurso";
-        String descricao = m.getResumo() != null && !m.getResumo().isBlank()
-                ? truncar(m.getResumo(), 155)
-                : truncar(m.getConteudo(), 155);
+        // a mesma disciplina tem um material por certame: sem o certame, titulo e descricao se repetem
+        String certame = m.getConcurso() == null || m.getConcurso().isBlank() ? "" : m.getConcurso();
+        String titulo = m.getTitulo() + (certame.isEmpty() ? "" : " — " + certame) + " | QB Concurso";
+        String resumo = m.getResumo() != null && !m.getResumo().isBlank() ? m.getResumo() : m.getConteudo();
+        String descricao = certame.isEmpty() ? truncar(resumo, 155)
+                : truncar(resumo, 120) + " Estudo para " + certame + ".";
 
         StringBuilder corpo = new StringBuilder();
         corpo.append(migalha(List.of(
@@ -135,38 +164,90 @@ public class SeoController {
         }
         corpo.append("atualizado em ").append(data(m.getAtualizadoEm())).append("</p>");
         corpo.append("<div class=\"conteudo\">").append(texto(m.getConteudo())).append("</div>");
+        corpo.append(Anuncios.Formato.ARTIGO.marca()).append(Anuncios.Formato.LATERAL.marca());
         corpo.append(relacionados(m));
         corpo.append(caixaCta("Estude com questões comentadas",
                 "Este material faz parte do banco de questões do QB Concurso. "
                         + "Crie sua conta gratuita para praticar."));
         corpo.append("<p><a href=\"/materiais\">← Todos os materiais</a></p>");
 
-        String jsonLd = json(mapa(
+        String jsonLd = artigo(m.getTitulo(), descricao, caminho, m.getAtualizadoEm().toString(),
+                m.getConcurso() == null ? "concursos públicos" : m.getConcurso());
+
+        return comAnuncios(req, titulo, descricao, caminho, jsonLd, corpo.toString());
+    }
+
+    /** Pagina unica da disciplina, no lugar dos resumos repetidos de cada certame. */
+    private ResponseEntity<String> unificado(MateriaisUnificados.Pagina p, HttpServletRequest req) {
+        String caminho = "/materiais/" + p.slug();
+        StringBuilder corpo = new StringBuilder();
+        corpo.append(migalha(List.of(
+                new String[]{"Início", "/"},
+                new String[]{"Materiais", "/materiais"},
+                new String[]{p.titulo(), caminho})));
+        corpo.append("<h1>").append(h(p.titulo())).append("</h1>");
+        corpo.append("<p class=\"meta\">Resumo do QB Concurso (não é norma) · atualizado em ")
+                .append(p.atualizadoEm().format(DateTimeFormatter.ofPattern("dd/MM/yyyy"))).append("</p>");
+        corpo.append("<p class=\"sub\">").append(h(p.resumo())).append("</p>");
+        corpo.append("<div class=\"conteudo\">");
+        for (MateriaisUnificados.Secao secao : p.secoes()) {
+            corpo.append("<h2>").append(h(secao.titulo())).append("</h2>")
+                    .append(texto(String.join("\n\n", secao.paragrafos())));
+        }
+        corpo.append("</div>");
+        corpo.append(Anuncios.Formato.ARTIGO.marca()).append(Anuncios.Formato.LATERAL.marca());
+
+        LinkedHashMap<String, Boolean> certames = new LinkedHashMap<>();
+        seo.materiais().stream().filter(m -> p.reune().contains(m.getSlug()))
+                .map(MaterialEstudo::getConcurso).filter(Objects::nonNull)
+                .forEach(c -> certames.put(c, true));
+        if (!certames.isEmpty()) {
+            corpo.append("<h2>Onde esta disciplina cai</h2><p>")
+                    .append(h(String.join(", ", certames.keySet())))
+                    .append(". O peso e os tópicos mudam de um edital para outro: confira o seu em ")
+                    .append("<a href=\"/editais\">editais</a>.</p>");
+        }
+        seo.materia(p.materia()).ifPresent(m -> corpo.append("<h2>Questões da matéria</h2><p><a href=\"/materias/")
+                .append(h(m.slug())).append("\">").append(h(m.nome())).append("</a>: ")
+                .append(m.questoes()).append(" questões no banco.</p>"));
+        corpo.append(caixaCta("Estude com questões comentadas",
+                "Crie sua conta gratuita para responder questões desta disciplina, com comentário e fundamento."));
+        corpo.append("<p><a href=\"/materiais\">← Todos os materiais</a></p>");
+
+        String descricao = truncar(p.resumo(), 155);
+        return comAnuncios(req, p.titulo() + " | QB Concurso", descricao, caminho,
+                artigo(p.titulo(), descricao, caminho, p.atualizadoEm().toString(), "concursos públicos"),
+                corpo.toString());
+    }
+
+    /** Materiais que continuam com pagina propria no site (os que nenhuma pagina unificada reuniu). */
+    private List<MaterialEstudo> proprios() {
+        return seo.materiais().stream()
+                .filter(m -> unificados.substituta(m.getSlug()).isEmpty() && unificados.pagina(m.getSlug()).isEmpty())
+                .toList();
+    }
+
+    private String artigo(String titulo, String descricao, String caminho, String data, String assunto) {
+        return json(mapa(
                 "@context", "https://schema.org",
                 "@type", "Article",
-                "headline", m.getTitulo(),
+                "headline", titulo,
                 "description", descricao,
-                "datePublished", m.getAtualizadoEm().toString(),
-                "dateModified", m.getAtualizadoEm().toString(),
+                "datePublished", data,
+                "dateModified", data,
                 "inLanguage", "pt-BR",
-                "about", m.getConcurso() == null ? "concursos públicos" : m.getConcurso(),
-                "keywords", m.getConcurso() == null ? "concursos públicos" : m.getConcurso(),
+                "about", assunto,
+                "keywords", assunto,
                 "mainEntityOfPage", baseUrl + caminho,
-                "author", mapa("@type", "Organization", "name", "QB Concurso"),
-                "publisher", mapa("@type", "Organization", "name", "QB Concurso",
-                        "url", baseUrl + "/")))
+                "author", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/sobre"),
+                "publisher", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/")))
                 + json(mapa(
                 "@context", "https://schema.org",
                 "@type", "BreadcrumbList",
                 "itemListElement", List.of(
-                        mapa("@type", "ListItem", "position", 1, "name", "Início",
-                                "item", baseUrl + "/"),
-                        mapa("@type", "ListItem", "position", 2, "name", "Materiais",
-                                "item", baseUrl + "/materiais"),
-                        mapa("@type", "ListItem", "position", 3, "name", m.getTitulo(),
-                                "item", baseUrl + caminho))));
-
-        return html(titulo, descricao, caminho, jsonLd, corpo.toString());
+                        mapa("@type", "ListItem", "position", 1, "name", "Início", "item", baseUrl + "/"),
+                        mapa("@type", "ListItem", "position", 2, "name", "Materiais", "item", baseUrl + "/materiais"),
+                        mapa("@type", "ListItem", "position", 3, "name", titulo, "item", baseUrl + caminho))));
     }
 
     // ------------------------------------------------------------------ materias
@@ -201,7 +282,7 @@ public class SeoController {
     }
 
     @GetMapping(value = "/materias/{slug}", produces = MediaType.TEXT_HTML_VALUE)
-    public ResponseEntity<String> materia(@PathVariable String slug) {
+    public ResponseEntity<String> materia(@PathVariable String slug, HttpServletRequest req) {
         Optional<SeoService.Materia> encontrada = seo.materia(slug);
         if (encontrada.isEmpty()) {
             // matéria unificada/reclassificada: o slug antigo continua no índice do Google e
@@ -242,6 +323,17 @@ public class SeoController {
                 corpo.append("</article>");
             }
         }
+        List<MateriaisUnificados.Pagina> resumos = unificados.todas().stream()
+                .filter(p -> p.materia().equals(m.slug())).toList();
+        if (!resumos.isEmpty()) {
+            corpo.append("<h2>Resumo para estudar</h2><ul class=\"relacionados\">");
+            for (MateriaisUnificados.Pagina p : resumos) {
+                corpo.append("<li><a href=\"/materiais/").append(h(p.slug())).append("\">")
+                        .append(h(p.titulo())).append("</a></li>");
+            }
+            corpo.append("</ul>");
+        }
+        corpo.append(Anuncios.Formato.ARTIGO.marca()).append(Anuncios.Formato.LATERAL.marca());
         corpo.append(caixaCta("Veja o gabarito comentado",
                 "Crie uma conta gratuita para responder, ver o comentário e o fundamento legal "
                         + "de cada questão."));
@@ -254,7 +346,7 @@ public class SeoController {
                 "url", baseUrl + caminho,
                 "about", mapa("@type", "Thing", "name", m.nome())));
 
-        return html(titulo, descricao, caminho, jsonLd, corpo.toString());
+        return comAnuncios(req, titulo, descricao, caminho, jsonLd, corpo.toString());
     }
 
     // ------------------------------------------------------------------ editais
@@ -294,7 +386,7 @@ public class SeoController {
     }
 
     @GetMapping(value = "/editais/{certame}", produces = MediaType.TEXT_HTML_VALUE)
-    public ResponseEntity<String> edital(@PathVariable String certame) {
+    public ResponseEntity<String> edital(@PathVariable String certame, HttpServletRequest req) {
         com.concurso.web.DtosPlanejamento.EditalDetalheView d;
         try {
             d = editais.detalhe(certame, null);
@@ -312,7 +404,11 @@ public class SeoController {
                 .append(" · ").append(h(SITUACOES.getOrDefault(e.situacao(), e.situacao())))
                 .append(". ").append(d.materias().size()).append(" matérias e ").append(d.totalTopicos())
                 .append(" tópicos, na ordem de cobrança da banca.</p>");
+        int secao = 0;
         for (var m : d.materias()) {
+            if (secao++ == 3) {
+                corpo.append(Anuncios.Formato.LISTA.marca());
+            }
             corpo.append("<h2>").append(h(m.materia())).append("</h2><ul class=\"lista\">");
             for (var t : m.topicos()) {
                 corpo.append("<li>").append(h(t.nome())).append("<span>").append(t.questoes())
@@ -320,6 +416,7 @@ public class SeoController {
             }
             corpo.append("</ul>");
         }
+        corpo.append(Anuncios.Formato.LATERAL.marca());
         corpo.append(caixaCta("Estude este edital com cronograma",
                 "Marque o que já estudou, receba as tarefas do dia e as revisões de 1, 7 e 30 dias."));
         corpo.append("<p><a href=\"/editais\">← Todos os editais</a></p>");
@@ -328,7 +425,7 @@ public class SeoController {
                 "@type", "WebPage",
                 "name", "Edital verticalizado — " + e.orgao(),
                 "url", baseUrl + caminho));
-        return html(truncar("Edital verticalizado " + e.certame() + " — " + e.orgao() + " | QB Concurso", 70),
+        return comAnuncios(req, truncar("Edital verticalizado " + e.certame() + " — " + e.orgao() + " | QB Concurso", 70),
                 truncar("Conteúdo do concurso " + e.orgao() + " (" + e.cargo() + ") matéria a matéria: "
                         + d.totalTopicos() + " tópicos com questões comentadas e cronograma.", 155),
                 caminho, jsonLd, corpo.toString());
@@ -366,7 +463,7 @@ public class SeoController {
 
         return html("Planos e preços — QB Concurso",
                 "Comece grátis com 10 questões por dia. Planos Básico e Plus com questões ilimitadas "
-                        + "e tutor de IA no Plus.Pagamento por Pix ou cartão.",
+                        + "e tutor de IA no Plus. Pagamento por Pix ou cartão.",
                 "/planos", jsonLd, corpo.toString());
     }
 
@@ -419,7 +516,92 @@ public class SeoController {
                 "/faq", jsonLd, corpo.toString());
     }
 
-    // ------------------------------------------------------------------ robots / sitemap
+    // ------------------------------------------------------------------ institucional
+
+    private static final String EMAIL = "contato@qbconcurso.online";
+    private static final String FORNECEDOR = "<p><strong>QB Concurso</strong><br>CNPJ 70.349.443/0001-78<br>"
+            + "Rua Raul de Azevedo, 180, Santo Antônio<br>Manaus/AM, CEP 69029-080</p>";
+
+    // TODO: revisar com responsável jurídico/negócio: nome e qualificação de quem responde pelo
+    // conteúdo, e se a página deve declarar o uso de IA na redação dos comentários. Não inventar.
+    @GetMapping(value = "/sobre", produces = MediaType.TEXT_HTML_VALUE)
+    public ResponseEntity<String> sobre() {
+        String corpo = migalha(List.of(new String[]{"Início", "/"}, new String[]{"Sobre", "/sobre"}))
+                + """
+                <h1>Sobre o QB Concurso</h1>
+                <p>O QB Concurso é uma plataforma de estudo para concursos públicos, feita em Manaus. QB vem de
+                “Quebrando a Banca”: a ideia é treinar com o tipo de questão que a banca cobra e entender por que
+                cada gabarito é o que é.</p>
+                <h2>O que você encontra aqui</h2>
+                <ul>
+                <li><a href="/editais">Editais verticalizados</a>, com o conteúdo matéria a matéria;</li>
+                <li><a href="/materiais">materiais de estudo</a> por concurso;</li>
+                <li>questões por <a href="/materias">matéria</a>, com comentário e fundamento;</li>
+                <li>cronograma com revisões programadas e simulados, para quem cria conta.</li>
+                </ul>
+                <h2>De onde vem o conteúdo</h2>
+                <p>As questões de prova vêm de cadernos e gabaritos publicados pelas bancas e aparecem com banca, ano
+                e órgão. As questões criadas pela plataforma são sempre marcadas como “Autoral”. Os materiais são
+                resumos de apoio: não substituem a lei nem o edital, que prevalecem em caso de diferença.</p>
+                <h2>Como tratamos erros</h2>
+                <p>Toda questão tem o botão “Reportar erro”. O aviso entra na fila de revisão, e a questão é corrigida
+                ou sai do ar. Para os materiais, use a página de <a href="/contato">contato</a>.</p>
+                <h2>Como o site se mantém</h2>
+                <p>Pelos <a href="/planos">planos pagos</a>. As páginas abertas de conteúdo também podem exibir
+                publicidade, sempre identificada e só com a sua autorização. Anunciantes não interferem no conteúdo.</p>
+                <h2>Quem é o responsável</h2>
+                """ + FORNECEDOR;
+        String jsonLd = json(mapa(
+                "@context", "https://schema.org",
+                "@type", "AboutPage",
+                "name", "Sobre o QB Concurso",
+                "url", baseUrl + "/sobre"));
+        return html("Sobre o QB Concurso — quem somos e de onde vem o conteúdo",
+                "O que é o QB Concurso, de onde vêm as questões e os materiais, como os erros são corrigidos "
+                        + "e quem é o responsável pelo site.",
+                "/sobre", jsonLd, corpo);
+    }
+
+    @GetMapping(value = "/contato", produces = MediaType.TEXT_HTML_VALUE)
+    public ResponseEntity<String> contato() {
+        String corpo = migalha(List.of(new String[]{"Início", "/"}, new String[]{"Contato", "/contato"}))
+                + """
+                <h1>Contato</h1>
+                <p class="sub">Dúvidas, correções de conteúdo, pagamento ou seus dados pessoais.</p>
+                <div class="caixa"><h2>E-mail</h2>
+                <p><a href="mailto:%1$s">%1$s</a></p></div>
+                <div class="caixa"><h2>Formulário</h2>
+                <p>Na <a href="/">página inicial</a>, toque no botão “Ajuda” e escolha “Falar com o suporte”.
+                Não é preciso ter conta.</p></div>
+                <h2>O que informar</h2>
+                <ul>
+                <li><strong>Erro em questão ou material:</strong> a matéria e o trecho do enunciado, ou o endereço da página.</li>
+                <li><strong>Pagamento, cancelamento ou reembolso:</strong> o e-mail da sua conta. Nunca envie o número do cartão.</li>
+                <li><strong>Dados pessoais (LGPD):</strong> o que você quer acessar, corrigir ou excluir. Os detalhes
+                estão na <a href="/privacidade.html">Política de Privacidade</a>.</li>
+                <li><strong>Direitos autorais:</strong> o endereço da página e a identificação da obra.</li>
+                </ul>
+                <h2>Endereço</h2>
+                """.formatted(EMAIL) + FORNECEDOR;
+        String jsonLd = json(mapa(
+                "@context", "https://schema.org",
+                "@type", "ContactPage",
+                "name", "Contato — QB Concurso",
+                "url", baseUrl + "/contato"));
+        return html("Contato — QB Concurso",
+                "Fale com o QB Concurso: e-mail, formulário de suporte, pedidos sobre dados pessoais e endereço.",
+                "/contato", jsonLd, corpo);
+    }
+
+    // ------------------------------------------------------------------ robots / ads.txt / sitemap
+
+    @GetMapping("/ads.txt")
+    public ResponseEntity<String> adsTxt() {
+        return ResponseEntity.ok()
+                .contentType(TEXTO)
+                .header("Cache-Control", "public, max-age=3600")
+                .body(anuncios.adsTxt());
+    }
 
     @GetMapping("/robots.txt")
     public ResponseEntity<String> robots() {
@@ -450,10 +632,17 @@ public class SeoController {
         url(xml, baseUrl + "/planos", null);
         url(xml, baseUrl + "/faq", null);
         url(xml, baseUrl + "/editais", null);
+        url(xml, baseUrl + "/sobre", null);
+        url(xml, baseUrl + "/contato", null);
+        url(xml, baseUrl + "/termos.html", null);
+        url(xml, baseUrl + "/privacidade.html", null);
         for (var e : editais.listar(new com.concurso.service.planejamento.EditalService.Filtro(null, null, null, null, null))) {
             url(xml, baseUrl + "/editais/" + e.certame().toLowerCase(Locale.ROOT), null);
         }
-        for (MaterialEstudo m : seo.materiais()) {
+        for (MateriaisUnificados.Pagina p : unificados.todas()) {
+            url(xml, baseUrl + "/materiais/" + p.slug(), p.atualizadoEm().toString());
+        }
+        for (MaterialEstudo m : proprios()) {
             url(xml, baseUrl + "/materiais/" + m.getSlug(),
                     m.getAtualizadoEm() == null ? null : DIA.format(m.getAtualizadoEm()));
         }
@@ -471,11 +660,30 @@ public class SeoController {
 
     private ResponseEntity<String> html(String titulo, String descricao, String caminho,
                                         String jsonLd, String corpo) {
-        String pagina = HtmlPaginas.pagina(baseUrl, titulo, descricao, caminho, jsonLd, corpo);
+        String pagina = HtmlPaginas.pagina(baseUrl, titulo, descricao, caminho, jsonLd, corpo,
+                anuncios.metaVerificacao(), "");
         return ResponseEntity.ok()
                 .contentType(HTML)
                 .header("Cache-Control", "public, max-age=600")
                 .body(pagina);
+    }
+
+    /** Paginas de conteudo, as unicas que podem ter anuncio. Desligado, equivale a {@link #html}. */
+    private ResponseEntity<String> comAnuncios(HttpServletRequest req, String titulo, String descricao,
+                                               String caminho, String jsonLd, String corpo) {
+        Anuncios.Pagina p = anuncios.aplicar(req, corpo);
+        if (!anuncios.ativo()) {
+            return html(titulo, descricao, caminho, jsonLd, p.corpo());
+        }
+        // a resposta muda com o login e leva nonce: nao pode ficar em cache compartilhado
+        ResponseEntity.BodyBuilder resposta = ResponseEntity.ok()
+                .contentType(HTML)
+                .header("Cache-Control", "private, no-cache");
+        if (p.csp() != null) {
+            resposta.header("Content-Security-Policy", p.csp());
+        }
+        return resposta.body(HtmlPaginas.pagina(baseUrl, titulo, descricao, caminho, jsonLd, p.corpo(),
+                anuncios.metaVerificacao() + "\n" + p.cabeca(), p.rodape()));
     }
 
     /** 301 permanente: o Google troca a URL antiga pela nova no índice. */
@@ -490,7 +698,7 @@ public class SeoController {
         return ResponseEntity.status(HttpStatus.NOT_FOUND)
                 .contentType(HTML)
                 .header("Cache-Control", "no-store")
-                .body(HtmlPaginas.naoEncontrada(baseUrl));
+                .body(HtmlPaginas.naoEncontrada());
     }
 
     private String json(Object valor) {
@@ -548,7 +756,7 @@ public class SeoController {
 
     /** Links internos para materiais do mesmo certame (e, em falta, da mesma categoria). */
     private String relacionados(MaterialEstudo atual) {
-        List<MaterialEstudo> todos = seo.materiais();
+        List<MaterialEstudo> todos = proprios();
         LinkedHashMap<String, MaterialEstudo> escolhidos = new LinkedHashMap<>();
         for (MaterialEstudo m : todos) {
             if (escolhidos.size() >= 4) {

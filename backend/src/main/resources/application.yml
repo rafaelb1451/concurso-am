@@ -10,6 +10,14 @@ concurso:
   # URL publica usada em canonical, sitemap e JSON-LD das paginas de SEO.
   seo:
     url: ${SEO_BASE_URL:https://qbconcurso.com.br}
+  # Google AdSense nas paginas publicas de conteudo (AUDITORIA_ADSENSE.md). So' o publisher = apenas
+  # verificacao do site (meta tag + ads.txt); anuncio exige habilitado=true E consentimento do visitante.
+  adsense:
+    habilitado: ${ADSENSE_HABILITADO:false}
+    publisher-id: ${ADSENSE_PUBLISHER_ID:}
+    slot-artigo: ${ADSENSE_SLOT_ARTIGO:}
+    slot-lista: ${ADSENSE_SLOT_LISTA:}
+    slot-lateral: ${ADSENSE_SLOT_LATERAL:}
   email:
     remetente: ${SMTP_FROM:}
   # Central de ajuda: destino do formulario "Falar com o suporte" (padrao: o SMTP_FROM).
@@ -32,6 +40,8 @@ concurso:
     extra-arquivo: classpath:seed-extra.json
   materiais:
     arquivo: classpath:materiais.json
+    # site publico: uma pagina por disciplina no lugar dos resumos repetidos de cada certame
+    unificados: classpath:materiais-unificados.json
 
 server:
   port: 8080
@@ -39,6 +49,10 @@ server:
 spring:
   application:
     name: concurso-backend
+  web:
+    # o site so' existe em portugues: sem isto, a home saia com Content-Language: en-US
+    locale: pt_BR
+    locale-resolver: fixed
   datasource:
     url: jdbc:h2:file:./data/concurso
     driver-class-name: org.h2.Driver

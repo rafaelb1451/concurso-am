@@ -8,8 +8,8 @@ import java.time.format.DateTimeFormatter;
  * Renderizacao das paginas publicas indexaveis.
  *
  * <p>HTML puro, sem JavaScript: o Googlebot le o conteudo sem depender de renderizacao do SPA.
- * Nao existe {@code <script>} de execucao; o unico script e' o JSON-LD (bloco de dados) e o CSS
- * e' embutido, permitido pela CSP vigente ({@code style-src 'unsafe-inline'}).</p>
+ * Sem anuncio, nao ha {@code <script>} de execucao (ver {@link Anuncios}): so' o JSON-LD e o
+ * CSS, que e' embutido e permitido pela CSP vigente ({@code style-src 'unsafe-inline'}).</p>
  */
 public final class HtmlPaginas {
 
@@ -28,7 +28,8 @@ public final class HtmlPaginas {
             .marca svg{flex:none}
             .marca span{color:#fff}
             .marca strong{color:var(--ouro);font-weight:800}
-            nav a{color:#e7e5e4;text-decoration:none;margin-right:14px;font-weight:600;font-size:14px}
+            .topo nav a{display:inline-block;padding:8px 0;color:#e7e5e4;text-decoration:none;margin-right:14px;font-weight:600;font-size:14px}
+            .topo .marca{padding:6px 0}
             .cta{background:var(--ouro);color:var(--ink);padding:8px 14px;border-radius:9px;
                  font-weight:700;text-decoration:none;font-size:14px}
             main{max-width:820px;margin:0 auto;padding:28px 20px 48px}
@@ -45,7 +46,7 @@ public final class HtmlPaginas {
             .alternativas{margin:10px 0 0;padding-left:20px}
             footer{max-width:820px;margin:0 auto;padding:20px;font-size:13px;color:var(--sub);
                    border-top:1px solid #e7e5e4}
-            footer a{color:var(--sub)}
+            footer a{color:var(--sub);display:inline-block;padding:6px 0}
             """;
 
     private HtmlPaginas() {
@@ -97,6 +98,12 @@ public final class HtmlPaginas {
 
     public static String pagina(String baseUrl, String titulo, String descricao,
                                 String caminho, String jsonLd, String corpo) {
+        return pagina(baseUrl, titulo, descricao, caminho, jsonLd, corpo, "", "");
+    }
+
+    /** {@code cabeca} entra no fim do head e {@code rodape} no fim do body (HTML ja' confiavel). */
+    public static String pagina(String baseUrl, String titulo, String descricao, String caminho,
+                                String jsonLd, String corpo, String cabeca, String rodape) {
         String url = baseUrl + caminho;
         return """
                 <!doctype html>
@@ -115,11 +122,13 @@ public final class HtmlPaginas {
                 <meta property="og:title" content="%s">
                 <meta property="og:description" content="%s">
                 <meta property="og:url" content="%s">
-                <meta name="twitter:card" content="summary">
+                <meta property="og:image" content="%s/og-image.png">
+                <meta name="twitter:card" content="summary_large_image">
                 <meta name="twitter:title" content="%s">
                 <meta name="twitter:description" content="%s">
                 %s
                 <style>%s</style>
+                %s
                 </head>
                 <body>
                 <header class="topo">
@@ -145,19 +154,27 @@ public final class HtmlPaginas {
                   <p>QB Concurso — edital verticalizado, cronograma e questões comentadas para concursos públicos (PM, PC, PF, PRF, tribunais, fiscal, saúde e mais).</p>
                   <p><a href="/editais">Editais</a> · <a href="/materiais">Materiais</a> · <a href="/materias">Matérias</a> ·
                      <a href="/planos">Planos</a> · <a href="/faq">FAQ</a></p>
+                  <p><a href="/sobre">Sobre</a> · <a href="/contato">Contato</a> · <a href="/termos.html">Termos de uso</a> ·
+                     <a href="/privacidade.html">Política de privacidade</a>%s</p>
+                  <p>CNPJ 70.349.443/0001-78 — Manaus/AM</p>
                 </footer>
+                %s
                 </body>
                 </html>
                 """.formatted(h(titulo), h(descricao), h(url), h(titulo), h(descricao), h(url),
-                h(titulo), h(descricao), jsonLdSeguro(jsonLd), CSS, corpo);
+                h(baseUrl), h(titulo), h(descricao), jsonLdSeguro(jsonLd), CSS, cabeca, corpo,
+                rodape.isEmpty() ? "" : " · <button type=\"button\" class=\"link-botao\" data-consentimento=\"abrir\">"
+                        + "Preferências de cookies</button>", rodape);
     }
 
     /** Pagina 404: sem canonical e com noindex, para nao competir com conteudo real. */
-    public static String naoEncontrada(String baseUrl) {
+    public static String naoEncontrada() {
         String corpo = """
                 <h1>Página não encontrada</h1>
                 <p class="sub">O conteúdo que você procura não existe ou foi movido.</p>
-                <p><a href="/materiais">Ver todos os materiais de estudo</a></p>
+                <p>Continue por aqui: <a href="/">página inicial</a>, <a href="/editais">editais</a>,
+                <a href="/materiais">materiais</a>, <a href="/materias">matérias</a> ou
+                <a href="/contato">fale com a gente</a>.</p>
                 """;
         return """
                 <!doctype html>
@@ -170,7 +187,7 @@ public final class HtmlPaginas {
                 <style>%s</style>
                 </head>
                 <body>
-                <header class="topo"><a class="marca" href="/">QB<span>Concurso</span></a>
+                <header class="topo"><a class="marca" href="/">QB <strong>Concurso</strong></a>
                 <a class="cta" href="/">Ir para o início</a></header>
                 <main>%s</main>
                 </body>

@@ -1,0 +1,1286 @@
+[
+ {
+  "slug": "lingua-portuguesa",
+  "titulo": "Língua Portuguesa para concursos",
+  "resumo": "Interpretação, coesão, concordância, regência, crase, pontuação, reescrita e redação oficial, com o que muda de uma banca para outra.",
+  "materia": "lingua-portuguesa",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pm-am-portugues",
+   "pc-am-portugues",
+   "dpe-am-portugues",
+   "tjam-portugues",
+   "manausprev-portugues",
+   "pc-ac-portugues",
+   "pm-rr-portugues",
+   "pm-rr-soldado-portugues",
+   "pc-to-portugues",
+   "pc-pa-portugues",
+   "politec-ro-portugues",
+   "seduc-am-portugues",
+   "seduc-to-portugues",
+   "seduc-pa-portugues",
+   "sesau-ro-portugues",
+   "sespa-pa-portugues",
+   "sesacre-portugues",
+   "susam-am-portugues",
+   "saude-ap-portugues",
+   "sefax-ac-portugues",
+   "sefax-pa-portugues",
+   "iterpa-portugues",
+   "ipam-porto-velho-portugues",
+   "tj-ap-portugues",
+   "pm-ac-portugues",
+   "crea-am-portugues",
+   "pf-portugues"
+  ],
+  "secoes": [
+   {
+    "titulo": "Interpretação de texto",
+    "paragrafos": [
+     "**Comece pelo comando.** Leia o que a questão pede e volte ao texto para localizar a evidência. Os dois erros mais comuns são a extrapolação (o texto não disse aquilo) e a paráfrase que altera o sentido.",
+     "**“Segundo o texto” não é “infere-se”.** Quando o item usa “infere-se” ou “depreende-se”, a afirmação não está escrita no texto, mas decorre logicamente dele, sem ir além do que as premissas permitem. Atenção a advérbios totalizantes, como “sempre” e “somente”, que costumam tornar o item errado.",
+     "**Pressupostos e ambiguidade.** Observe o valor de preposições e conjunções: trocar uma delas pode mudar a relação entre as ideias. Na leitura de textos literários, as figuras mais cobradas são metáfora, metonímia, hipérbole, eufemismo e ironia."
+    ]
+   },
+   {
+    "titulo": "Coesão e conectivos",
+    "paragrafos": [
+     "**Retomada e antecipação.** Pronomes e expressões retomam termos anteriores (anáfora) ou anunciam o que vem (catáfora). Para resolver a questão, identifique o referente.",
+     "**Conectivos por sentido.** Adversativos: mas, porém, contudo, entretanto. Concessivos: embora, conquanto, posto que, ainda que (pedem subjuntivo). Causais e explicativos: porque, porquanto, já que, visto que. Conclusivos: logo, portanto, por conseguinte. Condicionais: se, caso, desde que, contanto que. Conformativos: conforme, consoante.",
+     "**Onde e cujo.** “Onde” só retoma lugar físico; para tempo, processo ou situação, use “em que” ou “no qual”. “Cujo” exprime posse, concorda com o termo possuído e não admite artigo depois: “o processo cujo relator foi designado”, nunca “cujo o relator”.",
+     "**Funções do “que”.** Pode ser pronome relativo (retoma um antecedente e exerce função sintática), conjunção integrante (introduz oração substantiva) ou conjunção adverbial (causa, consequência, comparação)."
+    ]
+   },
+   {
+    "titulo": "Concordância",
+    "paragrafos": [
+     "**Regra geral.** O verbo concorda com o núcleo do sujeito, mesmo posposto. Sujeito composto anteposto leva o verbo ao plural. Expressões partitivas, como “a maioria de”, admitem singular ou plural.",
+     "**Verbos impessoais.** “Haver” no sentido de existir e “fazer” indicando tempo ficam no singular: “Havia muitos requerimentos”, “Faz dez anos”. “Existir” é pessoal e concorda: “Existem soluções”.",
+     "**O “se”.** Com verbo transitivo direto, é partícula apassivadora e o verbo concorda com o sujeito: “Vendem-se casas”. Com verbo transitivo indireto ou intransitivo, é índice de indeterminação e o verbo fica na 3ª pessoa do singular: “Precisa-se de técnicos”.",
+     "**Concordância nominal.** Adjetivos, artigos, pronomes e numerais concordam com o substantivo. “Alerta” e “menos” são invariáveis.",
+     "**Correlação verbal.** O pretérito imperfeito do subjuntivo pede o futuro do pretérito: “Se a Defensoria dispusesse de mais unidades, ampliaria o atendimento”."
+    ]
+   },
+   {
+    "titulo": "Regência e crase",
+    "paragrafos": [
+     "**Verbos mais cobrados.** Pedem a preposição “a”: obedecer, assistir (presenciar), visar (almejar), aspirar (desejar) e proceder (realizar). Prefere-se uma coisa a outra. “Implicar”, no sentido de acarretar, é transitivo direto: “A falta implica multa”.",
+     "**Quando há crase.** Ocorre na fusão da preposição “a” com o artigo “a(s)” ou com “aquele(s)”, “aquela(s)” e “aquilo”. Teste: troque a palavra por uma masculina; se aparecer “ao”, há crase. É obrigatória em locuções femininas, como “à noite”, “às vezes” e “à medida que”.",
+     "**Quando não há.** Antes de verbo, de palavra masculina, de pronome pessoal, de artigo indefinido e com “a” no singular diante de plural.",
+     "**Quando é facultativa.** Antes de possessivo feminino no singular, antes de nome próprio feminino e depois de “até”."
+    ]
+   },
+   {
+    "titulo": "Pontuação",
+    "paragrafos": [
+     "**Vírgula proibida.** Não se separa o sujeito do verbo nem o verbo do complemento.",
+     "**Vírgula exigida ou possível.** Isola aposto explicativo, vocativo e adjunto adverbial deslocado (facultativa se ele for curto). Expressão intercalada entre sujeito e verbo pede duas vírgulas: retirar só uma separa o sujeito do predicado.",
+     "**Restritiva ou explicativa.** Sem vírgulas, a oração adjetiva restringe o conjunto; com vírgulas, generaliza a informação para todo ele. Pôr ou tirar as vírgulas muda o sentido."
+    ]
+   },
+   {
+    "titulo": "Pronomes e formação de palavras",
+    "paragrafos": [
+     "**Colocação pronominal.** Próclise com palavras negativas, pronomes relativos, conjunções subordinativas, advérbios e pronomes indefinidos. Ênclise no início da frase. Mesóclise com verbo no futuro, se não houver palavra atrativa.",
+     "**Parassíntese.** Na derivação parassintética, a retirada de qualquer afixo deixa uma forma inexistente, como em “anoitecer”. Se a forma intermediária existe, a derivação é prefixal e sufixal, como em “infelizmente” (existem “infeliz” e “felizmente”)."
+    ]
+   },
+   {
+    "titulo": "Reescrita de frases",
+    "paragrafos": [
+     "**Duas verificações.** A reescrita precisa manter a correção gramatical e o sentido original. Ela pode estar correta e, mesmo assim, mudar o sentido. Trocar adversativa por concessiva exige mudar o modo verbal e desloca a ênfase.",
+     "**Nominalização.** É a troca de uma oração por um substantivo abstrato, sem perda de sentido: “quando o edital foi publicado” vira “na publicação do edital”."
+    ]
+   },
+   {
+    "titulo": "Redação oficial",
+    "paragrafos": [
+     "**Atributos.** Clareza, concisão, impessoalidade, formalidade e padronização, segundo o Manual de Redação da Presidência da República.",
+     "**Fechos.** “Respeitosamente” para autoridades de hierarquia superior e “Atenciosamente” para as de mesma hierarquia ou inferior."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "informatica-para-concursos",
+  "titulo": "Noções de Informática para concursos",
+  "resumo": "Windows, pacote Office, internet, redes, nuvem, segurança da informação e certificação digital, do nível básico ao que a PF cobra.",
+  "materia": "nocoes-de-informatica",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pm-am-informatica",
+   "pc-am-informatica",
+   "tjam-informatica",
+   "dpe-am-informatica",
+   "manausprev-informatica",
+   "pc-to-informatica",
+   "pc-ac-informatica",
+   "pc-pa-informatica",
+   "seduc-am-informatica",
+   "seduc-to-informatica",
+   "seduc-pa-informatica",
+   "sesau-ro-informatica",
+   "sespa-pa-informatica",
+   "sesacre-informatica",
+   "susam-am-informatica",
+   "saude-ap-informatica",
+   "sefax-ac-informatica",
+   "sefax-pa-informatica",
+   "iterpa-informatica",
+   "alepa-informatica",
+   "ipam-porto-velho-informatica",
+   "tj-ap-informatica",
+   "crea-am-informatica",
+   "pf-informatica"
+  ],
+  "secoes": [
+   {
+    "titulo": "Windows e Linux",
+    "paragrafos": [
+     "**Windows.** Gerenciador de arquivos, extensões, lixeira, área de transferência, painel de controle e contas de usuário. Atalhos básicos: Ctrl+C (copiar), Ctrl+X (recortar), Ctrl+V (colar) e Ctrl+Z (desfazer).",
+     "**Linux.** Comandos mais cobrados: ls (listar), cd (mudar de pasta), pwd (mostrar a pasta atual), cp (copiar), mv (mover ou renomear), rm (remover), chmod (permissões) e sudo (executar com privilégio). O usuário root tem privilégios totais."
+    ]
+   },
+   {
+    "titulo": "Word, Excel e PowerPoint",
+    "paragrafos": [
+     "**Word.** Formatação, estilos e mala direta.",
+     "**Excel e LibreOffice Calc.** Fórmulas, gráficos e funções como SE, SOMA, MÉDIA e PROCV. O ponto e vírgula separa células isoladas; os dois-pontos indicam intervalo. Assim, SOMA(A1;A5) soma duas células, e SOMA(A1:A5) soma cinco.",
+     "**Referências.** A referência relativa muda quando a fórmula é copiada; a absoluta, com cifrão ($A$1), não muda.",
+     "**PowerPoint.** Layouts, transições (entre slides) e animações (dentro do slide)."
+    ]
+   },
+   {
+    "titulo": "Internet e correio eletrônico",
+    "paragrafos": [
+     "**Conceitos.** URL é o endereço da página. Cookies guardam preferências e dados de sessão; o cache guarda cópias de arquivos para abrir a página mais rápido. Navegador é o programa que abre páginas; mecanismo de busca é o site que as encontra.",
+     "**HTTPS.** Indica que a conexão é criptografada. Não garante que o site seja confiável.",
+     "**E-mail.** Cc envia cópia visível a todos; Cco oculta os destinatários dos demais."
+    ]
+   },
+   {
+    "titulo": "Redes e nuvem",
+    "paragrafos": [
+     "**Alcance e equipamentos.** LAN é rede local; WAN é rede de longa distância. O roteador liga redes diferentes.",
+     "**Modelo TCP/IP.** Camada de aplicação (HTTP, HTTPS, DNS, SMTP, POP3, IMAP, FTP), transporte (TCP, orientado a conexão e confiável; UDP, sem conexão e mais rápido), internet (IP) e acesso à rede.",
+     "**DNS e DHCP.** O DNS traduz nomes em endereços IP; o DHCP atribui o endereço IP automaticamente. Portas comuns: 80 (HTTP), 443 (HTTPS), 53 (DNS) e 25 (SMTP).",
+     "**Nuvem.** IaaS oferece infraestrutura; PaaS, plataforma; SaaS, o software pronto. A nuvem pode ser pública, privada, híbrida ou comunitária."
+    ]
+   },
+   {
+    "titulo": "Segurança da informação",
+    "paragrafos": [
+     "**Pilares.** Confidencialidade (só quem é autorizado acessa), integridade (o conteúdo não foi alterado), disponibilidade (está acessível quando necessário), autenticidade e não repúdio.",
+     "**Programas maliciosos.** O vírus precisa de hospedeiro e de execução; o worm se propaga sozinho pela rede; o cavalo de troia se disfarça de programa legítimo; o ransomware criptografa os dados e pede resgate; spyware e keylogger espionam; a botnet é uma rede de máquinas controladas.",
+     "**Phishing.** É engenharia social: engana a pessoa para obter seus dados.",
+     "**Proteção.** Firewall, antivírus, cópia de segurança e autenticação em dois fatores."
+    ]
+   },
+   {
+    "titulo": "Criptografia e certificação digital",
+    "paragrafos": [
+     "**Simétrica e assimétrica.** A simétrica usa a mesma chave para cifrar e decifrar; a assimétrica usa um par de chaves, pública e privada.",
+     "**Assinatura digital.** Garante autenticidade, integridade e não repúdio, mas não confidencialidade. O certificado digital da ICP-Brasil (MP 2.200-2/2001) associa a chave pública a uma identidade."
+    ]
+   },
+   {
+    "titulo": "Dados e sistemas do serviço público",
+    "paragrafos": [
+     "**Banco de dados e big data.** O banco relacional organiza dados em tabelas ligadas por chaves primária e estrangeira; no SQL, os comandos básicos são SELECT, INSERT, UPDATE e DELETE. Big data se define por volume, velocidade e variedade. O aprendizado de máquina é supervisionado (com rótulos) ou não supervisionado (agrupamento).",
+     "**LGPD (Lei 13.709/2018).** O tratamento de dados pessoais exige base legal e respeita a necessidade e os direitos do titular. Dados de saúde são sensíveis.",
+     "**Sistemas por área.** Tribunais: processo eletrônico (Lei 11.419/2006). Saúde: prontuário eletrônico e SINAN. Fazenda: Nota Fiscal Eletrônica e SPED. Educação: letramento digital e uso pedagógico das tecnologias (Lei 14.533/2023)."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "raciocinio-logico",
+  "titulo": "Raciocínio Lógico-Matemático para concursos",
+  "resumo": "Lógica proposicional, conjuntos, porcentagem, proporção, contagem, probabilidade e estatística, com fórmulas e exemplos.",
+  "materia": "raciocinio-logico-matematico",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pm-am-rlm",
+   "pc-am-rlm",
+   "dpe-am-rlm",
+   "ipam-porto-velho-rlm",
+   "pm-rr-rlm",
+   "pm-rr-soldado-rlm",
+   "tjam-rlm",
+   "manausprev-rlm",
+   "pc-to-rlm",
+   "pc-ac-rlm",
+   "pc-pa-rlm",
+   "politec-ro-rlm",
+   "seduc-am-rlm",
+   "seduc-to-rlm",
+   "seduc-pa-rlm",
+   "sesau-ro-rlm",
+   "sespa-pa-rlm",
+   "sesacre-rlm",
+   "susam-am-rlm",
+   "saude-ap-rlm",
+   "sefax-ac-rlm",
+   "sefax-pa-rlm",
+   "iterpa-rlm",
+   "alepa-rlm",
+   "tj-ap-rlm",
+   "pm-ac-rlm",
+   "crea-am-rlm",
+   "pf-rlm-estatistica"
+  ],
+  "secoes": [
+   {
+    "titulo": "Lógica proposicional",
+    "paragrafos": [
+     "**Proposição.** É toda frase declarativa que pode ser verdadeira ou falsa. Perguntas, ordens e exclamações não são proposições.",
+     "**Quando cada uma é verdadeira.** A conjunção (P e Q) só é verdadeira se as duas forem. A disjunção (P ou Q) só é falsa se as duas forem. A condicional (se P, então Q) só é falsa quando P é verdadeira e Q é falsa. A bicondicional é verdadeira quando P e Q têm o mesmo valor.",
+     "**Tautologia, contradição e contingência.** A tabela-verdade mostra se a proposição composta é sempre verdadeira, sempre falsa ou depende do caso."
+    ]
+   },
+   {
+    "titulo": "Equivalências e negações",
+    "paragrafos": [
+     "**Equivalências da condicional.** “Se P, então Q” equivale a “se não Q, então não P” (contrapositiva) e a “não P ou Q”. Exemplo: “Se o imóvel tem georreferenciamento, então pode ser transferido” equivale a “O imóvel não tem georreferenciamento ou pode ser transferido”.",
+     "**Negação da condicional.** Mantém a primeira e nega a segunda: “P e não Q”. No exemplo, “O imóvel tem georreferenciamento e não pode ser transferido”.",
+     "**Leis de De Morgan.** Não (P e Q) equivale a “não P ou não Q”. Não (P ou Q) equivale a “não P e não Q”.",
+     "**Negação de todo, algum e nenhum.** A negação de “todo A é B” é “algum A não é B”. A de “algum A é B” é “nenhum A é B”. A de “nenhum A é B” é “algum A é B”.",
+     "**Argumento válido.** É aquele em que a conclusão decorre das premissas, mesmo que elas não sejam verdadeiras na vida real. Com “todo”, “algum” e “nenhum”, desenhe os conjuntos e teste a conclusão."
+    ]
+   },
+   {
+    "titulo": "Conjuntos",
+    "paragrafos": [
+     "**União de dois conjuntos.** n(A∪B) = n(A) + n(B) − n(A∩B). No diagrama de Venn, comece pela interseção; “somente A” é A menos a interseção. Exemplo: se 30 candidatos estudam Português, 20 estudam Informática e 8 estudam as duas, estudam ao menos uma 30 + 20 − 8 = 42."
+    ]
+   },
+   {
+    "titulo": "Razão, proporção e regra de três",
+    "paragrafos": [
+     "**Proporção.** Se a/b = c/d, então a·d = b·c.",
+     "**Divisão proporcional.** Some as partes, divida o total pela soma e multiplique cada parte pela constante. Exemplo: dividir 600 em partes proporcionais a 1, 2 e 3 dá constante 600 ÷ 6 = 100 e partes 100, 200 e 300.",
+     "**Direta ou inversa.** Grandezas diretamente proporcionais crescem juntas; nas inversamente proporcionais, quando uma cresce, a outra diminui. Na regra de três composta, verifique o sentido de cada grandeza antes de montar a conta."
+    ]
+   },
+   {
+    "titulo": "Porcentagem",
+    "paragrafos": [
+     "**Aumentos e descontos sucessivos.** Não se somam: multiplicam-se os fatores. Aumento de 20% seguido de desconto de 20% dá 1,20 × 0,80 = 0,96, ou seja, queda de 4%.",
+     "**Variação percentual.** (valor final − valor inicial) ÷ valor inicial × 100.",
+     "**Juros e montante.** Leia se a pergunta pede os juros ou o montante: trocar um pelo outro leva a uma alternativa errada que quase sempre está na prova."
+    ]
+   },
+   {
+    "titulo": "Contagem e probabilidade",
+    "paragrafos": [
+     "**Princípio multiplicativo.** Multiplique o número de opções de cada etapa.",
+     "**Arranjo e combinação.** No arranjo, a ordem importa. Na combinação, não: C(n, p) = n! ÷ [p!(n − p)!]. Exemplo: escolher 2 entre 5 pessoas para uma comissão dá C(5, 2) = 10.",
+     "**Probabilidade.** Casos favoráveis ÷ casos possíveis. Eventos independentes: P(A e B) = P(A) × P(B). União: P(A ou B) = P(A) + P(B) − P(A e B). Condicional: P(A|B) = P(A e B) ÷ P(B). Em retiradas sem reposição, o total diminui a cada retirada."
+    ]
+   },
+   {
+    "titulo": "Estatística descritiva",
+    "paragrafos": [
+     "**Média, mediana e moda.** A mediana é o valor central dos dados em ordem; a moda é o mais frequente.",
+     "**Variância e desvio padrão.** A variância é a média dos quadrados dos desvios em relação à média; o desvio padrão é a raiz dela. Somar uma constante a todos os dados muda a média, mas não a variância. Multiplicar todos por k multiplica a média por k, o desvio padrão por |k| e a variância por k²."
+    ]
+   },
+   {
+    "titulo": "Dica por banca",
+    "paragrafos": [
+     "**Cebraspe.** Itens com “sempre”, “necessariamente” ou “nenhum” pedem um contraexemplo: achou um, o item está errado."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-administrativo",
+  "titulo": "Direito Administrativo para concursos",
+  "resumo": "Princípios, organização, atos, poderes, licitações, improbidade, responsabilidade civil e bens públicos, com os artigos que a banca cobra.",
+  "materia": "direito-administrativo",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pc-am-administrativo",
+   "dpe-am-administrativo",
+   "manausprev-administrativo",
+   "iterpa-administrativo",
+   "alepa-portugues-administrativo",
+   "pc-to-administrativo",
+   "sefax-ac-administrativo",
+   "sefax-pa-administrativo",
+   "pc-ac-administrativo",
+   "pc-pa-administrativo",
+   "politec-ro-administrativo",
+   "ipam-porto-velho-administrativo",
+   "tj-ap-administrativo",
+   "crea-am-administrativo",
+   "pf-administrativo"
+  ],
+  "secoes": [
+   {
+    "titulo": "Princípios",
+    "paragrafos": [
+     "**Expressos no art. 37 da Constituição.** Legalidade, impessoalidade, moralidade, publicidade e eficiência (LIMPE).",
+     "**Outros princípios cobrados.** Razoabilidade, proporcionalidade, motivação, autotutela (Súmula 473 do STF), continuidade do serviço público, supremacia e indisponibilidade do interesse público."
+    ]
+   },
+   {
+    "titulo": "Organização administrativa",
+    "paragrafos": [
+     "**Direta e indireta.** A administração direta é formada pelos entes políticos. A indireta reúne autarquias, fundações públicas, empresas públicas e sociedades de economia mista.",
+     "**Autarquia.** Pessoa jurídica de direito público criada por lei específica (art. 37, XIX, da Constituição). Há tutela, isto é, controle finalístico, e não subordinação hierárquica. A lei apenas autoriza a instituição de empresa pública e de sociedade de economia mista.",
+     "**Prerrogativas da autarquia.** Imunidade tributária recíproca (art. 150, § 2º, da Constituição), bens impenhoráveis, pagamento por precatório (art. 100) e prazos processuais em dobro (art. 183 do CPC). Os conselhos profissionais, como o CREA, são autarquias federais de fiscalização, mas não pagam por precatório (Tema 877 do STF)."
+    ]
+   },
+   {
+    "titulo": "Atos administrativos",
+    "paragrafos": [
+     "**Elementos.** Competência, finalidade, forma, motivo e objeto. Motivo e objeto podem ser discricionários; competência e finalidade são sempre vinculadas, e a forma, em regra, também.",
+     "**Atributos.** Presunção de legitimidade (relativa, presente em todos), autoexecutoriedade (depende de lei ou de urgência), tipicidade (só nos atos unilaterais) e imperatividade (ausente nos atos enunciativos e negociais). A cobrança judicial da multa é o exemplo clássico de falta de autoexecutoriedade.",
+     "**Anulação e revogação.** A anulação atinge ato ilegal, com efeito retroativo (ex tunc), respeitados os terceiros de boa-fé. A revogação atinge ato válido, por conveniência ou oportunidade, com efeito para a frente (ex nunc), e só pode ser feita pela própria administração.",
+     "**Prazo e limites.** Na esfera federal, a administração tem 5 anos para anular ato favorável ao destinatário, salvo má-fé (art. 54 da Lei 9.784/1999). Não se revogam atos consumados, vinculados ou que geraram direito adquirido.",
+     "**Convalidação.** É a correção de vício sanável."
+    ]
+   },
+   {
+    "titulo": "Poderes administrativos",
+    "paragrafos": [
+     "**Quais são.** Hierárquico (organizar, dar ordens, delegar e avocar), disciplinar (apurar e punir servidores e quem tem vínculo especial), regulamentar e de polícia.",
+     "**Poder de polícia.** Limita direitos e atividades em favor do interesse público, com discricionariedade, autoexecutoriedade e coercibilidade. O STF admite delegar consentimento, fiscalização e sanção a entidade de direito privado da administração indireta, de capital majoritariamente público, que preste serviço público próprio do Estado e sem concorrência (Tema 532).",
+     "**Abuso de poder.** Há excesso quando o agente ultrapassa a competência, e desvio quando busca finalidade diversa da prevista."
+    ]
+   },
+   {
+    "titulo": "Licitações e contratos (Lei 14.133/2021)",
+    "paragrafos": [
+     "**Modalidades.** Pregão, concorrência, concurso, leilão e diálogo competitivo, este para objetos complexos ou inovadores.",
+     "**Objetivos (art. 11).** Selecionar a proposta mais vantajosa, assegurar isonomia e justa competição, evitar sobrepreço e superfaturamento e incentivar a inovação e o desenvolvimento nacional sustentável.",
+     "**Inexigibilidade (art. 74).** A competição é inviável. O rol é exemplificativo: fornecedor exclusivo, artista consagrado, serviço técnico especializado de natureza intelectual (não vale para publicidade), credenciamento e imóvel de características específicas.",
+     "**Dispensa (art. 75).** A competição é possível, mas a lei autoriza a contratação direta. O rol é taxativo. Os valores da lei são atualizados por decreto: confira os vigentes na data do edital."
+    ]
+   },
+   {
+    "titulo": "Improbidade administrativa (Lei 8.429/1992)",
+    "paragrafos": [
+     "**Três espécies.** Enriquecimento ilícito (art. 9º), prejuízo ao erário (art. 10) e violação de princípios (art. 11).",
+     "**Dolo.** Depois da Lei 14.230/2021, todas exigem dolo. A forma culposa acabou (Tema 1.199 do STF). A perda da função pública só se efetiva com o trânsito em julgado."
+    ]
+   },
+   {
+    "titulo": "Responsabilidade civil do Estado",
+    "paragrafos": [
+     "**Regra (art. 37, § 6º, da Constituição).** É objetiva, pela teoria do risco administrativo, e alcança as pessoas de direito público e as de direito privado que prestam serviço público. O Estado tem direito de regresso contra o agente que agiu com dolo ou culpa.",
+     "**Contra quem propor a ação.** A vítima processa o Estado ou a prestadora, e não o agente (Tema 940 do STF)."
+    ]
+   },
+   {
+    "titulo": "Servidores e bens públicos",
+    "paragrafos": [
+     "**Servidores.** Ingresso por concurso e estabilidade após 3 anos de efetivo exercício, com avaliação especial de desempenho (art. 41 da Constituição). Na Polícia Federal valem a Lei 8.112/1990 e, no regime disciplinar, a Lei 15.047/2024, que substituiu essa parte da Lei 4.878/1965.",
+     "**Bens públicos (arts. 98 a 103 do Código Civil).** De uso comum do povo (rios e praças), de uso especial (repartições) e dominicais (sem destinação específica). Os dominicais podem ser alienados na forma da lei. Nenhum deles pode ser adquirido por usucapião (Súmula 340 do STF) nem penhorado."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-constitucional",
+  "titulo": "Direito Constitucional para concursos",
+  "resumo": "Princípios fundamentais, art. 5º, remédios, organização do Estado, administração pública, Judiciário, controle de constitucionalidade e segurança pública.",
+  "materia": "direito-constitucional",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pm-am-constitucional",
+   "pc-am-constitucional",
+   "pc-to-constitucional-penal",
+   "tj-ap-constitucional",
+   "manausprev-constitucional",
+   "pc-ac-constitucional",
+   "pc-pa-constitucional",
+   "seduc-am-constitucional-administrativo",
+   "seduc-to-constitucional-administrativo",
+   "seduc-pa-constitucional-administrativo",
+   "sefax-ac-constitucional",
+   "sefax-pa-constitucional",
+   "ipam-porto-velho-constitucional"
+  ],
+  "secoes": [
+   {
+    "titulo": "Princípios fundamentais (arts. 1º a 4º)",
+    "paragrafos": [
+     "**Fundamentos.** Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+     "**Objetivos.** Construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e reduzir as desigualdades; promover o bem de todos. A banca costuma trocar fundamento por objetivo."
+    ]
+   },
+   {
+    "titulo": "Direitos e garantias (art. 5º)",
+    "paragrafos": [
+     "**Direitos mais cobrados.** Igualdade, legalidade, liberdade de expressão, propriedade, devido processo legal, contraditório e ampla defesa. Nenhum direito fundamental é absoluto.",
+     "**Domicílio (inciso XI).** A casa é asilo inviolável. Sem consentimento do morador, só se entra em caso de flagrante, desastre ou socorro, a qualquer hora, ou por ordem judicial, durante o dia.",
+     "**Garantias penais.** Presunção de inocência, vedação de provas ilícitas, individualização da pena e respeito à integridade do preso. A prisão exige flagrante ou ordem judicial escrita e fundamentada, salvo transgressão ou crime propriamente militar."
+    ]
+   },
+   {
+    "titulo": "Remédios constitucionais",
+    "paragrafos": [
+     "**Habeas corpus.** Protege a liberdade de locomoção.",
+     "**Habeas data.** Serve para conhecer ou retificar informações sobre a própria pessoa do impetrante.",
+     "**Mandado de segurança.** Protege direito líquido e certo não amparado por habeas corpus ou habeas data.",
+     "**Mandado de injunção.** Viabiliza direito que depende de norma regulamentadora ainda não editada.",
+     "**Ação popular.** Anula ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural. É proposta por cidadão."
+    ]
+   },
+   {
+    "titulo": "Organização do Estado",
+    "paragrafos": [
+     "**Competências (arts. 21 a 24).** Há competências da União, comuns a todos os entes e concorrentes. Na concorrente, a União edita normas gerais e os Estados e o Distrito Federal as suplementam.",
+     "**Tributação e receitas.** As limitações ao poder de tributar estão nos arts. 150 a 152: legalidade, isonomia, irretroatividade, anterioridade, vedação ao confisco e imunidades. A repartição de receitas com Estados e Municípios está nos arts. 157 a 162."
+    ]
+   },
+   {
+    "titulo": "Administração pública (arts. 37 a 41)",
+    "paragrafos": [
+     "**Princípios.** Legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+     "**Servidores.** Ingresso por concurso, regras de acumulação de cargos (art. 37, XVI), teto remuneratório, irredutibilidade de vencimentos e estabilidade após 3 anos de efetivo exercício, com avaliação especial de desempenho (art. 41)."
+    ]
+   },
+   {
+    "titulo": "Poder Judiciário e funções essenciais à Justiça",
+    "paragrafos": [
+     "**Órgãos (art. 92).** STF, CNJ, STJ, TST, tribunais e juízes federais, do trabalho, eleitorais, militares e dos Estados e do Distrito Federal. O art. 125 trata da Justiça estadual.",
+     "**Magistratura (art. 95).** As garantias são vitaliciedade, inamovibilidade e irredutibilidade de subsídio. Entre as vedações estão exercer outro cargo ou função, salvo uma de magistério, e dedicar-se à atividade político-partidária.",
+     "**Repercussão geral (art. 102, § 3º).** É requisito do recurso extraordinário. O STF só pode recusar o recurso por falta dela com o voto de dois terços de seus membros.",
+     "**Ministério Público e Defensoria.** O Ministério Público defende a ordem jurídica, o regime democrático e os interesses sociais e individuais indisponíveis (art. 127). A Defensoria presta assistência jurídica aos necessitados, com autonomia funcional e administrativa (art. 134)."
+    ]
+   },
+   {
+    "titulo": "Controle de constitucionalidade",
+    "paragrafos": [
+     "**Difuso.** Qualquer juiz ou tribunal afasta a norma no caso concreto, com efeito, em regra, entre as partes.",
+     "**Concentrado.** Analisa a norma em tese, com efeito para todos e vinculante, por ADI, ADC, ADO e ADPF, no STF.",
+     "**Nos Estados (art. 125, § 2º).** Cabe representação de inconstitucionalidade de lei ou ato estadual ou municipal em face da Constituição Estadual, vedada a legitimação de um único órgão."
+    ]
+   },
+   {
+    "titulo": "Educação (arts. 205 a 214)",
+    "paragrafos": [
+     "**Dever e princípios.** A educação é direito de todos e dever do Estado e da família. Entre os princípios estão a igualdade de condições, a liberdade de aprender, o pluralismo e a gratuidade do ensino público em estabelecimentos oficiais.",
+     "**Recursos (art. 212).** A União aplica no mínimo 18% da receita de impostos, e os Estados, o Distrito Federal e os Municípios, 25%."
+    ]
+   },
+   {
+    "titulo": "Segurança pública (art. 144)",
+    "paragrafos": [
+     "**Órgãos.** Polícia Federal, Polícia Rodoviária Federal, polícias civis, polícias militares e corpos de bombeiros militares, polícias penais e polícias municipais. A segurança é dever do Estado, direito e responsabilidade de todos.",
+     "**O que mudou com a EC 142, de 3 de dezembro de 2026.** Saiu da lista a Polícia Ferroviária Federal e entraram as polícias municipais, que o Município pode criar se cumprir os requisitos do § 8º-A. A Polícia Rodoviária Federal passou a policiar também ferrovias e hidrovias federais (§ 2º). Se o seu edital é anterior, confira qual redação ele cobra.",
+     "**Quem faz o quê.** À Polícia Civil cabem a polícia judiciária e a apuração de infrações penais, exceto as militares. À Polícia Militar cabem a polícia ostensiva e a preservação da ordem pública."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direitos-humanos",
+  "titulo": "Direitos Humanos para concursos policiais",
+  "resumo": "Declaração Universal, Pacto de São José, garantias do preso, uso da força, algemas, tortura e grupos vulneráveis.",
+  "materia": "direitos-humanos",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pm-rr-direitos-humanos",
+   "pm-rr-soldado-direitos-humanos",
+   "pm-am-direitos-humanos",
+   "pc-am-direitos-humanos",
+   "pc-to-direitos-humanos",
+   "pc-ac-direitos-humanos",
+   "pc-pa-direitos-humanos",
+   "pm-ac-direitos-humanos",
+   "prf-direitos-humanos-etica"
+  ],
+  "secoes": [
+   {
+    "titulo": "Documentos internacionais",
+    "paragrafos": [
+     "**Declaração Universal dos Direitos Humanos (1948).** Todos nascem livres e iguais em dignidade e direitos. Ninguém será submetido a tortura nem a tratamento cruel, desumano ou degradante, nem arbitrariamente preso, detido ou exilado. Toda pessoa acusada se presume inocente até prova em contrário.",
+     "**Pacto de São José da Costa Rica (1969).** Vale no Brasil pelo Decreto 678/1992. Garante o devido processo legal, a integridade pessoal e o controle judicial da prisão: a pessoa presa deve ser conduzida sem demora à presença de um juiz, o que fundamenta a audiência de custódia.",
+     "**Prisão civil.** Só se admite a do devedor de alimentos. A prisão do depositário infiel é ilícita (Súmula Vinculante 25).",
+     "**Hierarquia dos tratados.** Os tratados de direitos humanos aprovados pelo rito do art. 5º, § 3º, da Constituição equivalem a emendas constitucionais. Os demais ficam abaixo da Constituição e acima das leis (STF)."
+    ]
+   },
+   {
+    "titulo": "Garantias do preso (art. 5º da Constituição)",
+    "paragrafos": [
+     "**O que a autoridade deve assegurar.** Comunicação imediata da prisão ao juiz e à família, direito ao silêncio, assistência da família e de advogado e identificação dos responsáveis pela prisão.",
+     "**Presunção de inocência.** Ninguém é considerado culpado antes do trânsito em julgado da condenação."
+    ]
+   },
+   {
+    "titulo": "Uso da força e de algemas",
+    "paragrafos": [
+     "**Parâmetros.** Legalidade, necessidade, razoabilidade e proporcionalidade. O excesso é punível nas esferas penal, civil e administrativa.",
+     "**Lei 13.060/2014.** Os agentes dão prioridade a instrumentos de menor potencial ofensivo, desde que isso não ponha em risco a integridade deles ou de terceiros. É vedado usar arma de fogo contra pessoa em fuga desarmada ou que não represente risco imediato, e contra veículo que desrespeite bloqueio policial, salvo risco de morte ou lesão.",
+     "**Algemas (Súmula Vinculante 11).** Só em caso de resistência, fundado receio de fuga ou perigo à integridade física, com justificativa por escrito."
+    ]
+   },
+   {
+    "titulo": "Tortura (Lei 9.455/1997)",
+    "paragrafos": [
+     "**Natureza.** Crime inafiançável e insuscetível de graça ou anistia. Quem tinha o dever de evitar ou apurar e se omite também é punido.",
+     "**Efeitos da condenação.** Perda do cargo, função ou emprego público e interdição para seu exercício pelo dobro do prazo da pena (art. 1º, § 5º)."
+    ]
+   },
+   {
+    "titulo": "Grupos vulneráveis",
+    "paragrafos": [
+     "**Quem são nas provas.** Indígenas, quilombolas, ribeirinhos, mulheres (Lei Maria da Penha), idosos, pessoas com deficiência e pessoas privadas de liberdade, estas protegidas pelas Regras de Mandela, da ONU."
+    ]
+   },
+   {
+    "titulo": "Ética no serviço público (Decreto 1.171/1994)",
+    "paragrafos": [
+     "**Deveres e vedações.** Dignidade, decoro, zelo, eficácia e consciência dos princípios morais são primados do servidor. Ele não pode usar o cargo para obter favorecimento, retardar prestação de contas nem ser conivente com erro ou infração ao Código.",
+     "**Sanção.** A pena aplicável pela comissão de ética é a de censura."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "medicina-legal",
+  "titulo": "Medicina Legal e Criminalística para concursos",
+  "resumo": "Instrumentos e lesões, fenômenos cadavéricos, vestígio, evidência e indício e as dez etapas da cadeia de custódia.",
+  "materia": "medicina-legal",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "politec-ro-medicina-legal",
+   "pc-am-medicina-legal",
+   "pc-to-medicina-legal",
+   "pc-ac-medicina-legal"
+  ],
+  "secoes": [
+   {
+    "titulo": "Instrumentos e lesões",
+    "paragrafos": [
+     "**Contundentes.** Produzem equimose, hematoma, escoriação e fratura. A equimose é a infiltração de sangue nos tecidos e indica lesão em vida; não se confunde com a hipóstase, que surge depois da morte.",
+     "**Espectro equimótico.** A cor muda com o tempo e ajuda a estimar a idade da lesão: vermelho, violáceo, azulado, esverdeado e amarelado.",
+     "**Cortantes.** Feridas de bordas regulares, lisas e coaptáveis, sem pontes de tecido, com predomínio do comprimento sobre a profundidade. A cauda de escoriação indica o sentido do golpe.",
+     "**Perfurantes.** Estilete, sovela e agulha causam ferida puntiforme, com profundidade maior que o diâmetro.",
+     "**Perfurocortantes.** Faca e punhal somam as duas ações. Dois gumes formam fenda com dois ângulos agudos; um gume forma um ângulo agudo e outro rombo, do lado do dorso.",
+     "**Tiro a curta distância.** A zona de tatuagem (pólvora incrustada na pele) e a de esfumaçamento (fuligem) indicam a proximidade do disparo."
+    ]
+   },
+   {
+    "titulo": "Fenômenos cadavéricos",
+    "paragrafos": [
+     "**Abióticos imediatos.** Perda da consciência, insensibilidade, abolição do tônus muscular e parada respiratória e circulatória.",
+     "**Abióticos consecutivos.** Resfriamento (algor mortis), desidratação, livores de hipóstase (livor mortis) e rigidez cadavérica (rigor mortis).",
+     "**Transformativos destrutivos.** Autólise e putrefação. A mancha verde abdominal, da fase cromática, surge em torno de 20 a 24 horas; seguem-se as fases gasosa, coliquativa e de esqueletização.",
+     "**Transformativos conservadores.** Mumificação, em ar seco e ventilado, e saponificação (adipocera), em ambiente úmido e sem renovação de ar.",
+     "**Cronotanatognose.** É a estimativa do tempo de morte a partir desses fenômenos."
+    ]
+   },
+   {
+    "titulo": "Vestígio, evidência e indício",
+    "paragrafos": [
+     "**Diferença.** Vestígio é o material bruto encontrado no local. Evidência é o vestígio já analisado e relacionado ao fato. Indício é a circunstância conhecida e provada que autoriza, por indução, concluir a existência de outra (art. 239 do CPP)."
+    ]
+   },
+   {
+    "titulo": "Cadeia de custódia (arts. 158-A a 158-F do CPP)",
+    "paragrafos": [
+     "**Conceito.** Conjunto de procedimentos que documenta a história do vestígio, do reconhecimento ao descarte. Entrou no CPP pela Lei 13.964/2019.",
+     "**As dez etapas, em ordem.** Reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "legislacao-penal-especial",
+  "titulo": "Legislação Penal Especial para concursos",
+  "resumo": "Drogas, armas, organização criminosa, abuso de autoridade, Maria da Penha, tortura e lavagem, com penas e artigos.",
+  "materia": "legislacao-penal-especial",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pc-am-legislacao-especial",
+   "pc-to-legislacao-especial",
+   "pc-ac-legislacao-especial",
+   "pc-pa-legislacao-especial",
+   "politec-ro-legislacao-especial",
+   "pf-legislacao-especial",
+   "prf-legislacao-especial"
+  ],
+  "secoes": [
+   {
+    "titulo": "Lei de Drogas (Lei 11.343/2006)",
+    "paragrafos": [
+     "**Usuário (art. 28).** Advertência, prestação de serviços à comunidade e medida educativa, sem prisão, por até 5 meses, ou 10 na reincidência. Para a maconha, o STF decidiu em 2024 que o porte para uso pessoal não é crime e fixou 40 gramas ou seis plantas fêmeas como presunção relativa de uso (Tema 506).",
+     "**Tráfico (art. 33).** Reclusão de 5 a 15 anos. Inclui fornecer, ainda que gratuitamente.",
+     "**Tráfico privilegiado (art. 33, § 4º).** Redução de 1/6 a 2/3 para agente primário, de bons antecedentes, que não se dedique ao crime nem integre organização criminosa. Não é equiparado a hediondo.",
+     "**Associação (art. 35).** Duas ou mais pessoas, com estabilidade.",
+     "**Aumento de pena (art. 40).** De 1/6 a 2/3, entre outros casos, no tráfico transnacional, no interestadual e nas proximidades de escolas e presídios."
+    ]
+   },
+   {
+    "titulo": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "paragrafos": [
+     "**Posse e porte.** A posse irregular de arma de uso permitido ocorre em casa ou no local de trabalho, se a pessoa for titular ou responsável legal do estabelecimento (art. 12): detenção de 1 a 3 anos. O porte ilegal ocorre fora deles (art. 14): reclusão de 2 a 4 anos.",
+     "**Uso restrito ou proibido (art. 16).** Posse ou porte de arma de uso restrito: reclusão de 3 a 6 anos. Se for de uso proibido: 4 a 12 anos.",
+     "**Comércio e tráfico internacional.** Comércio ilegal (art. 17): 6 a 12 anos. Tráfico internacional (art. 18): 8 a 16 anos."
+    ]
+   },
+   {
+    "titulo": "Organização criminosa (Lei 12.850/2013)",
+    "paragrafos": [
+     "**Conceito.** Associação de 4 ou mais pessoas, estruturalmente ordenada e com divisão de tarefas, para obter vantagem por meio de infrações penais com pena máxima superior a 4 anos ou de caráter transnacional.",
+     "**Meios de obtenção de prova.** Colaboração premiada, ação controlada e infiltração de agentes, entre outros."
+    ]
+   },
+   {
+    "titulo": "Abuso de autoridade (Lei 13.869/2019)",
+    "paragrafos": [
+     "**Finalidade específica (art. 1º, § 1º).** Só há crime se o agente quer prejudicar outra pessoa, beneficiar a si ou a terceiro, ou age por mero capricho ou satisfação pessoal.",
+     "**Divergência de interpretação (§ 2º).** Divergir na interpretação da lei ou na avaliação de fatos e provas não configura abuso."
+    ]
+   },
+   {
+    "titulo": "Outras leis cobradas",
+    "paragrafos": [
+     "**Lei Maria da Penha (Lei 11.340/2006).** Trata da violência doméstica e familiar contra a mulher e das medidas protetivas de urgência.",
+     "**Tortura (Lei 9.455/1997).** Crime equiparado a hediondo. A condenação acarreta a perda do cargo e a interdição para seu exercício pelo dobro do prazo da pena.",
+     "**Lavagem de dinheiro (Lei 9.613/1998).** Ocultar ou dissimular a origem de bens provenientes de qualquer infração penal: reclusão de 3 a 10 anos.",
+     "**Perícia oficial (Lei 12.030/2009).** Traz normas gerais das perícias de natureza criminal: autonomia técnica, científica e funcional e concurso público com formação acadêmica específica (art. 2º). O CPP exige do perito oficial diploma de curso superior (art. 159)."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "sus-legislacao-e-politicas",
+  "titulo": "SUS: legislação e políticas de saúde",
+  "resumo": "Princípios da Lei 8.080/1990, controle social, financiamento, regionalização, atenção básica e redes de atenção.",
+  "materia": "legislacao-do-sus",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "sesau-ro-sus",
+   "saude-ap-sus",
+   "sesacre-sus",
+   "sespa-pa-sus",
+   "susam-am-sus",
+   "sesau-ro-politicas-saude",
+   "sespa-pa-politicas-saude",
+   "sesacre-politicas-saude",
+   "susam-am-politicas-saude",
+   "saude-ap-politicas-saude"
+  ],
+  "secoes": [
+   {
+    "titulo": "Princípios e diretrizes (art. 7º da Lei 8.080/1990)",
+    "paragrafos": [
+     "**Doutrinários.** Universalidade (acesso de todos, em todos os níveis), integralidade (ações preventivas e curativas articuladas) e equidade (mais atenção a quem mais precisa). A lei fala em igualdade da assistência, sem preconceitos ou privilégios.",
+     "**Organizativos.** Descentralização com direção única em cada esfera de governo, regionalização e hierarquização da rede, participação da comunidade e resolutividade.",
+     "**Campos de atuação (art. 6º).** Vigilância sanitária, vigilância epidemiológica, saúde do trabalhador e assistência terapêutica integral, incluindo a farmacêutica."
+    ]
+   },
+   {
+    "titulo": "Quem faz o quê",
+    "paragrafos": [
+     "**União.** Formula a política nacional, avalia e financia.",
+     "**Estados.** Coordenam a rede regional e dão apoio aos Municípios.",
+     "**Municípios.** Executam os serviços de saúde, com prioridade para a atenção básica.",
+     "**Saúde indígena (arts. 19-A a 19-H).** A União financia o subsistema; Estados e Municípios podem atuar de forma complementar."
+    ]
+   },
+   {
+    "titulo": "Participação social (Lei 8.142/1990)",
+    "paragrafos": [
+     "**Conferência de Saúde.** Reúne-se a cada 4 anos para avaliar a situação de saúde e propor diretrizes.",
+     "**Conselho de Saúde.** Órgão colegiado, permanente e deliberativo. Os usuários têm representação paritária em relação aos demais. A Resolução CNS 453/2012 detalha: 50% de usuários, 25% de trabalhadores e 25% de gestores e prestadores. As decisões são homologadas pelo chefe do poder de cada esfera.",
+     "**Repasse.** Para receber recursos do Fundo Nacional de Saúde, o ente precisa, entre outros requisitos, ter Conselho de Saúde."
+    ]
+   },
+   {
+    "titulo": "Financiamento (art. 198 da Constituição e LC 141/2012)",
+    "paragrafos": [
+     "**Percentuais mínimos.** União: 15% da receita corrente líquida. Estados: 12% da receita de impostos e transferências. Municípios: 15% da mesma base.",
+     "**Fundos de Saúde.** Os recursos são depositados neles e aplicados em ações e serviços públicos de saúde."
+    ]
+   },
+   {
+    "titulo": "Regionalização (Decreto 7.508/2011)",
+    "paragrafos": [
+     "**Região de Saúde (art. 5º).** Precisa ter, no mínimo, atenção primária, urgência e emergência, atenção psicossocial, atenção ambulatorial especializada e hospitalar e vigilância em saúde.",
+     "**Portas de entrada (art. 9º).** Atenção primária, urgência e emergência, atenção psicossocial e serviços especiais de acesso aberto.",
+     "**Pactuação.** A Comissão Intergestores Tripartite (CIT) atua no âmbito nacional; a Bipartite (CIB), no estadual; a Regional (CIR), no regional. Instrumentos: RENASES, RENAME, mapa da saúde e contrato organizativo (COAP)."
+    ]
+   },
+   {
+    "titulo": "Atenção básica (Portaria 2.436/2017)",
+    "paragrafos": [
+     "**PNAB.** A atenção básica é a porta de entrada preferencial do SUS e ordena a Rede de Atenção à Saúde, com ações individuais, familiares e coletivas.",
+     "**Estratégia Saúde da Família.** É o modelo prioritário, com equipe multiprofissional e base territorial.",
+     "**Redes de Atenção.** Organização regionalizada, com integração e regulação entre níveis de complexidade.",
+     "**Promoção da saúde.** Ações de vários setores para prevenir agravos: alimentação saudável, atividade física e redução de riscos."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "vigilancia-em-saude",
+  "titulo": "Saúde pública e vigilância em saúde",
+  "resumo": "Tipos de vigilância, indicadores, notificação compulsória, arboviroses, endemias amazônicas, imunização e biossegurança.",
+  "materia": "legislacao-do-sus",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "sesau-ro-saude-publica",
+   "saude-ap-vigilancia",
+   "sesacre-vigilancia",
+   "sespa-pa-vigilancia",
+   "susam-am-vigilancia",
+   "sespa-pa-saude-publica",
+   "saude-ap-saude-publica"
+  ],
+  "secoes": [
+   {
+    "titulo": "Tipos de vigilância",
+    "paragrafos": [
+     "**Vigilância em saúde.** Reúne as vigilâncias sanitária, epidemiológica, ambiental e em saúde do trabalhador.",
+     "**Epidemiológica (art. 6º, § 2º, da Lei 8.080/1990).** Ações que permitem conhecer, detectar ou prevenir mudança nos fatores que determinam e condicionam a saúde, para recomendar medidas de prevenção e controle. Na prática: coletar e analisar dados, investigar casos e surtos e orientar a resposta.",
+     "**Sanitária (art. 6º, § 1º).** Ações capazes de eliminar, diminuir ou prevenir riscos à saúde e de intervir em problemas sanitários do meio ambiente, da produção e circulação de bens e da prestação de serviços.",
+     "**Saúde do trabalhador (art. 6º, § 3º).** Promoção, proteção, recuperação e reabilitação da saúde de quem está exposto a riscos e agravos do trabalho.",
+     "**Determinantes sociais.** Fatores sociais, econômicos, culturais, étnicos, psicológicos e comportamentais que influenciam os problemas de saúde da população."
+    ]
+   },
+   {
+    "titulo": "Indicadores",
+    "paragrafos": [
+     "**Incidência e prevalência.** Incidência conta os casos novos em um período. Prevalência conta todos os casos existentes, novos e antigos, em dado momento.",
+     "**Letalidade e mortalidade.** Letalidade é a proporção de doentes que morrem da doença e mede a gravidade. Mortalidade divide as mortes pela população exposta.",
+     "**Endemia, surto, epidemia e pandemia.** Endemia é a ocorrência habitual em uma área. Surto é a elevação localizada. Epidemia é a elevação acima do esperado. Pandemia é a epidemia que atinge vários países e continentes."
+    ]
+   },
+   {
+    "titulo": "Notificação compulsória",
+    "paragrafos": [
+     "**Como funciona.** Doenças e agravos da lista oficial são informados às autoridades de saúde e registrados em sistemas como o SINAN. A notificação pode ser imediata ou semanal, conforme a gravidade e o risco de disseminação."
+    ]
+   },
+   {
+    "titulo": "Arboviroses",
+    "paragrafos": [
+     "**Transmissão.** Dengue, zika e chikungunya são transmitidas pelo Aedes aegypti. A febre Oropouche tem como principal vetor o maruim (Culicoides paraensis).",
+     "**Como a prova diferencia.** Chikungunya: dor articular intensa e prolongada. Zika: manchas na pele e coceira, com risco de microcefalia e de síndrome de Guillain-Barré. Oropouche: febre, dor de cabeça e dor muscular, com surtos na Região Norte.",
+     "**Sinais de alarme da dengue.** Dor abdominal intensa e contínua, vômitos persistentes, sangramento de mucosas, hipotensão e letargia. São sinais para buscar atendimento imediato.",
+     "**Controle do vetor.** Eliminação de criadouros, vigilância entomológica, educação em saúde e mobilização social."
+    ]
+   },
+   {
+    "titulo": "Endemias amazônicas",
+    "paragrafos": [
+     "**Malária.** Causada por Plasmodium e transmitida por mosquitos Anopheles. O diagnóstico clássico é a gota espessa, e o tratamento varia conforme a espécie.",
+     "**Doença de Chagas aguda.** Causada pelo Trypanosoma cruzi, com transmissão vetorial e também oral, por alimento contaminado."
+    ]
+   },
+   {
+    "titulo": "Imunização",
+    "paragrafos": [
+     "**PNI.** O Programa Nacional de Imunizações define o calendário vacinal. A cobertura vacinal é o principal indicador, e a vacinação de bloqueio ajuda a conter surtos. Na Amazônia, destaca-se a vacina contra a febre amarela."
+    ]
+   },
+   {
+    "titulo": "Biossegurança e segurança do paciente",
+    "paragrafos": [
+     "**NR-32.** Protege os trabalhadores de serviços de saúde: equipamento de proteção, vacinação, manejo de resíduos e descarte de perfurocortantes em recipiente rígido. É proibido reencapar agulhas.",
+     "**Segurança do paciente (Portaria MS 529/2013 e RDC 36/2013).** Protocolos básicos: identificação do paciente, higiene das mãos, cirurgia segura, segurança na administração de medicamentos e prevenção de quedas e de lesão por pressão."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-penal",
+  "titulo": "Direito Penal para concursos",
+  "resumo": "Princípios, aplicação da lei, teoria do crime, tentativa, excludentes e os crimes do Código Penal mais cobrados.",
+  "materia": "direito-penal",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pc-am-penal",
+   "pc-pa-penal",
+   "pm-ac-penal-constitucional",
+   "pm-rr-penal-comum",
+   "pc-to-penal",
+   "politec-ro-penal"
+  ],
+  "secoes": [
+   {
+    "titulo": "Princípios e aplicação da lei penal",
+    "paragrafos": [
+     "**Legalidade e anterioridade.** Não há crime sem lei anterior que o defina (art. 1º do CP). A lei penal não retroage, salvo para beneficiar o réu (art. 5º, XL, da Constituição).",
+     "**Tempo do crime (art. 4º).** Teoria da atividade: vale o momento da ação ou omissão.",
+     "**Lugar do crime (art. 6º).** Teoria da ubiquidade: vale tanto o lugar da ação ou omissão quanto o do resultado.",
+     "**Insignificância.** Afasta a tipicidade material de condutas sem lesão relevante. Em regra, não se aplica ao roubo, ao contrabando nem aos crimes contra a fé pública."
+    ]
+   },
+   {
+    "titulo": "Teoria do crime",
+    "paragrafos": [
+     "**Três elementos.** Fato típico (conduta, resultado, nexo causal e tipicidade), ilicitude e culpabilidade.",
+     "**Dolo e culpa.** No dolo, o agente quer o resultado ou assume o risco de produzi-lo. A culpa vem de imprudência, negligência ou imperícia.",
+     "**Erro de tipo e erro de proibição.** O erro de tipo exclui o dolo e permite punição por culpa, se prevista. O erro de proibição inevitável isenta de pena.",
+     "**Excludentes de ilicitude (art. 23).** Estado de necessidade, legítima defesa, estrito cumprimento do dever legal e exercício regular de direito. O excesso é punível."
+    ]
+   },
+   {
+    "titulo": "Caminho do crime",
+    "paragrafos": [
+     "**Etapas.** Cogitação (nunca punida), preparação (em regra, não punida), execução e consumação.",
+     "**Tentativa (art. 14, II).** A execução começou, e o crime não se consumou por circunstância alheia à vontade do agente. A pena é reduzida de 1/3 a 2/3.",
+     "**Desistência voluntária e arrependimento eficaz (art. 15).** O agente só responde pelos atos já praticados.",
+     "**Arrependimento posterior (art. 16).** Nos crimes sem violência ou grave ameaça à pessoa, reparar o dano ou restituir a coisa até o recebimento da denúncia ou queixa reduz a pena de 1/3 a 2/3."
+    ]
+   },
+   {
+    "titulo": "Crimes contra a pessoa e o patrimônio",
+    "paragrafos": [
+     "**Contra a pessoa.** Homicídio (art. 121) e lesão corporal (art. 129), com as qualificadoras e as causas de redução.",
+     "**Furto e roubo.** No furto (art. 155) não há violência nem grave ameaça. No roubo (art. 157) há. No roubo impróprio (§ 1º), a violência vem logo depois da subtração, para garantir a posse da coisa ou a impunidade.",
+     "**Latrocínio.** É o roubo qualificado pelo resultado morte.",
+     "**Outros.** Extorsão (art. 158), estelionato (art. 171) e receptação (art. 180)."
+    ]
+   },
+   {
+    "titulo": "Crimes contra a administração pública",
+    "paragrafos": [
+     "**Peculato (art. 312).** O funcionário se apropria de bem de que tem a posse em razão do cargo, ou o desvia. No peculato-furto (§ 1º), ele não tem a posse, mas se vale da facilidade do cargo. Há também a forma culposa (§ 2º).",
+     "**Concussão e corrupção.** Na concussão (art. 316), o funcionário exige. Na corrupção passiva (art. 317), solicita, recebe ou aceita promessa. Na corrupção ativa (art. 333), o particular oferece ou promete.",
+     "**Prevaricação (art. 319).** O funcionário retarda ou deixa de praticar ato, ou o pratica contra a lei, para satisfazer interesse ou sentimento pessoal.",
+     "**Praticados por particular.** Resistência (art. 329: oposição a ato legal com violência ou ameaça), desobediência (art. 330) e desacato (art. 331).",
+     "**Fraude processual (art. 347).** Alterar de forma artificiosa o estado de lugar, coisa ou pessoa para induzir a erro o juiz ou o perito. Alcança processo penal ainda não iniciado."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-processual-penal",
+  "titulo": "Direito Processual Penal para concursos",
+  "resumo": "Inquérito, ação penal, competência, provas, cadeia de custódia, flagrante, prisões e medidas cautelares.",
+  "materia": "direito-processual-penal",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pc-ac-penal-processual",
+   "pc-pa-processual-custodia",
+   "pc-am-processual-penal",
+   "pc-to-processual-penal"
+  ],
+  "secoes": [
+   {
+    "titulo": "Inquérito policial",
+    "paragrafos": [
+     "**Características.** Procedimento administrativo, inquisitivo, escrito, sigiloso e dispensável, presidido pelo delegado. Não há contraditório pleno.",
+     "**Acesso do advogado (Súmula Vinculante 14).** O defensor tem acesso aos elementos de prova já documentados que digam respeito ao direito de defesa."
+    ]
+   },
+   {
+    "titulo": "Ação penal e competência",
+    "paragrafos": [
+     "**Pública.** Pode ser incondicionada ou condicionada à representação do ofendido ou à requisição do Ministro da Justiça. Começa com a denúncia do Ministério Público.",
+     "**Privada.** Começa com a queixa-crime, oferecida pelo ofendido ou por seu representante.",
+     "**Competência.** A regra é o lugar em que a infração se consuma (art. 70). Os crimes dolosos contra a vida vão ao Tribunal do Júri, inclusive os praticados por militar estadual contra civil. A Lei 15.358/2026 abriu exceção para o homicídio cometido por membro de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, conexo aos crimes dessa lei: ele vai a vara criminal colegiada (art. 78, I). A regra é questionada no STF."
+    ]
+   },
+   {
+    "titulo": "Provas",
+    "paragrafos": [
+     "**Provas ilícitas.** São inadmissíveis (art. 5º, LVI, da Constituição), assim como as derivadas delas, pela teoria dos frutos da árvore envenenada.",
+     "**Exame de corpo de delito.** É indispensável quando a infração deixa vestígios, e a confissão não o supre (art. 158).",
+     "**Interceptação telefônica (Lei 9.296/1996).** Exige ordem judicial, crime punido com reclusão, indícios razoáveis de autoria e impossibilidade de provar por outro meio. O prazo é de 15 dias, prorrogável.",
+     "**Busca domiciliar e pessoal.** A domiciliar exige ordem judicial, cumprida durante o dia, salvo consentimento ou flagrante. A pessoal dispensa mandado quando há fundada suspeita (art. 244).",
+     "**Cadeia de custódia (arts. 158-A a 158-F).** Documenta o vestígio em dez etapas: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte."
+    ]
+   },
+   {
+    "titulo": "Prisão em flagrante",
+    "paragrafos": [
+     "**Quem prende (art. 301).** Qualquer pessoa pode; a autoridade policial e seus agentes devem.",
+     "**Espécies (art. 302).** Próprio: está cometendo ou acaba de cometer o crime. Impróprio: é perseguido logo após, em situação que faça presumir a autoria. Presumido: é encontrado logo depois com instrumentos, armas ou objetos que façam presumir a autoria.",
+     "**Preparado, esperado e forjado.** O preparado é nulo, porque torna o crime impossível (Súmula 145 do STF). O esperado, em que a polícia apenas vigia, é válido. O forjado é ilegal."
+    ]
+   },
+   {
+    "titulo": "Outras prisões e medidas cautelares",
+    "paragrafos": [
+     "**Preventiva (art. 312).** Garantia da ordem pública ou econômica, conveniência da instrução ou aplicação da lei penal, com prova do crime, indício suficiente de autoria e perigo gerado pela liberdade do imputado.",
+     "**Temporária (Lei 7.960/1989).** Prazo de 5 dias, prorrogável por mais 5. Nos crimes hediondos e equiparados, 30 dias, prorrogáveis por mais 30.",
+     "**Audiência de custódia (art. 310).** Em até 24 horas da prisão, o juiz ouve o preso, com a defesa e o Ministério Público, e decide: relaxa a prisão ilegal, converte o flagrante em preventiva ou concede liberdade provisória. A Lei 15.358/2026 prevê que ela ocorra por videoconferência em tempo real.",
+     "**Cautelares diversas da prisão (art. 319).** Entre elas, comparecimento periódico em juízo, proibição de contato e monitoração eletrônica."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-penal-militar",
+  "titulo": "Direito Penal e Processual Penal Militar para concursos",
+  "resumo": "Crime militar, deserção, motim e revolta, inquérito policial militar e competência da Justiça Militar estadual.",
+  "materia": "direito-penal-militar",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pm-rr-penal-militar",
+   "pm-ac-penal-militar"
+  ],
+  "secoes": [
+   {
+    "titulo": "Crime militar",
+    "paragrafos": [
+     "**Próprio.** Está previsto só no Código Penal Militar e só pode ser praticado por militar, como a deserção, o abandono de posto e a recusa de obediência. A Constituição admite prisão sem ordem judicial nos casos de transgressão militar e de crime propriamente militar (art. 5º, LXI).",
+     "**Impróprio.** Também existe na lei comum, mas é militar pelas circunstâncias do art. 9º do CPM, como ser praticado por militar em serviço.",
+     "**Tempo e lugar.** Tempo do crime: teoria da atividade. A lei penal mais benéfica retroage."
+    ]
+   },
+   {
+    "titulo": "Crimes mais cobrados",
+    "paragrafos": [
+     "**Deserção (art. 187).** O militar se ausenta, sem licença, da unidade ou do lugar em que deve permanecer, por mais de oito dias.",
+     "**Abandono de posto (art. 195).** Afastar-se, sem ordem, do posto ou lugar de serviço designado, ou do serviço, antes de terminá-lo.",
+     "**Motim e revolta (art. 149).** Motim é a reunião de militares que agem contra a ordem recebida, negam-se a cumpri-la ou recusam obediência em conjunto. Se estão armados, o crime é revolta (parágrafo único)."
+    ]
+   },
+   {
+    "titulo": "Inquérito policial militar (IPM)",
+    "paragrafos": [
+     "**Finalidade.** Apuração sumária de fato que configure crime militar e de sua autoria, para instruir a ação penal (art. 9º do CPPM). O encarregado é oficial.",
+     "**Prazo (art. 20 do CPPM).** 20 dias com o indiciado preso, contados da execução da prisão; 40 dias com o indiciado solto, prorrogáveis por mais 20."
+    ]
+   },
+   {
+    "titulo": "Competência da Justiça Militar estadual",
+    "paragrafos": [
+     "**O que ela julga (art. 125, § 4º, da Constituição).** Militares dos Estados nos crimes militares definidos em lei e ações judiciais contra atos disciplinares militares. Crime doloso contra a vida de civil vai ao Tribunal do Júri. A Justiça Militar estadual não julga civil (Súmula 53 do STJ).",
+     "**Juiz singular e Conselho (art. 125, § 5º).** O juiz de direito do juízo militar julga sozinho os crimes militares cometidos contra civis e as ações contra atos disciplinares. O Conselho de Justiça, presidido por ele, julga os demais crimes militares.",
+     "**Crime em outro Estado (Súmula 78 do STJ).** A Justiça Militar julga o policial da corporação estadual ainda que o delito tenha sido praticado em outra unidade da federação."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-previdenciario-rpps",
+  "titulo": "Direito Previdenciário: regime próprio (RPPS)",
+  "resumo": "Regime próprio do art. 40 da Constituição, aposentadorias, pensão por morte, acumulação e EC 103/2019.",
+  "materia": "direito-previdenciario",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "manausprev-previdenciario",
+   "ipam-porto-velho-previdenciario",
+   "tj-ap-previdenciario"
+  ],
+  "secoes": [
+   {
+    "titulo": "Quem está no regime próprio (art. 40 da Constituição)",
+    "paragrafos": [
+     "**RPPS.** Regime contributivo e solidário, exclusivo dos titulares de cargo efetivo. Quem ocupa só cargo em comissão, cargo temporário ou emprego público fica no Regime Geral (§ 13).",
+     "**Vedações.** Não se conta tempo de contribuição fictício (§ 10), nem pode haver mais de um regime próprio e mais de uma unidade gestora em cada ente (§ 20).",
+     "**Previdência complementar.** Instituída pelo ente, permite limitar o benefício do regime próprio ao teto do Regime Geral (§§ 14 a 16)."
+    ]
+   },
+   {
+    "titulo": "Aposentadorias",
+    "paragrafos": [
+     "**Incapacidade permanente.** Exige avaliações periódicas para verificar se a condição continua.",
+     "**Compulsória.** Aos 75 anos, com proventos proporcionais ao tempo de contribuição.",
+     "**Voluntária.** Depende de idade e tempo de contribuição. Para os servidores da União, a idade mínima está na Constituição; nos demais entes, vem da Constituição Estadual ou da Lei Orgânica, e os outros requisitos, de lei complementar do ente.",
+     "**Abono de permanência.** Pode ser pago a quem já cumpriu os requisitos da aposentadoria voluntária e continua em atividade."
+    ]
+   },
+   {
+    "titulo": "Pensão por morte e acumulação (EC 103/2019)",
+    "paragrafos": [
+     "**Cálculo (art. 23).** Cota familiar de 50% mais 10% por dependente, até 100%. Estados e Municípios seguem as próprias regras enquanto não alterarem sua legislação: confira a lei do ente no edital.",
+     "**Acumulação (art. 24).** Em regra, não se acumula mais de uma pensão deixada por cônjuge ou companheiro no mesmo regime, salvo as do mesmo instituidor por cargos acumuláveis. Na soma de pensão com aposentadoria, recebem-se o benefício mais vantajoso inteiro e uma parte do outro.",
+     "**Parte do segundo benefício.** 100% até 1 salário mínimo; 60% do que passar de 1 até 2; 40% de 2 até 3; 20% de 3 até 4; 10% do que passar de 4."
+    ]
+   },
+   {
+    "titulo": "Contagem recíproca",
+    "paragrafos": [
+     "**Entre regimes (art. 201, § 9º, da Constituição e Lei 9.796/1999).** O tempo do Regime Geral e o do regime próprio contam um para o outro, com compensação financeira entre eles."
+    ]
+   },
+   {
+    "titulo": "Jurisprudência que cai",
+    "paragrafos": [
+     "**Súmula Vinculante 33.** As regras do Regime Geral sobre aposentadoria especial aplicam-se ao servidor, no que couber, até a edição de lei complementar específica.",
+     "**Súmula Vinculante 55.** O auxílio-alimentação não se estende aos servidores inativos.",
+     "**Contribuição de aposentados.** É constitucional e incide sobre o que passa do teto do Regime Geral (ADI 3.105). Havendo déficit atuarial, o art. 149, § 1º-A, permite cobrar sobre o que passa do salário mínimo, mas a regra é questionada no STF (ADI 6.254)."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "legislacao-educacional",
+  "titulo": "Legislação Educacional: LDB, ECA e inclusão",
+  "resumo": "LDB, Novo Ensino Médio, educação bilíngue de surdos, inclusão, FUNDEB e o dever de comunicação do ECA.",
+  "materia": "legislacao-educacional",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "seduc-to-ldb",
+   "seduc-pa-ldb",
+   "seduc-am-ldb"
+  ],
+  "secoes": [
+   {
+    "titulo": "Princípios e organização da LDB (Lei 9.394/1996)",
+    "paragrafos": [
+     "**Fins e princípios (arts. 2º e 3º).** A educação é dever da família e do Estado. Entre os princípios estão a igualdade de condições para acesso e permanência, a liberdade de aprender e ensinar, o pluralismo de ideias, a gratuidade do ensino público e a gestão democrática.",
+     "**Incumbências (arts. 8º a 11).** A União coordena a política nacional e presta assistência técnica e financeira. Os Estados asseguram o ensino fundamental e oferecem, com prioridade, o ensino médio. Os Municípios oferecem a educação infantil e, com prioridade, o ensino fundamental.",
+     "**Educação básica.** É formada pela educação infantil, pelo ensino fundamental e pelo ensino médio. No ensino fundamental, o mínimo é de 800 horas distribuídas em 200 dias letivos.",
+     "**Gestão democrática (art. 14, com a Lei 14.644/2023).** Inclui a participação dos profissionais da educação no projeto pedagógico e das comunidades escolar e local nos Conselhos Escolares e nos Fóruns dos Conselhos Escolares."
+    ]
+   },
+   {
+    "titulo": "Avaliação e frequência (art. 24)",
+    "paragrafos": [
+     "**Rendimento.** Avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos sobre os quantitativos. Os estudos de recuperação são obrigatórios, de preferência paralelos ao período letivo.",
+     "**Frequência.** Mínimo de 75% do total de horas letivas para aprovação."
+    ]
+   },
+   {
+    "titulo": "Novo Ensino Médio (Lei 14.945/2024)",
+    "paragrafos": [
+     "**Carga horária.** São no mínimo 3.000 horas: 2.400 de formação geral básica e 600 de itinerários formativos. Com formação técnica e profissional, a formação geral mínima é de 2.100 horas (art. 35-C, parágrafo único, da LDB)."
+    ]
+   },
+   {
+    "titulo": "Educação digital, bilíngue e intercultural",
+    "paragrafos": [
+     "**Educação digital (art. 4º, XII, com a Lei 14.533/2023).** O Estado deve garantir conectividade às escolas públicas e o desenvolvimento do letramento digital.",
+     "**Bilíngue de surdos (arts. 60-A e 60-B, com a Lei 14.191/2021).** Libras é a primeira língua, e o português escrito, a segunda. Começa ao zero ano e se estende ao longo da vida.",
+     "**Escolar indígena (arts. 78 e 79).** Oferta bilíngue e intercultural, com valorização das línguas e da memória dos povos."
+    ]
+   },
+   {
+    "titulo": "Inclusão e proteção",
+    "paragrafos": [
+     "**Educação inclusiva (Lei 13.146/2015, arts. 27 a 30).** Sistema inclusivo em todos os níveis, com profissional de apoio escolar. A escola particular não pode cobrar valor adicional por isso.",
+     "**Dever de comunicação (art. 56 do ECA).** Os dirigentes de escolas de educação básica comunicam ao Conselho Tutelar maus-tratos envolvendo alunos; faltas injustificadas reiteradas e evasão, esgotados os recursos escolares; elevados níveis de repetência; e casos de negligência, abuso ou abandono. Até a Lei 15.555, de novembro de 2026, o artigo falava só em ensino fundamental."
+    ]
+   },
+   {
+    "titulo": "Profissionais e financiamento",
+    "paragrafos": [
+     "**Formação docente (art. 62).** Exige licenciatura plena em nível superior. Para a educação infantil e os cinco primeiros anos do fundamental, admite-se a formação de nível médio, na modalidade normal.",
+     "**FUNDEB (art. 212-A da Constituição).** No mínimo 70% dos recursos anuais de cada fundo, excluída a complementação ligada a resultados (VAAR), pagam os profissionais da educação básica em efetivo exercício."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "conhecimentos-pedagogicos",
+  "titulo": "Conhecimentos Pedagógicos para concursos de professor",
+  "resumo": "Tendências pedagógicas, Piaget, Vygotsky e Ausubel, planejamento, avaliação, projeto pedagógico e BNCC.",
+  "materia": "conhecimentos-pedagogicos",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "seduc-to-pedagogicos",
+   "seduc-pa-pedagogicos",
+   "seduc-am-pedagogicos"
+  ],
+  "secoes": [
+   {
+    "titulo": "Tendências pedagógicas",
+    "paragrafos": [
+     "**Liberais.** Tradicional: o professor transmite o conteúdo. Renovada progressivista: o aluno aprende fazendo (Dewey). Renovada não diretiva: foco na autorrealização (Rogers). Tecnicista: eficiência, objetivos mensuráveis e instrução programada (Skinner).",
+     "**Progressistas.** Libertadora: diálogo, temas geradores e conscientização (Paulo Freire). Libertária: autogestão e antiautoritarismo. Crítico-social dos conteúdos e histórico-crítica: apropriação crítica do saber sistematizado (Libâneo e Saviani).",
+     "**Método da pedagogia histórico-crítica (Saviani).** Prática social inicial, problematização, instrumentalização, catarse e prática social transformada."
+    ]
+   },
+   {
+    "titulo": "Teorias da aprendizagem",
+    "paragrafos": [
+     "**Piaget.** O desenvolvimento antecede a aprendizagem e ocorre por estágios: sensório-motor, pré-operatório, operatório concreto e operatório formal. O equilíbrio vem da assimilação e da acomodação.",
+     "**Vygotsky.** A aprendizagem impulsiona o desenvolvimento e é mediada por signos, instrumentos e interação social. A Zona de Desenvolvimento Proximal é a distância entre o que o aluno faz sozinho e o que faz com ajuda.",
+     "**Ausubel.** Na aprendizagem significativa, o fator mais importante é o que o aluno já sabe. A informação nova se ancora nos conhecimentos prévios (subsunçores), ao contrário da aprendizagem mecânica. Os organizadores prévios servem de ponte."
+    ]
+   },
+   {
+    "titulo": "Planejamento e projeto pedagógico",
+    "paragrafos": [
+     "**Planejamento (Libâneo).** Articula objetivos, conteúdos, métodos e avaliação, com flexibilidade para ajustes. Há planos de curso, de unidade e de aula.",
+     "**Projeto Político-Pedagógico (Veiga).** Une a dimensão política, de formação do cidadão, e a pedagógica, das ações educativas. É construído coletivamente e expressa a identidade da escola."
+    ]
+   },
+   {
+    "titulo": "Avaliação da aprendizagem",
+    "paragrafos": [
+     "**Funções.** Diagnóstica (no início), formativa (durante o processo, para reorientar o ensino) e somativa (no fim, classificatória).",
+     "**Luckesi e Hoffmann.** Luckesi defende a avaliação diagnóstica, que investiga a aprendizagem para melhorá-la. Hoffmann propõe a avaliação mediadora, que acompanha e intervém em vez de apenas classificar."
+    ]
+   },
+   {
+    "titulo": "BNCC e interculturalidade",
+    "paragrafos": [
+     "**Competência na BNCC.** Mobilização de conhecimentos, habilidades, atitudes e valores para resolver demandas complexas da vida cotidiana, do exercício da cidadania e do mundo do trabalho.",
+     "**Educação escolar indígena.** A Constituição (arts. 210 e 231) e a LDB (arts. 78 e 79) garantem educação bilíngue e intercultural, com processos próprios de aprendizagem."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "contabilidade-geral",
+  "titulo": "Contabilidade Geral para concursos",
+  "resumo": "Patrimônio, partidas dobradas, escrituração, demonstrações contábeis e índices de análise.",
+  "materia": "contabilidade",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "pc-am-contabilidade",
+   "sefax-ac-contabilidade",
+   "sefax-pa-contabilidade"
+  ],
+  "secoes": [
+   {
+    "titulo": "Patrimônio",
+    "paragrafos": [
+     "**Equação básica.** Ativo são os bens e direitos; passivo, as obrigações; patrimônio líquido é a diferença: PL = A − P. Exemplo: com ativo de 100 e passivo de 70, o PL é 30.",
+     "**Situação líquida.** É positiva quando o ativo supera o passivo, negativa quando é menor (passivo a descoberto) e nula quando são iguais."
+    ]
+   },
+   {
+    "titulo": "Contas e partidas dobradas",
+    "paragrafos": [
+     "**Partidas dobradas.** Todo débito tem crédito de igual valor.",
+     "**Natureza das contas.** Ativo e despesas têm natureza devedora. Passivo, patrimônio líquido e receitas têm natureza credora. A conta aumenta do lado da sua natureza: comprar mercadoria à vista debita estoques e credita caixa."
+    ]
+   },
+   {
+    "titulo": "Escrituração",
+    "paragrafos": [
+     "**Livros.** O diário registra os fatos em ordem cronológica; o razão os organiza por conta. O balancete de verificação confere se a soma dos débitos é igual à dos créditos.",
+     "**Competência e caixa.** No regime de competência, receitas e despesas são reconhecidas quando ocorrem. No de caixa, quando o dinheiro entra ou sai."
+    ]
+   },
+   {
+    "titulo": "Demonstrações contábeis",
+    "paragrafos": [
+     "**Balanço patrimonial.** Mostra a posição em uma data. Ativo e passivo se dividem em circulante e não circulante.",
+     "**Demais demonstrações.** A DRE apura o resultado do período; a DFC mostra os fluxos de caixa; a DMPL, as mudanças no patrimônio líquido. As notas explicativas completam as informações."
+    ]
+   },
+   {
+    "titulo": "Análise",
+    "paragrafos": [
+     "**Índices.** Liquidez (capacidade de pagar), endividamento (dependência de terceiros) e rentabilidade (retorno). O capital de giro se relaciona ao curto prazo.",
+     "**Vertical e horizontal.** A análise vertical compara cada conta com o total do mesmo período. A horizontal compara a mesma conta em períodos diferentes."
+    ]
+   },
+   {
+    "titulo": "Princípios contábeis",
+    "paragrafos": [
+     "**Cuidado com a data da prova.** A lista clássica (entidade, continuidade, oportunidade, registro pelo valor original, competência e prudência) vinha da Resolução CFC 750/1993, já revogada. Ela ainda aparece em provas antigas; hoje a referência é a Estrutura Conceitual (CPC 00)."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-financeiro",
+  "titulo": "Direito Financeiro e Orçamento para concursos",
+  "resumo": "PPA, LDO e LOA, princípios orçamentários, estágios da despesa, créditos adicionais e limites da LRF.",
+  "materia": "direito-financeiro",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "sefax-ac-financeiro",
+   "sefax-pa-financeiro"
+  ],
+  "secoes": [
+   {
+    "titulo": "Leis orçamentárias (art. 165 da Constituição)",
+    "paragrafos": [
+     "**Plano plurianual (PPA).** Fixa diretrizes, objetivos e metas para as despesas de capital e para os programas de duração continuada.",
+     "**Lei de diretrizes orçamentárias (LDO).** Define metas e prioridades, orienta a elaboração da lei orçamentária e trata das alterações na legislação tributária. É a ponte entre o PPA e a LOA.",
+     "**Lei orçamentária anual (LOA).** Reúne o orçamento fiscal, o de investimento das empresas estatais e o da seguridade social.",
+     "**Iniciativa.** As três são leis de iniciativa do Poder Executivo."
+    ]
+   },
+   {
+    "titulo": "Princípios orçamentários",
+    "paragrafos": [
+     "**Os mais cobrados.** Unidade, universalidade, anualidade, exclusividade e equilíbrio.",
+     "**Exclusividade e suas exceções (art. 165, § 8º).** A LOA não traz matéria estranha à previsão da receita e à fixação da despesa. Ela pode, porém, autorizar a abertura de créditos suplementares e a contratação de operações de crédito.",
+     "**Orçamento-programa.** Organiza a despesa por programas, com objetivos e metas."
+    ]
+   },
+   {
+    "titulo": "Receitas e despesas (Lei 4.320/1964)",
+    "paragrafos": [
+     "**Categorias econômicas.** Receitas e despesas se dividem em correntes e de capital (arts. 11 e 12). As contribuições sociais são receita corrente; as operações de crédito, receita de capital.",
+     "**Estágios da despesa.** O empenho cria a obrigação de pagamento (art. 58). A liquidação verifica o direito do credor (art. 63). O pagamento vem por último. É vedada a realização de despesa sem prévio empenho (art. 60).",
+     "**Restos a pagar (art. 36).** São as despesas empenhadas e não pagas até 31 de dezembro. As processadas já foram liquidadas; as não processadas, não."
+    ]
+   },
+   {
+    "titulo": "Créditos adicionais",
+    "paragrafos": [
+     "**Suplementares.** Reforçam dotação que já existe.",
+     "**Especiais.** Atendem despesa sem dotação específica.",
+     "**Extraordinários.** Atendem despesa urgente e imprevisível, como guerra, comoção interna ou calamidade pública.",
+     "**Autorização.** Os suplementares e os especiais dependem de lei e são abertos por decreto do Executivo (art. 42 da Lei 4.320). Os extraordinários dispensam autorização legal prévia; na União, são abertos por medida provisória (art. 167, § 3º, da Constituição)."
+    ]
+   },
+   {
+    "titulo": "Lei de Responsabilidade Fiscal (LC 101/2000)",
+    "paragrafos": [
+     "**O que controla.** Metas fiscais, despesa com pessoal, endividamento e renúncia de receita.",
+     "**Limite de pessoal (art. 19).** Sobre a receita corrente líquida: 50% na União e 60% nos Estados e nos Municípios. Ao passar de 95% do limite, o Poder ou órgão fica proibido de conceder aumento e de criar cargo, entre outras restrições (art. 22, parágrafo único).",
+     "**Renúncia de receita (art. 14).** Exige estimativa do impacto orçamentário e financeiro e a demonstração de que não prejudica as metas fiscais ou medidas de compensação."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-tributario",
+  "titulo": "Direito Tributário e Reforma Tributária para concursos",
+  "resumo": "Tributo e espécies, limitações, obrigação, lançamento, crédito, ICMS e a Reforma Tributária da EC 132/2023.",
+  "materia": "direito-tributario",
+  "atualizadoEm": "2026-12-09",
+  "reune": [
+   "sefax-ac-tributario",
+   "sefax-pa-tributario",
+   "sefax-ac-reforma-tributaria"
+  ],
+  "secoes": [
+   {
+    "titulo": "Tributo e espécies",
+    "paragrafos": [
+     "**Conceito (art. 3º do CTN).** Prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada.",
+     "**Espécies.** O imposto não depende de atividade estatal específica. A taxa vem do exercício do poder de polícia ou de serviço público específico e divisível. A contribuição de melhoria vem da valorização imobiliária causada por obra pública. Completam a lista os empréstimos compulsórios e as contribuições.",
+     "**Competência.** É indelegável. Só se podem delegar as funções de arrecadar, fiscalizar e executar."
+    ]
+   },
+   {
+    "titulo": "Limitações ao poder de tributar (arts. 150 a 152 da Constituição)",
+    "paragrafos": [
+     "**Princípios.** Legalidade, isonomia, irretroatividade, anterioridade anual, noventena e vedação ao confisco. A noventena impede a cobrança antes de 90 dias da publicação da lei que instituiu ou aumentou o tributo.",
+     "**Imunidades.** Recíproca entre os entes; entidades religiosas e templos; partidos políticos, sindicatos de trabalhadores e entidades de educação e de assistência social sem fins lucrativos; livros, jornais, periódicos e o papel destinado à sua impressão."
+    ]
+   },
+   {
+    "titulo": "Obrigação, lançamento e crédito",
+    "paragrafos": [
+     "**Obrigação (art. 113 do CTN).** A principal é pagar tributo ou penalidade pecuniária. A acessória é fazer ou deixar de fazer algo no interesse da fiscalização.",
+     "**Lançamento (arts. 142 a 150).** De ofício, por declaração ou por homologação. No último, o contribuinte apura e antecipa o pagamento, e a autoridade homologa.",
+     "**Decadência e prescrição.** 5 anos para lançar e 5 anos para cobrar.",
+     "**Suspensão do crédito (art. 151).** Moratória, depósito do montante integral, impugnações e recursos administrativos, liminar ou tutela provisória e parcelamento. A LC 236/2026 acrescentou a arbitragem especial tributária, a proposta de transação aceita pela administração, o acordo de mediação e o seguro garantia ou a fiança bancária aceitos em execução fiscal.",
+     "**Exclusão (art. 175).** Isenção e anistia.",
+     "**Extinção (art. 156).** Pagamento, compensação, transação, remissão, prescrição e decadência, entre outras."
+    ]
+   },
+   {
+    "titulo": "ICMS (art. 155, II, da Constituição e LC 87/1996)",
+    "paragrafos": [
+     "**Incidência.** Circulação de mercadorias e serviços de transporte interestadual e intermunicipal e de comunicação.",
+     "**Regras.** É não cumulativo: compensa-se o que foi cobrado nas operações anteriores. Pode ser seletivo, conforme a essencialidade. O Senado fixa as alíquotas interestaduais por resolução."
+    ]
+   },
+   {
+    "titulo": "Reforma Tributária (EC 132/2023)",
+    "paragrafos": [
+     "**IVA dual.** O IBS, de Estados, Distrito Federal e Municípios, substitui o ICMS e o ISS. A CBS, federal, substitui o PIS e a Cofins.",
+     "**Princípios.** O art. 145, § 3º, da Constituição lista simplicidade, transparência, justiça tributária, cooperação e defesa do meio ambiente. O IBS segue ainda a neutralidade (art. 156-A, § 1º). São marcas do novo modelo a não cumulatividade ampla e a cobrança no destino.",
+     "**Baixa renda.** Cesta básica nacional desonerada e devolução de parte do imposto (cashback).",
+     "**Transição.** Os tributos atuais convivem com os novos até a vigência plena do modelo, com fundos de compensação para os entes federados."
+    ]
+   }
+  ]
+ }
+]

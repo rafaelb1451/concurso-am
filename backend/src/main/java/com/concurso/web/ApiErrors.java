@@ -1,10 +1,15 @@
 package com.concurso.web;
 
+import com.concurso.seo.HtmlPaginas;
+import jakarta.servlet.http.HttpServletRequest;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
+import java.nio.charset.StandardCharsets;
 import java.util.Map;
 
 /**
@@ -45,8 +50,16 @@ public class ApiErrors {
                 .body(Map.of("message", "Envie o corpo como application/json."));
     }
 
+    /** Endereco digitado ou link quebrado no navegador mostra a pagina 404 do site; a API segue em JSON. */
     @ExceptionHandler(org.springframework.web.servlet.resource.NoResourceFoundException.class)
-    public ResponseEntity<Map<String, String>> naoEncontrado(Exception ex) {
+    public ResponseEntity<?> naoEncontrado(Exception ex, HttpServletRequest req) {
+        String aceita = req.getHeader(HttpHeaders.ACCEPT);
+        if (aceita != null && aceita.contains(MediaType.TEXT_HTML_VALUE) && !req.getRequestURI().startsWith("/api/")) {
+            return ResponseEntity.status(404)
+                    .contentType(new MediaType(MediaType.TEXT_HTML, StandardCharsets.UTF_8))
+                    .header(HttpHeaders.CACHE_CONTROL, "no-store")
+                    .body(HtmlPaginas.naoEncontrada());
+        }
         return ResponseEntity.status(404).body(Map.of("message", "Recurso não encontrado."));
     }
 

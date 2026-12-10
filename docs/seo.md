@@ -7,14 +7,16 @@ rastrear conteúdo real sem depender da renderização do SPA.
 
 | Rota | Conteúdo | JSON-LD |
 |---|---|---|
-| `/materiais` | hub de materiais por concurso | `CollectionPage` |
-| `/materiais/{slug}` | material completo (lei comentada) | `Article` |
+| `/materiais` | lista: uma página por disciplina + o que é próprio de cada concurso | `CollectionPage` |
+| `/materiais/{slug}` | página da disciplina (`materiais-unificados.json`) ou material do certame | `Article` |
 | `/materias` | matérias com contagem de questões | `CollectionPage` |
 | `/materias/{slug}` | matéria + 2 questões de amostra **sem gabarito** | `CollectionPage` |
 | `/planos` | catálogo de planos e preços | `WebPage` |
 | `/faq` | perguntas frequentes visíveis | `FAQPage` |
+| `/sobre`, `/contato` | institucional | `AboutPage`, `ContactPage` |
+| `/ads.txt` | vendedores de anúncio (vazio até configurar; ver `AUDITORIA_ADSENSE.md`) | — |
 | `/robots.txt` | regras de rastreamento + sitemap | — |
-| `/sitemap.xml` | 53 URLs (5 fixas + 34 materiais + 14 matérias) | — |
+| `/sitemap.xml` | páginas fixas, editais, disciplinas, materiais próprios e matérias | — |
 
 Todas têm `<title>` único, meta description, canonical absoluto, Open Graph e
 Twitter Card. A landing (`frontend/index.html`) recebeu canonical, OG e JSON-LD
@@ -30,7 +32,7 @@ Padrão: `https://qbconcurso.com.br`.
 ```bash
 curl -sI https://qbconcurso.com.br/materiais/lei-4950a-1966 | head -5   # 200 text/html
 curl -s  https://qbconcurso.com.br/robots.txt
-curl -s  https://qbconcurso.com.br/sitemap.xml | grep -c "<loc>"        # 53
+curl -s  https://qbconcurso.com.br/sitemap.xml | grep -c "<loc>"
 curl -s  https://qbconcurso.com.br/materiais/lei-4950a-1966 | grep -E "<title>|<h1>|application/ld\\+json"
 ```
 
@@ -40,6 +42,10 @@ curl -s  https://qbconcurso.com.br/materiais/lei-4950a-1966 | grep -E "<title>|<
 
 ## Decisões
 
+- **Uma página por disciplina.** Cada certame tem, no app, o próprio resumo de Português, Informática etc. No
+  site isso virava dezenas de páginas quase iguais. `materiais-unificados.json` traz o texto único da disciplina, e os
+  endereços listados em `reune` respondem 301 para ela. Material novo de disciplina já unificada: incluir o slug em
+  `reune`. O app não usa esse arquivo.
 - **`/assets/` não está bloqueado no robots.** O prompt pedia bloquear, mas a
   landing é um SPA: sem CSS/JS o Googlebot não renderiza a página. O custo de
   rastrear arquivos com hash é irrelevante.

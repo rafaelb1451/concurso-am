@@ -182,10 +182,17 @@ export default function SiteHeader({
   )
 }
 
+const CONTEUDO = [
+  { href: '/editais', rotulo: 'Editais verticalizados' },
+  { href: '/materiais', rotulo: 'Materiais de estudo' },
+  { href: '/materias', rotulo: 'Questões por matéria' },
+  { href: '/faq', rotulo: 'Perguntas frequentes' },
+]
+
 export function SiteFooter() {
   return (
     <footer className="border-t border-ink-200 bg-surface">
-      <div className="mx-auto grid w-full max-w-6xl gap-6 px-4 py-8 text-[13px] text-ink-600 sm:px-6 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div className="mx-auto grid w-full max-w-6xl gap-6 px-4 py-8 text-[13px] text-ink-600 sm:px-6 sm:grid-cols-2 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2.5">
             <Logo className="h-8 w-8 shrink-0" />
@@ -195,8 +202,23 @@ export function SiteFooter() {
             Questões comentadas, materiais e simulados por certame e banca.
           </p>
         </div>
-        <nav aria-label="Documentos legais" className="flex flex-col">
+        {/* links de verdade (não botões): é por aqui que o buscador chega às páginas de conteúdo */}
+        <nav aria-label="Conteúdo aberto" className="flex flex-col">
+          <span className="mb-1 font-semibold text-ink-900">Conteúdo aberto</span>
+          {CONTEUDO.map((item) => (
+            <a key={item.href} href={item.href} className="inline-flex min-h-11 items-center hover:text-brand-700">
+              {item.rotulo}
+            </a>
+          ))}
+        </nav>
+        <nav aria-label="Institucional" className="flex flex-col">
           <span className="mb-1 font-semibold text-ink-900">Institucional</span>
+          <a href="/sobre" className="inline-flex min-h-11 items-center hover:text-brand-700">
+            Sobre
+          </a>
+          <a href="/contato" className="inline-flex min-h-11 items-center hover:text-brand-700">
+            Contato
+          </a>
           <a href="/termos.html" className="inline-flex min-h-11 items-center hover:text-brand-700">
             Termos de uso
           </a>

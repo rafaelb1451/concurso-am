@@ -30,6 +30,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
                 "concurso.seed.extra-arquivo=",
                 "concurso.seed.certames-arquivo=",
                 "concurso.materiais.arquivo=classpath:materiais-teste.json",
+                "concurso.materiais.unificados=classpath:materiais-unificados-teste.json",
                 "concurso.seo.url=https://qbconcurso.com.br"
         })
 class SeoIntegrationTest {
@@ -54,6 +55,27 @@ class SeoIntegrationTest {
         assertTrue(html.contains("application/ld+json"), "dados estruturados");
         assertTrue(html.contains("\"@type\":\"Article\""), "schema Article");
         assertTrue(html.contains("<meta name=\"robots\" content=\"index,follow"), "indexavel");
+    }
+
+    @Test
+    void materialReunidoRedirecionaParaAPaginaDaDisciplina() throws Exception {
+        HttpResponse<String> antigo = get("/materiais/regimento-interno-crea-am");
+        assertEquals(301, antigo.statusCode());
+        assertEquals("https://qbconcurso.com.br/materiais/engenharia-para-concursos",
+                antigo.headers().firstValue("location").orElse(""));
+
+        HttpResponse<String> pagina = get("/materiais/engenharia-para-concursos");
+        assertEquals(200, pagina.statusCode());
+        assertTrue(pagina.body().contains("<h2>Registro</h2>"));
+        assertTrue(pagina.body().contains("<strong>Conselho.</strong>"));
+        assertTrue(pagina.body().contains("&lt;regional&gt;"), "texto escapado");
+        assertTrue(pagina.body().contains("CREA-AM"), "certames em que a disciplina cai");
+
+        for (String lista : new String[]{"/materiais", "/sitemap.xml", "/materiais/lei-5194-1966"}) {
+            assertFalse(get(lista).body().contains("/materiais/regimento-interno-crea-am"), lista);
+        }
+        assertTrue(get("/materiais").body().contains("/materiais/engenharia-para-concursos"));
+        assertTrue(get("/sitemap.xml").body().contains("/materiais/engenharia-para-concursos"));
     }
 
     @Test
@@ -155,7 +177,46 @@ class SeoIntegrationTest {
 
         assertEquals(200, resposta.statusCode());
         assertTrue(resposta.body().contains("href=\"/materiais/lei-5194-1966\""));
-        assertTrue(resposta.body().contains("href=\"/materiais/regimento-interno-crea-am\""));
+        assertTrue(resposta.body().contains("<h2>Por disciplina</h2>"));
+    }
+
+    @Test
+    void paginasInstitucionaisExistemEEstaoNoRodapeENoSitemap() throws Exception {
+        assertTrue(get("/sobre").body().contains("<h1>Sobre o QB Concurso</h1>"));
+        assertTrue(get("/contato").body().contains("mailto:"));
+        String rodape = get("/materiais/lei-5194-1966").body();
+        String sitemap = get("/sitemap.xml").body();
+        for (String caminho : new String[]{"/sobre", "/contato", "/termos.html", "/privacidade.html"}) {
+            assertTrue(rodape.contains("href=\"" + caminho + "\""), caminho);
+            assertTrue(sitemap.contains("https://qbconcurso.com.br" + caminho + "<"), caminho);
+        }
+    }
+
+    @Test
+    void semConfiguracaoNaoHaNadaDeAnuncio() throws Exception {
+        HttpResponse<String> edital = get("/editais/pc-am");
+        for (String proibido : new String[]{"adsbygoogle", "consentimento", "google-adsense-account", "<!--anuncio"}) {
+            assertFalse(edital.body().contains(proibido), proibido);
+        }
+        assertTrue(edital.headers().firstValue("content-security-policy").isEmpty(), "vale a CSP do Caddy");
+
+        HttpResponse<String> ads = get("/ads.txt");
+        assertEquals(200, ads.statusCode());
+        assertTrue(ads.body().lines().allMatch(l -> l.startsWith("#")), "ads.txt so' com comentario");
+    }
+
+    @Test
+    void enderecoInexistenteMostraPaginaDoSite() throws Exception {
+        HttpResponse<String> resposta = get("/nao-existe-xyz");
+        assertEquals(404, resposta.statusCode());
+        assertTrue(resposta.body().contains("Página não encontrada"));
+        assertTrue(resposta.body().contains("noindex"));
+        assertFalse(resposta.body().contains("Whitelabel"));
+
+        // a API continua em JSON
+        HttpResponse<String> api = get("/api/publico/nao-existe");
+        assertEquals(404, api.statusCode());
+        assertFalse(api.body().contains("<main>"));
     }
 
     private String explicacaoDeLinguaPortuguesa() throws Exception {
@@ -172,7 +233,7 @@ class SeoIntegrationTest {
 
     private HttpResponse<String> get(String caminho) throws Exception {
         HttpRequest request = HttpRequest.newBuilder(URI.create("http://localhost:" + porta + caminho))
-                .header("Accept", "text/html")
+                .header("Accept", "text/html,application/xhtml+xml,*/*;q=0.8") // como um navegador
                 .GET()
                 .build();
         return http.send(request, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));

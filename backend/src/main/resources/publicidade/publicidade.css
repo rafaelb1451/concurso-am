@@ -1,0 +1,17 @@
+main{position:relative}
+.anuncio{display:none;margin:28px 0;text-align:center}
+.com-anuncios .anuncio{display:block}
+.anuncio>span{display:block;font-size:11px;color:var(--sub);margin-bottom:4px}
+.anuncio ins{display:block;min-height:280px}
+.com-anuncios .anuncio-lateral{display:none}
+@media (min-width:1240px){
+.com-anuncios .anuncio-lateral{display:block;position:absolute;top:28px;left:100%;width:160px;margin:0 0 0 12px}
+.anuncio-lateral ins{min-height:600px}
+}
+#consentimento{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid #d6d3d1;box-shadow:0 -6px 24px rgba(22,36,60,.14);padding:16px 20px}
+#consentimento[hidden]{display:none}
+#consentimento>div{max-width:820px;margin:0 auto}
+#consentimento p{margin:0 0 12px;font-size:14px}
+#consentimento strong{display:block;color:var(--ink);font-size:16px}
+#consentimento button{min-height:44px;min-width:132px;padding:8px 18px;margin:0 8px 0 0;border-radius:9px;border:1px solid var(--ink);background:#fff;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.link-botao{background:none;border:0;padding:8px 0;font:inherit;color:var(--sub);text-decoration:underline;cursor:pointer}

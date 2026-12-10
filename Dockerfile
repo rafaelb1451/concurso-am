@@ -7,6 +7,9 @@ COPY frontend/ ./
 # o Client ID do Google precisa existir em tempo de build (Vite o inlina no bundle)
 ARG VITE_GOOGLE_CLIENT_ID=""
 ENV VITE_GOOGLE_CLIENT_ID=$VITE_GOOGLE_CLIENT_ID
+# verificação do site no AdSense (meta tag na home); vazio = não insere
+ARG VITE_ADSENSE_PUBLISHER_ID=""
+ENV VITE_ADSENSE_PUBLISHER_ID=$VITE_ADSENSE_PUBLISHER_ID
 RUN npm run build
 
 # ---------- 2) backend (com o front embutido) ----------
