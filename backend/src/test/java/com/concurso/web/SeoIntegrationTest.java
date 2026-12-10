@@ -116,6 +116,8 @@ class SeoIntegrationTest {
         String html = resposta.body();
         assertTrue(html.contains("<h1>Língua Portuguesa</h1>"));
         assertTrue(html.contains("alternativas"), "amostra de alternativas");
+        assertTrue(html.contains("O que mais cai em Língua Portuguesa"), "assuntos mais cobrados");
+        assertTrue(html.contains("Assuntos e quantidade de questões"), "lista de assuntos");
 
         String explicacao = explicacaoDeLinguaPortuguesa();
         assertFalse(html.contains(explicacao.substring(0, 40)),
@@ -182,7 +184,10 @@ class SeoIntegrationTest {
 
     @Test
     void paginasInstitucionaisExistemEEstaoNoRodapeENoSitemap() throws Exception {
-        assertTrue(get("/sobre").body().contains("<h1>Sobre o QB Concurso</h1>"));
+        String sobre = get("/sobre").body();
+        assertTrue(sobre.contains("<h1>Sobre o QB Concurso</h1>"));
+        assertTrue(sobre.contains("inteligência artificial"), "declara o uso de IA na redação");
+        assertTrue(sobre.contains("CNPJ"), "identifica a empresa responsável");
         assertTrue(get("/contato").body().contains("mailto:"));
         String rodape = get("/materiais/lei-5194-1966").body();
         String sitemap = get("/sitemap.xml").body();

@@ -1,0 +1,107 @@
+[
+ {
+  "h": "ec5abad183afd7d0c781319d6b354951",
+  "c": 2,
+  "e": "Gabarito: C. A condicional \"se P, então Q\" equivale à contrapositiva \"se não Q, então não P\". Com P = é domingo e Q = acordo às 9 horas, fica: se eu não acordo às 9h, não é domingo. Negar as duas partes sem inverter a ordem (opção B) ou só inverter sem negar (opção D) são erros comuns: nenhuma dessas frases tem o mesmo valor lógico da original."
+ },
+ {
+  "h": "32930d4bfe8c0f5212b23fcd78d66533",
+  "c": 0,
+  "e": "Gabarito: A. Prata são 50% e d'água 30%, e por isso as bananas-ouro são 20% do total x. Depois de retirar 5 bananas, sendo 2 ouro, sobram x - 5 no cesto e 0,2x - 2 ouro. A equação é 0,2x - 2 = 0,16(x - 5), ou seja, 0,04x = 1,2, e x = 30. Conferindo: havia 6 ouro, restaram 4 em 25 bananas, o que dá 16%."
+ },
+ {
+  "h": "2179c00866bbbf7aa96d090f9fc625ba",
+  "c": 0,
+  "e": "Gabarito: A. Deslocar no eixo x muda a primeira coordenada, e no eixo y, a segunda. Saindo de (2,1): 4 unidades no sentido positivo de x levam a (6,1); 3 unidades no sentido positivo de y levam a (6,4); 2 unidades no sentido negativo de x levam a (4,4). O erro comum é somar o último deslocamento em vez de subtrair, o que daria (8,4)."
+ },
+ {
+  "h": "fce2e0c8fee23d87033100084983b0d7",
+  "c": 3,
+  "e": "Gabarito: D. O gabarito supõe que o 1 tem metade da probabilidade de cada um dos outros resultados (2, 3, 4 e 5). Chame P(1) de p: os quatro valem 2p cada, e P(6) é 3p. Como a soma é 1, p + 8p + 3p = 12p = 1, e p = 1/12. Logo, P(6) = 3/12 = 1/4. O enunciado diz \"todos os demais\", redação pouco clara, mas só essa leitura leva a uma das opções."
+ },
+ {
+  "h": "96265f092088397d1fc4e9609c130491",
+  "c": 1,
+  "e": "Gabarito: B. A soma dos ângulos internos de um triângulo é 180 graus: A + B + C = 180. O enunciado diz que B + C = 2A. Substituindo, A + 2A = 180, ou seja, 3A = 180, e A = 60 graus. Não é preciso saber o valor de B e de C separadamente: basta que os dois juntos somem 120 graus."
+ },
+ {
+  "h": "e55bffe83e98528a0a958f288ff53a67",
+  "c": 3,
+  "e": "Gabarito: D. O art. 210 da Constituição trata só do ensino fundamental: conteúdos mínimos (caput), ensino religioso facultativo (§ 1º) e uso da língua portuguesa, assegurada às comunidades indígenas a utilização de suas línguas maternas (§ 2º). Não há nele regra que estenda essas disposições ao ensino médio, e por isso essa é a afirmativa incorreta."
+ },
+ {
+  "h": "27ae97fd83fc96ebeaa2c4f6256ea171",
+  "c": 1,
+  "e": "Gabarito: B. Os currículos devem abranger, obrigatoriamente, o estudo da língua portuguesa e da matemática, o conhecimento do mundo físico e natural e da realidade social e política, especialmente do Brasil (LDB, art. 26, § 1º). As outras opções trocam palavras do texto: \"ambiental\", \"socioeconômica\" e \"biológico\" não aparecem. É questão de letra da lei."
+ },
+ {
+  "h": "8c8dcd59de60c708a6471bfd688ffc9b",
+  "c": 3,
+  "e": "Gabarito: D. O conteúdo inclui o estudo da história da África e dos africanos, a luta dos negros e dos povos indígenas no Brasil, a cultura negra e indígena brasileira e o negro e o índio na formação da sociedade nacional, resgatando suas contribuições nas áreas social, econômica e política (LDB, art. 26-A, § 1º). Os três itens reproduzem o texto legal."
+ },
+ {
+  "h": "683f51d73bc78d818a1ccdeadb3d030e",
+  "c": 2,
+  "e": "Gabarito: C. Somando com a mesma unidade: 30 segundos são 0,5 minuto. Assim, 3,4 + 2,5 + 1,3 + 0,5 = 7,7 minutos. A parte decimal precisa virar segundos: 0,7 x 60 = 42. O total é 7 minutos e 42 segundos. A armadilha é ler 7,7 minutos como 7 minutos e 70 segundos, ou como 7 minutos e 7 segundos."
+ },
+ {
+  "h": "6ba1876a3ff84e1defeaf21d81459b75",
+  "c": 2,
+  "e": "Gabarito: C. Os lançamentos são independentes: a moeda não guarda memória do resultado anterior. Ter dado cara não aumenta nem diminui a chance de sair coroa, que continua 0,5, ou seja, 1/2. O valor 1/4 seria a probabilidade de uma sequência completa de dois lançamentos, como cara e depois coroa, antes de qualquer um deles, e não é isso que se pergunta."
+ },
+ {
+  "h": "960778ee8c6bc51f63b0bbc80b5a5890",
+  "c": 0,
+  "e": "Gabarito: A. Se CD = 2AD, então AC = 3AD; se BE = 2AE, então AB = 3AE. Os triângulos ABC e ADE têm o mesmo ângulo em A e lados proporcionais: são semelhantes, com razão 3. A razão entre as áreas é o quadrado da razão entre os lados: 3 ao quadrado = 9. O erro comum é usar 2 como razão, confundindo a parte com o lado inteiro."
+ },
+ {
+  "h": "5008d48ee7de8ec8b45f7afda3b374fd",
+  "c": 1,
+  "e": "Gabarito: B. Os Estados e o Distrito Federal atuarão prioritariamente no ensino fundamental e médio (CF, art. 211, § 3º), e a opção omitiu o médio. As demais repetem o texto: Municípios no ensino fundamental e na educação infantil (§ 2º), União organizando o sistema federal e o dos Territórios (§ 1º) e prioridade ao ensino regular (§ 5º)."
+ },
+ {
+  "h": "bfd72230e9472492c138931bd9524502",
+  "c": 2,
+  "e": "Gabarito: C. O ensino sobre história e cultura afro-brasileira é obrigatório, e não opcional, nos estabelecimentos de ensino fundamental e médio, oficiais e particulares: a primeira é falsa. As outras reproduzem os §§ 1º e 2º do art. 26-A da LDB, incluído pela Lei 10.639/2003. A Lei 11.645/2008 ampliou o tema para incluir a história e a cultura indígena."
+ },
+ {
+  "h": "6faf6d282b370ed0e3054f3cd072e5e2",
+  "c": 3,
+  "e": "Gabarito: D. A Base Nacional Comum Curricular articula as competências do ensino médio com as gerais da educação básica e com o que se aprendeu no fundamental (I). Em Linguagens, o foco é ampliar autonomia, protagonismo e autoria (II). Em Ciências Humanas, com Filosofia e Sociologia, aprofunda-se a base conceitual e a argumentação (III). Todas estão corretas."
+ },
+ {
+  "h": "22020415e9f98bbfa9238ae5b79b146b",
+  "c": 0,
+  "e": "Gabarito: A. Aos Estados cabe assegurar o ensino fundamental e oferecer, com prioridade, o ensino médio a todos que o demandarem, respeitado o art. 38, que trata dos cursos e exames supletivos (LDB, art. 10, VI). Repare nos verbos: assegurar é para o fundamental, e a prioridade é do médio. A educação infantil é incumbência dos Municípios (art. 11, V)."
+ },
+ {
+  "h": "6114ab9cfbd97453cc5ff734c1ed5c47",
+  "c": 1,
+  "e": "Gabarito: B. A distância de A(0,7) a B(3,3) é a raiz de 3 ao quadrado mais 4 ao quadrado, ou seja, a raiz de 25, que é 5. A e C têm a mesma segunda coordenada, 7, e a distância entre eles é o módulo de m. Para ser igual a 5, m vale 5 ou -5. Entre as opções, só aparece 5, e por isso o enunciado diz \"pode ser\"."
+ },
+ {
+  "h": "8679c83e8ab6ad8ec67dff2fb13473cc",
+  "c": 3,
+  "e": "Gabarito: D. O preço a prazo é o valor indicado com 10% de acréscimo: 264 = 1,10 x V, e V = 240 reais. À vista há 5% de desconto sobre o valor indicado: 0,95 x 240 = 228 reais. O erro comum é aplicar os descontos sobre os 264 reais: tirar 10% e depois 5% desse valor dá 225,72, que aparece como distrator."
+ },
+ {
+  "h": "c6d40f091b20881fc9d34e548db415e9",
+  "c": 1,
+  "e": "Gabarito: B. Escreva N = 7a + 2 e M = 7b + 5. Então N - M = 7(a - b) - 3. O resto de uma divisão não pode ser negativo: somando 7, -3 vira 4. Teste com números: N = 9 (resto 2) e M = 5 (resto 5) dão 9 - 5 = 4, que dividido por 7 deixa resto 4. A resposta 3 surge de quem faz 5 - 2 e ignora o sinal."
+ },
+ {
+  "h": "5d3e1fd773d162a716eb696560106cd6",
+  "c": 1,
+  "e": "Gabarito: B. O ensino fundamental regular será ministrado em língua portuguesa, assegurada às comunidades indígenas também a utilização de suas línguas maternas e processos próprios de aprendizagem (CF, art. 210, § 2º). O ensino religioso é de matrícula facultativa, nos horários normais, e não especiais (§ 1º). A Constituição não dá os conteúdos mínimos só aos municípios."
+ },
+ {
+  "h": "82d9708de8d077a8b4e7848a57deff4c",
+  "c": 3,
+  "e": "Gabarito: D. As instituições de ensino se classificam em públicas, privadas e comunitárias (LDB, art. 19, I a III). As privadas e as comunitárias podem qualificar-se como confessionais (§ 1º) e ser certificadas como filantrópicas, na forma da lei (§ 2º). Não podem qualificar-se como públicas: estas são criadas, mantidas e administradas pelo Poder Público."
+ },
+ {
+  "h": "1aa10b512be01518d1c895a04ff62f4d",
+  "c": 2,
+  "e": "Gabarito: C. Os conteúdos serão ministrados no âmbito de todo o currículo escolar, em especial nas áreas de educação artística e de literatura e história brasileiras (LDB, art. 26-A, § 2º, com a redação da Lei 11.645/2008). A geografia não aparece no texto, e é essa a troca feita nas outras opções. O tema atravessa todas as disciplinas, e não só essas três."
+ }
+]

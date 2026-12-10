@@ -124,6 +124,23 @@ public class SeoService {
         return s;
     }
 
+    /** Assuntos de uma matéria com a quantidade de questões de cada um, do mais cobrado ao menos. */
+    @Transactional(readOnly = true)
+    public List<Assunto> assuntos(String materia) {
+        Map<String, Long> porAssunto = new LinkedHashMap<>();
+        for (QuestionRepository.TopicCount linha : questoes.findTopicCounts(null, null)) {
+            if (linha.getMateria().equals(materia) && linha.getAssunto() != null
+                    && !linha.getAssunto().isBlank()) {
+                porAssunto.merge(linha.getAssunto().strip(), linha.getTotal(), Long::sum);
+            }
+        }
+        return porAssunto.entrySet().stream()
+                .map(e -> new Assunto(e.getKey(), e.getValue()))
+                .sorted(Comparator.comparingLong(Assunto::questoes).reversed()
+                        .thenComparing(Assunto::nome))
+                .toList();
+    }
+
     /** Amostra sem gabarito: enunciado e alternativas apenas. */
     @Transactional(readOnly = true)
     public List<Amostra> amostras(String materia, int limite) {
@@ -144,6 +161,9 @@ public class SeoService {
     }
 
     public record Materia(String nome, String slug, long questoes) {
+    }
+
+    public record Assunto(String nome, long questoes) {
     }
 
     public record Amostra(String enunciado, List<String> alternativas, String banca,

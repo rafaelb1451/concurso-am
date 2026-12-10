@@ -306,7 +306,29 @@ public class SeoController {
         corpo.append("<p class=\"sub\">").append(m.questoes())
                 .append(" questões no banco, de provas oficiais e autorais, com comentário.</p>");
 
-        List<SeoService.Amostra> amostras = seo.amostras(m.nome(), 2);
+        List<SeoService.Assunto> assuntos = seo.assuntos(m.nome());
+        if (!assuntos.isEmpty()) {
+            corpo.append("<h2>O que mais cai em ").append(h(m.nome())).append("</h2>");
+            corpo.append("<p>O banco reúne questões de ").append(assuntos.size())
+                    .append(assuntos.size() == 1 ? " assunto" : " assuntos")
+                    .append(" desta matéria. Os mais cobrados são ");
+            int destaque = Math.min(3, assuntos.size());
+            for (int i = 0; i < destaque; i++) {
+                corpo.append(i > 0 ? (i == destaque - 1 ? " e " : ", ") : "")
+                        .append(h(assuntos.get(i).nome())).append(" (")
+                        .append(assuntos.get(i).questoes()).append(")");
+            }
+            corpo.append(". Estudar primeiro o que a banca mais repete rende mais por hora de estudo; "
+                    + "o cronograma da plataforma faz essa ordem por você.</p>");
+            corpo.append("<h2>Assuntos e quantidade de questões</h2><ul class=\"lista\">");
+            for (SeoService.Assunto a : assuntos.stream().limit(15).toList()) {
+                corpo.append("<li>").append(h(a.nome())).append("<span>").append(a.questoes())
+                        .append(a.questoes() == 1 ? " questão" : " questões").append("</span></li>");
+            }
+            corpo.append("</ul>");
+        }
+
+        List<SeoService.Amostra> amostras = seo.amostras(m.nome(), 4);
         if (!amostras.isEmpty()) {
             corpo.append("<h2>Amostra de questões</h2>");
             for (SeoService.Amostra a : amostras) {
@@ -522,8 +544,8 @@ public class SeoController {
     private static final String FORNECEDOR = "<p><strong>QB Concurso</strong><br>CNPJ 70.349.443/0001-78<br>"
             + "Rua Raul de Azevedo, 180, Santo Antônio<br>Manaus/AM, CEP 69029-080</p>";
 
-    // TODO: revisar com responsável jurídico/negócio: nome e qualificação de quem responde pelo
-    // conteúdo, e se a página deve declarar o uso de IA na redação dos comentários. Não inventar.
+    // Autoria: o site não nomeia uma pessoa, e a página diz isso com clareza (a empresa responde pelo conteúdo).
+    // Se o responsável técnico quiser aparecer com nome e formação, acrescentar em "Quem é o responsável".
     @GetMapping(value = "/sobre", produces = MediaType.TEXT_HTML_VALUE)
     public ResponseEntity<String> sobre() {
         String corpo = migalha(List.of(new String[]{"Início", "/"}, new String[]{"Sobre", "/sobre"}))
@@ -543,6 +565,14 @@ public class SeoController {
                 <p>As questões de prova vêm de cadernos e gabaritos publicados pelas bancas e aparecem com banca, ano
                 e órgão. As questões criadas pela plataforma são sempre marcadas como “Autoral”. Os materiais são
                 resumos de apoio: não substituem a lei nem o edital, que prevalecem em caso de diferença.</p>
+                <h2>Como o conteúdo é produzido e revisado</h2>
+                <p>Os comentários das questões, os materiais e os editais verticalizados são redigidos com apoio de
+                ferramentas de inteligência artificial e conferidos pela equipe do QB Concurso. A conferência usa o
+                texto oficial da norma (artigo, parágrafo e inciso), o gabarito publicado pela banca e, nas contas,
+                o cálculo refeito. Quando uma lei ou uma decisão dos tribunais muda e a resposta deixa de valer, a
+                questão é corrigida ou tirada do ar. Mesmo assim, pode haver erro: confira a lei e o edital antes
+                de prova, e avise-nos pelo botão “Reportar erro”.</p>
+                <p>Nenhum texto garante aprovação, e nada aqui é consultoria jurídica.</p>
                 <h2>Como tratamos erros</h2>
                 <p>Toda questão tem o botão “Reportar erro”. O aviso entra na fila de revisão, e a questão é corrigida
                 ou sai do ar. Para os materiais, use a página de <a href="/contato">contato</a>.</p>
@@ -550,6 +580,8 @@ public class SeoController {
                 <p>Pelos <a href="/planos">planos pagos</a>. As páginas abertas de conteúdo também podem exibir
                 publicidade, sempre identificada e só com a sua autorização. Anunciantes não interferem no conteúdo.</p>
                 <h2>Quem é o responsável</h2>
+                <p>O site é mantido pela empresa abaixo, que responde pelo conteúdo publicado e atende as
+                solicitações pelo e-mail de <a href="/contato">contato</a>.</p>
                 """ + FORNECEDOR;
         String jsonLd = json(mapa(
                 "@context", "https://schema.org",

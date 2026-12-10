@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Cadernos de professor (FGV): SEDUC-MT 2025, SEDUC-SP 2026 e SEE-MG 2023, baixados em 09/12/2026
+# de conhecimento.fgv.br (tipo 1 + gabarito definitivo; o nome do PDF leva mt25--, sp26-- ou mg23--).
+# Uso: tools/extrair/docencia-2026-12.sh <pasta-com-os-pdfs> <pasta-de-saida>
+# Depois: python3 tools/extrair/docencia-montar.py lote.json <pasta-de-saida>  e  anexar-lote.mjs
+set -uo pipefail
+P="$1"; O="$2"; F="$(dirname "$0")/fgv-caderno.py"
+r(){ # saida caderno gab secao orgao ano cargo conc
+ echo "--- $1"; python3 "$F" --caderno $P/$2 --gabarito $P/$3 --secao "$4" --orgao "$5" --ano $6 --cargo "$7" --concurso $8 --so-declarados --rodape "SECRETARIA DA EDUCAÇÃO DO ESTADO DE SÃO PAULO" --rodape "SECRETARIA DE ESTADO DE EDUCAÇÃO DE MINAS GERAIS" --rodape "GOVERNO DE MATO GROSSO" ${9:-} ${10:-} --rodape-re "\W*SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTÃO.*" --rodape-re "PROFESSOR DE ENSINO FUNDAMENTAL.*" --rodape-re "Professor de Educação Básica \(PEB\).*|Analista Educacional \(ANE\).*|Especialista em Educação Básica \(EEB\).*" --rodape-re "CONCURSO PÚBLICO PARA O CARGO DE.*|PEB-.*|AÇÃO BÁSICA|FGV Conhecimento|Habilidade.*|.{0,60}– (MANHÃ|TARDE)|Conhecimento Pedagógico de Conteúdo" --saida $O/$1.json 2>&1 | cut -c1-400; }
+for x in "biologiapeb002 Biologia" "filosofiapeb005 Filosofia" "fisicapeb006 Física" "geografiapeb007 Geografia" "historiapeb008 História" "inglespeb009 Língua_estrangeira_-_Inglês" "quimicapeb012 Química" "sociologiapeb013 Sociologia"; do set -- $x; n=${2//_/ }
+ r mt-$1 mt25--peb-$1-tipo-1.pdf mt25--gabarito-definitivo-seduc-mt.pdf "Professor de Educação Básica - $n - 1" SEDUC-MT 2025 "Professor de Educação Básica — ${n/Língua estrangeira - /}" SEDUC-MT $( [ $1 = quimicapeb012 ] && echo --ate 46); done
+for x in "biologia-cns102 Biologia" "educacao-especial-cns108 Educação_Especial" "filosofia-cns107 Filosofia" "fisica-cns202 Física" "geografia-cns203 Geografia" "historia-cns103 História" "ingles-cns204 Inglês" "quimica-cns205 Química" "sociologia-cns206 Sociologia"; do set -- $x; n=${2//_/ }
+ r sp-$1 sp26--professor-de-ensino-fundamental-e-ensino-medio-$1-tipo-1.pdf sp26--gabarito-defintivo-seduc-sp-educacao-basica.pdf "Professor – $n - 1" SEDUC-SP 2026 "Professor — $n" SEDUC-SP; done
+G1=mg23--seplag-mg-gabarito-definitivo-22.10_451668415486461.pdf; G2=mg23--seduc-mg-2023-gabarito-definitivo-prova-29102023_451668415486461.pdf
+for x in "cns102-professor-de-educacao-basica-peb-biologia-e-cienciascns102 Biologia/Ciências" "cns105-professor-de-educacao-basica-peb-filosofiacns105 Filosofia" "cns106-professor-de-educacao-basica-peb-fisicacns106 Física" "cns107-professor-de-educacao-basica-peb-geografiacns107 Geografia" "cns108-professor-de-educacao-basica-peb-historiacns108 História" "cns109-professor-de-educacao-basica-peb-lingua-inglesacns109 Língua_Inglesa" "cns112-professor-de-educacao-basica-peb-quimicacns112 Química" "cns113-professor-de-educacao-basica-peb-sociologiacns113 Sociologia" "cns114-professor-de-educacao-basica-peb-educacao-especialcns114 Educação_Especial"; do set -- $x; n=${2//_/ }
+ r mg-${1:0:6} mg23--$1-tipo-1.pdf $G1 "Professor de Educação Básica (PEB) - $n - TIPO 1" SEE-MG 2023 "Professor de Educação Básica — $n" SEE-MG --alternativas 4; done
+r mg-cns201 mg23--cns201-especialista-em-educacao-basica-eeb-supervisor-pedagogico-e-orientador-educacionalcns201-tipo-1.pdf $G1 "Especialista em Educação Básica (EEB)" SEE-MG 2023 "Especialista em Educação Básica" SEE-MG --alternativas 4
+r mg-cns202 mg23--cns202-analista-educacional-ane-inspetor-escolarcns202-tipo-1.pdf $G1 "Analista Educacional (ANE) - Inspetor Escolar - TIPO 1" SEE-MG 2023 "Analista Educacional — Inspetor Escolar" SEE-MG --alternativas 4
+r mg-cns302 mg23--cns302-analista-educacional-ane-tecnico-pedagogicocns302-tipo-1.pdf $G2 "Analista Educacional (ANE) - Técnico-Pedagógico - TIPO 1" SEE-MG 2023 "Analista Educacional — Técnico-Pedagógico" SEE-MG --alternativas 4

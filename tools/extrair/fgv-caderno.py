@@ -62,6 +62,15 @@ def caderno_texto(caminho):
     return '\n'.join(partes)
 
 
+def limpa_docencia(texto):
+    """Cadernos de professor (MT 2025, MG 2023): código do item depois do número ("12 (M1CDGP0402_02)"),
+    "Módulo I/II" como cabeçalho e prova discursiva no fim."""
+    texto = re.split(r'\nM[óo]dulo III ', texto)[0]
+    texto = re.sub(r'(?m)^(\d{1,2}) \([A-Z0-9]{8,}_\d+\)', r'\1\n', texto)
+    texto = re.sub(r'(?mi)^m[óo]dulo I\b.*$', 'Conhecimentos Gerais', texto)
+    return re.sub(r'(?mi)^m[óo]dulo II\b.*$', 'Conhecimentos Específicos', texto)
+
+
 def gabarito(texto, secao):
     """Bloco do gabarito (texto em -layout) cujo título começa com `secao`.
 
@@ -98,6 +107,42 @@ def titulo(l):
     pequenas = {'de', 'da', 'do', 'das', 'dos', 'e', 'a', 'o', 'em', 'à'}
     ps = l.lower().split()
     return ' '.join(p if (k and p in pequenas) else p[:1].upper() + p[1:] for k, p in enumerate(ps))
+
+
+INSTRUCAO = re.compile(
+    r'(?:pr[óo]ximas|[àa]s|as) (?:pr[óo]ximas )?(duas|tr[êe]s|quatro|cinco) (?:pr[óo]ximas )?quest[õo]es|pr[óo]ximas (duas|tr[êe]s) quest|'
+    r'QUESTIONS (\d+) TO (\d+)|ANSWER THE (\w+) QUESTIONS', re.I)
+QUANTAS = {'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'duas': 2, 'três': 3, 'tres': 3, 'quatro': 4, 'cinco': 5}
+
+
+def compartilhados(texto, rodapes):
+    """{n: texto} dos blocos com alcance declarado ("...responder às próximas duas questões", "QUESTIONS 35 TO 40").
+
+    O parágrafo da instrução e o que vem até o número da primeira questão valem para todas do alcance."""
+    linhas = [l.strip().replace('\f', '') for l in texto.splitlines()]
+    out = {}
+    for i, l in enumerate(linhas):
+        m = INSTRUCAO.search(l) or (INSTRUCAO.search(l + ' ' + linhas[i + 1]) if i + 1 < len(linhas) and l
+                                    and not INSTRUCAO.search(linhas[i + 1]) else None)
+        if not m:
+            continue
+        ini = i
+        while ini and linhas[ini - 1] and not re.match(r'^\(?[A-E]\)|^em [A-ZÀ-Ö]\w+$|^Conhec|.*[.)]$', linhas[ini - 1]):
+            ini -= 1
+        fim = next((j for j in range(i + 1, min(i + 160, len(linhas))) if re.fullmatch(r'\d{1,2}', linhas[j])
+                    and (not m.group(3) or linhas[j] == m.group(3))
+                    and not any(OPCAO.match(x) for x in linhas[i:j])), None)
+        if fim is None:
+            continue
+        n = int(linhas[fim])
+        qtd = int(m.group(4)) - int(m.group(3)) + 1 if m.group(3) else (
+            int(m.group(5)) if (m.group(5) or '').isdigit() else QUANTAS[(m.group(1) or m.group(2) or m.group(5)).lower()])
+        base = ' '.join(x for x in linhas[ini:fim] if not eh_lixo(x, rodapes))
+        base = re.sub(r'^(em [A-Z]\w+|Especializado \([^)]*\)|Língua Portuguesa)\s+', '', base)
+        base = re.sub(r'^[^.:]{0,160}?(?:quest[õo]es(?: a seguir)?|questions(?: that follow| \d+ to \d+))(?:,? (?:tratam|referem-se)[^.:]*)?\s*[.:]?\s*', '', base, flags=re.I)
+        for k in range(n, n + qtd):
+            out[k] = base
+    return out
 
 
 def eh_lixo(l, rodapes):
@@ -221,24 +266,33 @@ def main():
     ap.add_argument('--concurso', required=True)
     ap.add_argument('--total', type=int, help='quantidade de questões (padrão: a do gabarito)')
     ap.add_argument('--rodape', action='append', default=[], help='linha de rodapé/cabeçalho a descartar')
+    ap.add_argument('--so-declarados', action='store_true',
+                    help='texto-base só quando o caderno diz a que questões ele serve')
+    ap.add_argument('--ate', type=int, help='usa só as N primeiras questões (extração quebra depois delas)')
+    ap.add_argument('--rodape-re', action='append', default=[], help='o mesmo, por expressão regular (linha inteira)')
     ap.add_argument('--alternativas', type=int, default=5, choices=(4, 5))
     ap.add_argument('--saida', required=True)
     a = ap.parse_args()
     global LETRAS
     LETRAS = 'ABCDE'[:a.alternativas]
 
-    txt = caderno_texto(a.caderno)
+    txt = limpa_docencia(caderno_texto(a.caderno))
+    for padrao in a.rodape_re:
+        txt = re.sub(rf'(?m)^[^\S\n]*(?:{padrao})[^\S\n]*$', '', txt)
     rodapes = set(a.rodape) | {'FGV CONHECIMENTO', 'FGV'}
     qs, divergencias = questoes(txt, rodapes)
+    if a.ate:  # bloco quebrado no fim do caderno: aproveita só o trecho conferido
+        qs, divergencias = qs[:a.ate], [d for d in divergencias if d[0] <= a.ate]
     if divergencias:
         print(f'número impresso diferente da ordem (esperado, impresso): {divergencias[:10]}', file=sys.stderr)
         sys.exit(1)
     gab = gabarito(pdf_texto(a.gabarito, layout=True), a.secao)
-    a.total = a.total or max(gab)
+    a.total = a.ate or a.total or max(gab)
     if len(qs) != a.total:
         print(f'ATENÇÃO: {len(qs)} blocos (A)–(E) encontrados, esperado {a.total}', file=sys.stderr)
         sys.exit(1)
     saida, fora = [], {'anulada': [], 'imagem': []}
+    comp = compartilhados(txt, rodapes)
     todas = []  # inclusive anuladas e com figura: usado por conferir-gabarito.mjs
     for n, q in enumerate(qs, start=1):
         r = gab.get(n)
@@ -251,14 +305,19 @@ def main():
             fora['anulada'].append(n)
             continue
         enun = q['enun']
+        if n in comp:  # o trecho pode ter vindo grudado no enunciado da primeira do bloco
+            corte = enun.find(comp[n][-40:])
+            enun = enun[corte + 40:].strip() if corte >= 0 else enun
         if any(not q['opcoes'][x].strip() for x in LETRAS) or len(enun.strip()) < 15:
             fora['imagem'].append(n)  # alternativa/enunciado vazio: era fórmula ou imagem no PDF
             continue
-        if DEPENDE_DE_IMAGEM.search(enun + ' ' + ' '.join(q['opcoes'].values())) and \
-                re.search(r'(a seguir|abaixo|apresentad[oa]|mostrad[oa]|ilustrad[oa])', enun, re.I):
+        if DEPENDE_DE_IMAGEM.search(comp.get(n, '') + ' ' + enun + ' ' + ' '.join(q['opcoes'].values())) and \
+                re.search(r'(a seguir|abaixo|apresentad[oa]|mostrad[oa]|ilustrad[oa])', comp.get(n, '') + ' ' + enun, re.I):
             fora['imagem'].append(n)
             continue
-        if q['texto_base'] and re.search(r'\btexto\b|“', enun):
+        if n in comp:
+            enun = comp[n] + '\n\n' + enun
+        elif q['texto_base'] and not a.so_declarados and re.search(r'\btexto\b|“', enun):
             enun = q['texto_base'] + '\n\n' + enun
         saida.append({
             'materia': q['materia'], 'assunto': '', 'origem': 'PROVA', 'banca': 'FGV',

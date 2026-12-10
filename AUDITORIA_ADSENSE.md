@@ -21,7 +21,7 @@ a aprovação, que depende da avaliação do Google.
 |---|---|---|
 | 1 | Materiais curtos: a mediana era de 104 palavras, com 264 de 269 abaixo de 300 | Corrigido: mediana de 507 palavras; a menor das 115 tem 285 |
 | 2 | Materiais repetidos: 81 páginas eram quase iguais a outra (mais de 50% do texto) | Corrigido: 173 endereços viraram 19 páginas, com 301 |
-| 3 | Páginas de matéria com 2 questões sem gabarito; 37 de 60 com menos de 300 palavras | **Aberto** — decisão de produto |
+| 3 | Páginas de matéria com 2 questões sem gabarito; 37 de 60 com menos de 300 palavras | Corrigido em 10/12/2026: cada página traz assuntos mais cobrados, lista de assuntos com contagem e 4 questões de amostra (sem gabarito, como manda o produto). 59 de 60 passam de 300 palavras; só `historia-e-geografia-do-tocantins` tem 235 |
 | 4 | Política de privacidade negava publicidade e descrevia errado a sessão | Corrigido; falta revisão jurídica |
 | 5 | Sem consentimento de cookies e sem `ads.txt` | Corrigido |
 | 6 | CSP impedia o AdSense | Corrigido só nas páginas com anúncio |
@@ -35,8 +35,8 @@ a aprovação, que depende da avaliação do Google.
 | Originalidade e profundidade | Conforme | Uma página por disciplina (`materiais-unificados.json`) e materiais próprios refeitos com base em lei e edital | Rever os guias quando sair edital novo |
 | Títulos duplicados | Conforme (código) | 109 páginas dividiam o título; agora ele leva o certame | — |
 | Título "comentada" em resumo curto | Conforme (código) | `SeoController.material` | — |
-| Autoria e qualificação (EEAT) | Requer melhoria | Nenhuma pessoa identificada; autor é só a organização | Informar responsável e qualificação em `/sobre` |
-| Uso de IA na redação | Requer melhoria | Só o tutor de IA é declarado | Decidir se `/sobre` informa como os comentários são feitos |
+| Autoria e qualificação (EEAT) | Parcial | `/sobre` identifica a empresa (CNPJ, endereço, e-mail) como responsável; nenhuma pessoa é nomeada | Se houver um responsável técnico com formação, nomear em `/sobre` |
+| Uso de IA na redação | Conforme | `/sobre` declara o uso de IA na redação e como o conteúdo é conferido | Manter igual à prática real |
 | Fontes | Conforme | Materiais mostram a fonte; questões mostram banca, ano e órgão | — |
 | Conteúdo proibido ou restrito | Requer melhoria | Crimes, drogas e armas aparecem em contexto jurídico e educativo. Não houve leitura questão a questão | Olhar por amostragem as páginas de matéria penal |
 | Direitos autorais | Requer melhoria | Provas oficiais reproduzidas; termos (seção 5) tratam do tema | Validar com jurídico; `/contato` aceita reclamações |
@@ -129,7 +129,7 @@ variables → Actions → Variables). É opcional, porque o `ads.txt` também ve
 1. [x] Fazer o deploy (10/12/2026). O `Caddyfile` mudou, e o deploy não recarrega o Caddy. Na VM:
    `docker compose up -d --force-recreate caddy`
 2. [ ] Criar a conta no AdSense e adicionar `qbconcurso.com.br`.
-3. [ ] Preencher `ADSENSE_PUBLISHER_ID` no `.env`, reiniciar o app e conferir `/ads.txt`.
+3. [x] `ADSENSE_PUBLISHER_ID` preenchido no `.env` da VM em 10/12/2026; `/ads.txt` e a meta tag das páginas públicas conferidos. A home (SPA) só ganha a meta tag com `VITE_ADSENSE_PUBLISHER_ID` no GitHub.
 4. [ ] Verificar por `ads.txt` ou meta tag e pedir a revisão. Manter `ADSENSE_HABILITADO=false`.
 5. [ ] Enviar o sitemap no Search Console e conferir se as páginas estão indexadas.
 6. [ ] Aprovado: criar a mensagem para EEE, Reino Unido e Suíça em "Privacidade e mensagens". É a CMP
