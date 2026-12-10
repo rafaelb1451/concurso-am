@@ -14,6 +14,24 @@ PNGs prontos em `png/`. Para editar um texto, mude o `.html` e regere (comando n
 
 Stories deixam ~220 px livres em cima e ~260 px embaixo (zona da interface do Instagram).
 
+## 08 / 09 / 10 — CREA-AM: QB × banco genérico (comparativo)
+| Peça | Formato |
+|---|---|
+| `08-comparativo-feed` | 1080×1350 — tabela Banco genérico × QB |
+| `09-comparativo-story` | 1080×1920 — mesma ideia em cartões |
+| `10-lei-feed` | 1080×1080 — números (2.791 questões, 20 materiais) + leis do edital |
+
+**Texto principal (08/09):** Banco gigante ou o seu edital? No QB o foco é só o CREA-AM: 20 materiais da legislação do edital (Lei 5.194/66, Lei 6.496/77, resoluções do CONFEA, Regimento Interno), comentário com o artigo que resolve e procedência sempre visível (prova ou autoral). A partir de R$ 29,90/mês, com 10 questões grátis.
+**Título:** Banco gigante ou o seu edital?
+**Descrição:** Questões e legislação só do CREA-AM
+**CTA:** Saiba mais
+
+**Texto principal (10):** Não é só mais um banco, é a lei do seu edital. 2.791 questões no certame CREA-AM e 20 materiais de legislação, cada comentário com o artigo que resolve.
+**Título:** A lei do seu edital, questão por questão
+**CTA:** Saiba mais
+
+Números de 10/12/2026 em `/api/publico/certames` (CREA-AM: 2.791 questões, 20 materiais). Conferir antes de subir.
+
 ---
 
 ## 01 — Hero
@@ -68,6 +86,8 @@ Variações de título: "ART verbal precisa de anotação? A lei responde" · "C
 - Investigador PC-AM: treine no formato FGV
 
 ### Cuidados
+- **Comparativo:** as peças 08–10 comparam abordagens ("banco genérico"), sem citar Qconcursos, TEC Concursos ou outra marca. Nomear concorrente exige fato verificado hoje (CONAR: comparação objetiva e comprovável) e nada foi verificado, pois os sites bloqueiam consulta automática. Nunca usar logo ou cores deles.
+- O CREA-AM ainda está "a confirmar" (edital não publicado); não prometer "questões da Access". As questões do certame são autorais ou de outras bancas e ficam identificadas.
 - Não usar "aprovação garantida" nem "questões oficiais da FGV": o banco mistura prova real e
   questões **autorais** no estilo FGV (o criativo 02 já traz o selo "autoral").
 - Não usar logo ou marca da PMAM, da PCAM, do CREA-AM, do CONFEA, da FGV ou da ACCESS nas peças (risco de reprovação no Meta e de
