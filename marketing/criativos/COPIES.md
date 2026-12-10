@@ -100,3 +100,7 @@ E="/c/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"; W=$(pwd -W)
 "$E" --headless=new --hide-scrollbars --window-size=1080,1350 --screenshot="$W/png/01-hero-feed.png" "file:///$W/01-hero-feed.html"
 ```
 (1080,1080 para 03 e 05; 1080,1920 para os stories.)
+
+## 11 — CREA-AM nomeando Qconcursos e TEC (1080×1350)
+Base: o responsável conferiu em 10/12/2026 as listas do Amazonas de cada site (qconcursos.com/concursos/estado-amazonas, tecconcursos.com.br/concursos e /orgaos/?filtro=AMAZONAS) e não achou o CREA-AM. Texto sem logos e com nota de rodapé datada. Reconferir as listas no dia de subir o anúncio; se qualquer um passar a listar o CREA-AM, tirar a peça.
+**Título:** Procurou o CREA-AM nos grandes bancos?
