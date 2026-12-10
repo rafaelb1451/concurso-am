@@ -108,3 +108,9 @@ Base: o responsável conferiu em 10/12/2026 as listas do Amazonas de cada site (
 ## 12 — QB × TEC × Qconcursos no CREA-AM (1080×1350)
 Só entra o que foi visto: não localizado o concurso CREA-AM nas listas (conferência do responsável + busca em 10/12/2026), disciplina "Regulamentos do Confea e Crea" no Qconcursos e páginas CREA-MG/MA no TEC. Sem linha sobre material de estudo ou comentário dos concorrentes: não verificado. Reconferir no dia de subir; se algum site listar o CREA-AM, tirar a peça. O concurso ainda não tem edital: evitar a palavra "edital" nas peças.
 **Título:** QB × TEC × Qconcursos no CREA-AM
+
+## 13 / 14 — Diferencial do QB no CREA-AM (feed 1080×1350 e story 1080×1920)
+Sem citar concorrente: só o que o QB tem (certame próprio com 2.791 questões, 20 materiais de legislação, comentário com o artigo, procedência visível, 10 questões grátis). Sem a palavra "edital" nos textos principais (o concurso não tem edital publicado).
+**Texto principal:** O que o QB faz pelo CREA-AM: certame próprio, a lei dentro da plataforma (Lei 5.194/66, Lei 6.496/77, resoluções do Confea, Regimento Interno), comentário com o artigo que resolve e procedência sempre visível. Comece com 10 questões grátis.
+**Título:** O que o QB faz pelo CREA-AM
+**CTA:** Saiba mais
