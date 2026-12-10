@@ -3,9 +3,9 @@
 Data: 09/12/2026. Base: código do repositório, 364 URLs do sitemap de produção e teste em navegador.
 Os itens "Conforme (código)" estão prontos no repositório e **só valem em produção depois do deploy**.
 
-**Resumo:** a parte técnica está pronta para o pedido de revisão. O conteúdo melhorou, mas ainda tem páginas
-curtas: a repetição entre certames acabou, e parte dos materiais próprios de cada concurso segue com menos de 300
-palavras. O Google costuma recusar isso como "conteúdo de baixo valor".
+**Resumo:** a parte técnica está pronta para o pedido de revisão. O conteúdo também foi
+refeito: a repetição entre certames acabou e nenhuma página de material tem menos de 285 palavras. Nada disso garante
+a aprovação, que depende da avaliação do Google.
 
 ## 1. Stack e estado atual
 
@@ -19,7 +19,7 @@ palavras. O Google costuma recusar isso como "conteúdo de baixo valor".
 
 | # | Bloqueador | Situação |
 |---|---|---|
-| 1 | Materiais curtos: a mediana era de 104 palavras, com 264 de 269 abaixo de 300 | **Parcial** — mediana de 201; 74 de 115 ainda abaixo de 300 |
+| 1 | Materiais curtos: a mediana era de 104 palavras, com 264 de 269 abaixo de 300 | Corrigido: mediana de 507 palavras; a menor das 115 tem 285 |
 | 2 | Materiais repetidos: 81 páginas eram quase iguais a outra (mais de 50% do texto) | Corrigido: 173 endereços viraram 19 páginas, com 301 |
 | 3 | Páginas de matéria com 2 questões sem gabarito; 37 de 60 com menos de 300 palavras | **Aberto** — decisão de produto |
 | 4 | Política de privacidade negava publicidade e descrevia errado a sessão | Corrigido; falta revisão jurídica |
@@ -32,7 +32,7 @@ palavras. O Google costuma recusar isso como "conteúdo de baixo valor".
 
 | Item | Status | Evidência | Ação |
 |---|---|---|---|
-| Originalidade e profundidade | Requer melhoria | Uma página por disciplina (`materiais-unificados.json`); 36 materiais próprios ainda com menos de 150 palavras, quase todos guias | Aprofundar os curtos |
+| Originalidade e profundidade | Conforme | Uma página por disciplina (`materiais-unificados.json`) e materiais próprios refeitos com base em lei e edital | Rever os guias quando sair edital novo |
 | Títulos duplicados | Conforme (código) | 109 páginas dividiam o título; agora ele leva o certame | — |
 | Título "comentada" em resumo curto | Conforme (código) | `SeoController.material` | — |
 | Autoria e qualificação (EEAT) | Requer melhoria | Nenhuma pessoa identificada; autor é só a organização | Informar responsável e qualificação em `/sobre` |
@@ -98,7 +98,7 @@ real dos anúncios. As páginas do servidor não usam JavaScript nem imagens; o 
 
 - **Onde há anúncio:** `/materiais/{slug}`, `/materias/{slug}` e `/editais/{certame}`. No máximo dois blocos.
 - **Onde nunca há:** app, prática grátis, planos, checkout, páginas institucionais, para quem está logado e em
-  página com menos de 300 palavras. Com o conteúdo atual, só cerca de 96 das 358 páginas passam desse mínimo.
+  página com menos de 300 palavras. Depois da revisão dos materiais, 114 das 115 páginas de material têm ao menos 300 palavras só no texto.
 - **CSP:** as páginas com anúncio usam CSP com nonce, única que o AdSense aceita
   ([ajuda do Google](https://support.google.com/adsense/answer/16283098)). O resto mantém a CSP fechada do
   `Caddyfile`; o `?` nele faz o Caddy respeitar a do app quando ela existe.
@@ -117,7 +117,7 @@ variables → Actions → Variables). É opcional, porque o `ads.txt` também ve
 
 **Conteúdo**
 - [x] Juntar os materiais repetidos, com redirecionamento 301 dos endereços antigos.
-- [ ] Aprofundar ou tirar do índice (`noindex`) os materiais curtos.
+- [x] Aprofundar os materiais curtos (10/12/2026).
 - [ ] Decidir se as páginas de matéria mostram mais questões, com gabarito e comentário.
 - [ ] Completar `/sobre` com o responsável pelo conteúdo.
 
@@ -126,7 +126,7 @@ variables → Actions → Variables). É opcional, porque o `ads.txt` também ve
 - [ ] Avisar os usuários da mudança na política.
 
 **Infraestrutura e aprovação**
-1. [ ] Fazer o deploy. O `Caddyfile` mudou, e o deploy não recarrega o Caddy. Na VM:
+1. [x] Fazer o deploy (10/12/2026). O `Caddyfile` mudou, e o deploy não recarrega o Caddy. Na VM:
    `docker compose up -d --force-recreate caddy`
 2. [ ] Criar a conta no AdSense e adicionar `qbconcurso.com.br`.
 3. [ ] Preencher `ADSENSE_PUBLISHER_ID` no `.env`, reiniciar o app e conferir `/ads.txt`.

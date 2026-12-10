@@ -29,7 +29,17 @@ O TJ-AP teve edital da FGV com inscrições até 13/11/2026, mas só para **juiz
 Nada confiável para PC-TO, PC-PA, PC-AC, PM-AC, POLITEC-RO, SEFAZ-AC, SEDUC-AM, SEDUC-TO, SESACRE,
 SESPA-PA e SUSAM-AM: deixar "Datas a confirmar".
 
-## Bancas a rever no `editais.json`
+## Bancas corrigidas no `editais.json` (10/12/2026)
 
-- **SEFAZ-PA**: está CEBRASPE; as notícias do concurso de 2026 apontam a Fadesp.
-- **SESAU-RO**: está IDECAN; as notícias apontam o IDCAP.
+- **SEFAZ-PA**: Fadesp (Edital 01/2025), no lugar de CEBRASPE.
+- Sem banca, porque a indicada não era a da última prova nem a do próximo concurso: **SEFAZ-AC** (última:
+  Cebraspe, múltipla escolha), **PC-AC** (IBADE, 2017), **PC-PA** (AOCP, 2020), **SESACRE** (IBFC, 2022),
+  **SESPA-PA** (Consulplan, 2023) e **SEDUC-AM** (Instituto Acesso, 2018).
+- **SESAU-RO**: sem banca até sair o contrato (parecer da PGE cita o Idecan; notícias, o IDCAP).
+
+## Novidades lidas nos editais e diários (10/12/2026)
+
+- **ALEPA** (Cetap): editais de 28/09/2026, prova prevista para 13/12/2026.
+- **IPAM-PORTO-VELHO** (IBADE): Edital 001/2026, provas em 21 e 28/02/2027.
+- **PC-TO**: Cebraspe contratado (portaria de 16/11/2026, 452 vagas). **PM-AC**: Idecan contratado (13/11/2026).
+- **CREA-AM**: Instituto Access contratado em novembro de 2026, 19 vagas.
