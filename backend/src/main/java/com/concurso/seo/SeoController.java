@@ -328,7 +328,7 @@ public class SeoController {
             corpo.append("</ul>");
         }
 
-        List<SeoService.Amostra> amostras = seo.amostras(m.nome(), 4);
+        List<SeoService.Amostra> amostras = seo.amostras(m.nome(), assuntos.size() < 6 ? 8 : 4);
         if (!amostras.isEmpty()) {
             corpo.append("<h2>Amostra de questões</h2>");
             for (SeoService.Amostra a : amostras) {

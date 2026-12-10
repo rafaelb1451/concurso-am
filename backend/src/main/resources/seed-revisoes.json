@@ -2982,7 +2982,8 @@
    "indisciplina reiterada em sala de aula, uso de celular durante as aulas e discordância dos pais quanto ao projeto pedagógico.",
    "evasão escolar, independentemente do esgotamento dos recursos escolares, e matrícula tardia após o início do ano letivo."
   ],
-  "correta": 1
+  "correta": 1,
+  "explicacao": "Gabarito: B. O art. 56 do ECA, hoje com redação da Lei 15.555/2026, manda os dirigentes de estabelecimentos de educação básica (antes, ensino fundamental) comunicar ao Conselho Tutelar: maus-tratos envolvendo alunos (I); reiteração de faltas injustificadas e evasão escolar, esgotados os recursos escolares (II); elevados níveis de repetência (III). O inciso IV, de 2025, acrescentou negligência, abuso ou abandono."
  },
  {
   "hash": "a90f70b51a94189fa4d8e39241f9ee35",
@@ -7085,6 +7086,42 @@
   "ativa": false
  },
  {
+  "hash": "6736592a75403f34f21b3700fe2a1015",
+  "ativa": false
+ },
+ {
+  "hash": "3b66895c7e4fdd0310d65e2842c1ba3a",
+  "ativa": false
+ },
+ {
+  "hash": "3dc7cdcc5c960e841a87a85b81a7db58",
+  "ativa": false
+ },
+ {
+  "hash": "6445046b8fe48d26929342cddd049056",
+  "ativa": false
+ },
+ {
+  "hash": "8f31d56620b0bc07dd9c181af53561c6",
+  "ativa": false
+ },
+ {
+  "hash": "b272c900abe615f74a541a117680a6ae",
+  "ativa": false
+ },
+ {
+  "hash": "cfb99bf03be5c4781941c42f3a8795ad",
+  "ativa": false
+ },
+ {
+  "hash": "c66ad15abe96ef7badac7a7a6e5cfb5c",
+  "ativa": false
+ },
+ {
+  "hash": "1d19b5dd5aaae9bf965e6cc5af0700af",
+  "ativa": false
+ },
+ {
   "hash": "e388f0f3f0cb40a089ef83e1401dde2e",
   "correta": 4,
   "explicacao": "Gabarito: E. O planejamento da auditoria serve para o auditor conhecer a natureza das operações e do negócio da entidade e, com isso, definir o alcance, a época e a direção do trabalho (NBC TA 300). Avaliar distorções identificadas ou não corrigidas (C, D) e decidir a forma da opinião (A) são etapas de execução e conclusão; a comunicação com a governança (B) é consequência, não o objetivo central do planejamento."
@@ -10378,21 +10415,6 @@
   "explicacao": "Gabarito: C. A interrupção do registro é uma faculdade do profissional que não pretende exercer a profissão e está em dia com suas obrigações, mas depende de deferimento pela câmara especializada (Res. Confea 1.007/2003). Não é penalidade (A), não é concedida a inadimplente (B), não é automática (D) e vigora por prazo indeterminado, com isenção da anuidade enquanto durar (E)."
  },
  {
-  "hash": "b272c900abe615f74a541a117680a6ae",
-  "correta": 2,
-  "explicacao": "Gabarito: C. C é a incorreta: quando é preciso confirmar a autenticidade do diploma de curso feito no País, é o CREA (e não o profissional) que deve diligenciar junto à instituição de ensino (Res. Confea 1.007/2003). As demais reproduzem as regras de instrução do requerimento: tipo sanguíneo com exame (A), estrangeiro com protocolo da Polícia Federal e ato do DOU (B), diploma em processamento (D) e comprovação do exercício quando a lei exigir (E)."
- },
- {
-  "hash": "cfb99bf03be5c4781941c42f3a8795ad",
-  "correta": 4,
-  "explicacao": "Gabarito: E. Pela Res. Confea 1.007/2003, em linha com o parágrafo único do art. 64 da Lei 5.194/1966, o profissional com registro cancelado por falta de pagamento se reabilita mediante NOVO registro, quitadas as anuidades, multas e emolumentos — e recebe nova Carteira de Identidade Profissional. Não há reativação automática nem prazo de espera após a quitação."
- },
- {
-  "hash": "c66ad15abe96ef7badac7a7a6e5cfb5c",
-  "correta": 4,
-  "explicacao": "Gabarito: E. Pelo art. 64 da Lei 5.194/1966, reproduzido na Res. Confea 1.007/2003, é cancelado automaticamente o registro do profissional ou da pessoa jurídica que deixar de pagar a anuidade durante 2 (dois) anos consecutivos, sem prejuízo da cobrança da dívida."
- },
- {
   "hash": "724b0f83042eac5d9c9badbc3cd04b8e",
   "correta": 0,
   "explicacao": "Gabarito: A. Segundo a Res. Confea 1.007/2003 (gabarito oficial), durante a suspensão do registro o profissional fica isento do pagamento da anuidade, assim como ocorre no período de interrupção do registro."
@@ -10406,11 +10428,6 @@
   "hash": "994b179a6b339f0e1fa17dd948f2da7e",
   "correta": 0,
   "explicacao": "Gabarito: A. Pela Res. Confea 1.007/2003, o profissional com registro interrompido pode solicitar Certidão de Acervo Técnico (CAT), pois seu acervo continua existindo. O visto é feito no CREA da outra jurisdição, não no CONFEA (B); C omite as atribuições concedidas, que também são anotadas no SIC; e D não corresponde à exigência de fotografia da resolução."
- },
- {
-  "hash": "1d19b5dd5aaae9bf965e6cc5af0700af",
-  "correta": 2,
-  "explicacao": "Gabarito: C. Emprestar o nome a empresas executoras sem real participação é infração do art. 6º, c, da Lei 5.194/1966, punida com multa (art. 73, d) e, em caso de nova reincidência, com suspensão temporária do exercício profissional (art. 74) — por isso a Res. Confea 1.007/2003 prevê a suspensão ou a ampliação do período de suspensão para a nova reincidência. Não gera cancelamento (A) nem interrupção do registro (D)."
  },
  {
   "hash": "e624e2edd33e4aa10a5ce683c410b024",
@@ -24417,11 +24434,6 @@
   "explicacao": "Gabarito: D. Pela Lei Maria da Penha (art. 5º, II), o âmbito familiar abrange a comunidade formada por indivíduos que são ou se consideram aparentados, unidos por laços naturais, por afinidade ou por vontade expressa. Assim, a “tia de consideração” pode estar nesse âmbito. C erra ao excluir o parentesco por afinidade; E erra porque a relação íntima de afeto independe de coabitação (art. 5º, III); e, segundo a banca, A e B distorcem o conceito de unidade doméstica, que pressupõe espaço de convívio permanente."
  },
  {
-  "hash": "6445046b8fe48d26929342cddd049056",
-  "correta": 4,
-  "explicacao": "Gabarito: E. Na redação vigente à época da prova (Lei 13.142/2015), a qualificadora do art. 121, § 2º, VII, do Código Penal protegia as autoridades e agentes dos arts. 142 e 144 da Constituição (inclusive guardas municipais), os integrantes do sistema prisional (como os do Conselho Penitenciário e da Comissão Técnica de Classificação) e da Força Nacional, no exercício da função ou em decorrência dela — o que alcança também os aposentados atacados por causa da função. Juízes de direito não estavam no rol. Convém conferir eventuais alterações legislativas posteriores."
- },
- {
   "hash": "0d076bdce76b646d3509208de910e324",
   "correta": 0,
   "explicacao": "Gabarito: A. Segundo a banca, o aumento de pena do feminicídio praticado durante a gestação leva em conta a maior vulnerabilidade da mulher grávida, e não a proteção da vida do nascituro — que é tutelada pelo crime de aborto, aplicável em concurso se o feto morrer (por isso B está errada). O fundamento não é a simples condição de mulher (C), não depende da viabilidade fetal (D) e pressupõe gestação com embrião (E).",
@@ -27424,11 +27436,6 @@
   "explicacao": "Gabarito: A. Subtrair bens da Administração valendo-se da facilidade que o cargo proporciona é peculato (art. 312, § 1º, do CP, o chamado peculato-furto) (A). O furto comum (B) não leva em conta a condição de funcionário; não houve violência (C), nem solicitação ou exigência de vantagem (D, E)."
  },
  {
-  "hash": "3dc7cdcc5c960e841a87a85b81a7db58",
-  "correta": 2,
-  "explicacao": "Gabarito: C. O art. 144 da CF lista a polícia federal, a rodoviária federal, a ferroviária federal, as polícias civis, as polícias militares e corpos de bombeiros militares e as polícias penais federal, estaduais e distrital. Não há corpo de bombeiros civil entre os órgãos de segurança pública (C)."
- },
- {
   "hash": "ed6327bded51e80ed8467d82402e2992",
   "correta": 4,
   "explicacao": "Gabarito: E. O art. 10 da Lei 13.022/2014 exige, entre outros requisitos, \"nível médio completo de escolaridade\" e idade mínima de 18 anos. Guilherme tem 19 anos, mas ainda cursa o ensino médio, então não preenche os requisitos (E). A idade mínima não é 21 anos (B), e os demais requisitos não suprem a falta de escolaridade (A, C, D)."
@@ -29387,11 +29394,6 @@
   "hash": "e988c11477d004c838bfd6d1e5ea72b4",
   "correta": 2,
   "explicacao": "Gabarito: C. O policiamento comunitário se caracteriza pela descentralização do comando por área, pelo emprego de civis no trabalho policial, pela relação de reciprocidade entre polícia e comunidade e pela reorientação do patrulhamento para engajar a comunidade na prevenção (2, 3, 6 e 8) (C). Confronto bélico e relação verticalizada são o oposto desse modelo."
- },
- {
-  "hash": "3b66895c7e4fdd0310d65e2842c1ba3a",
-  "correta": 0,
-  "explicacao": "Gabarito: A. A segurança pública é exercida pela Polícia Federal, Polícia Rodoviária Federal, Polícia Ferroviária Federal, polícias civis, polícias militares e corpos de bombeiros militares, e polícias penais (CF, art. 144, I a VI) (A). Guardas municipais (§ 8º), Forças Armadas e Força Nacional não constam desse rol."
  },
  {
   "hash": "7c896a0ae835c25a8124bc322c382942",
@@ -33430,22 +33432,30 @@
  {
   "hash": "51e782b7e008fcdda0ad91c64d2c28b9",
   "correta": 3,
-  "explicacao": "Gabarito: D. A professora parte de uma dificuldade concreta, escolhe o simulador com um objetivo, propõe desafios, avalia no próprio ambiente e adapta a intervenção ao progresso de cada um. Isso é integrar o recurso ao planejamento com intenção pedagógica. A letra A é a mais próxima, mas mantém a aula tradicional intacta e limita o uso ao reforço. A letra E retira a mediação docente, que no caso continua presente o tempo todo."
+  "explicacao": "Gabarito: D. A professora parte de uma dificuldade concreta, escolhe o simulador com um objetivo, propõe desafios, avalia no próprio ambiente e adapta a intervenção ao progresso de cada um. Isso é integrar o recurso ao planejamento com intenção pedagógica. A letra A é a mais próxima, mas mantém a aula tradicional intacta e limita o uso ao reforço. A letra E retira a mediação docente, que no caso continua presente o tempo todo.",
+  "materia": "Conhecimentos Pedagógicos",
+  "assunto": "Metodologias ativas e tecnologias"
  },
  {
   "hash": "ca8b735c7b78e6f550e192908dd4b13c",
   "correta": 3,
-  "explicacao": "Gabarito: D. A coordenadora cruza desempenho, frequência e participação, encontra padrões e propõe ações de leitura dirigidas aos grupos com mais dificuldade. É o uso dos dados para orientar a intervenção pedagógica. A letra C tenta por também usar os dados, mas apenas transfere o problema aos pais, sem mudar o ensino. A letra E ignora as diferenças que a análise revelou, e a letra B usa os números para punir, não para ensinar."
+  "explicacao": "Gabarito: D. A coordenadora cruza desempenho, frequência e participação, encontra padrões e propõe ações de leitura dirigidas aos grupos com mais dificuldade. É o uso dos dados para orientar a intervenção pedagógica. A letra C tenta por também usar os dados, mas apenas transfere o problema aos pais, sem mudar o ensino. A letra E ignora as diferenças que a análise revelou, e a letra B usa os números para punir, não para ensinar.",
+  "materia": "Conhecimentos Pedagógicos",
+  "assunto": "Convivência escolar e diversidade"
  },
  {
   "hash": "f09c3943ce25b270400c853d9f7321da",
   "correta": 2,
-  "explicacao": "Gabarito: C. O estudante tem dificuldade com instruções orais longas e grupos grandes. Comunicação apoiada por aplicativo, vídeos legendados e tarefas organizadas visualmente atacam essas barreiras e permitem que ele participe com os colegas. A letra B até ajuda, mas não usa tecnologia digital, como o enunciado pede. A letra D exclui o aluno em vez de incluí-lo, e a letra A trata todos de forma idêntica, ignorando a necessidade de adaptação."
+  "explicacao": "Gabarito: C. O estudante tem dificuldade com instruções orais longas e grupos grandes. Comunicação apoiada por aplicativo, vídeos legendados e tarefas organizadas visualmente atacam essas barreiras e permitem que ele participe com os colegas. A letra B até ajuda, mas não usa tecnologia digital, como o enunciado pede. A letra D exclui o aluno em vez de incluí-lo, e a letra A trata todos de forma idêntica, ignorando a necessidade de adaptação.",
+  "materia": "Conhecimentos Pedagógicos",
+  "assunto": "Educação especial e inclusiva"
  },
  {
   "hash": "086f5948b732221c009b841531d7b0ee",
   "correta": 3,
-  "explicacao": "Gabarito: D. A equipe está em cidades diferentes e precisa construir junto a proposta e ouvir outros professores. Um ambiente virtual em que todos editam, compartilham recursos e dialogam com a rede atende às duas necessidades. A letra C é a mais tentadora, mas só publica o plano já pronto, com comentários controlados: há divulgação, não coautoria. A letra A concentra a produção em uma pessoa, e a letra E aceita limitar o trabalho coletivo."
+  "explicacao": "Gabarito: D. A equipe está em cidades diferentes e precisa construir junto a proposta e ouvir outros professores. Um ambiente virtual em que todos editam, compartilham recursos e dialogam com a rede atende às duas necessidades. A letra C é a mais tentadora, mas só publica o plano já pronto, com comentários controlados: há divulgação, não coautoria. A letra A concentra a produção em uma pessoa, e a letra E aceita limitar o trabalho coletivo.",
+  "materia": "Conhecimentos Pedagógicos",
+  "assunto": "Metodologias ativas e tecnologias"
  },
  {
   "hash": "a43e205c433cb93130172b33f3eb4436",
@@ -34015,7 +34025,8 @@
  {
   "hash": "16a5a65d9b2c1a6f046f60cada1ecd9a",
   "correta": 1,
-  "explicacao": "Gabarito: B. A imagem dos caranguejos \"ao longo do mar\" retrata uma ocupação concentrada no litoral, explicada pelo transporte marítimo, pela dificuldade de acesso ao interior e pela defesa da costa. A alternativa C tenta porque as entradas e bandeiras existiram, mas não tornam descabida a crítica de 1627, e Itamaracá fica no atual Pernambuco, não no centro-sul. A D é anacrônica: o café só se tornou grande lavoura no século XIX."
+  "explicacao": "Gabarito: B. A imagem dos caranguejos \"ao longo do mar\" retrata uma ocupação concentrada no litoral, explicada pelo transporte marítimo, pela dificuldade de acesso ao interior e pela defesa da costa. A alternativa C tenta porque as entradas e bandeiras existiram, mas não tornam descabida a crítica de 1627, e Itamaracá fica no atual Pernambuco, não no centro-sul. A D é anacrônica: o café só se tornou grande lavoura no século XIX.",
+  "enunciado": "Frei Vicente de Salvador (1564-1635) escreveu em sua História do Brazil (1627) que “Da largura que a terra do Brasil tem para o sertão não trato, porque até agora não houve quem a andasse por negligência dos portugueses, que sendo grandes conquistadores de terras não aproveitam delas, mas contentamse de andar arranhando ao longo do mar como caranguejos.” OLIVEIRA, Maria Lêda. A História do Brazil de Frei Vicente do Salvador. História e Política do Império Português no século XVII. RJ: Versal; SP: Odebrecht, 2008. Sobre o julgamento do historiador, pode-se dizer que"
  },
  {
   "hash": "1b78608663c143735f4be7d1391217ba",
@@ -34885,7 +34896,8 @@
  {
   "hash": "e69d87f78cd5d96b502ffbd80b59673f",
   "correta": 4,
-  "explicacao": "Gabarito: E. O objetivo é explicar o fenômeno pela Eletrostática. Só a letra E pede isso: justificar, com campo elétrico e força elétrica (F = qE), por que as partículas carregadas se desviam e as neutras não sofrem essa força. Nas letras A e B, os alunos apenas descrevem etapas e componentes. Nas letras C e D, comparam processos ou pesquisam aplicações, o que amplia o tema, mas não exige a explicação física do desvio."
+  "explicacao": "Gabarito: E. O objetivo é explicar o fenômeno pela Eletrostática. Só a letra E pede isso: justificar, com campo elétrico e força elétrica (F = qE), por que as partículas carregadas se desviam e as neutras não sofrem essa força. Nas letras A e B, os alunos apenas descrevem etapas e componentes. Nas letras C e D, comparam processos ou pesquisam aplicações, o que amplia o tema, mas não exige a explicação física do desvio.",
+  "enunciado": "Em um projeto interdisciplinar sobre a contaminação de ambientes aquáticos por microplásticos, estudantes assistem a uma animação de um método experimental em que partículas de microplástico eletricamente carregadas atravessam uma região submetida a um campo elétrico, sendo separadas da água em razão da alteração de sua trajetória. Na aula de Física, o professor utiliza essa situação para discutir a interação entre campos elétricos e partículas eletricamente carregadas. Considerando o objetivo de levar os estudantes a explicar esse fenômeno com base nos princípios da Eletrostática, assinale a intervenção didática mais adequada."
  },
  {
   "hash": "327bfcb7b9c8c1b17c1230a9b4f363a7",
@@ -35255,7 +35267,8 @@
  {
   "hash": "6d5ef08323d46ae63be20b68cb590107",
   "correta": 3,
-  "explicacao": "Gabarito: D. Para Brown, assessment é um processo contínuo: sempre que o aluno responde, comenta ou tenta uma palavra nova, o professor avalia seu desempenho, mesmo de modo incidental. Observar as manifestações em inglês no dia a dia é exatamente isso. O quiz ao fim de cada aula (A) é o distrator mais forte, mas corresponde a test: um procedimento preparado, aplicado em momento definido e percebido pelo aluno como avaliação."
+  "explicacao": "Gabarito: D. Para Brown, assessment é um processo contínuo: sempre que o aluno responde, comenta ou tenta uma palavra nova, o professor avalia seu desempenho, mesmo de modo incidental. Observar as manifestações em inglês no dia a dia é exatamente isso. O quiz ao fim de cada aula (A) é o distrator mais forte, mas corresponde a test: um procedimento preparado, aplicado em momento definido e percebido pelo aluno como avaliação.",
+  "enunciado": "Leia o texto. You might think of assessing and testing as synonymous terms, but they are not. Let’s differentiate the two concepts. In educational practice, assessment is an ongoing process that includes a wide range of methodological techniques. Whenever a student responds to a question, offers a comment, or tries a new word or structure, the teacher subconsciously analyses the student’s performance. Written work—from a simple sentence to a formal essay—is a performance that ultimately is “judged” by self, teacher, and possibly other students. Reading and listening activities usually require some sort of productive performance that the teacher observes and then implicitly evaluates. A good teacher never ceases to assess students, whether those assessments are incidental or intended. Tests, on the other hand, are prepared administrative procedures that occur at identifiable times in a curriculum, when learners know that their responses are being measured and evaluated. BROWN, H .Douglas. Principles of language learning and teaching. 5th ed. Longman, 2000. Adaptado. Uma professora de Inglês recém-formada, desejosa de melhor compreender o desempenho de seus estudantes adolescentes no dia a dia de suas aulas, demonstrará ter compreendido adequadamente o conceito de ‘assessment’ proposto no texto se, para alcançar seu objetivo,"
  },
  {
   "hash": "c5582b53c6525e234c959db0a7c803b7",
@@ -35330,7 +35343,8 @@
  {
   "hash": "30cd5a9f98deb1386b6344b6bdea4999",
   "correta": 4,
-  "explicacao": "Gabarito: E. A segunda função é escrever para descobrir o que se pensa. Registrar hipóteses sobre por que a personagem mudou de comportamento não exige uma conclusão pronta: a interpretação vai se formando no texto. A alternativa D é a mais tentadora, porque compara leituras, mas termina em justificar a considerada melhor, ou seja, em sustentar uma posição. O resumo e a análise de gênero apenas organizam o que já foi identificado."
+  "explicacao": "Gabarito: E. A segunda função é escrever para descobrir o que se pensa. Registrar hipóteses sobre por que a personagem mudou de comportamento não exige uma conclusão pronta: a interpretação vai se formando no texto. A alternativa D é a mais tentadora, porque compara leituras, mas termina em justificar a considerada melhor, ou seja, em sustentar uma posição. O resumo e a análise de gênero apenas organizam o que já foi identificado.",
+  "enunciado": "Os exercícios de escrita podem desempenhar diferentes funções no processo de aprendizagem. Em algumas situações, o estudante já tem uma ideia em mente e escreve para desenvolvê-la e sustentá-la. Em outras, escreve antes de ter uma ideia formada e utiliza a escrita como forma de construir o próprio pensamento. Considerando a escrita como ferramenta de construção do conhecimento, assinale a opção que apresenta uma atividade compatível com essa segunda função."
  },
  {
   "hash": "f2fef710ae55f656c4ea92ae96398c23",
@@ -35350,7 +35364,8 @@
  {
   "hash": "3b1e0bf6c697866f3f792612f43e7bee",
   "correta": 2,
-  "explicacao": "Gabarito: C. O comando pede a informação que não corresponde ao autor. Para Moran, a incorporação das tecnologias é gradual: primeiro melhora o que já se fazia, depois entra parcialmente no projeto e só na terceira etapa a escola repensa currículo e metodologia. Falar em mudanças radicais já feitas na sala de aula contraria esse processo. Automação e redução de custos (A), flexibilização parcial (B) e mais comunicação (D) cabem nas etapas descritas."
+  "explicacao": "Gabarito: C. O comando pede a informação que não corresponde ao autor. Para Moran, a incorporação das tecnologias é gradual: primeiro melhora o que já se fazia, depois entra parcialmente no projeto e só na terceira etapa a escola repensa currículo e metodologia. Falar em mudanças radicais já feitas na sala de aula contraria esse processo. Automação e redução de custos (A), flexibilização parcial (B) e mais comunicação (D) cabem nas etapas descritas.",
+  "enunciado": "Segundo Moran (2013), “A gestão das tecnologias pelas escolas passa por três etapas [...] Na primeira, as tecnologias são usadas para melhorar o que já se vinha fazendo [...] Na segunda, a escola insere parcialmente as tecnologias no projeto educacional [...] Na terceira [...] as escolas e as universidades repensam o seu projeto pedagógico, o seu plano estratégico e introduzem mudanças metodológicas curriculares”. Assinale a opção que contém uma informação que não corresponde ao que aponta o autor sobre o avanço do uso das tecnologias da informação e da educação por parte das escolas."
  },
  {
   "hash": "7a3d1e0f50f9b63bc522c7bb5653a951",
@@ -35830,7 +35845,8 @@
  {
   "hash": "cfbec14bea6b79f6501526a33d490202",
   "correta": 0,
-  "explicacao": "Gabarito: A. Aprender com rapidez e mergulhar fundo num tema de interesse são traços comuns em altas habilidades. A escola deve responder com desafios, aprofundamento e apoio socioemocional, inclusive para ajudar João a lidar com a rotina. A alternativa B é tentadora porque valoriza o interesse, mas o termo somente a torna errada, pois o aluno precisa se desenvolver em várias áreas. A C reduz os desafios, o que agravaria o desinteresse."
+  "explicacao": "Gabarito: A. Aprender com rapidez e mergulhar fundo num tema de interesse são traços comuns em altas habilidades. A escola deve responder com desafios, aprofundamento e apoio socioemocional, inclusive para ajudar João a lidar com a rotina. A alternativa B é tentadora porque valoriza o interesse, mas o termo somente a torna errada, pois o aluno precisa se desenvolver em várias áreas. A C reduz os desafios, o que agravaria o desinteresse.",
+  "enunciado": "João é um aluno do 4º ano de escolaridade. Ao longo das aulas sua professora observou que ele aprende novos conceitos com muita facilidade e rapidez, fazendo perguntas elaboradas em determinadas áreas do conhecimento. O estudante demonstra interesse intenso por planetas, dedicando muitas horas ao estudo e ao aprofundamento desse tema. Entretanto, João apresenta muita dificuldade em seguir a rotina acadêmica desenvolvida pela professora, preferindo investir tempo em seus hiperfocos. Considerando aspectos relacionados ao desenvolvimento socioemocional de estudantes com altas habilidades / superdotação, assinale a afirmativa correta."
  },
  {
   "hash": "0b2e0c8dec2d25fe56e2aadd5ae50010",
@@ -35840,7 +35856,8 @@
  {
   "hash": "e8a77f5f45465d605fa278e388841c21",
   "correta": 1,
-  "explicacao": "Gabarito: B. A primeira afirmativa é falsa: o nível de suporte indica a intensidade de apoio de que a pessoa precisa, não define de forma permanente o que ela pode aprender. A segunda é verdadeira, pois a repetição ajuda quando dá segurança e autonomia. A terceira também, já que o diagnóstico precoce permite intervir cedo. A quarta é falsa: ligar o conteúdo ao cotidiano dá sentido à aprendizagem. A alternativa A erra ao validar a primeira."
+  "explicacao": "Gabarito: B. A primeira afirmativa é falsa: o nível de suporte indica a intensidade de apoio de que a pessoa precisa, não define de forma permanente o que ela pode aprender. A segunda é verdadeira, pois a repetição ajuda quando dá segurança e autonomia. A terceira também, já que o diagnóstico precoce permite intervir cedo. A quarta é falsa: ligar o conteúdo ao cotidiano dá sentido à aprendizagem. A alternativa A erra ao validar a primeira.",
+  "enunciado": "Uma professora do Ensino Fundamental recebeu um estudante com Transtorno do Espectro Autista (TEA) recém-matriculado. Durante a reunião pedagógica, a equipe discutiu diferentes estratégias para favorecer sua inclusão e aprendizagem. Considerando os princípios apresentados por CUNHA (2012) acerca da educação de estudantes com TEA, assinale (V) para as afirmativas verdadeiras e (F) para as falsas. ( ) A classificação em níveis de suporte do TEA deve ser utilizada para definir o potencial de aprendizagem do estudante e estabelecer, de forma permanente, quais conteúdos escolares ele será capaz de aprender. ( ) A repetição de atividades pode constituir uma estratégia pedagógica importante para alguns estudantes com TEA, desde que favoreça sua autonomia, segurança e domínio das aprendizagens, e não apenas o controle do comportamento pelo professor. ( ) O diagnóstico precoce do Transtorno do Espectro Autista favorece o planejamento de intervenções educacionais e terapêuticas mais adequadas, ampliando as oportunidades de desenvolvimento e participação da criança nos diferentes contextos. ( ) As atividades pedagógicas destinadas aos estudantes com TEA devem priorizar exclusivamente materiais e recursos especializados, sendo desnecessário relacionar os conteúdos às experiências cotidianas do aluno. As afirmativas são, respectivamente,"
  },
  {
   "hash": "11244fb8affc74708dc2a3438f54880e",
@@ -35850,7 +35867,8 @@
  {
   "hash": "7318a16154e7705c52c4f6b96674f161",
   "correta": 3,
-  "explicacao": "Gabarito: D. As abordagens naturalistas da ABA ensinam em contextos do dia a dia, partindo do interesse da criança, dentro de brincadeiras, e reforçam respostas comunicativas funcionais com consequências naturais, o que facilita a generalização. A alternativa A descreve o ensino estruturado em sessões controladas, outra forma de ABA, oposta à que o enunciado relata. A B exclui os pais, e a C e a E reduzem a comunicação a extinção ou repetição."
+  "explicacao": "Gabarito: D. As abordagens naturalistas da ABA ensinam em contextos do dia a dia, partindo do interesse da criança, dentro de brincadeiras, e reforçam respostas comunicativas funcionais com consequências naturais, o que facilita a generalização. A alternativa A descreve o ensino estruturado em sessões controladas, outra forma de ABA, oposta à que o enunciado relata. A B exclui os pais, e a C e a E reduzem a comunicação a extinção ou repetição.",
+  "enunciado": "Ao orientar pais de uma criança com Transtorno do Espectro Autista (TEA), uma terapeuta explica que o objetivo da intervenção não é apenas ensinar palavras isoladas, mas criar condições para que a criança compreenda que a comunicação acontece por meio da interação com o outro. Durante as sessões, a profissional acompanha os interesses espontâneos da criança, utiliza brincadeiras significativas, insere gradualmente objetivos terapêuticos nas atividades escolhidas por ela, e reforça naturalmente as respostas comunicativas adequadas. Segundo a abordagem naturalista da Análise do Comportamento Aplicada (ABA), essa forma de intervenção fundamenta-se no princípio de que"
  },
  {
   "hash": "534ff2fdc4e47616a392883ac5550d7f",
@@ -35875,7 +35893,8 @@
  {
   "hash": "3524c2d9b1013127a4e2102f9bdd16a2",
   "correta": 3,
-  "explicacao": "Gabarito: D. No modelo social, a incapacidade surge também das barreiras físicas, atitudinais, comunicacionais e culturais, e cabe à sociedade removê-las para garantir igualdade de oportunidades. A alternativa A atribui ao modelo médico essa visão, quando ele localiza o problema na pessoa e busca tratá-la. A B inverte integração e inclusão, e a C dá à inclusão a visão individual que ela critica. A E descreve segregação."
+  "explicacao": "Gabarito: D. No modelo social, a incapacidade surge também das barreiras físicas, atitudinais, comunicacionais e culturais, e cabe à sociedade removê-las para garantir igualdade de oportunidades. A alternativa A atribui ao modelo médico essa visão, quando ele localiza o problema na pessoa e busca tratá-la. A B inverte integração e inclusão, e a C dá à inclusão a visão individual que ela critica. A E descreve segregação.",
+  "enunciado": "Ao longo das últimas décadas, a compreensão sobre deficiência passou por importantes transformações, culminando na consolidação do modelo social da deficiência e da educação inclusiva. Considerando essas transformações na compreensão da deficiência e da educação inclusiva, é correto afirmar que o modelo"
  },
  {
   "hash": "6f83c021dd9b25221b22c77f6a34b7ce",
@@ -35890,7 +35909,8 @@
  {
   "hash": "ee25735f151acf059b59b9f60311bee3",
   "correta": 4,
-  "explicacao": "Gabarito: E. Pela Política de 2008, o AEE complementa a formação, não substitui a sala comum, e trabalha com enriquecimento curricular, acessibilidade e materiais adaptados, em diálogo com o professor regular. A alternativa A é a mais tentadora, mas transforma o AEE em reforço escolar de Português e Matemática, o que não é sua função. A C e a D tiram o aluno da turma ou empobrecem as tarefas, e a B reduz o atendimento a tecnologia."
+  "explicacao": "Gabarito: E. Pela Política de 2008, o AEE complementa a formação, não substitui a sala comum, e trabalha com enriquecimento curricular, acessibilidade e materiais adaptados, em diálogo com o professor regular. A alternativa A é a mais tentadora, mas transforma o AEE em reforço escolar de Português e Matemática, o que não é sua função. A C e a D tiram o aluno da turma ou empobrecem as tarefas, e a B reduz o atendimento a tecnologia.",
+  "enunciado": "De acordo com a Política Nacional de Educação Especial na Perspectiva da Educação Inclusiva (2008), o AEE tem como objetivo complementar ou suplementar a formação dos estudantes, promovendo sua autonomia e participação escolar. Ao receber um estudante com Deficiência Intelectual (DI), o professor do AEE deve"
  },
  {
   "hash": "7d2f9119642b4e4bbb83fd43378e5bd8",
@@ -35910,7 +35930,8 @@
  {
   "hash": "9e1d86993d358a6e5f1d79898fb52ab8",
   "correta": 2,
-  "explicacao": "Gabarito: C. O aluno deve continuar na classe comum, com os apoios de que precisa, e o AEE atua de forma complementar, sem substituir o ensino regular, como defendeu a professora. A alternativa B parece um meio-termo, mas mantém só a matrícula e dá tarefas sem relação com o conteúdo da turma, o que é exclusão dentro da sala. A D faz o AEE substituir a alfabetização, e a E confunde matrícula com inclusão."
+  "explicacao": "Gabarito: C. O aluno deve continuar na classe comum, com os apoios de que precisa, e o AEE atua de forma complementar, sem substituir o ensino regular, como defendeu a professora. A alternativa B parece um meio-termo, mas mantém só a matrícula e dá tarefas sem relação com o conteúdo da turma, o que é exclusão dentro da sala. A D faz o AEE substituir a alfabetização, e a E confunde matrícula com inclusão.",
+  "enunciado": "Em uma turma do 1º ano do Ensino Fundamental, um aluno com deficiência intelectual está em processo de alfabetização. Ele reconhece algumas letras, participa das rodas de leitura e demonstra interesse pelas atividades, mas precisa de mais tempo, mediações e materiais de apoio para acompanhar as propostas da turma. Durante uma reunião, parte da equipe escolar sugere que ele passe a realizar, na maior parte do tempo, atividades separadas em outro espaço, com tarefas mais simples, pois acreditam que isso seria “mais adequado” às suas necessidades. A professora do Atendimento Educacional Especializado (AEE), porém, defende que o estudante continue frequentando a classe comum, junto aos colegas, recebendo os apoios necessários para participar das atividades de alfabetização, sem que o AEE substitua o ensino regular. Considerando os princípios da educação inclusiva e a função do AEE, assinale a opção que interpreta corretamente a situação apresentada."
  },
  {
   "hash": "b03ea476678960a35a9e8d999a808a09",
@@ -35925,7 +35946,8 @@
  {
   "hash": "aa6da1cbe080c71eb602416598ee54b1",
   "correta": 0,
-  "explicacao": "Gabarito: A. Estar matriculado, mas isolado e sem recursos, é inserção (3). Ausência total da visão, com uso de Braille e exploração tátil, é cegueira (1). Alteração funcional que pede ampliação e contraste é baixa visão (2). A escola que organiza apoios para garantir participação faz inclusão (4). Leitores de tela e softwares acessíveis são tecnologia assistiva (5). A alternativa B troca inserção e inclusão, conceitos centrais do item."
+  "explicacao": "Gabarito: A. Estar matriculado, mas isolado e sem recursos, é inserção (3). Ausência total da visão, com uso de Braille e exploração tátil, é cegueira (1). Alteração funcional que pede ampliação e contraste é baixa visão (2). A escola que organiza apoios para garantir participação faz inclusão (4). Leitores de tela e softwares acessíveis são tecnologia assistiva (5). A alternativa B troca inserção e inclusão, conceitos centrais do item.",
+  "enunciado": "Considerando as diferenças entre inserção e inclusão escolar, bem como os recursos necessários à participação do estudante com deficiência visual, associe os conceitos listados a seguir às situações correspondentes. 1. Cegueira 2. Baixa visão 3. Inserção escolar 4. Inclusão escolar 5. Tecnologia assistiva/acessibilidade digital ( ) O estudante está matriculado na escola regular, mas permanece isolado, sem recursos acessíveis, sem participação efetiva nas atividades da turma e sem interação significativa com os colegas. ( ) O estudante apresenta ausência total da visão ou percepção visual mínima, necessitando de recursos como Braille, materiais em relevo, descrição oral e exploração tátil. ( ) O estudante apresenta alteração da capacidade visual funcional, podendo necessitar de ampliação, contraste, iluminação adequada e recursos ópticos. ( ) A escola organiza práticas, apoios e recursos para garantir a participação do estudante na aprendizagem e na convivência com seus pares. ( ) O uso de leitores de tela, softwares acessíveis e outros recursos digitais amplia o acesso à informação, à comunicação e ao conhecimento. Assinale a opção que indica a relação correta, na ordem apresentada."
  },
  {
   "hash": "6c6c6b8a63e99a12568be98eee9f3cba",
@@ -35940,7 +35962,8 @@
  {
   "hash": "a92dc1ffd6dd19cbf95b7cfdc5314bfc",
   "correta": 3,
-  "explicacao": "Gabarito: D. A necessidade descrita é registrar respostas por escrito e acessar as atividades. Computador ou tablet acessível, lápis engrossado e pranchas, teclados e acionadores adaptados e software de predição de palavras atuam diretamente nisso. A adequação postural também é tecnologia assistiva e pode ajudar, por isso confunde, mas ela trata do posicionamento do corpo, e não diretamente do registro e do acesso à atividade."
+  "explicacao": "Gabarito: D. A necessidade descrita é registrar respostas por escrito e acessar as atividades. Computador ou tablet acessível, lápis engrossado e pranchas, teclados e acionadores adaptados e software de predição de palavras atuam diretamente nisso. A adequação postural também é tecnologia assistiva e pode ajudar, por isso confunde, mas ela trata do posicionamento do corpo, e não diretamente do registro e do acesso à atividade.",
+  "enunciado": "Em uma escola pública, uma professora do Atendimento Educacional Especializado (AEE) acompanha um estudante com deficiência que apresenta dificuldades para registrar suas respostas por escrito e acessar as atividades propostas na sala comum. Após avaliação, ela recomenda o uso de recursos de Tecnologia Assistiva e orienta os professores sobre sua utilização para favorecer a participação e a aprendizagem do estudante nas atividades escolares. Considerando esse contexto, é correto afirmar que as opções a seguir indicam recursos de Tecnologia Assistiva que atendem diretamente a necessidade funcional descrita, à exceção de uma. Assinale-a."
  },
  {
   "hash": "42daa14e256a88548e08797494bd3f6a",
@@ -36130,7 +36153,8 @@
  {
   "hash": "bf9593ec6485cf1850676dec56f37870",
   "correta": 2,
-  "explicacao": "Gabarito: C. O comando pede a afirmativa que não corresponde à trajetória de Anísio Teixeira. Ele foi um dos signatários do Manifesto dos Pioneiros da Educação Nova, de 1932, e não se recusou a assiná-lo. As demais estão corretas: a democracia é tema central de sua obra, Dewey foi sua grande referência teórica, inclusive para a pesquisa educacional, e ele apostou na criação de instituições, como universidades, para formar intelectuais."
+  "explicacao": "Gabarito: C. O comando pede a afirmativa que não corresponde à trajetória de Anísio Teixeira. Ele foi um dos signatários do Manifesto dos Pioneiros da Educação Nova, de 1932, e não se recusou a assiná-lo. As demais estão corretas: a democracia é tema central de sua obra, Dewey foi sua grande referência teórica, inclusive para a pesquisa educacional, e ele apostou na criação de instituições, como universidades, para formar intelectuais.",
+  "enunciado": "Em artigo publicado por ocasião do centenário de nascimento de Anísio Teixeira, Clarice Nunes escreveu: “Lembrar Anísio Teixeira, no seu centenário de nascimento, é chamar a atenção para o fato de que os homens capazes de manter o desejo pela educação por toda uma vida, como ele o fez, apesar das rupturas que lhe foram impostas pelas conjunturas políticas de 1935 e 1964, são imprescindíveis e, hoje, cada vez mais raros”. Assinale a opção que contém uma proposta que não corresponde às ideias nem à trajetória de Anísio Teixeira."
  },
  {
   "hash": "d6d61ff58b9a3b2d7e71b3da3f91226d",
