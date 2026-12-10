@@ -138,3 +138,9 @@ Cada questão tem dois stories: `sNN-pergunta` (sem gabarito, com espaço livre 
 **Figurinha:** o quiz do Instagram aceita até 4 opções (serve para s05); nas de 5 alternativas use a caixa "Perguntas" ("Qual a letra?") ou uma enquete A-B-C × D-E.
 **Impulsionar:** figurinhas interativas costumam não funcionar em anúncio de story (confirmar no Gerenciador); as alternativas já estão na imagem. Usar a peça `pergunta` como anúncio e `resposta` como segunda sequência/remarketing.
 **Texto do anúncio:** Você acertaria esta questão? Treine com o artigo da lei em cada resposta. 10 questões grátis, sem cartão. **CTA:** Saiba mais
+
+## f-crea-feed e f-pmam-feed — posts de feed "comente a letra" (1080×1350)
+Pergunta sem gabarito; peça pede comentário (engajamento). Responder nos comentários com o fundamento (revelar a resposta só depois de algumas horas) e repetir no story `s05-resposta` / `s01-resposta`.
+**Legenda CREA-AM:** Qual a resposta? 👇 Comente a letra!\n\nA ART é cobrada nos concursos de conselhos de engenharia. Treine a lei com o artigo que resolve cada questão no QB Concurso: 10 questões grátis, sem cartão. Link na bio.\n\nQuestão autoral. #CREAAM #concursopublico #ART #Confea #Manaus #Amazonas
+**Legenda PM-AM:** Você sabe qual a função constitucional da PM? 👇 Comente a letra!\n\nTreine com o artigo da lei em cada resposta. 10 questões grátis, sem cartão. Link na bio.\n\nQuestão autoral estilo FGV. #PMAM #concursopublico #SoldadoPM #Manaus #Amazonas
+Gabarito: CREA = B (Lei 6.496/1977, art. 1º); PM-AM = B (CF/88, art. 144, § 5º).
