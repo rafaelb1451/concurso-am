@@ -114,3 +114,7 @@ Sem citar concorrente: só o que o QB tem (certame próprio com 2.791 questões,
 **Texto principal:** O que o QB faz pelo CREA-AM: certame próprio, a lei dentro da plataforma (Lei 5.194/66, Lei 6.496/77, resoluções do Confea, Regimento Interno), comentário com o artigo que resolve e procedência sempre visível. Comece com 10 questões grátis.
 **Título:** O que o QB faz pelo CREA-AM
 **CTA:** Saiba mais
+
+## 15 — Três caminhos para estudar a lei do CREA (1080×1350)
+Comparação com Qconcursos e TEC. Verificado por busca em 10/12/2026: o Qconcursos TEM questões das Leis 5.194/66 e 6.496/77 e da legislação Confea/Crea; o TEC tem páginas de órgãos (CREA-MG, CREA-MA). Por isso **não** dizer que eles não têm legislação ou comentário. O diferencial real e verificável: o CREA-AM não aparece nas listas deles, e o QB entrega o certame pronto (questões + 20 materiais). Reconferir antes de subir.
+**Título:** Estudar a lei do CREA: 3 caminhos
