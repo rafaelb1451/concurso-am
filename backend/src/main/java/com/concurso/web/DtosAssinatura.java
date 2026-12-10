@@ -36,6 +36,8 @@ public final class DtosAssinatura {
             String endereco,
             String numero,
             String bairro,
+            // Nome completo do titular da cobrança (o Asaas recusa nome de uma palavra só).
+            String nome,
             // "CARTAO" (renovação automática) ou "PIX" (cobrança avulsa). Default CARTAO.
             String metodo
     ) {

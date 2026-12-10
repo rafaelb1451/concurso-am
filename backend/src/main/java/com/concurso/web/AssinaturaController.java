@@ -98,9 +98,11 @@ public class AssinaturaController {
         Usuario usuario = usuarios.findById(usuarioId)
                 .orElseThrow(() -> new IllegalStateException("Usuario nao encontrado."));
 
+        String nomeCobranca = nomeCompleto(request.nome() != null && !request.nome().isBlank()
+                ? request.nome() : usuario.getNome());
         String url = assinaturas.iniciarCheckout(usuarioId, plano.getId(), request.certames(),
                 new PaymentGateway.DadosCliente(
-                        usuario.getNome(),
+                        nomeCobranca,
                         usuario.getEmail(),
                         request.cpfCnpj(),
                         request.telefone(),
@@ -110,6 +112,23 @@ public class AssinaturaController {
                         request.bairro()),
                 request.metodo());
         return new DtosAssinatura.CheckoutView(url);
+    }
+
+    /**
+     * O Asaas recusa o checkout quando o nome do titular tem uma palavra só ("O campo name é inválido").
+     * Valida antes de chamar o gateway, com uma mensagem que o aluno entende.
+     */
+    static String nomeCompleto(String nome) {
+        String limpo = nome == null ? "" : nome.strip().replaceAll("\\s+", " ");
+        String[] partes = limpo.split(" ");
+        boolean ok = partes.length >= 2 && limpo.length() <= 100;
+        for (String parte : partes) {
+            ok = ok && parte.codePoints().filter(Character::isLetter).count() >= 2;
+        }
+        if (!ok || !limpo.codePoints().allMatch(c -> Character.isLetter(c) || c == ' ' || c == '\'' || c == '-' || c == '.')) {
+            throw new IllegalArgumentException("Informe o nome completo (nome e sobrenome), como está no CPF.");
+        }
+        return limpo;
     }
 
     /**

@@ -57,6 +57,7 @@ function rotuloCiclo(ciclo: string | null): string {
 /** Só aceita redirecionar para uma URL https devolvida pelo gateway. */
 /** Mesmas regras do servidor: o Asaas recusa o checkout sem esses dados. */
 export function validarCliente(c: {
+  nome: string
   cpfCnpj: string
   telefone: string
   cep: string
@@ -65,6 +66,8 @@ export function validarCliente(c: {
   bairro: string
 }): string | null {
   const so = (v: string) => v.replace(/\D/g, '')
+  const partes = c.nome.trim().split(/\s+/).filter(Boolean)
+  if (partes.length < 2 || partes.some((p) => p.length < 2)) return 'Informe o nome completo (nome e sobrenome), como está no CPF.'
   const doc = so(c.cpfCnpj)
   if (doc.length !== 11 && doc.length !== 14) return 'Informe um CPF (11 dígitos) ou CNPJ (14 dígitos).'
   let tel = so(c.telefone)
@@ -158,7 +161,7 @@ export default function Planos({
   const [validacao, setValidacao] = useState<string | null>(null)
   const [tentativa, setTentativa] = useState(0)
   const [metodo, setMetodo] = useState<'CARTAO' | 'PIX'>('CARTAO')
-  const [cliente, setCliente] = useState({ cpfCnpj: '', telefone: '', cep: '', endereco: '', numero: '', bairro: '' })
+  const [cliente, setCliente] = useState({ nome: '', cpfCnpj: '', telefone: '', cep: '', endereco: '', numero: '', bairro: '' })
 
   useEffect(() => registrarEvento('planos_visto'), [])
 
@@ -733,6 +736,11 @@ export default function Planos({
               Dados de cobrança exigidos pelo Asaas: preencha todos os campos.
             </p>
             <div className="mt-2 grid gap-3 sm:grid-cols-2">
+              <div className="sm:col-span-2">
+                <label htmlFor="ck-nome" className="qb-label">Nome completo (como no CPF)</label>
+                <input id="ck-nome" className="qb-input" required aria-required="true" autoComplete="name" value={cliente.nome}
+                  onChange={(e) => setCliente((c) => ({ ...c, nome: e.target.value }))} placeholder="Nome e sobrenome" />
+              </div>
               <div>
                 <label htmlFor="ck-cpf" className="qb-label">CPF/CNPJ</label>
                 <input id="ck-cpf" className="qb-input" required aria-required="true" inputMode="numeric" value={cliente.cpfCnpj}

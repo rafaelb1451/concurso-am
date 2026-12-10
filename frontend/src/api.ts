@@ -304,6 +304,7 @@ export interface AdminAssinatura {
 
 /** Dados do comprador exigidos pelo Asaas (cartão e Pix). */
 export interface CheckoutCliente {
+  nome?: string
   cpfCnpj?: string
   telefone?: string
   cep?: string
