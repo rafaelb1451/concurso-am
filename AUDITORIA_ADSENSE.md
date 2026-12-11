@@ -128,14 +128,14 @@ variables → Actions → Variables). É opcional, porque o `ads.txt` também ve
 **Infraestrutura e aprovação**
 1. [x] Fazer o deploy (10/12/2026). O `Caddyfile` mudou, e o deploy não recarrega o Caddy. Na VM:
    `docker compose up -d --force-recreate caddy`
-2. [ ] Criar a conta no AdSense e adicionar `qbconcurso.com.br`.
+2. [x] Conta criada e site `qbconcurso.com.br` adicionado.
 3. [x] `ADSENSE_PUBLISHER_ID` preenchido no `.env` da VM em 10/12/2026; `/ads.txt` e a meta tag das páginas públicas conferidos. A home (SPA) só ganha a meta tag com `VITE_ADSENSE_PUBLISHER_ID` no GitHub.
-4. [ ] Verificar por `ads.txt` ou meta tag e pedir a revisão. Manter `ADSENSE_HABILITADO=false`.
+4. [x] Verificado, revisado e aprovado pelo Google (10/12/2026).
 5. [ ] Enviar o sitemap no Search Console e conferir se as páginas estão indexadas.
 6. [ ] Aprovado: criar a mensagem para EEE, Reino Unido e Suíça em "Privacidade e mensagens". É a CMP
        certificada do próprio Google, entregue pelo script do AdSense; nesses países ela aparece depois do
        aceite no nosso aviso. Conferir com uma visita de lá. Outra CMP entra no lugar de `consentimento.js`.
-7. [ ] Criar os blocos, preencher os slots, manter os **anúncios automáticos desligados** (eles ignoram as
+7. [x] Blocos criados e ligados em 10/12/2026 (`ADSENSE_HABILITADO=true`, slots artigo, lista e lateral no `.env` da VM; anúncios só em páginas públicas de conteúdo). Pendente: conferir que os anúncios automáticos seguem desligados no painel. Texto original do passo: criar os blocos, preencher os slots, manter os **anúncios automáticos desligados** (eles ignoram as
        posições definidas aqui) e só então usar `ADSENSE_HABILITADO=true`.
 8. [ ] Testar com uma visita real. Nunca clicar nos próprios anúncios.
 
