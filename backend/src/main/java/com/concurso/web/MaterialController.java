@@ -1,6 +1,7 @@
 package com.concurso.web;
 
 import com.concurso.domain.MaterialEstudo;
+import com.concurso.service.AcessoService;
 import com.concurso.service.MaterialPdfService;
 import com.concurso.service.MaterialService;
 import com.concurso.service.RateLimiter;
@@ -32,11 +33,14 @@ public class MaterialController {
     private final MaterialService materiais;
     private final MaterialPdfService pdf;
     private final RateLimiter limiter;
+    private final AcessoService acesso;
 
-    public MaterialController(MaterialService materiais, MaterialPdfService pdf, RateLimiter limiter) {
+    public MaterialController(MaterialService materiais, MaterialPdfService pdf, RateLimiter limiter,
+                              AcessoService acesso) {
         this.materiais = materiais;
         this.pdf = pdf;
         this.limiter = limiter;
+        this.acesso = acesso;
     }
 
     @GetMapping
@@ -73,10 +77,12 @@ public class MaterialController {
                         .toList());
     }
 
-    /** PDF do material (capa, mapa mental, resumo, questoes e gabarito). */
+    /** PDF do material (capa, mapa mental, resumo, questoes e gabarito). Só para plano pago. */
     @GetMapping("/{slug}/pdf")
     public ResponseEntity<byte[]> pdf(@PathVariable String slug,
             @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
+        // O PDF traz até 5 questões com gabarito comentado: é conteúdo de assinante, não de FREE.
+        acesso.exigirPlanoPago(usuarioId);
         limiter.exigir("material-pdf:" + usuarioId, EXPORTACOES_POR_MINUTO);
         String slugLimpo = Parametros.slug(slug);
         MaterialEstudo material = materiais.entidade(slugLimpo, usuarioId);

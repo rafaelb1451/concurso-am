@@ -32,6 +32,9 @@ public class PublicoController {
     /** Teto de questões da prática gratuita. */
     static final int LIMITE_QUESTOES = 10;
 
+    /** Janela do limite diário da prática gratuita (o teto de 10 vale por dia, não por minuto). */
+    private static final long JANELA_DIARIA_MS = java.time.Duration.ofDays(1).toMillis();
+
     private final QuestionRepository questoes;
     private final RateLimiter limiter;
     private final com.concurso.service.DiagnosticoService diagnostico;
@@ -169,12 +172,20 @@ public class PublicoController {
     @Transactional(readOnly = true)
     public Map<String, Object> responder(@RequestBody RespostaPublica request,
             jakarta.servlet.http.HttpServletRequest requisicao) {
-        limiter.exigir("publico-responder:" + ClienteIp.de(requisicao), 20);
+        String ip = ClienteIp.de(requisicao);
+        limiter.exigir("publico-responder:" + ip, 20);
+        // A pratica gratuita libera 10 questoes POR DIA no servidor — nao por minuto. Sem este
+        // teto diario, um script rasparia o gabarito/comentario do banco inteiro em minutos.
+        limiter.exigir("publico-responder-diario:" + ip, LIMITE_QUESTOES, JANELA_DIARIA_MS);
         if (request == null || request.questaoId() == null || request.alternativa() == null) {
             throw new AuthException(HttpStatus.BAD_REQUEST, "Informe a questao e a alternativa.");
         }
         Question q = questoes.findById(request.questaoId())
                 .orElseThrow(() -> new AuthException(HttpStatus.NOT_FOUND, "Questao inexistente."));
+        if (!q.isAtiva()) {
+            // questao tirada do ar pela revisao: a pratica gratuita nao pode servir o gabarito
+            throw new AuthException(HttpStatus.NOT_FOUND, "Questao inexistente.");
+        }
         boolean acertou = q.getCorreta() == request.alternativa();
         Map<String, Object> saida = new LinkedHashMap<>();
         saida.put("acertou", acertou);

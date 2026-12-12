@@ -51,7 +51,7 @@ class ContaSemSenhaTest {
     @BeforeEach
     void setUp() {
         service = new AuthService(usuarios, sessoes, attempts, estudos, tokens, email,
-                identidades, google);
+                identidades, google, "", false);
 
         contaGoogle = new Usuario();
         contaGoogle.setId(7L);

@@ -42,7 +42,8 @@ class AuthServiceTest {
 
     @BeforeEach
     void setUp() {
-        service = new AuthService(usuarios, sessoes, attempts, estudos, tokens, email, identidades, google);
+        service = new AuthService(usuarios, sessoes, attempts, estudos, tokens, email,
+                identidades, google, "", true);
     }
 
     @Test
@@ -97,6 +98,38 @@ class AuthServiceTest {
         assertNull(cadastro.token());
         assertTrue(!cadastro.usuario().emailVerificado());
         verify(attempts).assignLegacyTo(99L);
+    }
+
+    @Test
+    void cadastroSemEmailEComFlagDesligadaNaoNasceVerificado() {
+        when(usuarios.existsByEmail("aluno@teste.com")).thenReturn(false);
+        when(usuarios.count()).thenReturn(0L);
+        when(email.configurado()).thenReturn(false);
+
+        AuthService rigoroso = new AuthService(usuarios, sessoes, attempts, estudos, tokens, email,
+                identidades, google, "", false);
+
+        AuthException erro = assertThrows(AuthException.class,
+                () -> rigoroso.cadastrar("Aluno", "aluno@teste.com", "Test123456", true, true));
+        assertTrue(erro.getMessage().contains("verificar"));
+    }
+
+    @Test
+    void adminEmailDefinidoPromoveSomenteOEmailConfigurado() {
+        when(usuarios.existsByEmail("aluno@teste.com")).thenReturn(false);
+        when(usuarios.count()).thenReturn(0L);
+        when(usuarios.save(any())).thenAnswer(invocation -> {
+            Usuario u = invocation.getArgument(0);
+            u.setId(10L);
+            return u;
+        });
+        when(email.configurado()).thenReturn(false);
+
+        AuthService comAdmin = new AuthService(usuarios, sessoes, attempts, estudos, tokens, email,
+                identidades, google, "admin@teste.com", true);
+
+        Dtos.AuthView aluno = comAdmin.cadastrar("Aluno", "aluno@teste.com", "Test123456", true, true);
+        assertTrue(!aluno.usuario().admin());
     }
 
     @Test

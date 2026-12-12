@@ -25,6 +25,8 @@ import java.util.Map;
 @RequestMapping("/api")
 public class AuthController {
 
+    private static final long UMA_HORA_MS = 60 * 60 * 1000L;
+
     private final AuthService auth;
     private final DadosPessoaisService dados;
     private final ExclusaoContaService exclusao;
@@ -49,6 +51,7 @@ public class AuthController {
                                    jakarta.servlet.http.HttpServletRequest requisicao,
                                    jakarta.servlet.http.HttpServletResponse resposta) {
         limiter.exigir("cadastro:" + ClienteIp.de(requisicao), 5);
+        limiter.exigir("cadastro-h:" + ClienteIp.de(requisicao), 20, UMA_HORA_MS);
         return comCookie(auth.cadastrar(request.nome(), request.email(), request.senha(),
                 request.aceitouTermos(), request.aceitouPrivacidade()), requisicao, resposta);
     }
@@ -75,6 +78,11 @@ public class AuthController {
                                jakarta.servlet.http.HttpServletRequest requisicao,
                                jakarta.servlet.http.HttpServletResponse resposta) {
         limiter.exigir("login:" + ClienteIp.de(requisicao), 10);
+        // contra password spraying lento: teto por hora por IP e por e-mail alvo (vindo de qualquer IP)
+        limiter.exigir("login-h:" + ClienteIp.de(requisicao), 60, UMA_HORA_MS);
+        if (request.email() != null) {
+            limiter.exigir("login-email-h:" + request.email().strip().toLowerCase(), 30, UMA_HORA_MS);
+        }
         return comCookie(auth.login(request.email(), request.senha()), requisicao, resposta);
     }
 
@@ -100,6 +108,7 @@ public class AuthController {
             @Valid @RequestBody Dtos.SolicitarResetRequest request,
             jakarta.servlet.http.HttpServletRequest requisicao) {
         limiter.exigir("solicitar-reset:" + ClienteIp.de(requisicao), 5);
+        limiter.exigir("solicitar-reset-h:" + ClienteIp.de(requisicao), 15, UMA_HORA_MS);
         auth.solicitarReset(request.email());
         return Map.of("ok", true);
     }

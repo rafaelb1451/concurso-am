@@ -39,12 +39,16 @@ public class AuthService {
     private final EmailService emailService;
     private final IdentidadeExternaRepository identidades;
     private final GoogleTokenVerifier google;
+    private final String adminEmail;
+    private final boolean cadastroSemVerificacao;
     private final SecureRandom aleatorio = new SecureRandom();
 
     public AuthService(UsuarioRepository usuarios, SessaoRepository sessoes,
                        AttemptRepository attempts, SessaoEstudoRepository estudos,
                        TokenContaRepository tokens, EmailService email,
-            IdentidadeExternaRepository identidades, GoogleTokenVerifier google) {
+            IdentidadeExternaRepository identidades, GoogleTokenVerifier google,
+            @org.springframework.beans.factory.annotation.Value("${concurso.admin.email:}") String adminEmail,
+            @org.springframework.beans.factory.annotation.Value("${concurso.email.cadastro-sem-verificacao:false}") boolean cadastroSemVerificacao) {
         this.usuarios = usuarios;
         this.sessoes = sessoes;
         this.attempts = attempts;
@@ -53,6 +57,8 @@ public class AuthService {
         this.emailService = email;
         this.identidades = identidades;
         this.google = google;
+        this.adminEmail = adminEmail == null ? "" : adminEmail.trim();
+        this.cadastroSemVerificacao = cadastroSemVerificacao;
     }
 
     @Transactional
@@ -78,16 +84,24 @@ public class AuthService {
         usuario.setTermosAceitosEm(Instant.now());
         usuario.setPrivacidadeAceitaEm(Instant.now());
 
-        boolean primeiroUsuario = usuarios.count() == 0;
-        usuario.setAdmin(primeiroUsuario);
+        long total = usuarios.count();
+        boolean primeiroUsuario = total == 0;
+        // Admin por bootstrap explícito (ADMIN_EMAIL); sem ele, mantém o "primeiro é admin" só
+        // para não deixar uma instalação nova sem administrador (dev e primeiros deploys).
+        usuario.setAdmin(deveSerAdmin(emailNormalizado, primeiroUsuario));
 
         boolean emailAtivo = emailService.configurado();
         if (emailAtivo) {
             usuario.setEmailVerificado(false);
-        } else {
-            // E-mail pausado (sem domínio/remetente): a conta já nasce verificada e ativa.
+        } else if (cadastroSemVerificacao) {
+            // Só em ambientes SEM e-mail (dev/teste, opt-in explícito): a conta nasce verificada.
+            // Em produção a flag fica desligada — sem e-mail o cadastro falha em vez de criar uma
+            // conta "verificada" que qualquer um poderia reivindicar pelo login do Google.
             usuario.setEmailVerificado(true);
             usuario.setEmailVerificadoEm(Instant.now());
+        } else {
+            throw new AuthException(org.springframework.http.HttpStatus.SERVICE_UNAVAILABLE,
+                    "Não foi possível verificar seu e-mail agora. Tente novamente mais tarde.");
         }
         usuarios.save(usuario);
         if (primeiroUsuario) {
@@ -374,7 +388,7 @@ public class AuthService {
             usuario.setEmailVerificadoEm(Instant.now());
             usuario.setTermosAceitosEm(Instant.now());
             usuario.setPrivacidadeAceitaEm(Instant.now());
-            usuario.setAdmin(usuarios.count() == 0);
+            usuario.setAdmin(deveSerAdmin(normalizarEmail(conta.email()), usuarios.count() == 0));
             usuarios.save(usuario);
         }
 
@@ -426,5 +440,19 @@ public class AuthService {
 
     private static String normalizarEmail(String email) {
         return email == null ? "" : email.trim().toLowerCase();
+    }
+
+    /**
+     * Decide se um cadastro nasce administrador. Com {@code ADMIN_EMAIL} definido, apenas esse
+     * e-mail vira admin (mesmo que o banco esteja vazio — um cadastro concorrente de outro e-mail
+     * não ganha o privilégio). Sem a variável, mantém o "primeiro usuário é admin" apenas para
+     * não deixar uma instalação nova sem administrador.
+     */
+    private boolean deveSerAdmin(String email, boolean primeiroUsuario) {
+        String alvo = normalizarEmail(adminEmail);
+        if (!alvo.isEmpty()) {
+            return alvo.equals(email);
+        }
+        return primeiroUsuario;
     }
 }

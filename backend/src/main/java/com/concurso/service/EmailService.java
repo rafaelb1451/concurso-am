@@ -142,7 +142,8 @@ public class EmailService {
 
     private void enviar(String to, String subject, String titulo, String texto, String link, String rodape) {
         if (!configurado()) {
-            log.info("SMTP não configurado; e-mail '{}' para {} não enviado. Link: {}", subject, to, link);
+            // O link carrega token válido (reset/verificação): nunca vai para o log.
+            log.info("SMTP não configurado; e-mail '{}' para {} não enviado.", subject, to);
             return;
         }
 

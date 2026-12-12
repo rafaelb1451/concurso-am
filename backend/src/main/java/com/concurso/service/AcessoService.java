@@ -88,6 +88,15 @@ public class AcessoService {
         return planoDe(usuarioId).ilimitado();
     }
 
+    /** Recursos de assinante (ex.: PDF com gabarito) exigem plano pago; FREE recebe 403. */
+    public void exigirPlanoPago(Long usuarioId) {
+        if (usuarioId == null || !planoDe(usuarioId).pago()) {
+            throw new AuthException(HttpStatus.FORBIDDEN,
+                    "Este recurso está disponível nos planos pagos."
+                            + " Assine o Básico ou o Plus para baixar o material com gabarito.");
+        }
+    }
+
     public int limiteDiario(Long usuarioId) {
         return planoDe(usuarioId).getLimiteDiarioQuestoes();
     }

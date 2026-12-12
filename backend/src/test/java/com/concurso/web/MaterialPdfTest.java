@@ -1,6 +1,11 @@
 package com.concurso.web;
 
+import com.concurso.domain.Assinatura;
+import com.concurso.domain.Plano;
+import com.concurso.domain.StatusAssinatura;
 import com.concurso.domain.Usuario;
+import com.concurso.repo.AssinaturaRepository;
+import com.concurso.repo.PlanoRepository;
 import com.concurso.repo.UsuarioRepository;
 import com.concurso.service.SenhaHash;
 import org.junit.jupiter.api.BeforeEach;
@@ -16,6 +21,7 @@ import java.net.http.HttpClient;
 import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
+import java.time.Instant;
 import java.util.Optional;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
@@ -46,6 +52,12 @@ class MaterialPdfTest {
     @Autowired
     private UsuarioRepository usuarios;
 
+    @Autowired
+    private PlanoRepository planos;
+
+    @Autowired
+    private AssinaturaRepository assinaturas;
+
     private final HttpClient http = HttpClient.newHttpClient();
     private String token;
 
@@ -58,6 +70,17 @@ class MaterialPdfTest {
         usuario.setSenhaHash(SenhaHash.gerar("Test123456"));
         usuario.setEmailVerificado(true);
         usuarios.save(usuario);
+
+        // O PDF traz gabarito comentado: é recurso de assinante. Concede um Básico ativo.
+        Plano basico = planos.findByCodigo(Plano.BASICO).orElseThrow();
+        Assinatura assinatura = new Assinatura();
+        assinatura.setUsuarioId(usuario.getId());
+        assinatura.setPlanoId(basico.getId());
+        assinatura.setGateway("manual");
+        assinatura.setStatus(StatusAssinatura.ATIVA);
+        assinatura.setPeriodoInicio(Instant.now());
+        assinatura.setPeriodoFim(Instant.now().plusSeconds(3600));
+        assinaturas.save(assinatura);
 
         HttpRequest login = HttpRequest.newBuilder(URI.create("http://localhost:" + porta + "/api/login"))
                 .header("Content-Type", "application/json")

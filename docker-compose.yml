@@ -45,6 +45,10 @@ services:
     environment:
       DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY}
       GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      # E-mail que vira administrador no cadastro/login Google (vazio = legado "primeiro é admin")
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      # true = cadastro nasce verificado quando o SMTP está desligado (SÓ dev/teste)
+      CADASTRO_SEM_VERIFICACAO: ${CADASTRO_SEM_VERIFICACAO:-false}
       # Desligue em emergencia para reverter ao comportamento antigo (sem escopo).
       ACESSO_ESCOPO_POR_CERTAME: ${ACESSO_ESCOPO_POR_CERTAME:-true}
       ASAAS_API_KEY: ${ASAAS_API_KEY:-}

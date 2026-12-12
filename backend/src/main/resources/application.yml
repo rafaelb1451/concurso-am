@@ -7,6 +7,10 @@ concurso:
     # false = comportamento antigo (sem escopo: todo conteudo visivel), para
     #         desligar em emergencia via ACESSO_ESCOPO_POR_CERTAME=false.
     escopo-por-certame: ${ACESSO_ESCOPO_POR_CERTAME:true}
+  # E-mail que vira administrador no cadastro/login Google. Vazio = mantém o
+  # comportamento legado de "primeiro usuário é admin" (dev/primeiro deploy).
+  admin:
+    email: ${ADMIN_EMAIL:}
   # URL publica usada em canonical, sitemap e JSON-LD das paginas de SEO.
   seo:
     url: ${SEO_BASE_URL:https://qbconcurso.com.br}
@@ -20,6 +24,9 @@ concurso:
     slot-lateral: ${ADSENSE_SLOT_LATERAL:}
   email:
     remetente: ${SMTP_FROM:}
+    # Sem SMTP configurado, o cadastro nasce verificado? true = sim (dev/teste);
+    # produção usa false: sem e-mail, o cadastro falha em vez de criar conta "verificada".
+    cadastro-sem-verificacao: ${CADASTRO_SEM_VERIFICACAO:true}
   # Central de ajuda: destino do formulario "Falar com o suporte" (padrao: o SMTP_FROM).
   suporte:
     email: ${SUPORTE_EMAIL:}

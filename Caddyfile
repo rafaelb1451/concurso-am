@@ -28,6 +28,8 @@
 		# (seo/Anuncios.java); todo o resto, inclusive o app logado, fica com esta
 		?Content-Security-Policy "default-src 'self'; script-src 'self' https://accounts.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.googleusercontent.com; connect-src 'self' https://accounts.google.com; frame-src https://accounts.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
 		-Server
+		# o Spring lista os métodos aceitos (inclui TRACE) em OPTIONS: não há motivo para anunciar
+		-Allow
 	}
 
 	# nenhum caminho especial: tudo vai para o Spring (que serve o SPA e a API)
@@ -48,5 +50,6 @@
 
 # www -> domínio principal
 www.{$DOMINIO} {
+	header -Server
 	redir https://{$DOMINIO}{uri} permanent
 }
