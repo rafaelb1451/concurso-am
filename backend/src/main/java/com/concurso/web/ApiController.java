@@ -31,13 +31,16 @@ public class ApiController {
     private final EvolucaoService evolucao;
     private final com.concurso.service.AcessoService acesso;
     private final com.concurso.service.RateLimiter limiter;
+    private final com.concurso.service.QuestoesPdfService questoesPdf;
 
     public ApiController(QuestaoService questoes,
                          com.concurso.service.ImportService importService,
                          com.concurso.service.SimuladoService simuladoService,
                          EvolucaoService evolucao,
                            com.concurso.service.AcessoService acesso,
-                         com.concurso.service.RateLimiter limiter) {
+                         com.concurso.service.RateLimiter limiter,
+                         com.concurso.service.QuestoesPdfService questoesPdf) {
+        this.questoesPdf = questoesPdf;
         this.limiter = limiter;
         this.questoes = questoes;
         this.importService = importService;
@@ -80,6 +83,33 @@ public class ApiController {
                                             @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
         return questoes.listar(usuarioId, Parametros.concurso(concurso), Parametros.materia(materia),
                 Parametros.assunto(assunto), Parametros.banca(banca), quantidade);
+    }
+
+    /**
+     * Caderno em PDF para resolver à mão. Sem gabarito para todos; o gabarito comentado é de plano pago.
+     * A seleção e o escopo do plano são os mesmos de {@code /questoes}.
+     */
+    @GetMapping("/questoes/pdf")
+    public ResponseEntity<byte[]> questoesPdf(@RequestParam(required = false) String concurso,
+                                              @RequestParam(required = false) String materia,
+                                              @RequestParam(required = false) String assunto,
+                                              @RequestParam(required = false) String banca,
+                                              @RequestParam(defaultValue = "10") int quantidade,
+                                              @RequestParam(defaultValue = "false") boolean gabarito,
+                                              @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
+        if (gabarito) {
+            acesso.exigirPlanoPago(usuarioId);
+        }
+        limiter.exigir("questoes-pdf:" + usuarioId, 6);
+        String c = Parametros.concurso(concurso), m = Parametros.materia(materia),
+                a = Parametros.assunto(assunto), b = Parametros.banca(banca);
+        byte[] conteudo = questoesPdf.caderno(usuarioId, c, m, a, b, quantidade, gabarito);
+        return ResponseEntity.ok()
+                .contentType(org.springframework.http.MediaType.APPLICATION_PDF)
+                .header(org.springframework.http.HttpHeaders.CONTENT_DISPOSITION,
+                        "attachment; filename=\"questoes-qb.pdf\"")
+                .contentLength(conteudo.length)
+                .body(conteudo);
     }
 
     @PostMapping("/questoes/{id}/responder")

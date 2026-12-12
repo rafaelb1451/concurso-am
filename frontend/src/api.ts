@@ -475,6 +475,18 @@ export const api = {
     get<Topico[]>(`/topicos${qs({ banca, concurso })}`),
   questoes: (banca?: string, concurso?: string, materia?: string, assunto?: string, quantidade = 10) =>
     get<Question[]>(`/questoes${qs({ banca, concurso, materia, assunto, quantidade })}`),
+  questoesPdf: (
+    banca?: string,
+    concurso?: string,
+    materia?: string,
+    assunto?: string,
+    quantidade = 10,
+    gabarito = false,
+  ) =>
+    getBlob(
+      `/questoes/pdf${qs({ banca, concurso, materia, assunto, quantidade, gabarito: gabarito ? 'true' : undefined })}`,
+      'Não foi possível gerar o PDF das questões.',
+    ),
   reportarQuestao: (id: number, motivo: MotivoReporte, descricao: string) =>
     post<{ ok: boolean }>(`/questoes/${id}/reportar`, { motivo, descricao }),
   adminReportes: (status: StatusReporte | 'TODOS' = 'ABERTO') =>

@@ -64,6 +64,14 @@ public class QuestaoService {
     @Transactional(readOnly = true)
     public List<Dtos.QuestionView> listar(Long usuarioId, String concurso, String materia,
                                           String assunto, String banca, int quantidade) {
+        return selecionar(usuarioId, concurso, materia, assunto, banca, quantidade).stream()
+                .map(QuestaoService::toView).toList();
+    }
+
+    /** Mesma seleção de {@link #listar}, devolvendo as entidades (usada pelo PDF das questões). */
+    @Transactional(readOnly = true)
+    public List<Question> selecionar(Long usuarioId, String concurso, String materia,
+                                     String assunto, String banca, int quantidade) {
         Set<String> escopo = acesso.certamesDe(usuarioId);
         boolean todos = concurso == null || concurso.isBlank() || "TODOS".equalsIgnoreCase(concurso);
         if (!todos) {
@@ -79,7 +87,7 @@ public class QuestaoService {
         Collections.shuffle(encontradas, random);
 
         int limite = Math.max(1, Math.min(50, quantidade));
-        return encontradas.stream().limit(limite).map(QuestaoService::toView).toList();
+        return encontradas.stream().limit(limite).toList();
     }
 
     @Transactional

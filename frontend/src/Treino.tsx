@@ -1,7 +1,7 @@
 import { useEffect, useId, useState, type ReactNode } from 'react'
 import AvisoDestaque from './AvisoDestaque'
-import { ArrowRight, BookOpen, CircleHelp, Clock3, Highlighter, Pencil, Scissors, Sparkles } from 'lucide-react'
-import type { Answer, Banca, Concurso, Question } from './api'
+import { ArrowRight, BookOpen, CircleHelp, Clock3, Download, Highlighter, Pencil, Scissors, Sparkles } from 'lucide-react'
+import { api, type Answer, type Banca, type Concurso, type Question } from './api'
 import PomodoroEstudo, { type ModoTempo } from './PomodoroEstudo'
 import MarcadorTexto from './MarcadorTexto'
 import Rascunho from './Rascunho'
@@ -184,6 +184,14 @@ export function TreinoInicio(props: {
           {props.carregando ? 'Carregando…' : 'Começar sessão'}
           {props.carregando ? null : <ArrowRight className="h-4 w-4" aria-hidden="true" />}
         </button>
+
+        <BaixarPdf
+          banca={props.banca}
+          concurso={props.concurso}
+          materia={props.materia}
+          assunto={props.assunto}
+          quantidade={props.modoTempo === 'livre' ? 30 : props.quantidade}
+        />
       </Card>
 
       <div className="grid gap-3 sm:grid-cols-3">
@@ -203,6 +211,85 @@ export function TreinoInicio(props: {
           texto="Cada resposta mostra o artigo de lei ou item do edital que resolve."
         />
       </div>
+    </div>
+  )
+}
+
+/** Caderno em PDF para resolver à mão: mesmos filtros da sessão; gabarito comentado só nos planos pagos. */
+function BaixarPdf(props: {
+  banca: string
+  concurso: string
+  materia: string
+  assunto: string
+  quantidade: number
+}) {
+  const [gerando, setGerando] = useState(false)
+  const [gabarito, setGabarito] = useState(false)
+  const [erro, setErro] = useState<string | null>(null)
+  const idGabarito = useId()
+
+  async function baixar() {
+    if (gerando) return
+    setGerando(true)
+    setErro(null)
+    let url: string | null = null
+    try {
+      const blob = await api.questoesPdf(
+        props.banca,
+        props.concurso,
+        props.materia || undefined,
+        props.assunto || undefined,
+        props.quantidade,
+        gabarito,
+      )
+      url = URL.createObjectURL(blob)
+      const link = document.createElement('a')
+      link.href = url
+      link.download = 'questoes-qb.pdf'
+      link.rel = 'noopener'
+      link.style.display = 'none'
+      document.body.appendChild(link)
+      link.click()
+      link.remove()
+    } catch (e) {
+      setErro(e instanceof Error ? e.message : 'Não foi possível gerar o PDF das questões.')
+    } finally {
+      setGerando(false)
+      const criada = url
+      if (criada) window.setTimeout(() => URL.revokeObjectURL(criada), 0)
+    }
+  }
+
+  return (
+    <div className="mt-4 border-t border-ink-100 pt-4">
+      <p className="text-xs leading-relaxed text-ink-600">
+        Prefere resolver no papel? Baixe as questões com os filtros acima, com folha de respostas.
+      </p>
+      <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-2">
+        <button
+          type="button"
+          onClick={() => void baixar()}
+          disabled={gerando}
+          className="qb-btn-ghost min-h-11 text-sm"
+        >
+          <Download className="h-4 w-4" aria-hidden="true" />
+          {gerando ? 'Gerando…' : 'Baixar questões em PDF'}
+        </button>
+        <label htmlFor={idGabarito} className="flex min-h-11 items-center gap-2 text-xs text-ink-600">
+          <input
+            id={idGabarito}
+            type="checkbox"
+            checked={gabarito}
+            onChange={(e) => setGabarito(e.target.checked)}
+          />
+          Incluir gabarito comentado (planos pagos)
+        </label>
+      </div>
+      {erro ? (
+        <p role="alert" className="mt-2 text-xs font-medium text-err-700">
+          {erro}
+        </p>
+      ) : null}
     </div>
   )
 }
