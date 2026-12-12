@@ -1,3 +1,5 @@
+import { lerConsentimento } from './consentimento'
+
 /**
  * Funil de conversão anônimo (POST /api/publico/evento).
  *
@@ -59,7 +61,7 @@ function rastreioBloqueado(): boolean {
 export function registrarEvento(tipo: EventoFunil): void {
   if (import.meta.env.MODE === 'test' || typeof window === 'undefined') return
   try {
-    if (rastreioBloqueado()) return
+    if (rastreioBloqueado() || lerConsentimento() === false) return
     if (armazenado('session', PREFIXO_ENVIADO + tipo)) return
     armazenado('session', PREFIXO_ENVIADO + tipo, () => '1')
     const visitante = armazenado('local', CHAVE_VISITANTE, novoId)

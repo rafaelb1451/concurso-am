@@ -1,5 +1,7 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react'
 import CentralAjuda from './CentralAjuda'
+import AvisoCookies from './AvisoCookies'
+import Novidades from './Novidades'
 import {
   api,
   ApiError,
@@ -570,6 +572,7 @@ export default function App() {
             onVoltar={() => window.history.back()}
           />
           <CentralAjuda />
+          <AvisoCookies />
         </>
       )
     }
@@ -602,6 +605,7 @@ export default function App() {
         </main>
         <SiteFooter />
         <CentralAjuda />
+        <AvisoCookies />
       </div>
     )
   }
@@ -839,6 +843,8 @@ export default function App() {
         <SiteFooter />
       </div>
       <CentralAjuda usuario={usuario} acimaDaNavInferior />
+      <AvisoCookies />
+      <Novidades usuario={usuario} />
     </div>
   )
 }
