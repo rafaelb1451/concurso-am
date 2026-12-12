@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { ShieldCheck } from 'lucide-react'
 import { EVENTO_CONSENTIMENTO, gravarConsentimento, lerConsentimento } from './consentimento'
 
 /** Banner de aceite da Política de Privacidade, exibido ao abrir o app até a pessoa responder. */
@@ -18,21 +19,32 @@ export default function AvisoCookies() {
       role="dialog"
       aria-modal="false"
       aria-label="Aviso de privacidade e cookies"
-      className="fixed inset-x-0 bottom-0 z-[60] border-t border-ink-200 bg-surface p-4 shadow-lg sm:inset-x-4 sm:bottom-4 sm:mx-auto sm:max-w-3xl sm:rounded-2xl sm:border"
+      className="fixed inset-x-3 bottom-3 z-[60] rounded-2xl border border-ink-200 bg-surface p-4 shadow-pop sm:inset-x-auto sm:bottom-5 sm:left-5 sm:w-[26rem] sm:p-5"
     >
-      <p className="text-[13px] leading-relaxed text-ink-700">
-        Usamos um cookie para manter você conectado e guardamos no aparelho suas anotações e preferências.
-        Se você aceitar, também permitimos anúncios de terceiros nas páginas abertas de conteúdo. Leia a{' '}
-        <a href="/privacidade.html" className="font-semibold text-brand-700 underline">
-          Política de Privacidade
-        </a>
-        .
-      </p>
-      <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:justify-end">
-        <button type="button" className="qb-btn-ghost min-h-11" onClick={() => gravarConsentimento(false)}>
+      <div className="flex items-start gap-3">
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700">
+          <ShieldCheck className="h-5 w-5" aria-hidden="true" />
+        </span>
+        <div className="min-w-0">
+          <h2 className="text-sm font-bold text-ink-900">Sua privacidade</h2>
+          <p className="mt-1 text-[13px] leading-relaxed text-ink-600">
+            Usamos um cookie para manter você conectado e guardamos no aparelho suas anotações e
+            preferências. Se você aceitar, também permitimos anúncios de terceiros nas páginas abertas
+            de conteúdo.
+          </p>
+          <a
+            href="/privacidade.html"
+            className="mt-1.5 inline-block text-[13px] font-semibold text-brand-700 underline underline-offset-2"
+          >
+            Ler a Política de Privacidade
+          </a>
+        </div>
+      </div>
+      <div className="mt-4 grid grid-cols-2 gap-2">
+        <button type="button" className="qb-btn-ghost" onClick={() => gravarConsentimento(false)}>
           Só o necessário
         </button>
-        <button type="button" className="qb-btn min-h-11" onClick={() => gravarConsentimento(true)}>
+        <button type="button" className="qb-btn" onClick={() => gravarConsentimento(true)}>
           Aceitar
         </button>
       </div>
