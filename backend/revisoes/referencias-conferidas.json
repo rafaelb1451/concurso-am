@@ -1,5 +1,5 @@
 {
- "motivo": "Questões que o tools/auditar-referencias.mjs aponta (citam texto, figura ou tabela), mas que foram conferidas à mão em 03/12/2026: o material está no próprio enunciado ou não é necessário para responder. Em 06/12/2026 entram as questões dos cadernos de PM, guarda e penitenciário (e4615 em diante) cujo texto-base, trecho citado ou dado está no próprio enunciado. Em 09/12/2026 entram as da OAB e dos cadernos de professor (e6454 em diante), cujo texto-base ou dado está no próprio enunciado.",
+ "motivo": "Questões que o tools/auditar-referencias.mjs aponta (citam texto, figura ou tabela), mas que foram conferidas à mão em 03/12/2026: o material está no próprio enunciado ou não é necessário para responder. Em 06/12/2026 entram as questões dos cadernos de PM, guarda e penitenciário (e4615 em diante) cujo texto-base, trecho citado ou dado está no próprio enunciado. Em 09/12/2026 entram as da OAB e dos cadernos de professor (e6454 em diante), cujo texto-base ou dado está no próprio enunciado. Em 15/12/2026 entra a e9042 (AES, lote autoral de TI): 'texto original' é o texto claro da criptografia, não um texto-base.",
  "ids": [
   "c69",
   "c249",
@@ -172,6 +172,7 @@
   "e8554",
   "e8563",
   "e8581",
-  "e8656"
+  "e8656",
+  "e9042"
  ]
 }
