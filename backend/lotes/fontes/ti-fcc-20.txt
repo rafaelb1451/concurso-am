@@ -1,0 +1,408 @@
+# Lote 20 — Revisão geral de TI: redes, SO, bancos, segurança e engenharia (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Redes e infraestrutura
+fundamento: Modelo OSI — camada de rede
+dificuldade: 1
+enunciado: No modelo OSI, o roteamento de pacotes entre redes é função da camada
+A) física.
+B) de enlace.
+C*) de rede.
+D) de sessão.
+E) de aplicação.
+explicacao: A camada de rede (3) trata do endereçamento lógico e do roteamento, e o IP é seu principal protocolo.
+---
+assunto: Redes e infraestrutura
+fundamento: Modelo OSI — camada de enlace
+dificuldade: 2
+enunciado: O endereço MAC é utilizado na camada de
+A) aplicação.
+B) transporte.
+C) rede.
+D*) enlace.
+E) apresentação.
+explicacao: O MAC identifica a interface na camada de enlace de dados, e o IP atua na camada de rede.
+---
+assunto: Redes e infraestrutura
+fundamento: Protocolo ARP
+dificuldade: 2
+enunciado: O protocolo ARP é usado para descobrir
+A) o nome de domínio de um host.
+B*) o endereço MAC a partir do endereço IP.
+C) a rota até um servidor remoto.
+D) a velocidade do enlace.
+E) o tamanho da janela do TCP.
+explicacao: O ARP mapeia o IP no MAC dentro da rede local, por meio de broadcast.
+---
+assunto: Redes e infraestrutura
+fundamento: ICMP — ping
+dificuldade: 2
+enunciado: O comando ping utiliza, para testar a conectividade, o protocolo
+A) HTTP.
+B) SMTP.
+C) FTP.
+D) SNMP.
+E*) ICMP.
+explicacao: O ping envia mensagens ICMP echo request e aguarda o echo reply, e mede o tempo de ida e volta.
+---
+assunto: Redes e infraestrutura
+fundamento: Portas conhecidas
+dificuldade: 1
+enunciado: A porta padrão do protocolo HTTPS é a
+A) 21.
+B) 25.
+C) 80.
+D*) 443.
+E) 3306.
+explicacao: O HTTPS usa a 443, e o HTTP, a 80. O FTP usa a 21, o SMTP, a 25, e o MySQL, a 3306.
+---
+assunto: Redes e infraestrutura
+fundamento: Máscara de sub-rede
+dificuldade: 2
+enunciado: A máscara 255.255.255.0 corresponde ao prefixo
+A) /8.
+B) /16.
+C*) /24.
+D) /28.
+E) /30.
+explicacao: Três octetos completos têm 24 bits em 1, o que dá /24, com 254 hosts úteis.
+---
+assunto: Redes e infraestrutura
+fundamento: Sub-redes — cálculo
+dificuldade: 3
+enunciado: Uma rede /27 de IPv4 oferece quantos endereços utilizáveis para hosts?
+A) 14.
+B) 16.
+C) 32.
+D) 64.
+E*) 30.
+explicacao: Em /27 restam 5 bits para hosts: 2^5 = 32 endereços, dos quais 2 são reservados (rede e broadcast), restando 30.
+---
+assunto: Redes e infraestrutura
+fundamento: NAT
+dificuldade: 2
+enunciado: O NAT permite que
+A*) hosts privados usem um IP público.
+B) os pacotes sejam cifrados na origem.
+C) o DNS resolva nomes mais rápido.
+D) as redes usem apenas IPv6.
+E) o switch aprenda endereços MAC.
+explicacao: O NAT traduz endereços privados em públicos, e economiza endereços IPv4.
+---
+assunto: Redes e infraestrutura
+fundamento: Firewall — stateful
+dificuldade: 3
+enunciado: Um firewall com inspeção de estado (stateful) decide sobre os pacotes
+A*) considerando o estado da conexão.
+B) olhando apenas o endereço MAC de origem.
+C) sem registrar nenhuma informação das conexões.
+D) apenas pelo conteúdo das páginas web.
+E) somente pela hora do dia.
+explicacao: A tabela de estados permite aceitar respostas de conexões iniciadas internamente, ao contrário do filtro de pacotes simples.
+---
+assunto: Redes e infraestrutura
+fundamento: Proxy reverso e balanceador
+dificuldade: 3
+enunciado: Um balanceador de carga tem como finalidade
+A*) distribuir requisições entre servidores.
+B) cifrar as senhas dos usuários.
+C) armazenar cópias de segurança.
+D) compilar o código das aplicações.
+E) bloquear apenas os vírus.
+explicacao: O balanceador melhora a disponibilidade e o desempenho, e pode verificar a saúde dos servidores e redirecionar o tráfego.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Processos e threads
+dificuldade: 3
+enunciado: Em um sistema operacional, as threads de um mesmo processo
+A) não compartilham memória.
+B) rodam sempre em computadores diferentes.
+C*) compartilham a memória do processo.
+D) têm cada uma sua própria tabela de arquivos.
+E) só podem existir em número de uma.
+explicacao: As threads dividem código, dados e arquivos abertos, e têm pilha e registradores próprios. Por isso a criação e a troca de contexto são mais leves.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Escalonamento de processos
+dificuldade: 3
+enunciado: No escalonamento Round Robin, cada processo recebe
+A) a CPU até terminar, sem interrupção.
+B) a CPU apenas se tiver a maior prioridade.
+C*) uma fatia de tempo, em rodízio.
+D) a CPU na ordem alfabética do nome.
+E) um núcleo exclusivo.
+explicacao: O Round Robin é preemptivo, e cada processo executa durante um quantum, voltando ao fim da fila se não terminar.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Deadlock — condições
+dificuldade: 3
+enunciado: Entre as condições necessárias para um deadlock, inclui-se a
+A) preempção forçada de recursos.
+B) ausência de exclusão mútua.
+C) liberação imediata dos recursos.
+D*) espera circular entre processos.
+E) execução em um único processo.
+explicacao: As quatro condições são exclusão mútua, posse e espera, não preempção e espera circular. Eliminar uma delas previne o deadlock.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Memória virtual — paginação
+dificuldade: 3
+enunciado: Na paginação, a memória é dividida em blocos de
+A) tamanho variável, definidos pelo programa.
+B*) tamanho fixo, as páginas.
+C) apenas um byte cada.
+D) tamanho igual ao do disco rígido.
+E) dados ordenados por nome.
+explicacao: A paginação elimina a fragmentação externa, e a tabela de páginas faz o mapeamento entre endereços virtuais e físicos.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Memória virtual — thrashing
+dificuldade: 3
+enunciado: O thrashing ocorre quando o sistema
+A*) gasta mais tempo trocando páginas.
+B) executa muitos processos sem usar memória.
+C) fica com a memória totalmente livre.
+D) usa somente discos de estado sólido.
+E) desativa a memória virtual por completo.
+explicacao: Com muitos processos e pouca memória, há excesso de faltas de página, e o desempenho cai de forma acentuada.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas de arquivos — inode
+dificuldade: 3
+enunciado: Em sistemas de arquivos Unix, o inode armazena
+A*) os metadados do arquivo.
+B) apenas o nome do arquivo.
+C) o conteúdo integral do arquivo.
+D) a senha do dono do arquivo.
+E) o histórico de acessos do usuário.
+explicacao: O inode guarda dono, permissões, tamanho, datas e ponteiros para os blocos de dados. O nome fica no diretório.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: CPU — pipeline
+dificuldade: 3
+enunciado: O pipeline de instruções em um processador permite
+A*) sobrepor etapas de instruções.
+B) cifrar o código dos programas.
+C) aumentar a memória disponível.
+D) substituir o sistema operacional.
+E) reduzir o consumo de disco.
+explicacao: Dividir a execução em estágios sobrepõe instruções, e aumenta a vazão, ainda que cada instrução leve o mesmo tempo.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Cache de CPU
+dificuldade: 2
+enunciado: A memória cache da CPU tem como objetivo
+A) guardar arquivos do usuário em definitivo.
+B*) reduzir o tempo de acesso a dados frequentes.
+C) substituir o disco rígido.
+D) ampliar a quantidade de RAM.
+E) armazenar o sistema operacional.
+explicacao: A cache fica entre a CPU e a RAM, e explora a localidade de referência. Os níveis L1, L2 e L3 variam em velocidade e tamanho.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: SSD e HD
+dificuldade: 1
+enunciado: Em comparação com o disco rígido (HD), o SSD
+A) é mais lento no acesso aleatório.
+B) tem partes mecânicas móveis.
+C*) acessa os dados com menor latência.
+D) perde os dados ao ser desligado.
+E) só funciona em servidores.
+explicacao: O SSD usa memória flash, sem partes móveis, e tem baixa latência. Porém tem vida útil limitada por ciclos de escrita.
+---
+assunto: Banco de dados
+fundamento: Banco de dados — ACID
+dificuldade: 2
+enunciado: Na sigla ACID, a propriedade "I" refere-se a
+A) integridade referencial.
+B) indexação.
+C*) isolamento.
+D) interoperabilidade.
+E) imutabilidade.
+explicacao: ACID significa atomicidade, consistência, isolamento e durabilidade.
+---
+assunto: Banco de dados
+fundamento: Banco de dados — chave estrangeira
+dificuldade: 2
+enunciado: A chave estrangeira serve para
+A) garantir a unicidade de uma coluna.
+B) ordenar os registros da tabela.
+C) criptografar os valores da coluna.
+D*) manter a integridade entre tabelas.
+E) acelerar as consultas de agregação.
+explicacao: A chave estrangeira exige que o valor exista na tabela referenciada, o que evita registros órfãos.
+---
+assunto: Banco de dados
+fundamento: Modelo dimensional — fato e dimensão
+dificuldade: 2
+enunciado: Em um data warehouse, a tabela fato armazena
+A) as descrições dos atributos de análise.
+B*) as medidas numéricas dos eventos.
+C) apenas os dados cadastrais de usuários.
+D) as regras de acesso aos dados.
+E) as cópias de segurança do banco.
+explicacao: A tabela fato guarda métricas, como valor e quantidade, ligadas às dimensões, como tempo, produto e cliente.
+---
+assunto: Engenharia de software
+fundamento: Ciclo de vida — modelo cascata
+dificuldade: 2
+enunciado: No modelo em cascata, as fases do desenvolvimento ocorrem
+A*) em sequência, uma após a outra.
+B) em ciclos curtos, com entregas semanais.
+C) todas ao mesmo tempo.
+D) apenas no final do projeto.
+E) por decisão individual dos programadores.
+explicacao: O cascata tem fases sequenciais, como requisitos, projeto, codificação, testes e manutenção, e é pouco flexível a mudanças.
+---
+assunto: Engenharia de software
+fundamento: Integração contínua
+dificuldade: 2
+enunciado: A integração contínua propõe que os desenvolvedores
+A*) integrem o código com frequência.
+B) trabalhem isolados até o fim do projeto.
+C) testem o sistema só na entrega final.
+D) mantenham versões locais por meses.
+E) enviem código apenas por e-mail.
+explicacao: Integrações frequentes, com build e testes automáticos, revelam conflitos e defeitos cedo.
+---
+assunto: Engenharia de software
+fundamento: Manutenção de software
+dificuldade: 3
+enunciado: A manutenção adaptativa de um software consiste em
+A) corrigir defeitos encontrados em produção.
+B) melhorar o desempenho sem mudar o ambiente.
+C*) alterar o sistema por mudanças no ambiente.
+D) incluir uma funcionalidade pedida pelo usuário.
+E) reestruturar o código sem alterar o comportamento.
+explicacao: A corretiva trata de defeitos, a adaptativa, de mudanças de ambiente, como novo sistema operacional, a perfectiva, de melhorias, e a preventiva, de prevenção de problemas.
+---
+assunto: Engenharia de software
+fundamento: Refatoração
+dificuldade: 2
+enunciado: A refatoração é a atividade de
+A) acrescentar novas funcionalidades ao sistema.
+B*) melhorar o código sem mudar o comportamento.
+C) corrigir erros de segurança conhecidos.
+D) reescrever o sistema em outra linguagem.
+E) apagar o histórico do repositório.
+explicacao: Refatorar melhora a legibilidade e a manutenibilidade, e depende de testes automatizados para garantir que o comportamento se mantenha.
+---
+assunto: Segurança da informação
+fundamento: Princípios — menor privilégio
+dificuldade: 2
+enunciado: O princípio do menor privilégio determina que cada usuário receba
+A) acesso total, para agilizar o trabalho.
+B) as permissões de seu superior hierárquico.
+C) os mesmos acessos de todos os colegas.
+D*) só as permissões necessárias às tarefas.
+E) acessos temporários sem registro.
+explicacao: Limitar os privilégios reduz o impacto de erros, abusos e contas comprometidas.
+---
+assunto: Segurança da informação
+fundamento: Criptografia assimétrica
+dificuldade: 2
+enunciado: Na criptografia assimétrica, a mensagem cifrada com a chave pública do destinatário só pode ser decifrada
+A) com a mesma chave pública.
+B) por qualquer pessoa na rede.
+C*) com a chave privada do destinatário.
+D) com a chave pública do remetente.
+E) sem nenhuma chave.
+explicacao: O par de chaves é matematicamente ligado. Só a privada, mantida em sigilo, abre o que a pública cifrou.
+---
+assunto: Segurança da informação
+fundamento: Assinatura digital
+dificuldade: 3
+enunciado: Na assinatura digital, o signatário gera a assinatura usando
+A) a chave pública do destinatário.
+B) uma senha compartilhada com o destinatário.
+C) a chave secreta do servidor de e-mail.
+D) o endereço IP do computador.
+E*) a própria chave privada, sobre o hash.
+explicacao: Qualquer um verifica a assinatura com a chave pública do signatário, o que comprova autoria, integridade e não repúdio.
+---
+assunto: Segurança da informação
+fundamento: Hash — propriedades
+dificuldade: 3
+enunciado: Uma função de hash criptográfica deve ser
+A) reversível, para recuperar o texto original.
+B*) unidirecional e resistente a colisões.
+C) lenta apenas na verificação.
+D) dependente de uma chave pública.
+E) capaz de gerar saídas de tamanho variável.
+explicacao: O hash produz resumo de tamanho fixo, de modo que é inviável obter a entrada a partir da saída, ou achar duas entradas com o mesmo resumo.
+---
+assunto: Segurança da informação
+fundamento: Backup e ransomware
+dificuldade: 3
+enunciado: A melhor medida para recuperar dados após um ataque de ransomware é manter
+A*) backups isolados e testados.
+B) apenas o antivírus atualizado.
+C) a cópia na mesma rede do servidor principal.
+D) o pagamento do resgate como plano.
+E) todos os arquivos em uma única unidade.
+explicacao: Cópias isoladas (offline ou imutáveis) não são alcançadas pelo malware, e os testes de restauração comprovam a recuperação.
+---
+assunto: Segurança da informação
+fundamento: Phishing
+dificuldade: 1
+enunciado: O phishing é uma técnica em que o atacante
+A*) tenta enganar a vítima para obter dados.
+B) quebra senhas por tentativa e erro.
+C) derruba servidores por excesso de tráfego.
+D) explora uma falha no sistema operacional.
+E) instala hardware oculto na rede.
+explicacao: Usa mensagens falsas que imitam instituições, e a defesa é a atenção do usuário, a verificação do remetente e o uso de MFA.
+---
+assunto: Segurança da informação
+fundamento: Segurança de e-mail — SPF e DKIM
+dificuldade: 3
+enunciado: O mecanismo SPF, no e-mail, serve para
+A) criptografar o conteúdo da mensagem.
+B*) listar os servidores de envio do domínio.
+C) comprimir os anexos.
+D) bloquear anexos executáveis.
+E) arquivar as mensagens por anos.
+explicacao: O SPF lista, no DNS, os servidores autorizados a enviar pelo domínio. O DKIM assina as mensagens, e o DMARC define a política.
+---
+assunto: Segurança da informação
+fundamento: Plano de recuperação de desastres
+dificuldade: 3
+enunciado: O RTO (Recovery Time Objective) indica
+A) a quantidade máxima de dados que pode ser perdida.
+B*) o tempo máximo para restaurar um serviço.
+C) o custo total do plano de continuidade.
+D) o número de backups mantidos.
+E) o tempo de vida de um certificado.
+explicacao: O RTO é o prazo de recuperação, e o RPO é a perda máxima de dados, medida em tempo.
+---
+assunto: Segurança da informação
+fundamento: Plano de recuperação — RPO
+dificuldade: 3
+enunciado: Se o RPO de um sistema é de 4 horas, o backup deve ocorrer
+A) a cada 24 horas.
+B) uma vez por semana.
+C) uma vez por mês.
+D*) a cada 4 horas, no máximo.
+E) somente após os incidentes.
+explicacao: O RPO limita a perda tolerável de dados. Com 4 horas, a frequência de cópia ou replicação deve ser igual ou menor que esse intervalo.
+---
+assunto: Segurança da informação
+fundamento: Antivírus e EDR
+dificuldade: 3
+enunciado: As soluções EDR (Endpoint Detection and Response) diferenciam-se do antivírus tradicional por
+A*) monitorar o comportamento dos endpoints.
+B) funcionar apenas por assinatura de vírus.
+C) atuar somente em roteadores.
+D) dispensar qualquer telemetria.
+E) bloquear apenas anexos de e-mail.
+explicacao: O EDR coleta telemetria contínua, detecta comportamentos suspeitos e permite isolar máquinas e investigar, além da detecção por assinatura.
+---
+assunto: Segurança da informação
+fundamento: Gestão de patches
+dificuldade: 2
+enunciado: A gestão de correções (patches) de segurança é importante porque
+A*) elimina vulnerabilidades conhecidas.
+B) torna desnecessário o uso de firewalls.
+C) impede qualquer ataque de engenharia social.
+D) dispensa o controle de acesso.
+E) substitui os backups.
+explicacao: Muitos ataques exploram falhas já corrigidas, e atualizar de forma planejada e testada reduz a janela de exposição.

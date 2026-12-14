@@ -1,0 +1,784 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — INNER JOIN",
+    "dificuldade": 1,
+    "enunciado": "O INNER JOIN, em uma consulta SQL, retorna",
+    "alternativas": [
+      "todas as linhas da tabela da esquerda, com ou sem correspondência.",
+      "todas as linhas da tabela da direita, com ou sem correspondência.",
+      "apenas as linhas com correspondência nas duas tabelas.",
+      "o produto cartesiano das duas tabelas, sempre.",
+      "as linhas que existem somente em uma das tabelas."
+    ],
+    "correta": 2,
+    "explicacao": "O INNER JOIN mantém apenas as combinações que satisfazem a condição de junção. LEFT e RIGHT JOIN preservam todas as linhas de um dos lados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — DISTINCT",
+    "dificuldade": 1,
+    "enunciado": "A cláusula DISTINCT, em um SELECT, tem como efeito",
+    "alternativas": [
+      "eliminar linhas duplicadas do resultado.",
+      "ordenar o resultado em ordem crescente.",
+      "limitar o resultado às dez primeiras linhas.",
+      "agrupar o resultado por chave primária.",
+      "transformar os valores nulos em zeros."
+    ],
+    "correta": 0,
+    "explicacao": "O DISTINCT remove duplicatas do conjunto de resultados. A ordenação é feita por ORDER BY.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — ORDER BY",
+    "dificuldade": 1,
+    "enunciado": "Para ordenar o resultado de uma consulta pelo valor, do maior para o menor, usa-se",
+    "alternativas": [
+      "ORDER BY valor ASC, nome.",
+      "GROUP BY valor.",
+      "SORT valor LAST.",
+      "ORDER BY valor DESC.",
+      "HAVING valor MAX."
+    ],
+    "correta": 3,
+    "explicacao": "A ordenação padrão do ORDER BY é ascendente, e DESC inverte para decrescente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — IN e EXISTS",
+    "dificuldade": 2,
+    "enunciado": "O operador EXISTS, em uma subconsulta, retorna verdadeiro quando a subconsulta",
+    "alternativas": [
+      "retorna exatamente uma linha.",
+      "retorna apenas valores nulos.",
+      "retorna mais de uma coluna.",
+      "falha por erro de sintaxe.",
+      "retorna ao menos uma linha."
+    ],
+    "correta": 4,
+    "explicacao": "O EXISTS testa a existência de linhas na subconsulta, sem comparar valores. Costuma ser eficiente em subconsultas correlacionadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — BETWEEN",
+    "dificuldade": 2,
+    "enunciado": "A condição valor BETWEEN 10 AND 20 é verdadeira para",
+    "alternativas": [
+      "valores estritamente entre 10 e 20, excluindo os extremos.",
+      "valores de 10 a 20, incluindo os extremos.",
+      "apenas o valor 15.",
+      "valores menores que 10 ou maiores que 20.",
+      "valores iguais a 10 ou a 20, apenas."
+    ],
+    "correta": 1,
+    "explicacao": "O BETWEEN é inclusivo, e equivale a valor >= 10 AND valor <= 20.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — funções de agregação",
+    "dificuldade": 2,
+    "enunciado": "Em SQL, a função usada para obter o maior valor de uma coluna é",
+    "alternativas": [
+      "TOP.",
+      "HIGH.",
+      "MAX.",
+      "LARGE.",
+      "LIMIT."
+    ],
+    "correta": 2,
+    "explicacao": "MAX retorna o maior valor, e MIN, o menor. AVG calcula a média, SUM soma e COUNT conta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — UPDATE",
+    "dificuldade": 2,
+    "enunciado": "Um comando UPDATE executado sem a cláusula WHERE",
+    "alternativas": [
+      "não altera nenhuma linha da tabela.",
+      "altera todas as linhas da tabela.",
+      "apenas simula a alteração, sem gravar.",
+      "altera somente a primeira linha.",
+      "gera erro de sintaxe obrigatório."
+    ],
+    "correta": 1,
+    "explicacao": "Sem WHERE, a condição é omitida e todas as linhas são afetadas, e por isso é preciso cautela, de preferência dentro de transação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — chave primária",
+    "dificuldade": 1,
+    "enunciado": "Uma chave primária em uma tabela relacional",
+    "alternativas": [
+      "identifica cada linha de forma única e sem nulos.",
+      "pode conter valores nulos e repetidos.",
+      "pode haver mais de uma por tabela, independentes.",
+      "serve apenas para ordenar o resultado.",
+      "deve ser sempre numérica e autoincrementada."
+    ],
+    "correta": 0,
+    "explicacao": "A chave primária garante unicidade e não nulidade, e é única por tabela, embora possa ser composta por mais de uma coluna. Pode ser de qualquer tipo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — restrições",
+    "dificuldade": 2,
+    "enunciado": "A restrição UNIQUE, em uma coluna, impede",
+    "alternativas": [
+      "a inserção de valores nulos em qualquer caso.",
+      "a exclusão de linhas da tabela.",
+      "a alteração do tipo de dado da coluna.",
+      "a criação de índices na tabela.",
+      "que dois registros repitam o valor."
+    ],
+    "correta": 4,
+    "explicacao": "O UNIQUE garante valores distintos na coluna, e a maioria dos SGBDs admite nulos nela. O NOT NULL é que impede a ausência de valor.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — CHECK",
+    "dificuldade": 2,
+    "enunciado": "A restrição CHECK é usada para",
+    "alternativas": [
+      "criar índice automático na coluna.",
+      "apagar registros em cascata.",
+      "ligar duas tabelas por meio de uma chave.",
+      "validar valores por uma condição.",
+      "copiar dados de uma tabela para outra."
+    ],
+    "correta": 3,
+    "explicacao": "O CHECK impõe uma condição lógica aos valores, como idade >= 0. Violá-la rejeita a operação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — ON DELETE CASCADE",
+    "dificuldade": 3,
+    "enunciado": "Em uma chave estrangeira definida com ON DELETE CASCADE, ao excluir a linha da tabela pai",
+    "alternativas": [
+      "a exclusão é sempre negada.",
+      "as linhas filhas também são excluídas.",
+      "as linhas filhas passam a ter valor zero.",
+      "as linhas filhas são movidas para outra tabela.",
+      "a tabela filha é removida."
+    ],
+    "correta": 1,
+    "explicacao": "A ação em cascata propaga a exclusão às linhas dependentes. Alternativas são RESTRICT, SET NULL e NO ACTION.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Transações — COMMIT e ROLLBACK",
+    "dificuldade": 1,
+    "enunciado": "O comando ROLLBACK, em uma transação, serve para",
+    "alternativas": [
+      "confirmar de forma definitiva as alterações feitas.",
+      "criar um ponto de verificação do banco.",
+      "fechar a conexão com o servidor.",
+      "desfazer as alterações da transação.",
+      "copiar a transação para outro servidor."
+    ],
+    "correta": 3,
+    "explicacao": "O ROLLBACK reverte a transação, ao passo que o COMMIT confirma as alterações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Transações — níveis de isolamento",
+    "dificuldade": 3,
+    "enunciado": "O nível de isolamento mais restritivo, que evita leituras sujas, não repetíveis e fantasmas, é o",
+    "alternativas": [
+      "READ UNCOMMITTED.",
+      "READ COMMITTED.",
+      "SERIALIZABLE.",
+      "REPEATABLE READ, em qualquer SGBD.",
+      "SNAPSHOT parcial."
+    ],
+    "correta": 2,
+    "explicacao": "O SERIALIZABLE faz as transações se comportarem como se fossem executadas em série, e é o mais restritivo, ao custo de menor concorrência.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Índices — tipos",
+    "dificuldade": 3,
+    "enunciado": "Um índice do tipo hash é indicado, principalmente, para consultas",
+    "alternativas": [
+      "por intervalo de valores.",
+      "de ordenação crescente.",
+      "com operador LIKE de prefixo.",
+      "de agregação sobre colunas numéricas.",
+      "de igualdade exata sobre a chave."
+    ],
+    "correta": 4,
+    "explicacao": "O hash localiza rapidamente valores exatos, mas não preserva ordem, e não serve a consultas por faixa. A árvore B atende igualdade e intervalo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Índices — custo",
+    "dificuldade": 2,
+    "enunciado": "Em uma tabela com muitas gravações, criar índices em todas as colunas",
+    "alternativas": [
+      "encarece inserções e atualizações.",
+      "acelera todas as operações, sem custo.",
+      "elimina a necessidade de transações.",
+      "impede a leitura dos dados.",
+      "reduz o espaço ocupado pelo banco."
+    ],
+    "correta": 0,
+    "explicacao": "Cada índice precisa ser atualizado nas gravações, e ocupa espaço. Devem-se indexar as colunas usadas em filtros e junções frequentes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Plano de execução",
+    "dificuldade": 3,
+    "enunciado": "O plano de execução de uma consulta SQL mostra",
+    "alternativas": [
+      "como o otimizador acessará os dados.",
+      "a data em que a consulta foi escrita.",
+      "os usuários que podem executá-la.",
+      "o histórico de alterações do código.",
+      "o número de linhas do arquivo de log."
+    ],
+    "correta": 0,
+    "explicacao": "O plano revela o método de acesso, as junções e as estimativas de custo, e ajuda a diagnosticar consultas lentas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Bancos NoSQL — documentos",
+    "dificuldade": 2,
+    "enunciado": "O MongoDB é um banco de dados NoSQL do tipo",
+    "alternativas": [
+      "de grafos.",
+      "chave-valor em memória.",
+      "orientado a documentos.",
+      "relacional com junções.",
+      "de séries temporais."
+    ],
+    "correta": 2,
+    "explicacao": "O MongoDB armazena documentos semelhantes a JSON, em coleções, com esquema flexível.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Bancos NoSQL — chave-valor",
+    "dificuldade": 2,
+    "enunciado": "O Redis é amplamente utilizado como",
+    "alternativas": [
+      "banco relacional de grande volume.",
+      "data warehouse corporativo.",
+      "sistema de arquivos distribuído.",
+      "cache chave-valor em memória.",
+      "motor de busca de texto completo."
+    ],
+    "correta": 3,
+    "explicacao": "O Redis é um repositório de estruturas de dados em memória, usado como cache, fila e banco de sessões.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Bancos NoSQL — consistência eventual",
+    "dificuldade": 3,
+    "enunciado": "Em um sistema com consistência eventual, após uma escrita",
+    "alternativas": [
+      "todas as leituras veem o valor novo imediatamente.",
+      "o dado é descartado se houver divergência.",
+      "apenas o nó primário pode ser lido.",
+      "as réplicas nunca voltam a ficar iguais.",
+      "as réplicas convergem com o tempo."
+    ],
+    "correta": 4,
+    "explicacao": "Na consistência eventual, leituras podem retornar valores antigos por um tempo, mas, sem novas escritas, as réplicas convergem. É escolha típica de sistemas que priorizam disponibilidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Propriedades BASE",
+    "dificuldade": 3,
+    "enunciado": "A sigla BASE, comum em bancos NoSQL, está associada a sistemas",
+    "alternativas": [
+      "com atomicidade, consistência, isolamento e durabilidade.",
+      "basicamente disponíveis, com consistência eventual.",
+      "baseados em tabelas, sem restrições e sem índices.",
+      "de bloqueio absoluto, com serialização total.",
+      "de backup agendado, em disco e em nuvem."
+    ],
+    "correta": 1,
+    "explicacao": "BASE (Basically Available, Soft state, Eventual consistency) contrasta com ACID, que privilegia a consistência forte.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sharding",
+    "dificuldade": 3,
+    "enunciado": "O particionamento horizontal de dados entre vários servidores, para escalar, chama-se",
+    "alternativas": [
+      "normalização.",
+      "snapshot.",
+      "trigger.",
+      "sharding.",
+      "denormalização."
+    ],
+    "correta": 3,
+    "explicacao": "No sharding, cada servidor guarda parte das linhas, definida por uma chave. Isso amplia capacidade e vazão, e complica junções e transações distribuídas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Desnormalização",
+    "dificuldade": 3,
+    "enunciado": "A desnormalização de tabelas é feita, em geral, para",
+    "alternativas": [
+      "acelerar leituras, aceitando redundância.",
+      "reduzir a redundância e eliminar anomalias.",
+      "criar chaves estrangeiras adicionais.",
+      "impedir consultas por intervalo.",
+      "adotar a terceira forma normal."
+    ],
+    "correta": 0,
+    "explicacao": "A desnormalização duplica dados para evitar junções custosas, e é comum em data warehouses. Em contrapartida, aumenta o risco de inconsistência na atualização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Big Data — 3 Vs",
+    "dificuldade": 2,
+    "enunciado": "Os três Vs clássicos que caracterizam o Big Data são",
+    "alternativas": [
+      "velocidade, valor e verificação.",
+      "validade, volume e visualização.",
+      "volume, velocidade e variedade.",
+      "versão, vazão e variação.",
+      "veracidade, vigilância e volatilidade."
+    ],
+    "correta": 2,
+    "explicacao": "Volume, velocidade e variedade caracterizam o Big Data, e outros Vs, como veracidade e valor, são acrescentados em modelos ampliados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Hadoop — HDFS",
+    "dificuldade": 3,
+    "enunciado": "No ecossistema Hadoop, o HDFS é o componente responsável por",
+    "alternativas": [
+      "executar consultas SQL em memória.",
+      "escalonar tarefas de aprendizado de máquina.",
+      "coletar dados de sensores em tempo real.",
+      "construir painéis de visualização.",
+      "armazenar arquivos distribuídos."
+    ],
+    "correta": 4,
+    "explicacao": "O HDFS divide arquivos em blocos replicados em vários nós. O MapReduce processa os dados e o YARN gerencia os recursos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "MapReduce",
+    "dificuldade": 3,
+    "enunciado": "No modelo MapReduce, a fase Map é responsável por",
+    "alternativas": [
+      "combinar os resultados finais em um único arquivo.",
+      "gerar pares chave-valor intermediários.",
+      "criptografar os blocos do sistema de arquivos.",
+      "gerenciar a alocação de memória do cluster.",
+      "distribuir as consultas entre os usuários."
+    ],
+    "correta": 1,
+    "explicacao": "A fase Map transforma os registros em pares chave-valor, e a Reduce agrega os valores de cada chave.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Apache Spark",
+    "dificuldade": 3,
+    "enunciado": "Em comparação com o MapReduce clássico, o Apache Spark destaca-se por",
+    "alternativas": [
+      "funcionar apenas com dados estruturados em tabelas.",
+      "processar os dados em memória.",
+      "exigir gravação em disco a cada etapa do processamento.",
+      "executar apenas em um único computador.",
+      "não oferecer suporte a aprendizado de máquina."
+    ],
+    "correta": 1,
+    "explicacao": "O Spark mantém dados em memória entre etapas e suporta processamento em lote, streaming, SQL e machine learning, no mesmo framework.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Streaming de dados — Kafka",
+    "dificuldade": 3,
+    "enunciado": "O Apache Kafka é uma plataforma usada para",
+    "alternativas": [
+      "editar planilhas de forma colaborativa.",
+      "cifrar mensagens entre servidores.",
+      "gerenciar o versionamento do código.",
+      "criar cópias de segurança em fita.",
+      "processar fluxos de eventos."
+    ],
+    "correta": 4,
+    "explicacao": "O Kafka funciona como um registro distribuído de eventos, com produtores e consumidores, e é usado em integração e em arquiteturas de eventos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelagem dimensional — snowflake",
+    "dificuldade": 3,
+    "enunciado": "No esquema floco de neve (snowflake), em relação ao esquema estrela,",
+    "alternativas": [
+      "as dimensões são desnormalizadas em uma única tabela.",
+      "existe mais de uma tabela fato, sem dimensões.",
+      "não há tabela fato.",
+      "as dimensões são normalizadas em subtabelas.",
+      "os dados são armazenados em arquivos de texto."
+    ],
+    "correta": 3,
+    "explicacao": "O snowflake normaliza as dimensões em subtabelas, o que economiza espaço, mas exige mais junções. O esquema estrela mantém dimensões desnormalizadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Qualidade de dados",
+    "dificuldade": 2,
+    "enunciado": "A etapa de limpeza de dados (data cleansing) em um processo de integração envolve",
+    "alternativas": [
+      "acrescentar dados redundantes às fontes.",
+      "cifrar todos os campos da base.",
+      "corrigir dados incorretos ou duplicados.",
+      "criar novos usuários no banco de dados.",
+      "migrar o banco para outra plataforma."
+    ],
+    "correta": 2,
+    "explicacao": "A limpeza melhora a qualidade, tratando inconsistências, valores ausentes e duplicidades antes da carga no data warehouse.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Governança de dados",
+    "dificuldade": 3,
+    "enunciado": "O papel do gestor de dados (data steward), na governança de dados, é",
+    "alternativas": [
+      "zelar pela qualidade de um conjunto de dados.",
+      "administrar apenas o hardware do servidor.",
+      "programar as consultas dos relatórios gerenciais.",
+      "assinar os contratos de nuvem da organização.",
+      "aprovar o orçamento anual de TI."
+    ],
+    "correta": 0,
+    "explicacao": "O data steward cuida da definição, qualidade e uso de dados do domínio, segundo as políticas de governança.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Business Intelligence — dashboards",
+    "dificuldade": 1,
+    "enunciado": "Um painel (dashboard) de BI tem como finalidade",
+    "alternativas": [
+      "armazenar os dados brutos de todos os sistemas.",
+      "substituir o banco de dados transacional.",
+      "mostrar indicadores visuais para decisões.",
+      "criptografar informações confidenciais.",
+      "executar os programas de backup."
+    ],
+    "correta": 2,
+    "explicacao": "O dashboard reúne gráficos e indicadores, e permite acompanhar metas e explorar dados. Ele consome os dados, mas não os substitui.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Visualização de dados",
+    "dificuldade": 2,
+    "enunciado": "Para comparar a evolução de um indicador ao longo do tempo, o tipo de gráfico mais adequado é o gráfico de",
+    "alternativas": [
+      "pizza.",
+      "dispersão de categorias.",
+      "barras empilhadas de uma única categoria.",
+      "linhas.",
+      "funil."
+    ],
+    "correta": 3,
+    "explicacao": "Gráficos de linhas mostram tendências no tempo. O de pizza compara partes de um todo e em geral não é indicado para muitas categorias.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Cubo OLAP",
+    "dificuldade": 3,
+    "enunciado": "Um cubo OLAP organiza os dados em",
+    "alternativas": [
+      "tabelas normalizadas até a terceira forma normal.",
+      "arquivos de texto sem estrutura.",
+      "pares chave-valor, sem relações.",
+      "grafos de relacionamento entre usuários.",
+      "medidas analisadas segundo várias dimensões."
+    ],
+    "correta": 4,
+    "explicacao": "O cubo combina medidas, como valor de vendas, com dimensões, como tempo, produto e região, e permite operações de slice, dice, roll-up e drill-down.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ROLAP, MOLAP e HOLAP",
+    "dificuldade": 3,
+    "enunciado": "Na arquitetura OLAP do tipo MOLAP, os dados são armazenados",
+    "alternativas": [
+      "em estruturas multidimensionais próprias.",
+      "somente em bancos relacionais tradicionais.",
+      "em arquivos de texto separados por vírgula.",
+      "em servidores de e-mail.",
+      "apenas em memória volátil, sem persistência."
+    ],
+    "correta": 0,
+    "explicacao": "No MOLAP, o cubo é armazenado em estrutura multidimensional, o que acelera consultas. No ROLAP, usam-se tabelas relacionais, e o HOLAP combina as duas abordagens.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

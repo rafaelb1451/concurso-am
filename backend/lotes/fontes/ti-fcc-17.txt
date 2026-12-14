@@ -1,0 +1,364 @@
+# Lote 17 — Segurança da informação II, testes de software e requisitos (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Segurança da informação
+fundamento: Ataques — SQL Injection
+dificuldade: 2
+enunciado: O ataque de SQL Injection consiste em
+A*) inserir comandos SQL em entradas não tratadas.
+B) interceptar o tráfego de uma rede sem fio.
+C) enviar e-mails falsos para obter senhas.
+D) sobrecarregar o servidor com requisições.
+E) instalar programas maliciosos no computador do usuário.
+explicacao: A injeção ocorre quando a entrada do usuário altera a consulta executada no banco. A defesa é o uso de consultas parametrizadas e a validação das entradas.
+---
+assunto: Segurança da informação
+fundamento: Ataques — XSS
+dificuldade: 2
+enunciado: No ataque de cross-site scripting (XSS), o atacante consegue
+A) quebrar a criptografia do banco de dados.
+B) alterar o endereço MAC da vítima.
+C) escalar privilégios no sistema operacional.
+D*) executar scripts no navegador da vítima.
+E) desligar o servidor remotamente.
+explicacao: O XSS injeta código em páginas vistas por outros usuários. A mitigação é a codificação da saída e o uso de políticas como a CSP.
+---
+assunto: Segurança da informação
+fundamento: Ataques — CSRF
+dificuldade: 3
+enunciado: No ataque CSRF, o atacante induz o navegador da vítima, já autenticada, a
+A) revelar a senha em texto claro.
+B*) enviar requisições ao site em que está logada.
+C) instalar um certificado falso.
+D) trocar o servidor DNS.
+E) abrir uma conexão direta com o banco de dados.
+explicacao: O CSRF aproveita a sessão ativa para executar ações não desejadas. Tokens anti-CSRF e cookies SameSite ajudam na defesa.
+---
+assunto: Segurança da informação
+fundamento: Ataques — DDoS
+dificuldade: 2
+enunciado: O ataque DDoS tem como objetivo principal
+A) roubar a senha dos administradores de rede.
+B) alterar o conteúdo de páginas web.
+C*) derrubar um serviço por excesso de requisições.
+D) cifrar os arquivos e pedir resgate.
+E) capturar teclas digitadas.
+explicacao: O DDoS atinge a disponibilidade, e costuma usar botnets. Mitigação inclui filtragem, limitação de taxa e serviços de absorção de tráfego.
+---
+assunto: Segurança da informação
+fundamento: Ataques — ransomware
+dificuldade: 1
+enunciado: O ransomware é um tipo de malware que
+A) apenas exibe propagandas ao usuário.
+B) registra as teclas digitadas.
+C) abre uma porta oculta para o invasor.
+D*) cifra os dados da vítima e cobra resgate.
+E) copia dados em segredo para um servidor externo.
+explicacao: O ransomware sequestra dados por criptografia. As melhores defesas são backups isolados e testados, atualizações e a conscientização.
+---
+assunto: Segurança da informação
+fundamento: Ataques — man-in-the-middle
+dificuldade: 2
+enunciado: No ataque man-in-the-middle, o invasor
+A) infecta apenas servidores de e-mail.
+B) apaga os registros do sistema.
+C) usa somente força bruta contra as senhas.
+D) esgota o espaço em disco do servidor.
+E*) fica entre as partes e intercepta o tráfego.
+explicacao: O uso de TLS com validação de certificados e de VPNs reduz o risco de interceptação.
+---
+assunto: Segurança da informação
+fundamento: Ataques — engenharia social
+dificuldade: 1
+enunciado: A engenharia social explora principalmente
+A) falhas de código em aplicativos.
+B*) o comportamento humano, para obter acesso.
+C) vulnerabilidades de firmware.
+D) fraquezas de algoritmos criptográficos antigos.
+E) erros de configuração em roteadores.
+explicacao: Phishing, pretexting e baiting buscam enganar pessoas, e a defesa envolve treinamento e procedimentos de verificação.
+---
+assunto: Segurança da informação
+fundamento: Criptografia — hash e senhas
+dificuldade: 3
+enunciado: Para armazenar senhas de usuários, a prática mais adequada é guardar
+A) o texto original, protegido por controle de acesso.
+B) a senha cifrada com chave simétrica fixa.
+C*) o hash com sal, de algoritmo próprio para senhas.
+D) um hash simples sem sal, como MD5.
+E) a senha codificada em Base64.
+explicacao: Funções como bcrypt, scrypt e Argon2 são lentas de propósito, e o sal evita ataques com tabelas pré-computadas. O Base64 é codificação, não proteção.
+---
+assunto: Segurança da informação
+fundamento: Criptografia — TLS
+dificuldade: 3
+enunciado: Durante o handshake do TLS, o certificado digital do servidor serve para
+A) cifrar todos os dados da sessão com a chave pública.
+B) compactar os dados enviados.
+C) gerar o endereço IP do cliente.
+D*) autenticar o servidor perante o cliente.
+E) substituir o protocolo TCP.
+explicacao: O certificado, assinado por uma autoridade certificadora, vincula a chave pública à identidade do servidor. A sessão usa chaves simétricas negociadas.
+---
+assunto: Segurança da informação
+fundamento: PKI — revogação de certificados
+dificuldade: 3
+enunciado: Quando a chave privada de um certificado é comprometida, a medida adequada é
+A) manter o certificado até o fim da validade.
+B) trocar apenas o nome do titular.
+C) divulgar a chave privada à equipe.
+D) mudar o algoritmo de hash sem revogar.
+E*) revogar o certificado e emitir outro.
+explicacao: A autoridade certificadora publica a revogação por LCR ou OCSP, e o novo certificado é emitido com par de chaves novo.
+---
+assunto: Segurança da informação
+fundamento: Autenticação — OAuth 2.0
+dificuldade: 3
+enunciado: O OAuth 2.0 é um protocolo voltado a
+A) cifrar discos rígidos.
+B*) delegar acesso sem passar a senha.
+C) filtrar pacotes em firewalls.
+D) distribuir endereços IP.
+E) assinar documentos eletrônicos oficiais.
+explicacao: O OAuth 2.0 trata de autorização por tokens de acesso. O OpenID Connect acrescenta autenticação sobre ele.
+---
+assunto: Segurança da informação
+fundamento: Autenticação — JWT
+dificuldade: 3
+enunciado: Um JSON Web Token (JWT) assinado garante, principalmente,
+A) a confidencialidade do conteúdo.
+B) a impossibilidade de leitura por terceiros.
+C) o anonimato do usuário.
+D*) a integridade e a autenticidade do token.
+E) o armazenamento seguro de senhas.
+explicacao: O JWT assinado permite verificar que não foi alterado. O conteúdo é apenas codificado em Base64URL, e não é secreto, salvo se for cifrado.
+---
+assunto: Segurança da informação
+fundamento: Autenticação — MFA
+dificuldade: 2
+enunciado: A autenticação multifator combina
+A) duas senhas escolhidas pelo usuário.
+B) o mesmo fator, repetido duas vezes.
+C) um login e o nome do usuário.
+D*) fatores de categorias distintas.
+E) várias contas do mesmo serviço.
+explicacao: Os fatores são algo que se sabe, algo que se tem e algo que se é. Combinar categorias diferentes reduz o risco de comprometimento.
+---
+assunto: Segurança da informação
+fundamento: Controle de acesso — RBAC
+dificuldade: 3
+enunciado: No controle de acesso baseado em papéis (RBAC), as permissões são atribuídas
+A) diretamente a cada usuário, sem agrupamento prévio.
+B) a cada arquivo, pelo seu criador.
+C*) aos papéis, aos quais os usuários se associam.
+D) a todos os usuários, por padrão.
+E) apenas a administradores de rede.
+explicacao: O RBAC simplifica a administração, pois mudar a função do usuário muda seu conjunto de permissões.
+---
+assunto: Segurança da informação
+fundamento: Segurança — hardening
+dificuldade: 3
+enunciado: O hardening de um servidor consiste em
+A) instalar o maior número possível de serviços.
+B) manter as senhas padrão do fabricante.
+C) desativar as atualizações de segurança.
+D) liberar todas as portas do firewall.
+E*) reduzir a superfície de ataque.
+explicacao: Inclui remover serviços desnecessários, fechar portas, aplicar atualizações e aplicar o princípio do menor privilégio.
+---
+assunto: Segurança da informação
+fundamento: Gestão de vulnerabilidades — CVSS
+dificuldade: 3
+enunciado: O CVSS é um padrão utilizado para
+A) cifrar comunicações entre servidores.
+B) medir a velocidade de redes locais.
+C) calcular o tamanho de bancos de dados grandes.
+D*) avaliar a severidade de vulnerabilidades.
+E) validar certificados digitais.
+explicacao: O CVSS gera uma pontuação de 0 a 10, usada para priorizar a correção. A CVE é o identificador de vulnerabilidades.
+---
+assunto: Segurança da informação
+fundamento: Testes de invasão
+dificuldade: 3
+enunciado: Um teste de invasão (pentest) autorizado tem como finalidade
+A) causar danos ao ambiente para punir falhas.
+B*) achar vulnerabilidades de forma controlada.
+C) substituir o monitoramento contínuo.
+D) coletar dados pessoais dos usuários.
+E) eliminar a necessidade de correções.
+explicacao: O pentest é feito sob escopo e autorização formais, e produz um relatório com evidências e recomendações.
+---
+assunto: Segurança da informação
+fundamento: SIEM
+dificuldade: 3
+enunciado: Uma solução SIEM é usada para
+A*) correlacionar eventos de segurança.
+B) criar cópias de segurança de bancos de dados.
+C) distribuir atualizações de sistema.
+D) montar redes privadas virtuais.
+E) emitir certificados digitais.
+explicacao: O SIEM centraliza logs, correlaciona eventos e gera alertas, e apoia a detecção e a resposta a incidentes.
+---
+assunto: Segurança da informação
+fundamento: Resposta a incidentes — fases
+dificuldade: 3
+enunciado: Em um processo de resposta a incidentes, a fase de contenção ocorre
+A) antes de qualquer detecção do incidente.
+B) apenas depois da elaboração do relatório final.
+C) no momento da compra de equipamentos.
+D*) após a detecção, para limitar a propagação.
+E) somente na fase de treinamento.
+explicacao: O ciclo inclui preparação, detecção e análise, contenção, erradicação, recuperação e lições aprendidas.
+---
+assunto: Segurança da informação
+fundamento: Segurança física
+dificuldade: 2
+enunciado: Em um datacenter, o controle de acesso físico pode incluir
+A) liberar a entrada a qualquer visitante.
+B) compartilhar crachás entre os funcionários.
+C) manter as portas abertas durante o expediente.
+D) dispensar registro de entrada e saída.
+E*) crachás, biometria e registro de visitantes.
+explicacao: Controles físicos protegem equipamentos e dados e devem ser registrados, para auditoria.
+---
+assunto: Segurança da informação
+fundamento: Princípios — defesa em profundidade
+dificuldade: 2
+enunciado: A defesa em profundidade baseia-se em
+A) um único controle muito robusto.
+B*) várias camadas de controles complementares.
+C) confiança total na rede interna.
+D) uso exclusivo de antivírus.
+E) isolar a empresa da internet por inteiro.
+explicacao: Se uma camada falha, outras ainda protegem. Combina controles físicos, de rede, de host, de aplicação e de pessoas.
+---
+assunto: Segurança da informação
+fundamento: Zero Trust
+dificuldade: 3
+enunciado: O modelo Zero Trust parte do princípio de que
+A) toda a rede interna é confiável.
+B) a autenticação ocorre uma única vez no ano.
+C*) nenhum acesso é confiável por padrão.
+D) apenas usuários externos devem ser verificados.
+E) firewalls tornam as demais proteções desnecessárias.
+explicacao: O modelo exige verificação contínua de identidade, dispositivo e contexto, com o mínimo privilégio, independentemente da localização na rede.
+---
+assunto: Engenharia de software
+fundamento: Testes — pirâmide de testes
+dificuldade: 3
+enunciado: Na pirâmide de testes, espera-se que haja mais testes
+A) de ponta a ponta que unitários.
+B*) unitários que de ponta a ponta.
+C) manuais que automatizados.
+D) de aceitação que de unidade.
+E) de carga que de integração.
+explicacao: Os testes unitários são rápidos e baratos, e formam a base. Os de ponta a ponta são lentos e frágeis, por isso devem ser menos numerosos.
+---
+assunto: Engenharia de software
+fundamento: Testes — caixa-preta
+dificuldade: 2
+enunciado: Nos testes de caixa-preta, o testador
+A) analisa o código-fonte linha a linha.
+B) examina apenas o fluxo interno de dados do código.
+C) escreve o código do sistema.
+D*) verifica as saídas sem ver a implementação.
+E) altera a estrutura interna do programa.
+explicacao: Os testes de caixa-preta partem dos requisitos e das entradas e saídas esperadas. Os de caixa-branca usam a estrutura interna.
+---
+assunto: Engenharia de software
+fundamento: Testes — regressão
+dificuldade: 2
+enunciado: O teste de regressão é executado para verificar que
+A) o sistema novo atende ao contrato.
+B) o código está bem documentado.
+C*) as mudanças não quebraram o que existia.
+D) o desempenho atende ao limite máximo definido.
+E) o usuário aprova a interface.
+explicacao: A regressão repete testes após alterações, e é muito beneficiada pela automação.
+---
+assunto: Engenharia de software
+fundamento: TDD
+dificuldade: 3
+enunciado: No desenvolvimento orientado a testes (TDD), o ciclo é
+A) código, depois testes, depois a entrega final.
+B) projeto, código e documentação.
+C) teste manual, ajuste e implantação.
+D*) escrever teste falho, passar e refatorar.
+E) refatorar, entregar e testar.
+explicacao: O ciclo vermelho-verde-refatorar orienta o desenvolvimento por meio de pequenos testes escritos antes do código.
+---
+assunto: Engenharia de software
+fundamento: Requisitos — funcionais e não funcionais
+dificuldade: 2
+enunciado: É exemplo de requisito não funcional
+A) o sistema permitir o cadastro de processos.
+B) o usuário poder emitir um relatório.
+C) o sistema calcular o valor das custas.
+D) o usuário poder pesquisar por número.
+E*) o sistema responder em até dois segundos.
+explicacao: Requisitos não funcionais tratam de qualidade, como desempenho, segurança e usabilidade. Os funcionais descrevem o que o sistema faz.
+---
+assunto: Engenharia de software
+fundamento: Requisitos — rastreabilidade
+dificuldade: 3
+enunciado: A matriz de rastreabilidade de requisitos permite
+A) calcular o custo total do projeto.
+B*) ligar cada requisito aos seus testes.
+C) medir o tempo de resposta do sistema.
+D) definir os papéis da equipe.
+E) registrar as falhas de segurança.
+explicacao: A rastreabilidade mostra de onde vem cada requisito e onde é atendido, e facilita a análise de impacto de mudanças.
+---
+assunto: Engenharia de software
+fundamento: UML — diagrama de casos de uso
+dificuldade: 2
+enunciado: O diagrama de casos de uso da UML representa
+A*) as funcionalidades vistas pelos atores.
+B) a estrutura de tabelas do banco de dados.
+C) a sequência de mensagens no tempo.
+D) a implantação em servidores.
+E) os estados de um objeto.
+explicacao: Mostra atores e casos de uso, e delimita o escopo funcional. A sequência é mostrada no diagrama de sequência.
+---
+assunto: Engenharia de software
+fundamento: UML — diagrama de classes
+dificuldade: 2
+enunciado: No diagrama de classes, a associação de composição indica que
+A) as partes podem existir sem o todo.
+B) as classes não têm relação entre si.
+C*) as partes dependem do todo.
+D) uma classe herda atributos da outra.
+E) ambas as classes são abstratas.
+explicacao: A composição é uma agregação forte, em que o ciclo de vida das partes está ligado ao do todo. Na agregação simples, as partes existem de modo independente.
+---
+assunto: Engenharia de software
+fundamento: Qualidade — métricas
+dificuldade: 3
+enunciado: A complexidade ciclomática de um trecho de código mede
+A) o número de linhas de comentário.
+B) o tamanho do arquivo em bytes.
+C) o tempo de compilação.
+D*) o número de caminhos independentes.
+E) a quantidade de variáveis globais usadas.
+explicacao: Proposta por McCabe, a métrica estima a complexidade e a quantidade mínima de testes para cobrir os caminhos. Valores altos indicam código difícil de testar.
+---
+assunto: Engenharia de software
+fundamento: Gestão de configuração — branching
+dificuldade: 2
+enunciado: Em um sistema de controle de versões como o Git, uma branch (ramificação) permite
+A) apagar o histórico do projeto.
+B) impedir que outros usuários vejam o código.
+C) compilar o código sem testes.
+D) cifrar o repositório.
+E*) desenvolver alterações isoladas.
+explicacao: As branches isolam o trabalho e depois são integradas por merge ou rebase, em geral após revisão.
+---
+assunto: Engenharia de software
+fundamento: Git — comandos
+dificuldade: 1
+enunciado: No Git, o comando git commit é usado para
+A) baixar alterações de um repositório remoto.
+B*) registrar as alterações no histórico local.
+C) criar uma nova ramificação.
+D) enviar as alterações ao servidor remoto.
+E) desfazer o último merge.
+explicacao: O commit grava um instantâneo no repositório local. O push envia ao remoto, e o pull ou fetch traz alterações.

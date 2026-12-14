@@ -1,0 +1,784 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura orientada a serviços (SOA)",
+    "dificuldade": 2,
+    "enunciado": "Na arquitetura orientada a serviços (SOA), as funcionalidades de negócio são expostas como",
+    "alternativas": [
+      "rotinas ocultas dentro de um único executável.",
+      "arquivos de configuração compartilhados em rede.",
+      "tabelas de banco de dados com acesso direto.",
+      "serviços reutilizáveis, com interfaces bem definidas.",
+      "módulos que só se comunicam por memória compartilhada."
+    ],
+    "correta": 3,
+    "explicacao": "Na SOA, os serviços são independentes, acoplados de forma fraca e acessíveis por contratos, como WSDL ou APIs REST.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Mensageria — filas",
+    "dificuldade": 3,
+    "enunciado": "O uso de filas de mensagens, como o RabbitMQ, entre dois sistemas permite",
+    "alternativas": [
+      "comunicação assíncrona entre produtor e consumidor.",
+      "forçar que ambos estejam disponíveis.",
+      "eliminar a necessidade de qualquer rede entre os sistemas.",
+      "substituir o banco de dados de cada sistema.",
+      "cifrar automaticamente todos os dados da aplicação."
+    ],
+    "correta": 0,
+    "explicacao": "A fila armazena as mensagens até o consumo, e amortece picos de carga e falhas temporárias. Produtor e consumidor não precisam operar ao mesmo tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrão Circuit Breaker",
+    "dificuldade": 3,
+    "enunciado": "O padrão Circuit Breaker, em arquiteturas distribuídas, tem como objetivo",
+    "alternativas": [
+      "cifrar chamadas entre serviços.",
+      "acelerar a compilação dos serviços.",
+      "criar cópias de segurança dos serviços.",
+      "autenticar usuários finais do sistema.",
+      "cortar chamadas a serviço que falha."
+    ],
+    "correta": 4,
+    "explicacao": "Depois de certo número de falhas, o circuito abre e as chamadas são rejeitadas ou redirecionadas, o que dá tempo para o serviço se recuperar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Idempotência em APIs",
+    "dificuldade": 3,
+    "enunciado": "Uma operação idempotente é aquela que",
+    "alternativas": [
+      "só pode ser executada uma vez em toda a vida do sistema.",
+      "altera o estado a cada nova execução.",
+      "produz o mesmo efeito, ainda que repetida várias vezes.",
+      "retorna sempre valores aleatórios.",
+      "depende de criptografia para ser executada."
+    ],
+    "correta": 2,
+    "explicacao": "A idempotência é importante em redes instáveis, onde o cliente repete a requisição. Chaves de idempotência evitam, por exemplo, cobrança em duplicidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CDN e cache",
+    "dificuldade": 2,
+    "enunciado": "Uma rede de distribuição de conteúdo (CDN) melhora o desempenho de um site porque",
+    "alternativas": [
+      "cifra o banco de dados da aplicação.",
+      "serve o conteúdo de servidores próximos ao usuário.",
+      "compila o código do site no servidor central.",
+      "substitui o servidor de origem por completo.",
+      "elimina a necessidade de DNS."
+    ],
+    "correta": 1,
+    "explicacao": "A CDN replica conteúdo estático em pontos de presença espalhados, o que reduz a latência e a carga sobre o servidor de origem.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Cache — estratégias",
+    "dificuldade": 3,
+    "enunciado": "Na estratégia de cache lateral (cache-aside), a aplicação",
+    "alternativas": [
+      "grava sempre no cache e nunca no banco.",
+      "lê apenas do banco, ignorando o cache.",
+      "consulta o cache e, se falhar, busca no banco.",
+      "apaga o cache a cada leitura.",
+      "espera que o banco atualize o cache sozinho, sem ação."
+    ],
+    "correta": 2,
+    "explicacao": "No cache-aside, a aplicação controla o preenchimento do cache sob demanda, o que exige definir o tempo de expiração e a invalidação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CQRS",
+    "dificuldade": 3,
+    "enunciado": "O padrão CQRS propõe",
+    "alternativas": [
+      "usar uma única classe para leitura e escrita.",
+      "executar todas as consultas em fila única.",
+      "eliminar o uso de bancos relacionais.",
+      "cifrar os comandos antes de gravá-los.",
+      "separar os modelos de escrita e de leitura."
+    ],
+    "correta": 4,
+    "explicacao": "O CQRS separa as operações que alteram o estado das que o consultam, e permite otimizar e escalar cada lado de forma independente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Event Sourcing",
+    "dificuldade": 3,
+    "enunciado": "Na abordagem de event sourcing, o estado de uma entidade é obtido",
+    "alternativas": [
+      "lendo o último valor de uma tabela.",
+      "pela reprodução dos eventos que o alteraram.",
+      "por cópia diária do banco de dados.",
+      "a partir de uma planilha mantida pela equipe.",
+      "descartando os eventos antigos após o uso."
+    ],
+    "correta": 1,
+    "explicacao": "Os eventos são gravados em sequência imutável, e o estado atual resulta de sua reaplicação, o que fornece histórico completo e trilha de auditoria.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Os doze fatores (12-factor app)",
+    "dificuldade": 3,
+    "enunciado": "Segundo a metodologia dos doze fatores, a configuração que varia entre ambientes deve ser armazenada",
+    "alternativas": [
+      "em variáveis do ambiente de execução.",
+      "dentro do código-fonte, em constantes.",
+      "em arquivos binários do repositório.",
+      "em comentários no código.",
+      "em tabelas de log do servidor."
+    ],
+    "correta": 0,
+    "explicacao": "Separar a configuração do código permite implantar a mesma versão em ambientes distintos e evita expor segredos no repositório.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Escalabilidade e estado",
+    "dificuldade": 3,
+    "enunciado": "Para escalar horizontalmente uma aplicação web, é recomendável que os servidores de aplicação sejam",
+    "alternativas": [
+      "dependentes de sessões gravadas em seu disco local.",
+      "únicos, com configuração manual de cada um.",
+      "acessados só por conexões diretas.",
+      "sem estado local, com sessões compartilhadas.",
+      "protegidos contra o uso de balanceadores."
+    ],
+    "correta": 3,
+    "explicacao": "Servidores sem estado local podem ser acrescentados ou removidos livremente, pois qualquer instância atende qualquer requisição.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Pipeline de CI/CD",
+    "dificuldade": 2,
+    "enunciado": "Em um pipeline de integração contínua, a etapa de build tem como função",
+    "alternativas": [
+      "implantar a aplicação em produção.",
+      "revisar o código dos desenvolvedores.",
+      "monitorar o uso de CPU do servidor.",
+      "aprovar a mudança junto ao comitê.",
+      "compilar e empacotar o código-fonte."
+    ],
+    "correta": 4,
+    "explicacao": "O build gera os artefatos, como pacotes ou imagens, que seguem para testes e para as demais etapas do pipeline.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Estratégias de implantação — blue/green",
+    "dificuldade": 3,
+    "enunciado": "Na implantação blue/green, a nova versão é",
+    "alternativas": [
+      "instalada sobre a versão em produção.",
+      "liberada apenas para um pequeno grupo, de forma gradual.",
+      "preparada em ambiente paralelo, com tráfego redirecionado.",
+      "enviada diretamente ao ambiente de desenvolvimento.",
+      "mantida desativada até o fim do projeto."
+    ],
+    "correta": 2,
+    "explicacao": "Mantêm-se dois ambientes idênticos, e a troca do tráfego é rápida, o que permite reverter facilmente. A liberação gradual a um grupo pequeno é a estratégia canário.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Estratégias de implantação — canário",
+    "dificuldade": 3,
+    "enunciado": "Na liberação canário (canary release), a nova versão é",
+    "alternativas": [
+      "liberada a poucos usuários e ampliada aos poucos.",
+      "liberada a todos os usuários de uma só vez.",
+      "testada somente em ambiente de homologação.",
+      "mantida em paralelo, sem tráfego real.",
+      "substituída diariamente por versões antigas."
+    ],
+    "correta": 0,
+    "explicacao": "A exposição gradual reduz o risco, pois o impacto de uma falha atinge poucos usuários, e permite comparar métricas entre as versões.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Observabilidade",
+    "dificuldade": 3,
+    "enunciado": "Os três pilares clássicos da observabilidade de sistemas são",
+    "alternativas": [
+      "usuários, perfis e permissões.",
+      "logs, métricas e rastros (traces).",
+      "CPU, memória e disco, apenas.",
+      "projetos, tarefas e prazos.",
+      "backups, restaurações e auditorias."
+    ],
+    "correta": 1,
+    "explicacao": "Logs registram eventos, métricas medem o comportamento ao longo do tempo e os rastros acompanham uma requisição entre serviços.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SRE — SLI, SLO e SLA",
+    "dificuldade": 3,
+    "enunciado": "Na prática de SRE, o SLO (objetivo de nível de serviço) é",
+    "alternativas": [
+      "o contrato firmado com o cliente.",
+      "a medição bruta de uma métrica, sem meta.",
+      "o plano de recuperação de desastres.",
+      "a meta fixada para um indicador de serviço.",
+      "o registro das mudanças aprovadas."
+    ],
+    "correta": 3,
+    "explicacao": "O SLI é o indicador, como a taxa de sucesso, o SLO é a meta para ele, como 99,9%, e o SLA é o acordo formal, em geral com consequências.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ansible",
+    "dificuldade": 3,
+    "enunciado": "O Ansible é uma ferramenta usada para",
+    "alternativas": [
+      "editar imagens e vídeos.",
+      "monitorar apenas o tráfego de redes sem fio.",
+      "criar bancos de dados relacionais.",
+      "compilar programas escritos em C.",
+      "automatizar configuração por playbooks."
+    ],
+    "correta": 4,
+    "explicacao": "O Ansible descreve o estado desejado dos servidores em arquivos YAML, executados via SSH, sem agente instalado, e é exemplo de gerência de configuração.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Docker — Dockerfile",
+    "dificuldade": 2,
+    "enunciado": "Em Docker, o Dockerfile é",
+    "alternativas": [
+      "um volume de dados persistente.",
+      "uma rede virtual entre contêineres.",
+      "um arquivo de instruções da imagem.",
+      "um registro de imagens público.",
+      "um processo em execução no servidor."
+    ],
+    "correta": 2,
+    "explicacao": "O Dockerfile lista as instruções, como FROM, COPY e RUN, para construir a imagem de forma reprodutível.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Docker — volumes",
+    "dificuldade": 3,
+    "enunciado": "Em Docker, os volumes são usados para",
+    "alternativas": [
+      "aumentar as CPUs do contêiner.",
+      "criptografar o tráfego entre contêineres.",
+      "compilar a imagem da aplicação.",
+      "manter dados além da vida do contêiner.",
+      "distribuir o contêiner em várias máquinas."
+    ],
+    "correta": 3,
+    "explicacao": "O sistema de arquivos do contêiner é descartável. Volumes guardam dados que devem sobreviver à remoção ou recriação do contêiner, como bancos de dados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Kubernetes — conceitos",
+    "dificuldade": 3,
+    "enunciado": "No Kubernetes, o objeto Deployment tem como função",
+    "alternativas": [
+      "manter o número de réplicas dos pods.",
+      "guardar senhas do cluster.",
+      "criar uma rede física entre os nós.",
+      "cifrar os dados em repouso.",
+      "registrar os logs de acesso dos usuários."
+    ],
+    "correta": 0,
+    "explicacao": "O Deployment declara o estado desejado, e o controlador cria, substitui e atualiza os pods de forma gradual. O Service dá endereço estável a um conjunto de pods.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Sistemas de informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ERP",
+    "dificuldade": 1,
+    "enunciado": "Um sistema ERP caracteriza-se por",
+    "alternativas": [
+      "atender somente à área de marketing.",
+      "integrar processos numa base única.",
+      "funcionar apenas como editor de planilhas simples.",
+      "ser exclusivo de acesso físico.",
+      "gerenciar apenas redes de computadores."
+    ],
+    "correta": 1,
+    "explicacao": "O ERP integra finanças, compras, estoque, recursos humanos e produção, com dados compartilhados e processos padronizados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Sistemas de informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CRM",
+    "dificuldade": 1,
+    "enunciado": "O CRM (Customer Relationship Management) é um sistema voltado a",
+    "alternativas": [
+      "controlar o estoque de insumos.",
+      "gerenciar contratos de fornecedores.",
+      "administrar a folha de pagamento.",
+      "gerenciar o relacionamento com clientes.",
+      "monitorar a infraestrutura de rede."
+    ],
+    "correta": 3,
+    "explicacao": "O CRM centraliza informações sobre clientes, histórico de atendimento e oportunidades. O controle de fornecedores é característica do SCM.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Sistemas de informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Tipos de sistemas de informação",
+    "dificuldade": 2,
+    "enunciado": "Os sistemas de processamento de transações (SPT) destinam-se a",
+    "alternativas": [
+      "registrar as operações rotineiras da organização.",
+      "apoiar decisões estratégicas da alta direção por simulações.",
+      "prever o mercado por modelos estatísticos.",
+      "produzir apenas relatórios anuais.",
+      "gerenciar o conhecimento tácito dos empregados."
+    ],
+    "correta": 0,
+    "explicacao": "Os SPT registram vendas, pagamentos e matrículas, e alimentam os demais sistemas. Os sistemas de apoio à decisão (SAD) e os executivos usam esses dados para análises.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Sistemas de informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão eletrônica de documentos",
+    "dificuldade": 2,
+    "enunciado": "Um sistema de gestão eletrônica de documentos (GED) tem como função",
+    "alternativas": [
+      "apenas imprimir documentos em papel comum.",
+      "controlar documentos digitais.",
+      "substituir o e-mail da organização.",
+      "gerenciar equipamentos de rede.",
+      "compilar programas de computador."
+    ],
+    "correta": 1,
+    "explicacao": "O GED organiza documentos, controla versões, fluxos e acessos, e apoia a preservação digital e a gestão arquivística.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Sistemas de informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Processo judicial eletrônico",
+    "dificuldade": 3,
+    "enunciado": "Em sistemas de processo eletrônico, a assinatura digital dos documentos é essencial para garantir",
+    "alternativas": [
+      "a velocidade das páginas.",
+      "a compactação dos arquivos de peças.",
+      "a autenticidade e a integridade.",
+      "a redução do espaço em disco.",
+      "a compatibilidade com impressoras."
+    ],
+    "correta": 2,
+    "explicacao": "A assinatura digital com certificado ICP-Brasil comprova a autoria e a integridade, e impede que o autor a negue.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Sistemas de informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Interoperabilidade",
+    "dificuldade": 3,
+    "enunciado": "A interoperabilidade entre sistemas de diferentes órgãos é facilitada pelo uso de",
+    "alternativas": [
+      "formatos proprietários e fechados.",
+      "acesso exclusivo por telas, sem integração.",
+      "planilhas trocadas por e-mail.",
+      "credenciais compartilhadas entre as equipes.",
+      "padrões abertos e interfaces documentadas."
+    ],
+    "correta": 4,
+    "explicacao": "Padrões abertos e APIs documentadas permitem integração entre sistemas heterogêneos, o que reduz dependência e retrabalho.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Sistemas de informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão do conhecimento",
+    "dificuldade": 3,
+    "enunciado": "O conhecimento tácito é aquele que",
+    "alternativas": [
+      "está registrado em manuais e normas escritas.",
+      "fica só em bancos de dados.",
+      "consiste em dados brutos sem contexto.",
+      "está na experiência das pessoas.",
+      "é publicado em portais da transparência."
+    ],
+    "correta": 3,
+    "explicacao": "O conhecimento tácito é pessoal e contextual, e o explícito é formalizado em documentos. O modelo SECI descreve a conversão entre ambos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria de sistemas — controles gerais",
+    "dificuldade": 3,
+    "enunciado": "Entre os controles gerais de TI avaliados em auditoria, incluem-se os de",
+    "alternativas": [
+      "acesso lógico, mudanças e operações.",
+      "marketing da organização.",
+      "fluxo de caixa da área financeira.",
+      "política de remuneração dos servidores.",
+      "arquitetura de edifícios corporativos."
+    ],
+    "correta": 0,
+    "explicacao": "Os controles gerais incidem sobre o ambiente de TI como um todo, como acesso, mudanças, operações, continuidade e desenvolvimento, e dão base aos controles de aplicação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segregação de funções",
+    "dificuldade": 3,
+    "enunciado": "O princípio da segregação de funções recomenda que",
+    "alternativas": [
+      "uma pessoa solicite e aprove a mudança.",
+      "todos os usuários tenham perfil de administrador pleno.",
+      "tarefas incompatíveis sejam de pessoas diferentes.",
+      "as senhas sejam compartilhadas pela equipe.",
+      "as mudanças dispensem registro formal."
+    ],
+    "correta": 2,
+    "explicacao": "Separar quem desenvolve, aprova e implanta reduz o risco de fraude e erro, pois exige que mais de uma pessoa participe de atividades sensíveis.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Trilhas de auditoria",
+    "dificuldade": 3,
+    "enunciado": "As trilhas de auditoria (logs) de um sistema servem para",
+    "alternativas": [
+      "aumentar o desempenho de consultas.",
+      "reduzir o espaço ocupado pelo banco.",
+      "substituir o backup de dados.",
+      "dispensar o controle de acesso.",
+      "registrar quem fez o quê e quando."
+    ],
+    "correta": 4,
+    "explicacao": "Registros íntegros e protegidos permitem investigar incidentes, comprovar a conformidade e atribuir responsabilidades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — evidências",
+    "dificuldade": 3,
+    "enunciado": "Em auditoria, as evidências coletadas devem ser, entre outras características,",
+    "alternativas": [
+      "subjetivas e baseadas em opiniões do auditado.",
+      "suficientes, adequadas e relevantes.",
+      "restritas a relatos orais, sem registro.",
+      "só as favoráveis ao auditado.",
+      "destruídas após a emissão do relatório."
+    ],
+    "correta": 1,
+    "explicacao": "A evidência deve ser confiável e documentada, para que outro auditor chegue a conclusões semelhantes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — três linhas",
+    "dificuldade": 3,
+    "enunciado": "No modelo das três linhas, a auditoria interna exerce o papel de",
+    "alternativas": [
+      "executar os controles do dia a dia.",
+      "definir as políticas de risco sem avaliar sua aplicação.",
+      "avaliar de forma independente os controles.",
+      "aprovar o orçamento da organização.",
+      "operar os sistemas em produção."
+    ],
+    "correta": 2,
+    "explicacao": "A gestão operacional é a primeira linha, as funções de gestão de riscos e conformidade são a segunda, e a auditoria interna, terceira linha, avalia de forma independente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de continuidade — testes",
+    "dificuldade": 3,
+    "enunciado": "Um plano de continuidade de negócios deve ser",
+    "alternativas": [
+      "testado e atualizado periodicamente.",
+      "elaborado uma vez e arquivado, sem revisão.",
+      "mantido em sigilo do pessoal que irá executá-lo.",
+      "aplicado só depois da ocorrência de um desastre.",
+      "restrito às ações da área de comunicação social."
+    ],
+    "correta": 0,
+    "explicacao": "Planos não testados falham quando necessário. Exercícios e revisões periódicas validam os procedimentos e mantêm o plano alinhado às mudanças.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de acessos — revisão de privilégios",
+    "dificuldade": 3,
+    "enunciado": "A revisão periódica dos acessos concedidos aos usuários tem como objetivo",
+    "alternativas": [
+      "aumentar a quantidade de contas ativas.",
+      "divulgar as senhas aos gestores.",
+      "desativar o registro de logs.",
+      "trocar a autenticação por biometria.",
+      "remover privilégios desnecessários."
+    ],
+    "correta": 4,
+    "explicacao": "A revisão identifica contas órfãs e acúmulo de privilégios (privilege creep), e mantém o princípio do menor privilégio.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Auditoria de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de mudanças — ambiente separado",
+    "dificuldade": 3,
+    "enunciado": "Uma boa prática de controle de mudanças é separar os ambientes de",
+    "alternativas": [
+      "usuários, perfis e logs.",
+      "desenvolvimento, homologação e produção.",
+      "rede, energia e climatização.",
+      "contratos, empenhos e pagamentos de fornecedores.",
+      "projetos, atas e relatórios."
+    ],
+    "correta": 1,
+    "explicacao": "Ambientes separados evitam que testes e alterações afetem os dados e serviços reais, e dão rastreabilidade ao caminho das mudanças até a produção.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

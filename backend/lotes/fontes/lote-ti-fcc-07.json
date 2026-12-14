@@ -1,0 +1,922 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ABNT NBR ISO/IEC 38500 — governança corporativa de TI",
+    "dificuldade": 2,
+    "enunciado": "Segundo a norma ISO/IEC 38500, o ciclo de governança de TI é composto pelas tarefas de",
+    "alternativas": [
+      "avaliar, dirigir e monitorar.",
+      "planejar, executar, verificar e agir.",
+      "iniciar, planejar, executar, controlar e encerrar.",
+      "identificar, analisar, tratar e comunicar riscos.",
+      "projetar, construir, testar e implantar sistemas."
+    ],
+    "correta": 0,
+    "explicacao": "A ISO/IEC 38500 define as tarefas de avaliar, dirigir e monitorar, que também estruturam o domínio EDM do COBIT. O PDCA é o ciclo de melhoria contínua, e o segundo item lista os grupos de processos do PMBOK.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Governança versus gestão",
+    "dificuldade": 2,
+    "enunciado": "Na distinção adotada pelo COBIT entre governança e gestão, cabe à governança",
+    "alternativas": [
+      "executar as atividades operacionais diárias da área de TI.",
+      "instalar e configurar os equipamentos de infraestrutura.",
+      "definir direção e prioridades, e monitorar os resultados.",
+      "atender aos chamados dos usuários finais.",
+      "escrever o código dos sistemas demandados pelo negócio."
+    ],
+    "correta": 2,
+    "explicacao": "A governança, exercida pela alta direção, avalia as necessidades das partes interessadas, dá a direção e monitora o desempenho. A gestão planeja, constrói, executa e monitora as atividades alinhadas a essa direção.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "COBIT 2019 — componentes",
+    "dificuldade": 3,
+    "enunciado": "No COBIT 2019, os fatores de projeto (design factors) são usados para",
+    "alternativas": [
+      "calcular o retorno financeiro de cada projeto de TI.",
+      "substituir os objetivos de governança e gestão.",
+      "definir os papéis do comitê de auditoria.",
+      "certificar fornecedores de serviços em nuvem.",
+      "adaptar a governança ao contexto da organização."
+    ],
+    "correta": 4,
+    "explicacao": "Os fatores de projeto, como estratégia, perfil de risco e tamanho da organização, orientam a adaptação do sistema de governança ao contexto. O COBIT não prevê certificação de fornecedores.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "COBIT 2019 — domínios de gestão",
+    "dificuldade": 2,
+    "enunciado": "No COBIT 2019, o domínio de gestão responsável por entregar serviço e suporte, incluindo operações e incidentes, é o",
+    "alternativas": [
+      "APO.",
+      "BAI.",
+      "EDM.",
+      "DSS.",
+      "MEA."
+    ],
+    "correta": 3,
+    "explicacao": "DSS (Deliver, Service and Support) trata de operação, de incidentes e da continuidade do serviço. APO planeja e organiza, BAI constrói e implementa, MEA monitora e avalia, e EDM é governança.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "COBIT 2019 — níveis de capacidade",
+    "dificuldade": 3,
+    "enunciado": "No COBIT 2019, a capacidade dos processos é avaliada em uma escala de níveis que varia de",
+    "alternativas": [
+      "1 a 3.",
+      "0 a 5.",
+      "0 a 3.",
+      "1 a 10.",
+      "1 a 7."
+    ],
+    "correta": 1,
+    "explicacao": "O modelo de capacidade do COBIT 2019 usa níveis de 0 a 5, com base na ISO/IEC 33000. Na versão anterior, o COBIT 5, a avaliação seguia os níveis da ISO/IEC 15504.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL 4 — dimensões da gestão de serviços",
+    "dificuldade": 3,
+    "enunciado": "No ITIL 4, as quatro dimensões da gestão de serviços são",
+    "alternativas": [
+      "pessoas, processos, tecnologia, parcerias e finanças.",
+      "planejamento, execução, controle, melhoria e entrega.",
+      "organizações, informação, parceiros e fluxos de valor.",
+      "estratégia, desenho, transição e operação.",
+      "incidente, problema, mudança e liberação."
+    ],
+    "correta": 2,
+    "explicacao": "As quatro dimensões do ITIL 4 são organizações e pessoas, informação e tecnologia, parceiros e fornecedores, e fluxos de valor e processos. Estratégia, desenho, transição e operação eram os estágios do ciclo de vida do ITIL v3.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL 4 — princípios orientadores",
+    "dificuldade": 3,
+    "enunciado": "Entre os princípios orientadores do ITIL 4, está o de",
+    "alternativas": [
+      "concentrar a responsabilidade em um único departamento.",
+      "evitar a medição, para reduzir a burocracia.",
+      "projetar processos longos, para reduzir a variação.",
+      "separar totalmente o trabalho das equipes, para ganhar foco.",
+      "começar de onde se está, aproveitando o que existe."
+    ],
+    "correta": 4,
+    "explicacao": "Os sete princípios do ITIL 4 são: foco no valor, comece de onde você está, progrida iterativamente com feedback, colabore e promova a visibilidade, pense e trabalhe de forma holística, mantenha simples e prático, e otimize e automatize.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — gerenciamento de mudanças",
+    "dificuldade": 2,
+    "enunciado": "A requisição de mudança (RFC) é o documento que",
+    "alternativas": [
+      "registra um incidente ocorrido em produção.",
+      "formaliza a proposta de alteração em um item.",
+      "descreve o contrato entre o cliente e o fornecedor.",
+      "lista os usuários autorizados a acessar o sistema.",
+      "define o plano de continuidade do negócio."
+    ],
+    "correta": 1,
+    "explicacao": "A RFC formaliza a proposta de mudança, que é então avaliada, autorizada e implementada, o que reduz o risco de impacto sobre os serviços.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — gerenciamento de configuração",
+    "dificuldade": 3,
+    "enunciado": "O banco de dados de gerenciamento de configuração (CMDB) armazena",
+    "alternativas": [
+      "as regras de negócio dos sistemas desenvolvidos.",
+      "as senhas de acesso dos administradores.",
+      "os dados dos clientes da organização.",
+      "os itens de configuração e as relações entre eles.",
+      "as cópias de segurança dos servidores."
+    ],
+    "correta": 3,
+    "explicacao": "O CMDB guarda os itens de configuração, como servidores, aplicações e serviços, e as relações entre eles, o que apoia a análise de impacto de mudanças e incidentes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — incidente e requisição",
+    "dificuldade": 2,
+    "enunciado": "Um usuário solicita a instalação de um programa previsto no catálogo de serviços. Esse pedido é classificado como",
+    "alternativas": [
+      "requisição de serviço.",
+      "incidente.",
+      "problema.",
+      "mudança emergencial.",
+      "evento crítico."
+    ],
+    "correta": 0,
+    "explicacao": "A requisição de serviço é um pedido formal e padronizado por algo previsto no catálogo. Incidente é a interrupção ou redução da qualidade de um serviço.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — gerenciamento de incidentes",
+    "dificuldade": 2,
+    "enunciado": "No gerenciamento de incidentes, o objetivo principal é",
+    "alternativas": [
+      "identificar a causa-raiz de cada falha.",
+      "aprovar as mudanças planejadas para o serviço.",
+      "elaborar o orçamento anual da área de TI.",
+      "negociar os contratos com os fornecedores.",
+      "restaurar o serviço o mais rápido possível."
+    ],
+    "correta": 4,
+    "explicacao": "A prioridade é restabelecer o serviço, ainda que por solução de contorno. A investigação da causa-raiz é tarefa do gerenciamento de problemas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — solução de contorno",
+    "dificuldade": 3,
+    "enunciado": "Uma solução de contorno (workaround) é",
+    "alternativas": [
+      "a correção definitiva que elimina a causa-raiz.",
+      "uma solução temporária que reduz o impacto.",
+      "a revisão pós-implementação de um projeto.",
+      "o registro formal de um acordo de nível de serviço.",
+      "um plano de retorno executado após uma mudança."
+    ],
+    "correta": 1,
+    "explicacao": "O workaround restabelece o serviço sem tratar a causa-raiz. Quando a causa é conhecida e a solução de contorno está documentada, o problema vira um erro conhecido.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — gerenciamento de nível de serviço",
+    "dificuldade": 2,
+    "enunciado": "Entre os elementos de um acordo de nível de serviço (SLA), é correto incluir",
+    "alternativas": [
+      "o código-fonte do sistema.",
+      "as senhas de acesso ao ambiente.",
+      "metas de disponibilidade e tempo de resposta.",
+      "o desempenho individual de cada técnico.",
+      "as regras internas de contratação de pessoal."
+    ],
+    "correta": 2,
+    "explicacao": "O SLA define o que será entregue e como será medido, por exemplo disponibilidade, tempo de atendimento e penalidades. Não envolve código-fonte nem senhas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — PMBOK, grupos de processos",
+    "dificuldade": 2,
+    "enunciado": "Os cinco grupos de processos do gerenciamento de projetos, segundo o PMBOK, são",
+    "alternativas": [
+      "avaliar, dirigir, monitorar, planejar, executar e encerrar.",
+      "estratégia, desenho, transição, operação e melhoria contínua.",
+      "análise, projeto, codificação, teste, implantação e manutenção.",
+      "iniciação, planejamento, execução, monitoramento e controle, e encerramento.",
+      "concepção, elaboração, construção, transição e entrega."
+    ],
+    "correta": 3,
+    "explicacao": "Os cinco grupos de processos são iniciação, planejamento, execução, monitoramento e controle, e encerramento. As demais sequências pertencem a outros modelos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — EAP",
+    "dificuldade": 2,
+    "enunciado": "A estrutura analítica do projeto (EAP) é",
+    "alternativas": [
+      "a divisão hierárquica do escopo em entregas.",
+      "o cronograma com as datas de entrega de cada atividade.",
+      "o orçamento detalhado do projeto por fornecedor.",
+      "o registro dos riscos identificados pela equipe.",
+      "a lista de partes interessadas e suas expectativas."
+    ],
+    "correta": 0,
+    "explicacao": "A EAP divide o escopo total em pacotes de trabalho gerenciáveis, e serve de base para estimativas, cronograma e orçamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — restrição tripla",
+    "dificuldade": 2,
+    "enunciado": "A restrição tripla do gerenciamento de projetos relaciona",
+    "alternativas": [
+      "escopo, prazo e custo.",
+      "pessoas, processos e tecnologia.",
+      "risco, qualidade e comunicação.",
+      "iniciação, execução e encerramento.",
+      "patrocinador, gerente e equipe."
+    ],
+    "correta": 0,
+    "explicacao": "Escopo, prazo e custo são interdependentes: alterar um deles tende a afetar os outros, e a qualidade resulta do equilíbrio entre eles. Esse é o triângulo clássico.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — termo de abertura",
+    "dificuldade": 2,
+    "enunciado": "O termo de abertura do projeto é o documento que",
+    "alternativas": [
+      "detalha todas as atividades do cronograma do projeto.",
+      "registra as lições aprendidas ao fim do projeto.",
+      "lista as mudanças aprovadas no escopo do projeto.",
+      "autoriza o projeto e dá autoridade ao gerente.",
+      "apresenta o resultado dos testes de aceitação."
+    ],
+    "correta": 3,
+    "explicacao": "Elaborado na iniciação, o termo de abertura formaliza a existência do projeto, seus objetivos de alto nível e a autoridade do gerente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — valor agregado",
+    "dificuldade": 3,
+    "enunciado": "Na técnica do valor agregado, o índice de desempenho de prazos (IDP) é calculado pela razão entre",
+    "alternativas": [
+      "o custo real e o valor planejado.",
+      "o valor agregado e o valor planejado.",
+      "o valor agregado e o custo real.",
+      "o custo real e o valor agregado.",
+      "o valor planejado e o valor agregado."
+    ],
+    "correta": 1,
+    "explicacao": "IDP = VA / VP. Valores abaixo de 1 indicam atraso em relação ao cronograma. O IDC (desempenho de custos) é VA / CR.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — valor agregado",
+    "dificuldade": 3,
+    "enunciado": "Em um projeto, o índice de desempenho de custos (IDC) igual a 0,8 indica que o projeto está",
+    "alternativas": [
+      "abaixo do orçamento, com 20% de economia.",
+      "dentro do orçamento exato, sem nenhum desvio.",
+      "adiantado em relação ao cronograma previsto.",
+      "atrasado em relação ao cronograma previsto.",
+      "acima do orçamento, com R$ 0,80 de valor por real."
+    ],
+    "correta": 4,
+    "explicacao": "IDC = VA / CR. Com 0,8, para cada real gasto agrega-se R$ 0,80 de valor, ou seja, há estouro de custos. O prazo é avaliado pelo IDP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — riscos",
+    "dificuldade": 2,
+    "enunciado": "Na gestão de riscos de projetos, a reserva de contingência destina-se a",
+    "alternativas": [
+      "pagar os salários da equipe fixa do projeto.",
+      "comprar equipamentos previstos no escopo original.",
+      "responder a riscos identificados que se concretizem.",
+      "cobrir os custos do encerramento do contrato.",
+      "remunerar o patrocinador pelo risco assumido."
+    ],
+    "correta": 2,
+    "explicacao": "A reserva de contingência cobre riscos identificados, os chamados riscos conhecidos, enquanto a reserva gerencial cobre riscos desconhecidos e depende de aprovação superior.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de projetos — partes interessadas",
+    "dificuldade": 1,
+    "enunciado": "No contexto de projetos, o patrocinador é a pessoa ou o grupo que",
+    "alternativas": [
+      "fornece recursos e apoio ao projeto.",
+      "executa as tarefas técnicas do projeto.",
+      "testa os produtos entregues ao fim de cada fase.",
+      "elabora o cronograma detalhado do projeto.",
+      "presta o suporte aos usuários depois da entrega."
+    ],
+    "correta": 0,
+    "explicacao": "O patrocinador libera recursos, remove obstáculos e apoia o projeto no nível executivo, mas não executa as tarefas operacionais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Escritório de projetos (PMO)",
+    "dificuldade": 2,
+    "enunciado": "O escritório de gerenciamento de projetos (PMO) tem como função usual",
+    "alternativas": [
+      "desenvolver todos os sistemas da organização.",
+      "substituir o gerente de cada projeto.",
+      "padronizar métodos e apoiar os projetos.",
+      "atender os chamados de suporte dos usuários.",
+      "auditar as contas da organização."
+    ],
+    "correta": 2,
+    "explicacao": "O PMO oferece metodologia, ferramentas, treinamento e acompanhamento, e pode variar de apoio a controle direto dos projetos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Contratação de soluções de TIC — estudo técnico preliminar",
+    "dificuldade": 2,
+    "enunciado": "Na contratação de soluções de TIC pela administração pública, o estudo técnico preliminar tem como objetivo",
+    "alternativas": [
+      "fixar o valor máximo do contrato firmado.",
+      "registrar o resultado final da licitação.",
+      "fiscalizar a execução do contrato firmado.",
+      "aplicar sanções à empresa contratada.",
+      "analisar a necessidade e a viabilidade."
+    ],
+    "correta": 4,
+    "explicacao": "O estudo técnico preliminar avalia a demanda, as soluções possíveis e a viabilidade, e embasa o termo de referência. A fiscalização e as sanções ocorrem na execução do contrato.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 14.133/2021 — termo de referência",
+    "dificuldade": 2,
+    "enunciado": "Na Lei nº 14.133/2021, o documento que reúne os elementos que definem o objeto e as condições da contratação, para aquisição de bens e serviços, é o",
+    "alternativas": [
+      "edital de chamamento público.",
+      "termo de referência.",
+      "contrato de adesão.",
+      "ata de registro de preços.",
+      "parecer jurídico."
+    ],
+    "correta": 1,
+    "explicacao": "O termo de referência descreve o objeto, fundamenta a contratação e fixa critérios de execução e de pagamento. Em obras e serviços de engenharia, o documento equivalente é o projeto básico.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 14.133/2021 — modalidades de licitação",
+    "dificuldade": 2,
+    "enunciado": "A modalidade de licitação da Lei nº 14.133/2021 utilizada para a aquisição de bens e serviços comuns é o",
+    "alternativas": [
+      "concurso.",
+      "leilão.",
+      "diálogo competitivo.",
+      "pregão.",
+      "convite."
+    ],
+    "correta": 3,
+    "explicacao": "A lei prevê pregão, concorrência, concurso, leilão e diálogo competitivo. O pregão é obrigatório para bens e serviços comuns, e o convite foi extinto como modalidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 14.133/2021 — gestão de contratos",
+    "dificuldade": 2,
+    "enunciado": "Na execução de um contrato administrativo, a fiscalização deve ser realizada por",
+    "alternativas": [
+      "qualquer empregado da empresa contratada.",
+      "um agente sem vínculo com a administração.",
+      "um servidor ou equipe designada pela administração.",
+      "apenas o presidente do tribunal de contas.",
+      "o responsável pela assessoria jurídica do licitante."
+    ],
+    "correta": 2,
+    "explicacao": "A administração designa representante, ou equipe, para acompanhar e fiscalizar a execução do contrato, e pode contratar terceiros para auxiliá-lo, sem transferir a responsabilidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Plano Diretor de TIC",
+    "dificuldade": 2,
+    "enunciado": "O Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) é um instrumento que",
+    "alternativas": [
+      "lista apenas os computadores do órgão.",
+      "substitui o orçamento anual da organização.",
+      "registra os incidentes de segurança ocorridos.",
+      "alinha as ações de TIC às estratégias do órgão.",
+      "define a política de contratação de pessoal."
+    ],
+    "correta": 3,
+    "explicacao": "O PDTIC diagnostica a situação de TIC e planeja as ações, os recursos e as metas em consonância com o planejamento estratégico institucional.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de riscos — ISO 31000",
+    "dificuldade": 3,
+    "enunciado": "Segundo a ISO 31000, o processo de gestão de riscos inclui",
+    "alternativas": [
+      "comunicação, avaliação e tratamento de riscos.",
+      "apenas a aquisição de seguros contra perdas.",
+      "a eliminação de todos os riscos identificados.",
+      "somente a elaboração de relatórios anuais.",
+      "a transferência obrigatória de todos os riscos a terceiros."
+    ],
+    "correta": 0,
+    "explicacao": "O processo envolve comunicação e consulta, estabelecimento do contexto, avaliação (identificação, análise e ponderação), tratamento, e monitoramento e análise crítica. Nem todo risco é eliminável.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelos de maturidade — CMMI",
+    "dificuldade": 3,
+    "enunciado": "O CMMI é um modelo que",
+    "alternativas": [
+      "define a arquitetura de redes das organizações.",
+      "padroniza a linguagem de modelagem de sistemas.",
+      "regulamenta o uso de dados pessoais por empresas.",
+      "estabelece as regras de contratação pública.",
+      "orienta a melhoria de processos por maturidade."
+    ],
+    "correta": 4,
+    "explicacao": "O CMMI organiza práticas de melhoria de processos, e a representação por estágios é composta por cinco níveis de maturidade, do inicial ao em otimização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura corporativa — TOGAF",
+    "dificuldade": 3,
+    "enunciado": "O TOGAF é um framework voltado a",
+    "alternativas": [
+      "a gestão de incidentes de serviços de TI.",
+      "o desenvolvimento de arquitetura corporativa.",
+      "a avaliação de maturidade de processos de software.",
+      "o gerenciamento de projetos em cinco grupos de processos.",
+      "a certificação de segurança de aplicações web."
+    ],
+    "correta": 1,
+    "explicacao": "O TOGAF fornece método e conceitos, com o ciclo ADM, para planejar e implementar a arquitetura corporativa, nos domínios de negócio, dados, aplicações e tecnologia.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "BPM — ciclo de vida de processos",
+    "dificuldade": 2,
+    "enunciado": "Na gestão por processos de negócio (BPM), o mapeamento do processo atual, antes de qualquer melhoria, denomina-se modelagem",
+    "alternativas": [
+      "TO-BE.",
+      "CASE.",
+      "AS-IS.",
+      "UML.",
+      "ITIL."
+    ],
+    "correta": 2,
+    "explicacao": "O AS-IS retrata como o processo funciona hoje, e o TO-BE retrata o processo desejado após a melhoria.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão da qualidade — PDCA",
+    "dificuldade": 1,
+    "enunciado": "O ciclo PDCA, utilizado na melhoria contínua, tem as etapas",
+    "alternativas": [
+      "preparar, desenhar, comunicar e avaliar.",
+      "priorizar, definir, cumprir e auditar.",
+      "projetar, desenvolver, concluir e arquivar.",
+      "planejar, fazer, verificar e agir.",
+      "prever, decidir, controlar e atuar."
+    ],
+    "correta": 3,
+    "explicacao": "PDCA significa Plan, Do, Check, Act, ou planejar, fazer, verificar e agir, e é a base do ciclo de melhoria contínua.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Indicadores — KPI e metas",
+    "dificuldade": 2,
+    "enunciado": "Em um painel de gestão, um indicador-chave de desempenho (KPI) deve ser, principalmente,",
+    "alternativas": [
+      "mensurável e ligado a um objetivo.",
+      "subjetivo, para ser interpretado livremente.",
+      "usado sem qualquer definição de meta.",
+      "calculado apenas uma vez por ano, no balanço.",
+      "restrito aos dados financeiros da empresa."
+    ],
+    "correta": 0,
+    "explicacao": "Um bom KPI é objetivo, mensurável, com meta e periodicidade, e alinhado a um objetivo estratégico.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gerenciamento de serviços — ISO/IEC 20000",
+    "dificuldade": 3,
+    "enunciado": "A ABNT NBR ISO/IEC 20000-1 especifica requisitos para",
+    "alternativas": [
+      "um sistema de gestão da segurança da informação.",
+      "um sistema de gestão de serviços.",
+      "um sistema de gestão da continuidade de negócios.",
+      "o gerenciamento de projetos de software.",
+      "a gestão de riscos corporativos."
+    ],
+    "correta": 1,
+    "explicacao": "A norma 20000-1 trata do SGS (sistema de gestão de serviços). A ISO 27001 trata de segurança da informação, a ISO 22301, de continuidade de negócios, e a ISO 31000, de riscos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Continuidade de negócios — ISO 22301",
+    "dificuldade": 3,
+    "enunciado": "A norma ISO 22301 trata",
+    "alternativas": [
+      "da gestão de serviços de tecnologia da informação.",
+      "da segurança de aplicações web.",
+      "da governança corporativa de TI.",
+      "da qualidade de software.",
+      "do sistema de gestão de continuidade de negócios."
+    ],
+    "correta": 4,
+    "explicacao": "A ISO 22301 especifica requisitos para um sistema de gestão de continuidade de negócios, e inclui a análise de impacto (BIA) e planos de recuperação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Plano de recuperação de desastres",
+    "dificuldade": 2,
+    "enunciado": "Um plano de recuperação de desastres (DRP) de TI tem como foco",
+    "alternativas": [
+      "aumentar as vendas da organização.",
+      "definir a estratégia de marketing digital.",
+      "restaurar sistemas após interrupção grave.",
+      "reduzir o consumo de energia dos servidores.",
+      "registrar as solicitações dos clientes."
+    ],
+    "correta": 2,
+    "explicacao": "O DRP detalha as ações para recuperar a infraestrutura e os sistemas, e é parte do plano de continuidade de negócios, que tem escopo mais amplo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sites de contingência",
+    "dificuldade": 3,
+    "enunciado": "Entre os sites de contingência, aquele que mantém infraestrutura e dados atualizados, pronto para assumir a operação em curto tempo, é o site",
+    "alternativas": [
+      "frio (cold site).",
+      "morno (warm site), sem equipamentos instalados.",
+      "virtual, sem infraestrutura de apoio.",
+      "de testes, usado apenas para desenvolvimento.",
+      "quente (hot site)."
+    ],
+    "correta": 4,
+    "explicacao": "O hot site é um espelho do ambiente de produção, com recuperação em minutos ou horas. O cold site oferece só instalações, e o warm site fica em situação intermediária.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Governo digital — acessibilidade (eMAG)",
+    "dificuldade": 2,
+    "enunciado": "O modelo de acessibilidade em governo eletrônico (eMAG) orienta",
+    "alternativas": [
+      "a política de segurança dos centros de dados.",
+      "o uso de linguagens de programação nos órgãos.",
+      "o processo de contratação de soluções de TIC.",
+      "a acessibilidade em sítios e portais do governo.",
+      "a arquitetura dos sistemas de pagamento."
+    ],
+    "correta": 3,
+    "explicacao": "O eMAG orienta que sítios e portais públicos sejam acessíveis a todos, inclusive a pessoas com deficiência, e é compatível com as diretrizes internacionais WCAG.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Acessibilidade web — WCAG",
+    "dificuldade": 2,
+    "enunciado": "Os princípios das diretrizes WCAG para o conteúdo web acessível são",
+    "alternativas": [
+      "rápido, barato, simples, amplo e aberto.",
+      "perceptível, operável, compreensível, robusto.",
+      "legível, pesado, privado, seguro e curto.",
+      "estático, aberto, grande, curto e único.",
+      "confiável, único, direto e visível."
+    ],
+    "correta": 1,
+    "explicacao": "Os quatro princípios do WCAG são perceptível, operável, compreensível e robusto (POUR).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 12.527/2011 — transparência ativa",
+    "dificuldade": 3,
+    "enunciado": "Segundo a Lei de Acesso à Informação, a divulgação de informações de interesse coletivo pelos órgãos públicos, independentemente de requerimento, chama-se",
+    "alternativas": [
+      "transparência ativa.",
+      "transparência passiva.",
+      "sigilo ativo.",
+      "classificação reservada.",
+      "acesso condicionado."
+    ],
+    "correta": 0,
+    "explicacao": "Na transparência ativa, o órgão divulga de forma espontânea, em sítio na internet, informações de interesse coletivo. Na passiva, o órgão responde a pedidos de acesso à informação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

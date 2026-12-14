@@ -1,0 +1,853 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 6º — princípios",
+    "dificuldade": 2,
+    "enunciado": "Pelo princípio da necessidade, previsto na LGPD, o tratamento de dados pessoais deve ficar limitado",
+    "alternativas": [
+      "ao tempo em que o titular estiver em silêncio sobre o tema.",
+      "aos dados que o controlador considere úteis no futuro.",
+      "ao mínimo necessário para a finalidade pretendida.",
+      "às categorias de dados que o operador já possui.",
+      "às hipóteses em que o titular não puder ser identificado."
+    ],
+    "correta": 2,
+    "explicacao": "A necessidade limita o tratamento ao mínimo para atingir a finalidade, com abrangência de dados pertinentes, proporcionais e não excessivos. Não se admite coletar tudo que possa ser útil depois.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 6º — princípios",
+    "dificuldade": 2,
+    "enunciado": "O princípio da finalidade, na LGPD, exige que o tratamento seja realizado para propósitos",
+    "alternativas": [
+      "genéricos, a serem definidos pelo controlador depois da coleta.",
+      "lícitos, mas sem necessidade de informar o titular.",
+      "comerciais, desde que haja autorização do operador.",
+      "legítimos, específicos, explícitos e informados ao titular.",
+      "estatísticos, sempre com anonimização prévia."
+    ],
+    "correta": 3,
+    "explicacao": "A finalidade impede o tratamento posterior de modo incompatível com os propósitos informados. Os propósitos devem ser legítimos, específicos, explícitos e informados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 6º — princípios",
+    "dificuldade": 3,
+    "enunciado": "Garantir aos titulares consulta facilitada e gratuita sobre a forma e a duração do tratamento é exigência do princípio do(a)",
+    "alternativas": [
+      "segurança.",
+      "não discriminação.",
+      "prevenção.",
+      "adequação.",
+      "livre acesso."
+    ],
+    "correta": 4,
+    "explicacao": "O livre acesso garante consulta facilitada e gratuita sobre a forma e a duração do tratamento, e sobre a integralidade dos dados. A adequação exige compatibilidade com as finalidades informadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 6º — princípios",
+    "dificuldade": 3,
+    "enunciado": "O princípio da responsabilização e prestação de contas exige do agente",
+    "alternativas": [
+      "a prova de medidas eficazes de conformidade.",
+      "a transferência de dados ao exterior sem aviso.",
+      "o silêncio, até que haja incidente de segurança.",
+      "a eliminação de dados após cada consulta.",
+      "a adoção de medidas somente a pedido da autoridade."
+    ],
+    "correta": 0,
+    "explicacao": "O agente deve demonstrar a adoção de medidas eficazes e capazes de comprovar a observância e o cumprimento das normas de proteção de dados, e a eficácia dessas medidas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 7º — bases legais",
+    "dificuldade": 2,
+    "enunciado": "Entre as hipóteses que autorizam o tratamento de dados pessoais, previstas na LGPD, está o(a)",
+    "alternativas": [
+      "interesse comercial do controlador, em qualquer caso.",
+      "cumprimento de obrigação legal pelo controlador.",
+      "mera conveniência do operador no uso dos dados.",
+      "preferência do encarregado pelos dados.",
+      "disponibilidade dos dados em redes sociais."
+    ],
+    "correta": 1,
+    "explicacao": "Entre as bases legais do art. 7º estão o consentimento, o cumprimento de obrigação legal ou regulatória, a execução de contrato, a proteção da vida e o legítimo interesse. Dados públicos continuam sujeitos aos princípios da lei.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 8º — consentimento",
+    "dificuldade": 3,
+    "enunciado": "Segundo a LGPD, o consentimento do titular deve ser fornecido",
+    "alternativas": [
+      "de forma tácita, sempre que o titular não se oponha.",
+      "por escrito, apenas em formulário impresso.",
+      "por meio de cláusula genérica, para qualquer finalidade futura.",
+      "de forma livre, informada e para fim determinado.",
+      "por terceiro, em nome do titular, sem aviso."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 5º, XII, define o consentimento como manifestação livre, informada e inequívoca. Autorizações genéricas são nulas, e o consentimento pode ser revogado a qualquer tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 14 — crianças e adolescentes",
+    "dificuldade": 3,
+    "enunciado": "No tratamento de dados pessoais de crianças, a LGPD exige consentimento específico e em destaque dado",
+    "alternativas": [
+      "pela própria criança, acompanhada de colega.",
+      "pelo controlador, em nome do melhor interesse da criança.",
+      "por pelo menos um dos pais ou pelo responsável legal.",
+      "pela escola, em qualquer circunstância.",
+      "pela autoridade nacional, mediante requerimento."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 14, § 1º, exige o consentimento específico e em destaque de pelo menos um dos pais ou do responsável legal. O tratamento deve atender ao melhor interesse da criança.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 18 — direitos do titular",
+    "dificuldade": 2,
+    "enunciado": "Entre os direitos do titular de dados pessoais, previstos na LGPD, está o de obter do controlador",
+    "alternativas": [
+      "a eliminação dos dados de qualquer pessoa.",
+      "a confirmação do tratamento e o acesso aos dados.",
+      "a cópia dos dados de outros titulares.",
+      "o pagamento de indenização, sem prova de dano.",
+      "a venda dos dados pelo controlador."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 18 prevê confirmação do tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, informação sobre compartilhamento e revogação do consentimento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 18, V — portabilidade",
+    "dificuldade": 3,
+    "enunciado": "O direito de portabilidade dos dados permite ao titular",
+    "alternativas": [
+      "impedir qualquer tratamento de seus dados, em qualquer hipótese.",
+      "obter indenização automática por qualquer incidente.",
+      "exigir a exclusão dos dados mantidos por obrigação legal.",
+      "anular contratos celebrados com o controlador.",
+      "pedir a transferência dos dados a outro fornecedor."
+    ],
+    "correta": 4,
+    "explicacao": "A portabilidade viabiliza a transferência dos dados a outro fornecedor, nos termos da regulamentação da ANPD, observados os segredos comercial e industrial.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 41 — encarregado",
+    "dificuldade": 2,
+    "enunciado": "De acordo com a LGPD, a identidade e as informações de contato do encarregado devem ser divulgadas",
+    "alternativas": [
+      "publicamente, de forma clara, no sítio do controlador.",
+      "apenas à autoridade nacional, de forma reservada e sigilosa.",
+      "somente aos funcionários do próprio controlador da empresa.",
+      "apenas em caso de incidente de segurança.",
+      "a pedido, mediante pagamento de taxa."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 41, § 1º, determina a divulgação pública da identidade e do contato do encarregado, preferencialmente no sítio eletrônico do controlador.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 52 — sanções",
+    "dificuldade": 3,
+    "enunciado": "Entre as sanções administrativas previstas na LGPD, a multa simples pode chegar a",
+    "alternativas": [
+      "10% do faturamento, sem limite de valor por infração.",
+      "5% do faturamento, limitada a R$ 5 milhões.",
+      "1% do faturamento, limitada a R$ 1 milhão.",
+      "2% do faturamento, limitada a R$ 50 milhões.",
+      "20% do patrimônio líquido do controlador."
+    ],
+    "correta": 3,
+    "explicacao": "A multa simples é de até 2% do faturamento da pessoa jurídica no último exercício, excluídos os tributos, limitada, no total, a R$ 50.000.000,00 por infração.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 5º, XVII — RIPD",
+    "dificuldade": 3,
+    "enunciado": "O relatório de impacto à proteção de dados pessoais descreve",
+    "alternativas": [
+      "apenas os dados anonimizados mantidos pelo operador.",
+      "o resultado financeiro de projetos que usam dados pessoais.",
+      "o plano de contratação de pessoal da área de TI.",
+      "a lista dos titulares que revogaram o consentimento.",
+      "os tratamentos e as medidas de mitigação de riscos."
+    ],
+    "correta": 4,
+    "explicacao": "O relatório descreve processos de tratamento que podem gerar riscos às liberdades civis e aos direitos fundamentais, e as medidas, salvaguardas e mecanismos de mitigação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 23 — poder público",
+    "dificuldade": 3,
+    "enunciado": "O tratamento de dados pessoais pelas pessoas jurídicas de direito público deve ser realizado para o atendimento de sua",
+    "alternativas": [
+      "conveniência administrativa, sem observar a transparência.",
+      "finalidade pública e interesse público.",
+      "estratégia comercial, com repasse livre a empresas privadas.",
+      "política interna de sigilo absoluto dos dados.",
+      "vontade discricionária do gestor, sem finalidade definida."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 23 exige finalidade pública, interesse público e execução das competências legais ou atribuições do serviço público, e que sejam informadas as hipóteses de tratamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, arts. 55-A e seguintes — ANPD",
+    "dificuldade": 2,
+    "enunciado": "A autoridade nacional responsável por zelar, implementar e fiscalizar o cumprimento da LGPD é a",
+    "alternativas": [
+      "Autoridade Nacional de Proteção de Dados.",
+      "Controladoria-Geral da União.",
+      "Agência Nacional de Telecomunicações e Radiodifusão.",
+      "Comitê Gestor da Internet no Brasil.",
+      "Tribunal de Contas da União."
+    ],
+    "correta": 0,
+    "explicacao": "A ANPD é o órgão da administração pública federal, com autonomia técnica e decisória, responsável por regular, fiscalizar e aplicar sanções.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 33 — transferência internacional",
+    "dificuldade": 3,
+    "enunciado": "A transferência internacional de dados pessoais é permitida, entre outras hipóteses, para países",
+    "alternativas": [
+      "que não possuam nenhuma norma de proteção.",
+      "escolhidos livremente pelo operador.",
+      "com grau de proteção adequado ao da lei.",
+      "cuja autoridade local não existir.",
+      "onde o titular nunca tenha estado."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 33 permite a transferência para países ou organismos internacionais com grau de proteção adequado, ou mediante garantias, como cláusulas contratuais específicas, e consentimento específico em outras hipóteses.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 42 — responsabilidade",
+    "dificuldade": 3,
+    "enunciado": "Na LGPD, o controlador ou o operador que, em razão do tratamento, causar dano patrimonial, moral, individual ou coletivo a outrem é obrigado a",
+    "alternativas": [
+      "restituir apenas o valor cobrado do titular.",
+      "cessar a atividade por um ano.",
+      "transferir os dados à ANPD.",
+      "repará-lo.",
+      "pedir a anulação do contrato de adesão."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 42 prevê o dever de reparar o dano causado em violação à legislação de proteção de dados. O operador responde solidariamente quando descumprir a lei ou as instruções do controlador.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 46 — segurança",
+    "dificuldade": 2,
+    "enunciado": "A LGPD determina que os agentes de tratamento adotem medidas de segurança, técnicas e administrativas, para proteger os dados contra",
+    "alternativas": [
+      "quaisquer pedidos de acesso feitos pelo próprio titular.",
+      "a fiscalização feita pela ANPD.",
+      "acessos indevidos e situações acidentais ou ilícitas.",
+      "o compartilhamento previsto em lei.",
+      "a prestação de contas ao titular."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 46 impõe medidas aptas a proteger os dados de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Privacy by design",
+    "dificuldade": 3,
+    "enunciado": "O conceito de privacidade desde a concepção (privacy by design) preconiza que a proteção de dados seja",
+    "alternativas": [
+      "incorporada ao projeto do produto desde o início.",
+      "acrescentada ao produto só depois de um incidente de segurança.",
+      "tratada por um contrato, e não por controles técnicos.",
+      "aplicada apenas na fase de manutenção do sistema.",
+      "restrita ao descarte dos dados."
+    ],
+    "correta": 0,
+    "explicacao": "A privacidade desde a concepção orienta incluir a proteção de dados na arquitetura e nos processos desde as primeiras fases, e não como remendo posterior.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 12.965/2014 — Marco Civil da Internet",
+    "dificuldade": 3,
+    "enunciado": "Segundo o Marco Civil da Internet, o provedor de conexão à internet deve manter os registros de conexão pelo prazo de",
+    "alternativas": [
+      "seis meses.",
+      "dois anos.",
+      "três meses.",
+      "cinco anos.",
+      "um ano."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 13 impõe ao administrador de sistema autônomo a guarda dos registros de conexão, sob sigilo, por um ano. Já o provedor de aplicações guarda os registros de acesso por seis meses (art. 15).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 12.965/2014, art. 15",
+    "dificuldade": 3,
+    "enunciado": "Segundo o Marco Civil da Internet, o provedor de aplicações de internet constituído como pessoa jurídica deve manter os registros de acesso a aplicações pelo prazo de",
+    "alternativas": [
+      "um ano.",
+      "seis meses.",
+      "dois anos.",
+      "trinta dias.",
+      "cinco anos."
+    ],
+    "correta": 1,
+    "explicacao": "O art. 15 fixa seis meses para o provedor de aplicações, em ambiente controlado e de segurança. O provedor de conexão guarda os registros por um ano (art. 13).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 12.965/2014, art. 9º — neutralidade",
+    "dificuldade": 2,
+    "enunciado": "O princípio da neutralidade da rede, no Marco Civil, determina que o responsável pela transmissão dos dados deve tratar os pacotes",
+    "alternativas": [
+      "de forma isonômica, sem distinção de conteúdo.",
+      "com prioridade para os usuários que paguem mais.",
+      "conforme o interesse comercial do provedor.",
+      "com bloqueio dos conteúdos de concorrentes.",
+      "em ordem de preferência definida pelo anunciante."
+    ],
+    "correta": 0,
+    "explicacao": "O art. 9º manda tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Código Penal, art. 154-A — invasão de dispositivo informático",
+    "dificuldade": 3,
+    "enunciado": "A conduta de invadir dispositivo informático alheio, conectado ou não à rede, mediante violação indevida de mecanismo de segurança, para obter dados sem autorização, é tipificada no Código Penal como",
+    "alternativas": [
+      "estelionato eletrônico qualificado.",
+      "dano ao patrimônio público da União.",
+      "invasão de dispositivo informático.",
+      "falsidade ideológica documental.",
+      "receptação de dados pessoais."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 154-A, introduzido pela Lei 12.737/2012 (Lei Carolina Dieckmann), tipifica a invasão de dispositivo informático alheio com o fim de obter, adulterar ou destruir dados, ou instalar vulnerabilidades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ABNT NBR ISO/IEC 27001 — declaração de aplicabilidade",
+    "dificuldade": 3,
+    "enunciado": "Na ISO/IEC 27001, a Declaração de Aplicabilidade (SoA) é o documento que",
+    "alternativas": [
+      "registra os incidentes de segurança do ano.",
+      "apresenta o orçamento da área de segurança.",
+      "lista os colaboradores com acesso ao datacenter da empresa.",
+      "relaciona os controles e justifica exclusões.",
+      "substitui a política de segurança da informação."
+    ],
+    "correta": 3,
+    "explicacao": "A SoA lista os controles necessários, com a justificativa de sua inclusão e a situação de implementação, e a justificativa das exclusões dos controles do anexo A.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ABNT NBR ISO/IEC 27002:2022 — estrutura",
+    "dificuldade": 3,
+    "enunciado": "A edição de 2022 da ISO/IEC 27002 organiza os controles de segurança em quatro temas, que são",
+    "alternativas": [
+      "pessoas, processos, tecnologia e fornecedores.",
+      "prevenção, detecção, resposta e recuperação.",
+      "estratégicos, táticos, operacionais e de apoio.",
+      "preventivos, corretivos, detectivos e dissuasivos.",
+      "organizacionais, pessoas, físicos e tecnológicos."
+    ],
+    "correta": 4,
+    "explicacao": "A ISO/IEC 27002:2022 reúne 93 controles em quatro temas: organizacionais, pessoas, físicos e tecnológicos. A edição anterior tinha 114 controles, em 14 seções.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ISO/IEC 27005 — gestão de riscos",
+    "dificuldade": 3,
+    "enunciado": "A norma ISO/IEC 27005 tem como foco",
+    "alternativas": [
+      "a gestão de serviços de TI.",
+      "a gestão de riscos de segurança.",
+      "a continuidade de negócios.",
+      "o gerenciamento de projetos.",
+      "a segurança em computação em nuvem."
+    ],
+    "correta": 1,
+    "explicacao": "A 27005 orienta o processo de gestão de riscos de segurança, e dá apoio à implementação da 27001. A 22301 trata da continuidade, e a 20000, da gestão de serviços.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Computação forense — cadeia de custódia",
+    "dificuldade": 3,
+    "enunciado": "A cadeia de custódia de uma evidência digital tem como objetivo",
+    "alternativas": [
+      "acelerar a cópia dos dados para o laboratório.",
+      "apagar dados desnecessários à investigação.",
+      "substituir a perícia por análise automatizada.",
+      "garantir a confidencialidade de dados pessoais do perito.",
+      "documentar quem manuseou a evidência."
+    ],
+    "correta": 4,
+    "explicacao": "A cadeia de custódia registra a história cronológica da evidência, e demonstra sua integridade e autenticidade. Por exemplo, utiliza-se hash para comprovar que a cópia é idêntica ao original.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Computação forense — ordem de volatilidade",
+    "dificuldade": 3,
+    "enunciado": "Na coleta de evidências digitais, a ordem de volatilidade recomenda coletar primeiro os dados",
+    "alternativas": [
+      "gravados em mídia óptica de longa duração.",
+      "da memória e do estado do sistema.",
+      "arquivados em fitas magnéticas.",
+      "de backups antigos e arquivados.",
+      "de discos já desligados e guardados."
+    ],
+    "correta": 1,
+    "explicacao": "Dados voláteis, como memória e conexões de rede, desaparecem ao desligar o equipamento. Por isso são coletados antes dos dados em disco e das mídias de armazenamento permanente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Computação forense — imagem forense",
+    "dificuldade": 3,
+    "enunciado": "Para preservar a integridade do disco examinado, a análise forense deve ser feita preferencialmente sobre",
+    "alternativas": [
+      "o disco original, ligado ao computador do perito.",
+      "um arquivo compactado, sem verificação.",
+      "uma cópia dos arquivos de usuário apenas.",
+      "uma cópia bit a bit, verificada por hash.",
+      "uma impressão da tela do computador."
+    ],
+    "correta": 3,
+    "explicacao": "A imagem forense é uma cópia bit a bit, com hash que prova a integridade, e o original é preservado, de preferência com bloqueador de escrita.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Continuidade de negócios — BIA",
+    "dificuldade": 3,
+    "enunciado": "A análise de impacto nos negócios (BIA) tem como objetivo",
+    "alternativas": [
+      "identificar processos críticos e o impacto da interrupção.",
+      "definir o orçamento anual de segurança.",
+      "escolher o fornecedor de nuvem.",
+      "mapear as ameaças externas à rede de dados.",
+      "medir a satisfação dos usuários de TI."
+    ],
+    "correta": 0,
+    "explicacao": "A BIA identifica as funções críticas, os tempos máximos de interrupção toleráveis e as dependências, e subsidia as estratégias de continuidade e os valores de RTO e RPO.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Criptografia — modos de operação",
+    "dificuldade": 3,
+    "enunciado": "Entre os modos de operação do AES, o que NÃO é recomendado, por revelar padrões do texto original, é o",
+    "alternativas": [
+      "GCM.",
+      "CBC.",
+      "ECB.",
+      "CTR.",
+      "CCM."
+    ],
+    "correta": 2,
+    "explicacao": "No modo ECB, blocos de texto idênticos geram blocos cifrados idênticos, o que revela padrões. Modos como CBC, CTR e GCM usam vetor de inicialização ou contador, e o GCM também autentica.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Criptografia — Diffie-Hellman",
+    "dificuldade": 3,
+    "enunciado": "O protocolo Diffie-Hellman é utilizado para",
+    "alternativas": [
+      "assinar documentos digitalmente com certificado.",
+      "acordar uma chave secreta por canal inseguro.",
+      "comprimir mensagens longas.",
+      "calcular o resumo de uma mensagem enviada.",
+      "autenticar um usuário por biometria facial."
+    ],
+    "correta": 1,
+    "explicacao": "O Diffie-Hellman permite que duas partes cheguem a um segredo compartilhado sem transmiti-lo. Sem autenticação, é vulnerável ao ataque man-in-the-middle.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Criptografia — curvas elípticas",
+    "dificuldade": 3,
+    "enunciado": "A criptografia de curvas elípticas (ECC) destaca-se por",
+    "alternativas": [
+      "ser simétrica, com chaves de 128 bits.",
+      "depender de chaves de 8.192 bits para ter segurança.",
+      "ser usada apenas para geração de números aleatórios.",
+      "dispensar o uso de chaves públicas.",
+      "oferecer a segurança do RSA com chaves menores."
+    ],
+    "correta": 4,
+    "explicacao": "A ECC é assimétrica e obtém o mesmo nível de segurança com chaves bem menores, o que reduz o custo de processamento e de armazenamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Controle de acesso — modelos",
+    "dificuldade": 3,
+    "enunciado": "No modelo de controle de acesso obrigatório (MAC), a decisão de acesso é baseada",
+    "alternativas": [
+      "na vontade do dono de cada arquivo ou pasta.",
+      "na ordem cronológica dos acessos feitos.",
+      "na quantidade de acessos já realizados antes.",
+      "em rótulos definidos pela política do sistema.",
+      "na escolha livre de cada usuário do sistema."
+    ],
+    "correta": 3,
+    "explicacao": "No MAC, sujeitos e objetos têm rótulos, e o sistema aplica a política central. No DAC, o dono do recurso define o acesso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança de redes — DMZ",
+    "dificuldade": 2,
+    "enunciado": "Uma zona desmilitarizada (DMZ) é uma rede",
+    "alternativas": [
+      "isolada fisicamente, sem conexão com outras redes.",
+      "interna que guarda apenas dados confidenciais.",
+      "intermediária, com serviços expostos à internet.",
+      "de usuários externos que acessam por VPN.",
+      "usada somente para backup dos servidores."
+    ],
+    "correta": 2,
+    "explicacao": "Servidores públicos, como web e e-mail, ficam na DMZ, e firewalls controlam o tráfego entre internet, DMZ e rede interna, o que limita o dano de uma invasão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança de redes — honeypot",
+    "dificuldade": 3,
+    "enunciado": "Um honeypot é um sistema configurado para",
+    "alternativas": [
+      "atrair atacantes e registrar técnicas.",
+      "acelerar o acesso a sites muito visitados.",
+      "cifrar o tráfego entre filiais da empresa.",
+      "armazenar cópias de segurança de logs antigos.",
+      "filtrar mensagens indesejadas de e-mail pessoal."
+    ],
+    "correta": 0,
+    "explicacao": "O honeypot simula alvos vulneráveis, para observar e estudar ataques e desviar a atenção dos sistemas reais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança de aplicações — validação de entrada",
+    "dificuldade": 2,
+    "enunciado": "Para prevenir ataques de injeção, a aplicação deve tratar toda entrada externa como",
+    "alternativas": [
+      "confiável, se vier de usuário autenticado.",
+      "confiável, se passar pelo HTTPS.",
+      "confiável, se o formulário limitar o campo ao tamanho.",
+      "segura, se o navegador a validou.",
+      "potencialmente maliciosa, validada no servidor."
+    ],
+    "correta": 4,
+    "explicacao": "A validação no cliente pode ser contornada, e portanto o servidor precisa validar e tratar a entrada, mesmo de usuários autenticados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DevSecOps",
+    "dificuldade": 3,
+    "enunciado": "A abordagem DevSecOps propõe",
+    "alternativas": [
+      "executar testes de segurança só depois da entrega final.",
+      "transferir toda a segurança a uma equipe isolada.",
+      "eliminar as revisões de código para ganhar velocidade.",
+      "integrar a segurança a todo o ciclo de entrega.",
+      "abrir mão de automação, por risco de falhas."
+    ],
+    "correta": 3,
+    "explicacao": "O DevSecOps incorpora segurança desde o projeto, com análise estática, verificação de dependências e testes automatizados no pipeline.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

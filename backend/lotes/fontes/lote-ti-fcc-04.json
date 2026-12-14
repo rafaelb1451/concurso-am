@@ -1,0 +1,876 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Orientação a objetos — encapsulamento",
+    "dificuldade": 1,
+    "enunciado": "Na orientação a objetos, o encapsulamento consiste em",
+    "alternativas": [
+      "ocultar o estado interno do objeto e expô-lo por métodos.",
+      "permitir que qualquer classe altere livremente seus atributos.",
+      "criar subclasses que reaproveitam todos os métodos da classe pai.",
+      "executar o mesmo método de formas diferentes em cada classe.",
+      "separar o código do programa em arquivos físicos distintos."
+    ],
+    "correta": 0,
+    "explicacao": "O encapsulamento protege o estado do objeto, em geral com atributos privados e acesso por métodos públicos. Reaproveitar código de uma classe pai é herança, e variar o comportamento de um método é polimorfismo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Orientação a objetos — herança",
+    "dificuldade": 1,
+    "enunciado": "A herança permite que uma classe",
+    "alternativas": [
+      "oculte seus atributos de todas as outras classes do sistema.",
+      "seja instanciada diretamente, sem construtor definido.",
+      "execute duas tarefas ao mesmo tempo em threads distintas.",
+      "herde atributos e métodos de uma superclasse.",
+      "armazene objetos de qualquer tipo em uma lista genérica."
+    ],
+    "correta": 3,
+    "explicacao": "Na herança, a subclasse recebe características da superclasse e pode estendê-las ou redefini-las. Isso promove reutilização de código e relação do tipo \"é um\".",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Orientação a objetos — classe abstrata e interface",
+    "dificuldade": 2,
+    "enunciado": "Em Java, uma classe abstrata difere de uma interface porque a classe abstrata",
+    "alternativas": [
+      "não pode conter nenhum método com implementação.",
+      "pode ser instanciada diretamente com o operador new.",
+      "permite herança múltipla de classes.",
+      "não pode ser estendida por outras classes.",
+      "pode ter atributos de instância e métodos prontos."
+    ],
+    "correta": 4,
+    "explicacao": "A classe abstrata pode declarar atributos de instância e métodos concretos, e não pode ser instanciada. Já a interface define contrato, sem estado de instância, e uma classe pode implementar várias interfaces, enquanto só estende uma única classe.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — tratamento de exceções",
+    "dificuldade": 2,
+    "enunciado": "Em Java, o bloco finally, associado a um try, é executado",
+    "alternativas": [
+      "apenas quando ocorre uma exceção no bloco try.",
+      "apenas quando o bloco try termina sem exceções.",
+      "com ou sem exceção, para liberar recursos.",
+      "somente se houver um bloco catch correspondente.",
+      "nunca, quando o método possui a instrução return."
+    ],
+    "correta": 2,
+    "explicacao": "O finally é executado em ambos os casos e serve para liberar recursos, como arquivos e conexões. Ele roda mesmo com return no try, e só deixa de rodar em situações extremas, como o encerramento da JVM.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — exceções verificadas",
+    "dificuldade": 3,
+    "enunciado": "Em Java, as exceções verificadas (checked exceptions), como IOException, são aquelas que",
+    "alternativas": [
+      "o compilador não exige que sejam tratadas nem declaradas.",
+      "o compilador exige tratar com catch ou throws.",
+      "só ocorrem em tempo de compilação, nunca em execução.",
+      "herdam de RuntimeException e Error.",
+      "encerram a JVM obrigatoriamente quando ocorrem."
+    ],
+    "correta": 1,
+    "explicacao": "As exceções verificadas são subclasses de Exception que não herdam de RuntimeException, e o compilador exige o tratamento ou a declaração. As não verificadas herdam de RuntimeException ou de Error.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — coleções",
+    "dificuldade": 2,
+    "enunciado": "Entre as estruturas da API de coleções de Java, aquela que NÃO admite elementos duplicados é a",
+    "alternativas": [
+      "ArrayList.",
+      "HashSet.",
+      "LinkedList.",
+      "Vector.",
+      "ArrayDeque."
+    ],
+    "correta": 1,
+    "explicacao": "Set representa conjuntos sem repetição, e o HashSet é sua implementação baseada em tabela hash. List admite repetição, e ArrayList, LinkedList e Vector são listas. O ArrayDeque é uma fila dupla.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — Map",
+    "dificuldade": 2,
+    "enunciado": "A interface Map, em Java, associa",
+    "alternativas": [
+      "cada elemento a um índice numérico sequencial.",
+      "cada elemento a sua posição na memória.",
+      "elementos duplicados em uma sequência ordenada.",
+      "chaves únicas a valores.",
+      "apenas objetos de tipos primitivos entre si."
+    ],
+    "correta": 3,
+    "explicacao": "Um Map guarda pares chave-valor, e as chaves não se repetem. Implementações comuns são HashMap, LinkedHashMap e TreeMap.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — generics",
+    "dificuldade": 3,
+    "enunciado": "O uso de generics em Java, como em List<String>, tem como principal benefício",
+    "alternativas": [
+      "acelerar a execução do programa pelo uso de tipos primitivos.",
+      "dispensar a declaração de tipos nas variáveis locais.",
+      "permitir armazenar valores de tipos diferentes na mesma lista.",
+      "eliminar a necessidade de coletor de lixo.",
+      "checar tipos na compilação e evitar conversões."
+    ],
+    "correta": 4,
+    "explicacao": "Com generics o compilador garante que a coleção só receba o tipo declarado, e dispensa casts na leitura. A informação de tipo é apagada em execução (type erasure).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — palavra-chave static",
+    "dificuldade": 2,
+    "enunciado": "Em Java, um atributo declarado como static",
+    "alternativas": [
+      "é criado separadamente para cada objeto instanciado.",
+      "só pode ser lido, nunca modificado.",
+      "é da classe e compartilhado entre as instâncias.",
+      "existe apenas durante a execução de um método.",
+      "é sempre privado e inacessível a outras classes."
+    ],
+    "correta": 2,
+    "explicacao": "Um membro estático é associado à classe e não ao objeto, e existe uma única cópia dele. Impedir a modificação é função de final.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — sobrecarga e sobrescrita",
+    "dificuldade": 2,
+    "enunciado": "A sobrescrita (override) de métodos ocorre quando",
+    "alternativas": [
+      "a subclasse redefine um método herdado, com a mesma assinatura.",
+      "uma classe define vários métodos de mesmo nome e parâmetros diferentes.",
+      "um método é declarado como privado em uma interface.",
+      "dois objetos compartilham o mesmo endereço de memória.",
+      "uma variável local recebe o mesmo nome de um atributo."
+    ],
+    "correta": 0,
+    "explicacao": "Na sobrescrita, a subclasse oferece nova implementação para um método da superclasse e mantém a assinatura. Métodos de mesmo nome com parâmetros diferentes na mesma classe configuram sobrecarga.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Python — tipos de dados mutáveis",
+    "dificuldade": 2,
+    "enunciado": "Em Python, entre os tipos abaixo, o que é imutável é a",
+    "alternativas": [
+      "lista.",
+      "lista aninhada.",
+      "dicionário.",
+      "conjunto (set).",
+      "tupla."
+    ],
+    "correta": 4,
+    "explicacao": "Tuplas e strings são imutáveis. Listas, dicionários e conjuntos podem ser alterados após a criação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Python — resultado de expressão",
+    "dificuldade": 2,
+    "enunciado": "Em Python 3, o resultado da expressão 7 // 2 + 7 % 2 é",
+    "alternativas": [
+      "4.",
+      "3.",
+      "5.",
+      "3.5.",
+      "4.5."
+    ],
+    "correta": 0,
+    "explicacao": "A divisão inteira 7 // 2 resulta em 3, e o resto 7 % 2 resulta em 1. A soma é 4.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Python — indexação de listas",
+    "dificuldade": 2,
+    "enunciado": "Em Python, dada a lista x = [10, 20, 30, 40, 50], a expressão x[-2] retorna",
+    "alternativas": [
+      "20.",
+      "40.",
+      "30.",
+      "50.",
+      "um erro de índice."
+    ],
+    "correta": 1,
+    "explicacao": "Índices negativos contam a partir do fim, e -1 é o último elemento. Assim, x[-2] é o penúltimo, ou seja, 40.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lógica de programação — laços",
+    "dificuldade": 2,
+    "enunciado": "O trecho \"s = 0; para i de 1 até 5, passo 2: s = s + i\" resulta, ao final, em s igual a",
+    "alternativas": [
+      "6.",
+      "8.",
+      "15.",
+      "9.",
+      "5."
+    ],
+    "correta": 3,
+    "explicacao": "Com passo 2, i assume 1, 3 e 5, e a soma é 9. Somar todos os inteiros de 1 a 5 daria 15.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Algoritmos — recursão",
+    "dificuldade": 3,
+    "enunciado": "Uma função recursiva, para terminar corretamente, precisa ter",
+    "alternativas": [
+      "apenas chamadas a si mesma, sem condição alguma.",
+      "um laço enquanto dentro de cada chamada.",
+      "um caso base que interrompa as chamadas.",
+      "variáveis globais para armazenar o resultado.",
+      "parâmetros do tipo inteiro, obrigatoriamente."
+    ],
+    "correta": 2,
+    "explicacao": "Sem caso base a recursão continua indefinidamente e estoura a pilha de chamadas. Cada chamada deve também aproximar-se do caso base.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTML5 — elementos semânticos",
+    "dificuldade": 1,
+    "enunciado": "Entre as marcações do HTML5, a que representa o rodapé de uma página ou de uma seção é",
+    "alternativas": [
+      "<header>.",
+      "<footer>.",
+      "<section>.",
+      "<nav>.",
+      "<aside>."
+    ],
+    "correta": 1,
+    "explicacao": "O elemento footer representa o rodapé. O header é o cabeçalho, o nav agrupa links de navegação, o aside traz conteúdo relacionado e o section divide o conteúdo em seções temáticas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CSS — seletores",
+    "dificuldade": 2,
+    "enunciado": "Em CSS, o seletor .aviso aplica o estilo aos elementos que",
+    "alternativas": [
+      "possuem a classe aviso.",
+      "possuem o identificador (id) aviso.",
+      "são do tipo de marcação aviso.",
+      "são filhos diretos do corpo da página.",
+      "estão em estado de foco no navegador."
+    ],
+    "correta": 0,
+    "explicacao": "O ponto indica seletor de classe, e o cerquilha (#) indica seletor de id. O nome sem prefixo seleciona o tipo de elemento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CSS — modelo de caixa",
+    "dificuldade": 2,
+    "enunciado": "No modelo de caixa do CSS, a área entre o conteúdo e a borda do elemento é denominada",
+    "alternativas": [
+      "margem (margin).",
+      "contorno (outline).",
+      "espaçamento de células (spacing).",
+      "preenchimento (padding).",
+      "fundo (background)."
+    ],
+    "correta": 3,
+    "explicacao": "O padding é o espaço interno entre o conteúdo e a borda. A margin é o espaço externo, que separa o elemento dos vizinhos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JavaScript — declaração de variáveis",
+    "dificuldade": 2,
+    "enunciado": "Em JavaScript moderno, a palavra-chave que declara uma constante cujo identificador não pode ser reatribuído é",
+    "alternativas": [
+      "var.",
+      "let.",
+      "function.",
+      "static.",
+      "const."
+    ],
+    "correta": 4,
+    "explicacao": "A const impede a reatribuição do identificador, embora o conteúdo de um objeto referenciado possa mudar. A let declara variável com escopo de bloco, e var tem escopo de função.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JavaScript — assincronismo",
+    "dificuldade": 3,
+    "enunciado": "Em JavaScript, uma Promise representa",
+    "alternativas": [
+      "um laço que bloqueia a execução até terminar.",
+      "uma variável com escopo global obrigatório.",
+      "o resultado futuro de uma operação assíncrona.",
+      "uma função que só pode ser chamada uma vez.",
+      "um evento exclusivo do carregamento da página."
+    ],
+    "correta": 2,
+    "explicacao": "A Promise é um objeto que representa o desfecho eventual de uma operação assíncrona, com os estados pendente, cumprida e rejeitada. É consumida com then, catch ou async/await.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DOM",
+    "dificuldade": 2,
+    "enunciado": "O DOM (Document Object Model) é",
+    "alternativas": [
+      "uma linguagem de marcação para criar páginas.",
+      "um protocolo de transferência de arquivos.",
+      "uma árvore de objetos do documento, manipulável por scripts.",
+      "um banco de dados que roda no navegador.",
+      "uma biblioteca de estilos de interface."
+    ],
+    "correta": 2,
+    "explicacao": "O navegador transforma o HTML em uma árvore de objetos, e os scripts podem ler e alterar nós, atributos e estilos, o que atualiza a página.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "REST — características",
+    "dificuldade": 2,
+    "enunciado": "Uma das restrições da arquitetura REST é a ausência de estado entre requisições (stateless), o que significa que",
+    "alternativas": [
+      "cada requisição traz o necessário para ser processada.",
+      "o servidor guarda a sessão do cliente entre as requisições.",
+      "o cliente não pode fazer mais de uma requisição.",
+      "os recursos não possuem identificadores.",
+      "o servidor não pode devolver dados em JSON."
+    ],
+    "correta": 0,
+    "explicacao": "No REST, o servidor não depende de contexto armazenado de requisições anteriores, e isso facilita a escalabilidade. A autenticação, por exemplo, é enviada a cada chamada, como em um token.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "REST — verbo e idempotência",
+    "dificuldade": 3,
+    "enunciado": "Entre os métodos HTTP abaixo, NÃO é idempotente o",
+    "alternativas": [
+      "GET.",
+      "PUT.",
+      "DELETE.",
+      "POST.",
+      "HEAD."
+    ],
+    "correta": 3,
+    "explicacao": "Repetir um POST pode criar vários recursos, e por isso ele não é idempotente. GET, HEAD, PUT e DELETE produzem o mesmo estado no servidor quando repetidos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTTP — códigos de status",
+    "dificuldade": 1,
+    "enunciado": "O código de status HTTP 404 indica que",
+    "alternativas": [
+      "a requisição foi concluída com sucesso.",
+      "o servidor apresentou erro interno.",
+      "o cliente não está autenticado.",
+      "o acesso ao recurso foi proibido.",
+      "o recurso solicitado não foi encontrado."
+    ],
+    "correta": 4,
+    "explicacao": "O 404 (Not Found) indica que o recurso não existe no endereço pedido. O 500 é erro interno, o 401 exige autenticação e o 403 indica acesso proibido.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTTP — códigos de status",
+    "dificuldade": 2,
+    "enunciado": "O código de status HTTP 401 indica",
+    "alternativas": [
+      "recurso movido permanentemente.",
+      "ausência de credenciais válidas de autenticação.",
+      "requisição bem-sucedida, sem conteúdo.",
+      "erro interno do servidor.",
+      "tempo esgotado no gateway."
+    ],
+    "correta": 1,
+    "explicacao": "O 401 informa que é preciso autenticar-se com credenciais válidas. O 403 indica que o servidor entendeu a requisição, mas se recusa a atendê-la.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança web — cookies",
+    "dificuldade": 3,
+    "enunciado": "O atributo HttpOnly em um cookie tem como finalidade",
+    "alternativas": [
+      "obrigar o uso de HTTP sem criptografia.",
+      "impedir que o navegador envie o cookie ao servidor.",
+      "impedir o acesso ao cookie por scripts no navegador.",
+      "limitar o cookie a uma única página.",
+      "tornar o cookie permanente após o fechamento do navegador."
+    ],
+    "correta": 2,
+    "explicacao": "Com HttpOnly, o JavaScript não lê o cookie, o que reduz o roubo de sessão por XSS. O atributo Secure restringe o envio a conexões HTTPS.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Formatos — JSON e XML",
+    "dificuldade": 2,
+    "enunciado": "Em comparação com o XML, o JSON caracteriza-se por",
+    "alternativas": [
+      "exigir esquema obrigatório para qualquer documento.",
+      "permitir comentários e atributos nas marcações.",
+      "usar marcações de abertura e fechamento para cada campo.",
+      "ser exclusivo da linguagem Java.",
+      "ser mais compacto e de leitura simples."
+    ],
+    "correta": 4,
+    "explicacao": "O JSON usa pares chave-valor, objetos e arrays, com menos redundância que o XML, e é amplamente usado em APIs. O XML usa marcações e atributos, e admite validação por XSD.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SOAP e REST",
+    "dificuldade": 2,
+    "enunciado": "Em relação aos serviços web, o SOAP caracteriza-se por",
+    "alternativas": [
+      "usar mensagens XML, descritas por um contrato WSDL.",
+      "usar exclusivamente mensagens em JSON.",
+      "não possuir contrato formal de interface.",
+      "depender apenas do método HTTP GET.",
+      "ser incompatível com HTTP."
+    ],
+    "correta": 0,
+    "explicacao": "O SOAP troca mensagens em XML e é descrito por WSDL, e pode trafegar sobre HTTP. O REST, em geral, usa HTTP e JSON, com menos formalismo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Autenticação — OAuth 2.0",
+    "dificuldade": 3,
+    "enunciado": "O OAuth 2.0 é um protocolo voltado principalmente a",
+    "alternativas": [
+      "cifrar dados armazenados em bancos de dados.",
+      "mapear nomes de domínio em endereços IP.",
+      "transferir arquivos entre servidores com segurança.",
+      "delegar acesso a recursos sem compartilhar a senha.",
+      "compactar mensagens de e-mail."
+    ],
+    "correta": 3,
+    "explicacao": "O OAuth 2.0 permite que um aplicativo acesse recursos em nome do usuário por meio de tokens, sem receber a senha. O OpenID Connect acrescenta a camada de autenticação sobre ele.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JWT",
+    "dificuldade": 3,
+    "enunciado": "Um JSON Web Token (JWT) é composto, em sua forma usual, por",
+    "alternativas": [
+      "uma chave privada, uma chave pública e um certificado.",
+      "cabeçalho, carga útil (payload) e assinatura.",
+      "um endereço IP, uma porta e um protocolo.",
+      "uma senha, um sal e um hash.",
+      "um nome de usuário e uma data de validade apenas."
+    ],
+    "correta": 1,
+    "explicacao": "O JWT tem três partes codificadas em Base64URL: cabeçalho, payload com as declarações e assinatura, que permite verificar a integridade. O payload é codificado, e não cifrado, e por isso não deve guardar segredos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Microsserviços",
+    "dificuldade": 2,
+    "enunciado": "Em uma arquitetura de microsserviços, cada serviço deve",
+    "alternativas": [
+      "compartilhar o mesmo banco de dados e o mesmo código com os demais.",
+      "ser implantado junto com todos os outros, como um único pacote.",
+      "usar obrigatoriamente a mesma linguagem de programação.",
+      "ser implantável de forma independente, com escopo definido.",
+      "depender de uma única equipe responsável por todo o sistema."
+    ],
+    "correta": 3,
+    "explicacao": "Os microsserviços são pequenos, autônomos, com limites bem definidos e implantação independente. Um sistema monolítico, ao contrário, é implantado como uma unidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura monolítica",
+    "dificuldade": 2,
+    "enunciado": "Uma vantagem frequentemente atribuída aos microsserviços em relação ao monólito é",
+    "alternativas": [
+      "menor complexidade operacional, por haver menos componentes.",
+      "transações sempre mais simples entre os módulos.",
+      "ausência de comunicação em rede entre os módulos.",
+      "depuração mais simples, pois há um único processo.",
+      "escalar de forma independente cada parte do sistema."
+    ],
+    "correta": 4,
+    "explicacao": "Cada serviço pode escalar de acordo com sua carga. Em contrapartida, aumentam a complexidade operacional, a comunicação em rede e a consistência de dados distribuídos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "API Gateway",
+    "dificuldade": 3,
+    "enunciado": "Em uma arquitetura de microsserviços, o API Gateway tem como função",
+    "alternativas": [
+      "armazenar os dados de todos os serviços em um único banco.",
+      "ser a entrada que roteia requisições e centraliza a autenticação.",
+      "compilar o código-fonte dos serviços a cada alteração.",
+      "substituir o balanceador de carga na camada de rede.",
+      "executar os testes automatizados do sistema."
+    ],
+    "correta": 1,
+    "explicacao": "O gateway recebe as chamadas dos clientes e as encaminha aos serviços, e pode aplicar autenticação, limitação de taxa e registro em um só lugar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura em camadas — MVC",
+    "dificuldade": 2,
+    "enunciado": "No padrão MVC, o componente responsável por receber a entrada do usuário e coordenar o modelo e a visão é o",
+    "alternativas": [
+      "controlador.",
+      "modelo.",
+      "banco de dados.",
+      "template.",
+      "repositório."
+    ],
+    "correta": 0,
+    "explicacao": "O controlador interpreta a entrada, aciona o modelo e escolhe a visão. O modelo contém dados e regras, e a visão apresenta as informações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Acoplamento e coesão",
+    "dificuldade": 2,
+    "enunciado": "Um bom projeto de software busca",
+    "alternativas": [
+      "alto acoplamento e baixa coesão entre os módulos.",
+      "baixo acoplamento e baixa coesão entre os módulos.",
+      "baixo acoplamento e alta coesão.",
+      "alto acoplamento e alta coesão entre os módulos.",
+      "ausência de módulos e de interfaces."
+    ],
+    "correta": 2,
+    "explicacao": "A coesão alta mantém no módulo elementos que têm relação entre si, e o acoplamento baixo reduz a dependência entre módulos, o que facilita a manutenção e os testes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SOLID — inversão de dependência",
+    "dificuldade": 3,
+    "enunciado": "O princípio da inversão de dependência estabelece que módulos de alto nível devem",
+    "alternativas": [
+      "depender de abstrações, e não de classes concretas.",
+      "depender de módulos de baixo nível concretos.",
+      "instanciar diretamente todas as suas dependências.",
+      "evitar o uso de interfaces em seu projeto.",
+      "ser reescritos sempre que o banco de dados mudar."
+    ],
+    "correta": 0,
+    "explicacao": "O DIP orienta que módulos de alto e baixo nível dependam de abstrações, o que facilita a substituição de implementações e os testes, por exemplo com injeção de dependência.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Factory Method",
+    "dificuldade": 3,
+    "enunciado": "O padrão Factory Method tem como finalidade",
+    "alternativas": [
+      "garantir uma única instância de uma classe.",
+      "delegar às subclasses a decisão sobre qual classe instanciar.",
+      "notificar objetos dependentes de uma mudança de estado.",
+      "acrescentar comportamento a um objeto dinamicamente.",
+      "encapsular uma requisição como um objeto."
+    ],
+    "correta": 1,
+    "explicacao": "O Factory Method define uma interface para criar objetos e deixa as subclasses decidirem qual classe instanciar. As demais descrições correspondem a Singleton, Observer, Decorator e Command.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Decorator",
+    "dificuldade": 3,
+    "enunciado": "O padrão Decorator permite",
+    "alternativas": [
+      "criar famílias de objetos relacionados sem especificar suas classes.",
+      "fornecer uma interface única para um conjunto de interfaces.",
+      "definir o esqueleto de um algoritmo, adiando passos às subclasses.",
+      "permitir que um objeto altere seu comportamento conforme o estado.",
+      "acrescentar responsabilidades a um objeto sem alterar sua classe."
+    ],
+    "correta": 4,
+    "explicacao": "O Decorator envolve o objeto original e adiciona comportamento, como alternativa flexível à herança. As demais opções descrevem Abstract Factory, Facade, Template Method e State.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

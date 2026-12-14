@@ -1,0 +1,830 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "NIST SP 800-145 — nuvem pública e privada",
+    "dificuldade": 1,
+    "enunciado": "Na nuvem privada, a infraestrutura é",
+    "alternativas": [
+      "aberta ao público em geral, sem controle de acesso.",
+      "compartilhada por qualquer cliente de um provedor comercial.",
+      "distribuída apenas entre provedores de países diferentes.",
+      "provisionada para uso exclusivo de uma única organização.",
+      "disponível somente por meio de aplicativos de celular."
+    ],
+    "correta": 3,
+    "explicacao": "Na nuvem privada, o uso é exclusivo de uma organização, com várias unidades consumidoras, e pode ser operada pela própria organização ou por terceiros. Na pública, a infraestrutura é aberta ao público.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Nuvem — armazenamento de objetos",
+    "dificuldade": 2,
+    "enunciado": "O armazenamento de objetos em nuvem, como o Amazon S3, é adequado para",
+    "alternativas": [
+      "guardar grandes volumes de arquivos acessados por API.",
+      "executar sistemas operacionais como disco de boot.",
+      "substituir bancos de dados transacionais de baixa latência.",
+      "montar um volume de blocos para uma máquina virtual.",
+      "executar processos de computação em lote."
+    ],
+    "correta": 0,
+    "explicacao": "O armazenamento de objetos guarda arquivos com metadados em buckets, acessados por API HTTP, com alta durabilidade e escalabilidade. Volumes de blocos servem a discos de máquinas virtuais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Nuvem — computação sem servidor",
+    "dificuldade": 3,
+    "enunciado": "Na computação sem servidor (serverless), como em funções sob demanda, o desenvolvedor",
+    "alternativas": [
+      "administra o sistema operacional de cada servidor.",
+      "precisa dimensionar as máquinas antes de qualquer execução.",
+      "executa código sem gerenciar servidores, pagando pelo uso.",
+      "mantém os servidores ligados continuamente, mesmo sem uso.",
+      "dispensa o código, pois a plataforma escreve o programa."
+    ],
+    "correta": 2,
+    "explicacao": "No modelo serverless, o provedor cuida do provisionamento e do escalonamento, e o cliente paga pelo tempo de execução ou pelo número de chamadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Nuvem — escalabilidade",
+    "dificuldade": 3,
+    "enunciado": "A escalabilidade horizontal consiste em",
+    "alternativas": [
+      "trocar a máquina por outra com mais memória e CPU.",
+      "reduzir o consumo de energia dos servidores.",
+      "reescrever o sistema em outra linguagem.",
+      "aumentar o tamanho do disco de um servidor.",
+      "acrescentar instâncias para dividir a carga."
+    ],
+    "correta": 4,
+    "explicacao": "A escala horizontal adiciona nós, o que exige balanceamento de carga, e a vertical aumenta os recursos de uma única máquina.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Nuvem — regiões e zonas de disponibilidade",
+    "dificuldade": 3,
+    "enunciado": "Em um provedor de nuvem, as zonas de disponibilidade existem para",
+    "alternativas": [
+      "cobrar tarifas diferentes por país.",
+      "tolerar a falha de um datacenter.",
+      "limitar o número de usuários por conta.",
+      "impedir o uso de balanceadores de carga.",
+      "armazenar somente cópias de segurança."
+    ],
+    "correta": 1,
+    "explicacao": "Cada região tem zonas isoladas, com energia e rede independentes, e distribuir as instâncias entre elas aumenta a disponibilidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Nuvem — modelo de custos",
+    "dificuldade": 2,
+    "enunciado": "No modelo de pagamento por uso, típico da nuvem, a organização",
+    "alternativas": [
+      "paga uma taxa fixa, independentemente do consumo.",
+      "compra antecipadamente todos os equipamentos.",
+      "negocia um contrato único por cinco anos.",
+      "paga apenas pela instalação, sem custos recorrentes.",
+      "paga conforme os recursos que efetivamente consome."
+    ],
+    "correta": 4,
+    "explicacao": "O pagamento por uso converte custos de capital em despesas operacionais, e permite ajustar os gastos à demanda.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Computação em nuvem — lock-in",
+    "dificuldade": 3,
+    "enunciado": "O risco conhecido como aprisionamento tecnológico (vendor lock-in) refere-se à",
+    "alternativas": [
+      "perda de dados por falha de energia.",
+      "lentidão de acesso por distância geográfica.",
+      "invasão do provedor por atacantes externos.",
+      "dificuldade de migrar para outro provedor.",
+      "falta de acesso à internet nos escritórios."
+    ],
+    "correta": 3,
+    "explicacao": "O uso de serviços proprietários pode tornar custosa a migração. Padrões abertos, contêineres e arquiteturas portáveis reduzem o risco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Computação em nuvem — contratação pela administração",
+    "dificuldade": 3,
+    "enunciado": "Ao contratar serviços de nuvem, o órgão público deve atentar, entre outros pontos, à",
+    "alternativas": [
+      "escolha da cor do painel de gerenciamento.",
+      "quantidade de e-mails promocionais enviados.",
+      "localização dos dados e à proteção de dados pessoais.",
+      "preferência do provedor por determinada linguagem de programação.",
+      "cor dos equipamentos do datacenter."
+    ],
+    "correta": 2,
+    "explicacao": "A contratação deve considerar segurança, soberania e localização dos dados, conformidade com a LGPD, cláusulas de saída e continuidade do serviço.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA generativa — modelos de linguagem",
+    "dificuldade": 2,
+    "enunciado": "Os grandes modelos de linguagem (LLMs) são treinados, em essência, para",
+    "alternativas": [
+      "executar apenas consultas SQL em bancos relacionais.",
+      "prever o próximo trecho do texto.",
+      "substituir o sistema operacional dos servidores.",
+      "cifrar dados com chaves assimétricas.",
+      "classificar apenas imagens de satélite."
+    ],
+    "correta": 1,
+    "explicacao": "Os LLMs aprendem padrões estatísticos da linguagem em grandes volumes de texto, e geram texto continuando o contexto. Por isso podem produzir afirmações incorretas, as chamadas alucinações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA generativa — alucinação",
+    "dificuldade": 2,
+    "enunciado": "No contexto de modelos de linguagem, a alucinação é a",
+    "alternativas": [
+      "geração de informação plausível, mas falsa.",
+      "técnica de compactação do modelo para uso em celulares.",
+      "falha de hardware que interrompe o treinamento.",
+      "tradução automática entre dois idiomas.",
+      "criptografia do texto gerado pelo modelo."
+    ],
+    "correta": 0,
+    "explicacao": "O modelo pode produzir respostas fluentes, mas incorretas, e por isso é necessário verificar as informações em fontes confiáveis.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA — viés algorítmico",
+    "dificuldade": 2,
+    "enunciado": "O viés algorítmico em sistemas de IA decorre, com frequência,",
+    "alternativas": [
+      "da velocidade do processador usado no treinamento.",
+      "do tamanho da tela do dispositivo do usuário.",
+      "do idioma em que o código-fonte foi comentado.",
+      "da cor da interface do sistema.",
+      "de dados de treino enviesados."
+    ],
+    "correta": 4,
+    "explicacao": "Modelos reproduzem padrões presentes nos dados, e dados históricos enviesados podem gerar discriminação. Por isso a auditoria e a diversidade dos dados são importantes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA — engenharia de prompt",
+    "dificuldade": 2,
+    "enunciado": "A engenharia de prompt consiste em",
+    "alternativas": [
+      "reescrever a arquitetura interna do modelo.",
+      "treinar o modelo do zero com novos dados.",
+      "trocar o hardware usado na inferência.",
+      "elaborar instruções para orientar o modelo.",
+      "criptografar o histórico de conversas."
+    ],
+    "correta": 3,
+    "explicacao": "Instruções claras, exemplos e restrições de formato melhoram a qualidade das respostas, sem alterar os parâmetros do modelo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA — RAG",
+    "dificuldade": 3,
+    "enunciado": "Na técnica de geração aumentada por recuperação (RAG), o sistema",
+    "alternativas": [
+      "apaga os documentos após cada pergunta.",
+      "dispensa por completo o uso de um modelo de linguagem.",
+      "busca trechos de uma base e os dá ao modelo.",
+      "treina o modelo novamente a cada consulta.",
+      "substitui o banco de dados por uma planilha."
+    ],
+    "correta": 2,
+    "explicacao": "O RAG recupera informações relevantes, em geral com busca vetorial, e as inclui no prompt, o que reduz alucinações e permite usar dados atualizados ou privados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA — aprendizado por reforço",
+    "dificuldade": 3,
+    "enunciado": "No aprendizado por reforço, o agente aprende",
+    "alternativas": [
+      "a partir de exemplos rotulados, apenas.",
+      "por tentativa e erro, com recompensas.",
+      "apenas agrupando dados sem rótulos.",
+      "por memorização de todo o conjunto de dados.",
+      "por regras escritas manualmente."
+    ],
+    "correta": 1,
+    "explicacao": "O agente interage com o ambiente, recebe recompensas e ajusta a política de ações para maximizá-las.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA — validação cruzada",
+    "dificuldade": 3,
+    "enunciado": "A validação cruzada (k-fold) é usada para",
+    "alternativas": [
+      "estimar o desempenho em dados novos.",
+      "criptografar o conjunto de dados.",
+      "aumentar o tamanho da base com dados falsos.",
+      "remover os atributos categóricos.",
+      "compactar o modelo."
+    ],
+    "correta": 0,
+    "explicacao": "O conjunto é dividido em k partes, e o modelo é treinado e testado em rodadas alternadas. O resultado dá estimativa mais robusta de generalização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA — árvores de decisão",
+    "dificuldade": 2,
+    "enunciado": "Uma vantagem das árvores de decisão em relação a redes neurais profundas é, em geral,",
+    "alternativas": [
+      "a facilidade de interpretar as regras da decisão.",
+      "a maior capacidade em reconhecer imagens complexas.",
+      "o uso obrigatório de GPUs.",
+      "a necessidade de muitos milhões de exemplos.",
+      "a impossibilidade de sobreajuste."
+    ],
+    "correta": 0,
+    "explicacao": "As árvores produzem regras do tipo se-então, legíveis por pessoas. Podem sofrer sobreajuste, e métodos como poda e florestas aleatórias ajudam a mitigá-lo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IA — processamento de linguagem natural",
+    "dificuldade": 2,
+    "enunciado": "O processamento de linguagem natural (PLN) trata de",
+    "alternativas": [
+      "criar circuitos eletrônicos para redes locais.",
+      "projetar bancos de dados distribuídos.",
+      "comprimir vídeos para transmissão.",
+      "permitir que máquinas tratem a linguagem humana.",
+      "detectar falhas em cabos de fibra óptica."
+    ],
+    "correta": 3,
+    "explicacao": "O PLN abrange tarefas como tradução, análise de sentimento, resumo e reconhecimento de entidades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Strategy",
+    "dificuldade": 3,
+    "enunciado": "O padrão Strategy permite",
+    "alternativas": [
+      "garantir a existência de uma única instância.",
+      "acrescentar responsabilidades a um objeto.",
+      "trocar o algoritmo de um objeto em execução.",
+      "fornecer uma interface simplificada para subsistemas.",
+      "converter a interface de uma classe em outra."
+    ],
+    "correta": 2,
+    "explicacao": "O Strategy encapsula uma família de algoritmos em classes intercambiáveis. As demais opções correspondem a Singleton, Decorator, Facade e Adapter.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Adapter",
+    "dificuldade": 3,
+    "enunciado": "O padrão Adapter tem como finalidade",
+    "alternativas": [
+      "criar objetos sem conhecer sua classe concreta.",
+      "notificar observadores sobre mudanças de estado.",
+      "restringir o acesso a um objeto por meio de um substituto.",
+      "definir o esqueleto de um algoritmo em uma superclasse.",
+      "fazer classes de interfaces incompatíveis cooperarem."
+    ],
+    "correta": 4,
+    "explicacao": "O Adapter converte a interface de uma classe na interface esperada pelo cliente, e é usado para integrar código legado ou bibliotecas de terceiros.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Facade",
+    "dificuldade": 3,
+    "enunciado": "O padrão Facade fornece",
+    "alternativas": [
+      "uma única instância global da classe.",
+      "uma interface simples para subsistemas.",
+      "um mecanismo para desfazer operações.",
+      "uma cópia profunda de objetos complexos.",
+      "uma forma de percorrer coleções sem expor sua estrutura."
+    ],
+    "correta": 1,
+    "explicacao": "O Facade oculta a complexidade dos subsistemas atrás de uma interface única. O padrão que percorre coleções sem expor sua estrutura é o Iterator.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Template Method",
+    "dificuldade": 3,
+    "enunciado": "O padrão Template Method define",
+    "alternativas": [
+      "uma família de objetos relacionados sem classes concretas.",
+      "o esqueleto de um algoritmo, com passos nas subclasses.",
+      "um objeto que centraliza a comunicação entre vários objetos.",
+      "uma cadeia de objetos que tratam uma requisição.",
+      "um modo de salvar e restaurar o estado de um objeto."
+    ],
+    "correta": 1,
+    "explicacao": "A superclasse define a sequência de passos, e as subclasses implementam os passos variáveis, o que promove reutilização e controle do fluxo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — categorias GoF",
+    "dificuldade": 3,
+    "enunciado": "Entre os padrões abaixo, o classificado como padrão de criação é o",
+    "alternativas": [
+      "Adapter.",
+      "Observer.",
+      "Decorator.",
+      "Strategy.",
+      "Builder."
+    ],
+    "correta": 4,
+    "explicacao": "Builder, Singleton, Factory Method, Abstract Factory e Prototype são de criação. Adapter e Decorator são estruturais, e Observer e Strategy são comportamentais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Domain-Driven Design",
+    "dificuldade": 3,
+    "enunciado": "No Domain-Driven Design, o contexto delimitado (bounded context) é",
+    "alternativas": [
+      "a fronteira em que um modelo de domínio tem significado.",
+      "um servidor dedicado a cada microsserviço.",
+      "a lista de classes de um pacote qualquer.",
+      "o conjunto de testes de integração do sistema.",
+      "o banco de dados corporativo do órgão."
+    ],
+    "correta": 0,
+    "explicacao": "Cada contexto delimitado tem seu modelo e sua linguagem ubíqua. Termos iguais podem ter significados diferentes em contextos distintos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Código limpo — boas práticas",
+    "dificuldade": 2,
+    "enunciado": "Uma boa prática de código limpo é",
+    "alternativas": [
+      "usar nomes curtos e sem significado, para economizar espaço.",
+      "concentrar toda a lógica em uma função extensa.",
+      "manter funções pequenas, com uma única responsabilidade.",
+      "copiar e colar trechos, para ganhar velocidade.",
+      "dispensar a escrita de testes automatizados."
+    ],
+    "correta": 2,
+    "explicacao": "Funções coesas, nomes expressivos e ausência de duplicação (DRY) facilitam a leitura, os testes e a manutenção.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Débito técnico",
+    "dificuldade": 2,
+    "enunciado": "O conceito de débito técnico refere-se",
+    "alternativas": [
+      "ao valor devido a fornecedores de software.",
+      "ao custo de licenciamento de ferramentas de desenvolvimento.",
+      "ao imposto cobrado sobre a venda de sistemas.",
+      "ao custo futuro de retrabalho por soluções rápidas.",
+      "ao orçamento reservado para treinamento da equipe."
+    ],
+    "correta": 3,
+    "explicacao": "Atalhos no projeto ou no código geram custo de manutenção maior depois, como juros. A refatoração e os testes ajudam a pagar o débito.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Revisão de código",
+    "dificuldade": 2,
+    "enunciado": "A revisão de código por pares (code review) contribui principalmente para",
+    "alternativas": [
+      "eliminar a necessidade de testes automatizados.",
+      "achar defeitos cedo e compartilhar conhecimento.",
+      "reduzir o tamanho do código-fonte, sempre.",
+      "aumentar o tempo de resposta do sistema.",
+      "substituir a documentação do projeto."
+    ],
+    "correta": 1,
+    "explicacao": "A revisão melhora a qualidade e a aderência a padrões, além de disseminar conhecimento. Complementa os testes, sem substituí-los.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Python — compreensão de listas",
+    "dificuldade": 2,
+    "enunciado": "Em Python, a expressão [x * 2 for x in [1, 2, 3]] resulta em",
+    "alternativas": [
+      "[1, 2, 3].",
+      "[1, 4, 9].",
+      "[3, 6, 9].",
+      "12.",
+      "[2, 4, 6]."
+    ],
+    "correta": 4,
+    "explicacao": "A compreensão de lista aplica a expressão a cada elemento e devolve uma nova lista, que aqui é [2, 4, 6].",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Python — dicionários",
+    "dificuldade": 2,
+    "enunciado": "Em Python, dado d = {\"a\": 1, \"b\": 2}, a expressão d[\"b\"] retorna",
+    "alternativas": [
+      "2.",
+      "\"b\".",
+      "1.",
+      "{\"b\": 2}.",
+      "um erro, pois a chave não existe."
+    ],
+    "correta": 0,
+    "explicacao": "O dicionário associa chaves a valores, e d[\"b\"] devolve o valor associado à chave \"b\", ou seja, 2.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Python — fatiamento",
+    "dificuldade": 3,
+    "enunciado": "Em Python, dada a lista x = [10, 20, 30, 40, 50], a expressão x[1:3] retorna",
+    "alternativas": [
+      "[10, 20, 30].",
+      "[20, 30, 40].",
+      "[10, 20].",
+      "[20, 30].",
+      "[30, 40]."
+    ],
+    "correta": 3,
+    "explicacao": "O fatiamento inclui o índice inicial e exclui o final: posições 1 e 2, ou seja, 20 e 30.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Python — mutabilidade",
+    "dificuldade": 3,
+    "enunciado": "Em Python, ao executar a = [1, 2]; b = a; b.append(3), o valor de a será",
+    "alternativas": [
+      "[1, 2], pois b é uma cópia independente.",
+      "[3], pois a foi sobrescrita.",
+      "[1, 2, 3], pois a e b são a mesma lista.",
+      "um erro, pois listas não podem ser atribuídas a variáveis.",
+      "[1, 2, 3, 3], pois há duas operações."
+    ],
+    "correta": 2,
+    "explicacao": "A atribuição copia a referência, e não a lista. Para uma cópia independente, usa-se a.copy() ou list(a).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JavaScript — tipos e igualdade",
+    "dificuldade": 3,
+    "enunciado": "Em JavaScript, a expressão typeof null retorna",
+    "alternativas": [
+      "\"null\".",
+      "\"undefined\".",
+      "\"number\".",
+      "\"object\".",
+      "\"string\"."
+    ],
+    "correta": 3,
+    "explicacao": "O resultado \"object\" é uma peculiaridade histórica da linguagem. Para testar nulo, usa-se a comparação com null.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JavaScript — arrow functions",
+    "dificuldade": 2,
+    "enunciado": "Em JavaScript, a função de seta (x) => x * 3, ao receber 4, retorna",
+    "alternativas": [
+      "7.",
+      "12.",
+      "34.",
+      "43.",
+      "4."
+    ],
+    "correta": 1,
+    "explicacao": "A função multiplica o argumento por 3, e 4 × 3 = 12.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — injeção versus consultas parametrizadas",
+    "dificuldade": 2,
+    "enunciado": "Em Java, a interface PreparedStatement é recomendada, entre outras razões, porque",
+    "alternativas": [
+      "dispensa a conexão com o banco de dados.",
+      "elimina a necessidade de transações.",
+      "executa as consultas sempre em memória.",
+      "cifra todos os dados armazenados.",
+      "separa o SQL dos valores e previne injeção."
+    ],
+    "correta": 4,
+    "explicacao": "Os parâmetros são enviados separadamente do texto SQL, o que impede que a entrada do usuário altere a estrutura do comando.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — JVM",
+    "dificuldade": 2,
+    "enunciado": "O bytecode gerado pelo compilador Java é executado",
+    "alternativas": [
+      "pela máquina virtual Java (JVM).",
+      "diretamente pelo processador, sem camadas intermediárias.",
+      "pelo navegador, exclusivamente.",
+      "por um banco de dados relacional.",
+      "apenas em sistemas operacionais da Microsoft."
+    ],
+    "correta": 0,
+    "explicacao": "O Java compila o código-fonte para bytecode, executado pela JVM, o que permite portabilidade entre plataformas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — coletor de lixo",
+    "dificuldade": 2,
+    "enunciado": "O coletor de lixo (garbage collector) da JVM tem como função",
+    "alternativas": [
+      "compilar o código-fonte para bytecode.",
+      "apagar arquivos temporários do disco.",
+      "liberar a memória de objetos sem referência.",
+      "cifrar objetos armazenados na memória.",
+      "encerrar threads inativas do sistema."
+    ],
+    "correta": 2,
+    "explicacao": "O GC recupera automaticamente a memória de objetos inacessíveis, o que reduz vazamentos, embora não os elimine por completo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — String e StringBuilder",
+    "dificuldade": 3,
+    "enunciado": "Em Java, as instâncias da classe String",
+    "alternativas": [
+      "podem ser alteradas por meio de seus métodos.",
+      "são imutáveis.",
+      "só aceitam caracteres ASCII.",
+      "são sempre armazenadas na pilha de execução.",
+      "não podem ser comparadas com equals."
+    ],
+    "correta": 1,
+    "explicacao": "Uma String não muda após a criação, e operações como concatenação geram novos objetos. Para muitas alterações, usa-se o StringBuilder.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

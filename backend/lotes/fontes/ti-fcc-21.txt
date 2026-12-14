@@ -1,0 +1,353 @@
+# Lote 21 — Auditoria e controle de TI, riscos e continuidade (TCE-AM-TI, CGE-AM-TI e demais certames de TI). Escrito em 15/12/2026.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria de TI — planejamento
+dificuldade: 2
+enunciado: Na fase de planejamento de uma auditoria de TI, o auditor define, entre outros pontos, o
+A) laudo final com as recomendações.
+B*) escopo e os critérios da auditoria.
+C) plano de ação do auditado.
+D) acompanhamento das providências já tomadas pelo gestor.
+E) relatório de monitoramento dos achados.
+explicacao: O planejamento delimita o que será examinado, por quê e segundo quais critérios. O relatório e o monitoramento ocorrem depois.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — achado
+dificuldade: 3
+enunciado: Em auditoria, o achado é composto por critério, condição, causa e
+A) data.
+B) fonte.
+C) prazo.
+D*) efeito.
+E) custo.
+explicacao: O achado confronta a situação encontrada (condição) com o critério, e explica a causa e o efeito, ou risco, decorrentes da diferença.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — critério
+dificuldade: 3
+enunciado: O critério de auditoria é
+A*) o que se espera, segundo a norma.
+B) o que foi de fato encontrado no ambiente.
+C) a consequência da falha para toda a organização.
+D) a razão pela qual o problema ocorreu.
+E) a proposta de correção do auditor.
+explicacao: Os critérios podem vir de leis, normas internas, ou padrões como COBIT e ISO, e servem de régua para a avaliação da condição.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — testes substantivos e de controle
+dificuldade: 3
+enunciado: Os testes de controle, em auditoria, destinam-se a verificar se
+A*) os controles funcionam como previsto.
+B) os saldos de contas estão corretos.
+C) o orçamento foi integralmente executado no ano.
+D) os servidores estão ligados.
+E) os contratos têm assinatura.
+explicacao: Testes de controle avaliam o desenho e a operação dos controles, e os substantivos examinam diretamente os valores, as transações e os dados.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — amostragem
+dificuldade: 3
+enunciado: Na amostragem estatística, a seleção dos itens é feita
+A) conforme a preferência do auditor.
+B) pelos itens de maior valor apenas.
+C) com os itens mais antigos.
+D) pelos itens indicados pelo próprio auditado.
+E*) de forma aleatória.
+explicacao: A seleção aleatória permite extrapolar os resultados à população e medir o risco de amostragem.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — risco de auditoria
+dificuldade: 3
+enunciado: O risco de detecção, em auditoria, é a possibilidade de
+A) o controle interno falhar.
+B) o fornecedor descumprir o contrato firmado.
+C*) o auditor não achar uma distorção existente.
+D) o ambiente sofrer um ataque.
+E) o sistema ficar indisponível.
+explicacao: O risco de auditoria resulta do risco inerente, do risco de controle e do risco de detecção, e este último depende dos procedimentos do auditor.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — risco inerente
+dificuldade: 3
+enunciado: O risco inerente é aquele que existe
+A) por causa dos testes mal feitos.
+B) depois de aplicados todos os controles.
+C) por falha do auditor na amostra.
+D*) antes de considerar os controles.
+E) apenas nos sistemas em nuvem.
+explicacao: O risco inerente decorre da natureza da atividade, e o residual é o que resta depois dos controles.
+---
+assunto: Governança e gestão de TI
+fundamento: Controle interno — COSO
+dificuldade: 3
+enunciado: Entre os componentes do controle interno no modelo COSO, inclui-se
+A*) o ambiente de controle.
+B) o plano de marketing.
+C) a política de preços.
+D) o inventário de licenças.
+E) o catálogo de serviços.
+explicacao: Os componentes são ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, e monitoramento.
+---
+assunto: Governança e gestão de TI
+fundamento: Controles de aplicação
+dificuldade: 3
+enunciado: São controles de aplicação os que tratam de
+A*) validação de entrada e saída de um sistema.
+B) segurança física do prédio.
+C) política geral de contratação.
+D) treinamento de todos os servidores públicos.
+E) planejamento estratégico do órgão.
+explicacao: Os controles de aplicação atuam em cada sistema, com validações e conferências de totais. Os gerais atuam sobre o ambiente de TI.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — técnicas assistidas por computador
+dificuldade: 3
+enunciado: As técnicas de auditoria assistidas por computador (CAATs) são usadas para
+A*) analisar grandes volumes de dados.
+B) substituir o juízo profissional do auditor.
+C) emitir o parecer sem evidências.
+D) eliminar a necessidade de planejamento.
+E) reduzir o escopo dos trabalhos.
+explicacao: Ferramentas de análise de dados permitem testar toda a população e identificar exceções, e apoiam o auditor, sem o substituir.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — independência
+dificuldade: 2
+enunciado: A independência do auditor interno exige que ele
+A*) atue sem subordinação que o limite.
+B) execute as atividades que irá auditar.
+C) aprove as mudanças que irá avaliar.
+D) integre a equipe do setor auditado.
+E) receba ordens do auditado sobre o escopo.
+explicacao: O auditor não deve operar nem decidir sobre os controles que audita, pois isso geraria autorrevisão.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — papéis de trabalho
+dificuldade: 2
+enunciado: Os papéis de trabalho do auditor servem para
+A*) documentar evidências e conclusões.
+B) listar apenas os nomes dos auditados.
+C) substituir o relatório de auditoria.
+D) divulgar os resultados a todo o público.
+E) registrar o horário de entrada da equipe.
+explicacao: Eles dão suporte ao relatório e permitem a revisão do trabalho, e devem ser organizados e protegidos.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — relatório
+dificuldade: 3
+enunciado: Em um relatório de auditoria, as recomendações devem ser
+A) vagas, para dar liberdade ao gestor.
+B) omitidas, para evitar conflitos.
+C) dirigidas ao auditor da próxima equipe.
+D*) objetivas e ligadas às causas.
+E) restritas a questões de menor importância.
+explicacao: Recomendações bem formuladas atacam a causa raiz, indicam o responsável e permitem o monitoramento posterior.
+---
+assunto: Governança e gestão de TI
+fundamento: Auditoria — monitoramento
+dificuldade: 3
+enunciado: O monitoramento de uma auditoria tem como finalidade
+A*) acompanhar as recomendações.
+B) coletar evidências do planejamento inicial.
+C) definir o escopo do próximo ciclo.
+D) cobrar multa do auditado.
+E) escolher o auditor responsável.
+explicacao: O monitoramento verifica se as providências foram adotadas e se os riscos foram tratados.
+---
+assunto: Segurança da informação
+fundamento: ISO/IEC 27001 — SGSI
+dificuldade: 2
+enunciado: Um Sistema de Gestão de Segurança da Informação (SGSI) baseia-se, em essência, no ciclo de
+A*) planejar, fazer, verificar e agir.
+B) comprar, instalar e descartar.
+C) projetar, codificar e testar.
+D) iniciar, executar e encerrar.
+E) coletar, tratar e publicar.
+explicacao: O ciclo PDCA sustenta a melhoria contínua do SGSI, com análise de riscos e controles.
+---
+assunto: Segurança da informação
+fundamento: Gestão de riscos de segurança
+dificuldade: 3
+enunciado: Na análise de riscos, o risco é função da
+A) cor do ativo e da versão do sistema.
+B) quantidade de usuários apenas.
+C) idade do equipamento.
+D) velocidade da rede.
+E*) probabilidade de ameaça e do impacto.
+explicacao: Risco combina ameaça, vulnerabilidade, probabilidade e impacto sobre o ativo, e orienta a escolha dos controles.
+---
+assunto: Segurança da informação
+fundamento: Classificação da informação
+dificuldade: 2
+enunciado: A classificação da informação por grau de sigilo tem como objetivo
+A*) definir a proteção segundo a sensibilidade.
+B) aumentar o tamanho dos arquivos.
+C) apagar os dados antigos.
+D) impedir o uso de e-mail.
+E) escolher a linguagem de programação do projeto.
+explicacao: Quanto mais sensível o dado, mais fortes devem ser os controles de acesso, armazenamento e descarte.
+---
+assunto: Segurança da informação
+fundamento: Gestão de continuidade — BIA
+dificuldade: 3
+enunciado: A análise de impacto nos negócios (BIA) identifica
+A*) os processos críticos e o impacto.
+B) os servidores mais caros do datacenter.
+C) as vulnerabilidades de cada aplicação.
+D) os usuários que mais acessam o sistema.
+E) os contratos com maior valor.
+explicacao: A BIA fornece os tempos de recuperação aceitáveis, e subsidia o plano de continuidade e os investimentos em resiliência.
+---
+assunto: Segurança da informação
+fundamento: Sites de contingência
+dificuldade: 3
+enunciado: Um site de contingência do tipo hot site caracteriza-se por
+A*) estar pronto para operar em minutos.
+B) não ter nenhum equipamento instalado.
+C) exigir a compra de equipamentos após o desastre.
+D) funcionar apenas com fitas de backup.
+E) ficar desligado durante meses.
+explicacao: O hot site tem infraestrutura e dados replicados, e o custo é alto. O cold site só oferece o espaço, e o warm site fica em situação intermediária.
+---
+assunto: Segurança da informação
+fundamento: Gestão de incidentes — lições aprendidas
+dificuldade: 2
+enunciado: Concluído o tratamento de um incidente, a fase de lições aprendidas serve para
+A*) melhorar procedimentos futuros.
+B) apagar as evidências coletadas.
+C) punir todos os usuários envolvidos.
+D) encerrar o plano de resposta.
+E) ocultar o caso das partes interessadas.
+explicacao: A análise pós-incidente revisa causas, falhas de detecção e resposta, e alimenta a melhoria contínua.
+---
+assunto: Segurança da informação
+fundamento: Gestão de logs
+dificuldade: 3
+enunciado: Para que os logs sirvam de evidência confiável, é preciso protegê-los contra
+A*) alteração e exclusão indevidas.
+B) leitura por qualquer auditor.
+C) cópia para o servidor de backup.
+D) sincronização de relógio.
+E) rotação programada.
+explicacao: A integridade dos logs é garantida com armazenamento centralizado, acesso restrito e relógios sincronizados via NTP.
+---
+assunto: Segurança da informação
+fundamento: Gestão de identidades — ciclo de vida
+dificuldade: 3
+enunciado: Quando um servidor é desligado do órgão, a conta de acesso deve ser
+A*) mantida ativa, para uso futuro.
+B) compartilhada com o substituto.
+C) revogada ou desativada de imediato.
+D) transferida para a chefia imediata.
+E) mantida com a senha original.
+explicacao: A gestão do ciclo de vida de identidades inclui admissão, mudança de função e desligamento, e evita contas órfãs.
+---
+assunto: Segurança da informação
+fundamento: Gestão de terceiros
+dificuldade: 3
+enunciado: Na contratação de fornecedores com acesso a dados do órgão, é boa prática
+A*) incluir cláusulas de segurança no contrato.
+B) liberar acesso total sem registro.
+C) dispensar a avaliação de riscos.
+D) aceitar as senhas padrão do fornecedor.
+E) permitir cópias livres dos dados.
+explicacao: Os controles contratuais, o acesso mínimo, a auditoria e o término seguro reduzem os riscos de terceiros.
+---
+assunto: Segurança da informação
+fundamento: Segurança no desenvolvimento — OWASP
+dificuldade: 2
+enunciado: O OWASP Top 10 é uma lista que reúne
+A*) os principais riscos de aplicações web.
+B) as dez melhores linguagens de programação.
+C) os maiores fornecedores de nuvem.
+D) os dez algoritmos de criptografia mais rápidos.
+E) as normas de contratação de TI.
+explicacao: O OWASP Top 10 é uma referência de conscientização sobre riscos, como controle de acesso quebrado, injeção e falhas criptográficas.
+---
+assunto: Segurança da informação
+fundamento: Gestão de chaves
+dificuldade: 3
+enunciado: A gestão do ciclo de vida de chaves criptográficas inclui
+A*) geração, guarda, rotação e destruição.
+B) apenas a escolha do tamanho da chave.
+C) o envio das chaves por e-mail comum.
+D) a gravação da chave no código-fonte.
+E) o uso da mesma chave por décadas.
+explicacao: Chaves mal geridas anulam a criptografia. É preciso protegê-las, rotacioná-las e revogá-las quando necessário.
+---
+assunto: Redes e infraestrutura
+fundamento: Monitoramento — SNMP
+dificuldade: 2
+enunciado: O protocolo SNMP é utilizado para
+A*) monitorar dispositivos de rede.
+B) transferir arquivos entre servidores.
+C) enviar mensagens de e-mail.
+D) resolver nomes de domínio.
+E) cifrar tráfego web.
+explicacao: O SNMP permite consultar e configurar roteadores, switches e servidores, por meio de agentes e MIBs.
+---
+assunto: Redes e infraestrutura
+fundamento: Monitoramento — NTP
+dificuldade: 2
+enunciado: O protocolo NTP tem como função
+A*) sincronizar os relógios.
+B) distribuir endereços IP.
+C) criptografar e-mails.
+D) filtrar pacotes na rede.
+E) compartilhar arquivos de impressora.
+explicacao: A sincronização de tempo é crítica para logs, certificados e Kerberos, que dependem de relógios próximos.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Alta disponibilidade — cluster
+dificuldade: 3
+enunciado: Um cluster em modo ativo-passivo funciona de modo que
+A*) um nó assume se o ativo falhar.
+B) todos os nós atendem ao mesmo tempo.
+C) nenhum nó recebe requisições.
+D) os dados são perdidos ao falhar um nó.
+E) o serviço depende de um único servidor.
+explicacao: No ativo-passivo, o nó reserva fica em espera (failover). No ativo-ativo, todos os nós trabalham e dividem a carga.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Datacenter — classificação Tier
+dificuldade: 3
+enunciado: A classificação Tier de datacenters indica, principalmente, o nível de
+A*) redundância da infraestrutura.
+B) tamanho do prédio.
+C) número de funcionários.
+D) velocidade do processador do servidor.
+E) custo do aluguel.
+explicacao: Os Tiers I a IV vão de pouca redundância a tolerância a falhas, com disponibilidade crescente.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Gestão de ativos — descarte seguro
+dificuldade: 3
+enunciado: Antes do descarte de um disco que continha dados sensíveis, deve-se
+A*) sanitizar ou destruir a mídia.
+B) apenas formatar o disco de modo rápido.
+C) doar o equipamento sem verificação.
+D) vender sem qualquer procedimento.
+E) guardar o disco em local aberto.
+explicacao: A formatação simples não impede a recuperação dos dados. Usam-se apagamento seguro, desmagnetização ou destruição física.
+---
+assunto: Engenharia de software
+fundamento: Contratação de software — métricas
+dificuldade: 3
+enunciado: Os pontos de função são usados para medir o tamanho de um software
+A*) com base nas funcionalidades entregues.
+B) com base no número de linhas de código.
+C) pelo tempo gasto pelos programadores.
+D) pelo valor pago à contratada.
+E) pela quantidade de servidores usados.
+explicacao: A medição em pontos de função independe da tecnologia, e é usada na estimativa de esforço e na contratação por resultados.
+---
+assunto: Engenharia de software
+fundamento: Contratação — nível mínimo de serviço
+dificuldade: 3
+enunciado: Em contratos de TI, o instrumento que fixa metas de qualidade, com ajuste no pagamento, é o
+A*) acordo de nível de serviço.
+B) termo de abertura do projeto.
+C) plano de comunicação.
+D) mapa de riscos do fornecedor.
+E) registro de patentes.
+explicacao: O ANS/SLA define indicadores, metas e glosas, e permite pagar pelo resultado efetivamente entregue.

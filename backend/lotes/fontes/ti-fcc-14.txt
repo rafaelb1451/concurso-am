@@ -1,0 +1,375 @@
+# Lote 14 — Arquitetura de software, DevOps, sistemas de informação e auditoria de TI (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Arquitetura de software
+fundamento: Arquitetura orientada a serviços (SOA)
+dificuldade: 2
+enunciado: Na arquitetura orientada a serviços (SOA), as funcionalidades de negócio são expostas como
+A*) serviços reutilizáveis, com interfaces bem definidas.
+B) rotinas ocultas dentro de um único executável.
+C) arquivos de configuração compartilhados em rede.
+D) tabelas de banco de dados com acesso direto.
+E) módulos que só se comunicam por memória compartilhada.
+explicacao: Na SOA, os serviços são independentes, acoplados de forma fraca e acessíveis por contratos, como WSDL ou APIs REST.
+---
+assunto: Arquitetura de software
+fundamento: Mensageria — filas
+dificuldade: 3
+enunciado: O uso de filas de mensagens, como o RabbitMQ, entre dois sistemas permite
+A) forçar que ambos estejam disponíveis.
+B*) comunicação assíncrona entre produtor e consumidor.
+C) eliminar a necessidade de qualquer rede entre os sistemas.
+D) substituir o banco de dados de cada sistema.
+E) cifrar automaticamente todos os dados da aplicação.
+explicacao: A fila armazena as mensagens até o consumo, e amortece picos de carga e falhas temporárias. Produtor e consumidor não precisam operar ao mesmo tempo.
+---
+assunto: Arquitetura de software
+fundamento: Padrão Circuit Breaker
+dificuldade: 3
+enunciado: O padrão Circuit Breaker, em arquiteturas distribuídas, tem como objetivo
+A) cifrar chamadas entre serviços.
+B) acelerar a compilação dos serviços.
+C*) cortar chamadas a serviço que falha.
+D) criar cópias de segurança dos serviços.
+E) autenticar usuários finais do sistema.
+explicacao: Depois de certo número de falhas, o circuito abre e as chamadas são rejeitadas ou redirecionadas, o que dá tempo para o serviço se recuperar.
+---
+assunto: Arquitetura de software
+fundamento: Idempotência em APIs
+dificuldade: 3
+enunciado: Uma operação idempotente é aquela que
+A) só pode ser executada uma vez em toda a vida do sistema.
+B) altera o estado a cada nova execução.
+C) retorna sempre valores aleatórios.
+D*) produz o mesmo efeito, ainda que repetida várias vezes.
+E) depende de criptografia para ser executada.
+explicacao: A idempotência é importante em redes instáveis, onde o cliente repete a requisição. Chaves de idempotência evitam, por exemplo, cobrança em duplicidade.
+---
+assunto: Arquitetura de software
+fundamento: CDN e cache
+dificuldade: 2
+enunciado: Uma rede de distribuição de conteúdo (CDN) melhora o desempenho de um site porque
+A) cifra o banco de dados da aplicação.
+B) compila o código do site no servidor central.
+C) substitui o servidor de origem por completo.
+D) elimina a necessidade de DNS.
+E*) serve o conteúdo de servidores próximos ao usuário.
+explicacao: A CDN replica conteúdo estático em pontos de presença espalhados, o que reduz a latência e a carga sobre o servidor de origem.
+---
+assunto: Arquitetura de software
+fundamento: Cache — estratégias
+dificuldade: 3
+enunciado: Na estratégia de cache lateral (cache-aside), a aplicação
+A) grava sempre no cache e nunca no banco.
+B) lê apenas do banco, ignorando o cache.
+C) apaga o cache a cada leitura.
+D*) consulta o cache e, se falhar, busca no banco.
+E) espera que o banco atualize o cache sozinho, sem ação.
+explicacao: No cache-aside, a aplicação controla o preenchimento do cache sob demanda, o que exige definir o tempo de expiração e a invalidação.
+---
+assunto: Arquitetura de software
+fundamento: CQRS
+dificuldade: 3
+enunciado: O padrão CQRS propõe
+A) usar uma única classe para leitura e escrita.
+B*) separar os modelos de escrita e de leitura.
+C) executar todas as consultas em fila única.
+D) eliminar o uso de bancos relacionais.
+E) cifrar os comandos antes de gravá-los.
+explicacao: O CQRS separa as operações que alteram o estado das que o consultam, e permite otimizar e escalar cada lado de forma independente.
+---
+assunto: Arquitetura de software
+fundamento: Event Sourcing
+dificuldade: 3
+enunciado: Na abordagem de event sourcing, o estado de uma entidade é obtido
+A) lendo o último valor de uma tabela.
+B) por cópia diária do banco de dados.
+C) a partir de uma planilha mantida pela equipe.
+D) descartando os eventos antigos após o uso.
+E*) pela reprodução dos eventos que o alteraram.
+explicacao: Os eventos são gravados em sequência imutável, e o estado atual resulta de sua reaplicação, o que fornece histórico completo e trilha de auditoria.
+---
+assunto: Arquitetura de software
+fundamento: Os doze fatores (12-factor app)
+dificuldade: 3
+enunciado: Segundo a metodologia dos doze fatores, a configuração que varia entre ambientes deve ser armazenada
+A) dentro do código-fonte, em constantes.
+B*) em variáveis do ambiente de execução.
+C) em arquivos binários do repositório.
+D) em comentários no código.
+E) em tabelas de log do servidor.
+explicacao: Separar a configuração do código permite implantar a mesma versão em ambientes distintos e evita expor segredos no repositório.
+---
+assunto: Arquitetura de software
+fundamento: Escalabilidade e estado
+dificuldade: 3
+enunciado: Para escalar horizontalmente uma aplicação web, é recomendável que os servidores de aplicação sejam
+A) dependentes de sessões gravadas em seu disco local.
+B) únicos, com configuração manual de cada um.
+C) acessados só por conexões diretas.
+D*) sem estado local, com sessões compartilhadas.
+E) protegidos contra o uso de balanceadores.
+explicacao: Servidores sem estado local podem ser acrescentados ou removidos livremente, pois qualquer instância atende qualquer requisição.
+---
+assunto: DevOps e contêineres
+fundamento: Pipeline de CI/CD
+dificuldade: 2
+enunciado: Em um pipeline de integração contínua, a etapa de build tem como função
+A) implantar a aplicação em produção.
+B) revisar o código dos desenvolvedores.
+C*) compilar e empacotar o código-fonte.
+D) monitorar o uso de CPU do servidor.
+E) aprovar a mudança junto ao comitê.
+explicacao: O build gera os artefatos, como pacotes ou imagens, que seguem para testes e para as demais etapas do pipeline.
+---
+assunto: DevOps e contêineres
+fundamento: Estratégias de implantação — blue/green
+dificuldade: 3
+enunciado: Na implantação blue/green, a nova versão é
+A) instalada sobre a versão em produção.
+B) liberada apenas para um pequeno grupo, de forma gradual.
+C) enviada diretamente ao ambiente de desenvolvimento.
+D*) preparada em ambiente paralelo, com tráfego redirecionado.
+E) mantida desativada até o fim do projeto.
+explicacao: Mantêm-se dois ambientes idênticos, e a troca do tráfego é rápida, o que permite reverter facilmente. A liberação gradual a um grupo pequeno é a estratégia canário.
+---
+assunto: DevOps e contêineres
+fundamento: Estratégias de implantação — canário
+dificuldade: 3
+enunciado: Na liberação canário (canary release), a nova versão é
+A) liberada a todos os usuários de uma só vez.
+B*) liberada a poucos usuários e ampliada aos poucos.
+C) testada somente em ambiente de homologação.
+D) mantida em paralelo, sem tráfego real.
+E) substituída diariamente por versões antigas.
+explicacao: A exposição gradual reduz o risco, pois o impacto de uma falha atinge poucos usuários, e permite comparar métricas entre as versões.
+---
+assunto: DevOps e contêineres
+fundamento: Observabilidade
+dificuldade: 3
+enunciado: Os três pilares clássicos da observabilidade de sistemas são
+A) usuários, perfis e permissões.
+B) CPU, memória e disco, apenas.
+C) projetos, tarefas e prazos.
+D) backups, restaurações e auditorias.
+E*) logs, métricas e rastros (traces).
+explicacao: Logs registram eventos, métricas medem o comportamento ao longo do tempo e os rastros acompanham uma requisição entre serviços.
+---
+assunto: DevOps e contêineres
+fundamento: SRE — SLI, SLO e SLA
+dificuldade: 3
+enunciado: Na prática de SRE, o SLO (objetivo de nível de serviço) é
+A) o contrato firmado com o cliente.
+B) a medição bruta de uma métrica, sem meta.
+C) o plano de recuperação de desastres.
+D*) a meta fixada para um indicador de serviço.
+E) o registro das mudanças aprovadas.
+explicacao: O SLI é o indicador, como a taxa de sucesso, o SLO é a meta para ele, como 99,9%, e o SLA é o acordo formal, em geral com consequências.
+---
+assunto: DevOps e contêineres
+fundamento: Ansible
+dificuldade: 3
+enunciado: O Ansible é uma ferramenta usada para
+A) editar imagens e vídeos.
+B) monitorar apenas o tráfego de redes sem fio.
+C*) automatizar configuração por playbooks.
+D) criar bancos de dados relacionais.
+E) compilar programas escritos em C.
+explicacao: O Ansible descreve o estado desejado dos servidores em arquivos YAML, executados via SSH, sem agente instalado, e é exemplo de gerência de configuração.
+---
+assunto: DevOps e contêineres
+fundamento: Docker — Dockerfile
+dificuldade: 2
+enunciado: Em Docker, o Dockerfile é
+A) um volume de dados persistente.
+B) uma rede virtual entre contêineres.
+C) um registro de imagens público.
+D*) um arquivo de instruções da imagem.
+E) um processo em execução no servidor.
+explicacao: O Dockerfile lista as instruções, como FROM, COPY e RUN, para construir a imagem de forma reprodutível.
+---
+assunto: DevOps e contêineres
+fundamento: Docker — volumes
+dificuldade: 3
+enunciado: Em Docker, os volumes são usados para
+A) aumentar as CPUs do contêiner.
+B*) manter dados além da vida do contêiner.
+C) criptografar o tráfego entre contêineres.
+D) compilar a imagem da aplicação.
+E) distribuir o contêiner em várias máquinas.
+explicacao: O sistema de arquivos do contêiner é descartável. Volumes guardam dados que devem sobreviver à remoção ou recriação do contêiner, como bancos de dados.
+---
+assunto: DevOps e contêineres
+fundamento: Kubernetes — conceitos
+dificuldade: 3
+enunciado: No Kubernetes, o objeto Deployment tem como função
+A) guardar senhas do cluster.
+B) criar uma rede física entre os nós.
+C) cifrar os dados em repouso.
+D) registrar os logs de acesso dos usuários.
+E*) manter o número de réplicas dos pods.
+explicacao: O Deployment declara o estado desejado, e o controlador cria, substitui e atualiza os pods de forma gradual. O Service dá endereço estável a um conjunto de pods.
+---
+assunto: Sistemas de informação
+fundamento: ERP
+dificuldade: 1
+enunciado: Um sistema ERP caracteriza-se por
+A) atender somente à área de marketing.
+B*) integrar processos numa base única.
+C) funcionar apenas como editor de planilhas simples.
+D) ser exclusivo de acesso físico.
+E) gerenciar apenas redes de computadores.
+explicacao: O ERP integra finanças, compras, estoque, recursos humanos e produção, com dados compartilhados e processos padronizados.
+---
+assunto: Sistemas de informação
+fundamento: CRM
+dificuldade: 1
+enunciado: O CRM (Customer Relationship Management) é um sistema voltado a
+A) controlar o estoque de insumos.
+B) gerenciar contratos de fornecedores.
+C) administrar a folha de pagamento.
+D*) gerenciar o relacionamento com clientes.
+E) monitorar a infraestrutura de rede.
+explicacao: O CRM centraliza informações sobre clientes, histórico de atendimento e oportunidades. O controle de fornecedores é característica do SCM.
+---
+assunto: Sistemas de informação
+fundamento: Tipos de sistemas de informação
+dificuldade: 2
+enunciado: Os sistemas de processamento de transações (SPT) destinam-se a
+A) apoiar decisões estratégicas da alta direção por simulações.
+B*) registrar as operações rotineiras da organização.
+C) prever o mercado por modelos estatísticos.
+D) produzir apenas relatórios anuais.
+E) gerenciar o conhecimento tácito dos empregados.
+explicacao: Os SPT registram vendas, pagamentos e matrículas, e alimentam os demais sistemas. Os sistemas de apoio à decisão (SAD) e os executivos usam esses dados para análises.
+---
+assunto: Sistemas de informação
+fundamento: Gestão eletrônica de documentos
+dificuldade: 2
+enunciado: Um sistema de gestão eletrônica de documentos (GED) tem como função
+A) apenas imprimir documentos em papel comum.
+B) substituir o e-mail da organização.
+C*) controlar documentos digitais.
+D) gerenciar equipamentos de rede.
+E) compilar programas de computador.
+explicacao: O GED organiza documentos, controla versões, fluxos e acessos, e apoia a preservação digital e a gestão arquivística.
+---
+assunto: Sistemas de informação
+fundamento: Processo judicial eletrônico
+dificuldade: 3
+enunciado: Em sistemas de processo eletrônico, a assinatura digital dos documentos é essencial para garantir
+A) a velocidade das páginas.
+B) a compactação dos arquivos de peças.
+C) a redução do espaço em disco.
+D*) a autenticidade e a integridade.
+E) a compatibilidade com impressoras.
+explicacao: A assinatura digital com certificado ICP-Brasil comprova a autoria e a integridade, e impede que o autor a negue.
+---
+assunto: Sistemas de informação
+fundamento: Interoperabilidade
+dificuldade: 3
+enunciado: A interoperabilidade entre sistemas de diferentes órgãos é facilitada pelo uso de
+A) formatos proprietários e fechados.
+B) acesso exclusivo por telas, sem integração.
+C*) padrões abertos e interfaces documentadas.
+D) planilhas trocadas por e-mail.
+E) credenciais compartilhadas entre as equipes.
+explicacao: Padrões abertos e APIs documentadas permitem integração entre sistemas heterogêneos, o que reduz dependência e retrabalho.
+---
+assunto: Sistemas de informação
+fundamento: Gestão do conhecimento
+dificuldade: 3
+enunciado: O conhecimento tácito é aquele que
+A) está registrado em manuais e normas escritas.
+B) fica só em bancos de dados.
+C) consiste em dados brutos sem contexto.
+D) é publicado em portais da transparência.
+E*) está na experiência das pessoas.
+explicacao: O conhecimento tácito é pessoal e contextual, e o explícito é formalizado em documentos. O modelo SECI descreve a conversão entre ambos.
+---
+assunto: Auditoria de TI
+fundamento: Auditoria de sistemas — controles gerais
+dificuldade: 3
+enunciado: Entre os controles gerais de TI avaliados em auditoria, incluem-se os de
+A) marketing da organização.
+B) fluxo de caixa da área financeira.
+C) política de remuneração dos servidores.
+D*) acesso lógico, mudanças e operações.
+E) arquitetura de edifícios corporativos.
+explicacao: Os controles gerais incidem sobre o ambiente de TI como um todo, como acesso, mudanças, operações, continuidade e desenvolvimento, e dão base aos controles de aplicação.
+---
+assunto: Auditoria de TI
+fundamento: Segregação de funções
+dificuldade: 3
+enunciado: O princípio da segregação de funções recomenda que
+A) uma pessoa solicite e aprove a mudança.
+B*) tarefas incompatíveis sejam de pessoas diferentes.
+C) todos os usuários tenham perfil de administrador pleno.
+D) as senhas sejam compartilhadas pela equipe.
+E) as mudanças dispensem registro formal.
+explicacao: Separar quem desenvolve, aprova e implanta reduz o risco de fraude e erro, pois exige que mais de uma pessoa participe de atividades sensíveis.
+---
+assunto: Auditoria de TI
+fundamento: Trilhas de auditoria
+dificuldade: 3
+enunciado: As trilhas de auditoria (logs) de um sistema servem para
+A) aumentar o desempenho de consultas.
+B) reduzir o espaço ocupado pelo banco.
+C*) registrar quem fez o quê e quando.
+D) substituir o backup de dados.
+E) dispensar o controle de acesso.
+explicacao: Registros íntegros e protegidos permitem investigar incidentes, comprovar a conformidade e atribuir responsabilidades.
+---
+assunto: Auditoria de TI
+fundamento: Auditoria — evidências
+dificuldade: 3
+enunciado: Em auditoria, as evidências coletadas devem ser, entre outras características,
+A) subjetivas e baseadas em opiniões do auditado.
+B) restritas a relatos orais, sem registro.
+C) só as favoráveis ao auditado.
+D) destruídas após a emissão do relatório.
+E*) suficientes, adequadas e relevantes.
+explicacao: A evidência deve ser confiável e documentada, para que outro auditor chegue a conclusões semelhantes.
+---
+assunto: Auditoria de TI
+fundamento: Auditoria — três linhas
+dificuldade: 3
+enunciado: No modelo das três linhas, a auditoria interna exerce o papel de
+A) executar os controles do dia a dia.
+B) definir as políticas de risco sem avaliar sua aplicação.
+C) aprovar o orçamento da organização.
+D*) avaliar de forma independente os controles.
+E) operar os sistemas em produção.
+explicacao: A gestão operacional é a primeira linha, as funções de gestão de riscos e conformidade são a segunda, e a auditoria interna, terceira linha, avalia de forma independente.
+---
+assunto: Auditoria de TI
+fundamento: Gestão de continuidade — testes
+dificuldade: 3
+enunciado: Um plano de continuidade de negócios deve ser
+A) elaborado uma vez e arquivado, sem revisão.
+B) mantido em sigilo do pessoal que irá executá-lo.
+C*) testado e atualizado periodicamente.
+D) aplicado só depois da ocorrência de um desastre.
+E) restrito às ações da área de comunicação social.
+explicacao: Planos não testados falham quando necessário. Exercícios e revisões periódicas validam os procedimentos e mantêm o plano alinhado às mudanças.
+---
+assunto: Auditoria de TI
+fundamento: Gestão de acessos — revisão de privilégios
+dificuldade: 3
+enunciado: A revisão periódica dos acessos concedidos aos usuários tem como objetivo
+A) aumentar a quantidade de contas ativas.
+B*) remover privilégios desnecessários.
+C) divulgar as senhas aos gestores.
+D) desativar o registro de logs.
+E) trocar a autenticação por biometria.
+explicacao: A revisão identifica contas órfãs e acúmulo de privilégios (privilege creep), e mantém o princípio do menor privilégio.
+---
+assunto: Auditoria de TI
+fundamento: Gestão de mudanças — ambiente separado
+dificuldade: 3
+enunciado: Uma boa prática de controle de mudanças é separar os ambientes de
+A*) desenvolvimento, homologação e produção.
+B) usuários, perfis e logs.
+C) rede, energia e climatização.
+D) contratos, empenhos e pagamentos de fornecedores.
+E) projetos, atas e relatórios.
+explicacao: Ambientes separados evitam que testes e alterações afetem os dados e serviços reais, e dão rastreabilidade ao caminho das mudanças até a produção.

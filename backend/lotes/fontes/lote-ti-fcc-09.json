@@ -1,0 +1,899 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — estrutura de diretórios",
+    "dificuldade": 1,
+    "enunciado": "No Linux, o diretório que contém, por padrão, os arquivos de configuração do sistema é o",
+    "alternativas": [
+      "/bin.",
+      "/home.",
+      "/var.",
+      "/tmp.",
+      "/etc."
+    ],
+    "correta": 4,
+    "explicacao": "O /etc guarda os arquivos de configuração. O /bin traz executáveis essenciais, o /home guarda os dados dos usuários, o /var traz dados variáveis, como logs, e o /tmp, arquivos temporários.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — diretório de logs",
+    "dificuldade": 2,
+    "enunciado": "No Linux, os arquivos de registro (logs) do sistema e de serviços ficam, em geral, no diretório",
+    "alternativas": [
+      "/etc/logs.",
+      "/usr/bin.",
+      "/dev.",
+      "/var/log.",
+      "/boot."
+    ],
+    "correta": 3,
+    "explicacao": "Por convenção, os logs ficam em /var/log. O /dev contém arquivos de dispositivos, e o /boot, os arquivos de inicialização do sistema.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — comandos básicos",
+    "dificuldade": 1,
+    "enunciado": "O comando do Linux que exibe o diretório de trabalho atual é o",
+    "alternativas": [
+      "cd.",
+      "ls.",
+      "pwd.",
+      "cat.",
+      "mkdir."
+    ],
+    "correta": 2,
+    "explicacao": "O pwd (print working directory) mostra o caminho atual. O cd muda de diretório, o ls lista, o cat exibe arquivos e o mkdir cria diretórios.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — busca em arquivos",
+    "dificuldade": 2,
+    "enunciado": "O comando grep é utilizado para",
+    "alternativas": [
+      "buscar texto em arquivos ou saídas.",
+      "copiar arquivos entre diretórios.",
+      "alterar as permissões de um arquivo.",
+      "compactar diretórios em um único arquivo.",
+      "listar processos em execução."
+    ],
+    "correta": 0,
+    "explicacao": "O grep filtra linhas que casam com um padrão. Em geral é combinado a outros comandos por pipe, como em ps aux | grep nginx.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — redirecionamento e pipe",
+    "dificuldade": 2,
+    "enunciado": "No shell do Linux, o operador | (pipe) permite",
+    "alternativas": [
+      "apagar o conteúdo de um arquivo existente.",
+      "usar a saída de um comando no seguinte.",
+      "executar um comando em segundo plano.",
+      "acrescentar texto ao final de um arquivo.",
+      "comentar uma linha de um script."
+    ],
+    "correta": 1,
+    "explicacao": "O pipe liga a saída padrão de um comando à entrada padrão do outro. O operador > redireciona a saída para arquivo, e o >> acrescenta ao final.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — redirecionamento",
+    "dificuldade": 2,
+    "enunciado": "O comando \"ls > lista.txt\" faz com que",
+    "alternativas": [
+      "a lista seja anexada ao final de lista.txt, preservando o conteúdo.",
+      "o arquivo lista.txt seja executado como programa.",
+      "a saída do ls seja gravada em lista.txt, substituindo seu conteúdo.",
+      "o arquivo lista.txt seja lido como entrada do ls.",
+      "o erro padrão seja descartado em lista.txt."
+    ],
+    "correta": 2,
+    "explicacao": "O operador > grava a saída padrão no arquivo e o sobrescreve, ao passo que >> anexa ao final.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — permissões e propriedade",
+    "dificuldade": 2,
+    "enunciado": "O comando que altera o proprietário de um arquivo no Linux é o",
+    "alternativas": [
+      "chmod.",
+      "chgrp, apenas.",
+      "passwd.",
+      "chown.",
+      "umask."
+    ],
+    "correta": 3,
+    "explicacao": "O chown altera o proprietário e, opcionalmente, o grupo. O chmod muda as permissões, o chgrp muda só o grupo e o umask define as permissões padrão de novos arquivos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — permissões simbólicas",
+    "dificuldade": 3,
+    "enunciado": "No Linux, o comando chmod u+x script.sh",
+    "alternativas": [
+      "concede execução ao dono do arquivo.",
+      "retira a permissão de execução do dono.",
+      "concede execução a todos os usuários do sistema.",
+      "altera o dono do arquivo para o usuário x.",
+      "remove o arquivo script.sh."
+    ],
+    "correta": 0,
+    "explicacao": "Em u+x, u indica o dono (user), + acrescenta e x é a execução. Para todos, usa-se a+x.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — gerenciamento de processos",
+    "dificuldade": 2,
+    "enunciado": "O comando kill -9 PID, no Linux, envia ao processo o sinal",
+    "alternativas": [
+      "SIGTERM, que pede o encerramento de forma educada.",
+      "SIGHUP, que recarrega a configuração.",
+      "SIGSTOP, que apenas pausa o processo.",
+      "SIGINT, equivalente ao Ctrl+C.",
+      "SIGKILL, que encerra o processo de forma forçada."
+    ],
+    "correta": 4,
+    "explicacao": "O sinal 9 é o SIGKILL, que não pode ser tratado nem ignorado pelo processo. O SIGTERM, de número 15, permite um encerramento ordenado.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — espaço em disco",
+    "dificuldade": 2,
+    "enunciado": "O comando df -h, no Linux, mostra",
+    "alternativas": [
+      "o tamanho de cada arquivo do diretório atual.",
+      "o espaço usado e livre dos discos.",
+      "os processos que mais consomem memória.",
+      "as conexões de rede abertas.",
+      "o histórico de comandos digitados."
+    ],
+    "correta": 1,
+    "explicacao": "O df informa o uso dos sistemas de arquivos montados, e a opção -h exibe os tamanhos em formato legível. O du mostra o espaço usado por diretórios e arquivos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — gerenciamento de serviços",
+    "dificuldade": 3,
+    "enunciado": "Nas distribuições Linux que usam systemd, o comando para iniciar um serviço é",
+    "alternativas": [
+      "service stop nome.",
+      "init 6.",
+      "chkconfig nome off --level 3.",
+      "systemctl start nome.",
+      "mount nome."
+    ],
+    "correta": 3,
+    "explicacao": "O systemctl gerencia unidades do systemd, e start, stop, restart e enable são operações comuns. O enable habilita a inicialização do serviço junto com o sistema.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — gerenciamento de pacotes",
+    "dificuldade": 2,
+    "enunciado": "Em distribuições baseadas no Debian, o gerenciador de pacotes utilizado para instalar programas é o",
+    "alternativas": [
+      "yum.",
+      "apt.",
+      "pacman.",
+      "rpm, apenas.",
+      "zypper."
+    ],
+    "correta": 1,
+    "explicacao": "O apt, com o dpkg, gerencia pacotes .deb. O yum e o dnf pertencem à família Red Hat, o pacman ao Arch e o zypper ao openSUSE.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — agendamento de tarefas",
+    "dificuldade": 2,
+    "enunciado": "No Linux, o serviço utilizado para agendar a execução periódica de comandos é o",
+    "alternativas": [
+      "syslog.",
+      "inetd.",
+      "cron.",
+      "sshd.",
+      "ntpd."
+    ],
+    "correta": 2,
+    "explicacao": "O cron executa tarefas conforme a tabela crontab. O syslog registra mensagens, o sshd oferece acesso remoto e o ntpd sincroniza o relógio.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — sistemas de arquivos",
+    "dificuldade": 3,
+    "enunciado": "Entre os sistemas de arquivos abaixo, é nativo do Linux e amplamente usado o",
+    "alternativas": [
+      "NTFS.",
+      "FAT32.",
+      "exFAT.",
+      "APFS.",
+      "ext4."
+    ],
+    "correta": 4,
+    "explicacao": "O ext4 é o sistema de arquivos padrão de muitas distribuições. NTFS e FAT32 são do Windows, e o APFS é da Apple.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — links",
+    "dificuldade": 3,
+    "enunciado": "Em sistemas Linux, um link simbólico",
+    "alternativas": [
+      "é um arquivo que aponta para outro arquivo.",
+      "é uma cópia completa do arquivo original.",
+      "compartilha o mesmo inode do arquivo de destino.",
+      "continua válido após a exclusão do arquivo apontado.",
+      "só pode ser criado dentro do diretório raiz."
+    ],
+    "correta": 0,
+    "explicacao": "O link simbólico guarda o caminho do alvo, e se o alvo é removido, o link fica quebrado. O link rígido compartilha o inode do arquivo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows Server — Active Directory",
+    "dificuldade": 2,
+    "enunciado": "No Active Directory, a unidade organizacional (OU) é usada para",
+    "alternativas": [
+      "armazenar os arquivos dos usuários do domínio.",
+      "traduzir nomes em endereços IP.",
+      "criptografar a comunicação entre controladores.",
+      "agendar tarefas nos servidores.",
+      "agrupar objetos e aplicar políticas."
+    ],
+    "correta": 4,
+    "explicacao": "As OUs organizam usuários, grupos e computadores, e permitem delegar controle e vincular GPOs. A tradução de nomes é função do DNS.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows Server — controlador de domínio",
+    "dificuldade": 2,
+    "enunciado": "Em um domínio do Active Directory, a autenticação dos usuários é feita pelo",
+    "alternativas": [
+      "servidor de impressão do domínio.",
+      "servidor de arquivos.",
+      "servidor DHCP.",
+      "controlador de domínio.",
+      "servidor proxy."
+    ],
+    "correta": 3,
+    "explicacao": "O controlador de domínio mantém o banco de dados do diretório e autentica usuários e computadores, com Kerberos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows — sistema de arquivos NTFS",
+    "dificuldade": 2,
+    "enunciado": "Uma característica do sistema de arquivos NTFS, em relação ao FAT32, é",
+    "alternativas": [
+      "suportar permissões e journaling.",
+      "limitar arquivos a no máximo 4 GB.",
+      "não suportar permissões por usuário.",
+      "ser exclusivo de dispositivos removíveis.",
+      "não permitir nomes longos de arquivo."
+    ],
+    "correta": 0,
+    "explicacao": "O NTFS oferece ACLs, compressão, criptografia (EFS), cotas e journaling. O FAT32 limita o tamanho de arquivo a 4 GB e não tem permissões.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows — PowerShell",
+    "dificuldade": 2,
+    "enunciado": "O PowerShell, do Windows, caracteriza-se por",
+    "alternativas": [
+      "ser um editor de planilhas com macros.",
+      "ser um shell com scripts orientados a objetos.",
+      "funcionar apenas em redes sem fio.",
+      "ser um navegador web de linha de comando.",
+      "servir somente para instalar drivers de vídeo."
+    ],
+    "correta": 1,
+    "explicacao": "O PowerShell trabalha com objetos .NET, e usa cmdlets no formato verbo-substantivo, como Get-Process.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows Server — DHCP",
+    "dificuldade": 2,
+    "enunciado": "No serviço DHCP, o intervalo de endereços IP que o servidor pode conceder aos clientes é denominado",
+    "alternativas": [
+      "zona de roteamento.",
+      "máscara de rede.",
+      "escopo.",
+      "registro MX.",
+      "domínio de colisão."
+    ],
+    "correta": 2,
+    "explicacao": "O escopo define a faixa de endereços, a máscara, o tempo de concessão e as opções, como gateway e DNS.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Armazenamento — DAS, NAS e SAN",
+    "dificuldade": 3,
+    "enunciado": "Em armazenamento, a SAN caracteriza-se por oferecer aos servidores acesso em nível de",
+    "alternativas": [
+      "arquivo, por compartilhamentos como SMB e NFS.",
+      "página web, por HTTP.",
+      "bloco, por uma rede dedicada de armazenamento.",
+      "mensagem, por filas de e-mail.",
+      "registro, por consultas SQL."
+    ],
+    "correta": 2,
+    "explicacao": "A SAN entrega volumes em nível de bloco, por Fibre Channel ou iSCSI. O NAS entrega arquivos pela rede, por protocolos como SMB e NFS.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Armazenamento — NAS",
+    "dificuldade": 2,
+    "enunciado": "Um dispositivo NAS (Network Attached Storage) é usado para",
+    "alternativas": [
+      "conectar-se diretamente a um único servidor por barramento interno.",
+      "executar apenas bancos de dados transacionais.",
+      "rotear pacotes entre sub-redes.",
+      "compartilhar arquivos com vários clientes pela rede.",
+      "substituir o servidor de e-mail."
+    ],
+    "correta": 3,
+    "explicacao": "O NAS é um dispositivo dedicado a compartilhar arquivos pela rede, com protocolos como SMB/CIFS e NFS.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "RAID — níveis",
+    "dificuldade": 2,
+    "enunciado": "O RAID 1 caracteriza-se por",
+    "alternativas": [
+      "dividir os dados entre os discos, sem redundância.",
+      "usar paridade distribuída entre os discos.",
+      "usar dois discos de paridade dedicados.",
+      "combinar apenas discos de tamanhos distintos.",
+      "espelhar os dados em dois ou mais discos."
+    ],
+    "correta": 4,
+    "explicacao": "O RAID 1 grava os mesmos dados em discos diferentes, e tolera a falha de um deles, com 50% de capacidade útil em dois discos. O RAID 0 divide os dados sem redundância.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "RAID — níveis",
+    "dificuldade": 3,
+    "enunciado": "O RAID 10 combina",
+    "alternativas": [
+      "paridade simples e paridade dupla.",
+      "espelhamento e divisão em faixas.",
+      "espelhamento e fita magnética.",
+      "criptografia e compressão de dados.",
+      "cópia na nuvem e cópia local."
+    ],
+    "correta": 1,
+    "explicacao": "O RAID 10 (1+0) faz striping sobre pares espelhados, e une desempenho e redundância, com custo de 50% da capacidade bruta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "RAID — RAID 6",
+    "dificuldade": 3,
+    "enunciado": "O RAID 6 tolera a falha simultânea de",
+    "alternativas": [
+      "dois discos.",
+      "nenhum disco.",
+      "um único disco.",
+      "metade dos discos, sempre.",
+      "todos os discos, menos um."
+    ],
+    "correta": 0,
+    "explicacao": "O RAID 6 usa dupla paridade distribuída, e exige no mínimo quatro discos. O RAID 5 tolera a falha de um disco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Armazenamento — SSD e HDD",
+    "dificuldade": 1,
+    "enunciado": "Em comparação com os HDDs, os SSDs caracterizam-se por",
+    "alternativas": [
+      "não ter partes móveis e ser mais rápido.",
+      "usar pratos magnéticos giratórios.",
+      "ter tempos de acesso maiores.",
+      "ser sempre mais baratos por gigabyte.",
+      "depender de cabeça de leitura mecânica."
+    ],
+    "correta": 0,
+    "explicacao": "O SSD usa memória flash, sem partes móveis, o que dá mais velocidade e resistência a impactos. O custo por gigabyte tende a ser maior.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura — memória cache",
+    "dificuldade": 2,
+    "enunciado": "A memória cache da CPU tem como finalidade",
+    "alternativas": [
+      "armazenar permanentemente os arquivos do usuário.",
+      "substituir a memória RAM do computador.",
+      "guardar os programas após o desligamento.",
+      "ampliar o espaço de armazenamento do disco.",
+      "reduzir o tempo de acesso a dados frequentes."
+    ],
+    "correta": 4,
+    "explicacao": "A cache é pequena e rápida, e explora o princípio da localidade: dados recentes ou próximos tendem a ser reutilizados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura — ciclo de instrução",
+    "dificuldade": 2,
+    "enunciado": "O ciclo básico de execução de uma instrução em uma CPU é composto por",
+    "alternativas": [
+      "compilar, ligar e executar.",
+      "buscar, decodificar e executar.",
+      "ler, escrever e apagar.",
+      "ligar, desligar, reiniciar e suspender.",
+      "enviar, receber e confirmar."
+    ],
+    "correta": 1,
+    "explicacao": "A CPU busca a instrução na memória, decodifica e executa. Em seguida, pode armazenar o resultado.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura — pipeline",
+    "dificuldade": 3,
+    "enunciado": "A técnica de pipeline em processadores tem como objetivo",
+    "alternativas": [
+      "reduzir o consumo de energia apagando a cache.",
+      "executar uma instrução por vez, do início ao fim.",
+      "sobrepor etapas de várias instruções.",
+      "aumentar o tamanho da memória virtual.",
+      "eliminar a necessidade de decodificação."
+    ],
+    "correta": 2,
+    "explicacao": "No pipeline, enquanto uma instrução é executada, a seguinte é decodificada e outra é buscada, o que aumenta o número de instruções concluídas por unidade de tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura — barramentos",
+    "dificuldade": 3,
+    "enunciado": "Entre as interfaces abaixo, usada para conectar discos SSD de alto desempenho diretamente ao barramento PCI Express, tem-se a",
+    "alternativas": [
+      "SATA.",
+      "IDE.",
+      "VGA.",
+      "NVMe.",
+      "PS/2."
+    ],
+    "correta": 3,
+    "explicacao": "O NVMe é um protocolo para SSDs sobre PCIe, com latência menor que o SATA. IDE é padrão antigo de discos, VGA é de vídeo e PS/2, de teclado e mouse.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura — CISC e RISC",
+    "dificuldade": 3,
+    "enunciado": "As arquiteturas RISC caracterizam-se por",
+    "alternativas": [
+      "instruções complexas, de tamanhos muito variáveis.",
+      "ausência de registradores na CPU.",
+      "uso exclusivo em computadores de grande porte.",
+      "instruções simples, em conjunto reduzido.",
+      "microcódigo extenso para todas as instruções."
+    ],
+    "correta": 3,
+    "explicacao": "A RISC prefere instruções simples e de tamanho regular, com muitos registradores, o que favorece o pipeline. A CISC tem instruções complexas e variadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas operacionais — processos e threads",
+    "dificuldade": 2,
+    "enunciado": "Em um sistema operacional, as threads de um mesmo processo",
+    "alternativas": [
+      "possuem espaços de endereçamento totalmente isolados.",
+      "não podem executar em paralelo em hardware multinúcleo.",
+      "compartilham o espaço de endereçamento do processo.",
+      "são criadas apenas pelo kernel, nunca pelo programa.",
+      "dispensam qualquer mecanismo de sincronização."
+    ],
+    "correta": 2,
+    "explicacao": "Threads compartilham memória e recursos do processo, o que facilita a comunicação, mas exige sincronização para evitar condições de corrida.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas operacionais — condição de corrida",
+    "dificuldade": 3,
+    "enunciado": "Uma condição de corrida (race condition) ocorre quando",
+    "alternativas": [
+      "um processo termina antes de ser criado.",
+      "o resultado depende da ordem de acessos concorrentes.",
+      "o escalonador usa o algoritmo Round Robin.",
+      "a memória virtual é totalmente preenchida.",
+      "um processo é encerrado pelo comando kill."
+    ],
+    "correta": 1,
+    "explicacao": "Quando processos ou threads acessam dados compartilhados sem sincronização, o resultado varia conforme a intercalação. Semáforos e mutexes evitam o problema.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas operacionais — semáforos",
+    "dificuldade": 3,
+    "enunciado": "Um mutex é utilizado para",
+    "alternativas": [
+      "aumentar a prioridade de um processo.",
+      "alocar memória de maneira contígua.",
+      "criar processos filhos.",
+      "comunicar processos em máquinas diferentes.",
+      "garantir acesso exclusivo a um recurso."
+    ],
+    "correta": 4,
+    "explicacao": "O mutex (exclusão mútua) permite que apenas uma thread entre na seção crítica de cada vez. O semáforo contador admite mais de um acesso simultâneo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas operacionais — escalonamento",
+    "dificuldade": 3,
+    "enunciado": "No escalonamento por prioridades, o problema de um processo de baixa prioridade nunca ser executado é chamado de",
+    "alternativas": [
+      "inanição.",
+      "deadlock.",
+      "thrashing.",
+      "overflow.",
+      "fragmentação."
+    ],
+    "correta": 0,
+    "explicacao": "A inanição ocorre quando processos de baixa prioridade são continuamente preteridos. Uma solução é o envelhecimento (aging), que aumenta a prioridade com o tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas operacionais — paginação",
+    "dificuldade": 3,
+    "enunciado": "Uma falta de página (page fault) ocorre quando",
+    "alternativas": [
+      "a CPU executa uma instrução inválida.",
+      "o disco rígido apresenta setores defeituosos.",
+      "o sistema operacional recusa a criação de um processo.",
+      "o endereço IP do processo é inválido.",
+      "o processo acessa página fora da memória principal."
+    ],
+    "correta": 4,
+    "explicacao": "Nesse caso, o sistema operacional carrega a página do disco para a memória, o que torna o acesso mais lento. Excesso de faltas pode levar ao thrashing.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Virtualização — vantagens",
+    "dificuldade": 2,
+    "enunciado": "Uma vantagem da virtualização de servidores é",
+    "alternativas": [
+      "a consolidação de servidores no mesmo hardware.",
+      "o aumento obrigatório do consumo de energia.",
+      "a impossibilidade de migrar máquinas entre hospedeiros.",
+      "a necessidade de um servidor físico para cada aplicação.",
+      "a eliminação de qualquer necessidade de backup."
+    ],
+    "correta": 0,
+    "explicacao": "Diversas máquinas virtuais compartilham o mesmo hardware físico, o que reduz custos, e podem ser movidas entre hospedeiros. Isso não dispensa as cópias de segurança.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Virtualização — snapshots",
+    "dificuldade": 2,
+    "enunciado": "Um snapshot de uma máquina virtual",
+    "alternativas": [
+      "substitui por completo o backup de dados.",
+      "guarda o estado da máquina para retornar a ele.",
+      "é uma cópia que não pode ser usada para restauração.",
+      "só pode ser criado com a máquina desligada.",
+      "permite acessar a máquina sem credenciais."
+    ],
+    "correta": 1,
+    "explicacao": "O snapshot guarda o estado do disco e, opcionalmente, da memória. Embora útil para reverter mudanças, não substitui o backup, porque depende do mesmo armazenamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Alta disponibilidade — cluster",
+    "dificuldade": 3,
+    "enunciado": "Em um cluster de alta disponibilidade, se o nó ativo falha, o serviço é",
+    "alternativas": [
+      "interrompido até que a equipe substitua o hardware.",
+      "mantido apenas para consultas de leitura.",
+      "assumido automaticamente por outro nó (failover).",
+      "cifrado até a restauração do nó.",
+      "transferido para o backup em fita."
+    ],
+    "correta": 2,
+    "explicacao": "O failover transfere o serviço ao nó secundário com mínima interrupção, e o objetivo é reduzir o tempo de indisponibilidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

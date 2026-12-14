@@ -1,0 +1,397 @@
+# Lote 08 — Engenharia de software, UML, testes, ágil e DevOps (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Engenharia de software
+fundamento: Engenharia de requisitos — requisito funcional
+dificuldade: 1
+enunciado: Um exemplo de requisito funcional de um sistema de protocolo é
+A*) o sistema deve permitir o cadastro de processos.
+B) o sistema deve estar disponível em 99,9% do tempo.
+C) o sistema deve responder em menos de dois segundos.
+D) o sistema deve seguir o padrão visual do órgão.
+E) o sistema deve ser executado em qualquer navegador.
+explicacao: Requisito funcional descreve o que o sistema faz, como cadastrar processos. Disponibilidade, desempenho, padrão visual e compatibilidade são requisitos não funcionais.
+---
+assunto: Engenharia de software
+fundamento: Engenharia de requisitos — validação
+dificuldade: 2
+enunciado: A validação de requisitos tem como objetivo principal verificar se os requisitos
+A) estão escritos em linguagem de programação.
+B) foram implementados no código-fonte.
+C*) refletem o que o cliente necessita.
+D) estão ordenados por ordem alfabética.
+E) podem ser medidos pelo tempo de execução.
+explicacao: A validação confirma que os requisitos definem o sistema que o cliente quer, e usa revisões, protótipos e inspeções. Verificar a implementação é papel dos testes.
+---
+assunto: Engenharia de software
+fundamento: Engenharia de requisitos — rastreabilidade
+dificuldade: 2
+enunciado: A matriz de rastreabilidade de requisitos permite
+A) estimar o esforço em pontos de função.
+B) medir o desempenho do sistema em produção.
+C) registrar os usuários que acessam o sistema.
+D*) acompanhar cada requisito até o código.
+E) comparar o custo dos fornecedores do projeto.
+explicacao: A rastreabilidade liga o requisito às suas origens e aos artefatos derivados, o que facilita avaliar o impacto de mudanças e verificar a cobertura de testes.
+---
+assunto: Engenharia de software
+fundamento: Engenharia de requisitos — técnicas de elicitação
+dificuldade: 2
+enunciado: Entre as técnicas de elicitação de requisitos, a que consiste em observar os usuários em seu ambiente de trabalho é a
+A) prototipação.
+B) brainstorming.
+C) análise documental.
+D) workshop de requisitos.
+E*) etnografia.
+explicacao: A etnografia observa o trabalho real das pessoas, o que revela requisitos que elas não conseguem expressar em entrevistas. As demais técnicas usam protótipos, geração de ideias, documentos ou reuniões.
+---
+assunto: Engenharia de software
+fundamento: UML — diagrama de classes
+dificuldade: 2
+enunciado: Na UML, o diagrama de classes é utilizado para representar
+A) a troca de mensagens entre objetos ao longo do tempo.
+B*) a estrutura estática, com classes e relações.
+C) o fluxo de controle entre atividades de um processo.
+D) a distribuição dos componentes físicos nos servidores.
+E) as interações entre os atores e o sistema.
+explicacao: O diagrama de classes mostra classes, atributos, operações e associações. As trocas de mensagens aparecem no diagrama de sequência, e o fluxo de atividades, no diagrama de atividades.
+---
+assunto: Engenharia de software
+fundamento: UML — relacionamentos
+dificuldade: 3
+enunciado: Na UML, a relação em que o objeto parte não existe sem o objeto todo, como o item e o pedido, é chamada de
+A) associação simples.
+B) agregação.
+C*) composição.
+D) dependência.
+E) generalização.
+explicacao: Na composição, a parte depende do ciclo de vida do todo. Na agregação, a parte pode existir de forma independente, e a generalização representa herança.
+---
+assunto: Engenharia de software
+fundamento: UML — diagrama de sequência
+dificuldade: 2
+enunciado: O diagrama de sequência da UML destaca
+A) a estrutura de pacotes do sistema.
+B) as classes e seus atributos privados.
+C) os estados possíveis de um objeto.
+D*) a ordem das mensagens entre objetos.
+E) a implantação dos artefatos nos nós físicos.
+explicacao: O diagrama de sequência mostra linhas de vida e mensagens em ordem cronológica. Os estados de um objeto aparecem no diagrama de máquina de estados.
+---
+assunto: Engenharia de software
+fundamento: UML — diagrama de atividades
+dificuldade: 2
+enunciado: O diagrama de atividades da UML é indicado para modelar
+A) a hierarquia entre as classes do domínio.
+B) a divisão do código em módulos físicos.
+C*) o fluxo de ações de um processo.
+D) os atributos de cada entidade do banco.
+E) as dependências entre bibliotecas.
+explicacao: O diagrama de atividades representa fluxos de trabalho, com decisões, bifurcações e junções, e é semelhante a um fluxograma.
+---
+assunto: Engenharia de software
+fundamento: UML — casos de uso
+dificuldade: 3
+enunciado: Em um diagrama de casos de uso, o relacionamento <<include>> indica que
+A) um caso de uso substitui o outro em tempo de execução.
+B) o ator herda os privilégios de outro ator.
+C) o caso de uso só ocorre se houver erro.
+D*) um caso de uso sempre inclui outro.
+E) dois atores se comunicam diretamente.
+explicacao: O include representa comportamento obrigatório reutilizado, como autenticar. O extend representa comportamento opcional, que ocorre sob certa condição.
+---
+assunto: Engenharia de software
+fundamento: Testes — níveis
+dificuldade: 2
+enunciado: O teste que verifica a interação entre módulos já testados individualmente é o teste de
+A) unidade.
+B*) integração.
+C) aceitação.
+D) regressão.
+E) desempenho.
+explicacao: O teste de integração verifica as interfaces e a comunicação entre componentes. Teste de unidade testa componentes isolados, e o de aceitação valida o sistema com o usuário.
+---
+assunto: Engenharia de software
+fundamento: Testes — caixa-branca e caixa-preta
+dificuldade: 2
+enunciado: No teste de caixa-preta, os casos de teste são elaborados com base
+A) na estrutura interna e nos caminhos do código.
+B) na complexidade ciclomática do módulo.
+C*) na especificação, e não no código.
+D) na cobertura de comandos e de desvios.
+E) no número de linhas de cada função.
+explicacao: A caixa-preta trata o sistema como uma caixa fechada, e testa entradas e saídas segundo os requisitos. A caixa-branca usa o código e mede a cobertura.
+---
+assunto: Engenharia de software
+fundamento: Testes — técnicas de caixa-preta
+dificuldade: 3
+enunciado: A técnica que divide as entradas em grupos que se espera tratados da mesma forma, testando um representante de cada, é a
+A) análise de valor limite.
+B) cobertura de decisão.
+C) teste de mutação.
+D*) classes de equivalência.
+E) teste exploratório.
+explicacao: Na partição em classes de equivalência, basta testar um valor de cada classe. A análise de valor limite complementa a técnica, ao testar os limites das classes.
+---
+assunto: Engenharia de software
+fundamento: Testes — complexidade ciclomática
+dificuldade: 3
+enunciado: A complexidade ciclomática de um módulo é uma métrica que indica
+A) o número de linhas de código do módulo.
+B*) o número de caminhos independentes.
+C) o tempo de execução do módulo.
+D) a quantidade de classes do sistema.
+E) o consumo de memória do programa.
+explicacao: Proposta por McCabe, ela mede a complexidade do fluxo de controle e orienta o número mínimo de casos de teste de caixa-branca.
+---
+assunto: Engenharia de software
+fundamento: Testes — TDD
+dificuldade: 2
+enunciado: No desenvolvimento orientado a testes (TDD), o ciclo básico é
+A) codificar, testar e documentar o sistema.
+B) projetar, codificar, testar e implantar o sistema.
+C*) escrever teste que falha, passar e refatorar.
+D) refatorar, implantar e testar o código.
+E) testar, documentar e arquivar o projeto.
+explicacao: No TDD o teste é escrito antes do código: vermelho (falha), verde (passa) e refatorar, o que melhora o projeto com a rede de segurança dos testes.
+---
+assunto: Engenharia de software
+fundamento: Testes — teste de aceitação
+dificuldade: 1
+enunciado: O teste de aceitação tem como finalidade
+A) encontrar erros de sintaxe no código.
+B) medir a cobertura de comandos.
+C*) validar o sistema com o cliente.
+D) verificar o consumo de memória.
+E) comparar o desempenho de dois compiladores.
+explicacao: O teste de aceitação confirma que o sistema atende às necessidades do negócio e é executado pelo cliente ou por seus representantes, antes da entrega.
+---
+assunto: Engenharia de software
+fundamento: Qualidade de software — ISO/IEC 25010
+dificuldade: 3
+enunciado: Entre as características de qualidade do produto, segundo a ISO/IEC 25010, NÃO está a
+A) adequação funcional.
+B) eficiência de desempenho.
+C) manutenibilidade.
+D) segurança.
+E*) lucratividade.
+explicacao: A ISO/IEC 25010 lista adequação funcional, eficiência de desempenho, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Lucratividade não é característica de qualidade do produto.
+---
+assunto: Engenharia de software
+fundamento: Métricas — pontos de função
+dificuldade: 2
+enunciado: A análise de pontos de função mede o tamanho do software com base
+A) no número de linhas de código escritas.
+B) no número de programadores da equipe.
+C) no tempo gasto em cada tarefa.
+D*) nas funcionalidades entregues.
+E) no número de classes do projeto.
+explicacao: A análise de pontos de função mede o tamanho funcional pela perspectiva do usuário, e é independente de linguagem e de tecnologia.
+---
+assunto: Engenharia de software
+fundamento: Métricas — pontos de função
+dificuldade: 3
+enunciado: Entre as funções de dados da análise de pontos de função, estão
+A) entradas externas e saídas externas.
+B) consultas externas e entradas externas.
+C*) arquivos lógicos internos e externos.
+D) classes e métodos.
+E) casos de uso e atores.
+explicacao: As funções de dados são ALI (arquivo lógico interno) e AIE (arquivo de interface externa). Entradas, saídas e consultas externas são funções transacionais.
+---
+assunto: Engenharia de software
+fundamento: Manutenção de software — refatoração
+dificuldade: 2
+enunciado: A refatoração de código consiste em
+A) acrescentar novas funcionalidades ao sistema.
+B*) melhorar o código sem mudar o comportamento.
+C) reescrever o sistema em outra linguagem.
+D) corrigir falhas de segurança apenas.
+E) remover os testes automatizados.
+explicacao: A refatoração melhora a legibilidade e a manutenibilidade sem mudar o comportamento observável, e deve ser feita com apoio de testes automatizados.
+---
+assunto: Engenharia de software
+fundamento: Manutenção de software — tipos
+dificuldade: 3
+enunciado: A manutenção realizada para adaptar o software a mudanças no ambiente, como novo sistema operacional, é a manutenção
+A) corretiva.
+B) preventiva.
+C*) adaptativa.
+D) evolutiva.
+E) perfectiva.
+explicacao: A manutenção adaptativa responde a mudanças no ambiente. A corretiva corrige defeitos, a evolutiva ou perfectiva acrescenta ou melhora funcionalidades, e a preventiva reduz problemas futuros.
+---
+assunto: Engenharia de software
+fundamento: Gerência de configuração — controle de versão
+dificuldade: 1
+enunciado: Um sistema de controle de versão, como o Git, permite
+A) apenas fazer cópias de segurança de arquivos binários.
+B) executar testes de desempenho automaticamente.
+C) criptografar o código-fonte armazenado.
+D*) registrar o histórico e trabalhar com ramos.
+E) compilar o código para diferentes arquiteturas.
+explicacao: O controle de versão guarda o histórico, permite reverter alterações, criar ramos (branches) e mesclar o trabalho de várias pessoas.
+---
+assunto: Engenharia de software
+fundamento: Git — comandos
+dificuldade: 2
+enunciado: No Git, o comando que cria um novo registro (commit) das alterações previamente adicionadas à área de preparação é o
+A) git push.
+B) git pull.
+C) git clone.
+D) git add.
+E*) git commit.
+explicacao: O git commit grava as alterações da área de preparação no repositório local. O git add as inclui na área, o git push envia ao remoto, o git pull traz as alterações do remoto e o git clone copia o repositório.
+---
+assunto: Engenharia de software
+fundamento: Git — merge e rebase
+dificuldade: 3
+enunciado: No Git, o comando git merge tem como função
+A) apagar um ramo do repositório remoto.
+B*) integrar as alterações de um ramo em outro.
+C) desfazer o último commit publicado.
+D) listar os arquivos ignorados pelo repositório.
+E) renomear o ramo atual do repositório.
+explicacao: O merge une o histórico de dois ramos, e pode gerar conflitos que exigem resolução manual. O rebase reaplica commits sobre outra base, de modo a manter o histórico linear.
+---
+assunto: Engenharia de software
+fundamento: Gitflow
+dificuldade: 3
+enunciado: Em estratégias de ramificação, como o Gitflow, os ramos de funcionalidade (feature) costumam ser criados a partir do ramo
+A) master, e nunca integrados ao ramo de desenvolvimento.
+B) hotfix, e descartados depois do teste.
+C) release, e mantidos até o fim do projeto.
+D*) develop, e depois integrados a ele.
+E) de produção, e jamais mesclados.
+explicacao: No Gitflow, as funcionalidades nascem do develop e voltam a ele. O release prepara uma versão, e o hotfix corrige falhas da produção direto a partir do master.
+---
+assunto: Engenharia de software
+fundamento: Métodos ágeis — Manifesto Ágil
+dificuldade: 2
+enunciado: Segundo o Manifesto Ágil, valoriza-se mais
+A) processos e ferramentas do que indivíduos e interações.
+B) documentação abrangente do que software em funcionamento.
+C) negociação de contratos do que colaboração com o cliente.
+D*) responder a mudanças do que seguir um plano.
+E) seguir o plano do que a adaptação ao cenário.
+explicacao: O manifesto valoriza indivíduos e interações, software em funcionamento, colaboração com o cliente e resposta a mudanças, ainda que reconheça valor nos itens à direita.
+---
+assunto: Engenharia de software
+fundamento: XP — práticas
+dificuldade: 2
+enunciado: Entre as práticas do Extreme Programming (XP), está a
+A*) programação em par.
+B) elaboração de requisitos exaustivos no início do projeto.
+C) separação total entre a equipe de teste e a de desenvolvimento.
+D) entrega de uma única versão ao fim do projeto.
+E) proibição de refatoração.
+explicacao: O XP inclui programação em par, TDD, integração contínua, refatoração, pequenas versões e propriedade coletiva do código.
+---
+assunto: Engenharia de software
+fundamento: Scrum — artefatos
+dificuldade: 2
+enunciado: No Scrum, a lista ordenada de tudo que é necessário para melhorar o produto é o
+A) Sprint Backlog.
+B*) Product Backlog.
+C) Incremento.
+D) Burndown.
+E) Definition of Done.
+explicacao: O Product Backlog é a única fonte de trabalho do time. O Sprint Backlog contém os itens selecionados para a Sprint, mais o plano para entregá-los.
+---
+assunto: Engenharia de software
+fundamento: Scrum — Definição de Pronto
+dificuldade: 3
+enunciado: A Definição de Pronto (Definition of Done) no Scrum é
+A) a lista de funcionalidades do próximo trimestre.
+B) o relatório de custos de cada Sprint.
+C*) o estado do incremento que atende à qualidade.
+D) o plano de implantação em produção.
+E) a ata da reunião de retrospectiva.
+explicacao: A Definição de Pronto cria entendimento compartilhado sobre o que significa concluir o trabalho, e é compromisso do Incremento.
+---
+assunto: Engenharia de software
+fundamento: Scrum — duração da Sprint
+dificuldade: 2
+enunciado: De acordo com o Guia do Scrum, a Sprint tem duração máxima de
+A) uma semana.
+B) duas semanas.
+C) três semanas.
+D*) um mês.
+E) dois meses.
+explicacao: As Sprints têm duração fixa de no máximo um mês, e uma nova inicia imediatamente após o término da anterior.
+---
+assunto: Engenharia de software
+fundamento: Estimativas ágeis
+dificuldade: 2
+enunciado: O planning poker é uma técnica utilizada para
+A) priorizar os riscos do projeto.
+B) distribuir as tarefas entre os testadores.
+C) definir a arquitetura do sistema.
+D) avaliar o desempenho individual dos desenvolvedores.
+E*) estimar o esforço dos itens do backlog em equipe.
+explicacao: No planning poker, cada integrante escolhe uma carta com a estimativa em pontos, e as diferenças são discutidas até haver consenso.
+---
+assunto: Engenharia de software
+fundamento: Histórias de usuário
+dificuldade: 2
+enunciado: Uma história de usuário costuma ser escrita no formato
+A) diagrama de classes, com atributos e métodos.
+B*) como [perfil], quero [função], para [fim].
+C) tabela de decisão, com condições e ações.
+D) código em linguagem formal de especificação.
+E) fluxograma com todas as exceções do sistema.
+explicacao: A história descreve, em linguagem simples, quem precisa de quê e por quê, e serve de base para conversa e para critérios de aceitação.
+---
+assunto: DevOps e contêineres
+fundamento: DevOps — objetivo
+dificuldade: 2
+enunciado: A cultura DevOps busca principalmente
+A) separar as equipes de desenvolvimento e de operações.
+B) eliminar as ferramentas de automação.
+C*) integrar desenvolvimento e operações.
+D) reduzir as entregas a uma por ano.
+E) transferir a operação a um fornecedor.
+explicacao: O DevOps promove colaboração, automação e feedback contínuo, para entregar software com mais frequência e qualidade.
+---
+assunto: DevOps e contêineres
+fundamento: Entrega contínua e implantação contínua
+dificuldade: 3
+enunciado: A diferença entre entrega contínua e implantação contínua é que, na implantação contínua,
+A) o código só é integrado após a aprovação do cliente.
+B) não existem testes automatizados.
+C) cada versão é implantada manualmente.
+D*) toda alteração aprovada vai à produção sozinha.
+E) a produção é substituída pelo ambiente de testes.
+explicacao: Na entrega contínua o software está sempre pronto para ser publicado, e a publicação pode depender de aprovação manual. Na implantação contínua, a publicação é automática.
+---
+assunto: DevOps e contêineres
+fundamento: Infraestrutura como código
+dificuldade: 3
+enunciado: A infraestrutura como código (IaC) consiste em
+A) documentar manualmente a configuração dos servidores.
+B) escrever o código-fonte da aplicação em planilhas.
+C) comprar equipamentos por meio de contratos eletrônicos.
+D*) descrever a infraestrutura em arquivos versionados.
+E) restringir o acesso físico aos servidores.
+explicacao: Com a IaC, ferramentas como Terraform e Ansible criam e configuram ambientes de forma repetível, a partir de arquivos que ficam em controle de versão.
+---
+assunto: DevOps e contêineres
+fundamento: Docker — imagem e contêiner
+dificuldade: 2
+enunciado: No Docker, uma imagem é
+A) um contêiner em execução com processos ativos.
+B*) um modelo somente leitura para contêineres.
+C) uma máquina virtual completa com hipervisor.
+D) um arquivo de log da aplicação.
+E) um volume de dados persistente.
+explicacao: A imagem contém o sistema de arquivos e as dependências da aplicação, e o contêiner é uma instância em execução dessa imagem.
+---
+assunto: DevOps e contêineres
+fundamento: Kubernetes
+dificuldade: 3
+enunciado: O Kubernetes é uma plataforma utilizada para
+A) criar bancos de dados relacionais em memória.
+B) cifrar o tráfego entre contêineres.
+C) compilar aplicações escritas em Java.
+D) gerenciar versões do código-fonte.
+E*) orquestrar contêineres e recuperar falhas.
+explicacao: O Kubernetes automatiza a implantação, o escalonamento e a operação de aplicações em contêineres, e reinicia os que falham. A unidade básica de execução é o pod.

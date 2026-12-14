@@ -1,0 +1,761 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL 4 — cadeia de valor de serviço",
+    "dificuldade": 2,
+    "enunciado": "No ITIL 4, o sistema de valor de serviço (SVS) tem como componente central a",
+    "alternativas": [
+      "matriz de responsabilidades.",
+      "base de dados de gerência de mudanças.",
+      "árvore de decisão de incidentes.",
+      "pirâmide de acordos de nível.",
+      "cadeia de valor de serviço."
+    ],
+    "correta": 4,
+    "explicacao": "O SVS do ITIL 4 inclui princípios, governança, cadeia de valor de serviço, práticas e melhoria contínua. A cadeia de valor tem as atividades planejar, melhorar, engajar, projetar e fazer a transição, obter ou construir, e entregar e suportar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL 4 — incidente e problema",
+    "dificuldade": 2,
+    "enunciado": "No ITIL, o problema é definido como a",
+    "alternativas": [
+      "interrupção não planejada de um serviço.",
+      "solicitação de acesso feita por um usuário.",
+      "mudança aprovada pelo comitê.",
+      "causa de um ou mais incidentes.",
+      "redução da qualidade de um serviço contratado."
+    ],
+    "correta": 3,
+    "explicacao": "O incidente é a interrupção ou redução de qualidade. O problema é a causa dos incidentes, e seu tratamento busca a eliminação da causa raiz.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — requisição de serviço",
+    "dificuldade": 1,
+    "enunciado": "Uma requisição de serviço, no ITIL, corresponde a um pedido",
+    "alternativas": [
+      "de algo previsto no catálogo de serviços.",
+      "de correção de falha em produção.",
+      "de investigação de causa raiz.",
+      "de mudança emergencial no ambiente.",
+      "de auditoria externa."
+    ],
+    "correta": 0,
+    "explicacao": "Requisições são pedidos padronizados, como acesso, equipamento ou instalação, tratados por procedimentos conhecidos, ao contrário dos incidentes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — gerenciamento de mudanças",
+    "dificuldade": 3,
+    "enunciado": "No ITIL 4, a prática de habilitação de mudanças busca",
+    "alternativas": [
+      "impedir qualquer alteração em produção.",
+      "transferir as mudanças para o fornecedor.",
+      "maximizar mudanças bem-sucedidas.",
+      "registrar apenas as mudanças já concluídas.",
+      "reduzir o número de testes antes da implantação."
+    ],
+    "correta": 2,
+    "explicacao": "A prática classifica as mudanças em padrão, normal e emergencial, e define a autorização conforme o risco, de modo ágil e seguro.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — SLA, OLA e UC",
+    "dificuldade": 3,
+    "enunciado": "Um acordo de nível operacional (OLA) é firmado entre",
+    "alternativas": [
+      "a organização e seus clientes externos.",
+      "áreas internas da mesma organização de TI.",
+      "o fornecedor e a autoridade reguladora.",
+      "o gestor do contrato e os auditores.",
+      "os usuários finais e o provedor de nuvem."
+    ],
+    "correta": 1,
+    "explicacao": "O SLA é acordado com o cliente, o OLA, entre áreas internas, e o contrato de apoio (UC), com fornecedores externos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "COBIT 2019 — governança e gestão",
+    "dificuldade": 3,
+    "enunciado": "No COBIT 2019, a governança distingue-se da gestão porque a governança",
+    "alternativas": [
+      "executa as atividades operacionais diárias.",
+      "é conduzida pela equipe técnica de suporte.",
+      "trata apenas do orçamento anual de TI.",
+      "é opcional nas organizações públicas.",
+      "avalia e direciona, e a gestão opera."
+    ],
+    "correta": 4,
+    "explicacao": "O COBIT separa os domínios EDM (avaliar, dirigir e monitorar), de governança, e APO, BAI, DSS e MEA, de gestão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "COBIT 2019 — domínios de gestão",
+    "dificuldade": 3,
+    "enunciado": "No COBIT 2019, o domínio DSS (Deliver, Service and Support) trata",
+    "alternativas": [
+      "da entrega, do serviço e do suporte operacional.",
+      "do alinhamento estratégico e do planejamento.",
+      "da construção e aquisição de soluções.",
+      "da avaliação do desempenho e da conformidade.",
+      "da definição da estrutura de governança."
+    ],
+    "correta": 0,
+    "explicacao": "O DSS abrange operações, incidentes, continuidade e segurança. APO é alinhar, planejar e organizar, BAI é construir, adquirir e implementar, e MEA é monitorar e avaliar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gerenciamento de projetos — PMBOK",
+    "dificuldade": 2,
+    "enunciado": "Segundo o PMBOK, um projeto é um esforço",
+    "alternativas": [
+      "contínuo e repetitivo, sem data de término.",
+      "permanente, voltado à operação rotineira.",
+      "temporário, que cria um resultado único.",
+      "restrito a obras de engenharia.",
+      "sem escopo definido, ajustado ao longo do tempo."
+    ],
+    "correta": 2,
+    "explicacao": "Projeto é temporário e único. Operações são contínuas e repetitivas, e o projeto tem início e fim definidos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "PMBOK — estrutura analítica do projeto",
+    "dificuldade": 3,
+    "enunciado": "A estrutura analítica do projeto (EAP) consiste na",
+    "alternativas": [
+      "lista dos riscos priorizados do projeto.",
+      "matriz de comunicação com as partes interessadas.",
+      "agenda de reuniões do comitê gestor.",
+      "decomposição hierárquica do escopo em entregas.",
+      "tabela de custos por fornecedor."
+    ],
+    "correta": 3,
+    "explicacao": "A EAP divide o trabalho em pacotes de trabalho, e serve de base ao cronograma, aos custos e ao controle do escopo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "PMBOK — caminho crítico",
+    "dificuldade": 3,
+    "enunciado": "O caminho crítico de um projeto é a sequência de atividades",
+    "alternativas": [
+      "de menor custo no cronograma.",
+      "sem folga, que define o prazo mínimo.",
+      "com a maior folga entre todas.",
+      "executada por menos pessoas.",
+      "concluída antes das demais."
+    ],
+    "correta": 1,
+    "explicacao": "Atrasar uma atividade do caminho crítico atrasa o projeto, pois a folga delas é zero. O caminho é o mais longo da rede.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "PMBOK — gerenciamento de riscos",
+    "dificuldade": 3,
+    "enunciado": "Na resposta a um risco negativo, a estratégia de transferir significa",
+    "alternativas": [
+      "aceitar o impacto sem qualquer ação.",
+      "eliminar a causa do risco.",
+      "passar o impacto a terceiro.",
+      "reduzir a probabilidade por controles.",
+      "monitorar o risco só no encerramento."
+    ],
+    "correta": 2,
+    "explicacao": "As estratégias para ameaças são evitar, transferir, mitigar e aceitar. A transferência não elimina o risco, apenas muda o responsável pelo impacto.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Scrum — papéis",
+    "dificuldade": 2,
+    "enunciado": "No Scrum, a responsabilidade por ordenar o backlog do produto cabe ao",
+    "alternativas": [
+      "Scrum Master.",
+      "time de desenvolvimento.",
+      "gerente de projetos.",
+      "patrocinador.",
+      "Product Owner."
+    ],
+    "correta": 4,
+    "explicacao": "O Product Owner maximiza o valor do produto e gerencia o backlog. O Scrum Master cuida do processo, e os desenvolvedores constroem o incremento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Scrum — eventos",
+    "dificuldade": 2,
+    "enunciado": "A reunião em que o time inspeciona o incremento e adapta o backlog com as partes interessadas é a",
+    "alternativas": [
+      "reunião diária.",
+      "retrospectiva da sprint.",
+      "planejamento da sprint.",
+      "revisão da sprint.",
+      "refinamento do portfólio."
+    ],
+    "correta": 3,
+    "explicacao": "Na revisão, o time demonstra o incremento e colhe feedback. A retrospectiva trata da melhoria do processo da equipe.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Scrum — definição de pronto",
+    "dificuldade": 3,
+    "enunciado": "No Scrum, a definição de pronto (Definition of Done) é",
+    "alternativas": [
+      "o prazo final negociado com o cliente.",
+      "o conjunto de critérios de conclusão.",
+      "a lista de funcionalidades do produto.",
+      "a ata de aceite assinada pelo gestor.",
+      "o relatório final do projeto."
+    ],
+    "correta": 1,
+    "explicacao": "A DoD cria entendimento comum sobre o que significa concluído, e aplica-se a todos os itens do incremento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Kanban — limite de trabalho em progresso",
+    "dificuldade": 3,
+    "enunciado": "No Kanban, limitar o trabalho em progresso (WIP) serve para",
+    "alternativas": [
+      "evidenciar gargalos e acelerar o fluxo.",
+      "aumentar o número de tarefas em paralelo.",
+      "distribuir tarefas por prioridade política.",
+      "eliminar a necessidade de reuniões.",
+      "substituir o planejamento da equipe."
+    ],
+    "correta": 0,
+    "explicacao": "Ao limitar o que fica em andamento, a equipe termina antes de começar. Isso reduz a espera e o tempo de ciclo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Métodos ágeis — Manifesto",
+    "dificuldade": 2,
+    "enunciado": "Segundo o Manifesto Ágil, valoriza-se mais",
+    "alternativas": [
+      "o seguimento de um plano que a resposta a mudanças.",
+      "a documentação abrangente que o software funcionando.",
+      "os processos e ferramentas que os indivíduos e interações.",
+      "o software funcionando que a documentação abrangente.",
+      "a negociação de contratos que a colaboração com o cliente."
+    ],
+    "correta": 3,
+    "explicacao": "O Manifesto não rejeita os itens à direita, mas valora mais os da esquerda: indivíduos, software funcionando, colaboração e resposta a mudanças.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "BPM — BPMN",
+    "dificuldade": 2,
+    "enunciado": "A notação BPMN é utilizada para",
+    "alternativas": [
+      "projetar tabelas em bancos de dados.",
+      "representar o endereçamento de redes.",
+      "modelar processos em diagramas padronizados.",
+      "descrever classes de um sistema orientado a objetos.",
+      "planejar a capacidade de servidores."
+    ],
+    "correta": 2,
+    "explicacao": "A BPMN descreve fluxos de processos com eventos, atividades e portões (gateways), e é mantida pela OMG.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "BPM — ciclo de vida",
+    "dificuldade": 3,
+    "enunciado": "Na gestão de processos de negócio, a etapa que compara o desempenho real com o esperado e propõe melhorias é a",
+    "alternativas": [
+      "modelagem do estado atual.",
+      "definição da arquitetura corporativa.",
+      "contratação de fornecedores.",
+      "elaboração do manual de normas.",
+      "análise e melhoria do processo."
+    ],
+    "correta": 4,
+    "explicacao": "O ciclo costuma incluir mapear o processo atual, analisá-lo, redesenhá-lo, implantar e monitorar, e é contínuo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ISO/IEC 20000 — gestão de serviços",
+    "dificuldade": 3,
+    "enunciado": "A norma ISO/IEC 20000 estabelece requisitos para",
+    "alternativas": [
+      "a gestão de serviços de TI.",
+      "gestão da segurança da informação.",
+      "a gestão da qualidade em geral.",
+      "a avaliação da maturidade de software.",
+      "a continuidade de negócios."
+    ],
+    "correta": 0,
+    "explicacao": "A ISO/IEC 20000-1 especifica o sistema de gestão de serviços. A segurança é tratada na família ISO/IEC 27000, e a continuidade, na ISO 22301.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CMMI — níveis de maturidade",
+    "dificuldade": 3,
+    "enunciado": "No CMMI, o nível de maturidade 3 é chamado de",
+    "alternativas": [
+      "inicial.",
+      "definido.",
+      "gerenciado.",
+      "quantitativamente gerenciado.",
+      "em otimização."
+    ],
+    "correta": 1,
+    "explicacao": "Os níveis são 1 (inicial), 2 (gerenciado), 3 (definido), 4 (quantitativamente gerenciado) e 5 (em otimização).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "MPS.BR e qualidade de software",
+    "dificuldade": 3,
+    "enunciado": "O modelo MPS.BR, voltado à melhoria do processo de software, foi desenvolvido",
+    "alternativas": [
+      "pela Organização Internacional de Normalização.",
+      "pelo Software Engineering Institute, nos Estados Unidos.",
+      "por consórcio de bancos centrais.",
+      "pelo Project Management Institute.",
+      "com apoio da Softex, para a realidade brasileira."
+    ],
+    "correta": 4,
+    "explicacao": "O MPS.BR é coordenado pela Softex e baseado em normas internacionais, sendo voltado a empresas de diferentes portes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de riscos — ISO 31000",
+    "dificuldade": 3,
+    "enunciado": "Segundo a ISO 31000, o risco é o efeito da",
+    "alternativas": [
+      "probabilidade sobre os resultados passados.",
+      "incerteza sobre os objetivos.",
+      "falha técnica sobre o orçamento.",
+      "mudança sobre o cronograma.",
+      "auditoria sobre os controles."
+    ],
+    "correta": 1,
+    "explicacao": "A norma define risco como efeito da incerteza nos objetivos, que pode ser positivo, negativo ou ambos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de riscos — tratamento",
+    "dificuldade": 3,
+    "enunciado": "Quando a organização decide não iniciar a atividade que gera o risco, adota-se a resposta de",
+    "alternativas": [
+      "aceitar.",
+      "transferir.",
+      "mitigar.",
+      "evitar.",
+      "compartilhar."
+    ],
+    "correta": 3,
+    "explicacao": "Evitar significa eliminar a exposição ao risco, e não realizar a atividade. As demais respostas mantêm o risco em algum grau.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Plano Diretor de TI",
+    "dificuldade": 3,
+    "enunciado": "O plano diretor de tecnologia da informação (PDTI) é",
+    "alternativas": [
+      "a lista de equipamentos obsoletos para descarte.",
+      "o contrato padrão para compra de licenças.",
+      "instrumento de planejamento e gestão da TI.",
+      "o manual de uso dos sistemas pelos usuários.",
+      "o relatório de incidentes do período."
+    ],
+    "correta": 2,
+    "explicacao": "O PDTI alinha as ações de TI à estratégia da organização, com diagnóstico, necessidades, metas e plano de ações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Contratação de TI — fiscalização",
+    "dificuldade": 3,
+    "enunciado": "A fiscalização técnica do contrato de TI verifica, em especial,",
+    "alternativas": [
+      "a conformidade da entrega com os requisitos.",
+      "o valor do salário dos empregados da contratada.",
+      "a escolha dos subcontratados pela contratada.",
+      "o regime tributário da contratada.",
+      "a localização física da sede da contratada."
+    ],
+    "correta": 0,
+    "explicacao": "O fiscal técnico acompanha a execução e atesta o cumprimento dos requisitos, dos prazos e dos indicadores de nível de serviço previstos no contrato.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de portfólio de TI",
+    "dificuldade": 3,
+    "enunciado": "A gestão de portfólio de projetos de TI tem como foco",
+    "alternativas": [
+      "detalhar o cronograma de cada tarefa.",
+      "escrever o código dos sistemas.",
+      "priorizar projetos segundo a estratégia.",
+      "controlar o acesso físico aos datacenters.",
+      "executar os testes de aceitação."
+    ],
+    "correta": 2,
+    "explicacao": "O portfólio equilibra benefícios, riscos e recursos entre projetos, e orienta quais iniciar, manter ou encerrar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de ativos de TI",
+    "dificuldade": 2,
+    "enunciado": "A gerência de configuração e ativos de serviço mantém informações sobre",
+    "alternativas": [
+      "os itens de configuração e relações.",
+      "as metas individuais dos servidores.",
+      "o histórico de cursos da equipe.",
+      "as reuniões do comitê gestor.",
+      "as propostas dos fornecedores."
+    ],
+    "correta": 0,
+    "explicacao": "A base de dados de gerenciamento de configuração (CMDB) registra os itens de configuração, como servidores e aplicações, e suas dependências.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão da capacidade",
+    "dificuldade": 3,
+    "enunciado": "A gestão da capacidade de TI procura garantir que",
+    "alternativas": [
+      "todos os servidores operem sempre em carga máxima.",
+      "os recursos atendam à demanda, de forma econômica.",
+      "o orçamento seja gasto integralmente no exercício.",
+      "o número de usuários seja o menor possível.",
+      "a equipe de suporte trabalhe em turnos fixos."
+    ],
+    "correta": 1,
+    "explicacao": "A prática prevê a demanda e dimensiona recursos para atender aos níveis de serviço sem desperdício.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão da disponibilidade",
+    "dificuldade": 3,
+    "enunciado": "Um serviço que opera 24 horas por dia e ficou fora do ar por 7,2 horas em um mês de 720 horas teve disponibilidade de",
+    "alternativas": [
+      "90%.",
+      "98%.",
+      "98,5%.",
+      "99%.",
+      "99,9%."
+    ],
+    "correta": 3,
+    "explicacao": "A indisponibilidade foi de 7,2/720 = 1%, e a disponibilidade, 99%.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Indicadores — MTTR e MTBF",
+    "dificuldade": 3,
+    "enunciado": "O MTTR, em gestão de serviços, indica o tempo",
+    "alternativas": [
+      "médio entre falhas consecutivas.",
+      "máximo permitido para um chamado.",
+      "total de manutenção programada.",
+      "médio de resposta do usuário.",
+      "médio para reparar o serviço."
+    ],
+    "correta": 4,
+    "explicacao": "O MTTR é o tempo médio de reparo, e o MTBF é o tempo médio entre falhas. Disponibilidade pode ser estimada por MTBF/(MTBF+MTTR).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Balanced Scorecard",
+    "dificuldade": 3,
+    "enunciado": "Entre as quatro perspectivas clássicas do Balanced Scorecard, inclui-se a de",
+    "alternativas": [
+      "auditoria.",
+      "aprendizado e crescimento.",
+      "tecnologia.",
+      "conformidade.",
+      "infraestrutura."
+    ],
+    "correta": 1,
+    "explicacao": "As perspectivas são financeira, clientes, processos internos e aprendizado e crescimento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura corporativa — TOGAF",
+    "dificuldade": 3,
+    "enunciado": "O método de desenvolvimento da arquitetura (ADM) é parte do",
+    "alternativas": [
+      "TOGAF.",
+      "ITIL.",
+      "COBIT.",
+      "PMBOK.",
+      "CMMI."
+    ],
+    "correta": 0,
+    "explicacao": "O ADM do TOGAF é o ciclo para desenvolver a arquitetura corporativa, com fases como visão, negócio, sistemas de informação, tecnologia e implementação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão por competências e equipes de TI",
+    "dificuldade": 2,
+    "enunciado": "Uma matriz RACI é usada para",
+    "alternativas": [
+      "calcular a margem de lucro do projeto.",
+      "medir a disponibilidade dos servidores.",
+      "definir responsabilidades de cada papel.",
+      "planejar a capacidade de rede.",
+      "priorizar defeitos por gravidade."
+    ],
+    "correta": 2,
+    "explicacao": "A RACI atribui, a cada atividade, quem é responsável (R), quem responde pelo resultado (A), quem é consultado (C) e quem é informado (I).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

@@ -1,0 +1,784 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelagem — cardinalidade",
+    "dificuldade": 2,
+    "enunciado": "Em um modelo entidade-relacionamento, a cardinalidade N:N entre duas entidades é implementada, no modelo relacional, por meio de",
+    "alternativas": [
+      "uma coluna extra em uma das tabelas envolvidas.",
+      "a fusão das duas entidades em uma só tabela.",
+      "um índice composto criado nas duas tabelas.",
+      "uma visão materializada com os dois conjuntos.",
+      "uma tabela associativa com as chaves das duas."
+    ],
+    "correta": 4,
+    "explicacao": "O relacionamento muitos-para-muitos gera uma tabela intermediária, cuja chave é composta pelas chaves estrangeiras das duas entidades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Normalização — 1FN",
+    "dificuldade": 2,
+    "enunciado": "Uma tabela está na primeira forma normal (1FN) quando",
+    "alternativas": [
+      "não possui dependências transitivas entre as colunas.",
+      "todos os atributos dependem da chave inteira.",
+      "os atributos são atômicos.",
+      "possui duas chaves candidatas distintas.",
+      "não tem chaves estrangeiras declaradas."
+    ],
+    "correta": 2,
+    "explicacao": "A 1FN exige valores atômicos. A 2FN elimina dependências parciais da chave, e a 3FN, as dependências transitivas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Normalização — 2FN",
+    "dificuldade": 3,
+    "enunciado": "A segunda forma normal (2FN) busca eliminar",
+    "alternativas": [
+      "dependências parciais da chave.",
+      "valores nulos nas colunas da tabela.",
+      "tabelas com mais de cem colunas.",
+      "grupos de valores repetidos em uma coluna.",
+      "índices redundantes sobre a chave primária da tabela."
+    ],
+    "correta": 0,
+    "explicacao": "Na 2FN, todo atributo não chave deve depender da chave inteira, e não apenas de parte dela. Isso importa quando a chave é composta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Normalização — 3FN",
+    "dificuldade": 3,
+    "enunciado": "Uma tabela viola a terceira forma normal (3FN) quando",
+    "alternativas": [
+      "todos os atributos dependem só da chave primária.",
+      "a chave primária é composta por duas colunas.",
+      "há uma chave estrangeira apontando para outra tabela.",
+      "um atributo não chave depende de outro.",
+      "existe mais de uma linha com o mesmo nome."
+    ],
+    "correta": 3,
+    "explicacao": "A dependência transitiva, em que um atributo não chave determina outro, viola a 3FN. A solução é separar o atributo em outra tabela.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — GROUP BY e HAVING",
+    "dificuldade": 2,
+    "enunciado": "Em SQL, a cláusula HAVING é usada para",
+    "alternativas": [
+      "filtrar linhas antes do agrupamento.",
+      "filtrar grupos depois da agregação.",
+      "ordenar o resultado final.",
+      "limitar o número de linhas devolvidas.",
+      "criar um alias para as colunas."
+    ],
+    "correta": 1,
+    "explicacao": "O WHERE filtra linhas antes do GROUP BY, e o HAVING filtra os grupos, em geral com funções de agregação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — LIKE",
+    "dificuldade": 1,
+    "enunciado": "Em SQL, a condição nome LIKE 'Ma%' retorna os registros cujo nome",
+    "alternativas": [
+      "termine com as letras Ma.",
+      "contenha exatamente duas letras.",
+      "seja igual a Ma, sem variações.",
+      "não contenha as letras Ma.",
+      "comece com as letras Ma."
+    ],
+    "correta": 4,
+    "explicacao": "O curinga % substitui qualquer sequência de caracteres. Assim, 'Ma%' casa com nomes que começam por Ma.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — valores nulos",
+    "dificuldade": 2,
+    "enunciado": "Em SQL, para testar se uma coluna está sem valor, usa-se",
+    "alternativas": [
+      "coluna = NULL.",
+      "coluna == NULL.",
+      "coluna IS NULL.",
+      "coluna = ''.",
+      "coluna LIKE NULL."
+    ],
+    "correta": 2,
+    "explicacao": "O NULL representa ausência de valor, e comparações com = resultam em desconhecido. O teste correto é IS NULL.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — UNION",
+    "dificuldade": 3,
+    "enunciado": "O operador UNION, em SQL, combina o resultado de duas consultas",
+    "alternativas": [
+      "mantendo todas as linhas, inclusive as duplicadas.",
+      "devolvendo só as linhas presentes nas duas.",
+      "devolvendo só as linhas presentes na primeira.",
+      "eliminando as linhas duplicadas do resultado.",
+      "multiplicando as linhas entre si."
+    ],
+    "correta": 3,
+    "explicacao": "O UNION remove duplicatas. O UNION ALL as mantém, e é mais rápido. O INTERSECT retorna as comuns.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — views",
+    "dificuldade": 2,
+    "enunciado": "Uma visão (view) em um banco relacional é",
+    "alternativas": [
+      "uma consulta armazenada como tabela.",
+      "uma cópia física da tabela original.",
+      "um índice criado sobre uma coluna.",
+      "um backup agendado do banco.",
+      "uma transação de longa duração."
+    ],
+    "correta": 0,
+    "explicacao": "A view guarda a definição da consulta, e pode simplificar o acesso e restringir colunas. A visão materializada, por sua vez, armazena os dados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — stored procedures e triggers",
+    "dificuldade": 3,
+    "enunciado": "Uma trigger (gatilho) é um objeto do banco que",
+    "alternativas": [
+      "só roda quando o administrador a chama.",
+      "dispara sozinho em resposta a um evento.",
+      "armazena os dados da tabela em arquivo.",
+      "controla o acesso de usuários à rede.",
+      "cria cópias de segurança diárias."
+    ],
+    "correta": 1,
+    "explicacao": "A trigger dispara em inserções, atualizações ou exclusões, e é útil em auditoria e regras de integridade, mas pode ocultar lógica.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Concorrência — bloqueios",
+    "dificuldade": 3,
+    "enunciado": "Um deadlock em um banco de dados ocorre quando",
+    "alternativas": [
+      "o servidor reinicia durante uma consulta.",
+      "duas transações esperam uma à outra.",
+      "o disco fica sem espaço livre.",
+      "uma consulta demora mais que o esperado.",
+      "o índice precisa ser reconstruído."
+    ],
+    "correta": 1,
+    "explicacao": "No deadlock, cada transação detém um recurso de que a outra precisa. O SGBD detecta o ciclo e aborta uma delas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backup de banco de dados",
+    "dificuldade": 3,
+    "enunciado": "O arquivo de log de transações de um SGBD é usado principalmente para",
+    "alternativas": [
+      "recuperar o banco após falhas.",
+      "guardar os dados em formato legível.",
+      "listar os usuários conectados.",
+      "armazenar as senhas de forma cifrada.",
+      "registrar as consultas de relatórios."
+    ],
+    "correta": 0,
+    "explicacao": "O log registra as alterações antes da gravação definitiva (write-ahead logging), o que garante durabilidade e permite recuperação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Teorema CAP",
+    "dificuldade": 3,
+    "enunciado": "O teorema CAP afirma que, em um sistema distribuído sob partição de rede, é preciso escolher entre",
+    "alternativas": [
+      "velocidade e custo.",
+      "segurança e usabilidade.",
+      "escalabilidade e portabilidade.",
+      "criptografia e desempenho.",
+      "consistência e disponibilidade."
+    ],
+    "correta": 4,
+    "explicacao": "Sob partição, o sistema não pode garantir ao mesmo tempo consistência e disponibilidade. Sistemas AP priorizam disponibilidade, e CP, consistência.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Orientação a objetos — encapsulamento",
+    "dificuldade": 2,
+    "enunciado": "O encapsulamento, na orientação a objetos, consiste em",
+    "alternativas": [
+      "criar uma classe a partir de outra.",
+      "usar o mesmo método com formas diferentes.",
+      "ocultar o estado interno do objeto.",
+      "converter um objeto em outro tipo.",
+      "copiar um objeto para outra variável."
+    ],
+    "correta": 2,
+    "explicacao": "Atributos ficam privados e são acessados por métodos. A herança deriva classes, e o polimorfismo permite comportamentos distintos para a mesma mensagem.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Orientação a objetos — polimorfismo",
+    "dificuldade": 2,
+    "enunciado": "O polimorfismo permite que",
+    "alternativas": [
+      "uma classe tenha um único objeto.",
+      "um objeto seja criado sem classe.",
+      "os atributos fiquem sempre públicos.",
+      "classes distintas respondam à mesma chamada de modos diversos.",
+      "o código seja executado sem compilação prévia."
+    ],
+    "correta": 3,
+    "explicacao": "Via sobrescrita e interfaces, a chamada de um método produz comportamento específico do tipo real do objeto.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Orientação a objetos — classe abstrata",
+    "dificuldade": 2,
+    "enunciado": "Uma classe abstrata, em Java,",
+    "alternativas": [
+      "não pode ter métodos implementados.",
+      "só pode ter atributos estáticos.",
+      "não pode ser instanciada.",
+      "é sempre final.",
+      "substitui o uso de interfaces."
+    ],
+    "correta": 2,
+    "explicacao": "A classe abstrata serve de base para subclasses e pode ter métodos abstratos e concretos, mas não gera objetos por si.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SOLID — responsabilidade única",
+    "dificuldade": 3,
+    "enunciado": "O princípio da responsabilidade única (SRP) estabelece que uma classe deve",
+    "alternativas": [
+      "herdar de uma única superclasse.",
+      "ter apenas um motivo para mudar.",
+      "conter um único método público.",
+      "ser usada em um único módulo.",
+      "possuir somente um atributo."
+    ],
+    "correta": 1,
+    "explicacao": "O SRP é o S do SOLID, e uma classe coesa é mais fácil de entender, testar e manter.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SOLID — inversão de dependência",
+    "dificuldade": 3,
+    "enunciado": "O princípio da inversão de dependência recomenda que os módulos de alto nível dependam",
+    "alternativas": [
+      "dos módulos de baixo nível diretamente.",
+      "apenas de classes finais.",
+      "de bibliotecas de terceiros.",
+      "de abstrações, e não de classes concretas.",
+      "do banco de dados em uso."
+    ],
+    "correta": 3,
+    "explicacao": "O DIP desacopla as camadas, e facilita a troca de implementações e os testes com dublês. A injeção de dependência é uma técnica para aplicá-lo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SOLID — Liskov",
+    "dificuldade": 3,
+    "enunciado": "O princípio de substituição de Liskov afirma que",
+    "alternativas": [
+      "uma classe não pode ter subclasses.",
+      "as interfaces devem ter muitos métodos.",
+      "as classes devem ser abertas para modificação.",
+      "os atributos devem ser sempre estáticos.",
+      "subtipos possam substituir seus tipos base."
+    ],
+    "correta": 4,
+    "explicacao": "Uma subclasse deve respeitar o contrato da superclasse. Violações indicam hierarquias mal modeladas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "APIs REST — verbos HTTP",
+    "dificuldade": 2,
+    "enunciado": "Em uma API REST, o verbo HTTP usado, por convenção, para criar um novo recurso é o",
+    "alternativas": [
+      "POST.",
+      "GET.",
+      "DELETE.",
+      "HEAD.",
+      "OPTIONS."
+    ],
+    "correta": 0,
+    "explicacao": "O GET lê, o POST cria, o PUT substitui, o PATCH altera parcialmente e o DELETE remove.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "APIs REST — códigos de status",
+    "dificuldade": 2,
+    "enunciado": "O código de status HTTP 404 indica que",
+    "alternativas": [
+      "o recurso não foi encontrado.",
+      "a requisição foi bem-sucedida.",
+      "o servidor sofreu um erro interno.",
+      "o cliente não está autenticado.",
+      "o recurso foi movido em definitivo."
+    ],
+    "correta": 0,
+    "explicacao": "A família 4xx indica erro do cliente. O 401 é falta de autenticação, o 403, proibido, e o 500, erro interno do servidor.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "APIs REST — códigos de status",
+    "dificuldade": 3,
+    "enunciado": "O código HTTP 201 é retornado, em geral, quando",
+    "alternativas": [
+      "a requisição é redirecionada.",
+      "um recurso é criado com sucesso.",
+      "não há conteúdo a devolver.",
+      "o acesso é proibido.",
+      "o servidor está indisponível."
+    ],
+    "correta": 1,
+    "explicacao": "O 201 (Created) confirma a criação. O 204 indica sucesso sem conteúdo, e o 200, sucesso geral.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "APIs REST — statelessness",
+    "dificuldade": 3,
+    "enunciado": "A restrição stateless da arquitetura REST significa que",
+    "alternativas": [
+      "o servidor guarda a sessão de cada cliente.",
+      "as requisições dependem da anterior.",
+      "os dados nunca são armazenados.",
+      "cada requisição traga o necessário.",
+      "a API não pode usar autenticação."
+    ],
+    "correta": 3,
+    "explicacao": "Sem estado de sessão no servidor, a aplicação escala melhor, pois qualquer instância pode atender qualquer requisição.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTTP — cabeçalhos e cookies",
+    "dificuldade": 3,
+    "enunciado": "O atributo HttpOnly em um cookie tem como efeito",
+    "alternativas": [
+      "impedir o envio do cookie por HTTPS.",
+      "fazer o cookie expirar ao fechar a página.",
+      "permitir o acesso ao cookie por qualquer script.",
+      "compartilhar o cookie entre domínios.",
+      "impedir que scripts leiam o cookie."
+    ],
+    "correta": 4,
+    "explicacao": "O HttpOnly reduz o impacto de XSS no roubo de sessão. O Secure restringe ao HTTPS, e o SameSite limita o envio entre sites.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTTP/2 e HTTP/3",
+    "dificuldade": 3,
+    "enunciado": "Uma vantagem do HTTP/2 sobre o HTTP/1.1 é",
+    "alternativas": [
+      "usar somente conexões sem criptografia.",
+      "enviar uma requisição por conexão, sempre.",
+      "multiplexar requisições numa conexão.",
+      "dispensar o uso do TCP e do UDP.",
+      "eliminar o uso de cabeçalhos."
+    ],
+    "correta": 2,
+    "explicacao": "O HTTP/2 tem multiplexação, compressão de cabeçalhos e priorização. O HTTP/3 usa o QUIC, sobre UDP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTML5 — semântica",
+    "dificuldade": 1,
+    "enunciado": "Em HTML5, a marcação semântica adequada para o menu principal de navegação é a tag",
+    "alternativas": [
+      "<nav>.",
+      "<div>.",
+      "<section>.",
+      "<article>.",
+      "<aside>."
+    ],
+    "correta": 0,
+    "explicacao": "Tags semânticas, como nav, header, main e footer, melhoram a acessibilidade e a indexação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CSS — seletores",
+    "dificuldade": 2,
+    "enunciado": "Em CSS, o seletor .alerta aplica o estilo aos elementos",
+    "alternativas": [
+      "com o identificador alerta.",
+      "chamados alerta.",
+      "filhos diretos de alerta.",
+      "da classe alerta.",
+      "que seguem o elemento alerta."
+    ],
+    "correta": 3,
+    "explicacao": "O ponto indica classe, e o # indica identificador. O nome de elemento é escrito sem prefixo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Acessibilidade — WCAG",
+    "dificuldade": 2,
+    "enunciado": "Para tornar uma imagem acessível a leitores de tela, deve-se incluir",
+    "alternativas": [
+      "uma imagem de maior resolução.",
+      "um texto alternativo.",
+      "um tamanho fixo em pixels.",
+      "um efeito de animação.",
+      "uma cor de fundo contrastante."
+    ],
+    "correta": 1,
+    "explicacao": "O atributo alt descreve o conteúdo da imagem, o que atende ao princípio da perceptibilidade das WCAG.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JavaScript — promessas",
+    "dificuldade": 3,
+    "enunciado": "Em JavaScript, uma Promise representa",
+    "alternativas": [
+      "uma variável que nunca muda de valor.",
+      "um laço executado em paralelo pelo navegador.",
+      "o resultado futuro de uma operação assíncrona.",
+      "uma função sempre executada de forma síncrona.",
+      "um objeto que armazena cookies."
+    ],
+    "correta": 2,
+    "explicacao": "A Promise pode estar pendente, cumprida ou rejeitada, e async/await oferece sintaxe mais simples para usá-la.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JavaScript — escopo",
+    "dificuldade": 3,
+    "enunciado": "Em JavaScript, uma variável declarada com let",
+    "alternativas": [
+      "é sempre global.",
+      "não pode receber novo valor.",
+      "pode ser redeclarada no mesmo bloco.",
+      "existe antes da declaração, com valor definido.",
+      "tem escopo de bloco."
+    ],
+    "correta": 4,
+    "explicacao": "O let tem escopo de bloco e permite reatribuição. O const impede a reatribuição, e o var tem escopo de função.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — coleções",
+    "dificuldade": 2,
+    "enunciado": "Em Java, a interface Set caracteriza-se por",
+    "alternativas": [
+      "permitir elementos repetidos na coleção.",
+      "não admitir elementos duplicados.",
+      "manter a ordem por índice.",
+      "associar chaves a valores.",
+      "funcionar apenas como fila."
+    ],
+    "correta": 1,
+    "explicacao": "O Set modela conjuntos sem duplicatas. A List permite repetidos com índice, e o Map associa chaves a valores.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — tratamento de exceções",
+    "dificuldade": 2,
+    "enunciado": "Em Java, o bloco finally é executado",
+    "alternativas": [
+      "apenas quando não ocorre exceção.",
+      "apenas quando ocorre exceção.",
+      "somente se houver um bloco catch.",
+      "em geral, ao final, com ou sem exceção.",
+      "uma única vez por execução do programa."
+    ],
+    "correta": 3,
+    "explicacao": "O finally é usado para liberar recursos, como arquivos e conexões, e o try-with-resources automatiza esse fechamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Java — interface",
+    "dificuldade": 2,
+    "enunciado": "Em Java, uma classe pode",
+    "alternativas": [
+      "estender várias classes.",
+      "implementar uma única interface.",
+      "estender uma classe e implementar interfaces.",
+      "herdar somente de interfaces.",
+      "ser abstrata e final ao mesmo tempo, sempre."
+    ],
+    "correta": 2,
+    "explicacao": "Java tem herança simples de classes, e a implementação de várias interfaces permite múltiplos tipos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Spring — injeção de dependência",
+    "dificuldade": 3,
+    "enunciado": "Em frameworks como o Spring, a injeção de dependência consiste em",
+    "alternativas": [
+      "o próprio objeto criar todas as suas dependências.",
+      "copiar as classes de um projeto para outro.",
+      "acessar o banco por meio de variáveis globais.",
+      "compilar o código em tempo de execução.",
+      "o contêiner fornecer ao objeto suas dependências."
+    ],
+    "correta": 4,
+    "explicacao": "A injeção inverte o controle de criação das dependências, e reduz o acoplamento e facilita os testes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

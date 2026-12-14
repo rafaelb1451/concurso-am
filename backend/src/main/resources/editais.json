@@ -317,5 +317,27 @@
     "escolaridade": "MEDIO_SUPERIOR",
     "uf": "AM",
     "situacao": "A_CONFIRMAR"
+  },
+  {
+    "certame": "DPE-AM-TI",
+    "titulo": "Defensoria Pública do Amazonas — Cargos de Tecnologia da Informação",
+    "orgao": "Defensoria Pública do Amazonas",
+    "cargo": "Analista em Gestão Especializado – TI e Assistente Técnico de TI",
+    "banca": "FCC",
+    "area": "TRIBUNAIS",
+    "escolaridade": "MEDIO_SUPERIOR",
+    "uf": "AM",
+    "situacao": "A_CONFIRMAR"
+  },
+  {
+    "certame": "TRF4-TI",
+    "titulo": "Tribunal Regional Federal da 4ª Região — Apoio Especializado/Tecnologia da Informação",
+    "orgao": "Tribunal Regional Federal da 4ª Região",
+    "cargo": "Analista e Técnico Judiciário — Apoio Especializado/TI",
+    "banca": "FCC",
+    "area": "TRIBUNAIS",
+    "escolaridade": "MEDIO_SUPERIOR",
+    "uf": null,
+    "situacao": "A_CONFIRMAR"
   }
 ]

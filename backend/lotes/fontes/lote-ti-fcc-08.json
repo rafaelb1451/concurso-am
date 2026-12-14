@@ -1,0 +1,830 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Engenharia de requisitos — requisito funcional",
+    "dificuldade": 1,
+    "enunciado": "Um exemplo de requisito funcional de um sistema de protocolo é",
+    "alternativas": [
+      "o sistema deve estar disponível em 99,9% do tempo.",
+      "o sistema deve responder em menos de dois segundos.",
+      "o sistema deve permitir o cadastro de processos.",
+      "o sistema deve seguir o padrão visual do órgão.",
+      "o sistema deve ser executado em qualquer navegador."
+    ],
+    "correta": 2,
+    "explicacao": "Requisito funcional descreve o que o sistema faz, como cadastrar processos. Disponibilidade, desempenho, padrão visual e compatibilidade são requisitos não funcionais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Engenharia de requisitos — validação",
+    "dificuldade": 2,
+    "enunciado": "A validação de requisitos tem como objetivo principal verificar se os requisitos",
+    "alternativas": [
+      "estão escritos em linguagem de programação.",
+      "foram implementados no código-fonte.",
+      "estão ordenados por ordem alfabética.",
+      "podem ser medidos pelo tempo de execução.",
+      "refletem o que o cliente necessita."
+    ],
+    "correta": 4,
+    "explicacao": "A validação confirma que os requisitos definem o sistema que o cliente quer, e usa revisões, protótipos e inspeções. Verificar a implementação é papel dos testes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Engenharia de requisitos — rastreabilidade",
+    "dificuldade": 2,
+    "enunciado": "A matriz de rastreabilidade de requisitos permite",
+    "alternativas": [
+      "estimar o esforço em pontos de função.",
+      "medir o desempenho do sistema em produção.",
+      "registrar os usuários que acessam o sistema.",
+      "acompanhar cada requisito até o código.",
+      "comparar o custo dos fornecedores do projeto."
+    ],
+    "correta": 3,
+    "explicacao": "A rastreabilidade liga o requisito às suas origens e aos artefatos derivados, o que facilita avaliar o impacto de mudanças e verificar a cobertura de testes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Engenharia de requisitos — técnicas de elicitação",
+    "dificuldade": 2,
+    "enunciado": "Entre as técnicas de elicitação de requisitos, a que consiste em observar os usuários em seu ambiente de trabalho é a",
+    "alternativas": [
+      "etnografia.",
+      "prototipação.",
+      "brainstorming.",
+      "análise documental.",
+      "workshop de requisitos."
+    ],
+    "correta": 0,
+    "explicacao": "A etnografia observa o trabalho real das pessoas, o que revela requisitos que elas não conseguem expressar em entrevistas. As demais técnicas usam protótipos, geração de ideias, documentos ou reuniões.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — diagrama de classes",
+    "dificuldade": 2,
+    "enunciado": "Na UML, o diagrama de classes é utilizado para representar",
+    "alternativas": [
+      "a troca de mensagens entre objetos ao longo do tempo.",
+      "a estrutura estática, com classes e relações.",
+      "o fluxo de controle entre atividades de um processo.",
+      "a distribuição dos componentes físicos nos servidores.",
+      "as interações entre os atores e o sistema."
+    ],
+    "correta": 1,
+    "explicacao": "O diagrama de classes mostra classes, atributos, operações e associações. As trocas de mensagens aparecem no diagrama de sequência, e o fluxo de atividades, no diagrama de atividades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — relacionamentos",
+    "dificuldade": 3,
+    "enunciado": "Na UML, a relação em que o objeto parte não existe sem o objeto todo, como o item e o pedido, é chamada de",
+    "alternativas": [
+      "composição.",
+      "associação simples.",
+      "agregação.",
+      "dependência.",
+      "generalização."
+    ],
+    "correta": 0,
+    "explicacao": "Na composição, a parte depende do ciclo de vida do todo. Na agregação, a parte pode existir de forma independente, e a generalização representa herança.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — diagrama de sequência",
+    "dificuldade": 2,
+    "enunciado": "O diagrama de sequência da UML destaca",
+    "alternativas": [
+      "a estrutura de pacotes do sistema.",
+      "a ordem das mensagens entre objetos.",
+      "as classes e seus atributos privados.",
+      "os estados possíveis de um objeto.",
+      "a implantação dos artefatos nos nós físicos."
+    ],
+    "correta": 1,
+    "explicacao": "O diagrama de sequência mostra linhas de vida e mensagens em ordem cronológica. Os estados de um objeto aparecem no diagrama de máquina de estados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — diagrama de atividades",
+    "dificuldade": 2,
+    "enunciado": "O diagrama de atividades da UML é indicado para modelar",
+    "alternativas": [
+      "a hierarquia entre as classes do domínio.",
+      "a divisão do código em módulos físicos.",
+      "os atributos de cada entidade do banco.",
+      "as dependências entre bibliotecas.",
+      "o fluxo de ações de um processo."
+    ],
+    "correta": 4,
+    "explicacao": "O diagrama de atividades representa fluxos de trabalho, com decisões, bifurcações e junções, e é semelhante a um fluxograma.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — casos de uso",
+    "dificuldade": 3,
+    "enunciado": "Em um diagrama de casos de uso, o relacionamento <<include>> indica que",
+    "alternativas": [
+      "um caso de uso substitui o outro em tempo de execução.",
+      "o ator herda os privilégios de outro ator.",
+      "um caso de uso sempre inclui outro.",
+      "o caso de uso só ocorre se houver erro.",
+      "dois atores se comunicam diretamente."
+    ],
+    "correta": 2,
+    "explicacao": "O include representa comportamento obrigatório reutilizado, como autenticar. O extend representa comportamento opcional, que ocorre sob certa condição.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — níveis",
+    "dificuldade": 2,
+    "enunciado": "O teste que verifica a interação entre módulos já testados individualmente é o teste de",
+    "alternativas": [
+      "unidade.",
+      "aceitação.",
+      "regressão.",
+      "integração.",
+      "desempenho."
+    ],
+    "correta": 3,
+    "explicacao": "O teste de integração verifica as interfaces e a comunicação entre componentes. Teste de unidade testa componentes isolados, e o de aceitação valida o sistema com o usuário.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — caixa-branca e caixa-preta",
+    "dificuldade": 2,
+    "enunciado": "No teste de caixa-preta, os casos de teste são elaborados com base",
+    "alternativas": [
+      "na estrutura interna e nos caminhos do código.",
+      "na complexidade ciclomática do módulo.",
+      "na cobertura de comandos e de desvios.",
+      "no número de linhas de cada função.",
+      "na especificação, e não no código."
+    ],
+    "correta": 4,
+    "explicacao": "A caixa-preta trata o sistema como uma caixa fechada, e testa entradas e saídas segundo os requisitos. A caixa-branca usa o código e mede a cobertura.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — técnicas de caixa-preta",
+    "dificuldade": 3,
+    "enunciado": "A técnica que divide as entradas em grupos que se espera tratados da mesma forma, testando um representante de cada, é a",
+    "alternativas": [
+      "análise de valor limite.",
+      "cobertura de decisão.",
+      "teste de mutação.",
+      "classes de equivalência.",
+      "teste exploratório."
+    ],
+    "correta": 3,
+    "explicacao": "Na partição em classes de equivalência, basta testar um valor de cada classe. A análise de valor limite complementa a técnica, ao testar os limites das classes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — complexidade ciclomática",
+    "dificuldade": 3,
+    "enunciado": "A complexidade ciclomática de um módulo é uma métrica que indica",
+    "alternativas": [
+      "o número de linhas de código do módulo.",
+      "o número de caminhos independentes.",
+      "o tempo de execução do módulo.",
+      "a quantidade de classes do sistema.",
+      "o consumo de memória do programa."
+    ],
+    "correta": 1,
+    "explicacao": "Proposta por McCabe, ela mede a complexidade do fluxo de controle e orienta o número mínimo de casos de teste de caixa-branca.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — TDD",
+    "dificuldade": 2,
+    "enunciado": "No desenvolvimento orientado a testes (TDD), o ciclo básico é",
+    "alternativas": [
+      "escrever teste que falha, passar e refatorar.",
+      "codificar, testar e documentar o sistema.",
+      "projetar, codificar, testar e implantar o sistema.",
+      "refatorar, implantar e testar o código.",
+      "testar, documentar e arquivar o projeto."
+    ],
+    "correta": 0,
+    "explicacao": "No TDD o teste é escrito antes do código: vermelho (falha), verde (passa) e refatorar, o que melhora o projeto com a rede de segurança dos testes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — teste de aceitação",
+    "dificuldade": 1,
+    "enunciado": "O teste de aceitação tem como finalidade",
+    "alternativas": [
+      "encontrar erros de sintaxe no código.",
+      "medir a cobertura de comandos.",
+      "validar o sistema com o cliente.",
+      "verificar o consumo de memória.",
+      "comparar o desempenho de dois compiladores."
+    ],
+    "correta": 2,
+    "explicacao": "O teste de aceitação confirma que o sistema atende às necessidades do negócio e é executado pelo cliente ou por seus representantes, antes da entrega.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Qualidade de software — ISO/IEC 25010",
+    "dificuldade": 3,
+    "enunciado": "Entre as características de qualidade do produto, segundo a ISO/IEC 25010, NÃO está a",
+    "alternativas": [
+      "adequação funcional.",
+      "eficiência de desempenho.",
+      "manutenibilidade.",
+      "lucratividade.",
+      "segurança."
+    ],
+    "correta": 3,
+    "explicacao": "A ISO/IEC 25010 lista adequação funcional, eficiência de desempenho, compatibilidade, usabilidade, confiabilidade, segurança, manutenibilidade e portabilidade. Lucratividade não é característica de qualidade do produto.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Métricas — pontos de função",
+    "dificuldade": 2,
+    "enunciado": "A análise de pontos de função mede o tamanho do software com base",
+    "alternativas": [
+      "nas funcionalidades entregues.",
+      "no número de linhas de código escritas.",
+      "no número de programadores da equipe.",
+      "no tempo gasto em cada tarefa.",
+      "no número de classes do projeto."
+    ],
+    "correta": 0,
+    "explicacao": "A análise de pontos de função mede o tamanho funcional pela perspectiva do usuário, e é independente de linguagem e de tecnologia.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Métricas — pontos de função",
+    "dificuldade": 3,
+    "enunciado": "Entre as funções de dados da análise de pontos de função, estão",
+    "alternativas": [
+      "entradas externas e saídas externas.",
+      "consultas externas e entradas externas.",
+      "classes e métodos.",
+      "casos de uso e atores.",
+      "arquivos lógicos internos e externos."
+    ],
+    "correta": 4,
+    "explicacao": "As funções de dados são ALI (arquivo lógico interno) e AIE (arquivo de interface externa). Entradas, saídas e consultas externas são funções transacionais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Manutenção de software — refatoração",
+    "dificuldade": 2,
+    "enunciado": "A refatoração de código consiste em",
+    "alternativas": [
+      "acrescentar novas funcionalidades ao sistema.",
+      "melhorar o código sem mudar o comportamento.",
+      "reescrever o sistema em outra linguagem.",
+      "corrigir falhas de segurança apenas.",
+      "remover os testes automatizados."
+    ],
+    "correta": 1,
+    "explicacao": "A refatoração melhora a legibilidade e a manutenibilidade sem mudar o comportamento observável, e deve ser feita com apoio de testes automatizados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Manutenção de software — tipos",
+    "dificuldade": 3,
+    "enunciado": "A manutenção realizada para adaptar o software a mudanças no ambiente, como novo sistema operacional, é a manutenção",
+    "alternativas": [
+      "corretiva.",
+      "preventiva.",
+      "adaptativa.",
+      "evolutiva.",
+      "perfectiva."
+    ],
+    "correta": 2,
+    "explicacao": "A manutenção adaptativa responde a mudanças no ambiente. A corretiva corrige defeitos, a evolutiva ou perfectiva acrescenta ou melhora funcionalidades, e a preventiva reduz problemas futuros.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gerência de configuração — controle de versão",
+    "dificuldade": 1,
+    "enunciado": "Um sistema de controle de versão, como o Git, permite",
+    "alternativas": [
+      "registrar o histórico e trabalhar com ramos.",
+      "apenas fazer cópias de segurança de arquivos binários.",
+      "executar testes de desempenho automaticamente.",
+      "criptografar o código-fonte armazenado.",
+      "compilar o código para diferentes arquiteturas."
+    ],
+    "correta": 0,
+    "explicacao": "O controle de versão guarda o histórico, permite reverter alterações, criar ramos (branches) e mesclar o trabalho de várias pessoas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Git — comandos",
+    "dificuldade": 2,
+    "enunciado": "No Git, o comando que cria um novo registro (commit) das alterações previamente adicionadas à área de preparação é o",
+    "alternativas": [
+      "git push.",
+      "git pull.",
+      "git clone.",
+      "git commit.",
+      "git add."
+    ],
+    "correta": 3,
+    "explicacao": "O git commit grava as alterações da área de preparação no repositório local. O git add as inclui na área, o git push envia ao remoto, o git pull traz as alterações do remoto e o git clone copia o repositório.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Git — merge e rebase",
+    "dificuldade": 3,
+    "enunciado": "No Git, o comando git merge tem como função",
+    "alternativas": [
+      "apagar um ramo do repositório remoto.",
+      "desfazer o último commit publicado.",
+      "integrar as alterações de um ramo em outro.",
+      "listar os arquivos ignorados pelo repositório.",
+      "renomear o ramo atual do repositório."
+    ],
+    "correta": 2,
+    "explicacao": "O merge une o histórico de dois ramos, e pode gerar conflitos que exigem resolução manual. O rebase reaplica commits sobre outra base, de modo a manter o histórico linear.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gitflow",
+    "dificuldade": 3,
+    "enunciado": "Em estratégias de ramificação, como o Gitflow, os ramos de funcionalidade (feature) costumam ser criados a partir do ramo",
+    "alternativas": [
+      "master, e nunca integrados ao ramo de desenvolvimento.",
+      "develop, e depois integrados a ele.",
+      "hotfix, e descartados depois do teste.",
+      "release, e mantidos até o fim do projeto.",
+      "de produção, e jamais mesclados."
+    ],
+    "correta": 1,
+    "explicacao": "No Gitflow, as funcionalidades nascem do develop e voltam a ele. O release prepara uma versão, e o hotfix corrige falhas da produção direto a partir do master.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Métodos ágeis — Manifesto Ágil",
+    "dificuldade": 2,
+    "enunciado": "Segundo o Manifesto Ágil, valoriza-se mais",
+    "alternativas": [
+      "processos e ferramentas do que indivíduos e interações.",
+      "documentação abrangente do que software em funcionamento.",
+      "negociação de contratos do que colaboração com o cliente.",
+      "seguir o plano do que a adaptação ao cenário.",
+      "responder a mudanças do que seguir um plano."
+    ],
+    "correta": 4,
+    "explicacao": "O manifesto valoriza indivíduos e interações, software em funcionamento, colaboração com o cliente e resposta a mudanças, ainda que reconheça valor nos itens à direita.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "XP — práticas",
+    "dificuldade": 2,
+    "enunciado": "Entre as práticas do Extreme Programming (XP), está a",
+    "alternativas": [
+      "elaboração de requisitos exaustivos no início do projeto.",
+      "separação total entre a equipe de teste e a de desenvolvimento.",
+      "entrega de uma única versão ao fim do projeto.",
+      "programação em par.",
+      "proibição de refatoração."
+    ],
+    "correta": 3,
+    "explicacao": "O XP inclui programação em par, TDD, integração contínua, refatoração, pequenas versões e propriedade coletiva do código.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Scrum — artefatos",
+    "dificuldade": 2,
+    "enunciado": "No Scrum, a lista ordenada de tudo que é necessário para melhorar o produto é o",
+    "alternativas": [
+      "Sprint Backlog.",
+      "Product Backlog.",
+      "Incremento.",
+      "Burndown.",
+      "Definition of Done."
+    ],
+    "correta": 1,
+    "explicacao": "O Product Backlog é a única fonte de trabalho do time. O Sprint Backlog contém os itens selecionados para a Sprint, mais o plano para entregá-los.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Scrum — Definição de Pronto",
+    "dificuldade": 3,
+    "enunciado": "A Definição de Pronto (Definition of Done) no Scrum é",
+    "alternativas": [
+      "a lista de funcionalidades do próximo trimestre.",
+      "o relatório de custos de cada Sprint.",
+      "o estado do incremento que atende à qualidade.",
+      "o plano de implantação em produção.",
+      "a ata da reunião de retrospectiva."
+    ],
+    "correta": 2,
+    "explicacao": "A Definição de Pronto cria entendimento compartilhado sobre o que significa concluir o trabalho, e é compromisso do Incremento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Scrum — duração da Sprint",
+    "dificuldade": 2,
+    "enunciado": "De acordo com o Guia do Scrum, a Sprint tem duração máxima de",
+    "alternativas": [
+      "uma semana.",
+      "duas semanas.",
+      "três semanas.",
+      "dois meses.",
+      "um mês."
+    ],
+    "correta": 4,
+    "explicacao": "As Sprints têm duração fixa de no máximo um mês, e uma nova inicia imediatamente após o término da anterior.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Estimativas ágeis",
+    "dificuldade": 2,
+    "enunciado": "O planning poker é uma técnica utilizada para",
+    "alternativas": [
+      "estimar o esforço dos itens do backlog em equipe.",
+      "priorizar os riscos do projeto.",
+      "distribuir as tarefas entre os testadores.",
+      "definir a arquitetura do sistema.",
+      "avaliar o desempenho individual dos desenvolvedores."
+    ],
+    "correta": 0,
+    "explicacao": "No planning poker, cada integrante escolhe uma carta com a estimativa em pontos, e as diferenças são discutidas até haver consenso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Histórias de usuário",
+    "dificuldade": 2,
+    "enunciado": "Uma história de usuário costuma ser escrita no formato",
+    "alternativas": [
+      "como [perfil], quero [função], para [fim].",
+      "diagrama de classes, com atributos e métodos.",
+      "tabela de decisão, com condições e ações.",
+      "código em linguagem formal de especificação.",
+      "fluxograma com todas as exceções do sistema."
+    ],
+    "correta": 0,
+    "explicacao": "A história descreve, em linguagem simples, quem precisa de quê e por quê, e serve de base para conversa e para critérios de aceitação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DevOps — objetivo",
+    "dificuldade": 2,
+    "enunciado": "A cultura DevOps busca principalmente",
+    "alternativas": [
+      "separar as equipes de desenvolvimento e de operações.",
+      "integrar desenvolvimento e operações.",
+      "eliminar as ferramentas de automação.",
+      "reduzir as entregas a uma por ano.",
+      "transferir a operação a um fornecedor."
+    ],
+    "correta": 1,
+    "explicacao": "O DevOps promove colaboração, automação e feedback contínuo, para entregar software com mais frequência e qualidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Entrega contínua e implantação contínua",
+    "dificuldade": 3,
+    "enunciado": "A diferença entre entrega contínua e implantação contínua é que, na implantação contínua,",
+    "alternativas": [
+      "o código só é integrado após a aprovação do cliente.",
+      "não existem testes automatizados.",
+      "toda alteração aprovada vai à produção sozinha.",
+      "cada versão é implantada manualmente.",
+      "a produção é substituída pelo ambiente de testes."
+    ],
+    "correta": 2,
+    "explicacao": "Na entrega contínua o software está sempre pronto para ser publicado, e a publicação pode depender de aprovação manual. Na implantação contínua, a publicação é automática.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Infraestrutura como código",
+    "dificuldade": 3,
+    "enunciado": "A infraestrutura como código (IaC) consiste em",
+    "alternativas": [
+      "documentar manualmente a configuração dos servidores.",
+      "escrever o código-fonte da aplicação em planilhas.",
+      "comprar equipamentos por meio de contratos eletrônicos.",
+      "descrever a infraestrutura em arquivos versionados.",
+      "restringir o acesso físico aos servidores."
+    ],
+    "correta": 3,
+    "explicacao": "Com a IaC, ferramentas como Terraform e Ansible criam e configuram ambientes de forma repetível, a partir de arquivos que ficam em controle de versão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Docker — imagem e contêiner",
+    "dificuldade": 2,
+    "enunciado": "No Docker, uma imagem é",
+    "alternativas": [
+      "um contêiner em execução com processos ativos.",
+      "uma máquina virtual completa com hipervisor.",
+      "um arquivo de log da aplicação.",
+      "um volume de dados persistente.",
+      "um modelo somente leitura para contêineres."
+    ],
+    "correta": 4,
+    "explicacao": "A imagem contém o sistema de arquivos e as dependências da aplicação, e o contêiner é uma instância em execução dessa imagem.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "DevOps e contêineres",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Kubernetes",
+    "dificuldade": 3,
+    "enunciado": "O Kubernetes é uma plataforma utilizada para",
+    "alternativas": [
+      "criar bancos de dados relacionais em memória.",
+      "orquestrar contêineres e recuperar falhas.",
+      "cifrar o tráfego entre contêineres.",
+      "compilar aplicações escritas em Java.",
+      "gerenciar versões do código-fonte."
+    ],
+    "correta": 1,
+    "explicacao": "O Kubernetes automatiza a implantação, o escalonamento e a operação de aplicações em contêineres, e reinicia os que falham. A unidade básica de execução é o pod.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

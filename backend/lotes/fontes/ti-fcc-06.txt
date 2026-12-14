@@ -1,0 +1,408 @@
+# Lote 06 — Segurança: criptografia, autenticação e ataques (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Segurança da informação
+fundamento: Criptografia simétrica
+dificuldade: 1
+enunciado: Na criptografia simétrica, a cifragem e a decifragem são feitas com
+A*) a mesma chave, compartilhada pelas partes.
+B) um par de chaves, uma pública e outra privada.
+C) duas chaves públicas, distribuídas por uma autoridade certificadora.
+D) uma chave que é descartada logo depois da cifragem.
+E) funções de resumo, sem nenhuma chave secreta envolvida.
+explicacao: Na simétrica, as duas pontas usam a mesma chave secreta, o que exige um meio seguro para distribuí-la. A assimétrica usa par de chaves, e as funções de hash não usam chave.
+---
+assunto: Segurança da informação
+fundamento: Algoritmos criptográficos
+dificuldade: 2
+enunciado: Entre os algoritmos abaixo, é de criptografia simétrica o
+A) RSA.
+B) ECC.
+C) Diffie-Hellman.
+D*) AES.
+E) DSA.
+explicacao: O AES é cifra simétrica de bloco, padrão atual. RSA e ECC são assimétricos, o DSA é de assinatura digital e o Diffie-Hellman serve para acordo de chaves.
+---
+assunto: Segurança da informação
+fundamento: Algoritmos criptográficos
+dificuldade: 2
+enunciado: O RSA é um algoritmo de criptografia
+A) simétrica, baseada em blocos de 128 bits.
+B*) assimétrica, baseada em fatoração de primos grandes.
+C) de resumo, que gera hashes de tamanho fixo.
+D) simétrica, baseada em cifras de fluxo e chave única.
+E) de compressão de dados, sem uso de chaves.
+explicacao: A segurança do RSA se apoia na dificuldade de fatorar o produto de dois primos grandes. Pode ser usado para cifrar e para assinar.
+---
+assunto: Segurança da informação
+fundamento: Tamanhos de chave e blocos
+dificuldade: 3
+enunciado: O algoritmo AES opera com blocos de dados de
+A) 56 bits.
+B) 64 bits.
+C*) 128 bits.
+D) 256 bits fixos.
+E) 512 bits.
+explicacao: O AES usa blocos de 128 bits e chaves de 128, 192 ou 256 bits. O DES usava blocos de 64 bits e chave efetiva de 56 bits.
+---
+assunto: Segurança da informação
+fundamento: Funções de hash — algoritmos
+dificuldade: 2
+enunciado: Entre os algoritmos abaixo, é considerado inseguro para fins criptográficos, por ter colisões conhecidas, o
+A) SHA-256.
+B) SHA-512.
+C) SHA-3.
+D*) MD5.
+E) BLAKE2.
+explicacao: O MD5 tem colisões práticas conhecidas e não deve ser usado em assinaturas nem para integridade com segurança. SHA-256, SHA-512 e SHA-3 são considerados seguros.
+---
+assunto: Segurança da informação
+fundamento: Assinatura digital e integridade
+dificuldade: 2
+enunciado: Uma assinatura digital garante, além da integridade, o
+A) sigilo do conteúdo do documento.
+B) anonimato do signatário.
+C*) não repúdio e a autoria.
+D) desempenho da transmissão.
+E) compressão do arquivo assinado.
+explicacao: Como só o titular da chave privada pode assinar, a assinatura comprova a autoria e impede que ele negue tê-la feito. Ela não cifra o documento, e sigilo exige criptografia.
+---
+assunto: Segurança da informação
+fundamento: Envelope digital
+dificuldade: 3
+enunciado: Em um sistema que combina criptografia simétrica e assimétrica, é comum cifrar o conteúdo com uma chave simétrica e, em seguida,
+A) enviar a chave simétrica em texto claro ao destinatário.
+B) cifrar a chave simétrica com a chave privada do destinatário.
+C) descartar a chave simétrica, pois o conteúdo já está cifrado.
+D*) cifrar a chave simétrica com a chave pública do destinatário.
+E) cifrar a chave simétrica com a chave pública do remetente.
+explicacao: A cifra simétrica é rápida para grandes volumes, e a assimétrica protege a distribuição da chave de sessão. Só o destinatário, com a chave privada, consegue recuperá-la.
+---
+assunto: Segurança da informação
+fundamento: ICP-Brasil
+dificuldade: 2
+enunciado: No Brasil, a infraestrutura de chaves públicas que dá validade jurídica aos documentos em forma eletrônica é a
+A) ABIN.
+B) ANPD.
+C) CERT.br.
+D*) ICP-Brasil.
+E) CGI.br.
+explicacao: A ICP-Brasil foi instituída pela Medida Provisória 2.200-2/2001 e é gerida pelo ITI, que atua como Autoridade Certificadora Raiz.
+---
+assunto: Segurança da informação
+fundamento: Certificados digitais — revogação
+dificuldade: 3
+enunciado: A lista que contém os certificados digitais revogados antes do término de sua validade é a
+A) lista de controle de acesso (ACL).
+B) lista de chaves privadas.
+C*) lista de certificados revogados (CRL).
+D) tabela de roteamento.
+E) lista de hosts confiáveis (hosts file).
+explicacao: A AC publica a LCR com os certificados revogados, por exemplo por perda da chave. O protocolo OCSP permite consultar o status em tempo real.
+---
+assunto: Segurança da informação
+fundamento: Autenticação multifator
+dificuldade: 1
+enunciado: A autenticação em dois fatores, que combina senha e um código enviado ao celular, utiliza os fatores
+A) algo que você sabe e algo que você sabe.
+B*) algo que você sabe e algo que você possui.
+C) algo que você é e algo que você é.
+D) algo que você possui e algo que você possui.
+E) algo que você sabe e algo que você é.
+explicacao: A senha é algo que se sabe, e o celular que recebe o código é algo que se possui. A biometria é algo que se é. Dois fatores do mesmo tipo não caracterizam multifator.
+---
+assunto: Segurança da informação
+fundamento: Autenticação — biometria
+dificuldade: 2
+enunciado: A impressão digital e o reconhecimento facial correspondem, na classificação dos fatores de autenticação, a
+A) algo que o usuário sabe.
+B) algo que o usuário possui.
+C) algo que o usuário aprendeu.
+D*) algo que o usuário é.
+E) algo que o usuário esqueceu.
+explicacao: Biometria usa características físicas ou comportamentais do usuário, e é fator de inerência: algo que se é.
+---
+assunto: Segurança da informação
+fundamento: Kerberos
+dificuldade: 3
+enunciado: No Kerberos, o componente que emite os tickets de autenticação aos clientes é o
+A) servidor de arquivos da rede.
+B) servidor DNS interno da rede.
+C) proxy reverso da organização.
+D) roteador de borda da rede.
+E*) centro de distribuição de chaves.
+explicacao: O KDC, composto por serviço de autenticação e serviço de concessão de tickets, emite os tickets. O Kerberos usa criptografia simétrica e é a base da autenticação do Active Directory.
+---
+assunto: Segurança da informação
+fundamento: SSO e federação
+dificuldade: 3
+enunciado: O login único (SSO) permite que o usuário
+A) use a mesma senha em todos os sistemas, sem integração entre eles.
+B*) se autentique uma vez e acesse vários sistemas sem novo login.
+C) acesse sistemas sem qualquer forma de autenticação.
+D) compartilhe sua conta com outros usuários da equipe.
+E) cifre todas as senhas em um único arquivo local.
+explicacao: No SSO a autenticação é centralizada, e os sistemas confiam nela. Protocolos usados incluem SAML, OpenID Connect e Kerberos. Reutilizar a mesma senha em vários sistemas é prática insegura.
+---
+assunto: Segurança da informação
+fundamento: Controle de acesso — modelos
+dificuldade: 3
+enunciado: No controle de acesso baseado em papéis (RBAC), as permissões são
+A) concedidas diretamente a cada usuário, individualmente.
+B) definidas pelo proprietário do recurso, caso a caso.
+C) decididas apenas por rótulos de classificação da informação.
+D*) atribuídas a papéis, aos quais os usuários são associados.
+E) dispensadas para usuários com função de administrador.
+explicacao: No RBAC os papéis agrupam permissões, e o usuário as recebe ao ser associado a um papel, o que simplifica a administração. O acesso discricionário (DAC) deixa a decisão ao dono do recurso, e o obrigatório (MAC) usa rótulos de classificação.
+---
+assunto: Segurança da informação
+fundamento: Princípio do menor privilégio
+dificuldade: 1
+enunciado: O princípio do menor privilégio determina que cada usuário ou processo receba
+A) todos os privilégios do sistema, por precaução.
+B) as permissões do usuário mais antigo da equipe.
+C*) só as permissões necessárias à sua função.
+D) permissões temporárias que nunca são revisadas.
+E) as permissões de seu gerente imediato.
+explicacao: Limitar as permissões ao necessário reduz a superfície de ataque e o impacto de erros ou invasões.
+---
+assunto: Segurança da informação
+fundamento: Engenharia social
+dificuldade: 1
+enunciado: O ataque em que o criminoso se faz passar por um funcionário do banco para obter dados do cliente por telefone é um exemplo de
+A) negação de serviço.
+B) injeção de código.
+C) varredura de portas.
+D*) engenharia social.
+E) ataque de força bruta.
+explicacao: A engenharia social explora a confiança das pessoas, e não falhas técnicas. Quando feita por telefone, chama-se vishing, e por mensagens, smishing.
+---
+assunto: Segurança da informação
+fundamento: Phishing
+dificuldade: 1
+enunciado: O phishing caracteriza-se por
+A) sobrecarregar um servidor com requisições simultâneas.
+B*) enganar a vítima por mensagens falsas para obter dados.
+C) quebrar senhas testando todas as combinações possíveis.
+D) interceptar o tráfego de uma rede sem fio aberta.
+E) explorar falhas de memória em um programa.
+explicacao: O phishing usa e-mails, mensagens e páginas falsas para enganar a vítima. O spear phishing é direcionado a pessoas ou organizações específicas.
+---
+assunto: Segurança da informação
+fundamento: Ataque man-in-the-middle
+dificuldade: 2
+enunciado: No ataque man-in-the-middle, o atacante
+A) apenas impede o acesso ao serviço de destino.
+B) tenta senhas sucessivamente em uma conta de usuário.
+C) instala um programa que cifra os arquivos da vítima.
+D*) se interpõe entre duas partes e lê ou altera mensagens.
+E) envia mensagens em massa com anexos infectados.
+explicacao: O atacante intercepta e, se possível, altera as mensagens sem que as partes percebam. O uso de TLS com validação de certificados e de VPN reduz o risco.
+---
+assunto: Segurança da informação
+fundamento: Ataque de força bruta e dicionário
+dificuldade: 2
+enunciado: Uma medida eficaz para dificultar ataques de força bruta contra contas de usuário é
+A) permitir tentativas ilimitadas de login.
+B) usar senhas curtas e fáceis de lembrar.
+C) armazenar senhas em texto claro.
+D*) limitar tentativas de login e exigir senhas fortes.
+E) exibir ao usuário qual campo do login está incorreto.
+explicacao: Limitar tentativas, atrasar respostas e exigir senhas longas e MFA tornam o ataque inviável. Informar qual campo está errado ajuda o atacante.
+---
+assunto: Segurança da informação
+fundamento: Armazenamento seguro de senhas
+dificuldade: 3
+enunciado: A forma mais adequada de armazenar senhas de usuários em um banco de dados é
+A) em texto claro, protegido por controle de acesso.
+B) cifradas com uma chave única guardada no mesmo banco.
+C) codificadas em Base64.
+D) como hash simples, sem sal.
+E*) como hash com sal, com função como bcrypt ou Argon2.
+explicacao: O sal impede ataques com tabelas pré-calculadas, e funções lentas, como bcrypt, scrypt e Argon2, dificultam a força bruta. Base64 é apenas codificação, sem segurança.
+---
+assunto: Segurança da informação
+fundamento: CSRF
+dificuldade: 3
+enunciado: No ataque CSRF (Cross-Site Request Forgery), o atacante
+A) injeta comandos SQL em um formulário de busca.
+B*) induz o navegador da vítima a enviar requisições.
+C) intercepta a comunicação entre cliente e servidor.
+D) explora estouro de buffer em um serviço de rede local.
+E) obtém acesso físico ao servidor de aplicação.
+explicacao: O CSRF aproveita a sessão ativa da vítima. Tokens anti-CSRF e cookies SameSite são defesas comuns.
+---
+assunto: Segurança da informação
+fundamento: OWASP Top 10
+dificuldade: 2
+enunciado: O projeto OWASP é conhecido, entre outras iniciativas, por publicar
+A*) a lista dos dez principais riscos em aplicações web.
+B) as normas técnicas de cabeamento estruturado.
+C) o padrão de criptografia adotado pelo governo.
+D) os requisitos para a emissão de certificados digitais.
+E) o modelo de maturidade de gerenciamento de projetos.
+explicacao: O OWASP Top 10 reúne os riscos mais críticos em aplicações web, como controle de acesso quebrado, falhas criptográficas e injeção.
+---
+assunto: Segurança da informação
+fundamento: Zero-day
+dificuldade: 2
+enunciado: Uma vulnerabilidade zero-day é aquela que
+A) já possui correção disponível há mais de um ano.
+B*) é explorada antes de existir correção.
+C) só pode ser explorada fisicamente no equipamento.
+D) afeta somente sistemas que estejam desativados.
+E) é detectada exclusivamente por antivírus.
+explicacao: O termo indica que o fornecedor teve "zero dias" para corrigir a falha antes de seu uso por atacantes.
+---
+assunto: Segurança da informação
+fundamento: Botnet
+dificuldade: 2
+enunciado: Em segurança, uma botnet é
+A) um conjunto de firewalls trabalhando de forma integrada.
+B) um tipo de vírus que só afeta arquivos de texto.
+C) uma rede privada virtual entre filiais da empresa.
+D) um sistema de detecção de intrusos em nuvem.
+E*) uma rede de computadores infectados e controlados.
+explicacao: Os dispositivos comprometidos (bots) são comandados por um servidor de comando e controle, e usados, por exemplo, em ataques DDoS e envio de spam.
+---
+assunto: Segurança da informação
+fundamento: Backdoor e trojan
+dificuldade: 2
+enunciado: O programa que parece legítimo, mas executa funções maliciosas sem o conhecimento do usuário, é o
+A) worm, que se replica sozinho pela rede.
+B) adware, que apenas exibe anúncios.
+C*) cavalo de troia (trojan).
+D) firewall pessoal.
+E) sniffer de rede.
+explicacao: O trojan se disfarça de programa útil e permite, por exemplo, a instalação de backdoors. O worm se propaga por conta própria, explorando vulnerabilidades.
+---
+assunto: Segurança da informação
+fundamento: Vírus, worm e cavalo de troia
+dificuldade: 2
+enunciado: O worm diferencia-se do vírus por
+A) depender sempre da execução de um arquivo hospedeiro.
+B) só infectar arquivos de documentos.
+C) ser inofensivo, por não causar danos.
+D*) se propagar pelas redes sem arquivo hospedeiro.
+E) exigir a abertura de um anexo por parte do usuário.
+explicacao: O worm é um programa independente que explora vulnerabilidades para se espalhar, enquanto o vírus se anexa a outros arquivos e depende deles para se propagar.
+---
+assunto: Segurança da informação
+fundamento: Gestão de vulnerabilidades
+dificuldade: 2
+enunciado: A varredura de vulnerabilidades (vulnerability scan) tem como objetivo
+A) invadir os sistemas para provar a falha encontrada.
+B) cifrar os discos de todos os servidores da rede.
+C*) identificar falhas já conhecidas dos sistemas.
+D) substituir o firewall da organização por scanner.
+E) eliminar a necessidade de aplicar atualizações.
+explicacao: O scan busca falhas conhecidas, e o teste de intrusão (pentest) vai além, ao explorá-las de forma controlada para medir o impacto.
+---
+assunto: Segurança da informação
+fundamento: Teste de intrusão
+dificuldade: 2
+enunciado: O teste de intrusão (pentest) consiste em
+A) apenas instalar antivírus nas estações de trabalho.
+B) apagar logs de segurança para reduzir o espaço em disco.
+C) publicar as vulnerabilidades da empresa na internet.
+D*) simular ataques autorizados para avaliar a segurança.
+E) substituir os sistemas legados por sistemas mais novos.
+explicacao: O pentest é realizado com autorização e escopo definidos, e emprega técnicas de atacantes para encontrar e explorar falhas, ao fim das quais se entrega um relatório.
+---
+assunto: Segurança da informação
+fundamento: Gestão de incidentes
+dificuldade: 2
+enunciado: Em resposta a incidentes de segurança, a etapa de contenção tem como objetivo
+A) restaurar o ambiente ao estado normal de produção.
+B*) limitar a propagação e o impacto do incidente.
+C) apurar a responsabilidade legal do atacante.
+D) divulgar o incidente à imprensa.
+E) revisar as lições aprendidas ao fim do processo.
+explicacao: Após a detecção, a contenção isola os sistemas afetados para evitar que o incidente se espalhe. Seguem-se a erradicação, a recuperação e as lições aprendidas.
+---
+assunto: Segurança da informação
+fundamento: SIEM
+dificuldade: 3
+enunciado: Uma solução SIEM tem como função principal
+A) cifrar as comunicações entre as filiais da empresa.
+B) substituir os firewalls de borda da rede.
+C) distribuir endereços IP aos dispositivos.
+D*) correlacionar eventos e logs para detectar ameaças.
+E) emitir certificados digitais para usuários.
+explicacao: O SIEM centraliza logs de várias fontes, correlaciona eventos e gera alertas, o que apoia a detecção e a investigação de incidentes.
+---
+assunto: Segurança da informação
+fundamento: Segurança física e ambiental
+dificuldade: 1
+enunciado: Entre os controles de segurança física de um datacenter, NÃO se inclui o(a)
+A) controle de acesso por crachá ou biometria.
+B) sistema de detecção e combate a incêndio.
+C) circuito fechado de televisão.
+D*) filtragem de pacotes por regras de firewall.
+E) fornecimento redundante de energia.
+explicacao: Firewall é controle lógico, de rede. Os demais itens protegem as instalações físicas e o ambiente.
+---
+assunto: Segurança da informação
+fundamento: Backup — regra 3-2-1
+dificuldade: 2
+enunciado: A regra de backup 3-2-1 recomenda manter
+A) três cópias em um único local e dois tipos de mídia.
+B) uma cópia em duas mídias, em três locais.
+C*) três cópias, em duas mídias, uma delas fora do local.
+D) dois backups completos e três incrementais por dia.
+E) um backup em nuvem, dois em disco e três em fita, sempre.
+explicacao: A regra 3-2-1 prevê três cópias, em dois tipos de mídia, com uma cópia off-site, o que protege contra falhas de mídia e desastres locais.
+---
+assunto: Segurança da informação
+fundamento: Classificação da informação
+dificuldade: 2
+enunciado: A classificação da informação tem como objetivo
+A) apagar as informações mais antigas da organização.
+B) definir o formato dos arquivos usados nos sistemas.
+C) padronizar os nomes das pastas da rede.
+D*) definir a proteção conforme o valor da informação.
+E) garantir que todas as informações sejam públicas.
+explicacao: A classificação, por exemplo em pública, interna, confidencial e secreta, orienta os controles aplicáveis a cada tipo de informação.
+---
+assunto: Segurança da informação
+fundamento: Política de segurança da informação
+dificuldade: 1
+enunciado: A política de segurança da informação de uma organização deve ser
+A) mantida em sigilo da maioria dos colaboradores.
+B) definida pela equipe de suporte, sem aval da direção.
+C*) aprovada pela direção e divulgada aos colaboradores.
+D) revisada somente após um incidente de grande impacto.
+E) restrita aos sistemas de tecnologia da informação.
+explicacao: A norma ISO/IEC 27001 exige que a política seja aprovada pela direção, comunicada e revisada em intervalos planejados.
+---
+assunto: Segurança da informação
+fundamento: Análise de riscos
+dificuldade: 2
+enunciado: Na análise de riscos, o risco é usualmente estimado a partir da combinação entre
+A) o custo do firewall e o número de usuários.
+B) a quantidade de servidores e a de aplicações.
+C) o tamanho da equipe e o orçamento de TI.
+D*) a probabilidade de ocorrência e o impacto.
+E) a idade do sistema e a do fornecedor.
+explicacao: O nível de risco resulta da probabilidade de uma ameaça explorar uma vulnerabilidade e do impacto sobre o ativo ou o negócio.
+---
+assunto: Segurança da informação
+fundamento: Ativo, ameaça e vulnerabilidade
+dificuldade: 2
+enunciado: Em segurança da informação, a vulnerabilidade é
+A) qualquer causa potencial de um incidente indesejado.
+B) o valor monetário de um ativo para a organização.
+C) a medida preventiva que reduz a ocorrência de incidentes.
+D) o ato de invadir um sistema de informação.
+E*) uma fraqueza que pode ser explorada por uma ameaça.
+explicacao: A ameaça é a causa potencial do incidente, e a vulnerabilidade, a fraqueza explorada por ela. O controle é a medida que reduz o risco.
+---
+assunto: Segurança da informação
+fundamento: Segurança em redes sem fio e BYOD
+dificuldade: 2
+enunciado: Uma política de BYOD (traga seu próprio dispositivo) exige, em geral, a adoção de
+A) acesso irrestrito dos dispositivos pessoais à rede interna.
+B) proibição total de senhas nos dispositivos.
+C) remoção de todos os controles de segurança da rede.
+D*) controles como MDM e separação dos dados corporativos.
+E) uso exclusivo de redes públicas e abertas.
+explicacao: Dispositivos pessoais ampliam os riscos, e o MDM permite exigir senha, cifrar dados e apagar remotamente as informações corporativas em caso de perda.

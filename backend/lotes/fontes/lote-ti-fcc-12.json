@@ -1,0 +1,922 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas de numeração — binário para decimal",
+    "dificuldade": 1,
+    "enunciado": "O número binário 1010 corresponde, em decimal, a",
+    "alternativas": [
+      "8.",
+      "9.",
+      "12.",
+      "10.",
+      "14."
+    ],
+    "correta": 3,
+    "explicacao": "1010 = 1×8 + 0×4 + 1×2 + 0×1 = 10.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas de numeração — decimal para hexadecimal",
+    "dificuldade": 1,
+    "enunciado": "O número decimal 255 é representado em hexadecimal por",
+    "alternativas": [
+      "EF.",
+      "FE.",
+      "FF.",
+      "100.",
+      "F0."
+    ],
+    "correta": 2,
+    "explicacao": "255 = 15×16 + 15, e, como 15 equivale a F, obtém-se FF, que em binário é 11111111.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas de numeração — hexadecimal para decimal",
+    "dificuldade": 2,
+    "enunciado": "O valor hexadecimal 2F corresponde, em decimal, a",
+    "alternativas": [
+      "47.",
+      "32.",
+      "41.",
+      "63.",
+      "215."
+    ],
+    "correta": 0,
+    "explicacao": "2F = 2×16 + 15 = 47.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas de numeração — octal",
+    "dificuldade": 2,
+    "enunciado": "O número octal 17 corresponde, em decimal, a",
+    "alternativas": [
+      "7.",
+      "14.",
+      "17.",
+      "23.",
+      "15."
+    ],
+    "correta": 4,
+    "explicacao": "17 em base 8 = 1×8 + 7 = 15.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Aritmética binária — soma",
+    "dificuldade": 2,
+    "enunciado": "A soma dos números binários 1101 e 0011 resulta em",
+    "alternativas": [
+      "1110.",
+      "10000.",
+      "1111.",
+      "10001.",
+      "11000."
+    ],
+    "correta": 1,
+    "explicacao": "1101 (13) + 0011 (3) = 16, que em binário é 10000.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Unidades de informação",
+    "dificuldade": 1,
+    "enunciado": "Um kibibyte (KiB) equivale a",
+    "alternativas": [
+      "1.024 bytes.",
+      "1.000 bytes.",
+      "8 bits.",
+      "1.024 bits.",
+      "1.000.000 bytes."
+    ],
+    "correta": 0,
+    "explicacao": "Os prefixos binários (Ki, Mi, Gi) usam potências de 1.024, enquanto os prefixos decimais (k, M, G) usam potências de 1.000.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Representação de inteiros — faixa de valores",
+    "dificuldade": 2,
+    "enunciado": "Um inteiro sem sinal de 8 bits pode representar valores de",
+    "alternativas": [
+      "0 a 127.",
+      "-128 a 127.",
+      "1 a 256.",
+      "0 a 255.",
+      "-255 a 255."
+    ],
+    "correta": 3,
+    "explicacao": "Com 8 bits há 2^8 = 256 combinações, e, sem sinal, os valores vão de 0 a 255. Com sinal em complemento de dois, vão de -128 a 127.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Complemento de dois",
+    "dificuldade": 3,
+    "enunciado": "Em complemento de dois com 8 bits, o número -1 é representado por",
+    "alternativas": [
+      "10000001.",
+      "10000000.",
+      "01111111.",
+      "00000001.",
+      "11111111."
+    ],
+    "correta": 4,
+    "explicacao": "Em complemento de dois, -1 tem todos os bits em 1. O bit mais significativo indica o sinal.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Álgebra booleana — portas lógicas",
+    "dificuldade": 2,
+    "enunciado": "A saída de uma porta lógica XOR é 1 quando as entradas",
+    "alternativas": [
+      "são ambas iguais a 1.",
+      "são ambas iguais a 0.",
+      "são diferentes entre si.",
+      "são ambas iguais, em qualquer caso.",
+      "incluem pelo menos um 1."
+    ],
+    "correta": 2,
+    "explicacao": "O XOR (ou exclusivo) vale 1 quando as entradas são diferentes. O OR vale 1 quando há ao menos um 1.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Álgebra booleana — portas universais",
+    "dificuldade": 3,
+    "enunciado": "Qualquer função booleana pode ser implementada usando apenas portas",
+    "alternativas": [
+      "AND.",
+      "NAND.",
+      "OR.",
+      "XOR, apenas.",
+      "buffers."
+    ],
+    "correta": 1,
+    "explicacao": "NAND e NOR são portas universais, pois a partir de cada uma delas se obtêm as demais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Álgebra booleana — De Morgan",
+    "dificuldade": 3,
+    "enunciado": "Pelo teorema de De Morgan, a expressão NOT (A AND B) é equivalente a",
+    "alternativas": [
+      "(NOT A) AND (NOT B).",
+      "A OR B.",
+      "(NOT A) OR (NOT B).",
+      "A AND (NOT B).",
+      "NOT A, apenas."
+    ],
+    "correta": 2,
+    "explicacao": "A negação de uma conjunção é a disjunção das negações, e a negação de uma disjunção é a conjunção das negações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Álgebra booleana — absorção",
+    "dificuldade": 3,
+    "enunciado": "Pela lei da absorção, a expressão A OR (A AND B) é equivalente a",
+    "alternativas": [
+      "B.",
+      "A AND B.",
+      "A OR B.",
+      "NOT A.",
+      "A."
+    ],
+    "correta": 4,
+    "explicacao": "Se A é verdadeiro, a expressão é verdadeira. Se A é falso, A AND B também é falso. Logo, o resultado depende só de A.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Codificação de caracteres",
+    "dificuldade": 2,
+    "enunciado": "Na codificação UTF-8, os caracteres do conjunto ASCII são representados com",
+    "alternativas": [
+      "1 byte.",
+      "4 bytes.",
+      "2 bytes.",
+      "16 bits.",
+      "3 bytes."
+    ],
+    "correta": 0,
+    "explicacao": "O UTF-8 é compatível com o ASCII, e usa 1 byte para esses caracteres. Os demais usam de 2 a 4 bytes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ponto flutuante — IEEE 754",
+    "dificuldade": 3,
+    "enunciado": "No padrão IEEE 754 de precisão simples, o número é armazenado em",
+    "alternativas": [
+      "16 bits.",
+      "32 bits.",
+      "24 bits.",
+      "64 bits.",
+      "128 bits."
+    ],
+    "correta": 1,
+    "explicacao": "A precisão simples usa 32 bits (1 de sinal, 8 de expoente e 23 de mantissa), e a dupla, 64 bits.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Memórias — ROM e RAM",
+    "dificuldade": 1,
+    "enunciado": "A memória que mantém seu conteúdo mesmo sem energia elétrica é a",
+    "alternativas": [
+      "RAM.",
+      "cache.",
+      "registrador.",
+      "ROM.",
+      "DRAM."
+    ],
+    "correta": 3,
+    "explicacao": "A ROM é não volátil. A RAM, a cache e os registradores perdem o conteúdo quando faltam energia.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Memórias — DRAM e SRAM",
+    "dificuldade": 3,
+    "enunciado": "Em comparação com a DRAM, a SRAM caracteriza-se por",
+    "alternativas": [
+      "ser mais lenta e mais barata.",
+      "precisar de atualização periódica (refresh).",
+      "ser usada como memória principal dos computadores.",
+      "ser mais rápida e mais cara, em geral usada em caches.",
+      "ter densidade maior por área."
+    ],
+    "correta": 3,
+    "explicacao": "A SRAM usa flip-flops, não precisa de refresh e é rápida, mas ocupa mais área e custa mais. A DRAM usa capacitores e exige atualização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Endereçamento de memória",
+    "dificuldade": 2,
+    "enunciado": "Um barramento de endereços de 16 bits permite endereçar até",
+    "alternativas": [
+      "65.536 posições.",
+      "1.024 posições.",
+      "16.384 posições.",
+      "32.768 posições.",
+      "262.144 posições."
+    ],
+    "correta": 0,
+    "explicacao": "Com 16 bits, há 2^16 = 65.536 endereços distintos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Entrada e saída — DMA",
+    "dificuldade": 3,
+    "enunciado": "O acesso direto à memória (DMA) permite que",
+    "alternativas": [
+      "a CPU copie cada byte entre memória e periférico.",
+      "a memória cache substitua a RAM.",
+      "um periférico transfira dados à memória sem intervenção contínua da CPU.",
+      "o disco rígido execute instruções de programa.",
+      "a placa de rede altere o sistema operacional."
+    ],
+    "correta": 2,
+    "explicacao": "Com o DMA, o controlador transfere blocos de dados e interrompe a CPU só ao final, o que a libera para outras tarefas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Entrada e saída — interrupções",
+    "dificuldade": 2,
+    "enunciado": "Uma interrupção, em um computador, é",
+    "alternativas": [
+      "um erro que desliga a máquina.",
+      "a perda definitiva dos dados da memória.",
+      "o término da execução de um programa.",
+      "uma falha na fonte de alimentação.",
+      "um sinal que faz a CPU desviar para tratar um evento."
+    ],
+    "correta": 4,
+    "explicacao": "A interrupção sinaliza um evento, como o fim de uma operação de E/S, e a CPU suspende o fluxo atual, executa o tratador e depois retoma.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Arquitetura e fundamentos de computação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Firmware — UEFI e BIOS",
+    "dificuldade": 2,
+    "enunciado": "O firmware UEFI, que substitui a BIOS tradicional, é responsável por",
+    "alternativas": [
+      "executar os aplicativos do usuário.",
+      "inicializar o hardware e carregar o sistema operacional.",
+      "gerenciar as contas de usuário do sistema.",
+      "compilar o sistema operacional.",
+      "instalar atualizações de segurança do sistema."
+    ],
+    "correta": 1,
+    "explicacao": "O UEFI executa a inicialização do hardware e entrega o controle ao carregador de boot. Suporta discos GPT e inicialização segura (Secure Boot).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lista encadeada",
+    "dificuldade": 2,
+    "enunciado": "Em uma lista encadeada simples, a inserção de um elemento no início da lista tem custo",
+    "alternativas": [
+      "O(n).",
+      "O(log n).",
+      "O(n²).",
+      "O(1).",
+      "O(n log n)."
+    ],
+    "correta": 3,
+    "explicacao": "Basta criar o novo nó e ajustar a cabeça da lista, sem percorrer elementos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Vetores — acesso por índice",
+    "dificuldade": 2,
+    "enunciado": "Em um vetor (array), o acesso a um elemento pelo índice tem custo",
+    "alternativas": [
+      "O(1).",
+      "O(n).",
+      "O(log n).",
+      "O(n log n).",
+      "O(n²)."
+    ],
+    "correta": 0,
+    "explicacao": "Como os elementos ficam em posições contíguas, o endereço é calculado diretamente a partir do índice. Na lista encadeada, o acesso por posição exige percorrer a lista.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Tabela hash",
+    "dificuldade": 3,
+    "enunciado": "Em uma tabela hash bem dimensionada, o custo médio de busca de uma chave é",
+    "alternativas": [
+      "O(n).",
+      "O(n log n).",
+      "O(log n).",
+      "O(n²).",
+      "O(1)."
+    ],
+    "correta": 4,
+    "explicacao": "A função de hash leva diretamente ao compartimento da chave, e colisões são tratadas por encadeamento ou endereçamento aberto. No pior caso, a busca pode chegar a O(n).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Heap",
+    "dificuldade": 3,
+    "enunciado": "Em um heap de máximo, o maior elemento fica",
+    "alternativas": [
+      "em uma folha qualquer.",
+      "na raiz.",
+      "no último nível, à direita.",
+      "no nó central da árvore.",
+      "sempre ordenado entre os filhos."
+    ],
+    "correta": 1,
+    "explicacao": "No heap de máximo, cada nó é maior ou igual aos seus filhos, e a raiz guarda o maior valor. Ele é a base de filas de prioridade e do heapsort.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Grafos — busca em largura",
+    "dificuldade": 3,
+    "enunciado": "A busca em largura (BFS) em um grafo utiliza, como estrutura auxiliar, uma",
+    "alternativas": [
+      "pilha.",
+      "árvore AVL.",
+      "fila.",
+      "tabela hash ordenada.",
+      "lista circular."
+    ],
+    "correta": 2,
+    "explicacao": "A BFS visita os vizinhos de cada vértice antes de avançar, usando fila. A busca em profundidade (DFS) usa pilha, explícita ou pela recursão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Grafos — busca em profundidade",
+    "dificuldade": 3,
+    "enunciado": "A busca em profundidade (DFS) em um grafo pode ser implementada com",
+    "alternativas": [
+      "uma fila de prioridade.",
+      "um heap de mínimo.",
+      "uma pilha ou recursão.",
+      "uma fila circular.",
+      "uma tabela de dispersão."
+    ],
+    "correta": 2,
+    "explicacao": "A DFS explora um caminho até o fim antes de retroceder, o que é natural com pilha ou recursão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Grafos — algoritmo de Dijkstra",
+    "dificuldade": 3,
+    "enunciado": "O algoritmo de Dijkstra é utilizado para encontrar",
+    "alternativas": [
+      "os caminhos mínimos a partir de um vértice, em grafos com pesos não negativos.",
+      "a árvore geradora mínima de um grafo.",
+      "os ciclos de um grafo dirigido.",
+      "a ordenação topológica de um grafo.",
+      "o número de vértices de um grafo."
+    ],
+    "correta": 0,
+    "explicacao": "O Dijkstra calcula caminhos mínimos a partir de uma origem, e não funciona com pesos negativos. Para esses casos, usa-se o Bellman-Ford.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Grafos — árvore geradora mínima",
+    "dificuldade": 3,
+    "enunciado": "Entre os algoritmos abaixo, é usado para obter a árvore geradora mínima de um grafo o de",
+    "alternativas": [
+      "Dijkstra.",
+      "Floyd-Warshall.",
+      "Bellman-Ford.",
+      "Kruskal.",
+      "Euclides."
+    ],
+    "correta": 3,
+    "explicacao": "Kruskal e Prim obtêm a árvore geradora mínima. Dijkstra, Bellman-Ford e Floyd-Warshall tratam de caminhos mínimos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Grafos — grafo completo",
+    "dificuldade": 3,
+    "enunciado": "O número de arestas de um grafo não dirigido completo com 5 vértices é",
+    "alternativas": [
+      "5.",
+      "10.",
+      "8.",
+      "15.",
+      "20."
+    ],
+    "correta": 1,
+    "explicacao": "Em um grafo completo com n vértices, o número de arestas é n(n-1)/2. Para n = 5, 5 × 4 / 2 = 10.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Grafos — ordenação topológica",
+    "dificuldade": 3,
+    "enunciado": "A ordenação topológica só é possível em um grafo",
+    "alternativas": [
+      "não dirigido e com ciclos.",
+      "completo e não dirigido.",
+      "dirigido e cíclico.",
+      "com pesos negativos.",
+      "dirigido e acíclico."
+    ],
+    "correta": 4,
+    "explicacao": "A ordenação topológica ordena os vértices de modo que cada aresta vá de um vértice anterior a um posterior, o que exige grafo dirigido sem ciclos (DAG).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Árvores — AVL",
+    "dificuldade": 3,
+    "enunciado": "Uma árvore AVL é uma árvore binária de busca que",
+    "alternativas": [
+      "permite qualquer formato, sem restrições.",
+      "mantém todos os nós em uma única lista.",
+      "guarda os dados apenas nas folhas.",
+      "se mantém balanceada, com diferença de alturas limitada.",
+      "armazena dados em ordem decrescente."
+    ],
+    "correta": 3,
+    "explicacao": "Na AVL, a diferença de altura entre as subárvores de cada nó é no máximo 1, e rotações restauram o equilíbrio. Busca, inserção e remoção têm custo O(log n).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Complexidade — laços aninhados",
+    "dificuldade": 2,
+    "enunciado": "Dois laços aninhados, cada um percorrendo n elementos, têm complexidade de tempo",
+    "alternativas": [
+      "O(n).",
+      "O(n²).",
+      "O(log n).",
+      "O(2n).",
+      "O(1)."
+    ],
+    "correta": 1,
+    "explicacao": "O corpo do laço interno é executado n × n vezes, o que leva a O(n²).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Busca linear",
+    "dificuldade": 2,
+    "enunciado": "Na busca linear em um vetor, o melhor caso ocorre quando o elemento procurado está",
+    "alternativas": [
+      "na primeira posição.",
+      "no meio do vetor.",
+      "na última posição.",
+      "ausente do vetor.",
+      "repetido várias vezes."
+    ],
+    "correta": 0,
+    "explicacao": "No melhor caso, uma única comparação basta, O(1). No pior caso, o elemento está na última posição ou ausente, e o custo é O(n).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Programação dinâmica",
+    "dificuldade": 3,
+    "enunciado": "A programação dinâmica é indicada quando o problema",
+    "alternativas": [
+      "não possui subproblemas.",
+      "tem subproblemas independentes e sem repetição.",
+      "é resolvido apenas por força bruta.",
+      "depende exclusivamente de números aleatórios.",
+      "tem subproblemas sobrepostos e estrutura ótima."
+    ],
+    "correta": 4,
+    "explicacao": "Ao guardar os resultados dos subproblemas (memoização ou tabela), evita-se recalculá-los, como em Fibonacci e na mochila.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Algoritmos gulosos",
+    "dificuldade": 3,
+    "enunciado": "Um algoritmo guloso (greedy) constrói a solução",
+    "alternativas": [
+      "testando todas as combinações possíveis.",
+      "dividindo o problema em partes iguais e recursivas.",
+      "escolhendo, a cada passo, a opção localmente ótima.",
+      "revisando decisões anteriores em cada etapa.",
+      "guardando todos os subproblemas em uma tabela."
+    ],
+    "correta": 2,
+    "explicacao": "A estratégia gulosa faz a melhor escolha imediata, sem reconsiderar, e nem sempre produz a solução ótima global. Em alguns problemas, como Kruskal e Dijkstra, ela é correta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ordenação — estabilidade",
+    "dificuldade": 3,
+    "enunciado": "Um algoritmo de ordenação estável é aquele que",
+    "alternativas": [
+      "nunca altera a ordem dos elementos.",
+      "ordena sempre em tempo linear.",
+      "só funciona com elementos distintos.",
+      "usa apenas memória constante.",
+      "preserva a ordem relativa de elementos com chaves iguais."
+    ],
+    "correta": 4,
+    "explicacao": "Na ordenação estável, elementos com chaves iguais mantêm a ordem original. O merge sort é estável, e o quicksort usual, não.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ordenação — inserção",
+    "dificuldade": 3,
+    "enunciado": "A ordenação por inserção (insertion sort) tem bom desempenho quando o vetor",
+    "alternativas": [
+      "está em ordem inversa.",
+      "tem elementos todos distintos.",
+      "é muito grande e aleatório.",
+      "está quase ordenado.",
+      "contém apenas valores negativos."
+    ],
+    "correta": 3,
+    "explicacao": "Em vetor quase ordenado, cada elemento se desloca poucas posições, e o custo se aproxima de O(n). No pior caso, é O(n²).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Pilhas — aplicações",
+    "dificuldade": 2,
+    "enunciado": "Uma aplicação típica de pilha é",
+    "alternativas": [
+      "o escalonamento de processos por prioridade.",
+      "a verificação do balanceamento de parênteses.",
+      "a fila de impressão de documentos.",
+      "o armazenamento de registros por chave.",
+      "a ordenação de vetores grandes."
+    ],
+    "correta": 1,
+    "explicacao": "A pilha empilha cada abertura e desempilha a cada fechamento. Também serve para desfazer ações, avaliar expressões e controlar chamadas de funções.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Recursão — fatorial",
+    "dificuldade": 1,
+    "enunciado": "Em uma função recursiva que calcula o fatorial, o valor de 5! é",
+    "alternativas": [
+      "25.",
+      "60.",
+      "120.",
+      "100.",
+      "720."
+    ],
+    "correta": 2,
+    "explicacao": "5! = 5 × 4 × 3 × 2 × 1 = 120.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Árvores — terminologia",
+    "dificuldade": 2,
+    "enunciado": "Em uma árvore, o nó que não possui filhos é chamado de",
+    "alternativas": [
+      "folha.",
+      "raiz.",
+      "pai.",
+      "irmão.",
+      "ancestral."
+    ],
+    "correta": 0,
+    "explicacao": "A folha é o nó sem filhos, e a raiz é o nó sem pai. Nós com o mesmo pai são irmãos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

@@ -1,0 +1,761 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques — SQL Injection",
+    "dificuldade": 2,
+    "enunciado": "O ataque de SQL Injection consiste em",
+    "alternativas": [
+      "interceptar o tráfego de uma rede sem fio.",
+      "enviar e-mails falsos para obter senhas.",
+      "inserir comandos SQL em entradas não tratadas.",
+      "sobrecarregar o servidor com requisições.",
+      "instalar programas maliciosos no computador do usuário."
+    ],
+    "correta": 2,
+    "explicacao": "A injeção ocorre quando a entrada do usuário altera a consulta executada no banco. A defesa é o uso de consultas parametrizadas e a validação das entradas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques — XSS",
+    "dificuldade": 2,
+    "enunciado": "No ataque de cross-site scripting (XSS), o atacante consegue",
+    "alternativas": [
+      "executar scripts no navegador da vítima.",
+      "quebrar a criptografia do banco de dados.",
+      "alterar o endereço MAC da vítima.",
+      "escalar privilégios no sistema operacional.",
+      "desligar o servidor remotamente."
+    ],
+    "correta": 0,
+    "explicacao": "O XSS injeta código em páginas vistas por outros usuários. A mitigação é a codificação da saída e o uso de políticas como a CSP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques — CSRF",
+    "dificuldade": 3,
+    "enunciado": "No ataque CSRF, o atacante induz o navegador da vítima, já autenticada, a",
+    "alternativas": [
+      "revelar a senha em texto claro.",
+      "instalar um certificado falso.",
+      "trocar o servidor DNS.",
+      "abrir uma conexão direta com o banco de dados.",
+      "enviar requisições ao site em que está logada."
+    ],
+    "correta": 4,
+    "explicacao": "O CSRF aproveita a sessão ativa para executar ações não desejadas. Tokens anti-CSRF e cookies SameSite ajudam na defesa.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques — DDoS",
+    "dificuldade": 2,
+    "enunciado": "O ataque DDoS tem como objetivo principal",
+    "alternativas": [
+      "roubar a senha dos administradores de rede.",
+      "alterar o conteúdo de páginas web.",
+      "cifrar os arquivos e pedir resgate.",
+      "derrubar um serviço por excesso de requisições.",
+      "capturar teclas digitadas."
+    ],
+    "correta": 3,
+    "explicacao": "O DDoS atinge a disponibilidade, e costuma usar botnets. Mitigação inclui filtragem, limitação de taxa e serviços de absorção de tráfego.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques — ransomware",
+    "dificuldade": 1,
+    "enunciado": "O ransomware é um tipo de malware que",
+    "alternativas": [
+      "apenas exibe propagandas ao usuário.",
+      "cifra os dados da vítima e cobra resgate.",
+      "registra as teclas digitadas.",
+      "abre uma porta oculta para o invasor.",
+      "copia dados em segredo para um servidor externo."
+    ],
+    "correta": 1,
+    "explicacao": "O ransomware sequestra dados por criptografia. As melhores defesas são backups isolados e testados, atualizações e a conscientização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques — man-in-the-middle",
+    "dificuldade": 2,
+    "enunciado": "No ataque man-in-the-middle, o invasor",
+    "alternativas": [
+      "infecta apenas servidores de e-mail.",
+      "apaga os registros do sistema.",
+      "usa somente força bruta contra as senhas.",
+      "esgota o espaço em disco do servidor.",
+      "fica entre as partes e intercepta o tráfego."
+    ],
+    "correta": 4,
+    "explicacao": "O uso de TLS com validação de certificados e de VPNs reduz o risco de interceptação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques — engenharia social",
+    "dificuldade": 1,
+    "enunciado": "A engenharia social explora principalmente",
+    "alternativas": [
+      "o comportamento humano, para obter acesso.",
+      "falhas de código em aplicativos.",
+      "vulnerabilidades de firmware.",
+      "fraquezas de algoritmos criptográficos antigos.",
+      "erros de configuração em roteadores."
+    ],
+    "correta": 0,
+    "explicacao": "Phishing, pretexting e baiting buscam enganar pessoas, e a defesa envolve treinamento e procedimentos de verificação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Criptografia — hash e senhas",
+    "dificuldade": 3,
+    "enunciado": "Para armazenar senhas de usuários, a prática mais adequada é guardar",
+    "alternativas": [
+      "o texto original, protegido por controle de acesso.",
+      "a senha cifrada com chave simétrica fixa.",
+      "o hash com sal, de algoritmo próprio para senhas.",
+      "um hash simples sem sal, como MD5.",
+      "a senha codificada em Base64."
+    ],
+    "correta": 2,
+    "explicacao": "Funções como bcrypt, scrypt e Argon2 são lentas de propósito, e o sal evita ataques com tabelas pré-computadas. O Base64 é codificação, não proteção.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Criptografia — TLS",
+    "dificuldade": 3,
+    "enunciado": "Durante o handshake do TLS, o certificado digital do servidor serve para",
+    "alternativas": [
+      "cifrar todos os dados da sessão com a chave pública.",
+      "autenticar o servidor perante o cliente.",
+      "compactar os dados enviados.",
+      "gerar o endereço IP do cliente.",
+      "substituir o protocolo TCP."
+    ],
+    "correta": 1,
+    "explicacao": "O certificado, assinado por uma autoridade certificadora, vincula a chave pública à identidade do servidor. A sessão usa chaves simétricas negociadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "PKI — revogação de certificados",
+    "dificuldade": 3,
+    "enunciado": "Quando a chave privada de um certificado é comprometida, a medida adequada é",
+    "alternativas": [
+      "manter o certificado até o fim da validade.",
+      "trocar apenas o nome do titular.",
+      "divulgar a chave privada à equipe.",
+      "revogar o certificado e emitir outro.",
+      "mudar o algoritmo de hash sem revogar."
+    ],
+    "correta": 3,
+    "explicacao": "A autoridade certificadora publica a revogação por LCR ou OCSP, e o novo certificado é emitido com par de chaves novo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Autenticação — OAuth 2.0",
+    "dificuldade": 3,
+    "enunciado": "O OAuth 2.0 é um protocolo voltado a",
+    "alternativas": [
+      "cifrar discos rígidos.",
+      "filtrar pacotes em firewalls.",
+      "distribuir endereços IP.",
+      "delegar acesso sem passar a senha.",
+      "assinar documentos eletrônicos oficiais."
+    ],
+    "correta": 3,
+    "explicacao": "O OAuth 2.0 trata de autorização por tokens de acesso. O OpenID Connect acrescenta autenticação sobre ele.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Autenticação — JWT",
+    "dificuldade": 3,
+    "enunciado": "Um JSON Web Token (JWT) assinado garante, principalmente,",
+    "alternativas": [
+      "a confidencialidade do conteúdo.",
+      "a impossibilidade de leitura por terceiros.",
+      "o anonimato do usuário.",
+      "o armazenamento seguro de senhas.",
+      "a integridade e a autenticidade do token."
+    ],
+    "correta": 4,
+    "explicacao": "O JWT assinado permite verificar que não foi alterado. O conteúdo é apenas codificado em Base64URL, e não é secreto, salvo se for cifrado.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Autenticação — MFA",
+    "dificuldade": 2,
+    "enunciado": "A autenticação multifator combina",
+    "alternativas": [
+      "duas senhas escolhidas pelo usuário.",
+      "fatores de categorias distintas.",
+      "o mesmo fator, repetido duas vezes.",
+      "um login e o nome do usuário.",
+      "várias contas do mesmo serviço."
+    ],
+    "correta": 1,
+    "explicacao": "Os fatores são algo que se sabe, algo que se tem e algo que se é. Combinar categorias diferentes reduz o risco de comprometimento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Controle de acesso — RBAC",
+    "dificuldade": 3,
+    "enunciado": "No controle de acesso baseado em papéis (RBAC), as permissões são atribuídas",
+    "alternativas": [
+      "diretamente a cada usuário, sem agrupamento prévio.",
+      "a cada arquivo, pelo seu criador.",
+      "aos papéis, aos quais os usuários se associam.",
+      "a todos os usuários, por padrão.",
+      "apenas a administradores de rede."
+    ],
+    "correta": 2,
+    "explicacao": "O RBAC simplifica a administração, pois mudar a função do usuário muda seu conjunto de permissões.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança — hardening",
+    "dificuldade": 3,
+    "enunciado": "O hardening de um servidor consiste em",
+    "alternativas": [
+      "reduzir a superfície de ataque.",
+      "instalar o maior número possível de serviços.",
+      "manter as senhas padrão do fabricante.",
+      "desativar as atualizações de segurança.",
+      "liberar todas as portas do firewall."
+    ],
+    "correta": 0,
+    "explicacao": "Inclui remover serviços desnecessários, fechar portas, aplicar atualizações e aplicar o princípio do menor privilégio.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de vulnerabilidades — CVSS",
+    "dificuldade": 3,
+    "enunciado": "O CVSS é um padrão utilizado para",
+    "alternativas": [
+      "cifrar comunicações entre servidores.",
+      "medir a velocidade de redes locais.",
+      "calcular o tamanho de bancos de dados grandes.",
+      "validar certificados digitais.",
+      "avaliar a severidade de vulnerabilidades."
+    ],
+    "correta": 4,
+    "explicacao": "O CVSS gera uma pontuação de 0 a 10, usada para priorizar a correção. A CVE é o identificador de vulnerabilidades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes de invasão",
+    "dificuldade": 3,
+    "enunciado": "Um teste de invasão (pentest) autorizado tem como finalidade",
+    "alternativas": [
+      "causar danos ao ambiente para punir falhas.",
+      "substituir o monitoramento contínuo.",
+      "coletar dados pessoais dos usuários.",
+      "achar vulnerabilidades de forma controlada.",
+      "eliminar a necessidade de correções."
+    ],
+    "correta": 3,
+    "explicacao": "O pentest é feito sob escopo e autorização formais, e produz um relatório com evidências e recomendações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SIEM",
+    "dificuldade": 3,
+    "enunciado": "Uma solução SIEM é usada para",
+    "alternativas": [
+      "criar cópias de segurança de bancos de dados.",
+      "distribuir atualizações de sistema.",
+      "correlacionar eventos de segurança.",
+      "montar redes privadas virtuais.",
+      "emitir certificados digitais."
+    ],
+    "correta": 2,
+    "explicacao": "O SIEM centraliza logs, correlaciona eventos e gera alertas, e apoia a detecção e a resposta a incidentes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Resposta a incidentes — fases",
+    "dificuldade": 3,
+    "enunciado": "Em um processo de resposta a incidentes, a fase de contenção ocorre",
+    "alternativas": [
+      "após a detecção, para limitar a propagação.",
+      "antes de qualquer detecção do incidente.",
+      "apenas depois da elaboração do relatório final.",
+      "no momento da compra de equipamentos.",
+      "somente na fase de treinamento."
+    ],
+    "correta": 0,
+    "explicacao": "O ciclo inclui preparação, detecção e análise, contenção, erradicação, recuperação e lições aprendidas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança física",
+    "dificuldade": 2,
+    "enunciado": "Em um datacenter, o controle de acesso físico pode incluir",
+    "alternativas": [
+      "liberar a entrada a qualquer visitante.",
+      "crachás, biometria e registro de visitantes.",
+      "compartilhar crachás entre os funcionários.",
+      "manter as portas abertas durante o expediente.",
+      "dispensar registro de entrada e saída."
+    ],
+    "correta": 1,
+    "explicacao": "Controles físicos protegem equipamentos e dados e devem ser registrados, para auditoria.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Princípios — defesa em profundidade",
+    "dificuldade": 2,
+    "enunciado": "A defesa em profundidade baseia-se em",
+    "alternativas": [
+      "várias camadas de controles complementares.",
+      "um único controle muito robusto.",
+      "confiança total na rede interna.",
+      "uso exclusivo de antivírus.",
+      "isolar a empresa da internet por inteiro."
+    ],
+    "correta": 0,
+    "explicacao": "Se uma camada falha, outras ainda protegem. Combina controles físicos, de rede, de host, de aplicação e de pessoas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Zero Trust",
+    "dificuldade": 3,
+    "enunciado": "O modelo Zero Trust parte do princípio de que",
+    "alternativas": [
+      "toda a rede interna é confiável.",
+      "a autenticação ocorre uma única vez no ano.",
+      "apenas usuários externos devem ser verificados.",
+      "nenhum acesso é confiável por padrão.",
+      "firewalls tornam as demais proteções desnecessárias."
+    ],
+    "correta": 3,
+    "explicacao": "O modelo exige verificação contínua de identidade, dispositivo e contexto, com o mínimo privilégio, independentemente da localização na rede.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — pirâmide de testes",
+    "dificuldade": 3,
+    "enunciado": "Na pirâmide de testes, espera-se que haja mais testes",
+    "alternativas": [
+      "de ponta a ponta que unitários.",
+      "manuais que automatizados.",
+      "de aceitação que de unidade.",
+      "de carga que de integração.",
+      "unitários que de ponta a ponta."
+    ],
+    "correta": 4,
+    "explicacao": "Os testes unitários são rápidos e baratos, e formam a base. Os de ponta a ponta são lentos e frágeis, por isso devem ser menos numerosos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — caixa-preta",
+    "dificuldade": 2,
+    "enunciado": "Nos testes de caixa-preta, o testador",
+    "alternativas": [
+      "analisa o código-fonte linha a linha.",
+      "examina apenas o fluxo interno de dados do código.",
+      "verifica as saídas sem ver a implementação.",
+      "escreve o código do sistema.",
+      "altera a estrutura interna do programa."
+    ],
+    "correta": 2,
+    "explicacao": "Os testes de caixa-preta partem dos requisitos e das entradas e saídas esperadas. Os de caixa-branca usam a estrutura interna.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes — regressão",
+    "dificuldade": 2,
+    "enunciado": "O teste de regressão é executado para verificar que",
+    "alternativas": [
+      "o sistema novo atende ao contrato.",
+      "as mudanças não quebraram o que existia.",
+      "o código está bem documentado.",
+      "o desempenho atende ao limite máximo definido.",
+      "o usuário aprova a interface."
+    ],
+    "correta": 1,
+    "explicacao": "A regressão repete testes após alterações, e é muito beneficiada pela automação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "TDD",
+    "dificuldade": 3,
+    "enunciado": "No desenvolvimento orientado a testes (TDD), o ciclo é",
+    "alternativas": [
+      "código, depois testes, depois a entrega final.",
+      "projeto, código e documentação.",
+      "teste manual, ajuste e implantação.",
+      "refatorar, entregar e testar.",
+      "escrever teste falho, passar e refatorar."
+    ],
+    "correta": 4,
+    "explicacao": "O ciclo vermelho-verde-refatorar orienta o desenvolvimento por meio de pequenos testes escritos antes do código.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Requisitos — funcionais e não funcionais",
+    "dificuldade": 2,
+    "enunciado": "É exemplo de requisito não funcional",
+    "alternativas": [
+      "o sistema permitir o cadastro de processos.",
+      "o usuário poder emitir um relatório.",
+      "o sistema calcular o valor das custas.",
+      "o sistema responder em até dois segundos.",
+      "o usuário poder pesquisar por número."
+    ],
+    "correta": 3,
+    "explicacao": "Requisitos não funcionais tratam de qualidade, como desempenho, segurança e usabilidade. Os funcionais descrevem o que o sistema faz.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Requisitos — rastreabilidade",
+    "dificuldade": 3,
+    "enunciado": "A matriz de rastreabilidade de requisitos permite",
+    "alternativas": [
+      "calcular o custo total do projeto.",
+      "medir o tempo de resposta do sistema.",
+      "ligar cada requisito aos seus testes.",
+      "definir os papéis da equipe.",
+      "registrar as falhas de segurança."
+    ],
+    "correta": 2,
+    "explicacao": "A rastreabilidade mostra de onde vem cada requisito e onde é atendido, e facilita a análise de impacto de mudanças.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — diagrama de casos de uso",
+    "dificuldade": 2,
+    "enunciado": "O diagrama de casos de uso da UML representa",
+    "alternativas": [
+      "as funcionalidades vistas pelos atores.",
+      "a estrutura de tabelas do banco de dados.",
+      "a sequência de mensagens no tempo.",
+      "a implantação em servidores.",
+      "os estados de um objeto."
+    ],
+    "correta": 0,
+    "explicacao": "Mostra atores e casos de uso, e delimita o escopo funcional. A sequência é mostrada no diagrama de sequência.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — diagrama de classes",
+    "dificuldade": 2,
+    "enunciado": "No diagrama de classes, a associação de composição indica que",
+    "alternativas": [
+      "as partes podem existir sem o todo.",
+      "as partes dependem do todo.",
+      "as classes não têm relação entre si.",
+      "uma classe herda atributos da outra.",
+      "ambas as classes são abstratas."
+    ],
+    "correta": 1,
+    "explicacao": "A composição é uma agregação forte, em que o ciclo de vida das partes está ligado ao do todo. Na agregação simples, as partes existem de modo independente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Qualidade — métricas",
+    "dificuldade": 3,
+    "enunciado": "A complexidade ciclomática de um trecho de código mede",
+    "alternativas": [
+      "o número de linhas de comentário.",
+      "o tamanho do arquivo em bytes.",
+      "o número de caminhos independentes.",
+      "o tempo de compilação.",
+      "a quantidade de variáveis globais usadas."
+    ],
+    "correta": 2,
+    "explicacao": "Proposta por McCabe, a métrica estima a complexidade e a quantidade mínima de testes para cobrir os caminhos. Valores altos indicam código difícil de testar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de configuração — branching",
+    "dificuldade": 2,
+    "enunciado": "Em um sistema de controle de versões como o Git, uma branch (ramificação) permite",
+    "alternativas": [
+      "apagar o histórico do projeto.",
+      "desenvolver alterações isoladas.",
+      "impedir que outros usuários vejam o código.",
+      "compilar o código sem testes.",
+      "cifrar o repositório."
+    ],
+    "correta": 1,
+    "explicacao": "As branches isolam o trabalho e depois são integradas por merge ou rebase, em geral após revisão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Git — comandos",
+    "dificuldade": 1,
+    "enunciado": "No Git, o comando git commit é usado para",
+    "alternativas": [
+      "baixar alterações de um repositório remoto.",
+      "criar uma nova ramificação.",
+      "enviar as alterações ao servidor remoto.",
+      "desfazer o último merge.",
+      "registrar as alterações no histórico local."
+    ],
+    "correta": 4,
+    "explicacao": "O commit grava um instantâneo no repositório local. O push envia ao remoto, e o pull ou fetch traz alterações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

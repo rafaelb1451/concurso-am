@@ -1,0 +1,922 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Índices em bancos de dados relacionais",
+    "dificuldade": 2,
+    "enunciado": "Sobre o uso de índices em tabelas de um banco de dados relacional, é correto afirmar que eles",
+    "alternativas": [
+      "eliminam a necessidade de chave primária, pois já identificam cada linha.",
+      "aceleram inserções e atualizações, porque mantêm os dados sempre ordenados.",
+      "aceleram buscas, mas encarecem inserções e atualizações.",
+      "só podem ser criados sobre a coluna da chave primária da tabela.",
+      "são armazenados fora do banco e dispensam espaço adicional em disco."
+    ],
+    "correta": 2,
+    "explicacao": "O índice (em geral uma árvore B) reduz o número de leituras em buscas e junções, mas precisa ser mantido a cada inserção, alteração ou exclusão, o que tem custo de escrita e de espaço. Pode ser criado sobre várias colunas e não substitui a chave primária.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Data warehouse — características de Inmon",
+    "dificuldade": 2,
+    "enunciado": "Uma das características clássicas de um data warehouse é ser não volátil, o que significa que os dados",
+    "alternativas": [
+      "são apagados após cada consulta analítica, para liberar espaço.",
+      "refletem apenas o instante atual, sem manter histórico.",
+      "são atualizados diretamente pelos usuários, em tempo real.",
+      "não são alterados após a carga, apenas consultados.",
+      "são armazenados sem qualquer integração entre as fontes."
+    ],
+    "correta": 3,
+    "explicacao": "No data warehouse, após a carga os dados são apenas lidos e acrescidos, o que preserva o histórico. As demais características clássicas são ser orientado a assunto, integrado e variante no tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Bancos NoSQL — tipos",
+    "dificuldade": 2,
+    "enunciado": "O Neo4j, utilizado para armazenar entidades e seus relacionamentos e consultá-los por travessia, é um banco de dados NoSQL do tipo",
+    "alternativas": [
+      "orientado a grafos.",
+      "chave-valor.",
+      "orientado a documentos.",
+      "orientado a colunas.",
+      "relacional em memória."
+    ],
+    "correta": 0,
+    "explicacao": "O Neo4j é um banco de grafos, com nós e arestas. Redis é exemplo de chave-valor, MongoDB de documentos e Cassandra de famílias de colunas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ETL em data warehouse",
+    "dificuldade": 1,
+    "enunciado": "No processo ETL aplicado à construção de um data warehouse, as etapas ocorrem, na ordem,",
+    "alternativas": [
+      "carga, transformação e extração.",
+      "transformação, extração e carga.",
+      "extração, carga e transformação, necessariamente.",
+      "carga, extração e transformação.",
+      "extração, transformação e carga."
+    ],
+    "correta": 4,
+    "explicacao": "ETL significa Extract, Transform, Load: os dados são extraídos das fontes, limpos e padronizados na transformação e depois carregados no destino. A variação ELT carrega antes de transformar, mas não é a ordem clássica.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — visões (VIEW)",
+    "dificuldade": 2,
+    "enunciado": "Em SQL, uma visão (VIEW) é",
+    "alternativas": [
+      "uma cópia física e independente da tabela, atualizada manualmente.",
+      "uma tabela virtual definida por uma consulta armazenada.",
+      "um índice criado para acelerar consultas sobre colunas texto.",
+      "uma regra que impede a exclusão de linhas referenciadas.",
+      "um procedimento que só é executado no encerramento da sessão."
+    ],
+    "correta": 1,
+    "explicacao": "A visão é uma consulta nomeada, que se comporta como tabela virtual e pode simplificar acesso e restringir colunas. O índice acelera buscas e a restrição de chave estrangeira impede exclusões de linhas referenciadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Singleton",
+    "dificuldade": 2,
+    "enunciado": "O padrão de projeto que garante que uma classe tenha apenas uma instância e fornece um ponto global de acesso a ela é o",
+    "alternativas": [
+      "Factory Method.",
+      "Singleton.",
+      "Observer.",
+      "Strategy.",
+      "Decorator."
+    ],
+    "correta": 1,
+    "explicacao": "O Singleton restringe a criação a uma única instância. O Factory Method delega a criação de objetos às subclasses, o Observer notifica dependentes, o Strategy encapsula algoritmos intercambiáveis e o Decorator acrescenta responsabilidades dinamicamente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Padrões de projeto — Observer",
+    "dificuldade": 2,
+    "enunciado": "O padrão Observer define uma dependência do tipo",
+    "alternativas": [
+      "muitos para muitos entre classes, sem comunicação entre os objetos.",
+      "um para um entre uma classe e sua superclasse, para reutilizar código.",
+      "um para muitos: a mudança no objeto observado notifica seus dependentes.",
+      "muitos para um entre interfaces, para esconder a criação dos objetos.",
+      "um para muitos entre bancos de dados, para replicar tabelas."
+    ],
+    "correta": 2,
+    "explicacao": "No Observer, quando o estado do sujeito muda, todos os observadores registrados são notificados e atualizados automaticamente. É padrão comportamental e não trata de herança, criação de objetos ou replicação de dados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Kanban — limite de trabalho em andamento",
+    "dificuldade": 2,
+    "enunciado": "Uma prática central do Kanban para evitar sobrecarga da equipe e expor gargalos no fluxo é",
+    "alternativas": [
+      "estimar todas as tarefas em pontos de história antes de iniciá-las.",
+      "fixar iterações de duração constante, como a Sprint.",
+      "designar um gerente que atribui as tarefas a cada desenvolvedor.",
+      "congelar o backlog durante toda a execução do projeto.",
+      "limitar a quantidade de itens em andamento (WIP) em cada etapa."
+    ],
+    "correta": 4,
+    "explicacao": "O Kanban visualiza o fluxo e limita o trabalho em andamento por etapa, o que torna os gargalos visíveis. Iterações fixas e papéis predefinidos são características do Scrum.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Integração contínua",
+    "dificuldade": 2,
+    "enunciado": "A prática de integração contínua consiste em",
+    "alternativas": [
+      "integrar o código com frequência, com build e testes automatizados.",
+      "integrar o código de todos os desenvolvedores apenas na entrega final do projeto.",
+      "restringir os testes automatizados ao ambiente de homologação.",
+      "congelar o repositório até a aprovação do cliente.",
+      "substituir a revisão de código por testes manuais."
+    ],
+    "correta": 0,
+    "explicacao": "Na integração contínua, as alterações são integradas várias vezes ao dia e validadas por build e testes automatizados, o que revela conflitos e defeitos cedo. Postergar a integração é justamente o que a prática evita.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelos de ciclo de vida — cascata",
+    "dificuldade": 1,
+    "enunciado": "No modelo de ciclo de vida em cascata, as fases do desenvolvimento",
+    "alternativas": [
+      "são executadas de forma sobreposta, com entregas semanais ao cliente.",
+      "ocorrem em ciclos curtos, e cada ciclo gera um incremento funcional.",
+      "são definidas apenas depois que o código é escrito.",
+      "seguem sequência linear, e cada fase só começa após o fim da anterior.",
+      "dispensam a documentação de requisitos no início do projeto."
+    ],
+    "correta": 3,
+    "explicacao": "O modelo em cascata é sequencial: requisitos, projeto, implementação, testes e manutenção, com pouca volta entre as fases. Ciclos curtos com incrementos são característicos dos métodos ágeis.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "VLAN — IEEE 802.1Q",
+    "dificuldade": 2,
+    "enunciado": "Em uma rede local, uma VLAN permite",
+    "alternativas": [
+      "ampliar o alcance do sinal sem fio, repetindo o sinal do ponto de acesso.",
+      "segmentar logicamente a rede em domínios de broadcast distintos.",
+      "traduzir endereços privados em endereços públicos na saída da rede.",
+      "converter nomes de domínio em endereços IP.",
+      "atribuir endereços IP dinamicamente aos dispositivos conectados."
+    ],
+    "correta": 1,
+    "explicacao": "A VLAN divide logicamente um ou mais switches em redes independentes, reduz o broadcast e melhora o controle. O padrão 802.1Q marca os quadros com a identificação da VLAN. Tradução de endereços é NAT, resolução de nomes é DNS e concessão de IP é DHCP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Protocolos de roteamento — OSPF",
+    "dificuldade": 2,
+    "enunciado": "O protocolo de roteamento interno que utiliza o algoritmo de estado de enlace (link-state) e divide a rede em áreas é o",
+    "alternativas": [
+      "OSPF.",
+      "RIP.",
+      "BGP.",
+      "EGP.",
+      "ARP."
+    ],
+    "correta": 0,
+    "explicacao": "O OSPF é um protocolo de gateway interno de estado de enlace e usa áreas para escalar. O RIP é de vetor de distância, o BGP troca rotas entre sistemas autônomos e o ARP resolve endereços da camada de enlace.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Protocolos de correio eletrônico",
+    "dificuldade": 1,
+    "enunciado": "O protocolo utilizado para o envio de mensagens de correio eletrônico do cliente ao servidor e entre servidores de e-mail é o",
+    "alternativas": [
+      "POP3.",
+      "IMAP.",
+      "FTP.",
+      "SMTP.",
+      "SNMP."
+    ],
+    "correta": 3,
+    "explicacao": "O SMTP transporta o e-mail no envio e entre servidores. POP3 e IMAP servem para o usuário receber ou acessar as mensagens na caixa postal, e o IMAP as mantém no servidor.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Redes sem fio — padrões IEEE 802.11",
+    "dificuldade": 2,
+    "enunciado": "O padrão IEEE 802.11ax é conhecido comercialmente como",
+    "alternativas": [
+      "Wi-Fi 4.",
+      "Wi-Fi 5.",
+      "Wi-Fi 7.",
+      "Wi-Fi 3.",
+      "Wi-Fi 6."
+    ],
+    "correta": 4,
+    "explicacao": "O 802.11ax corresponde ao Wi-Fi 6, e o 802.11ac ao Wi-Fi 5, e o 802.11n ao Wi-Fi 4. O Wi-Fi 7 corresponde ao 802.11be.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelo OSI — camada de rede",
+    "dificuldade": 1,
+    "enunciado": "No modelo de referência OSI, a camada responsável pelo endereçamento lógico e pelo roteamento dos pacotes entre redes diferentes é a camada",
+    "alternativas": [
+      "de enlace.",
+      "de transporte.",
+      "de rede.",
+      "de sessão.",
+      "física."
+    ],
+    "correta": 2,
+    "explicacao": "A camada de rede (terceira) trata de endereçamento lógico, como o IP, e de roteamento. A de enlace usa endereços físicos (MAC), e a de transporte cuida da comunicação fim a fim, como TCP e UDP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Firewall — inspeção de estado",
+    "dificuldade": 2,
+    "enunciado": "Um firewall com inspeção de estado (stateful) diferencia-se de um filtro de pacotes simples por",
+    "alternativas": [
+      "analisar apenas o endereço de origem de cada pacote isoladamente.",
+      "cifrar o conteúdo de todos os pacotes que atravessam a rede.",
+      "operar exclusivamente na camada de aplicação.",
+      "dispensar regras de acesso configuradas pelo administrador.",
+      "acompanhar o estado das conexões e decidir pelo contexto."
+    ],
+    "correta": 4,
+    "explicacao": "O firewall stateful mantém uma tabela de conexões e permite, por exemplo, apenas respostas a conexões iniciadas internamente. O filtro simples avalia cada pacote isoladamente. Nenhum dos dois cifra o tráfego, e ambos dependem de regras.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques web — SQL Injection",
+    "dificuldade": 2,
+    "enunciado": "A medida de desenvolvimento mais eficaz para evitar ataques de SQL Injection é",
+    "alternativas": [
+      "usar consultas parametrizadas, sem concatenar a entrada ao SQL.",
+      "ocultar mensagens de erro e manter o código sem outras alterações.",
+      "limitar o tamanho dos campos do formulário a dez caracteres.",
+      "cifrar a senha do usuário no navegador antes do envio.",
+      "usar o protocolo HTTPS em todas as páginas do site."
+    ],
+    "correta": 0,
+    "explicacao": "Com consultas parametrizadas (prepared statements) o banco trata a entrada como dado, e não como parte do comando. Ocultar erros, limitar tamanho e usar HTTPS podem ajudar de outras formas, mas não eliminam a injeção.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataques web — XSS",
+    "dificuldade": 2,
+    "enunciado": "O ataque Cross-Site Scripting (XSS) consiste em",
+    "alternativas": [
+      "esgotar os recursos de um servidor com requisições simultâneas.",
+      "injetar scripts em páginas, executados no navegador de outras vítimas.",
+      "interceptar o tráfego cifrado entre o cliente e o servidor.",
+      "descobrir senhas por tentativa de todas as combinações possíveis.",
+      "inserir comandos SQL em campos de formulário."
+    ],
+    "correta": 1,
+    "explicacao": "No XSS, o atacante faz o site entregar código a outras vítimas, por exemplo para roubar cookies de sessão. A defesa é validar a entrada e codificar a saída. Esgotar recursos é negação de serviço, e tentar combinações é força bruta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IDS e IPS",
+    "dificuldade": 2,
+    "enunciado": "Diferentemente de um sistema de detecção de intrusão (IDS), que apenas alerta, um sistema de prevenção de intrusão (IPS) pode",
+    "alternativas": [
+      "apenas registrar eventos em arquivos de log para análise posterior.",
+      "restaurar arquivos apagados por um invasor a partir do backup.",
+      "substituir a necessidade de atualizações de segurança do sistema.",
+      "atuar em linha e bloquear o tráfego malicioso identificado.",
+      "emitir certificados digitais para os usuários da rede."
+    ],
+    "correta": 3,
+    "explicacao": "O IPS fica no caminho do tráfego e pode descartar pacotes ou encerrar conexões suspeitas. O IDS observa e alerta. Nenhum dos dois restaura arquivos nem emite certificados, e não substituem a aplicação de correções.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Certificado digital e autoridade certificadora",
+    "dificuldade": 2,
+    "enunciado": "Um certificado digital, emitido por uma Autoridade Certificadora, vincula a identidade de seu titular",
+    "alternativas": [
+      "a uma senha, que fica armazenada em texto aberto no certificado.",
+      "ao seu endereço IP, que deve ser sempre estático.",
+      "à sua chave pública, e o conjunto é assinado digitalmente pela autoridade.",
+      "à sua chave privada, que é divulgada a todos os que verificam o certificado.",
+      "a um algoritmo de hash, que substitui a chave pública."
+    ],
+    "correta": 2,
+    "explicacao": "O certificado associa a identidade à chave pública e é assinado pela AC, o que permite confiar na chave. A chave privada nunca deve ser divulgada, e o certificado não guarda senha nem depende de IP fixo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gerenciamento de projetos — caminho crítico",
+    "dificuldade": 2,
+    "enunciado": "Em gerenciamento de projetos, o caminho crítico é",
+    "alternativas": [
+      "o conjunto de atividades de maior custo do projeto.",
+      "a lista de riscos com maior probabilidade de ocorrência.",
+      "o trajeto das entregas até a aprovação do patrocinador.",
+      "a sequência de atividades de maior duração, que define o prazo mínimo.",
+      "a sequência de atividades com a maior folga disponível."
+    ],
+    "correta": 3,
+    "explicacao": "O caminho crítico é a sequência mais longa de atividades dependentes, e seu atraso atrasa o projeto. Suas atividades têm folga zero. Custo e risco são outros critérios.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Guia do Scrum — Daily Scrum",
+    "dificuldade": 1,
+    "enunciado": "De acordo com o Guia do Scrum, o Daily Scrum é um evento",
+    "alternativas": [
+      "de uma hora, para apresentar o incremento aos stakeholders.",
+      "de quatro horas, para planejar a Sprint seguinte.",
+      "de três horas, destinado à retrospectiva do time.",
+      "de duração livre, definida pelo Product Owner a cada dia.",
+      "de, no máximo, 15 minutos, para inspecionar o progresso da Sprint."
+    ],
+    "correta": 4,
+    "explicacao": "O Daily Scrum tem duração máxima de 15 minutos e ocorre todos os dias da Sprint, para os Developers inspecionarem o progresso e adaptarem o plano. Apresentar o incremento é a função da Sprint Review.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — central de serviços",
+    "dificuldade": 1,
+    "enunciado": "Na gestão de serviços de TI, a central de serviços (service desk) tem como função principal",
+    "alternativas": [
+      "aprovar o orçamento anual de tecnologia da informação.",
+      "desenvolver novos sistemas solicitados pelas áreas de negócio.",
+      "ser o ponto único de contato entre usuários e TI.",
+      "auditar a conformidade dos contratos de fornecedores.",
+      "definir a arquitetura corporativa de dados."
+    ],
+    "correta": 2,
+    "explicacao": "O service desk registra e encaminha incidentes e requisições e comunica o andamento aos usuários, sendo o ponto único de contato. As demais atividades pertencem a outras áreas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "BPMN — gateways",
+    "dificuldade": 2,
+    "enunciado": "Na notação BPMN, o elemento representado por um losango, que controla a divergência e a convergência do fluxo de sequência, é o",
+    "alternativas": [
+      "evento de início.",
+      "gateway.",
+      "evento de fim.",
+      "artefato de dados.",
+      "raia (lane)."
+    ],
+    "correta": 1,
+    "explicacao": "O gateway (losango) representa decisões, divisões e junções do fluxo. Os eventos são círculos, a raia organiza responsabilidades e o artefato de dados representa informações usadas ou geradas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de riscos — respostas ao risco",
+    "dificuldade": 2,
+    "enunciado": "Ao contratar um seguro para cobrir possíveis perdas decorrentes de um risco, a organização adota a resposta de",
+    "alternativas": [
+      "transferir o risco a um terceiro.",
+      "aceitar o risco.",
+      "evitar o risco.",
+      "mitigar o risco, reduzindo sua probabilidade.",
+      "ignorar o risco, sem qualquer tratamento."
+    ],
+    "correta": 0,
+    "explicacao": "Transferir o risco repassa parte do impacto financeiro a outra parte, como no seguro ou na terceirização. Mitigar reduz probabilidade ou impacto, evitar elimina a causa e aceitar mantém o risco conscientemente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Estruturas de dados — pilha",
+    "dificuldade": 1,
+    "enunciado": "A estrutura de dados em que o último elemento inserido é o primeiro a ser removido, política conhecida como LIFO, é a",
+    "alternativas": [
+      "fila.",
+      "pilha.",
+      "lista circular.",
+      "fila de prioridade.",
+      "tabela hash."
+    ],
+    "correta": 1,
+    "explicacao": "Na pilha, as operações de inserção (push) e remoção (pop) ocorrem no topo, e por isso vale a regra LIFO. A fila segue FIFO e a fila de prioridade retira o elemento de maior prioridade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Estruturas de dados — fila",
+    "dificuldade": 1,
+    "enunciado": "Uma fila, na qual o primeiro elemento inserido é o primeiro a ser removido, segue a política",
+    "alternativas": [
+      "FIFO.",
+      "LIFO.",
+      "FILO.",
+      "LRU.",
+      "MRU."
+    ],
+    "correta": 0,
+    "explicacao": "A fila segue FIFO (first in, first out). LIFO e FILO descrevem a pilha, e LRU e MRU são políticas de substituição de cache.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Busca binária — complexidade",
+    "dificuldade": 2,
+    "enunciado": "A busca binária em um vetor tem complexidade de tempo, no pior caso, de",
+    "alternativas": [
+      "O(n), e funciona em vetores não ordenados.",
+      "O(n log n), e exige vetor ordenado.",
+      "O(1), em qualquer situação.",
+      "O(log n), e exige vetor ordenado.",
+      "O(n²), e exige vetor ordenado."
+    ],
+    "correta": 3,
+    "explicacao": "A cada comparação a busca binária descarta metade do intervalo, o que dá O(log n), desde que o vetor esteja ordenado. A busca linear é O(n) e funciona em qualquer vetor.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Árvore binária de busca — percurso em ordem",
+    "dificuldade": 2,
+    "enunciado": "O percurso em ordem (in-order) de uma árvore binária de busca visita as chaves",
+    "alternativas": [
+      "em ordem decrescente, da maior para a menor.",
+      "do nível mais profundo para a raiz.",
+      "em ordem crescente.",
+      "em ordem aleatória, conforme a inserção.",
+      "sempre a raiz primeiro, em seguida as folhas."
+    ],
+    "correta": 2,
+    "explicacao": "Visitar a subárvore esquerda, a raiz e depois a subárvore direita, em uma árvore binária de busca, produz as chaves em ordem crescente. Visitar a raiz antes dos filhos é o percurso em pré-ordem.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Estruturas de dados e algoritmos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Algoritmos de ordenação — complexidade",
+    "dificuldade": 3,
+    "enunciado": "Sobre a complexidade dos algoritmos de ordenação, é correto afirmar que o",
+    "alternativas": [
+      "merge sort tem pior caso O(n²), e o quicksort tem sempre O(n log n).",
+      "bubble sort tem melhor caso O(1) em qualquer vetor.",
+      "quicksort tem pior caso O(n log n), e o merge sort, O(n²).",
+      "merge sort e quicksort têm pior caso O(n), por dividirem o vetor.",
+      "merge sort tem pior caso O(n log n), e o quicksort, O(n²)."
+    ],
+    "correta": 4,
+    "explicacao": "O merge sort garante O(n log n) em todos os casos, ao custo de memória adicional. O quicksort tem caso médio O(n log n), mas pode chegar a O(n²) com pivôs mal escolhidos. Nenhum algoritmo de ordenação por comparação consegue pior caso O(n).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas operacionais — memória virtual",
+    "dificuldade": 2,
+    "enunciado": "A memória virtual, nos sistemas operacionais modernos, permite",
+    "alternativas": [
+      "aumentar a velocidade da CPU, pelo uso do disco como cache.",
+      "substituir a memória cache de nível 1 da CPU.",
+      "eliminar a necessidade de proteção entre processos.",
+      "armazenar todos os processos exclusivamente na memória RAM.",
+      "executar processos maiores que a memória física, usando o disco."
+    ],
+    "correta": 4,
+    "explicacao": "Com paginação ou segmentação, o sistema mantém na RAM as partes em uso e leva o restante para o disco, e cada processo vê um espaço de endereçamento próprio e isolado. Isso não aumenta a velocidade da CPU.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas operacionais — deadlock",
+    "dificuldade": 3,
+    "enunciado": "Entre as quatro condições necessárias para a ocorrência de deadlock, NÃO se inclui a",
+    "alternativas": [
+      "exclusão mútua.",
+      "posse e espera.",
+      "preempção de recursos.",
+      "espera circular.",
+      "ausência de preempção."
+    ],
+    "correta": 2,
+    "explicacao": "As condições são exclusão mútua, posse e espera, ausência de preempção e espera circular. Se o sistema pode retirar um recurso de um processo (preempção), uma das condições deixa de valer, o que ajuda a evitar o deadlock.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Escalonamento de processos — Round Robin",
+    "dificuldade": 2,
+    "enunciado": "No algoritmo de escalonamento Round Robin, cada processo",
+    "alternativas": [
+      "executa até terminar, sem ser interrompido.",
+      "recebe prioridade fixa, definida pelo tamanho do processo.",
+      "é escolhido pelo menor tempo restante de execução.",
+      "recebe um quantum e, se não terminar, volta ao fim da fila.",
+      "executa apenas quando não houver nenhum outro processo."
+    ],
+    "correta": 3,
+    "explicacao": "O Round Robin é preemptivo e usa um quantum fixo, e os processos são atendidos em rodízio. Executar até terminar é o FCFS, e escolher o menor tempo restante é o SRTF.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Arquitetura de computadores — hierarquia de memória",
+    "dificuldade": 1,
+    "enunciado": "Na hierarquia de memória de um computador, ordenando da mais rápida para a mais lenta, tem-se",
+    "alternativas": [
+      "registradores, cache, memória RAM e disco.",
+      "memória RAM, cache, registradores e disco.",
+      "disco, memória RAM, cache e registradores.",
+      "cache, registradores, disco e memória RAM.",
+      "registradores, memória RAM, disco e cache."
+    ],
+    "correta": 0,
+    "explicacao": "Os registradores estão dentro da CPU e são os mais rápidos, seguidos da cache, da RAM e do armazenamento secundário. Quanto mais rápida a memória, menor e mais cara ela é.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Contêineres — diferença para máquinas virtuais",
+    "dificuldade": 2,
+    "enunciado": "Em comparação com as máquinas virtuais, os contêineres, como os executados pelo Docker,",
+    "alternativas": [
+      "incluem um sistema operacional completo e um hipervisor próprio para cada aplicação.",
+      "compartilham o kernel do sistema hospedeiro e são mais leves.",
+      "exigem hardware dedicado para cada contêiner em execução.",
+      "impedem o isolamento de processos e do sistema de arquivos.",
+      "só executam em servidores com virtualização por hardware ativada."
+    ],
+    "correta": 1,
+    "explicacao": "Contêineres isolam processos usando recursos do kernel do hospedeiro, como namespaces e cgroups, e por isso não carregam um sistema operacional completo. Já cada máquina virtual traz o seu sistema e roda sobre um hipervisor.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "NIST SP 800-145 — modelos de serviço",
+    "dificuldade": 1,
+    "enunciado": "No modelo de serviço em que o provedor oferece máquinas virtuais, redes e armazenamento, e o cliente instala e gerencia o sistema operacional e as aplicações, tem-se",
+    "alternativas": [
+      "SaaS.",
+      "PaaS.",
+      "IaaS.",
+      "DaaS.",
+      "BPaaS."
+    ],
+    "correta": 2,
+    "explicacao": "No IaaS o cliente controla do sistema operacional para cima, e o provedor entrega a infraestrutura. No PaaS o provedor também gerencia o ambiente de execução e o cliente cuida da aplicação, e no SaaS entrega o software pronto.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "NIST SP 800-145 — SaaS",
+    "dificuldade": 1,
+    "enunciado": "Um serviço de correio eletrônico acessado pelo navegador, em que o usuário não administra servidores nem o software instalado, é um exemplo de",
+    "alternativas": [
+      "IaaS.",
+      "PaaS.",
+      "nuvem privada, necessariamente.",
+      "datacenter local.",
+      "SaaS."
+    ],
+    "correta": 4,
+    "explicacao": "No SaaS o provedor entrega a aplicação pronta, e o cliente apenas a utiliza. O fato de ser acessada pela internet não implica nuvem privada.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "NIST SP 800-145 — modelos de implantação",
+    "dificuldade": 2,
+    "enunciado": "A nuvem híbrida é caracterizada por",
+    "alternativas": [
+      "usar exclusivamente a infraestrutura de um único provedor público.",
+      "ser operada apenas por uma organização, nas suas próprias instalações.",
+      "substituir completamente a necessidade de rede entre os ambientes.",
+      "combinar infraestruturas distintas, como pública e privada.",
+      "funcionar apenas para armazenamento de cópias de segurança."
+    ],
+    "correta": 3,
+    "explicacao": "Na nuvem híbrida, as infraestruturas continuam distintas, mas são ligadas por tecnologia que permite portar dados e aplicações entre elas. Usar uma só nuvem pública ou só privada não é híbrido.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "NIST SP 800-145 — elasticidade rápida",
+    "dificuldade": 2,
+    "enunciado": "A característica essencial da computação em nuvem segundo o NIST que permite provisionar e liberar recursos automaticamente, de acordo com a demanda, é a",
+    "alternativas": [
+      "medição de serviço, por si só.",
+      "elasticidade rápida.",
+      "agrupamento de recursos, por si só.",
+      "amplo acesso pela rede, por si só.",
+      "autoatendimento sob demanda, por si só."
+    ],
+    "correta": 1,
+    "explicacao": "A elasticidade rápida faz os recursos parecerem ilimitados e permite aumentá-los ou reduzi-los conforme a demanda. As demais características essenciais são autoatendimento sob demanda, amplo acesso pela rede, agrupamento de recursos e serviço medido.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Computação em nuvem",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Responsabilidade compartilhada na nuvem",
+    "dificuldade": 2,
+    "enunciado": "No modelo de responsabilidade compartilhada de segurança em um serviço IaaS, cabe ao",
+    "alternativas": [
+      "cliente proteger sistema, aplicações e dados, e ao provedor o hardware.",
+      "provedor proteger o sistema operacional e os dados do cliente.",
+      "cliente proteger as instalações físicas e o hardware do datacenter.",
+      "provedor a configuração de acesso das contas de usuário do cliente.",
+      "provedor a responsabilidade integral, sem participação do cliente."
+    ],
+    "correta": 0,
+    "explicacao": "Em IaaS, o provedor protege a infraestrutura física, a virtualização e a rede, e o cliente protege o que roda nela: sistema, aplicações, dados e identidades. Quanto mais alto o modelo (PaaS, SaaS), maior a parte do provedor.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

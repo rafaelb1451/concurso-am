@@ -30,7 +30,7 @@ const lote = blocos.map((b, n) => {
     explicacao: campo('explicacao'), concursos: opt.concursos.split(','),
     verificadoEm: opt.verificado || new Date().toISOString().slice(0, 10),
   }
-  const ok = q.assunto && q.fundamento && q.enunciado && q.explicacao && (alts.length === 5 || (ce && ['Certo', 'Errado'].includes(ce)))
+  const ok = q.assunto && q.fundamento && q.enunciado && q.enunciado.length >= 15 && q.explicacao && (alts.length === 5 || (ce && ['Certo', 'Errado'].includes(ce)))
     && correta >= 0 && alts.filter((a) => a[2]).length === 1 && [1, 2, 3].includes(q.dificuldade)
   if (!ok) erros.push(`bloco ${n + 1}: ${(q.enunciado || b).slice(0, 60)}`)
   return q

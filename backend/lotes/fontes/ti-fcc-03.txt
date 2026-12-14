@@ -1,0 +1,419 @@
+# Lote 03 — SQL e modelagem de dados (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Banco de dados
+fundamento: SQL — categorias de comandos
+dificuldade: 1
+enunciado: Em SQL, os comandos CREATE, ALTER e DROP pertencem à linguagem de
+A*) definição de dados (DDL).
+B) manipulação de dados (DML).
+C) controle de dados (DCL).
+D) controle de transações (TCL).
+E) consulta de dados (DQL), exclusivamente.
+explicacao: CREATE, ALTER e DROP definem e alteram a estrutura dos objetos do banco, e por isso são DDL. INSERT, UPDATE e DELETE são DML, GRANT e REVOKE são DCL e COMMIT e ROLLBACK são TCL.
+---
+assunto: Banco de dados
+fundamento: SQL — categorias de comandos
+dificuldade: 1
+enunciado: Os comandos GRANT e REVOKE, utilizados para conceder e retirar privilégios de usuários, pertencem à linguagem
+A) de definição de dados (DDL).
+B) de manipulação de dados (DML).
+C*) de controle de dados (DCL).
+D) de controle de transações (TCL).
+E) de consulta de dados (DQL).
+explicacao: GRANT e REVOKE tratam de permissões e compõem a DCL. DDL define estruturas, DML altera dados e TCL controla transações.
+---
+assunto: Banco de dados
+fundamento: SQL — funções de agregação
+dificuldade: 2
+enunciado: Na tabela PEDIDO, a coluna VALOR possui 10 linhas, e 2 delas contêm NULL. A consulta SELECT COUNT(VALOR) FROM PEDIDO retorna
+A) 10, pois conta todas as linhas.
+B*) 8, pois ignora valores nulos.
+C) 2, pois conta apenas os nulos.
+D) 0, pois há valores nulos na coluna.
+E) um erro, pois COUNT não aceita coluna.
+explicacao: COUNT(coluna) conta apenas valores não nulos, e por isso retorna 8. Para contar todas as linhas usa-se COUNT(*).
+---
+assunto: Banco de dados
+fundamento: SQL — subconsultas
+dificuldade: 2
+enunciado: Considere a consulta SELECT nome FROM servidor WHERE salario > (SELECT AVG(salario) FROM servidor). Ela retorna os nomes dos servidores cujo salário é
+A) igual à média dos salários.
+B) menor que a média dos salários.
+C) o maior da tabela.
+D*) maior que a média dos salários.
+E) distinto de todos os demais.
+explicacao: A subconsulta calcula a média salarial, e a consulta externa filtra quem recebe mais que ela. A subconsulta retorna um único valor, por isso pode ser comparada com o operador de maioria.
+---
+assunto: Banco de dados
+fundamento: SQL — DELETE e TRUNCATE
+dificuldade: 3
+enunciado: Em SGBDs relacionais, a diferença entre DELETE sem cláusula WHERE e TRUNCATE TABLE é que o
+A) DELETE é comando DDL, e o TRUNCATE é comando DML.
+B) TRUNCATE aceita cláusula WHERE, e o DELETE não aceita.
+C) TRUNCATE remove a estrutura da tabela, e o DELETE mantém as linhas dela.
+D) DELETE só funciona em tabelas sem índices.
+E*) DELETE é DML e aceita WHERE; o TRUNCATE esvazia a tabela, sem filtro.
+explicacao: O DELETE é comando DML, aceita WHERE e permite desfazer a operação pela transação. O TRUNCATE esvazia a tabela inteira, sem filtro, e em geral com menos registro em log. Já o DROP é que remove a estrutura.
+---
+assunto: Banco de dados
+fundamento: SQL — GROUP BY
+dificuldade: 2
+enunciado: A consulta SELECT setor, COUNT(*) FROM servidor GROUP BY setor retorna
+A) uma única linha com o total de servidores.
+B) uma linha para cada servidor, com o setor dele.
+C*) uma linha por setor, com a quantidade de servidores.
+D) apenas os setores sem servidores.
+E) um erro, pois falta a cláusula HAVING.
+explicacao: O GROUP BY forma um grupo para cada valor de setor, e COUNT(*) conta as linhas de cada grupo. HAVING é opcional e serve para filtrar grupos.
+---
+assunto: Banco de dados
+fundamento: SQL — operadores de conjunto
+dificuldade: 2
+enunciado: Entre os operadores de conjunto do SQL, aquele que une os resultados de duas consultas e elimina as linhas duplicadas é o
+A) UNION ALL.
+B) INTERSECT.
+C) EXCEPT.
+D*) UNION.
+E) JOIN.
+explicacao: UNION combina os resultados e remove duplicatas, enquanto UNION ALL mantém todas. INTERSECT retorna as linhas comuns e EXCEPT as que estão só na primeira consulta.
+---
+assunto: Banco de dados
+fundamento: SQL — valores nulos
+dificuldade: 2
+enunciado: Para testar se uma coluna possui valor nulo, a condição correta em SQL é
+A) coluna = NULL.
+B) coluna == NULL.
+C*) coluna IS NULL.
+D) coluna LIKE NULL.
+E) coluna IN NULL.
+explicacao: NULL representa valor desconhecido, e comparações com os operadores de igualdade resultam em desconhecido. O teste correto usa IS NULL ou IS NOT NULL.
+---
+assunto: Banco de dados
+fundamento: SQL — LIKE
+dificuldade: 1
+enunciado: A condição nome LIKE 'Ma%' seleciona os registros cujo nome
+A) termina com as letras Ma.
+B) contém as letras Ma em qualquer posição.
+C) tem exatamente duas letras.
+D*) começa com as letras Ma.
+E) é diferente de Ma.
+explicacao: O curinga % substitui qualquer sequência de caracteres. Como aparece depois de Ma, o padrão casa nomes que começam com Ma.
+---
+assunto: Banco de dados
+fundamento: Procedimentos armazenados e gatilhos
+dificuldade: 2
+enunciado: Um gatilho (trigger) em um banco de dados é um objeto que
+A) precisa ser chamado manualmente pelo usuário a cada operação.
+B) apenas guarda uma consulta para uso posterior como tabela virtual.
+C) cria cópias de segurança periódicas das tabelas.
+D*) dispara sozinho ao ocorrer um evento, como INSERT ou UPDATE.
+E) substitui o controle de transações do SGBD.
+explicacao: O trigger dispara sozinho ao ocorrer o evento associado à tabela, e serve para auditoria e regras de integridade. A tabela virtual definida por consulta é a visão, e a rotina chamada explicitamente é o procedimento armazenado.
+---
+assunto: Banco de dados
+fundamento: Modelagem — cardinalidade
+dificuldade: 2
+enunciado: No modelo entidade-relacionamento, um aluno pode se matricular em várias disciplinas, e cada disciplina pode ter vários alunos. A cardinalidade do relacionamento entre as entidades é
+A) um para um.
+B) um para muitos.
+C) muitos para um.
+D) zero para um.
+E*) muitos para muitos.
+explicacao: Há vários de cada lado, então o relacionamento é N:N. No modelo relacional, ele é implementado por uma tabela associativa que guarda as chaves das duas entidades.
+---
+assunto: Banco de dados
+fundamento: Modelagem — tabela associativa
+dificuldade: 2
+enunciado: Ao converter um relacionamento muitos para muitos do modelo conceitual para o modelo relacional, é necessário
+A) incluir a chave de uma entidade na outra, sem criar tabelas.
+B) eliminar uma das duas entidades que se relacionam.
+C*) criar tabela associativa com as chaves das duas entidades.
+D) transformar o relacionamento em um atributo multivalorado.
+E) usar uma visão no lugar das tabelas originais.
+explicacao: O modelo relacional não representa N:N diretamente. A tabela associativa guarda chaves estrangeiras das duas entidades e, se preciso, atributos do relacionamento.
+---
+assunto: Banco de dados
+fundamento: Normalização — terceira forma normal
+dificuldade: 3
+enunciado: Em uma tabela FUNCIONARIO(matricula, nome, cod_depto, nome_depto), o atributo nome_depto depende de cod_depto, que depende de matricula. Essa tabela descumpre a
+A) primeira forma normal, por ter mais de uma coluna.
+B) segunda forma normal, por ter chave composta.
+C*) terceira forma normal, por haver dependência transitiva.
+D) primeira forma normal, por não ter chave primária.
+E) quarta forma normal, por haver dependência multivalorada.
+explicacao: A chave é simples, então não há dependência parcial. Como nome_depto depende de cod_depto, atributo não chave, existe dependência transitiva, o que viola a 3FN. A solução é criar a tabela DEPARTAMENTO.
+---
+assunto: Banco de dados
+fundamento: Transações — níveis de isolamento
+dificuldade: 3
+enunciado: A leitura suja (dirty read) ocorre quando uma transação
+A) lê dados confirmados por outra transação antes do término.
+B) bloqueia a tabela inteira durante toda a leitura.
+C) lê o mesmo dado duas vezes e obtém sempre o mesmo valor.
+D*) lê dados alterados por outra transação não confirmada.
+E) executa um COMMIT sem alterações pendentes.
+explicacao: Na leitura suja, a transação vê alterações ainda não confirmadas, que podem ser desfeitas por ROLLBACK. O nível de isolamento READ COMMITTED, ou superior, impede esse fenômeno.
+---
+assunto: Banco de dados
+fundamento: Controle de concorrência — bloqueios
+dificuldade: 2
+enunciado: Em um bloqueio compartilhado (shared lock) sobre um dado, outras transações
+A) podem ler e gravar o dado simultaneamente.
+B) ficam impedidas de ler, mas podem gravar.
+C) são encerradas automaticamente.
+D) só podem acessá-lo após o COMMIT, mesmo para leitura.
+E*) podem também ler o dado, mas não gravar nele.
+explicacao: O bloqueio compartilhado permite várias leituras simultâneas e impede escritas. O bloqueio exclusivo impede qualquer outro acesso, o que protege a gravação.
+---
+assunto: Banco de dados
+fundamento: Backup de banco de dados
+dificuldade: 2
+enunciado: O backup incremental de um banco de dados copia
+A) todos os dados do banco, sempre.
+B) somente a estrutura das tabelas, sem os dados.
+C*) os dados alterados desde a última cópia de qualquer tipo.
+D) os dados alterados desde o último backup completo, só.
+E) os índices e as visões, sem os dados.
+explicacao: O incremental guarda o que mudou desde a última cópia de qualquer tipo, e por isso é rápido e pequeno, mas exige a cadeia completa para restaurar. O diferencial copia o que mudou desde o último completo.
+---
+assunto: Banco de dados
+fundamento: Backup de banco de dados
+dificuldade: 2
+enunciado: O backup diferencial copia
+A) todos os dados, em cada execução.
+B) os dados alterados desde o último backup incremental.
+C) somente os dados excluídos.
+D*) os dados alterados desde o último backup completo.
+E) apenas o log de transações.
+explicacao: O diferencial acumula tudo que mudou desde o último completo, e a restauração usa o completo mais o último diferencial. O incremental guarda só as mudanças desde a cópia anterior.
+---
+assunto: Banco de dados
+fundamento: Replicação e alta disponibilidade
+dificuldade: 2
+enunciado: Em um esquema de replicação mestre-escravo (primário-réplica), a prática comum é
+A) gravar em todas as réplicas e ler apenas do mestre.
+B*) gravar no primário e ler das réplicas.
+C) não existir cópia dos dados entre os servidores.
+D) gravar somente nas réplicas, para proteger o primário.
+E) trocar a função dos nós a cada consulta feita.
+explicacao: As escritas vão para o primário, que propaga as alterações às réplicas. As leituras podem ser distribuídas entre elas, o que alivia a carga e melhora a disponibilidade.
+---
+assunto: Banco de dados
+fundamento: Teorema CAP
+dificuldade: 3
+enunciado: Segundo o teorema CAP, em um sistema distribuído sujeito a partição de rede é possível garantir, ao mesmo tempo, apenas
+A) consistência e disponibilidade, sempre ambas.
+B) consistência, disponibilidade e tolerância a partições, todas ao mesmo tempo.
+C) disponibilidade e tolerância a partições, sem nenhuma escolha possível.
+D*) consistência ou disponibilidade, escolhendo-se uma delas durante a partição.
+E) nenhuma das propriedades, pois todas ficam comprometidas.
+explicacao: Quando há partição, o sistema precisa escolher entre manter a consistência, recusando requisições, ou manter a disponibilidade, aceitando divergência temporária. Não é possível ter as três garantias plenas ao mesmo tempo.
+---
+assunto: Banco de dados
+fundamento: Álgebra relacional
+dificuldade: 3
+enunciado: Na álgebra relacional, a operação que seleciona um subconjunto das colunas de uma relação, eliminando duplicatas, é a
+A) seleção.
+B) junção.
+C*) projeção.
+D) união.
+E) diferença.
+explicacao: A projeção (π) escolhe atributos. A seleção (σ) escolhe linhas conforme uma condição, a junção combina relações, a união reúne tuplas e a diferença retorna as tuplas só da primeira.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Modelagem dimensional — esquema estrela
+dificuldade: 2
+enunciado: No esquema estrela de um data warehouse, a tabela central, que armazena as medidas numéricas e as chaves das dimensões, é a tabela
+A) dimensão.
+B*) fato.
+C) de domínio.
+D) de log.
+E) temporária.
+explicacao: A tabela fato guarda as métricas, como valor e quantidade, e referencia as dimensões, como tempo, produto e local, que dão o contexto da análise.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: OLAP — operações
+dificuldade: 2
+enunciado: Em OLAP, a operação que permite navegar de uma visão resumida para uma visão mais detalhada dos dados, como de ano para mês, é o
+A) roll-up.
+B) slice.
+C) pivot.
+D*) drill-down.
+E) dice.
+explicacao: O drill-down detalha os dados descendo na hierarquia. O roll-up faz o caminho inverso, agregando. Slice fixa um valor de uma dimensão, dice seleciona um subcubo e pivot gira os eixos.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Data mart
+dificuldade: 2
+enunciado: Em data warehousing, um data mart é
+A) um conjunto de tabelas temporárias de um sistema transacional.
+B) um sistema de gerenciamento de arquivos na nuvem.
+C*) um repositório de um assunto, em geral parte do data warehouse.
+D) uma cópia de segurança diária do banco de dados operacional.
+E) uma ferramenta de edição de planilhas.
+explicacao: O data mart atende a um departamento ou tema, como vendas ou recursos humanos, e pode ser derivado do data warehouse corporativo ou construído de forma independente.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Dimensões de variação lenta
+dificuldade: 3
+enunciado: Em um data warehouse, a técnica que preserva o histórico de uma dimensão ao registrar uma nova linha a cada alteração de atributo é a dimensão de variação lenta do
+A) tipo 1, que sobrescreve o valor antigo.
+B) tipo 0, que impede qualquer mudança no atributo.
+C*) tipo 2, que insere nova linha e mantém a antiga.
+D) tipo 5, que remove todo o histórico.
+E) tipo 4, que apaga a linha antiga sempre.
+explicacao: No tipo 2 cada mudança gera uma nova linha, em geral com datas de vigência, e o histórico é preservado. No tipo 1 o valor é sobrescrito e o histórico se perde.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Data lake
+dificuldade: 2
+enunciado: Em comparação com um data warehouse, um data lake caracteriza-se por
+A) armazenar apenas dados estruturados e já transformados antes.
+B*) guardar dados brutos, estruturados ou não.
+C) exigir esquema definido antes de qualquer carga de dados.
+D) servir somente a relatórios financeiros padronizados.
+E) não permitir análises avançadas ou aprendizado de máquina.
+explicacao: O data lake recebe dados brutos de várias fontes e aplica o esquema na leitura (schema-on-read). O data warehouse armazena dados tratados e com esquema definido antes da carga (schema-on-write).
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Aprendizado de máquina — tipos
+dificuldade: 2
+enunciado: No aprendizado supervisionado, o modelo é treinado com
+A) dados sem rótulo, buscando agrupamentos.
+B*) dados rotulados, com entradas e respostas esperadas.
+C) recompensas e punições, sem exemplos prévios.
+D) apenas regras escritas manualmente por especialistas.
+E) dados exclusivamente numéricos e sem ruído.
+explicacao: Aprendizado supervisionado usa exemplos com a resposta correta, como classificação e regressão. Agrupar dados sem rótulo é aprendizado não supervisionado, e o uso de recompensas é aprendizado por reforço.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Aprendizado de máquina — clustering
+dificuldade: 2
+enunciado: Um algoritmo que agrupa clientes em segmentos de comportamento semelhante, sem rótulos previamente definidos, é um exemplo de
+A) classificação supervisionada com rótulos.
+B) regressão linear simples.
+C*) agrupamento (clustering), não supervisionado.
+D) aprendizado por reforço.
+E) validação cruzada do modelo.
+explicacao: O K-means é um exemplo de clustering, que descobre estruturas sem usar rótulos. Classificação e regressão exigem rótulos nos dados de treino.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Overfitting
+dificuldade: 3
+enunciado: Um modelo que apresenta ótimo desempenho nos dados de treino e desempenho ruim em dados novos sofre de
+A) subajuste (underfitting).
+B) normalização.
+C) viés de seleção, necessariamente.
+D*) sobreajuste (overfitting).
+E) redução de dimensionalidade.
+explicacao: No sobreajuste o modelo memoriza ruídos do treino e generaliza mal. O subajuste ocorre quando o modelo é simples demais e vai mal até no treino. Regularização e mais dados ajudam a reduzir o overfitting.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Métricas de classificação
+dificuldade: 3
+enunciado: Em um classificador binário, a métrica que mede a proporção de positivos reais que foram corretamente identificados é a
+A) precisão (precision).
+B) acurácia, apenas.
+C) especificidade.
+D) erro quadrático médio.
+E*) revocação (recall).
+explicacao: Revocação = verdadeiros positivos / (verdadeiros positivos + falsos negativos). A precisão considera os positivos previstos que estavam certos, e o erro quadrático médio é métrica de regressão.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Mineração de dados — regras de associação
+dificuldade: 2
+enunciado: Uma análise que identifica itens frequentemente comprados juntos, como no caso de pão e manteiga, utiliza
+A) regressão logística.
+B*) regras de associação.
+C) redes neurais convolucionais.
+D) análise de séries temporais.
+E) árvores de decisão de classificação.
+explicacao: Regras de associação, como as do algoritmo Apriori, descobrem relações entre itens em transações, e usam medidas como suporte e confiança.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Processo de mineração — CRISP-DM
+dificuldade: 3
+enunciado: No modelo CRISP-DM, a primeira fase do processo de mineração de dados é
+A) a modelagem.
+B) a implantação.
+C*) o entendimento do negócio.
+D) a avaliação do modelo.
+E) a preparação dos dados.
+explicacao: As fases são entendimento do negócio, entendimento dos dados, preparação dos dados, modelagem, avaliação e implantação. O processo começa pelos objetivos do negócio.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Redes neurais artificiais
+dificuldade: 2
+enunciado: Em uma rede neural artificial, o processo de ajuste dos pesos das conexões com base no erro da saída, geralmente por retropropagação, denomina-se
+A) inferência.
+B) normalização.
+C) pré-processamento.
+D*) treinamento.
+E) amostragem.
+explicacao: No treinamento a rede compara a saída com o valor esperado e ajusta os pesos para reduzir o erro. A inferência é o uso do modelo já treinado.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Pré-processamento de dados
+dificuldade: 2
+enunciado: A normalização de atributos numéricos, antes do treinamento de um modelo, tem como objetivo principal
+A) remover todas as linhas que tenham valores nulos.
+B) criar rótulos novos para os dados.
+C*) deixar os atributos em escalas comparáveis.
+D) aumentar o número de colunas do conjunto.
+E) transformar o texto em imagens.
+explicacao: Atributos com escalas muito diferentes podem dominar o cálculo de distâncias e o ajuste dos pesos. A normalização, ou padronização, coloca-os em faixas comparáveis.
+---
+assunto: Ciência de dados e aprendizado de máquina
+fundamento: Inteligência artificial — aprendizado profundo
+dificuldade: 2
+enunciado: O aprendizado profundo (deep learning) é caracterizado pelo uso de
+A) árvores de decisão com uma única decisão.
+B) regras de produção escritas pelo programador.
+C) consultas SQL otimizadas em tabelas grandes.
+D*) redes neurais com muitas camadas.
+E) planilhas eletrônicas com fórmulas encadeadas.
+explicacao: Deep learning usa redes neurais profundas, com várias camadas ocultas, que aprendem representações complexas, como em reconhecimento de imagens e de linguagem natural.
+---
+assunto: Dados abertos
+fundamento: Dados abertos — formatos
+dificuldade: 2
+enunciado: Entre os formatos abaixo, o que melhor atende ao princípio de dados abertos, por ser não proprietário e processável por máquina, é o
+A) PDF com imagem digitalizada da tabela.
+B) planilha em formato proprietário protegida por senha.
+C*) CSV.
+D) imagem da tabela em formato JPEG.
+E) documento de texto com tabelas em formato fechado.
+explicacao: O CSV é aberto, simples e legível por máquina. Imagens e PDFs digitalizados não permitem extração fácil, e formatos proprietários ou protegidos limitam o reuso.
+---
+assunto: Dados abertos
+fundamento: Princípios de dados abertos governamentais
+dificuldade: 2
+enunciado: Entre os princípios dos dados abertos governamentais, a característica de estarem disponíveis para a maior quantidade de usuários e finalidades, sem exigir cadastro, relaciona-se à
+A) primariedade.
+B) integridade.
+C) confidencialidade.
+D) rastreabilidade.
+E*) acessibilidade e não discriminação.
+explicacao: Os dados devem estar disponíveis a qualquer pessoa, sem obrigar a identificação ou o registro. A primariedade exige dados coletados na fonte, com o maior nível de detalhe possível.
+---
+assunto: Dados abertos
+fundamento: Metadados
+dificuldade: 1
+enunciado: Os metadados de um conjunto de dados são
+A) os próprios dados, sem qualquer informação adicional.
+B*) dados que descrevem outros dados.
+C) cópias de segurança do próprio conjunto.
+D) senhas de acesso ao conjunto de dados.
+E) programas que processam o conjunto de dados.
+explicacao: Metadados descrevem e dão contexto aos dados, e facilitam a busca, o entendimento e o reuso do conjunto.
+---
+assunto: Dados abertos
+fundamento: Dados abertos — esquema de cinco estrelas
+dificuldade: 3
+enunciado: No modelo de dados abertos de cinco estrelas, proposto por Tim Berners-Lee, os dados mais bem avaliados são os que
+A) estão na web, em qualquer formato, com licença aberta.
+B) usam formato proprietário e estruturado.
+C) usam formato aberto, não proprietário, como CSV.
+D) usam apenas imagens digitalizadas.
+E*) usam URIs e se ligam a dados de outras fontes.
+explicacao: A quinta estrela exige URIs, identificação das coisas e ligação com outros dados, os linked open data. A primeira estrela é apenas dados na web com licença aberta, e a terceira usa formato aberto como CSV.

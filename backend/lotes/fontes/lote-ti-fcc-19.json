@@ -1,0 +1,715 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — conceito de dado pessoal",
+    "dificuldade": 1,
+    "enunciado": "Para a LGPD, dado pessoal é a informação relacionada a",
+    "alternativas": [
+      "qualquer empresa registrada no país.",
+      "apenas pessoas já falecidas.",
+      "somente os dados financeiros de clientes.",
+      "equipamentos e sistemas de rede.",
+      "pessoa natural identificada ou identificável."
+    ],
+    "correta": 4,
+    "explicacao": "O dado pessoal diz respeito a pessoa natural identificada ou identificável. Dado anonimizado, em regra, não é considerado pessoal.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — dado pessoal sensível",
+    "dificuldade": 2,
+    "enunciado": "Entre os dados abaixo, é considerado dado pessoal sensível, nos termos da LGPD, o referente a",
+    "alternativas": [
+      "endereço residencial do titular.",
+      "número de telefone.",
+      "profissão exercida.",
+      "origem racial ou étnica.",
+      "data de nascimento."
+    ],
+    "correta": 3,
+    "explicacao": "São sensíveis os dados sobre origem racial ou étnica, convicção religiosa, opinião política, saúde, vida sexual, dado genético ou biométrico, entre outros.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — controlador e operador",
+    "dificuldade": 2,
+    "enunciado": "O operador, na LGPD, é a pessoa que",
+    "alternativas": [
+      "decide sobre o tratamento dos dados pessoais.",
+      "fiscaliza o cumprimento da lei no país.",
+      "realiza o tratamento pelo controlador.",
+      "é o titular dos dados tratados.",
+      "atua como encarregado dentro da organização."
+    ],
+    "correta": 2,
+    "explicacao": "O controlador decide, e o operador trata os dados em nome dele. O encarregado é o canal de comunicação com titulares e com a ANPD.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — encarregado",
+    "dificuldade": 2,
+    "enunciado": "O encarregado pelo tratamento de dados pessoais atua como",
+    "alternativas": [
+      "canal entre controlador, titulares e ANPD.",
+      "fiscal da ANPD dentro da empresa.",
+      "responsável exclusivo pela segurança de redes.",
+      "representante legal do titular em juízo.",
+      "substituto do operador nas contratações."
+    ],
+    "correta": 0,
+    "explicacao": "A função do encarregado inclui receber reclamações, prestar esclarecimentos, orientar funcionários e contatar a autoridade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — princípios",
+    "dificuldade": 2,
+    "enunciado": "O princípio da necessidade, previsto na LGPD, determina que o tratamento",
+    "alternativas": [
+      "abranja todos os dados disponíveis do titular.",
+      "seja limitado ao mínimo necessário.",
+      "ocorra sem informar o titular.",
+      "dispense qualquer base legal.",
+      "seja feito somente por meio eletrônico."
+    ],
+    "correta": 1,
+    "explicacao": "A necessidade, ou minimização, restringe o tratamento aos dados pertinentes, proporcionais e não excessivos em relação à finalidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — bases legais",
+    "dificuldade": 3,
+    "enunciado": "Entre as bases legais para tratamento de dados pessoais, está a",
+    "alternativas": [
+      "vontade exclusiva do controlador, sem qualquer justificativa legal.",
+      "simples existência do dado em um banco público.",
+      "execução de contrato com o titular.",
+      "publicidade do dado na internet, em qualquer caso.",
+      "autorização de qualquer terceiro interessado."
+    ],
+    "correta": 2,
+    "explicacao": "A lei prevê bases como consentimento, obrigação legal, políticas públicas, estudos por órgão de pesquisa, execução de contrato, exercício de direitos, proteção da vida, tutela da saúde, legítimo interesse e proteção do crédito.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — consentimento",
+    "dificuldade": 3,
+    "enunciado": "O consentimento do titular, quando exigido, deve ser",
+    "alternativas": [
+      "tácito, inferido do silêncio.",
+      "genérico, para qualquer finalidade futura.",
+      "dado por terceiros em nome do titular.",
+      "irrevogável após ser concedido.",
+      "livre, informado e para fim determinado."
+    ],
+    "correta": 4,
+    "explicacao": "O consentimento pode ser revogado a qualquer tempo, e autorizações genéricas são nulas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — relatório de impacto",
+    "dificuldade": 3,
+    "enunciado": "O relatório de impacto à proteção de dados pessoais descreve",
+    "alternativas": [
+      "os lucros obtidos com o tratamento de dados pessoais.",
+      "os tratamentos de risco e as medidas de mitigação.",
+      "a lista de empregados com acesso à rede.",
+      "o orçamento do setor de TI.",
+      "os contratos de nuvem do controlador."
+    ],
+    "correta": 1,
+    "explicacao": "O RIPD documenta tratamentos que podem gerar riscos às liberdades civis e aos direitos fundamentais, e as salvaguardas adotadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — anonimização",
+    "dificuldade": 3,
+    "enunciado": "Um dado anonimizado, para a LGPD, é aquele que",
+    "alternativas": [
+      "apenas teve o nome trocado por apelido.",
+      "continua ligado ao titular por um código.",
+      "foi cifrado, com a chave guardada pelo controlador.",
+      "não pode mais ser associado a um indivíduo.",
+      "foi copiado para uma base de testes."
+    ],
+    "correta": 3,
+    "explicacao": "A pseudonimização, em que o vínculo pode ser refeito com informação adicional, não equivale à anonimização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — poder público",
+    "dificuldade": 3,
+    "enunciado": "O tratamento de dados pessoais pelo poder público deve atender à",
+    "alternativas": [
+      "finalidade e ao interesse públicos.",
+      "livre iniciativa, com fins lucrativos.",
+      "preferência por fornecedores privados.",
+      "dispensa de informar os titulares.",
+      "comercialização dos dados a terceiros."
+    ],
+    "correta": 0,
+    "explicacao": "A lei dedica capítulo ao poder público, e exige informar as hipóteses de tratamento, com a finalidade e os procedimentos, em veículos de fácil acesso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — transferência internacional",
+    "dificuldade": 3,
+    "enunciado": "A transferência internacional de dados pessoais é permitida, entre outros casos, para países",
+    "alternativas": [
+      "que não possuam legislação de proteção de dados.",
+      "que sejam vizinhos do Brasil.",
+      "que usem o mesmo idioma.",
+      "que tenham acordo comercial com o controlador.",
+      "com grau de proteção adequado ao da lei."
+    ],
+    "correta": 4,
+    "explicacao": "Outras hipóteses incluem cláusulas contratuais específicas, normas corporativas globais, selos e certificados, e consentimento específico.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — incidente de segurança",
+    "dificuldade": 3,
+    "enunciado": "Em caso de incidente de segurança que possa acarretar risco ou dano relevante aos titulares, o controlador deve",
+    "alternativas": [
+      "aguardar a decisão judicial sobre o caso.",
+      "apagar os registros do incidente.",
+      "informar apenas os funcionários.",
+      "comunicar à ANPD e ao titular.",
+      "esperar o fim das investigações internas."
+    ],
+    "correta": 3,
+    "explicacao": "A comunicação deve ser feita em prazo razoável, com a descrição da natureza dos dados, dos titulares envolvidos, das medidas de segurança e dos riscos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — direitos do titular",
+    "dificuldade": 2,
+    "enunciado": "Entre os direitos do titular previstos na LGPD, inclui-se o de",
+    "alternativas": [
+      "exigir a venda dos dados a terceiros.",
+      "obter a eliminação de dados tratados.",
+      "acessar dados de outras pessoas.",
+      "impedir tratamento por obrigação legal.",
+      "alterar os sistemas do controlador."
+    ],
+    "correta": 1,
+    "explicacao": "O titular pode confirmar o tratamento, acessar, corrigir, anonimizar, eliminar, portar os dados, e revogar o consentimento, entre outros direitos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — sanções",
+    "dificuldade": 3,
+    "enunciado": "Entre as sanções administrativas aplicáveis pela ANPD, a lei prevê",
+    "alternativas": [
+      "a prisão do encarregado.",
+      "a demissão do operador.",
+      "multa simples e suspensão do banco de dados.",
+      "a perda dos bens do controlador.",
+      "a extinção automática da empresa infratora."
+    ],
+    "correta": 2,
+    "explicacao": "As sanções incluem advertência, multa, multa diária, publicização da infração, bloqueio, eliminação dos dados, suspensão parcial do funcionamento do banco de dados e proibição do tratamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Governo digital — dados abertos",
+    "dificuldade": 2,
+    "enunciado": "Dados abertos são dados que podem ser",
+    "alternativas": [
+      "livremente usados e redistribuídos.",
+      "acessados somente por servidores públicos.",
+      "alterados sem registro por qualquer visitante.",
+      "vendidos apenas pelo poder público.",
+      "mantidos em formato fechado, sem metadados."
+    ],
+    "correta": 0,
+    "explicacao": "Dados abertos são publicados em formatos abertos e processáveis por máquina, o que favorece a transparência e a reutilização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei de Acesso à Informação — transparência ativa",
+    "dificuldade": 3,
+    "enunciado": "A transparência ativa, na Lei de Acesso à Informação, consiste em",
+    "alternativas": [
+      "responder apenas a pedidos individuais feitos por escrito.",
+      "manter sigilo sobre todas as informações do órgão.",
+      "divulgar informações por iniciativa do órgão.",
+      "cobrar taxa pela consulta aos documentos.",
+      "restringir a divulgação aos servidores."
+    ],
+    "correta": 2,
+    "explicacao": "Na transparência ativa, o órgão publica espontaneamente as informações, em sítio oficial. Na passiva, responde a pedidos de acesso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Marco Civil — registros de conexão",
+    "dificuldade": 3,
+    "enunciado": "Segundo o Marco Civil da Internet, a guarda de registros de acesso a aplicações cabe ao provedor de",
+    "alternativas": [
+      "conexão, em qualquer hipótese.",
+      "conteúdo, sem prazo definido.",
+      "energia elétrica.",
+      "hospedagem física de equipamentos de rede.",
+      "aplicações constituído como pessoa jurídica."
+    ],
+    "correta": 4,
+    "explicacao": "A lei diferencia os registros de conexão e os de acesso a aplicações, com prazos e responsáveis distintos, e impõe sigilo e proteção.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Marco Civil — neutralidade",
+    "dificuldade": 2,
+    "enunciado": "O princípio da neutralidade da rede determina que o tráfego seja tratado",
+    "alternativas": [
+      "de acordo com o pagamento de cada site.",
+      "sem distinção de conteúdo.",
+      "com bloqueio de sites de concorrentes.",
+      "com prioridade a determinados serviços.",
+      "conforme a nacionalidade do usuário."
+    ],
+    "correta": 1,
+    "explicacao": "A neutralidade impede discriminação do tráfego, salvo requisitos técnicos indispensáveis ou emergências, nos termos da regulamentação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Aprendizado de máquina — sobreajuste",
+    "dificuldade": 3,
+    "enunciado": "O sobreajuste (overfitting) ocorre quando o modelo",
+    "alternativas": [
+      "tem desempenho ruim em todos os conjuntos de dados.",
+      "não é treinado por falta de dados.",
+      "usa poucos parâmetros em relação à complexidade.",
+      "memoriza o treino e generaliza mal.",
+      "é testado apenas com dados novos."
+    ],
+    "correta": 3,
+    "explicacao": "O modelo memoriza ruídos do treino. Regularização, validação cruzada e mais dados ajudam a mitigar o problema.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Aprendizado de máquina — subajuste",
+    "dificuldade": 3,
+    "enunciado": "O subajuste (underfitting) ocorre quando o modelo",
+    "alternativas": [
+      "é simples demais e não capta o padrão.",
+      "memoriza os dados de treinamento.",
+      "tem desempenho perfeito no treino.",
+      "usa grande número de parâmetros.",
+      "depende de dados rotulados."
+    ],
+    "correta": 0,
+    "explicacao": "O modelo tem desempenho ruim no treino e no teste. Aumentar a complexidade ou melhorar os atributos pode ajudar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Métricas de classificação — precisão e revocação",
+    "dificuldade": 3,
+    "enunciado": "Em classificação, a revocação (recall) mede a proporção de",
+    "alternativas": [
+      "previsões positivas que estão corretas.",
+      "positivos reais identificados.",
+      "acertos totais sobre todas as amostras.",
+      "erros do modelo sobre o total.",
+      "negativos reais que foram rejeitados."
+    ],
+    "correta": 1,
+    "explicacao": "A precisão é a fração de previsões positivas corretas, e o recall, a fração de positivos reais encontrados. O F1 combina ambos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Métricas — acurácia em dados desbalanceados",
+    "dificuldade": 3,
+    "enunciado": "Em um conjunto em que 99% das amostras são negativas, um modelo que sempre prevê \"negativo\" tem acurácia de",
+    "alternativas": [
+      "0%.",
+      "50%.",
+      "90%.",
+      "100%.",
+      "99%."
+    ],
+    "correta": 4,
+    "explicacao": "A acurácia seria 99%, mas o modelo não detecta nenhum positivo. Por isso, em dados desbalanceados, usam-se precisão, recall e F1.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Aprendizado não supervisionado — clusterização",
+    "dificuldade": 2,
+    "enunciado": "O algoritmo k-means é usado para",
+    "alternativas": [
+      "agrupar dados semelhantes sem rótulos.",
+      "prever valores contínuos a partir de rótulos.",
+      "classificar e-mails como spam.",
+      "cifrar dados sensíveis.",
+      "reduzir a latência de redes."
+    ],
+    "correta": 0,
+    "explicacao": "O k-means particiona os dados em k grupos, de acordo com a proximidade dos centroides. É aprendizado não supervisionado.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Redes neurais — função de ativação",
+    "dificuldade": 3,
+    "enunciado": "Em uma rede neural, a função de ativação serve para",
+    "alternativas": [
+      "armazenar os dados de treinamento.",
+      "reduzir o número de camadas da rede.",
+      "introduzir não linearidade nos neurônios.",
+      "validar o formato dos arquivos de entrada.",
+      "cifrar os pesos do modelo."
+    ],
+    "correta": 2,
+    "explicacao": "Sem funções de ativação, como ReLU e sigmoide, a rede se reduziria a uma transformação linear, e não aprenderia padrões complexos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Redes neurais — retropropagação",
+    "dificuldade": 3,
+    "enunciado": "O algoritmo de retropropagação (backpropagation) é usado para",
+    "alternativas": [
+      "compactar os dados antes do treino.",
+      "escolher o hardware mais adequado.",
+      "dividir os dados em treino e teste.",
+      "ajustar os pesos a partir do erro.",
+      "gerar novos exemplos de entrada."
+    ],
+    "correta": 3,
+    "explicacao": "O erro é propagado da saída para as camadas anteriores, e o gradiente indica como ajustar cada peso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Redução de dimensionalidade — PCA",
+    "dificuldade": 3,
+    "enunciado": "A análise de componentes principais (PCA) é usada para",
+    "alternativas": [
+      "aumentar o número de atributos úteis.",
+      "classificar textos por assunto.",
+      "reduzir a dimensionalidade dos dados.",
+      "rotular dados automaticamente.",
+      "cifrar bases de dados."
+    ],
+    "correta": 2,
+    "explicacao": "O PCA projeta os dados em novos eixos, de maior variância, o que simplifica a análise e a visualização.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ética em IA — explicabilidade",
+    "dificuldade": 3,
+    "enunciado": "A explicabilidade de um modelo de IA é desejável, sobretudo em decisões públicas, porque",
+    "alternativas": [
+      "elimina por completo os erros.",
+      "permite contestar a decisão.",
+      "dispensa a revisão humana.",
+      "torna o modelo mais rápido.",
+      "reduz o custo de treinamento."
+    ],
+    "correta": 1,
+    "explicacao": "A transparência e a possibilidade de revisão são ligadas à LGPD, que garante ao titular o direito de pedir revisão de decisões automatizadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "LGPD — decisões automatizadas",
+    "dificuldade": 3,
+    "enunciado": "Segundo a LGPD, o titular tem direito a solicitar a revisão de decisões",
+    "alternativas": [
+      "tomadas exclusivamente por pessoas, em qualquer caso.",
+      "já revisadas pelo Poder Judiciário.",
+      "relativas apenas a dados anonimizados.",
+      "tomadas fora do território nacional.",
+      "tomadas só por tratamento automatizado."
+    ],
+    "correta": 4,
+    "explicacao": "O direito de revisão abrange decisões automatizadas que afetam interesses, como perfis pessoais, profissionais, de consumo e de crédito.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Big Data — data lake",
+    "dificuldade": 3,
+    "enunciado": "Um data lake caracteriza-se por armazenar",
+    "alternativas": [
+      "dados brutos em vários formatos.",
+      "apenas dados já tratados e modelados.",
+      "somente dados estruturados em tabelas.",
+      "apenas cópias de segurança.",
+      "exclusivamente dados de uma única fonte."
+    ],
+    "correta": 0,
+    "explicacao": "O data lake guarda dados no formato original, e a estrutura é aplicada na leitura (schema on read). O data warehouse armazena dados tratados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ETL e ELT",
+    "dificuldade": 3,
+    "enunciado": "Na abordagem ELT, a transformação dos dados ocorre",
+    "alternativas": [
+      "antes da extração das fontes.",
+      "apenas no sistema de origem.",
+      "durante a transmissão pela rede.",
+      "depois da carga no destino.",
+      "somente nos relatórios finais."
+    ],
+    "correta": 3,
+    "explicacao": "No ELT, os dados são carregados primeiro e transformados no destino, com seu poder de processamento. No ETL, a transformação ocorre antes da carga.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Inteligência artificial",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Qualidade de dados — dimensões",
+    "dificuldade": 2,
+    "enunciado": "A completude, como dimensão da qualidade de dados, indica se",
+    "alternativas": [
+      "os dados estão cifrados e seguros.",
+      "os dados são recentes.",
+      "o formato é padronizado.",
+      "todos os dados necessários existem.",
+      "o acesso é restrito."
+    ],
+    "correta": 3,
+    "explicacao": "As dimensões incluem completude, acurácia, consistência, atualidade, unicidade e validade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

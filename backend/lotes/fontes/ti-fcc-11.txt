@@ -1,0 +1,375 @@
+# Lote 11 — Banco de dados avançado, Big Data e BI (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Banco de dados
+fundamento: SQL — INNER JOIN
+dificuldade: 1
+enunciado: O INNER JOIN, em uma consulta SQL, retorna
+A*) apenas as linhas com correspondência nas duas tabelas.
+B) todas as linhas da tabela da esquerda, com ou sem correspondência.
+C) todas as linhas da tabela da direita, com ou sem correspondência.
+D) o produto cartesiano das duas tabelas, sempre.
+E) as linhas que existem somente em uma das tabelas.
+explicacao: O INNER JOIN mantém apenas as combinações que satisfazem a condição de junção. LEFT e RIGHT JOIN preservam todas as linhas de um dos lados.
+---
+assunto: Banco de dados
+fundamento: SQL — DISTINCT
+dificuldade: 1
+enunciado: A cláusula DISTINCT, em um SELECT, tem como efeito
+A) ordenar o resultado em ordem crescente.
+B) limitar o resultado às dez primeiras linhas.
+C) agrupar o resultado por chave primária.
+D*) eliminar linhas duplicadas do resultado.
+E) transformar os valores nulos em zeros.
+explicacao: O DISTINCT remove duplicatas do conjunto de resultados. A ordenação é feita por ORDER BY.
+---
+assunto: Banco de dados
+fundamento: SQL — ORDER BY
+dificuldade: 1
+enunciado: Para ordenar o resultado de uma consulta pelo valor, do maior para o menor, usa-se
+A) ORDER BY valor ASC, nome.
+B) GROUP BY valor.
+C*) ORDER BY valor DESC.
+D) SORT valor LAST.
+E) HAVING valor MAX.
+explicacao: A ordenação padrão do ORDER BY é ascendente, e DESC inverte para decrescente.
+---
+assunto: Banco de dados
+fundamento: SQL — IN e EXISTS
+dificuldade: 2
+enunciado: O operador EXISTS, em uma subconsulta, retorna verdadeiro quando a subconsulta
+A) retorna exatamente uma linha.
+B) retorna apenas valores nulos.
+C) retorna mais de uma coluna.
+D*) retorna ao menos uma linha.
+E) falha por erro de sintaxe.
+explicacao: O EXISTS testa a existência de linhas na subconsulta, sem comparar valores. Costuma ser eficiente em subconsultas correlacionadas.
+---
+assunto: Banco de dados
+fundamento: SQL — BETWEEN
+dificuldade: 2
+enunciado: A condição valor BETWEEN 10 AND 20 é verdadeira para
+A) valores estritamente entre 10 e 20, excluindo os extremos.
+B) apenas o valor 15.
+C*) valores de 10 a 20, incluindo os extremos.
+D) valores menores que 10 ou maiores que 20.
+E) valores iguais a 10 ou a 20, apenas.
+explicacao: O BETWEEN é inclusivo, e equivale a valor >= 10 AND valor <= 20.
+---
+assunto: Banco de dados
+fundamento: SQL — funções de agregação
+dificuldade: 2
+enunciado: Em SQL, a função usada para obter o maior valor de uma coluna é
+A) TOP.
+B) HIGH.
+C) LARGE.
+D) LIMIT.
+E*) MAX.
+explicacao: MAX retorna o maior valor, e MIN, o menor. AVG calcula a média, SUM soma e COUNT conta.
+---
+assunto: Banco de dados
+fundamento: SQL — UPDATE
+dificuldade: 2
+enunciado: Um comando UPDATE executado sem a cláusula WHERE
+A) não altera nenhuma linha da tabela.
+B*) altera todas as linhas da tabela.
+C) apenas simula a alteração, sem gravar.
+D) altera somente a primeira linha.
+E) gera erro de sintaxe obrigatório.
+explicacao: Sem WHERE, a condição é omitida e todas as linhas são afetadas, e por isso é preciso cautela, de preferência dentro de transação.
+---
+assunto: Banco de dados
+fundamento: SQL — chave primária
+dificuldade: 1
+enunciado: Uma chave primária em uma tabela relacional
+A) pode conter valores nulos e repetidos.
+B) pode haver mais de uma por tabela, independentes.
+C) serve apenas para ordenar o resultado.
+D*) identifica cada linha de forma única e sem nulos.
+E) deve ser sempre numérica e autoincrementada.
+explicacao: A chave primária garante unicidade e não nulidade, e é única por tabela, embora possa ser composta por mais de uma coluna. Pode ser de qualquer tipo.
+---
+assunto: Banco de dados
+fundamento: SQL — restrições
+dificuldade: 2
+enunciado: A restrição UNIQUE, em uma coluna, impede
+A) a inserção de valores nulos em qualquer caso.
+B) a exclusão de linhas da tabela.
+C*) que dois registros repitam o valor.
+D) a alteração do tipo de dado da coluna.
+E) a criação de índices na tabela.
+explicacao: O UNIQUE garante valores distintos na coluna, e a maioria dos SGBDs admite nulos nela. O NOT NULL é que impede a ausência de valor.
+---
+assunto: Banco de dados
+fundamento: SQL — CHECK
+dificuldade: 2
+enunciado: A restrição CHECK é usada para
+A) criar índice automático na coluna.
+B) apagar registros em cascata.
+C) ligar duas tabelas por meio de uma chave.
+D) copiar dados de uma tabela para outra.
+E*) validar valores por uma condição.
+explicacao: O CHECK impõe uma condição lógica aos valores, como idade >= 0. Violá-la rejeita a operação.
+---
+assunto: Banco de dados
+fundamento: SQL — ON DELETE CASCADE
+dificuldade: 3
+enunciado: Em uma chave estrangeira definida com ON DELETE CASCADE, ao excluir a linha da tabela pai
+A) a exclusão é sempre negada.
+B*) as linhas filhas também são excluídas.
+C) as linhas filhas passam a ter valor zero.
+D) as linhas filhas são movidas para outra tabela.
+E) a tabela filha é removida.
+explicacao: A ação em cascata propaga a exclusão às linhas dependentes. Alternativas são RESTRICT, SET NULL e NO ACTION.
+---
+assunto: Banco de dados
+fundamento: Transações — COMMIT e ROLLBACK
+dificuldade: 1
+enunciado: O comando ROLLBACK, em uma transação, serve para
+A) confirmar de forma definitiva as alterações feitas.
+B) criar um ponto de verificação do banco.
+C) fechar a conexão com o servidor.
+D*) desfazer as alterações da transação.
+E) copiar a transação para outro servidor.
+explicacao: O ROLLBACK reverte a transação, ao passo que o COMMIT confirma as alterações.
+---
+assunto: Banco de dados
+fundamento: Transações — níveis de isolamento
+dificuldade: 3
+enunciado: O nível de isolamento mais restritivo, que evita leituras sujas, não repetíveis e fantasmas, é o
+A) READ UNCOMMITTED.
+B) READ COMMITTED.
+C) REPEATABLE READ, em qualquer SGBD.
+D*) SERIALIZABLE.
+E) SNAPSHOT parcial.
+explicacao: O SERIALIZABLE faz as transações se comportarem como se fossem executadas em série, e é o mais restritivo, ao custo de menor concorrência.
+---
+assunto: Banco de dados
+fundamento: Índices — tipos
+dificuldade: 3
+enunciado: Um índice do tipo hash é indicado, principalmente, para consultas
+A) por intervalo de valores.
+B) de ordenação crescente.
+C) com operador LIKE de prefixo.
+D) de agregação sobre colunas numéricas.
+E*) de igualdade exata sobre a chave.
+explicacao: O hash localiza rapidamente valores exatos, mas não preserva ordem, e não serve a consultas por faixa. A árvore B atende igualdade e intervalo.
+---
+assunto: Banco de dados
+fundamento: Índices — custo
+dificuldade: 2
+enunciado: Em uma tabela com muitas gravações, criar índices em todas as colunas
+A) acelera todas as operações, sem custo.
+B) elimina a necessidade de transações.
+C*) encarece inserções e atualizações.
+D) impede a leitura dos dados.
+E) reduz o espaço ocupado pelo banco.
+explicacao: Cada índice precisa ser atualizado nas gravações, e ocupa espaço. Devem-se indexar as colunas usadas em filtros e junções frequentes.
+---
+assunto: Banco de dados
+fundamento: Plano de execução
+dificuldade: 3
+enunciado: O plano de execução de uma consulta SQL mostra
+A) a data em que a consulta foi escrita.
+B) os usuários que podem executá-la.
+C) o histórico de alterações do código.
+D*) como o otimizador acessará os dados.
+E) o número de linhas do arquivo de log.
+explicacao: O plano revela o método de acesso, as junções e as estimativas de custo, e ajuda a diagnosticar consultas lentas.
+---
+assunto: Banco de dados
+fundamento: Bancos NoSQL — documentos
+dificuldade: 2
+enunciado: O MongoDB é um banco de dados NoSQL do tipo
+A) de grafos.
+B*) orientado a documentos.
+C) chave-valor em memória.
+D) relacional com junções.
+E) de séries temporais.
+explicacao: O MongoDB armazena documentos semelhantes a JSON, em coleções, com esquema flexível.
+---
+assunto: Banco de dados
+fundamento: Bancos NoSQL — chave-valor
+dificuldade: 2
+enunciado: O Redis é amplamente utilizado como
+A) banco relacional de grande volume.
+B) data warehouse corporativo.
+C) sistema de arquivos distribuído.
+D) motor de busca de texto completo.
+E*) cache chave-valor em memória.
+explicacao: O Redis é um repositório de estruturas de dados em memória, usado como cache, fila e banco de sessões.
+---
+assunto: Banco de dados
+fundamento: Bancos NoSQL — consistência eventual
+dificuldade: 3
+enunciado: Em um sistema com consistência eventual, após uma escrita
+A) todas as leituras veem o valor novo imediatamente.
+B*) as réplicas convergem com o tempo.
+C) o dado é descartado se houver divergência.
+D) apenas o nó primário pode ser lido.
+E) as réplicas nunca voltam a ficar iguais.
+explicacao: Na consistência eventual, leituras podem retornar valores antigos por um tempo, mas, sem novas escritas, as réplicas convergem. É escolha típica de sistemas que priorizam disponibilidade.
+---
+assunto: Banco de dados
+fundamento: Propriedades BASE
+dificuldade: 3
+enunciado: A sigla BASE, comum em bancos NoSQL, está associada a sistemas
+A*) basicamente disponíveis, com consistência eventual.
+B) com atomicidade, consistência, isolamento e durabilidade.
+C) baseados em tabelas, sem restrições e sem índices.
+D) de bloqueio absoluto, com serialização total.
+E) de backup agendado, em disco e em nuvem.
+explicacao: BASE (Basically Available, Soft state, Eventual consistency) contrasta com ACID, que privilegia a consistência forte.
+---
+assunto: Banco de dados
+fundamento: Sharding
+dificuldade: 3
+enunciado: O particionamento horizontal de dados entre vários servidores, para escalar, chama-se
+A) normalização.
+B) snapshot.
+C*) sharding.
+D) trigger.
+E) denormalização.
+explicacao: No sharding, cada servidor guarda parte das linhas, definida por uma chave. Isso amplia capacidade e vazão, e complica junções e transações distribuídas.
+---
+assunto: Banco de dados
+fundamento: Desnormalização
+dificuldade: 3
+enunciado: A desnormalização de tabelas é feita, em geral, para
+A) reduzir a redundância e eliminar anomalias.
+B) criar chaves estrangeiras adicionais.
+C) impedir consultas por intervalo.
+D*) acelerar leituras, aceitando redundância.
+E) adotar a terceira forma normal.
+explicacao: A desnormalização duplica dados para evitar junções custosas, e é comum em data warehouses. Em contrapartida, aumenta o risco de inconsistência na atualização.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Big Data — 3 Vs
+dificuldade: 2
+enunciado: Os três Vs clássicos que caracterizam o Big Data são
+A) velocidade, valor e verificação.
+B*) volume, velocidade e variedade.
+C) validade, volume e visualização.
+D) versão, vazão e variação.
+E) veracidade, vigilância e volatilidade.
+explicacao: Volume, velocidade e variedade caracterizam o Big Data, e outros Vs, como veracidade e valor, são acrescentados em modelos ampliados.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Hadoop — HDFS
+dificuldade: 3
+enunciado: No ecossistema Hadoop, o HDFS é o componente responsável por
+A) executar consultas SQL em memória.
+B) escalonar tarefas de aprendizado de máquina.
+C*) armazenar arquivos distribuídos.
+D) coletar dados de sensores em tempo real.
+E) construir painéis de visualização.
+explicacao: O HDFS divide arquivos em blocos replicados em vários nós. O MapReduce processa os dados e o YARN gerencia os recursos.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: MapReduce
+dificuldade: 3
+enunciado: No modelo MapReduce, a fase Map é responsável por
+A) combinar os resultados finais em um único arquivo.
+B) criptografar os blocos do sistema de arquivos.
+C) gerenciar a alocação de memória do cluster.
+D*) gerar pares chave-valor intermediários.
+E) distribuir as consultas entre os usuários.
+explicacao: A fase Map transforma os registros em pares chave-valor, e a Reduce agrega os valores de cada chave.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Apache Spark
+dificuldade: 3
+enunciado: Em comparação com o MapReduce clássico, o Apache Spark destaca-se por
+A*) processar os dados em memória.
+B) funcionar apenas com dados estruturados em tabelas.
+C) exigir gravação em disco a cada etapa do processamento.
+D) executar apenas em um único computador.
+E) não oferecer suporte a aprendizado de máquina.
+explicacao: O Spark mantém dados em memória entre etapas e suporta processamento em lote, streaming, SQL e machine learning, no mesmo framework.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Streaming de dados — Kafka
+dificuldade: 3
+enunciado: O Apache Kafka é uma plataforma usada para
+A) editar planilhas de forma colaborativa.
+B) cifrar mensagens entre servidores.
+C) gerenciar o versionamento do código.
+D) criar cópias de segurança em fita.
+E*) processar fluxos de eventos.
+explicacao: O Kafka funciona como um registro distribuído de eventos, com produtores e consumidores, e é usado em integração e em arquiteturas de eventos.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Modelagem dimensional — snowflake
+dificuldade: 3
+enunciado: No esquema floco de neve (snowflake), em relação ao esquema estrela,
+A) as dimensões são desnormalizadas em uma única tabela.
+B) existe mais de uma tabela fato, sem dimensões.
+C) não há tabela fato.
+D*) as dimensões são normalizadas em subtabelas.
+E) os dados são armazenados em arquivos de texto.
+explicacao: O snowflake normaliza as dimensões em subtabelas, o que economiza espaço, mas exige mais junções. O esquema estrela mantém dimensões desnormalizadas.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Qualidade de dados
+dificuldade: 2
+enunciado: A etapa de limpeza de dados (data cleansing) em um processo de integração envolve
+A) acrescentar dados redundantes às fontes.
+B) cifrar todos os campos da base.
+C*) corrigir dados incorretos ou duplicados.
+D) criar novos usuários no banco de dados.
+E) migrar o banco para outra plataforma.
+explicacao: A limpeza melhora a qualidade, tratando inconsistências, valores ausentes e duplicidades antes da carga no data warehouse.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Governança de dados
+dificuldade: 3
+enunciado: O papel do gestor de dados (data steward), na governança de dados, é
+A) administrar apenas o hardware do servidor.
+B) programar as consultas dos relatórios gerenciais.
+C) assinar os contratos de nuvem da organização.
+D*) zelar pela qualidade de um conjunto de dados.
+E) aprovar o orçamento anual de TI.
+explicacao: O data steward cuida da definição, qualidade e uso de dados do domínio, segundo as políticas de governança.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Business Intelligence — dashboards
+dificuldade: 1
+enunciado: Um painel (dashboard) de BI tem como finalidade
+A) armazenar os dados brutos de todos os sistemas.
+B*) mostrar indicadores visuais para decisões.
+C) substituir o banco de dados transacional.
+D) criptografar informações confidenciais.
+E) executar os programas de backup.
+explicacao: O dashboard reúne gráficos e indicadores, e permite acompanhar metas e explorar dados. Ele consome os dados, mas não os substitui.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Visualização de dados
+dificuldade: 2
+enunciado: Para comparar a evolução de um indicador ao longo do tempo, o tipo de gráfico mais adequado é o gráfico de
+A) pizza.
+B) dispersão de categorias.
+C) barras empilhadas de uma única categoria.
+D*) linhas.
+E) funil.
+explicacao: Gráficos de linhas mostram tendências no tempo. O de pizza compara partes de um todo e em geral não é indicado para muitas categorias.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: Cubo OLAP
+dificuldade: 3
+enunciado: Um cubo OLAP organiza os dados em
+A) tabelas normalizadas até a terceira forma normal.
+B*) medidas analisadas segundo várias dimensões.
+C) arquivos de texto sem estrutura.
+D) pares chave-valor, sem relações.
+E) grafos de relacionamento entre usuários.
+explicacao: O cubo combina medidas, como valor de vendas, com dimensões, como tempo, produto e região, e permite operações de slice, dice, roll-up e drill-down.
+---
+assunto: Business Intelligence e data warehouse
+fundamento: ROLAP, MOLAP e HOLAP
+dificuldade: 3
+enunciado: Na arquitetura OLAP do tipo MOLAP, os dados são armazenados
+A) somente em bancos relacionais tradicionais.
+B) em arquivos de texto separados por vírgula.
+C) em servidores de e-mail.
+D) apenas em memória volátil, sem persistência.
+E*) em estruturas multidimensionais próprias.
+explicacao: No MOLAP, o cubo é armazenado em estrutura multidimensional, o que acelera consultas. No ROLAP, usam-se tabelas relacionais, e o HOLAP combina as duas abordagens.

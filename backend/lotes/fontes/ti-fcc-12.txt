@@ -1,0 +1,441 @@
+# Lote 12 — Fundamentos de computação, estruturas de dados e algoritmos (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Sistemas de numeração — binário para decimal
+dificuldade: 1
+enunciado: O número binário 1010 corresponde, em decimal, a
+A) 8.
+B) 9.
+C*) 10.
+D) 12.
+E) 14.
+explicacao: 1010 = 1×8 + 0×4 + 1×2 + 0×1 = 10.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Sistemas de numeração — decimal para hexadecimal
+dificuldade: 1
+enunciado: O número decimal 255 é representado em hexadecimal por
+A) EF.
+B) FE.
+C) 100.
+D*) FF.
+E) F0.
+explicacao: 255 = 15×16 + 15, e, como 15 equivale a F, obtém-se FF, que em binário é 11111111.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Sistemas de numeração — hexadecimal para decimal
+dificuldade: 2
+enunciado: O valor hexadecimal 2F corresponde, em decimal, a
+A) 32.
+B) 41.
+C) 63.
+D) 215.
+E*) 47.
+explicacao: 2F = 2×16 + 15 = 47.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Sistemas de numeração — octal
+dificuldade: 2
+enunciado: O número octal 17 corresponde, em decimal, a
+A) 7.
+B) 14.
+C*) 15.
+D) 17.
+E) 23.
+explicacao: 17 em base 8 = 1×8 + 7 = 15.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Aritmética binária — soma
+dificuldade: 2
+enunciado: A soma dos números binários 1101 e 0011 resulta em
+A) 1110.
+B) 1111.
+C) 10001.
+D*) 10000.
+E) 11000.
+explicacao: 1101 (13) + 0011 (3) = 16, que em binário é 10000.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Unidades de informação
+dificuldade: 1
+enunciado: Um kibibyte (KiB) equivale a
+A) 1.000 bytes.
+B*) 1.024 bytes.
+C) 8 bits.
+D) 1.024 bits.
+E) 1.000.000 bytes.
+explicacao: Os prefixos binários (Ki, Mi, Gi) usam potências de 1.024, enquanto os prefixos decimais (k, M, G) usam potências de 1.000.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Representação de inteiros — faixa de valores
+dificuldade: 2
+enunciado: Um inteiro sem sinal de 8 bits pode representar valores de
+A) 0 a 127.
+B) -128 a 127.
+C*) 0 a 255.
+D) 1 a 256.
+E) -255 a 255.
+explicacao: Com 8 bits há 2^8 = 256 combinações, e, sem sinal, os valores vão de 0 a 255. Com sinal em complemento de dois, vão de -128 a 127.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Complemento de dois
+dificuldade: 3
+enunciado: Em complemento de dois com 8 bits, o número -1 é representado por
+A) 10000001.
+B) 10000000.
+C) 01111111.
+D*) 11111111.
+E) 00000001.
+explicacao: Em complemento de dois, -1 tem todos os bits em 1. O bit mais significativo indica o sinal.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Álgebra booleana — portas lógicas
+dificuldade: 2
+enunciado: A saída de uma porta lógica XOR é 1 quando as entradas
+A) são ambas iguais a 1.
+B) são ambas iguais a 0.
+C) são ambas iguais, em qualquer caso.
+D*) são diferentes entre si.
+E) incluem pelo menos um 1.
+explicacao: O XOR (ou exclusivo) vale 1 quando as entradas são diferentes. O OR vale 1 quando há ao menos um 1.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Álgebra booleana — portas universais
+dificuldade: 3
+enunciado: Qualquer função booleana pode ser implementada usando apenas portas
+A) AND.
+B) OR.
+C) XOR, apenas.
+D*) NAND.
+E) buffers.
+explicacao: NAND e NOR são portas universais, pois a partir de cada uma delas se obtêm as demais.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Álgebra booleana — De Morgan
+dificuldade: 3
+enunciado: Pelo teorema de De Morgan, a expressão NOT (A AND B) é equivalente a
+A) (NOT A) AND (NOT B).
+B*) (NOT A) OR (NOT B).
+C) A OR B.
+D) A AND (NOT B).
+E) NOT A, apenas.
+explicacao: A negação de uma conjunção é a disjunção das negações, e a negação de uma disjunção é a conjunção das negações.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Álgebra booleana — absorção
+dificuldade: 3
+enunciado: Pela lei da absorção, a expressão A OR (A AND B) é equivalente a
+A) B.
+B) A AND B.
+C) A OR B.
+D) NOT A.
+E*) A.
+explicacao: Se A é verdadeiro, a expressão é verdadeira. Se A é falso, A AND B também é falso. Logo, o resultado depende só de A.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Codificação de caracteres
+dificuldade: 2
+enunciado: Na codificação UTF-8, os caracteres do conjunto ASCII são representados com
+A) 4 bytes.
+B) 2 bytes.
+C) 16 bits.
+D*) 1 byte.
+E) 3 bytes.
+explicacao: O UTF-8 é compatível com o ASCII, e usa 1 byte para esses caracteres. Os demais usam de 2 a 4 bytes.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Ponto flutuante — IEEE 754
+dificuldade: 3
+enunciado: No padrão IEEE 754 de precisão simples, o número é armazenado em
+A) 16 bits.
+B) 24 bits.
+C*) 32 bits.
+D) 64 bits.
+E) 128 bits.
+explicacao: A precisão simples usa 32 bits (1 de sinal, 8 de expoente e 23 de mantissa), e a dupla, 64 bits.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Memórias — ROM e RAM
+dificuldade: 1
+enunciado: A memória que mantém seu conteúdo mesmo sem energia elétrica é a
+A) RAM.
+B) cache.
+C) registrador.
+D) DRAM.
+E*) ROM.
+explicacao: A ROM é não volátil. A RAM, a cache e os registradores perdem o conteúdo quando faltam energia.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Memórias — DRAM e SRAM
+dificuldade: 3
+enunciado: Em comparação com a DRAM, a SRAM caracteriza-se por
+A) ser mais lenta e mais barata.
+B) precisar de atualização periódica (refresh).
+C) ser usada como memória principal dos computadores.
+D*) ser mais rápida e mais cara, em geral usada em caches.
+E) ter densidade maior por área.
+explicacao: A SRAM usa flip-flops, não precisa de refresh e é rápida, mas ocupa mais área e custa mais. A DRAM usa capacitores e exige atualização.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Endereçamento de memória
+dificuldade: 2
+enunciado: Um barramento de endereços de 16 bits permite endereçar até
+A) 1.024 posições.
+B) 16.384 posições.
+C) 32.768 posições.
+D) 262.144 posições.
+E*) 65.536 posições.
+explicacao: Com 16 bits, há 2^16 = 65.536 endereços distintos.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Entrada e saída — DMA
+dificuldade: 3
+enunciado: O acesso direto à memória (DMA) permite que
+A) a CPU copie cada byte entre memória e periférico.
+B*) um periférico transfira dados à memória sem intervenção contínua da CPU.
+C) a memória cache substitua a RAM.
+D) o disco rígido execute instruções de programa.
+E) a placa de rede altere o sistema operacional.
+explicacao: Com o DMA, o controlador transfere blocos de dados e interrompe a CPU só ao final, o que a libera para outras tarefas.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Entrada e saída — interrupções
+dificuldade: 2
+enunciado: Uma interrupção, em um computador, é
+A) um erro que desliga a máquina.
+B) a perda definitiva dos dados da memória.
+C*) um sinal que faz a CPU desviar para tratar um evento.
+D) o término da execução de um programa.
+E) uma falha na fonte de alimentação.
+explicacao: A interrupção sinaliza um evento, como o fim de uma operação de E/S, e a CPU suspende o fluxo atual, executa o tratador e depois retoma.
+---
+assunto: Arquitetura e fundamentos de computação
+fundamento: Firmware — UEFI e BIOS
+dificuldade: 2
+enunciado: O firmware UEFI, que substitui a BIOS tradicional, é responsável por
+A) executar os aplicativos do usuário.
+B) gerenciar as contas de usuário do sistema.
+C) compilar o sistema operacional.
+D*) inicializar o hardware e carregar o sistema operacional.
+E) instalar atualizações de segurança do sistema.
+explicacao: O UEFI executa a inicialização do hardware e entrega o controle ao carregador de boot. Suporta discos GPT e inicialização segura (Secure Boot).
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Lista encadeada
+dificuldade: 2
+enunciado: Em uma lista encadeada simples, a inserção de um elemento no início da lista tem custo
+A) O(n).
+B) O(log n).
+C) O(n²).
+D) O(n log n).
+E*) O(1).
+explicacao: Basta criar o novo nó e ajustar a cabeça da lista, sem percorrer elementos.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Vetores — acesso por índice
+dificuldade: 2
+enunciado: Em um vetor (array), o acesso a um elemento pelo índice tem custo
+A) O(n).
+B) O(log n).
+C*) O(1).
+D) O(n log n).
+E) O(n²).
+explicacao: Como os elementos ficam em posições contíguas, o endereço é calculado diretamente a partir do índice. Na lista encadeada, o acesso por posição exige percorrer a lista.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Tabela hash
+dificuldade: 3
+enunciado: Em uma tabela hash bem dimensionada, o custo médio de busca de uma chave é
+A) O(n).
+B) O(n log n).
+C) O(log n).
+D*) O(1).
+E) O(n²).
+explicacao: A função de hash leva diretamente ao compartimento da chave, e colisões são tratadas por encadeamento ou endereçamento aberto. No pior caso, a busca pode chegar a O(n).
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Heap
+dificuldade: 3
+enunciado: Em um heap de máximo, o maior elemento fica
+A) em uma folha qualquer.
+B) no último nível, à direita.
+C) no nó central da árvore.
+D) sempre ordenado entre os filhos.
+E*) na raiz.
+explicacao: No heap de máximo, cada nó é maior ou igual aos seus filhos, e a raiz guarda o maior valor. Ele é a base de filas de prioridade e do heapsort.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Grafos — busca em largura
+dificuldade: 3
+enunciado: A busca em largura (BFS) em um grafo utiliza, como estrutura auxiliar, uma
+A) pilha.
+B*) fila.
+C) árvore AVL.
+D) tabela hash ordenada.
+E) lista circular.
+explicacao: A BFS visita os vizinhos de cada vértice antes de avançar, usando fila. A busca em profundidade (DFS) usa pilha, explícita ou pela recursão.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Grafos — busca em profundidade
+dificuldade: 3
+enunciado: A busca em profundidade (DFS) em um grafo pode ser implementada com
+A) uma fila de prioridade.
+B) um heap de mínimo.
+C) uma fila circular.
+D*) uma pilha ou recursão.
+E) uma tabela de dispersão.
+explicacao: A DFS explora um caminho até o fim antes de retroceder, o que é natural com pilha ou recursão.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Grafos — algoritmo de Dijkstra
+dificuldade: 3
+enunciado: O algoritmo de Dijkstra é utilizado para encontrar
+A) a árvore geradora mínima de um grafo.
+B*) os caminhos mínimos a partir de um vértice, em grafos com pesos não negativos.
+C) os ciclos de um grafo dirigido.
+D) a ordenação topológica de um grafo.
+E) o número de vértices de um grafo.
+explicacao: O Dijkstra calcula caminhos mínimos a partir de uma origem, e não funciona com pesos negativos. Para esses casos, usa-se o Bellman-Ford.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Grafos — árvore geradora mínima
+dificuldade: 3
+enunciado: Entre os algoritmos abaixo, é usado para obter a árvore geradora mínima de um grafo o de
+A) Dijkstra.
+B) Floyd-Warshall.
+C) Bellman-Ford.
+D*) Kruskal.
+E) Euclides.
+explicacao: Kruskal e Prim obtêm a árvore geradora mínima. Dijkstra, Bellman-Ford e Floyd-Warshall tratam de caminhos mínimos.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Grafos — grafo completo
+dificuldade: 3
+enunciado: O número de arestas de um grafo não dirigido completo com 5 vértices é
+A) 5.
+B) 8.
+C*) 10.
+D) 15.
+E) 20.
+explicacao: Em um grafo completo com n vértices, o número de arestas é n(n-1)/2. Para n = 5, 5 × 4 / 2 = 10.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Grafos — ordenação topológica
+dificuldade: 3
+enunciado: A ordenação topológica só é possível em um grafo
+A) não dirigido e com ciclos.
+B) completo e não dirigido.
+C) dirigido e cíclico.
+D*) dirigido e acíclico.
+E) com pesos negativos.
+explicacao: A ordenação topológica ordena os vértices de modo que cada aresta vá de um vértice anterior a um posterior, o que exige grafo dirigido sem ciclos (DAG).
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Árvores — AVL
+dificuldade: 3
+enunciado: Uma árvore AVL é uma árvore binária de busca que
+A) permite qualquer formato, sem restrições.
+B) mantém todos os nós em uma única lista.
+C) guarda os dados apenas nas folhas.
+D) armazena dados em ordem decrescente.
+E*) se mantém balanceada, com diferença de alturas limitada.
+explicacao: Na AVL, a diferença de altura entre as subárvores de cada nó é no máximo 1, e rotações restauram o equilíbrio. Busca, inserção e remoção têm custo O(log n).
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Complexidade — laços aninhados
+dificuldade: 2
+enunciado: Dois laços aninhados, cada um percorrendo n elementos, têm complexidade de tempo
+A) O(n).
+B) O(log n).
+C*) O(n²).
+D) O(2n).
+E) O(1).
+explicacao: O corpo do laço interno é executado n × n vezes, o que leva a O(n²).
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Busca linear
+dificuldade: 2
+enunciado: Na busca linear em um vetor, o melhor caso ocorre quando o elemento procurado está
+A) no meio do vetor.
+B) na última posição.
+C) ausente do vetor.
+D) repetido várias vezes.
+E*) na primeira posição.
+explicacao: No melhor caso, uma única comparação basta, O(1). No pior caso, o elemento está na última posição ou ausente, e o custo é O(n).
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Programação dinâmica
+dificuldade: 3
+enunciado: A programação dinâmica é indicada quando o problema
+A) não possui subproblemas.
+B) tem subproblemas independentes e sem repetição.
+C) é resolvido apenas por força bruta.
+D*) tem subproblemas sobrepostos e estrutura ótima.
+E) depende exclusivamente de números aleatórios.
+explicacao: Ao guardar os resultados dos subproblemas (memoização ou tabela), evita-se recalculá-los, como em Fibonacci e na mochila.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Algoritmos gulosos
+dificuldade: 3
+enunciado: Um algoritmo guloso (greedy) constrói a solução
+A) testando todas as combinações possíveis.
+B*) escolhendo, a cada passo, a opção localmente ótima.
+C) dividindo o problema em partes iguais e recursivas.
+D) revisando decisões anteriores em cada etapa.
+E) guardando todos os subproblemas em uma tabela.
+explicacao: A estratégia gulosa faz a melhor escolha imediata, sem reconsiderar, e nem sempre produz a solução ótima global. Em alguns problemas, como Kruskal e Dijkstra, ela é correta.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Ordenação — estabilidade
+dificuldade: 3
+enunciado: Um algoritmo de ordenação estável é aquele que
+A) nunca altera a ordem dos elementos.
+B) ordena sempre em tempo linear.
+C) só funciona com elementos distintos.
+D*) preserva a ordem relativa de elementos com chaves iguais.
+E) usa apenas memória constante.
+explicacao: Na ordenação estável, elementos com chaves iguais mantêm a ordem original. O merge sort é estável, e o quicksort usual, não.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Ordenação — inserção
+dificuldade: 3
+enunciado: A ordenação por inserção (insertion sort) tem bom desempenho quando o vetor
+A) está em ordem inversa.
+B) tem elementos todos distintos.
+C) é muito grande e aleatório.
+D) contém apenas valores negativos.
+E*) está quase ordenado.
+explicacao: Em vetor quase ordenado, cada elemento se desloca poucas posições, e o custo se aproxima de O(n). No pior caso, é O(n²).
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Pilhas — aplicações
+dificuldade: 2
+enunciado: Uma aplicação típica de pilha é
+A) o escalonamento de processos por prioridade.
+B) a fila de impressão de documentos.
+C*) a verificação do balanceamento de parênteses.
+D) o armazenamento de registros por chave.
+E) a ordenação de vetores grandes.
+explicacao: A pilha empilha cada abertura e desempilha a cada fechamento. Também serve para desfazer ações, avaliar expressões e controlar chamadas de funções.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Recursão — fatorial
+dificuldade: 1
+enunciado: Em uma função recursiva que calcula o fatorial, o valor de 5! é
+A) 25.
+B) 60.
+C) 100.
+D*) 120.
+E) 720.
+explicacao: 5! = 5 × 4 × 3 × 2 × 1 = 120.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Árvores — terminologia
+dificuldade: 2
+enunciado: Em uma árvore, o nó que não possui filhos é chamado de
+A) raiz.
+B) pai.
+C*) folha.
+D) irmão.
+E) ancestral.
+explicacao: A folha é o nó sem filhos, e a raiz é o nó sem pai. Nós com o mesmo pai são irmãos.

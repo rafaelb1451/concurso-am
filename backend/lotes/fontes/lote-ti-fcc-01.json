@@ -1,0 +1,922 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — cláusulas WHERE e HAVING",
+    "dificuldade": 1,
+    "enunciado": "Em uma consulta SQL que utiliza GROUP BY, a cláusula adequada para filtrar os grupos formados com base no resultado de uma função de agregação, como COUNT ou SUM, é",
+    "alternativas": [
+      "WHERE, aplicada depois da formação dos grupos.",
+      "ORDER BY, que descarta os grupos que não atendem à condição.",
+      "HAVING, avaliada depois do agrupamento.",
+      "DISTINCT, que elimina os grupos sem agregação.",
+      "UNION, que une apenas os grupos que atendem à condição."
+    ],
+    "correta": 2,
+    "explicacao": "HAVING filtra grupos depois do GROUP BY e aceita funções de agregação. WHERE filtra linhas antes do agrupamento e não pode usar agregação. ORDER BY só ordena, DISTINCT elimina linhas repetidas e UNION combina resultados de consultas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Normalização — segunda forma normal",
+    "dificuldade": 2,
+    "enunciado": "Em uma tabela de itens de pedido, a chave primária é composta por id_pedido e id_produto, e o atributo nome_produto depende apenas de id_produto. Essa situação descumpre a",
+    "alternativas": [
+      "primeira forma normal, pois há atributo multivalorado.",
+      "terceira forma normal, pois há dependência transitiva.",
+      "quarta forma normal, pois há dependência multivalorada.",
+      "segunda forma normal, pois há dependência parcial da chave.",
+      "primeira forma normal, pois não há chave primária definida."
+    ],
+    "correta": 3,
+    "explicacao": "A 2FN exige que todo atributo não chave dependa da chave primária inteira. Se nome_produto depende só de parte da chave composta, há dependência parcial. Não há atributo multivalorado nem dependência transitiva entre atributos não chave, e a chave está definida.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Transações — propriedades ACID",
+    "dificuldade": 1,
+    "enunciado": "A propriedade das transações que garante que todas as operações sejam efetivadas ou, em caso de falha, nenhuma delas produza efeito, é a",
+    "alternativas": [
+      "consistência.",
+      "atomicidade.",
+      "isolamento.",
+      "durabilidade.",
+      "integridade referencial."
+    ],
+    "correta": 1,
+    "explicacao": "Atomicidade é o \"tudo ou nada\" da transação. Consistência leva o banco de um estado válido a outro, isolamento evita interferência entre transações concorrentes e durabilidade mantém o resultado do commit mesmo após falhas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelo relacional — chave estrangeira e integridade referencial",
+    "dificuldade": 1,
+    "enunciado": "Em um banco de dados relacional, a restrição que impede que uma linha da tabela filha referencie um valor inexistente na tabela pai é implementada por meio de chave",
+    "alternativas": [
+      "primária.",
+      "candidata.",
+      "alternativa.",
+      "substituta.",
+      "estrangeira."
+    ],
+    "correta": 4,
+    "explicacao": "A chave estrangeira estabelece a integridade referencial: seu valor deve existir como chave na tabela referenciada ou ser nulo, quando permitido. A chave primária identifica a própria linha.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — junções externas",
+    "dificuldade": 2,
+    "enunciado": "Para listar todos os clientes, inclusive os que nunca fizeram pedido, junto com os pedidos existentes, a consulta \"SELECT ... FROM clientes c ____ pedidos p ON p.id_cliente = c.id\" deve usar",
+    "alternativas": [
+      "LEFT JOIN.",
+      "INNER JOIN.",
+      "RIGHT JOIN.",
+      "CROSS JOIN.",
+      "SELF JOIN."
+    ],
+    "correta": 0,
+    "explicacao": "O LEFT JOIN preserva todas as linhas da tabela da esquerda (clientes), preenchendo com nulos as colunas de pedidos quando não há correspondência. O INNER JOIN descarta clientes sem pedido, o RIGHT JOIN preserva os pedidos, o CROSS JOIN gera o produto cartesiano e o SELF JOIN relaciona a tabela com ela mesma.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Scrum — Guia do Scrum, Product Owner",
+    "dificuldade": 1,
+    "enunciado": "No Scrum, a responsabilidade por maximizar o valor do produto e por gerenciar o Product Backlog é do",
+    "alternativas": [
+      "Scrum Master.",
+      "time de Developers.",
+      "Product Owner.",
+      "Stakeholder.",
+      "Agile Coach."
+    ],
+    "correta": 2,
+    "explicacao": "O Guia do Scrum atribui ao Product Owner a responsabilidade pelo valor do produto e pela gestão do Product Backlog. O Scrum Master cuida da eficácia do Scrum, e os Developers criam o incremento utilizável a cada Sprint.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UML — diagrama de casos de uso",
+    "dificuldade": 1,
+    "enunciado": "Na UML, o diagrama utilizado para representar, do ponto de vista do usuário, as funcionalidades oferecidas pelo sistema e os atores que interagem com elas é o diagrama de",
+    "alternativas": [
+      "classes.",
+      "sequência.",
+      "componentes.",
+      "casos de uso.",
+      "implantação."
+    ],
+    "correta": 3,
+    "explicacao": "O diagrama de casos de uso mostra atores e as funcionalidades do sistema que eles utilizam, e é apoio típico para levantamento de requisitos funcionais. Classes mostra estrutura, sequência mostra troca de mensagens no tempo, componentes mostra módulos e implantação mostra a distribuição física.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Testes de software — regressão",
+    "dificuldade": 2,
+    "enunciado": "Após uma correção de defeito no módulo de faturamento, a equipe reexecutou testes já existentes de outras funcionalidades para verificar se elas continuavam funcionando. Esse procedimento é denominado teste de",
+    "alternativas": [
+      "regressão.",
+      "aceitação.",
+      "unidade.",
+      "carga.",
+      "caixa-preta apenas funcional, sem reexecução."
+    ],
+    "correta": 0,
+    "explicacao": "Teste de regressão reexecuta testes após mudanças para confirmar que o que funcionava continua funcionando. Aceitação valida o sistema com o cliente, unidade testa componentes isolados e carga mede comportamento sob volume de uso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Requisitos — funcionais e não funcionais",
+    "dificuldade": 2,
+    "enunciado": "O requisito \"o sistema deve responder às consultas de processos em, no máximo, 2 segundos, com 500 usuários simultâneos\" classifica-se como requisito",
+    "alternativas": [
+      "funcional, pois descreve uma consulta.",
+      "não funcional, de desempenho.",
+      "funcional, de regra de negócio.",
+      "não funcional, de usabilidade.",
+      "de domínio, de segurança."
+    ],
+    "correta": 1,
+    "explicacao": "Tempo de resposta sob carga é atributo de qualidade do sistema, e não uma função em si: é requisito não funcional de desempenho. Requisito funcional descreve o que o sistema faz, e usabilidade trata da facilidade de uso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Princípios SOLID — responsabilidade única",
+    "dificuldade": 2,
+    "enunciado": "O princípio de projeto orientado a objetos segundo o qual uma classe deve ter apenas um motivo para mudar é o da",
+    "alternativas": [
+      "segregação de interfaces.",
+      "inversão de dependência.",
+      "substituição de Liskov.",
+      "abertura e fechamento.",
+      "responsabilidade única."
+    ],
+    "correta": 4,
+    "explicacao": "O princípio da responsabilidade única (SRP) diz que cada classe deve cuidar de uma única responsabilidade. Aberto/fechado trata de extensão sem modificação, Liskov trata de substituição por subtipos, segregação de interfaces evita interfaces grandes e inversão de dependência faz módulos dependerem de abstrações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "TCP/IP — camada de transporte",
+    "dificuldade": 1,
+    "enunciado": "Na camada de transporte da arquitetura TCP/IP, o protocolo orientado à conexão, que oferece entrega confiável, controle de fluxo e retransmissão de segmentos perdidos, é o",
+    "alternativas": [
+      "UDP.",
+      "TCP.",
+      "ICMP.",
+      "ARP.",
+      "IP."
+    ],
+    "correta": 1,
+    "explicacao": "O TCP estabelece conexão e garante entrega ordenada e confiável. O UDP é sem conexão e sem garantias, ICMP e ARP são protocolos auxiliares de rede e enlace, e o IP trata do endereçamento e roteamento na camada de rede.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Portas padrão de serviços",
+    "dificuldade": 1,
+    "enunciado": "A porta padrão utilizada pelo protocolo HTTPS é a",
+    "alternativas": [
+      "21.",
+      "22.",
+      "80.",
+      "443.",
+      "3389."
+    ],
+    "correta": 3,
+    "explicacao": "O HTTPS usa por padrão a porta TCP 443. A 80 é a do HTTP, a 22 do SSH, a 21 do controle do FTP e a 3389 do RDP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Serviços de rede — DHCP",
+    "dificuldade": 1,
+    "enunciado": "O protocolo que atribui automaticamente endereço IP, máscara de sub-rede e gateway padrão aos hosts de uma rede é o",
+    "alternativas": [
+      "DNS.",
+      "ARP.",
+      "DHCP.",
+      "SNMP.",
+      "NTP."
+    ],
+    "correta": 2,
+    "explicacao": "O DHCP concede configuração de rede dinamicamente. O DNS traduz nomes em endereços, o ARP resolve IP em endereço MAC, o SNMP gerencia dispositivos e o NTP sincroniza relógios.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Endereçamento IPv4 — máscara de sub-rede",
+    "dificuldade": 2,
+    "enunciado": "Em uma rede IPv4 com máscara /26, o número de endereços utilizáveis para hosts em cada sub-rede é",
+    "alternativas": [
+      "62.",
+      "30.",
+      "64.",
+      "126.",
+      "254."
+    ],
+    "correta": 0,
+    "explicacao": "Com /26 sobram 6 bits para hosts, que dão 2^6 = 64 endereços. Descontam-se o endereço de rede e o de broadcast, restando 62. O valor 64 ignora esse desconto, 30 corresponde a /27, 126 a /25 e 254 a /24.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IPv6 — tamanho do endereço",
+    "dificuldade": 1,
+    "enunciado": "Um endereço IPv6 possui comprimento, em bits, de",
+    "alternativas": [
+      "32.",
+      "48.",
+      "64.",
+      "96.",
+      "128."
+    ],
+    "correta": 4,
+    "explicacao": "O IPv6 usa 128 bits, normalmente escritos em oito grupos hexadecimais. O IPv4 usa 32 bits, o endereço MAC tem 48 bits e 64 bits é o tamanho típico do identificador de interface em um endereço IPv6.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Assinatura digital — criptografia assimétrica",
+    "dificuldade": 2,
+    "enunciado": "Em uma assinatura digital baseada em criptografia assimétrica, o remetente assina o documento com a sua chave",
+    "alternativas": [
+      "pública, e o destinatário verifica com a chave privada do remetente.",
+      "privada, e o destinatário verifica com a chave privada do destinatário.",
+      "pública, e o destinatário verifica com a chave pública do destinatário.",
+      "privada, e o destinatário verifica com a chave pública do remetente.",
+      "simétrica compartilhada, e qualquer terceiro verifica com a mesma chave."
+    ],
+    "correta": 3,
+    "explicacao": "Quem assina usa a chave privada, que só ele possui; quem verifica usa a chave pública correspondente, que pode ser divulgada. Isso garante autenticidade e não repúdio, além de integridade quando combinada com função de hash.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Pilares da segurança — disponibilidade",
+    "dificuldade": 1,
+    "enunciado": "Um ataque de negação de serviço distribuído (DDoS) que torna um sistema inacessível aos usuários legítimos compromete, principalmente, a",
+    "alternativas": [
+      "confidencialidade.",
+      "disponibilidade.",
+      "integridade.",
+      "autenticidade.",
+      "irretratabilidade."
+    ],
+    "correta": 1,
+    "explicacao": "O DDoS sobrecarrega recursos até o serviço deixar de responder, afetando a disponibilidade. Confidencialidade trata de acesso indevido à informação e integridade trata de alteração indevida.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Funções de hash criptográficas",
+    "dificuldade": 2,
+    "enunciado": "Sobre as funções de hash criptográficas, é correto afirmar que",
+    "alternativas": [
+      "uma pequena alteração na entrada produz um resumo completamente diferente.",
+      "permitem recuperar a mensagem original a partir do resumo, com a chave correta.",
+      "geram resumos de tamanho proporcional ao tamanho da mensagem de entrada.",
+      "exigem um par de chaves, uma pública e outra privada, para gerar o resumo.",
+      "garantem a confidencialidade do conteúdo do arquivo resumido."
+    ],
+    "correta": 0,
+    "explicacao": "A sensibilidade a pequenas mudanças (efeito avalanche) permite detectar alteração, ou seja, verificar integridade. O hash é unidirecional, produz resumo de tamanho fixo, não usa chaves por si só e não oculta o conteúdo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Malware — ransomware",
+    "dificuldade": 1,
+    "enunciado": "O tipo de código malicioso que cifra os arquivos da vítima e exige pagamento para fornecer a chave de decifração é denominado",
+    "alternativas": [
+      "spyware.",
+      "rootkit.",
+      "ransomware.",
+      "adware.",
+      "keylogger."
+    ],
+    "correta": 2,
+    "explicacao": "Ransomware sequestra dados mediante cifragem e exige resgate. Spyware coleta informações, rootkit oculta a presença do invasor, adware exibe anúncios e keylogger registra teclas digitadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ABNT NBR ISO/IEC 27001",
+    "dificuldade": 2,
+    "enunciado": "A norma que especifica os requisitos para estabelecer, implementar, manter e melhorar continuamente um Sistema de Gestão de Segurança da Informação (SGSI) é a ABNT NBR ISO/IEC",
+    "alternativas": [
+      "27002.",
+      "27005.",
+      "20000.",
+      "38500.",
+      "27001."
+    ],
+    "correta": 4,
+    "explicacao": "A 27001 traz os requisitos do SGSI. A 27002 é o código de práticas com controles, a 27005 trata da gestão de riscos de segurança, a 20000 da gestão de serviços de TI e a 38500 da governança corporativa de TI.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL 4 — cadeia de valor de serviço",
+    "dificuldade": 2,
+    "enunciado": "No ITIL 4, o conjunto de atividades inter-relacionadas que a organização executa para entregar um produto ou serviço valioso aos consumidores é denominado",
+    "alternativas": [
+      "cadeia de valor de serviço.",
+      "ciclo de vida do serviço.",
+      "acordo de nível de serviço.",
+      "catálogo de serviços.",
+      "estratégia de serviço."
+    ],
+    "correta": 0,
+    "explicacao": "A cadeia de valor de serviço é o componente operacional do sistema de valor de serviço do ITIL 4. Ciclo de vida e estratégia de serviço são termos do ITIL v3, e SLA e catálogo são instrumentos de gestão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "COBIT 2019 — domínio de governança EDM",
+    "dificuldade": 2,
+    "enunciado": "No COBIT 2019, o domínio que reúne os objetivos de governança, voltados a avaliar, dirigir e monitorar, é o",
+    "alternativas": [
+      "APO — Alinhar, Planejar e Organizar.",
+      "BAI — Construir, Adquirir e Implementar.",
+      "DSS — Entregar, Serviço e Suporte.",
+      "MEA — Monitorar, Avaliar e Analisar.",
+      "EDM — Avaliar, Dirigir e Monitorar."
+    ],
+    "correta": 4,
+    "explicacao": "O EDM contém os objetivos de governança. Os domínios APO, BAI, DSS e MEA reúnem objetivos de gestão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ITIL — gerenciamento de problemas",
+    "dificuldade": 2,
+    "enunciado": "Em gerenciamento de serviços de TI, a causa, real ou potencial, de um ou mais incidentes é definida como",
+    "alternativas": [
+      "mudança.",
+      "requisição de serviço.",
+      "problema.",
+      "evento.",
+      "item de configuração."
+    ],
+    "correta": 2,
+    "explicacao": "Problema é a causa de um ou mais incidentes, e seu gerenciamento busca a causa-raiz para evitar recorrência. Incidente é a interrupção ou degradação do serviço, e a requisição é um pedido formal de algo previsto no catálogo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Níveis de serviço — SLA, OLA e UC",
+    "dificuldade": 1,
+    "enunciado": "O instrumento que formaliza as metas mensuráveis de qualidade de serviço entre o prestador de TI e o cliente é o",
+    "alternativas": [
+      "OLA.",
+      "SLA.",
+      "RFC.",
+      "CMDB.",
+      "KPI."
+    ],
+    "correta": 1,
+    "explicacao": "O SLA (acordo de nível de serviço) é firmado entre prestador e cliente. O OLA é um acordo entre áreas internas, a RFC é uma requisição de mudança, o CMDB guarda itens de configuração e o KPI é um indicador.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Continuidade de negócios — RPO e RTO",
+    "dificuldade": 2,
+    "enunciado": "Na gestão da continuidade de negócios, o indicador que expressa a quantidade máxima de dados que a organização aceita perder, medida em tempo, é o",
+    "alternativas": [
+      "RTO.",
+      "MTTR.",
+      "SLA.",
+      "RPO.",
+      "BIA."
+    ],
+    "correta": 3,
+    "explicacao": "O RPO (objetivo de ponto de recuperação) define até quando no passado os dados devem ser recuperáveis, o que orienta a frequência do backup. O RTO é o tempo-alvo para restaurar o serviço, e o BIA é a análise de impacto nos negócios.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTTP — métodos e idempotência",
+    "dificuldade": 2,
+    "enunciado": "Em uma API REST, o método HTTP usado para substituir integralmente um recurso existente, com semântica idempotente, é o",
+    "alternativas": [
+      "GET.",
+      "POST.",
+      "HEAD.",
+      "PATCH.",
+      "PUT."
+    ],
+    "correta": 4,
+    "explicacao": "O PUT substitui a representação completa do recurso, e repetir a mesma requisição produz o mesmo estado. O PATCH aplica alteração parcial, o POST em geral cria recursos ou dispara processamento, e GET e HEAD apenas consultam.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTTP — códigos de status",
+    "dificuldade": 1,
+    "enunciado": "Uma API REST recebeu uma requisição POST válida e criou o novo recurso. O código de status HTTP mais apropriado para a resposta é",
+    "alternativas": [
+      "201.",
+      "204.",
+      "301.",
+      "400.",
+      "404."
+    ],
+    "correta": 0,
+    "explicacao": "O 201 (Created) indica que a requisição teve êxito e criou um recurso. O 204 indica sucesso sem conteúdo, o 301 é redirecionamento permanente, o 400 é requisição inválida e o 404 é recurso não encontrado.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Orientação a objetos — polimorfismo",
+    "dificuldade": 1,
+    "enunciado": "Na programação orientada a objetos, a capacidade de objetos de classes diferentes responderem à mesma mensagem de formas distintas denomina-se",
+    "alternativas": [
+      "encapsulamento.",
+      "herança.",
+      "abstração.",
+      "polimorfismo.",
+      "coesão."
+    ],
+    "correta": 3,
+    "explicacao": "Polimorfismo permite que a mesma chamada de método tenha comportamentos distintos conforme a classe do objeto. Encapsulamento oculta detalhes internos, herança reaproveita características de outra classe e abstração destaca o essencial.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JSON — tipos de valor",
+    "dificuldade": 2,
+    "enunciado": "Entre os tipos de valor definidos nativamente pelo formato JSON, NÃO se encontra o tipo",
+    "alternativas": [
+      "array.",
+      "object.",
+      "date.",
+      "boolean.",
+      "null."
+    ],
+    "correta": 2,
+    "explicacao": "O JSON define string, number, object, array, boolean e null. Datas são representadas por convenção, em geral como string em formato ISO 8601.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Programação e desenvolvimento web",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "JavaScript — operadores de igualdade",
+    "dificuldade": 2,
+    "enunciado": "Em JavaScript, os resultados das expressões (5 == \"5\") e (5 === \"5\") são, respectivamente,",
+    "alternativas": [
+      "true e true.",
+      "true e false.",
+      "false e true.",
+      "false e false.",
+      "true e erro de execução."
+    ],
+    "correta": 1,
+    "explicacao": "O operador == converte os tipos antes de comparar, e por isso \"5\" é tratado como 5 e o resultado é true. O operador === compara valor e tipo sem conversão, e número e string são tipos diferentes, então o resultado é false.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — permissões e chmod",
+    "dificuldade": 2,
+    "enunciado": "No Linux, após executar \"chmod 754 relatorio.sh\", as permissões do arquivo passam a ser",
+    "alternativas": [
+      "dono: leitura e execução; grupo: leitura, escrita e execução; outros: leitura.",
+      "dono: leitura, escrita e execução; grupo: leitura e execução; outros: leitura.",
+      "dono: leitura, escrita e execução; grupo: leitura e escrita; outros: execução.",
+      "dono: leitura, escrita e execução; grupo: leitura e execução; outros: nenhuma.",
+      "dono: leitura e escrita; grupo: leitura e execução; outros: leitura e escrita."
+    ],
+    "correta": 1,
+    "explicacao": "Na notação octal, leitura vale 4, escrita 2 e execução 1. O 7 do dono é rwx (4+2+1), o 5 do grupo é r-x (4+1) e o 4 dos demais usuários é r-- (4).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — monitoramento de processos",
+    "dificuldade": 1,
+    "enunciado": "O comando do Linux que exibe, em tempo real e de forma contínua, os processos em execução e o consumo de CPU e de memória é o",
+    "alternativas": [
+      "ps, pois atualiza a lista automaticamente a cada segundo.",
+      "df, pois mostra o uso de CPU por processo.",
+      "top.",
+      "ls, pois lista os processos do diretório /proc.",
+      "kill, pois monitora e encerra processos ociosos."
+    ],
+    "correta": 2,
+    "explicacao": "O top apresenta a lista de processos atualizada continuamente. O ps mostra um retrato do momento, o df mostra o uso de espaço dos sistemas de arquivos, o ls lista arquivos e o kill envia sinais a processos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "RAID — nível 5",
+    "dificuldade": 2,
+    "enunciado": "Um arranjo RAID 5, com no mínimo três discos, distribui os dados e a informação de paridade entre os discos e, por isso,",
+    "alternativas": [
+      "tolera a falha de um disco sem perder dados.",
+      "tolera a falha de dois discos quaisquer sem perder dados.",
+      "usa um disco exclusivo para a paridade, o que o torna igual ao RAID 4.",
+      "espelha todos os dados, e a capacidade útil é metade da total.",
+      "não oferece redundância, apenas ganho de desempenho."
+    ],
+    "correta": 0,
+    "explicacao": "No RAID 5 a paridade é distribuída, e o arranjo suporta a falha de um disco. Duas falhas simultâneas causam perda de dados. O disco de paridade exclusivo é característica do RAID 4, o espelhamento é do RAID 1 e a ausência de redundância é do RAID 0.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Virtualização — hipervisores",
+    "dificuldade": 2,
+    "enunciado": "O hipervisor que é executado diretamente sobre o hardware, sem a necessidade de um sistema operacional hospedeiro, é classificado como do tipo",
+    "alternativas": [
+      "0, ou emulador de aplicações.",
+      "2, ou hospedado.",
+      "3, ou de contêiner.",
+      "4, ou de rede.",
+      "1, ou nativo (bare metal)."
+    ],
+    "correta": 4,
+    "explicacao": "O hipervisor tipo 1 roda direto no hardware e gerencia as máquinas virtuais. O tipo 2 é executado como aplicativo sobre um sistema operacional hospedeiro. As demais classificações não existem na taxonomia usual.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows Server — Active Directory e GPO",
+    "dificuldade": 2,
+    "enunciado": "Em um domínio Active Directory, a aplicação centralizada de configurações e restrições a usuários e computadores é feita por meio de",
+    "alternativas": [
+      "DNS reverso.",
+      "arquivos de lote (.bat) distribuídos manualmente.",
+      "listas de controle de acesso de rede.",
+      "objetos de política de grupo (GPO).",
+      "servidores de impressão."
+    ],
+    "correta": 3,
+    "explicacao": "As GPOs permitem definir configurações de segurança, de área de trabalho e de software para usuários e computadores de um domínio, vinculadas a sites, domínios ou unidades organizacionais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 5º, II",
+    "dificuldade": 2,
+    "enunciado": "Segundo a Lei Geral de Proteção de Dados Pessoais, é considerado dado pessoal sensível o dado",
+    "alternativas": [
+      "referente ao endereço de e-mail do titular.",
+      "relativo ao número do CPF do titular.",
+      "de nome completo vinculado ao local de trabalho.",
+      "biométrico, quando vinculado a uma pessoa natural.",
+      "de endereço residencial do titular."
+    ],
+    "correta": 3,
+    "explicacao": "O art. 5º, II, da LGPD inclui entre os dados sensíveis o dado genético ou biométrico, quando vinculado a pessoa natural, além de origem racial ou étnica, convicção religiosa, opinião política, saúde e vida sexual. Os demais itens são dados pessoais comuns.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 5º, VI e VII",
+    "dificuldade": 2,
+    "enunciado": "De acordo com a LGPD, a pessoa natural ou jurídica a quem competem as decisões referentes ao tratamento de dados pessoais é o",
+    "alternativas": [
+      "controlador.",
+      "operador.",
+      "encarregado.",
+      "titular.",
+      "agente de fiscalização."
+    ],
+    "correta": 0,
+    "explicacao": "O controlador toma as decisões sobre o tratamento (art. 5º, VI). O operador realiza o tratamento em nome do controlador (VII), o encarregado é o canal de comunicação (VIII) e o titular é a pessoa a quem os dados se referem (V).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 5º, VIII",
+    "dificuldade": 1,
+    "enunciado": "Na LGPD, a pessoa indicada pelo controlador e pelo operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD) é o",
+    "alternativas": [
+      "operador.",
+      "titular.",
+      "controlador conjunto.",
+      "auditor interno.",
+      "encarregado."
+    ],
+    "correta": 4,
+    "explicacao": "O art. 5º, VIII, define o encarregado como canal de comunicação entre controlador, titulares e ANPD. Ele não se confunde com o operador, que realiza o tratamento em nome do controlador.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 12",
+    "dificuldade": 3,
+    "enunciado": "Em relação aos dados anonimizados, a LGPD estabelece que",
+    "alternativas": [
+      "são sempre considerados dados pessoais, para qualquer finalidade.",
+      "não são considerados dados pessoais, salvo se o processo de anonimização puder ser revertido.",
+      "só podem ser tratados com o consentimento expresso do titular.",
+      "devem ser eliminados imediatamente após a anonimização.",
+      "estão sujeitos às mesmas regras dos dados pessoais sensíveis."
+    ],
+    "correta": 1,
+    "explicacao": "Segundo o art. 12, dados anonimizados não são dados pessoais, salvo quando o processo de anonimização for revertido com meios próprios ou, com esforços razoáveis, puder ser revertido. Por isso a lei só se aplica a eles nessa hipótese.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "LGPD e proteção de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Lei 13.709/2018, art. 48",
+    "dificuldade": 2,
+    "enunciado": "Quando ocorre um incidente de segurança que possa acarretar risco ou dano relevante aos titulares, a LGPD determina que o controlador",
+    "alternativas": [
+      "aguarde a notificação da ANPD para só então informar os titulares.",
+      "comunique apenas aos titulares, sem necessidade de informar a ANPD.",
+      "comunique à ANPD e ao titular a ocorrência do incidente.",
+      "registre o fato internamente e comunique somente se houver indenização.",
+      "comunique apenas ao operador, a quem cabe informar as autoridades."
+    ],
+    "correta": 2,
+    "explicacao": "O art. 48 impõe ao controlador comunicar à autoridade nacional e ao titular o incidente de segurança que possa acarretar risco ou dano relevante. A comunicação deve conter, entre outros itens, a descrição da natureza dos dados afetados e as medidas adotadas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

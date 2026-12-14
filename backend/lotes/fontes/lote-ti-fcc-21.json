@@ -1,0 +1,738 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria de TI — planejamento",
+    "dificuldade": 2,
+    "enunciado": "Na fase de planejamento de uma auditoria de TI, o auditor define, entre outros pontos, o",
+    "alternativas": [
+      "laudo final com as recomendações.",
+      "plano de ação do auditado.",
+      "acompanhamento das providências já tomadas pelo gestor.",
+      "relatório de monitoramento dos achados.",
+      "escopo e os critérios da auditoria."
+    ],
+    "correta": 4,
+    "explicacao": "O planejamento delimita o que será examinado, por quê e segundo quais critérios. O relatório e o monitoramento ocorrem depois.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — achado",
+    "dificuldade": 3,
+    "enunciado": "Em auditoria, o achado é composto por critério, condição, causa e",
+    "alternativas": [
+      "data.",
+      "fonte.",
+      "efeito.",
+      "prazo.",
+      "custo."
+    ],
+    "correta": 2,
+    "explicacao": "O achado confronta a situação encontrada (condição) com o critério, e explica a causa e o efeito, ou risco, decorrentes da diferença.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — critério",
+    "dificuldade": 3,
+    "enunciado": "O critério de auditoria é",
+    "alternativas": [
+      "o que foi de fato encontrado no ambiente.",
+      "a consequência da falha para toda a organização.",
+      "a razão pela qual o problema ocorreu.",
+      "o que se espera, segundo a norma.",
+      "a proposta de correção do auditor."
+    ],
+    "correta": 3,
+    "explicacao": "Os critérios podem vir de leis, normas internas, ou padrões como COBIT e ISO, e servem de régua para a avaliação da condição.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — testes substantivos e de controle",
+    "dificuldade": 3,
+    "enunciado": "Os testes de controle, em auditoria, destinam-se a verificar se",
+    "alternativas": [
+      "os controles funcionam como previsto.",
+      "os saldos de contas estão corretos.",
+      "o orçamento foi integralmente executado no ano.",
+      "os servidores estão ligados.",
+      "os contratos têm assinatura."
+    ],
+    "correta": 0,
+    "explicacao": "Testes de controle avaliam o desenho e a operação dos controles, e os substantivos examinam diretamente os valores, as transações e os dados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — amostragem",
+    "dificuldade": 3,
+    "enunciado": "Na amostragem estatística, a seleção dos itens é feita",
+    "alternativas": [
+      "conforme a preferência do auditor.",
+      "de forma aleatória.",
+      "pelos itens de maior valor apenas.",
+      "com os itens mais antigos.",
+      "pelos itens indicados pelo próprio auditado."
+    ],
+    "correta": 1,
+    "explicacao": "A seleção aleatória permite extrapolar os resultados à população e medir o risco de amostragem.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — risco de auditoria",
+    "dificuldade": 3,
+    "enunciado": "O risco de detecção, em auditoria, é a possibilidade de",
+    "alternativas": [
+      "o auditor não achar uma distorção existente.",
+      "o controle interno falhar.",
+      "o fornecedor descumprir o contrato firmado.",
+      "o ambiente sofrer um ataque.",
+      "o sistema ficar indisponível."
+    ],
+    "correta": 0,
+    "explicacao": "O risco de auditoria resulta do risco inerente, do risco de controle e do risco de detecção, e este último depende dos procedimentos do auditor.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — risco inerente",
+    "dificuldade": 3,
+    "enunciado": "O risco inerente é aquele que existe",
+    "alternativas": [
+      "por causa dos testes mal feitos.",
+      "depois de aplicados todos os controles.",
+      "antes de considerar os controles.",
+      "por falha do auditor na amostra.",
+      "apenas nos sistemas em nuvem."
+    ],
+    "correta": 2,
+    "explicacao": "O risco inerente decorre da natureza da atividade, e o residual é o que resta depois dos controles.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Controle interno — COSO",
+    "dificuldade": 3,
+    "enunciado": "Entre os componentes do controle interno no modelo COSO, inclui-se",
+    "alternativas": [
+      "o plano de marketing.",
+      "a política de preços.",
+      "o inventário de licenças.",
+      "o ambiente de controle.",
+      "o catálogo de serviços."
+    ],
+    "correta": 3,
+    "explicacao": "Os componentes são ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, e monitoramento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Controles de aplicação",
+    "dificuldade": 3,
+    "enunciado": "São controles de aplicação os que tratam de",
+    "alternativas": [
+      "segurança física do prédio.",
+      "política geral de contratação.",
+      "treinamento de todos os servidores públicos.",
+      "planejamento estratégico do órgão.",
+      "validação de entrada e saída de um sistema."
+    ],
+    "correta": 4,
+    "explicacao": "Os controles de aplicação atuam em cada sistema, com validações e conferências de totais. Os gerais atuam sobre o ambiente de TI.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — técnicas assistidas por computador",
+    "dificuldade": 3,
+    "enunciado": "As técnicas de auditoria assistidas por computador (CAATs) são usadas para",
+    "alternativas": [
+      "substituir o juízo profissional do auditor.",
+      "analisar grandes volumes de dados.",
+      "emitir o parecer sem evidências.",
+      "eliminar a necessidade de planejamento.",
+      "reduzir o escopo dos trabalhos."
+    ],
+    "correta": 1,
+    "explicacao": "Ferramentas de análise de dados permitem testar toda a população e identificar exceções, e apoiam o auditor, sem o substituir.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — independência",
+    "dificuldade": 2,
+    "enunciado": "A independência do auditor interno exige que ele",
+    "alternativas": [
+      "execute as atividades que irá auditar.",
+      "atue sem subordinação que o limite.",
+      "aprove as mudanças que irá avaliar.",
+      "integre a equipe do setor auditado.",
+      "receba ordens do auditado sobre o escopo."
+    ],
+    "correta": 1,
+    "explicacao": "O auditor não deve operar nem decidir sobre os controles que audita, pois isso geraria autorrevisão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — papéis de trabalho",
+    "dificuldade": 2,
+    "enunciado": "Os papéis de trabalho do auditor servem para",
+    "alternativas": [
+      "listar apenas os nomes dos auditados.",
+      "substituir o relatório de auditoria.",
+      "documentar evidências e conclusões.",
+      "divulgar os resultados a todo o público.",
+      "registrar o horário de entrada da equipe."
+    ],
+    "correta": 2,
+    "explicacao": "Eles dão suporte ao relatório e permitem a revisão do trabalho, e devem ser organizados e protegidos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — relatório",
+    "dificuldade": 3,
+    "enunciado": "Em um relatório de auditoria, as recomendações devem ser",
+    "alternativas": [
+      "vagas, para dar liberdade ao gestor.",
+      "omitidas, para evitar conflitos.",
+      "dirigidas ao auditor da próxima equipe.",
+      "restritas a questões de menor importância.",
+      "objetivas e ligadas às causas."
+    ],
+    "correta": 4,
+    "explicacao": "Recomendações bem formuladas atacam a causa raiz, indicam o responsável e permitem o monitoramento posterior.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Governança e gestão de TI",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Auditoria — monitoramento",
+    "dificuldade": 3,
+    "enunciado": "O monitoramento de uma auditoria tem como finalidade",
+    "alternativas": [
+      "coletar evidências do planejamento inicial.",
+      "definir o escopo do próximo ciclo.",
+      "cobrar multa do auditado.",
+      "acompanhar as recomendações.",
+      "escolher o auditor responsável."
+    ],
+    "correta": 3,
+    "explicacao": "O monitoramento verifica se as providências foram adotadas e se os riscos foram tratados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ISO/IEC 27001 — SGSI",
+    "dificuldade": 2,
+    "enunciado": "Um Sistema de Gestão de Segurança da Informação (SGSI) baseia-se, em essência, no ciclo de",
+    "alternativas": [
+      "planejar, fazer, verificar e agir.",
+      "comprar, instalar e descartar.",
+      "projetar, codificar e testar.",
+      "iniciar, executar e encerrar.",
+      "coletar, tratar e publicar."
+    ],
+    "correta": 0,
+    "explicacao": "O ciclo PDCA sustenta a melhoria contínua do SGSI, com análise de riscos e controles.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de riscos de segurança",
+    "dificuldade": 3,
+    "enunciado": "Na análise de riscos, o risco é função da",
+    "alternativas": [
+      "cor do ativo e da versão do sistema.",
+      "probabilidade de ameaça e do impacto.",
+      "quantidade de usuários apenas.",
+      "idade do equipamento.",
+      "velocidade da rede."
+    ],
+    "correta": 1,
+    "explicacao": "Risco combina ameaça, vulnerabilidade, probabilidade e impacto sobre o ativo, e orienta a escolha dos controles.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Classificação da informação",
+    "dificuldade": 2,
+    "enunciado": "A classificação da informação por grau de sigilo tem como objetivo",
+    "alternativas": [
+      "aumentar o tamanho dos arquivos.",
+      "apagar os dados antigos.",
+      "impedir o uso de e-mail.",
+      "escolher a linguagem de programação do projeto.",
+      "definir a proteção segundo a sensibilidade."
+    ],
+    "correta": 4,
+    "explicacao": "Quanto mais sensível o dado, mais fortes devem ser os controles de acesso, armazenamento e descarte.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de continuidade — BIA",
+    "dificuldade": 3,
+    "enunciado": "A análise de impacto nos negócios (BIA) identifica",
+    "alternativas": [
+      "os servidores mais caros do datacenter.",
+      "as vulnerabilidades de cada aplicação.",
+      "os processos críticos e o impacto.",
+      "os usuários que mais acessam o sistema.",
+      "os contratos com maior valor."
+    ],
+    "correta": 2,
+    "explicacao": "A BIA fornece os tempos de recuperação aceitáveis, e subsidia o plano de continuidade e os investimentos em resiliência.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sites de contingência",
+    "dificuldade": 3,
+    "enunciado": "Um site de contingência do tipo hot site caracteriza-se por",
+    "alternativas": [
+      "não ter nenhum equipamento instalado.",
+      "exigir a compra de equipamentos após o desastre.",
+      "funcionar apenas com fitas de backup.",
+      "estar pronto para operar em minutos.",
+      "ficar desligado durante meses."
+    ],
+    "correta": 3,
+    "explicacao": "O hot site tem infraestrutura e dados replicados, e o custo é alto. O cold site só oferece o espaço, e o warm site fica em situação intermediária.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de incidentes — lições aprendidas",
+    "dificuldade": 2,
+    "enunciado": "Concluído o tratamento de um incidente, a fase de lições aprendidas serve para",
+    "alternativas": [
+      "melhorar procedimentos futuros.",
+      "apagar as evidências coletadas.",
+      "punir todos os usuários envolvidos.",
+      "encerrar o plano de resposta.",
+      "ocultar o caso das partes interessadas."
+    ],
+    "correta": 0,
+    "explicacao": "A análise pós-incidente revisa causas, falhas de detecção e resposta, e alimenta a melhoria contínua.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de logs",
+    "dificuldade": 3,
+    "enunciado": "Para que os logs sirvam de evidência confiável, é preciso protegê-los contra",
+    "alternativas": [
+      "leitura por qualquer auditor.",
+      "cópia para o servidor de backup.",
+      "sincronização de relógio.",
+      "alteração e exclusão indevidas.",
+      "rotação programada."
+    ],
+    "correta": 3,
+    "explicacao": "A integridade dos logs é garantida com armazenamento centralizado, acesso restrito e relógios sincronizados via NTP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de identidades — ciclo de vida",
+    "dificuldade": 3,
+    "enunciado": "Quando um servidor é desligado do órgão, a conta de acesso deve ser",
+    "alternativas": [
+      "mantida ativa, para uso futuro.",
+      "compartilhada com o substituto.",
+      "revogada ou desativada de imediato.",
+      "transferida para a chefia imediata.",
+      "mantida com a senha original."
+    ],
+    "correta": 0,
+    "explicacao": "A gestão do ciclo de vida de identidades inclui admissão, mudança de função e desligamento, e evita contas órfãs.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de terceiros",
+    "dificuldade": 3,
+    "enunciado": "Na contratação de fornecedores com acesso a dados do órgão, é boa prática",
+    "alternativas": [
+      "liberar acesso total sem registro.",
+      "incluir cláusulas de segurança no contrato.",
+      "dispensar a avaliação de riscos.",
+      "aceitar as senhas padrão do fornecedor.",
+      "permitir cópias livres dos dados."
+    ],
+    "correta": 1,
+    "explicacao": "Os controles contratuais, o acesso mínimo, a auditoria e o término seguro reduzem os riscos de terceiros.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança no desenvolvimento — OWASP",
+    "dificuldade": 2,
+    "enunciado": "O OWASP Top 10 é uma lista que reúne",
+    "alternativas": [
+      "as dez melhores linguagens de programação.",
+      "os maiores fornecedores de nuvem.",
+      "os principais riscos de aplicações web.",
+      "os dez algoritmos de criptografia mais rápidos.",
+      "as normas de contratação de TI."
+    ],
+    "correta": 2,
+    "explicacao": "O OWASP Top 10 é uma referência de conscientização sobre riscos, como controle de acesso quebrado, injeção e falhas criptográficas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de chaves",
+    "dificuldade": 3,
+    "enunciado": "A gestão do ciclo de vida de chaves criptográficas inclui",
+    "alternativas": [
+      "apenas a escolha do tamanho da chave.",
+      "o envio das chaves por e-mail comum.",
+      "a gravação da chave no código-fonte.",
+      "o uso da mesma chave por décadas.",
+      "geração, guarda, rotação e destruição."
+    ],
+    "correta": 4,
+    "explicacao": "Chaves mal geridas anulam a criptografia. É preciso protegê-las, rotacioná-las e revogá-las quando necessário.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Monitoramento — SNMP",
+    "dificuldade": 2,
+    "enunciado": "O protocolo SNMP é utilizado para",
+    "alternativas": [
+      "transferir arquivos entre servidores.",
+      "enviar mensagens de e-mail.",
+      "resolver nomes de domínio.",
+      "cifrar tráfego web.",
+      "monitorar dispositivos de rede."
+    ],
+    "correta": 4,
+    "explicacao": "O SNMP permite consultar e configurar roteadores, switches e servidores, por meio de agentes e MIBs.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Monitoramento — NTP",
+    "dificuldade": 2,
+    "enunciado": "O protocolo NTP tem como função",
+    "alternativas": [
+      "distribuir endereços IP.",
+      "criptografar e-mails.",
+      "sincronizar os relógios.",
+      "filtrar pacotes na rede.",
+      "compartilhar arquivos de impressora."
+    ],
+    "correta": 2,
+    "explicacao": "A sincronização de tempo é crítica para logs, certificados e Kerberos, que dependem de relógios próximos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Alta disponibilidade — cluster",
+    "dificuldade": 3,
+    "enunciado": "Um cluster em modo ativo-passivo funciona de modo que",
+    "alternativas": [
+      "todos os nós atendem ao mesmo tempo.",
+      "nenhum nó recebe requisições.",
+      "os dados são perdidos ao falhar um nó.",
+      "um nó assume se o ativo falhar.",
+      "o serviço depende de um único servidor."
+    ],
+    "correta": 3,
+    "explicacao": "No ativo-passivo, o nó reserva fica em espera (failover). No ativo-ativo, todos os nós trabalham e dividem a carga.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Datacenter — classificação Tier",
+    "dificuldade": 3,
+    "enunciado": "A classificação Tier de datacenters indica, principalmente, o nível de",
+    "alternativas": [
+      "tamanho do prédio.",
+      "redundância da infraestrutura.",
+      "número de funcionários.",
+      "velocidade do processador do servidor.",
+      "custo do aluguel."
+    ],
+    "correta": 1,
+    "explicacao": "Os Tiers I a IV vão de pouca redundância a tolerância a falhas, com disponibilidade crescente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de ativos — descarte seguro",
+    "dificuldade": 3,
+    "enunciado": "Antes do descarte de um disco que continha dados sensíveis, deve-se",
+    "alternativas": [
+      "sanitizar ou destruir a mídia.",
+      "apenas formatar o disco de modo rápido.",
+      "doar o equipamento sem verificação.",
+      "vender sem qualquer procedimento.",
+      "guardar o disco em local aberto."
+    ],
+    "correta": 0,
+    "explicacao": "A formatação simples não impede a recuperação dos dados. Usam-se apagamento seguro, desmagnetização ou destruição física.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Contratação de software — métricas",
+    "dificuldade": 3,
+    "enunciado": "Os pontos de função são usados para medir o tamanho de um software",
+    "alternativas": [
+      "com base nas funcionalidades entregues.",
+      "com base no número de linhas de código.",
+      "pelo tempo gasto pelos programadores.",
+      "pelo valor pago à contratada.",
+      "pela quantidade de servidores usados."
+    ],
+    "correta": 0,
+    "explicacao": "A medição em pontos de função independe da tecnologia, e é usada na estimativa de esforço e na contratação por resultados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Contratação — nível mínimo de serviço",
+    "dificuldade": 3,
+    "enunciado": "Em contratos de TI, o instrumento que fixa metas de qualidade, com ajuste no pagamento, é o",
+    "alternativas": [
+      "termo de abertura do projeto.",
+      "plano de comunicação.",
+      "mapa de riscos do fornecedor.",
+      "acordo de nível de serviço.",
+      "registro de patentes."
+    ],
+    "correta": 3,
+    "explicacao": "O ANS/SLA define indicadores, metas e glosas, e permite pagar pelo resultado efetivamente entregue.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

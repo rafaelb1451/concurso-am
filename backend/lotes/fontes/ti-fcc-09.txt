@@ -1,0 +1,430 @@
+# Lote 09 — Sistemas operacionais, Linux, Windows, armazenamento e arquitetura (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — estrutura de diretórios
+dificuldade: 1
+enunciado: No Linux, o diretório que contém, por padrão, os arquivos de configuração do sistema é o
+A) /bin.
+B) /home.
+C*) /etc.
+D) /var.
+E) /tmp.
+explicacao: O /etc guarda os arquivos de configuração. O /bin traz executáveis essenciais, o /home guarda os dados dos usuários, o /var traz dados variáveis, como logs, e o /tmp, arquivos temporários.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — diretório de logs
+dificuldade: 2
+enunciado: No Linux, os arquivos de registro (logs) do sistema e de serviços ficam, em geral, no diretório
+A) /etc/logs.
+B) /usr/bin.
+C) /dev.
+D*) /var/log.
+E) /boot.
+explicacao: Por convenção, os logs ficam em /var/log. O /dev contém arquivos de dispositivos, e o /boot, os arquivos de inicialização do sistema.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — comandos básicos
+dificuldade: 1
+enunciado: O comando do Linux que exibe o diretório de trabalho atual é o
+A) cd.
+B) ls.
+C) cat.
+D) mkdir.
+E*) pwd.
+explicacao: O pwd (print working directory) mostra o caminho atual. O cd muda de diretório, o ls lista, o cat exibe arquivos e o mkdir cria diretórios.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — busca em arquivos
+dificuldade: 2
+enunciado: O comando grep é utilizado para
+A) copiar arquivos entre diretórios.
+B*) buscar texto em arquivos ou saídas.
+C) alterar as permissões de um arquivo.
+D) compactar diretórios em um único arquivo.
+E) listar processos em execução.
+explicacao: O grep filtra linhas que casam com um padrão. Em geral é combinado a outros comandos por pipe, como em ps aux | grep nginx.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — redirecionamento e pipe
+dificuldade: 2
+enunciado: No shell do Linux, o operador | (pipe) permite
+A) apagar o conteúdo de um arquivo existente.
+B) executar um comando em segundo plano.
+C) acrescentar texto ao final de um arquivo.
+D*) usar a saída de um comando no seguinte.
+E) comentar uma linha de um script.
+explicacao: O pipe liga a saída padrão de um comando à entrada padrão do outro. O operador > redireciona a saída para arquivo, e o >> acrescenta ao final.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — redirecionamento
+dificuldade: 2
+enunciado: O comando "ls > lista.txt" faz com que
+A) a lista seja anexada ao final de lista.txt, preservando o conteúdo.
+B) o arquivo lista.txt seja executado como programa.
+C*) a saída do ls seja gravada em lista.txt, substituindo seu conteúdo.
+D) o arquivo lista.txt seja lido como entrada do ls.
+E) o erro padrão seja descartado em lista.txt.
+explicacao: O operador > grava a saída padrão no arquivo e o sobrescreve, ao passo que >> anexa ao final.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — permissões e propriedade
+dificuldade: 2
+enunciado: O comando que altera o proprietário de um arquivo no Linux é o
+A) chmod.
+B) chgrp, apenas.
+C) passwd.
+D) umask.
+E*) chown.
+explicacao: O chown altera o proprietário e, opcionalmente, o grupo. O chmod muda as permissões, o chgrp muda só o grupo e o umask define as permissões padrão de novos arquivos.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — permissões simbólicas
+dificuldade: 3
+enunciado: No Linux, o comando chmod u+x script.sh
+A) retira a permissão de execução do dono.
+B) concede execução a todos os usuários do sistema.
+C) altera o dono do arquivo para o usuário x.
+D*) concede execução ao dono do arquivo.
+E) remove o arquivo script.sh.
+explicacao: Em u+x, u indica o dono (user), + acrescenta e x é a execução. Para todos, usa-se a+x.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — gerenciamento de processos
+dificuldade: 2
+enunciado: O comando kill -9 PID, no Linux, envia ao processo o sinal
+A) SIGTERM, que pede o encerramento de forma educada.
+B) SIGHUP, que recarrega a configuração.
+C) SIGSTOP, que apenas pausa o processo.
+D) SIGINT, equivalente ao Ctrl+C.
+E*) SIGKILL, que encerra o processo de forma forçada.
+explicacao: O sinal 9 é o SIGKILL, que não pode ser tratado nem ignorado pelo processo. O SIGTERM, de número 15, permite um encerramento ordenado.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — espaço em disco
+dificuldade: 2
+enunciado: O comando df -h, no Linux, mostra
+A) o tamanho de cada arquivo do diretório atual.
+B*) o espaço usado e livre dos discos.
+C) os processos que mais consomem memória.
+D) as conexões de rede abertas.
+E) o histórico de comandos digitados.
+explicacao: O df informa o uso dos sistemas de arquivos montados, e a opção -h exibe os tamanhos em formato legível. O du mostra o espaço usado por diretórios e arquivos.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — gerenciamento de serviços
+dificuldade: 3
+enunciado: Nas distribuições Linux que usam systemd, o comando para iniciar um serviço é
+A) service stop nome.
+B) init 6.
+C*) systemctl start nome.
+D) chkconfig nome off --level 3.
+E) mount nome.
+explicacao: O systemctl gerencia unidades do systemd, e start, stop, restart e enable são operações comuns. O enable habilita a inicialização do serviço junto com o sistema.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — gerenciamento de pacotes
+dificuldade: 2
+enunciado: Em distribuições baseadas no Debian, o gerenciador de pacotes utilizado para instalar programas é o
+A) yum.
+B) pacman.
+C) rpm, apenas.
+D*) apt.
+E) zypper.
+explicacao: O apt, com o dpkg, gerencia pacotes .deb. O yum e o dnf pertencem à família Red Hat, o pacman ao Arch e o zypper ao openSUSE.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — agendamento de tarefas
+dificuldade: 2
+enunciado: No Linux, o serviço utilizado para agendar a execução periódica de comandos é o
+A) syslog.
+B) inetd.
+C) sshd.
+D) ntpd.
+E*) cron.
+explicacao: O cron executa tarefas conforme a tabela crontab. O syslog registra mensagens, o sshd oferece acesso remoto e o ntpd sincroniza o relógio.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — sistemas de arquivos
+dificuldade: 3
+enunciado: Entre os sistemas de arquivos abaixo, é nativo do Linux e amplamente usado o
+A) NTFS.
+B) FAT32.
+C) exFAT.
+D*) ext4.
+E) APFS.
+explicacao: O ext4 é o sistema de arquivos padrão de muitas distribuições. NTFS e FAT32 são do Windows, e o APFS é da Apple.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — links
+dificuldade: 3
+enunciado: Em sistemas Linux, um link simbólico
+A) é uma cópia completa do arquivo original.
+B*) é um arquivo que aponta para outro arquivo.
+C) compartilha o mesmo inode do arquivo de destino.
+D) continua válido após a exclusão do arquivo apontado.
+E) só pode ser criado dentro do diretório raiz.
+explicacao: O link simbólico guarda o caminho do alvo, e se o alvo é removido, o link fica quebrado. O link rígido compartilha o inode do arquivo.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Windows Server — Active Directory
+dificuldade: 2
+enunciado: No Active Directory, a unidade organizacional (OU) é usada para
+A) armazenar os arquivos dos usuários do domínio.
+B) traduzir nomes em endereços IP.
+C*) agrupar objetos e aplicar políticas.
+D) criptografar a comunicação entre controladores.
+E) agendar tarefas nos servidores.
+explicacao: As OUs organizam usuários, grupos e computadores, e permitem delegar controle e vincular GPOs. A tradução de nomes é função do DNS.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Windows Server — controlador de domínio
+dificuldade: 2
+enunciado: Em um domínio do Active Directory, a autenticação dos usuários é feita pelo
+A) servidor de impressão do domínio.
+B) servidor de arquivos.
+C) servidor DHCP.
+D*) controlador de domínio.
+E) servidor proxy.
+explicacao: O controlador de domínio mantém o banco de dados do diretório e autentica usuários e computadores, com Kerberos.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Windows — sistema de arquivos NTFS
+dificuldade: 2
+enunciado: Uma característica do sistema de arquivos NTFS, em relação ao FAT32, é
+A) limitar arquivos a no máximo 4 GB.
+B) não suportar permissões por usuário.
+C*) suportar permissões e journaling.
+D) ser exclusivo de dispositivos removíveis.
+E) não permitir nomes longos de arquivo.
+explicacao: O NTFS oferece ACLs, compressão, criptografia (EFS), cotas e journaling. O FAT32 limita o tamanho de arquivo a 4 GB e não tem permissões.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Windows — PowerShell
+dificuldade: 2
+enunciado: O PowerShell, do Windows, caracteriza-se por
+A) ser um editor de planilhas com macros.
+B) funcionar apenas em redes sem fio.
+C) ser um navegador web de linha de comando.
+D*) ser um shell com scripts orientados a objetos.
+E) servir somente para instalar drivers de vídeo.
+explicacao: O PowerShell trabalha com objetos .NET, e usa cmdlets no formato verbo-substantivo, como Get-Process.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Windows Server — DHCP
+dificuldade: 2
+enunciado: No serviço DHCP, o intervalo de endereços IP que o servidor pode conceder aos clientes é denominado
+A) zona de roteamento.
+B) máscara de rede.
+C) registro MX.
+D) domínio de colisão.
+E*) escopo.
+explicacao: O escopo define a faixa de endereços, a máscara, o tempo de concessão e as opções, como gateway e DNS.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Armazenamento — DAS, NAS e SAN
+dificuldade: 3
+enunciado: Em armazenamento, a SAN caracteriza-se por oferecer aos servidores acesso em nível de
+A) arquivo, por compartilhamentos como SMB e NFS.
+B) página web, por HTTP.
+C*) bloco, por uma rede dedicada de armazenamento.
+D) mensagem, por filas de e-mail.
+E) registro, por consultas SQL.
+explicacao: A SAN entrega volumes em nível de bloco, por Fibre Channel ou iSCSI. O NAS entrega arquivos pela rede, por protocolos como SMB e NFS.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Armazenamento — NAS
+dificuldade: 2
+enunciado: Um dispositivo NAS (Network Attached Storage) é usado para
+A) conectar-se diretamente a um único servidor por barramento interno.
+B) executar apenas bancos de dados transacionais.
+C) rotear pacotes entre sub-redes.
+D*) compartilhar arquivos com vários clientes pela rede.
+E) substituir o servidor de e-mail.
+explicacao: O NAS é um dispositivo dedicado a compartilhar arquivos pela rede, com protocolos como SMB/CIFS e NFS.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: RAID — níveis
+dificuldade: 2
+enunciado: O RAID 1 caracteriza-se por
+A) dividir os dados entre os discos, sem redundância.
+B*) espelhar os dados em dois ou mais discos.
+C) usar paridade distribuída entre os discos.
+D) usar dois discos de paridade dedicados.
+E) combinar apenas discos de tamanhos distintos.
+explicacao: O RAID 1 grava os mesmos dados em discos diferentes, e tolera a falha de um deles, com 50% de capacidade útil em dois discos. O RAID 0 divide os dados sem redundância.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: RAID — níveis
+dificuldade: 3
+enunciado: O RAID 10 combina
+A) paridade simples e paridade dupla.
+B) espelhamento e fita magnética.
+C*) espelhamento e divisão em faixas.
+D) criptografia e compressão de dados.
+E) cópia na nuvem e cópia local.
+explicacao: O RAID 10 (1+0) faz striping sobre pares espelhados, e une desempenho e redundância, com custo de 50% da capacidade bruta.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: RAID — RAID 6
+dificuldade: 3
+enunciado: O RAID 6 tolera a falha simultânea de
+A) nenhum disco.
+B) um único disco.
+C) metade dos discos, sempre.
+D) todos os discos, menos um.
+E*) dois discos.
+explicacao: O RAID 6 usa dupla paridade distribuída, e exige no mínimo quatro discos. O RAID 5 tolera a falha de um disco.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Armazenamento — SSD e HDD
+dificuldade: 1
+enunciado: Em comparação com os HDDs, os SSDs caracterizam-se por
+A) usar pratos magnéticos giratórios.
+B) ter tempos de acesso maiores.
+C*) não ter partes móveis e ser mais rápido.
+D) ser sempre mais baratos por gigabyte.
+E) depender de cabeça de leitura mecânica.
+explicacao: O SSD usa memória flash, sem partes móveis, o que dá mais velocidade e resistência a impactos. O custo por gigabyte tende a ser maior.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Arquitetura — memória cache
+dificuldade: 2
+enunciado: A memória cache da CPU tem como finalidade
+A) armazenar permanentemente os arquivos do usuário.
+B) substituir a memória RAM do computador.
+C) guardar os programas após o desligamento.
+D*) reduzir o tempo de acesso a dados frequentes.
+E) ampliar o espaço de armazenamento do disco.
+explicacao: A cache é pequena e rápida, e explora o princípio da localidade: dados recentes ou próximos tendem a ser reutilizados.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Arquitetura — ciclo de instrução
+dificuldade: 2
+enunciado: O ciclo básico de execução de uma instrução em uma CPU é composto por
+A) compilar, ligar e executar.
+B*) buscar, decodificar e executar.
+C) ler, escrever e apagar.
+D) ligar, desligar, reiniciar e suspender.
+E) enviar, receber e confirmar.
+explicacao: A CPU busca a instrução na memória, decodifica e executa. Em seguida, pode armazenar o resultado.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Arquitetura — pipeline
+dificuldade: 3
+enunciado: A técnica de pipeline em processadores tem como objetivo
+A) reduzir o consumo de energia apagando a cache.
+B) executar uma instrução por vez, do início ao fim.
+C) aumentar o tamanho da memória virtual.
+D*) sobrepor etapas de várias instruções.
+E) eliminar a necessidade de decodificação.
+explicacao: No pipeline, enquanto uma instrução é executada, a seguinte é decodificada e outra é buscada, o que aumenta o número de instruções concluídas por unidade de tempo.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Arquitetura — barramentos
+dificuldade: 3
+enunciado: Entre as interfaces abaixo, usada para conectar discos SSD de alto desempenho diretamente ao barramento PCI Express, tem-se a
+A) SATA.
+B) IDE.
+C) VGA.
+D) PS/2.
+E*) NVMe.
+explicacao: O NVMe é um protocolo para SSDs sobre PCIe, com latência menor que o SATA. IDE é padrão antigo de discos, VGA é de vídeo e PS/2, de teclado e mouse.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Arquitetura — CISC e RISC
+dificuldade: 3
+enunciado: As arquiteturas RISC caracterizam-se por
+A) instruções complexas, de tamanhos muito variáveis.
+B*) instruções simples, em conjunto reduzido.
+C) ausência de registradores na CPU.
+D) uso exclusivo em computadores de grande porte.
+E) microcódigo extenso para todas as instruções.
+explicacao: A RISC prefere instruções simples e de tamanho regular, com muitos registradores, o que favorece o pipeline. A CISC tem instruções complexas e variadas.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas operacionais — processos e threads
+dificuldade: 2
+enunciado: Em um sistema operacional, as threads de um mesmo processo
+A) possuem espaços de endereçamento totalmente isolados.
+B) não podem executar em paralelo em hardware multinúcleo.
+C) são criadas apenas pelo kernel, nunca pelo programa.
+D*) compartilham o espaço de endereçamento do processo.
+E) dispensam qualquer mecanismo de sincronização.
+explicacao: Threads compartilham memória e recursos do processo, o que facilita a comunicação, mas exige sincronização para evitar condições de corrida.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas operacionais — condição de corrida
+dificuldade: 3
+enunciado: Uma condição de corrida (race condition) ocorre quando
+A) um processo termina antes de ser criado.
+B) o escalonador usa o algoritmo Round Robin.
+C) a memória virtual é totalmente preenchida.
+D) um processo é encerrado pelo comando kill.
+E*) o resultado depende da ordem de acessos concorrentes.
+explicacao: Quando processos ou threads acessam dados compartilhados sem sincronização, o resultado varia conforme a intercalação. Semáforos e mutexes evitam o problema.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas operacionais — semáforos
+dificuldade: 3
+enunciado: Um mutex é utilizado para
+A) aumentar a prioridade de um processo.
+B*) garantir acesso exclusivo a um recurso.
+C) alocar memória de maneira contígua.
+D) criar processos filhos.
+E) comunicar processos em máquinas diferentes.
+explicacao: O mutex (exclusão mútua) permite que apenas uma thread entre na seção crítica de cada vez. O semáforo contador admite mais de um acesso simultâneo.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas operacionais — escalonamento
+dificuldade: 3
+enunciado: No escalonamento por prioridades, o problema de um processo de baixa prioridade nunca ser executado é chamado de
+A) deadlock.
+B) thrashing.
+C) overflow.
+D*) inanição.
+E) fragmentação.
+explicacao: A inanição ocorre quando processos de baixa prioridade são continuamente preteridos. Uma solução é o envelhecimento (aging), que aumenta a prioridade com o tempo.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas operacionais — paginação
+dificuldade: 3
+enunciado: Uma falta de página (page fault) ocorre quando
+A) a CPU executa uma instrução inválida.
+B) o disco rígido apresenta setores defeituosos.
+C*) o processo acessa página fora da memória principal.
+D) o sistema operacional recusa a criação de um processo.
+E) o endereço IP do processo é inválido.
+explicacao: Nesse caso, o sistema operacional carrega a página do disco para a memória, o que torna o acesso mais lento. Excesso de faltas pode levar ao thrashing.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Virtualização — vantagens
+dificuldade: 2
+enunciado: Uma vantagem da virtualização de servidores é
+A) o aumento obrigatório do consumo de energia.
+B) a impossibilidade de migrar máquinas entre hospedeiros.
+C) a necessidade de um servidor físico para cada aplicação.
+D*) a consolidação de servidores no mesmo hardware.
+E) a eliminação de qualquer necessidade de backup.
+explicacao: Diversas máquinas virtuais compartilham o mesmo hardware físico, o que reduz custos, e podem ser movidas entre hospedeiros. Isso não dispensa as cópias de segurança.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Virtualização — snapshots
+dificuldade: 2
+enunciado: Um snapshot de uma máquina virtual
+A) substitui por completo o backup de dados.
+B) é uma cópia que não pode ser usada para restauração.
+C*) guarda o estado da máquina para retornar a ele.
+D) só pode ser criado com a máquina desligada.
+E) permite acessar a máquina sem credenciais.
+explicacao: O snapshot guarda o estado do disco e, opcionalmente, da memória. Embora útil para reverter mudanças, não substitui o backup, porque depende do mesmo armazenamento.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Alta disponibilidade — cluster
+dificuldade: 3
+enunciado: Em um cluster de alta disponibilidade, se o nó ativo falha, o serviço é
+A) interrompido até que a equipe substitua o hardware.
+B) mantido apenas para consultas de leitura.
+C) cifrado até a restauração do nó.
+D) transferido para o backup em fita.
+E*) assumido automaticamente por outro nó (failover).
+explicacao: O failover transfere o serviço ao nó secundário com mínima interrupção, e o objetivo é reduzir o tempo de indisponibilidade.

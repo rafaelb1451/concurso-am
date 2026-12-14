@@ -81,6 +81,10 @@ Object.assign(EDITAIS, {
     'Direito Processual Penal'),
   'TJ-AP': nacional('AP', BASICO, JURIDICO, 'Direito Civil', 'Direito Processual Civil', PREVIDENCIA),
   'DPE-AM': nacional('AM', BASICO, JURIDICO, 'Administração Geral'),
+  // Cargos de TI (15/12/2026): só a matéria de TI vem de outras provas, para o certame não ganhar
+  // volume falso com Português e Direito. Programa a conferir no edital quando sair.
+  'DPE-AM-TI': nacional('AM', 'Tecnologia da Informação'),
+  'TRF4-TI': nacional('BR', 'Tecnologia da Informação'),
   'MANAUSPREV': nacional('AM', BASICO, JURIDICO, PREVIDENCIA,
     'Matemática Financeira e Estatística'),
   'IPAM-PORTO-VELHO': nacional('RO', BASICO, JURIDICO, PREVIDENCIA),

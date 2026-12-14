@@ -1,0 +1,442 @@
+# Lote autoral — Tecnologia da Informação, estilo FCC (TRF4-TI e DPE-AM-TI), lote 02
+# 40 questões, 8 assuntos x 5. Conceitos estáveis de TI. Escrito em 15/12/2026.
+---
+assunto: Banco de dados
+fundamento: Índices em bancos de dados relacionais
+dificuldade: 2
+enunciado: Sobre o uso de índices em tabelas de um banco de dados relacional, é correto afirmar que eles
+A) eliminam a necessidade de chave primária, pois já identificam cada linha.
+B) aceleram inserções e atualizações, porque mantêm os dados sempre ordenados.
+C*) aceleram buscas, mas encarecem inserções e atualizações.
+D) só podem ser criados sobre a coluna da chave primária da tabela.
+E) são armazenados fora do banco e dispensam espaço adicional em disco.
+explicacao: O índice (em geral uma árvore B) reduz o número de leituras em buscas e junções, mas precisa ser mantido a cada inserção, alteração ou exclusão, o que tem custo de escrita e de espaço. Pode ser criado sobre várias colunas e não substitui a chave primária.
+---
+assunto: Banco de dados
+fundamento: Data warehouse — características de Inmon
+dificuldade: 2
+enunciado: Uma das características clássicas de um data warehouse é ser não volátil, o que significa que os dados
+A) são apagados após cada consulta analítica, para liberar espaço.
+B) refletem apenas o instante atual, sem manter histórico.
+C) são atualizados diretamente pelos usuários, em tempo real.
+D) são armazenados sem qualquer integração entre as fontes.
+E*) não são alterados após a carga, apenas consultados.
+explicacao: No data warehouse, após a carga os dados são apenas lidos e acrescidos, o que preserva o histórico. As demais características clássicas são ser orientado a assunto, integrado e variante no tempo.
+---
+assunto: Banco de dados
+fundamento: Bancos NoSQL — tipos
+dificuldade: 2
+enunciado: O Neo4j, utilizado para armazenar entidades e seus relacionamentos e consultá-los por travessia, é um banco de dados NoSQL do tipo
+A) chave-valor.
+B) orientado a documentos.
+C) orientado a colunas.
+D) relacional em memória.
+E*) orientado a grafos.
+explicacao: O Neo4j é um banco de grafos, com nós e arestas. Redis é exemplo de chave-valor, MongoDB de documentos e Cassandra de famílias de colunas.
+---
+assunto: Banco de dados
+fundamento: ETL em data warehouse
+dificuldade: 1
+enunciado: No processo ETL aplicado à construção de um data warehouse, as etapas ocorrem, na ordem,
+A) carga, transformação e extração.
+B*) extração, transformação e carga.
+C) transformação, extração e carga.
+D) extração, carga e transformação, necessariamente.
+E) carga, extração e transformação.
+explicacao: ETL significa Extract, Transform, Load: os dados são extraídos das fontes, limpos e padronizados na transformação e depois carregados no destino. A variação ELT carrega antes de transformar, mas não é a ordem clássica.
+---
+assunto: Banco de dados
+fundamento: SQL — visões (VIEW)
+dificuldade: 2
+enunciado: Em SQL, uma visão (VIEW) é
+A) uma cópia física e independente da tabela, atualizada manualmente.
+B) um índice criado para acelerar consultas sobre colunas texto.
+C) uma regra que impede a exclusão de linhas referenciadas.
+D*) uma tabela virtual definida por uma consulta armazenada.
+E) um procedimento que só é executado no encerramento da sessão.
+explicacao: A visão é uma consulta nomeada, que se comporta como tabela virtual e pode simplificar acesso e restringir colunas. O índice acelera buscas e a restrição de chave estrangeira impede exclusões de linhas referenciadas.
+---
+assunto: Engenharia de software
+fundamento: Padrões de projeto — Singleton
+dificuldade: 2
+enunciado: O padrão de projeto que garante que uma classe tenha apenas uma instância e fornece um ponto global de acesso a ela é o
+A) Factory Method.
+B) Observer.
+C) Strategy.
+D*) Singleton.
+E) Decorator.
+explicacao: O Singleton restringe a criação a uma única instância. O Factory Method delega a criação de objetos às subclasses, o Observer notifica dependentes, o Strategy encapsula algoritmos intercambiáveis e o Decorator acrescenta responsabilidades dinamicamente.
+---
+assunto: Engenharia de software
+fundamento: Padrões de projeto — Observer
+dificuldade: 2
+enunciado: O padrão Observer define uma dependência do tipo
+A) muitos para muitos entre classes, sem comunicação entre os objetos.
+B*) um para muitos: a mudança no objeto observado notifica seus dependentes.
+C) um para um entre uma classe e sua superclasse, para reutilizar código.
+D) muitos para um entre interfaces, para esconder a criação dos objetos.
+E) um para muitos entre bancos de dados, para replicar tabelas.
+explicacao: No Observer, quando o estado do sujeito muda, todos os observadores registrados são notificados e atualizados automaticamente. É padrão comportamental e não trata de herança, criação de objetos ou replicação de dados.
+---
+assunto: Engenharia de software
+fundamento: Kanban — limite de trabalho em andamento
+dificuldade: 2
+enunciado: Uma prática central do Kanban para evitar sobrecarga da equipe e expor gargalos no fluxo é
+A) estimar todas as tarefas em pontos de história antes de iniciá-las.
+B) fixar iterações de duração constante, como a Sprint.
+C*) limitar a quantidade de itens em andamento (WIP) em cada etapa.
+D) designar um gerente que atribui as tarefas a cada desenvolvedor.
+E) congelar o backlog durante toda a execução do projeto.
+explicacao: O Kanban visualiza o fluxo e limita o trabalho em andamento por etapa, o que torna os gargalos visíveis. Iterações fixas e papéis predefinidos são características do Scrum.
+---
+assunto: Engenharia de software
+fundamento: Integração contínua
+dificuldade: 2
+enunciado: A prática de integração contínua consiste em
+A) integrar o código de todos os desenvolvedores apenas na entrega final do projeto.
+B) restringir os testes automatizados ao ambiente de homologação.
+C) congelar o repositório até a aprovação do cliente.
+D) substituir a revisão de código por testes manuais.
+E*) integrar o código com frequência, com build e testes automatizados.
+explicacao: Na integração contínua, as alterações são integradas várias vezes ao dia e validadas por build e testes automatizados, o que revela conflitos e defeitos cedo. Postergar a integração é justamente o que a prática evita.
+---
+assunto: Engenharia de software
+fundamento: Modelos de ciclo de vida — cascata
+dificuldade: 1
+enunciado: No modelo de ciclo de vida em cascata, as fases do desenvolvimento
+A) são executadas de forma sobreposta, com entregas semanais ao cliente.
+B) ocorrem em ciclos curtos, e cada ciclo gera um incremento funcional.
+C) são definidas apenas depois que o código é escrito.
+D*) seguem sequência linear, e cada fase só começa após o fim da anterior.
+E) dispensam a documentação de requisitos no início do projeto.
+explicacao: O modelo em cascata é sequencial: requisitos, projeto, implementação, testes e manutenção, com pouca volta entre as fases. Ciclos curtos com incrementos são característicos dos métodos ágeis.
+---
+assunto: Redes e infraestrutura
+fundamento: VLAN — IEEE 802.1Q
+dificuldade: 2
+enunciado: Em uma rede local, uma VLAN permite
+A) ampliar o alcance do sinal sem fio, repetindo o sinal do ponto de acesso.
+B) traduzir endereços privados em endereços públicos na saída da rede.
+C) converter nomes de domínio em endereços IP.
+D) atribuir endereços IP dinamicamente aos dispositivos conectados.
+E*) segmentar logicamente a rede em domínios de broadcast distintos.
+explicacao: A VLAN divide logicamente um ou mais switches em redes independentes, reduz o broadcast e melhora o controle. O padrão 802.1Q marca os quadros com a identificação da VLAN. Tradução de endereços é NAT, resolução de nomes é DNS e concessão de IP é DHCP.
+---
+assunto: Redes e infraestrutura
+fundamento: Protocolos de roteamento — OSPF
+dificuldade: 2
+enunciado: O protocolo de roteamento interno que utiliza o algoritmo de estado de enlace (link-state) e divide a rede em áreas é o
+A) RIP.
+B) BGP.
+C*) OSPF.
+D) EGP.
+E) ARP.
+explicacao: O OSPF é um protocolo de gateway interno de estado de enlace e usa áreas para escalar. O RIP é de vetor de distância, o BGP troca rotas entre sistemas autônomos e o ARP resolve endereços da camada de enlace.
+---
+assunto: Redes e infraestrutura
+fundamento: Protocolos de correio eletrônico
+dificuldade: 1
+enunciado: O protocolo utilizado para o envio de mensagens de correio eletrônico do cliente ao servidor e entre servidores de e-mail é o
+A) POP3.
+B) IMAP.
+C) FTP.
+D*) SMTP.
+E) SNMP.
+explicacao: O SMTP transporta o e-mail no envio e entre servidores. POP3 e IMAP servem para o usuário receber ou acessar as mensagens na caixa postal, e o IMAP as mantém no servidor.
+---
+assunto: Redes e infraestrutura
+fundamento: Redes sem fio — padrões IEEE 802.11
+dificuldade: 2
+enunciado: O padrão IEEE 802.11ax é conhecido comercialmente como
+A) Wi-Fi 4.
+B) Wi-Fi 5.
+C) Wi-Fi 7.
+D) Wi-Fi 3.
+E*) Wi-Fi 6.
+explicacao: O 802.11ax corresponde ao Wi-Fi 6, e o 802.11ac ao Wi-Fi 5, e o 802.11n ao Wi-Fi 4. O Wi-Fi 7 corresponde ao 802.11be.
+---
+assunto: Redes e infraestrutura
+fundamento: Modelo OSI — camada de rede
+dificuldade: 1
+enunciado: No modelo de referência OSI, a camada responsável pelo endereçamento lógico e pelo roteamento dos pacotes entre redes diferentes é a camada
+A) de enlace.
+B*) de rede.
+C) de transporte.
+D) de sessão.
+E) física.
+explicacao: A camada de rede (terceira) trata de endereçamento lógico, como o IP, e de roteamento. A de enlace usa endereços físicos (MAC), e a de transporte cuida da comunicação fim a fim, como TCP e UDP.
+---
+assunto: Segurança da informação
+fundamento: Firewall — inspeção de estado
+dificuldade: 2
+enunciado: Um firewall com inspeção de estado (stateful) diferencia-se de um filtro de pacotes simples por
+A) analisar apenas o endereço de origem de cada pacote isoladamente.
+B) cifrar o conteúdo de todos os pacotes que atravessam a rede.
+C) operar exclusivamente na camada de aplicação.
+D*) acompanhar o estado das conexões e decidir pelo contexto.
+E) dispensar regras de acesso configuradas pelo administrador.
+explicacao: O firewall stateful mantém uma tabela de conexões e permite, por exemplo, apenas respostas a conexões iniciadas internamente. O filtro simples avalia cada pacote isoladamente. Nenhum dos dois cifra o tráfego, e ambos dependem de regras.
+---
+assunto: Segurança da informação
+fundamento: Ataques web — SQL Injection
+dificuldade: 2
+enunciado: A medida de desenvolvimento mais eficaz para evitar ataques de SQL Injection é
+A) ocultar mensagens de erro e manter o código sem outras alterações.
+B) limitar o tamanho dos campos do formulário a dez caracteres.
+C) cifrar a senha do usuário no navegador antes do envio.
+D) usar o protocolo HTTPS em todas as páginas do site.
+E*) usar consultas parametrizadas, sem concatenar a entrada ao SQL.
+explicacao: Com consultas parametrizadas (prepared statements) o banco trata a entrada como dado, e não como parte do comando. Ocultar erros, limitar tamanho e usar HTTPS podem ajudar de outras formas, mas não eliminam a injeção.
+---
+assunto: Segurança da informação
+fundamento: Ataques web — XSS
+dificuldade: 2
+enunciado: O ataque Cross-Site Scripting (XSS) consiste em
+A) esgotar os recursos de um servidor com requisições simultâneas.
+B) interceptar o tráfego cifrado entre o cliente e o servidor.
+C) descobrir senhas por tentativa de todas as combinações possíveis.
+D) inserir comandos SQL em campos de formulário.
+E*) injetar scripts em páginas, executados no navegador de outras vítimas.
+explicacao: No XSS, o atacante faz o site entregar código a outras vítimas, por exemplo para roubar cookies de sessão. A defesa é validar a entrada e codificar a saída. Esgotar recursos é negação de serviço, e tentar combinações é força bruta.
+---
+assunto: Segurança da informação
+fundamento: IDS e IPS
+dificuldade: 2
+enunciado: Diferentemente de um sistema de detecção de intrusão (IDS), que apenas alerta, um sistema de prevenção de intrusão (IPS) pode
+A) apenas registrar eventos em arquivos de log para análise posterior.
+B*) atuar em linha e bloquear o tráfego malicioso identificado.
+C) restaurar arquivos apagados por um invasor a partir do backup.
+D) substituir a necessidade de atualizações de segurança do sistema.
+E) emitir certificados digitais para os usuários da rede.
+explicacao: O IPS fica no caminho do tráfego e pode descartar pacotes ou encerrar conexões suspeitas. O IDS observa e alerta. Nenhum dos dois restaura arquivos nem emite certificados, e não substituem a aplicação de correções.
+---
+assunto: Segurança da informação
+fundamento: Certificado digital e autoridade certificadora
+dificuldade: 2
+enunciado: Um certificado digital, emitido por uma Autoridade Certificadora, vincula a identidade de seu titular
+A) a uma senha, que fica armazenada em texto aberto no certificado.
+B) ao seu endereço IP, que deve ser sempre estático.
+C*) à sua chave pública, e o conjunto é assinado digitalmente pela autoridade.
+D) à sua chave privada, que é divulgada a todos os que verificam o certificado.
+E) a um algoritmo de hash, que substitui a chave pública.
+explicacao: O certificado associa a identidade à chave pública e é assinado pela AC, o que permite confiar na chave. A chave privada nunca deve ser divulgada, e o certificado não guarda senha nem depende de IP fixo.
+---
+assunto: Governança e gestão de TI
+fundamento: Gerenciamento de projetos — caminho crítico
+dificuldade: 2
+enunciado: Em gerenciamento de projetos, o caminho crítico é
+A) o conjunto de atividades de maior custo do projeto.
+B*) a sequência de atividades de maior duração, que define o prazo mínimo.
+C) a lista de riscos com maior probabilidade de ocorrência.
+D) o trajeto das entregas até a aprovação do patrocinador.
+E) a sequência de atividades com a maior folga disponível.
+explicacao: O caminho crítico é a sequência mais longa de atividades dependentes, e seu atraso atrasa o projeto. Suas atividades têm folga zero. Custo e risco são outros critérios.
+---
+assunto: Governança e gestão de TI
+fundamento: Guia do Scrum — Daily Scrum
+dificuldade: 1
+enunciado: De acordo com o Guia do Scrum, o Daily Scrum é um evento
+A) de uma hora, para apresentar o incremento aos stakeholders.
+B) de quatro horas, para planejar a Sprint seguinte.
+C) de três horas, destinado à retrospectiva do time.
+D*) de, no máximo, 15 minutos, para inspecionar o progresso da Sprint.
+E) de duração livre, definida pelo Product Owner a cada dia.
+explicacao: O Daily Scrum tem duração máxima de 15 minutos e ocorre todos os dias da Sprint, para os Developers inspecionarem o progresso e adaptarem o plano. Apresentar o incremento é a função da Sprint Review.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — central de serviços
+dificuldade: 1
+enunciado: Na gestão de serviços de TI, a central de serviços (service desk) tem como função principal
+A) aprovar o orçamento anual de tecnologia da informação.
+B) desenvolver novos sistemas solicitados pelas áreas de negócio.
+C) auditar a conformidade dos contratos de fornecedores.
+D) definir a arquitetura corporativa de dados.
+E*) ser o ponto único de contato entre usuários e TI.
+explicacao: O service desk registra e encaminha incidentes e requisições e comunica o andamento aos usuários, sendo o ponto único de contato. As demais atividades pertencem a outras áreas.
+---
+assunto: Governança e gestão de TI
+fundamento: BPMN — gateways
+dificuldade: 2
+enunciado: Na notação BPMN, o elemento representado por um losango, que controla a divergência e a convergência do fluxo de sequência, é o
+A) evento de início.
+B) evento de fim.
+C*) gateway.
+D) artefato de dados.
+E) raia (lane).
+explicacao: O gateway (losango) representa decisões, divisões e junções do fluxo. Os eventos são círculos, a raia organiza responsabilidades e o artefato de dados representa informações usadas ou geradas.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de riscos — respostas ao risco
+dificuldade: 2
+enunciado: Ao contratar um seguro para cobrir possíveis perdas decorrentes de um risco, a organização adota a resposta de
+A) aceitar o risco.
+B) evitar o risco.
+C) mitigar o risco, reduzindo sua probabilidade.
+D*) transferir o risco a um terceiro.
+E) ignorar o risco, sem qualquer tratamento.
+explicacao: Transferir o risco repassa parte do impacto financeiro a outra parte, como no seguro ou na terceirização. Mitigar reduz probabilidade ou impacto, evitar elimina a causa e aceitar mantém o risco conscientemente.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Estruturas de dados — pilha
+dificuldade: 1
+enunciado: A estrutura de dados em que o último elemento inserido é o primeiro a ser removido, política conhecida como LIFO, é a
+A) fila.
+B) lista circular.
+C*) pilha.
+D) fila de prioridade.
+E) tabela hash.
+explicacao: Na pilha, as operações de inserção (push) e remoção (pop) ocorrem no topo, e por isso vale a regra LIFO. A fila segue FIFO e a fila de prioridade retira o elemento de maior prioridade.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Estruturas de dados — fila
+dificuldade: 1
+enunciado: Uma fila, na qual o primeiro elemento inserido é o primeiro a ser removido, segue a política
+A) LIFO.
+B) FILO.
+C) LRU.
+D*) FIFO.
+E) MRU.
+explicacao: A fila segue FIFO (first in, first out). LIFO e FILO descrevem a pilha, e LRU e MRU são políticas de substituição de cache.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Busca binária — complexidade
+dificuldade: 2
+enunciado: A busca binária em um vetor tem complexidade de tempo, no pior caso, de
+A) O(n), e funciona em vetores não ordenados.
+B) O(n log n), e exige vetor ordenado.
+C) O(1), em qualquer situação.
+D) O(n²), e exige vetor ordenado.
+E*) O(log n), e exige vetor ordenado.
+explicacao: A cada comparação a busca binária descarta metade do intervalo, o que dá O(log n), desde que o vetor esteja ordenado. A busca linear é O(n) e funciona em qualquer vetor.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Árvore binária de busca — percurso em ordem
+dificuldade: 2
+enunciado: O percurso em ordem (in-order) de uma árvore binária de busca visita as chaves
+A) em ordem decrescente, da maior para a menor.
+B*) em ordem crescente.
+C) do nível mais profundo para a raiz.
+D) em ordem aleatória, conforme a inserção.
+E) sempre a raiz primeiro, em seguida as folhas.
+explicacao: Visitar a subárvore esquerda, a raiz e depois a subárvore direita, em uma árvore binária de busca, produz as chaves em ordem crescente. Visitar a raiz antes dos filhos é o percurso em pré-ordem.
+---
+assunto: Estruturas de dados e algoritmos
+fundamento: Algoritmos de ordenação — complexidade
+dificuldade: 3
+enunciado: Sobre a complexidade dos algoritmos de ordenação, é correto afirmar que o
+A) merge sort tem pior caso O(n²), e o quicksort tem sempre O(n log n).
+B) bubble sort tem melhor caso O(1) em qualquer vetor.
+C) quicksort tem pior caso O(n log n), e o merge sort, O(n²).
+D*) merge sort tem pior caso O(n log n), e o quicksort, O(n²).
+E) merge sort e quicksort têm pior caso O(n), por dividirem o vetor.
+explicacao: O merge sort garante O(n log n) em todos os casos, ao custo de memória adicional. O quicksort tem caso médio O(n log n), mas pode chegar a O(n²) com pivôs mal escolhidos. Nenhum algoritmo de ordenação por comparação consegue pior caso O(n).
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas operacionais — memória virtual
+dificuldade: 2
+enunciado: A memória virtual, nos sistemas operacionais modernos, permite
+A*) executar processos maiores que a memória física, usando o disco.
+B) aumentar a velocidade da CPU, pelo uso do disco como cache.
+C) substituir a memória cache de nível 1 da CPU.
+D) eliminar a necessidade de proteção entre processos.
+E) armazenar todos os processos exclusivamente na memória RAM.
+explicacao: Com paginação ou segmentação, o sistema mantém na RAM as partes em uso e leva o restante para o disco, e cada processo vê um espaço de endereçamento próprio e isolado. Isso não aumenta a velocidade da CPU.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Sistemas operacionais — deadlock
+dificuldade: 3
+enunciado: Entre as quatro condições necessárias para a ocorrência de deadlock, NÃO se inclui a
+A) exclusão mútua.
+B) posse e espera.
+C) espera circular.
+D) ausência de preempção.
+E*) preempção de recursos.
+explicacao: As condições são exclusão mútua, posse e espera, ausência de preempção e espera circular. Se o sistema pode retirar um recurso de um processo (preempção), uma das condições deixa de valer, o que ajuda a evitar o deadlock.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Escalonamento de processos — Round Robin
+dificuldade: 2
+enunciado: No algoritmo de escalonamento Round Robin, cada processo
+A) executa até terminar, sem ser interrompido.
+B) recebe prioridade fixa, definida pelo tamanho do processo.
+C) é escolhido pelo menor tempo restante de execução.
+D*) recebe um quantum e, se não terminar, volta ao fim da fila.
+E) executa apenas quando não houver nenhum outro processo.
+explicacao: O Round Robin é preemptivo e usa um quantum fixo, e os processos são atendidos em rodízio. Executar até terminar é o FCFS, e escolher o menor tempo restante é o SRTF.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Arquitetura de computadores — hierarquia de memória
+dificuldade: 1
+enunciado: Na hierarquia de memória de um computador, ordenando da mais rápida para a mais lenta, tem-se
+A) memória RAM, cache, registradores e disco.
+B) disco, memória RAM, cache e registradores.
+C) cache, registradores, disco e memória RAM.
+D) registradores, memória RAM, disco e cache.
+E*) registradores, cache, memória RAM e disco.
+explicacao: Os registradores estão dentro da CPU e são os mais rápidos, seguidos da cache, da RAM e do armazenamento secundário. Quanto mais rápida a memória, menor e mais cara ela é.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Contêineres — diferença para máquinas virtuais
+dificuldade: 2
+enunciado: Em comparação com as máquinas virtuais, os contêineres, como os executados pelo Docker,
+A) incluem um sistema operacional completo e um hipervisor próprio para cada aplicação.
+B) exigem hardware dedicado para cada contêiner em execução.
+C*) compartilham o kernel do sistema hospedeiro e são mais leves.
+D) impedem o isolamento de processos e do sistema de arquivos.
+E) só executam em servidores com virtualização por hardware ativada.
+explicacao: Contêineres isolam processos usando recursos do kernel do hospedeiro, como namespaces e cgroups, e por isso não carregam um sistema operacional completo. Já cada máquina virtual traz o seu sistema e roda sobre um hipervisor.
+---
+assunto: Computação em nuvem
+fundamento: NIST SP 800-145 — modelos de serviço
+dificuldade: 1
+enunciado: No modelo de serviço em que o provedor oferece máquinas virtuais, redes e armazenamento, e o cliente instala e gerencia o sistema operacional e as aplicações, tem-se
+A) SaaS.
+B*) IaaS.
+C) PaaS.
+D) DaaS.
+E) BPaaS.
+explicacao: No IaaS o cliente controla do sistema operacional para cima, e o provedor entrega a infraestrutura. No PaaS o provedor também gerencia o ambiente de execução e o cliente cuida da aplicação, e no SaaS entrega o software pronto.
+---
+assunto: Computação em nuvem
+fundamento: NIST SP 800-145 — SaaS
+dificuldade: 1
+enunciado: Um serviço de correio eletrônico acessado pelo navegador, em que o usuário não administra servidores nem o software instalado, é um exemplo de
+A) IaaS.
+B) PaaS.
+C) nuvem privada, necessariamente.
+D) datacenter local.
+E*) SaaS.
+explicacao: No SaaS o provedor entrega a aplicação pronta, e o cliente apenas a utiliza. O fato de ser acessada pela internet não implica nuvem privada.
+---
+assunto: Computação em nuvem
+fundamento: NIST SP 800-145 — modelos de implantação
+dificuldade: 2
+enunciado: A nuvem híbrida é caracterizada por
+A) usar exclusivamente a infraestrutura de um único provedor público.
+B) ser operada apenas por uma organização, nas suas próprias instalações.
+C*) combinar infraestruturas distintas, como pública e privada.
+D) substituir completamente a necessidade de rede entre os ambientes.
+E) funcionar apenas para armazenamento de cópias de segurança.
+explicacao: Na nuvem híbrida, as infraestruturas continuam distintas, mas são ligadas por tecnologia que permite portar dados e aplicações entre elas. Usar uma só nuvem pública ou só privada não é híbrido.
+---
+assunto: Computação em nuvem
+fundamento: NIST SP 800-145 — elasticidade rápida
+dificuldade: 2
+enunciado: A característica essencial da computação em nuvem segundo o NIST que permite provisionar e liberar recursos automaticamente, de acordo com a demanda, é a
+A) medição de serviço, por si só.
+B) agrupamento de recursos, por si só.
+C) amplo acesso pela rede, por si só.
+D*) elasticidade rápida.
+E) autoatendimento sob demanda, por si só.
+explicacao: A elasticidade rápida faz os recursos parecerem ilimitados e permite aumentá-los ou reduzi-los conforme a demanda. As demais características essenciais são autoatendimento sob demanda, amplo acesso pela rede, agrupamento de recursos e serviço medido.
+---
+assunto: Computação em nuvem
+fundamento: Responsabilidade compartilhada na nuvem
+dificuldade: 2
+enunciado: No modelo de responsabilidade compartilhada de segurança em um serviço IaaS, cabe ao
+A) provedor proteger o sistema operacional e os dados do cliente.
+B*) cliente proteger sistema, aplicações e dados, e ao provedor o hardware.
+C) cliente proteger as instalações físicas e o hardware do datacenter.
+D) provedor a configuração de acesso das contas de usuário do cliente.
+E) provedor a responsabilidade integral, sem participação do cliente.
+explicacao: Em IaaS, o provedor protege a infraestrutura física, a virtualização e a rede, e o cliente protege o que roda nela: sistema, aplicações, dados e identidades. Quanto mais alto o modelo (PaaS, SaaS), maior a parte do provedor.

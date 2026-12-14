@@ -1,0 +1,441 @@
+# Lote 07 — Governança, gestão de serviços, projetos e contratações de TI (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Governança e gestão de TI
+fundamento: ABNT NBR ISO/IEC 38500 — governança corporativa de TI
+dificuldade: 2
+enunciado: Segundo a norma ISO/IEC 38500, o ciclo de governança de TI é composto pelas tarefas de
+A*) avaliar, dirigir e monitorar.
+B) planejar, executar, verificar e agir.
+C) iniciar, planejar, executar, controlar e encerrar.
+D) identificar, analisar, tratar e comunicar riscos.
+E) projetar, construir, testar e implantar sistemas.
+explicacao: A ISO/IEC 38500 define as tarefas de avaliar, dirigir e monitorar, que também estruturam o domínio EDM do COBIT. O PDCA é o ciclo de melhoria contínua, e o segundo item lista os grupos de processos do PMBOK.
+---
+assunto: Governança e gestão de TI
+fundamento: Governança versus gestão
+dificuldade: 2
+enunciado: Na distinção adotada pelo COBIT entre governança e gestão, cabe à governança
+A) executar as atividades operacionais diárias da área de TI.
+B) instalar e configurar os equipamentos de infraestrutura.
+C*) definir direção e prioridades, e monitorar os resultados.
+D) atender aos chamados dos usuários finais.
+E) escrever o código dos sistemas demandados pelo negócio.
+explicacao: A governança, exercida pela alta direção, avalia as necessidades das partes interessadas, dá a direção e monitora o desempenho. A gestão planeja, constrói, executa e monitora as atividades alinhadas a essa direção.
+---
+assunto: Governança e gestão de TI
+fundamento: COBIT 2019 — componentes
+dificuldade: 3
+enunciado: No COBIT 2019, os fatores de projeto (design factors) são usados para
+A) calcular o retorno financeiro de cada projeto de TI.
+B) substituir os objetivos de governança e gestão.
+C) definir os papéis do comitê de auditoria.
+D*) adaptar a governança ao contexto da organização.
+E) certificar fornecedores de serviços em nuvem.
+explicacao: Os fatores de projeto, como estratégia, perfil de risco e tamanho da organização, orientam a adaptação do sistema de governança ao contexto. O COBIT não prevê certificação de fornecedores.
+---
+assunto: Governança e gestão de TI
+fundamento: COBIT 2019 — domínios de gestão
+dificuldade: 2
+enunciado: No COBIT 2019, o domínio de gestão responsável por entregar serviço e suporte, incluindo operações e incidentes, é o
+A) APO.
+B) BAI.
+C) EDM.
+D) MEA.
+E*) DSS.
+explicacao: DSS (Deliver, Service and Support) trata de operação, de incidentes e da continuidade do serviço. APO planeja e organiza, BAI constrói e implementa, MEA monitora e avalia, e EDM é governança.
+---
+assunto: Governança e gestão de TI
+fundamento: COBIT 2019 — níveis de capacidade
+dificuldade: 3
+enunciado: No COBIT 2019, a capacidade dos processos é avaliada em uma escala de níveis que varia de
+A) 1 a 3.
+B) 0 a 3.
+C) 1 a 10.
+D*) 0 a 5.
+E) 1 a 7.
+explicacao: O modelo de capacidade do COBIT 2019 usa níveis de 0 a 5, com base na ISO/IEC 33000. Na versão anterior, o COBIT 5, a avaliação seguia os níveis da ISO/IEC 15504.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL 4 — dimensões da gestão de serviços
+dificuldade: 3
+enunciado: No ITIL 4, as quatro dimensões da gestão de serviços são
+A) pessoas, processos, tecnologia, parcerias e finanças.
+B*) organizações, informação, parceiros e fluxos de valor.
+C) planejamento, execução, controle, melhoria e entrega.
+D) estratégia, desenho, transição e operação.
+E) incidente, problema, mudança e liberação.
+explicacao: As quatro dimensões do ITIL 4 são organizações e pessoas, informação e tecnologia, parceiros e fornecedores, e fluxos de valor e processos. Estratégia, desenho, transição e operação eram os estágios do ciclo de vida do ITIL v3.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL 4 — princípios orientadores
+dificuldade: 3
+enunciado: Entre os princípios orientadores do ITIL 4, está o de
+A*) começar de onde se está, aproveitando o que existe.
+B) concentrar a responsabilidade em um único departamento.
+C) evitar a medição, para reduzir a burocracia.
+D) projetar processos longos, para reduzir a variação.
+E) separar totalmente o trabalho das equipes, para ganhar foco.
+explicacao: Os sete princípios do ITIL 4 são: foco no valor, comece de onde você está, progrida iterativamente com feedback, colabore e promova a visibilidade, pense e trabalhe de forma holística, mantenha simples e prático, e otimize e automatize.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — gerenciamento de mudanças
+dificuldade: 2
+enunciado: A requisição de mudança (RFC) é o documento que
+A) registra um incidente ocorrido em produção.
+B*) formaliza a proposta de alteração em um item.
+C) descreve o contrato entre o cliente e o fornecedor.
+D) lista os usuários autorizados a acessar o sistema.
+E) define o plano de continuidade do negócio.
+explicacao: A RFC formaliza a proposta de mudança, que é então avaliada, autorizada e implementada, o que reduz o risco de impacto sobre os serviços.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — gerenciamento de configuração
+dificuldade: 3
+enunciado: O banco de dados de gerenciamento de configuração (CMDB) armazena
+A) as regras de negócio dos sistemas desenvolvidos.
+B) as senhas de acesso dos administradores.
+C) os dados dos clientes da organização.
+D*) os itens de configuração e as relações entre eles.
+E) as cópias de segurança dos servidores.
+explicacao: O CMDB guarda os itens de configuração, como servidores, aplicações e serviços, e as relações entre eles, o que apoia a análise de impacto de mudanças e incidentes.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — incidente e requisição
+dificuldade: 2
+enunciado: Um usuário solicita a instalação de um programa previsto no catálogo de serviços. Esse pedido é classificado como
+A) incidente.
+B) problema.
+C*) requisição de serviço.
+D) mudança emergencial.
+E) evento crítico.
+explicacao: A requisição de serviço é um pedido formal e padronizado por algo previsto no catálogo. Incidente é a interrupção ou redução da qualidade de um serviço.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — gerenciamento de incidentes
+dificuldade: 2
+enunciado: No gerenciamento de incidentes, o objetivo principal é
+A) identificar a causa-raiz de cada falha.
+B*) restaurar o serviço o mais rápido possível.
+C) aprovar as mudanças planejadas para o serviço.
+D) elaborar o orçamento anual da área de TI.
+E) negociar os contratos com os fornecedores.
+explicacao: A prioridade é restabelecer o serviço, ainda que por solução de contorno. A investigação da causa-raiz é tarefa do gerenciamento de problemas.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — solução de contorno
+dificuldade: 3
+enunciado: Uma solução de contorno (workaround) é
+A) a correção definitiva que elimina a causa-raiz.
+B) a revisão pós-implementação de um projeto.
+C) o registro formal de um acordo de nível de serviço.
+D*) uma solução temporária que reduz o impacto.
+E) um plano de retorno executado após uma mudança.
+explicacao: O workaround restabelece o serviço sem tratar a causa-raiz. Quando a causa é conhecida e a solução de contorno está documentada, o problema vira um erro conhecido.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — gerenciamento de nível de serviço
+dificuldade: 2
+enunciado: Entre os elementos de um acordo de nível de serviço (SLA), é correto incluir
+A) o código-fonte do sistema.
+B) as senhas de acesso ao ambiente.
+C) o desempenho individual de cada técnico.
+D) as regras internas de contratação de pessoal.
+E*) metas de disponibilidade e tempo de resposta.
+explicacao: O SLA define o que será entregue e como será medido, por exemplo disponibilidade, tempo de atendimento e penalidades. Não envolve código-fonte nem senhas.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — PMBOK, grupos de processos
+dificuldade: 2
+enunciado: Os cinco grupos de processos do gerenciamento de projetos, segundo o PMBOK, são
+A) avaliar, dirigir, monitorar, planejar, executar e encerrar.
+B*) iniciação, planejamento, execução, monitoramento e controle, e encerramento.
+C) estratégia, desenho, transição, operação e melhoria contínua.
+D) análise, projeto, codificação, teste, implantação e manutenção.
+E) concepção, elaboração, construção, transição e entrega.
+explicacao: Os cinco grupos de processos são iniciação, planejamento, execução, monitoramento e controle, e encerramento. As demais sequências pertencem a outros modelos.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — EAP
+dificuldade: 2
+enunciado: A estrutura analítica do projeto (EAP) é
+A) o cronograma com as datas de entrega de cada atividade.
+B) o orçamento detalhado do projeto por fornecedor.
+C*) a divisão hierárquica do escopo em entregas.
+D) o registro dos riscos identificados pela equipe.
+E) a lista de partes interessadas e suas expectativas.
+explicacao: A EAP divide o escopo total em pacotes de trabalho gerenciáveis, e serve de base para estimativas, cronograma e orçamento.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — restrição tripla
+dificuldade: 2
+enunciado: A restrição tripla do gerenciamento de projetos relaciona
+A*) escopo, prazo e custo.
+B) pessoas, processos e tecnologia.
+C) risco, qualidade e comunicação.
+D) iniciação, execução e encerramento.
+E) patrocinador, gerente e equipe.
+explicacao: Escopo, prazo e custo são interdependentes: alterar um deles tende a afetar os outros, e a qualidade resulta do equilíbrio entre eles. Esse é o triângulo clássico.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — termo de abertura
+dificuldade: 2
+enunciado: O termo de abertura do projeto é o documento que
+A) detalha todas as atividades do cronograma do projeto.
+B*) autoriza o projeto e dá autoridade ao gerente.
+C) registra as lições aprendidas ao fim do projeto.
+D) lista as mudanças aprovadas no escopo do projeto.
+E) apresenta o resultado dos testes de aceitação.
+explicacao: Elaborado na iniciação, o termo de abertura formaliza a existência do projeto, seus objetivos de alto nível e a autoridade do gerente.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — valor agregado
+dificuldade: 3
+enunciado: Na técnica do valor agregado, o índice de desempenho de prazos (IDP) é calculado pela razão entre
+A) o custo real e o valor planejado.
+B) o valor agregado e o custo real.
+C) o custo real e o valor agregado.
+D) o valor planejado e o valor agregado.
+E*) o valor agregado e o valor planejado.
+explicacao: IDP = VA / VP. Valores abaixo de 1 indicam atraso em relação ao cronograma. O IDC (desempenho de custos) é VA / CR.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — valor agregado
+dificuldade: 3
+enunciado: Em um projeto, o índice de desempenho de custos (IDC) igual a 0,8 indica que o projeto está
+A) abaixo do orçamento, com 20% de economia.
+B) dentro do orçamento exato, sem nenhum desvio.
+C*) acima do orçamento, com R$ 0,80 de valor por real.
+D) adiantado em relação ao cronograma previsto.
+E) atrasado em relação ao cronograma previsto.
+explicacao: IDC = VA / CR. Com 0,8, para cada real gasto agrega-se R$ 0,80 de valor, ou seja, há estouro de custos. O prazo é avaliado pelo IDP.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — riscos
+dificuldade: 2
+enunciado: Na gestão de riscos de projetos, a reserva de contingência destina-se a
+A) pagar os salários da equipe fixa do projeto.
+B) comprar equipamentos previstos no escopo original.
+C) cobrir os custos do encerramento do contrato.
+D*) responder a riscos identificados que se concretizem.
+E) remunerar o patrocinador pelo risco assumido.
+explicacao: A reserva de contingência cobre riscos identificados, os chamados riscos conhecidos, enquanto a reserva gerencial cobre riscos desconhecidos e depende de aprovação superior.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de projetos — partes interessadas
+dificuldade: 1
+enunciado: No contexto de projetos, o patrocinador é a pessoa ou o grupo que
+A) executa as tarefas técnicas do projeto.
+B) testa os produtos entregues ao fim de cada fase.
+C*) fornece recursos e apoio ao projeto.
+D) elabora o cronograma detalhado do projeto.
+E) presta o suporte aos usuários depois da entrega.
+explicacao: O patrocinador libera recursos, remove obstáculos e apoia o projeto no nível executivo, mas não executa as tarefas operacionais.
+---
+assunto: Governança e gestão de TI
+fundamento: Escritório de projetos (PMO)
+dificuldade: 2
+enunciado: O escritório de gerenciamento de projetos (PMO) tem como função usual
+A) desenvolver todos os sistemas da organização.
+B) substituir o gerente de cada projeto.
+C) atender os chamados de suporte dos usuários.
+D) auditar as contas da organização.
+E*) padronizar métodos e apoiar os projetos.
+explicacao: O PMO oferece metodologia, ferramentas, treinamento e acompanhamento, e pode variar de apoio a controle direto dos projetos.
+---
+assunto: Governança e gestão de TI
+fundamento: Contratação de soluções de TIC — estudo técnico preliminar
+dificuldade: 2
+enunciado: Na contratação de soluções de TIC pela administração pública, o estudo técnico preliminar tem como objetivo
+A) fixar o valor máximo do contrato firmado.
+B*) analisar a necessidade e a viabilidade.
+C) registrar o resultado final da licitação.
+D) fiscalizar a execução do contrato firmado.
+E) aplicar sanções à empresa contratada.
+explicacao: O estudo técnico preliminar avalia a demanda, as soluções possíveis e a viabilidade, e embasa o termo de referência. A fiscalização e as sanções ocorrem na execução do contrato.
+---
+assunto: Governança e gestão de TI
+fundamento: Lei 14.133/2021 — termo de referência
+dificuldade: 2
+enunciado: Na Lei nº 14.133/2021, o documento que reúne os elementos que definem o objeto e as condições da contratação, para aquisição de bens e serviços, é o
+A) edital de chamamento público.
+B) contrato de adesão.
+C*) termo de referência.
+D) ata de registro de preços.
+E) parecer jurídico.
+explicacao: O termo de referência descreve o objeto, fundamenta a contratação e fixa critérios de execução e de pagamento. Em obras e serviços de engenharia, o documento equivalente é o projeto básico.
+---
+assunto: Governança e gestão de TI
+fundamento: Lei 14.133/2021 — modalidades de licitação
+dificuldade: 2
+enunciado: A modalidade de licitação da Lei nº 14.133/2021 utilizada para a aquisição de bens e serviços comuns é o
+A) concurso.
+B) leilão.
+C) diálogo competitivo.
+D*) pregão.
+E) convite.
+explicacao: A lei prevê pregão, concorrência, concurso, leilão e diálogo competitivo. O pregão é obrigatório para bens e serviços comuns, e o convite foi extinto como modalidade.
+---
+assunto: Governança e gestão de TI
+fundamento: Lei 14.133/2021 — gestão de contratos
+dificuldade: 2
+enunciado: Na execução de um contrato administrativo, a fiscalização deve ser realizada por
+A) qualquer empregado da empresa contratada.
+B) um agente sem vínculo com a administração.
+C*) um servidor ou equipe designada pela administração.
+D) apenas o presidente do tribunal de contas.
+E) o responsável pela assessoria jurídica do licitante.
+explicacao: A administração designa representante, ou equipe, para acompanhar e fiscalizar a execução do contrato, e pode contratar terceiros para auxiliá-lo, sem transferir a responsabilidade.
+---
+assunto: Governança e gestão de TI
+fundamento: Plano Diretor de TIC
+dificuldade: 2
+enunciado: O Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) é um instrumento que
+A) lista apenas os computadores do órgão.
+B) substitui o orçamento anual da organização.
+C) registra os incidentes de segurança ocorridos.
+D*) alinha as ações de TIC às estratégias do órgão.
+E) define a política de contratação de pessoal.
+explicacao: O PDTIC diagnostica a situação de TIC e planeja as ações, os recursos e as metas em consonância com o planejamento estratégico institucional.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de riscos — ISO 31000
+dificuldade: 3
+enunciado: Segundo a ISO 31000, o processo de gestão de riscos inclui
+A) apenas a aquisição de seguros contra perdas.
+B*) comunicação, avaliação e tratamento de riscos.
+C) a eliminação de todos os riscos identificados.
+D) somente a elaboração de relatórios anuais.
+E) a transferência obrigatória de todos os riscos a terceiros.
+explicacao: O processo envolve comunicação e consulta, estabelecimento do contexto, avaliação (identificação, análise e ponderação), tratamento, e monitoramento e análise crítica. Nem todo risco é eliminável.
+---
+assunto: Governança e gestão de TI
+fundamento: Modelos de maturidade — CMMI
+dificuldade: 3
+enunciado: O CMMI é um modelo que
+A) define a arquitetura de redes das organizações.
+B) padroniza a linguagem de modelagem de sistemas.
+C*) orienta a melhoria de processos por maturidade.
+D) regulamenta o uso de dados pessoais por empresas.
+E) estabelece as regras de contratação pública.
+explicacao: O CMMI organiza práticas de melhoria de processos, e a representação por estágios é composta por cinco níveis de maturidade, do inicial ao em otimização.
+---
+assunto: Governança e gestão de TI
+fundamento: Arquitetura corporativa — TOGAF
+dificuldade: 3
+enunciado: O TOGAF é um framework voltado a
+A) a gestão de incidentes de serviços de TI.
+B) a avaliação de maturidade de processos de software.
+C) o gerenciamento de projetos em cinco grupos de processos.
+D*) o desenvolvimento de arquitetura corporativa.
+E) a certificação de segurança de aplicações web.
+explicacao: O TOGAF fornece método e conceitos, com o ciclo ADM, para planejar e implementar a arquitetura corporativa, nos domínios de negócio, dados, aplicações e tecnologia.
+---
+assunto: Governança e gestão de TI
+fundamento: BPM — ciclo de vida de processos
+dificuldade: 2
+enunciado: Na gestão por processos de negócio (BPM), o mapeamento do processo atual, antes de qualquer melhoria, denomina-se modelagem
+A) TO-BE.
+B*) AS-IS.
+C) CASE.
+D) UML.
+E) ITIL.
+explicacao: O AS-IS retrata como o processo funciona hoje, e o TO-BE retrata o processo desejado após a melhoria.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão da qualidade — PDCA
+dificuldade: 1
+enunciado: O ciclo PDCA, utilizado na melhoria contínua, tem as etapas
+A) preparar, desenhar, comunicar e avaliar.
+B) priorizar, definir, cumprir e auditar.
+C) projetar, desenvolver, concluir e arquivar.
+D*) planejar, fazer, verificar e agir.
+E) prever, decidir, controlar e atuar.
+explicacao: PDCA significa Plan, Do, Check, Act, ou planejar, fazer, verificar e agir, e é a base do ciclo de melhoria contínua.
+---
+assunto: Governança e gestão de TI
+fundamento: Indicadores — KPI e metas
+dificuldade: 2
+enunciado: Em um painel de gestão, um indicador-chave de desempenho (KPI) deve ser, principalmente,
+A) subjetivo, para ser interpretado livremente.
+B) usado sem qualquer definição de meta.
+C*) mensurável e ligado a um objetivo.
+D) calculado apenas uma vez por ano, no balanço.
+E) restrito aos dados financeiros da empresa.
+explicacao: Um bom KPI é objetivo, mensurável, com meta e periodicidade, e alinhado a um objetivo estratégico.
+---
+assunto: Governança e gestão de TI
+fundamento: Gerenciamento de serviços — ISO/IEC 20000
+dificuldade: 3
+enunciado: A ABNT NBR ISO/IEC 20000-1 especifica requisitos para
+A) um sistema de gestão da segurança da informação.
+B) um sistema de gestão da continuidade de negócios.
+C) o gerenciamento de projetos de software.
+D) a gestão de riscos corporativos.
+E*) um sistema de gestão de serviços.
+explicacao: A norma 20000-1 trata do SGS (sistema de gestão de serviços). A ISO 27001 trata de segurança da informação, a ISO 22301, de continuidade de negócios, e a ISO 31000, de riscos.
+---
+assunto: Governança e gestão de TI
+fundamento: Continuidade de negócios — ISO 22301
+dificuldade: 3
+enunciado: A norma ISO 22301 trata
+A) da gestão de serviços de tecnologia da informação.
+B*) do sistema de gestão de continuidade de negócios.
+C) da segurança de aplicações web.
+D) da governança corporativa de TI.
+E) da qualidade de software.
+explicacao: A ISO 22301 especifica requisitos para um sistema de gestão de continuidade de negócios, e inclui a análise de impacto (BIA) e planos de recuperação.
+---
+assunto: Governança e gestão de TI
+fundamento: Plano de recuperação de desastres
+dificuldade: 2
+enunciado: Um plano de recuperação de desastres (DRP) de TI tem como foco
+A) aumentar as vendas da organização.
+B) definir a estratégia de marketing digital.
+C) reduzir o consumo de energia dos servidores.
+D*) restaurar sistemas após interrupção grave.
+E) registrar as solicitações dos clientes.
+explicacao: O DRP detalha as ações para recuperar a infraestrutura e os sistemas, e é parte do plano de continuidade de negócios, que tem escopo mais amplo.
+---
+assunto: Governança e gestão de TI
+fundamento: Sites de contingência
+dificuldade: 3
+enunciado: Entre os sites de contingência, aquele que mantém infraestrutura e dados atualizados, pronto para assumir a operação em curto tempo, é o site
+A) frio (cold site).
+B) morno (warm site), sem equipamentos instalados.
+C) virtual, sem infraestrutura de apoio.
+D*) quente (hot site).
+E) de testes, usado apenas para desenvolvimento.
+explicacao: O hot site é um espelho do ambiente de produção, com recuperação em minutos ou horas. O cold site oferece só instalações, e o warm site fica em situação intermediária.
+---
+assunto: Governança e gestão de TI
+fundamento: Governo digital — acessibilidade (eMAG)
+dificuldade: 2
+enunciado: O modelo de acessibilidade em governo eletrônico (eMAG) orienta
+A) a política de segurança dos centros de dados.
+B) o uso de linguagens de programação nos órgãos.
+C) o processo de contratação de soluções de TIC.
+D) a arquitetura dos sistemas de pagamento.
+E*) a acessibilidade em sítios e portais do governo.
+explicacao: O eMAG orienta que sítios e portais públicos sejam acessíveis a todos, inclusive a pessoas com deficiência, e é compatível com as diretrizes internacionais WCAG.
+---
+assunto: Governança e gestão de TI
+fundamento: Acessibilidade web — WCAG
+dificuldade: 2
+enunciado: Os princípios das diretrizes WCAG para o conteúdo web acessível são
+A) rápido, barato, simples, amplo e aberto.
+B) legível, pesado, privado, seguro e curto.
+C) estático, aberto, grande, curto e único.
+D*) perceptível, operável, compreensível, robusto.
+E) confiável, único, direto e visível.
+explicacao: Os quatro princípios do WCAG são perceptível, operável, compreensível e robusto (POUR).
+---
+assunto: Governança e gestão de TI
+fundamento: Lei 12.527/2011 — transparência ativa
+dificuldade: 3
+enunciado: Segundo a Lei de Acesso à Informação, a divulgação de informações de interesse coletivo pelos órgãos públicos, independentemente de requerimento, chama-se
+A) transparência passiva.
+B) sigilo ativo.
+C*) transparência ativa.
+D) classificação reservada.
+E) acesso condicionado.
+explicacao: Na transparência ativa, o órgão divulga de forma espontânea, em sítio na internet, informações de interesse coletivo. Na passiva, o órgão responde a pedidos de acesso à informação.

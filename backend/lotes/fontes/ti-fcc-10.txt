@@ -1,0 +1,408 @@
+# Lote 10 — LGPD, Marco Civil, crimes cibernéticos e normas de segurança (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 6º — princípios
+dificuldade: 2
+enunciado: Pelo princípio da necessidade, previsto na LGPD, o tratamento de dados pessoais deve ficar limitado
+A*) ao mínimo necessário para a finalidade pretendida.
+B) ao tempo em que o titular estiver em silêncio sobre o tema.
+C) aos dados que o controlador considere úteis no futuro.
+D) às categorias de dados que o operador já possui.
+E) às hipóteses em que o titular não puder ser identificado.
+explicacao: A necessidade limita o tratamento ao mínimo para atingir a finalidade, com abrangência de dados pertinentes, proporcionais e não excessivos. Não se admite coletar tudo que possa ser útil depois.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 6º — princípios
+dificuldade: 2
+enunciado: O princípio da finalidade, na LGPD, exige que o tratamento seja realizado para propósitos
+A) genéricos, a serem definidos pelo controlador depois da coleta.
+B) lícitos, mas sem necessidade de informar o titular.
+C*) legítimos, específicos, explícitos e informados ao titular.
+D) comerciais, desde que haja autorização do operador.
+E) estatísticos, sempre com anonimização prévia.
+explicacao: A finalidade impede o tratamento posterior de modo incompatível com os propósitos informados. Os propósitos devem ser legítimos, específicos, explícitos e informados.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 6º — princípios
+dificuldade: 3
+enunciado: Garantir aos titulares consulta facilitada e gratuita sobre a forma e a duração do tratamento é exigência do princípio do(a)
+A) segurança.
+B) não discriminação.
+C) prevenção.
+D*) livre acesso.
+E) adequação.
+explicacao: O livre acesso garante consulta facilitada e gratuita sobre a forma e a duração do tratamento, e sobre a integralidade dos dados. A adequação exige compatibilidade com as finalidades informadas.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 6º — princípios
+dificuldade: 3
+enunciado: O princípio da responsabilização e prestação de contas exige do agente
+A) a transferência de dados ao exterior sem aviso.
+B) o silêncio, até que haja incidente de segurança.
+C) a eliminação de dados após cada consulta.
+D) a adoção de medidas somente a pedido da autoridade.
+E*) a prova de medidas eficazes de conformidade.
+explicacao: O agente deve demonstrar a adoção de medidas eficazes e capazes de comprovar a observância e o cumprimento das normas de proteção de dados, e a eficácia dessas medidas.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 7º — bases legais
+dificuldade: 2
+enunciado: Entre as hipóteses que autorizam o tratamento de dados pessoais, previstas na LGPD, está o(a)
+A) interesse comercial do controlador, em qualquer caso.
+B*) cumprimento de obrigação legal pelo controlador.
+C) mera conveniência do operador no uso dos dados.
+D) preferência do encarregado pelos dados.
+E) disponibilidade dos dados em redes sociais.
+explicacao: Entre as bases legais do art. 7º estão o consentimento, o cumprimento de obrigação legal ou regulatória, a execução de contrato, a proteção da vida e o legítimo interesse. Dados públicos continuam sujeitos aos princípios da lei.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 8º — consentimento
+dificuldade: 3
+enunciado: Segundo a LGPD, o consentimento do titular deve ser fornecido
+A) de forma tácita, sempre que o titular não se oponha.
+B) por escrito, apenas em formulário impresso.
+C) por meio de cláusula genérica, para qualquer finalidade futura.
+D*) de forma livre, informada e para fim determinado.
+E) por terceiro, em nome do titular, sem aviso.
+explicacao: O art. 5º, XII, define o consentimento como manifestação livre, informada e inequívoca. Autorizações genéricas são nulas, e o consentimento pode ser revogado a qualquer tempo.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 14 — crianças e adolescentes
+dificuldade: 3
+enunciado: No tratamento de dados pessoais de crianças, a LGPD exige consentimento específico e em destaque dado
+A) pela própria criança, acompanhada de colega.
+B) pelo controlador, em nome do melhor interesse da criança.
+C*) por pelo menos um dos pais ou pelo responsável legal.
+D) pela escola, em qualquer circunstância.
+E) pela autoridade nacional, mediante requerimento.
+explicacao: O art. 14, § 1º, exige o consentimento específico e em destaque de pelo menos um dos pais ou do responsável legal. O tratamento deve atender ao melhor interesse da criança.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 18 — direitos do titular
+dificuldade: 2
+enunciado: Entre os direitos do titular de dados pessoais, previstos na LGPD, está o de obter do controlador
+A) a eliminação dos dados de qualquer pessoa.
+B) a cópia dos dados de outros titulares.
+C) o pagamento de indenização, sem prova de dano.
+D) a venda dos dados pelo controlador.
+E*) a confirmação do tratamento e o acesso aos dados.
+explicacao: O art. 18 prevê confirmação do tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados desnecessários, portabilidade, informação sobre compartilhamento e revogação do consentimento.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 18, V — portabilidade
+dificuldade: 3
+enunciado: O direito de portabilidade dos dados permite ao titular
+A) impedir qualquer tratamento de seus dados, em qualquer hipótese.
+B*) pedir a transferência dos dados a outro fornecedor.
+C) obter indenização automática por qualquer incidente.
+D) exigir a exclusão dos dados mantidos por obrigação legal.
+E) anular contratos celebrados com o controlador.
+explicacao: A portabilidade viabiliza a transferência dos dados a outro fornecedor, nos termos da regulamentação da ANPD, observados os segredos comercial e industrial.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 41 — encarregado
+dificuldade: 2
+enunciado: De acordo com a LGPD, a identidade e as informações de contato do encarregado devem ser divulgadas
+A) apenas à autoridade nacional, de forma reservada e sigilosa.
+B) somente aos funcionários do próprio controlador da empresa.
+C) apenas em caso de incidente de segurança.
+D*) publicamente, de forma clara, no sítio do controlador.
+E) a pedido, mediante pagamento de taxa.
+explicacao: O art. 41, § 1º, determina a divulgação pública da identidade e do contato do encarregado, preferencialmente no sítio eletrônico do controlador.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 52 — sanções
+dificuldade: 3
+enunciado: Entre as sanções administrativas previstas na LGPD, a multa simples pode chegar a
+A) 10% do faturamento, sem limite de valor por infração.
+B) 5% do faturamento, limitada a R$ 5 milhões.
+C*) 2% do faturamento, limitada a R$ 50 milhões.
+D) 1% do faturamento, limitada a R$ 1 milhão.
+E) 20% do patrimônio líquido do controlador.
+explicacao: A multa simples é de até 2% do faturamento da pessoa jurídica no último exercício, excluídos os tributos, limitada, no total, a R$ 50.000.000,00 por infração.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 5º, XVII — RIPD
+dificuldade: 3
+enunciado: O relatório de impacto à proteção de dados pessoais descreve
+A) apenas os dados anonimizados mantidos pelo operador.
+B) o resultado financeiro de projetos que usam dados pessoais.
+C) o plano de contratação de pessoal da área de TI.
+D) a lista dos titulares que revogaram o consentimento.
+E*) os tratamentos e as medidas de mitigação de riscos.
+explicacao: O relatório descreve processos de tratamento que podem gerar riscos às liberdades civis e aos direitos fundamentais, e as medidas, salvaguardas e mecanismos de mitigação.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 23 — poder público
+dificuldade: 3
+enunciado: O tratamento de dados pessoais pelas pessoas jurídicas de direito público deve ser realizado para o atendimento de sua
+A*) finalidade pública e interesse público.
+B) conveniência administrativa, sem observar a transparência.
+C) estratégia comercial, com repasse livre a empresas privadas.
+D) política interna de sigilo absoluto dos dados.
+E) vontade discricionária do gestor, sem finalidade definida.
+explicacao: O art. 23 exige finalidade pública, interesse público e execução das competências legais ou atribuições do serviço público, e que sejam informadas as hipóteses de tratamento.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, arts. 55-A e seguintes — ANPD
+dificuldade: 2
+enunciado: A autoridade nacional responsável por zelar, implementar e fiscalizar o cumprimento da LGPD é a
+A) Controladoria-Geral da União.
+B) Agência Nacional de Telecomunicações e Radiodifusão.
+C) Comitê Gestor da Internet no Brasil.
+D*) Autoridade Nacional de Proteção de Dados.
+E) Tribunal de Contas da União.
+explicacao: A ANPD é o órgão da administração pública federal, com autonomia técnica e decisória, responsável por regular, fiscalizar e aplicar sanções.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 33 — transferência internacional
+dificuldade: 3
+enunciado: A transferência internacional de dados pessoais é permitida, entre outras hipóteses, para países
+A) que não possuam nenhuma norma de proteção.
+B) escolhidos livremente pelo operador.
+C) cuja autoridade local não existir.
+D) onde o titular nunca tenha estado.
+E*) com grau de proteção adequado ao da lei.
+explicacao: O art. 33 permite a transferência para países ou organismos internacionais com grau de proteção adequado, ou mediante garantias, como cláusulas contratuais específicas, e consentimento específico em outras hipóteses.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 42 — responsabilidade
+dificuldade: 3
+enunciado: Na LGPD, o controlador ou o operador que, em razão do tratamento, causar dano patrimonial, moral, individual ou coletivo a outrem é obrigado a
+A) restituir apenas o valor cobrado do titular.
+B*) repará-lo.
+C) cessar a atividade por um ano.
+D) transferir os dados à ANPD.
+E) pedir a anulação do contrato de adesão.
+explicacao: O art. 42 prevê o dever de reparar o dano causado em violação à legislação de proteção de dados. O operador responde solidariamente quando descumprir a lei ou as instruções do controlador.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 46 — segurança
+dificuldade: 2
+enunciado: A LGPD determina que os agentes de tratamento adotem medidas de segurança, técnicas e administrativas, para proteger os dados contra
+A*) acessos indevidos e situações acidentais ou ilícitas.
+B) quaisquer pedidos de acesso feitos pelo próprio titular.
+C) a fiscalização feita pela ANPD.
+D) o compartilhamento previsto em lei.
+E) a prestação de contas ao titular.
+explicacao: O art. 46 impõe medidas aptas a proteger os dados de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou difusão.
+---
+assunto: LGPD e proteção de dados
+fundamento: Privacy by design
+dificuldade: 3
+enunciado: O conceito de privacidade desde a concepção (privacy by design) preconiza que a proteção de dados seja
+A) acrescentada ao produto só depois de um incidente de segurança.
+B) tratada por um contrato, e não por controles técnicos.
+C) aplicada apenas na fase de manutenção do sistema.
+D) restrita ao descarte dos dados.
+E*) incorporada ao projeto do produto desde o início.
+explicacao: A privacidade desde a concepção orienta incluir a proteção de dados na arquitetura e nos processos desde as primeiras fases, e não como remendo posterior.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 12.965/2014 — Marco Civil da Internet
+dificuldade: 3
+enunciado: Segundo o Marco Civil da Internet, o provedor de conexão à internet deve manter os registros de conexão pelo prazo de
+A) seis meses.
+B*) um ano.
+C) dois anos.
+D) três meses.
+E) cinco anos.
+explicacao: O art. 13 impõe ao administrador de sistema autônomo a guarda dos registros de conexão, sob sigilo, por um ano. Já o provedor de aplicações guarda os registros de acesso por seis meses (art. 15).
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 12.965/2014, art. 15
+dificuldade: 3
+enunciado: Segundo o Marco Civil da Internet, o provedor de aplicações de internet constituído como pessoa jurídica deve manter os registros de acesso a aplicações pelo prazo de
+A) um ano.
+B) dois anos.
+C*) seis meses.
+D) trinta dias.
+E) cinco anos.
+explicacao: O art. 15 fixa seis meses para o provedor de aplicações, em ambiente controlado e de segurança. O provedor de conexão guarda os registros por um ano (art. 13).
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 12.965/2014, art. 9º — neutralidade
+dificuldade: 2
+enunciado: O princípio da neutralidade da rede, no Marco Civil, determina que o responsável pela transmissão dos dados deve tratar os pacotes
+A*) de forma isonômica, sem distinção de conteúdo.
+B) com prioridade para os usuários que paguem mais.
+C) conforme o interesse comercial do provedor.
+D) com bloqueio dos conteúdos de concorrentes.
+E) em ordem de preferência definida pelo anunciante.
+explicacao: O art. 9º manda tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.
+---
+assunto: LGPD e proteção de dados
+fundamento: Código Penal, art. 154-A — invasão de dispositivo informático
+dificuldade: 3
+enunciado: A conduta de invadir dispositivo informático alheio, conectado ou não à rede, mediante violação indevida de mecanismo de segurança, para obter dados sem autorização, é tipificada no Código Penal como
+A) estelionato eletrônico qualificado.
+B) dano ao patrimônio público da União.
+C) falsidade ideológica documental.
+D*) invasão de dispositivo informático.
+E) receptação de dados pessoais.
+explicacao: O art. 154-A, introduzido pela Lei 12.737/2012 (Lei Carolina Dieckmann), tipifica a invasão de dispositivo informático alheio com o fim de obter, adulterar ou destruir dados, ou instalar vulnerabilidades.
+---
+assunto: Segurança da informação
+fundamento: ABNT NBR ISO/IEC 27001 — declaração de aplicabilidade
+dificuldade: 3
+enunciado: Na ISO/IEC 27001, a Declaração de Aplicabilidade (SoA) é o documento que
+A) registra os incidentes de segurança do ano.
+B) apresenta o orçamento da área de segurança.
+C) lista os colaboradores com acesso ao datacenter da empresa.
+D) substitui a política de segurança da informação.
+E*) relaciona os controles e justifica exclusões.
+explicacao: A SoA lista os controles necessários, com a justificativa de sua inclusão e a situação de implementação, e a justificativa das exclusões dos controles do anexo A.
+---
+assunto: Segurança da informação
+fundamento: ABNT NBR ISO/IEC 27002:2022 — estrutura
+dificuldade: 3
+enunciado: A edição de 2022 da ISO/IEC 27002 organiza os controles de segurança em quatro temas, que são
+A) pessoas, processos, tecnologia e fornecedores.
+B) prevenção, detecção, resposta e recuperação.
+C) estratégicos, táticos, operacionais e de apoio.
+D*) organizacionais, pessoas, físicos e tecnológicos.
+E) preventivos, corretivos, detectivos e dissuasivos.
+explicacao: A ISO/IEC 27002:2022 reúne 93 controles em quatro temas: organizacionais, pessoas, físicos e tecnológicos. A edição anterior tinha 114 controles, em 14 seções.
+---
+assunto: Segurança da informação
+fundamento: ISO/IEC 27005 — gestão de riscos
+dificuldade: 3
+enunciado: A norma ISO/IEC 27005 tem como foco
+A*) a gestão de riscos de segurança.
+B) a gestão de serviços de TI.
+C) a continuidade de negócios.
+D) o gerenciamento de projetos.
+E) a segurança em computação em nuvem.
+explicacao: A 27005 orienta o processo de gestão de riscos de segurança, e dá apoio à implementação da 27001. A 22301 trata da continuidade, e a 20000, da gestão de serviços.
+---
+assunto: Segurança da informação
+fundamento: Computação forense — cadeia de custódia
+dificuldade: 3
+enunciado: A cadeia de custódia de uma evidência digital tem como objetivo
+A) acelerar a cópia dos dados para o laboratório.
+B) apagar dados desnecessários à investigação.
+C*) documentar quem manuseou a evidência.
+D) substituir a perícia por análise automatizada.
+E) garantir a confidencialidade de dados pessoais do perito.
+explicacao: A cadeia de custódia registra a história cronológica da evidência, e demonstra sua integridade e autenticidade. Por exemplo, utiliza-se hash para comprovar que a cópia é idêntica ao original.
+---
+assunto: Segurança da informação
+fundamento: Computação forense — ordem de volatilidade
+dificuldade: 3
+enunciado: Na coleta de evidências digitais, a ordem de volatilidade recomenda coletar primeiro os dados
+A) gravados em mídia óptica de longa duração.
+B) arquivados em fitas magnéticas.
+C) de backups antigos e arquivados.
+D*) da memória e do estado do sistema.
+E) de discos já desligados e guardados.
+explicacao: Dados voláteis, como memória e conexões de rede, desaparecem ao desligar o equipamento. Por isso são coletados antes dos dados em disco e das mídias de armazenamento permanente.
+---
+assunto: Segurança da informação
+fundamento: Computação forense — imagem forense
+dificuldade: 3
+enunciado: Para preservar a integridade do disco examinado, a análise forense deve ser feita preferencialmente sobre
+A) o disco original, ligado ao computador do perito.
+B*) uma cópia bit a bit, verificada por hash.
+C) um arquivo compactado, sem verificação.
+D) uma cópia dos arquivos de usuário apenas.
+E) uma impressão da tela do computador.
+explicacao: A imagem forense é uma cópia bit a bit, com hash que prova a integridade, e o original é preservado, de preferência com bloqueador de escrita.
+---
+assunto: Segurança da informação
+fundamento: Continuidade de negócios — BIA
+dificuldade: 3
+enunciado: A análise de impacto nos negócios (BIA) tem como objetivo
+A) definir o orçamento anual de segurança.
+B) escolher o fornecedor de nuvem.
+C) mapear as ameaças externas à rede de dados.
+D*) identificar processos críticos e o impacto da interrupção.
+E) medir a satisfação dos usuários de TI.
+explicacao: A BIA identifica as funções críticas, os tempos máximos de interrupção toleráveis e as dependências, e subsidia as estratégias de continuidade e os valores de RTO e RPO.
+---
+assunto: Segurança da informação
+fundamento: Criptografia — modos de operação
+dificuldade: 3
+enunciado: Entre os modos de operação do AES, o que NÃO é recomendado, por revelar padrões do texto original, é o
+A) GCM.
+B) CBC.
+C) CTR.
+D*) ECB.
+E) CCM.
+explicacao: No modo ECB, blocos de texto idênticos geram blocos cifrados idênticos, o que revela padrões. Modos como CBC, CTR e GCM usam vetor de inicialização ou contador, e o GCM também autentica.
+---
+assunto: Segurança da informação
+fundamento: Criptografia — Diffie-Hellman
+dificuldade: 3
+enunciado: O protocolo Diffie-Hellman é utilizado para
+A) assinar documentos digitalmente com certificado.
+B) comprimir mensagens longas.
+C*) acordar uma chave secreta por canal inseguro.
+D) calcular o resumo de uma mensagem enviada.
+E) autenticar um usuário por biometria facial.
+explicacao: O Diffie-Hellman permite que duas partes cheguem a um segredo compartilhado sem transmiti-lo. Sem autenticação, é vulnerável ao ataque man-in-the-middle.
+---
+assunto: Segurança da informação
+fundamento: Criptografia — curvas elípticas
+dificuldade: 3
+enunciado: A criptografia de curvas elípticas (ECC) destaca-se por
+A) ser simétrica, com chaves de 128 bits.
+B) depender de chaves de 8.192 bits para ter segurança.
+C) ser usada apenas para geração de números aleatórios.
+D) dispensar o uso de chaves públicas.
+E*) oferecer a segurança do RSA com chaves menores.
+explicacao: A ECC é assimétrica e obtém o mesmo nível de segurança com chaves bem menores, o que reduz o custo de processamento e de armazenamento.
+---
+assunto: Segurança da informação
+fundamento: Controle de acesso — modelos
+dificuldade: 3
+enunciado: No modelo de controle de acesso obrigatório (MAC), a decisão de acesso é baseada
+A) na vontade do dono de cada arquivo ou pasta.
+B) na ordem cronológica dos acessos feitos.
+C*) em rótulos definidos pela política do sistema.
+D) na quantidade de acessos já realizados antes.
+E) na escolha livre de cada usuário do sistema.
+explicacao: No MAC, sujeitos e objetos têm rótulos, e o sistema aplica a política central. No DAC, o dono do recurso define o acesso.
+---
+assunto: Segurança da informação
+fundamento: Segurança de redes — DMZ
+dificuldade: 2
+enunciado: Uma zona desmilitarizada (DMZ) é uma rede
+A) isolada fisicamente, sem conexão com outras redes.
+B*) intermediária, com serviços expostos à internet.
+C) interna que guarda apenas dados confidenciais.
+D) de usuários externos que acessam por VPN.
+E) usada somente para backup dos servidores.
+explicacao: Servidores públicos, como web e e-mail, ficam na DMZ, e firewalls controlam o tráfego entre internet, DMZ e rede interna, o que limita o dano de uma invasão.
+---
+assunto: Segurança da informação
+fundamento: Segurança de redes — honeypot
+dificuldade: 3
+enunciado: Um honeypot é um sistema configurado para
+A) acelerar o acesso a sites muito visitados.
+B) cifrar o tráfego entre filiais da empresa.
+C) armazenar cópias de segurança de logs antigos.
+D*) atrair atacantes e registrar técnicas.
+E) filtrar mensagens indesejadas de e-mail pessoal.
+explicacao: O honeypot simula alvos vulneráveis, para observar e estudar ataques e desviar a atenção dos sistemas reais.
+---
+assunto: Segurança da informação
+fundamento: Segurança de aplicações — validação de entrada
+dificuldade: 2
+enunciado: Para prevenir ataques de injeção, a aplicação deve tratar toda entrada externa como
+A) confiável, se vier de usuário autenticado.
+B) confiável, se passar pelo HTTPS.
+C) confiável, se o formulário limitar o campo ao tamanho.
+D) segura, se o navegador a validou.
+E*) potencialmente maliciosa, validada no servidor.
+explicacao: A validação no cliente pode ser contornada, e portanto o servidor precisa validar e tratar a entrada, mesmo de usuários autenticados.
+---
+assunto: Segurança da informação
+fundamento: DevSecOps
+dificuldade: 3
+enunciado: A abordagem DevSecOps propõe
+A) executar testes de segurança só depois da entrega final.
+B) transferir toda a segurança a uma equipe isolada.
+C) eliminar as revisões de código para ganhar velocidade.
+D*) integrar a segurança a todo o ciclo de entrega.
+E) abrir mão de automação, por risco de falhas.
+explicacao: O DevSecOps incorpora segurança desde o projeto, com análise estática, verificação de dependências e testes automatizados no pipeline.

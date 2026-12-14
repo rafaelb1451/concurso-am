@@ -1,0 +1,397 @@
+# Lote 13 — Nuvem, IA, padrões de projeto e programação (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Computação em nuvem
+fundamento: NIST SP 800-145 — nuvem pública e privada
+dificuldade: 1
+enunciado: Na nuvem privada, a infraestrutura é
+A*) provisionada para uso exclusivo de uma única organização.
+B) aberta ao público em geral, sem controle de acesso.
+C) compartilhada por qualquer cliente de um provedor comercial.
+D) distribuída apenas entre provedores de países diferentes.
+E) disponível somente por meio de aplicativos de celular.
+explicacao: Na nuvem privada, o uso é exclusivo de uma organização, com várias unidades consumidoras, e pode ser operada pela própria organização ou por terceiros. Na pública, a infraestrutura é aberta ao público.
+---
+assunto: Computação em nuvem
+fundamento: Nuvem — armazenamento de objetos
+dificuldade: 2
+enunciado: O armazenamento de objetos em nuvem, como o Amazon S3, é adequado para
+A) executar sistemas operacionais como disco de boot.
+B) substituir bancos de dados transacionais de baixa latência.
+C) montar um volume de blocos para uma máquina virtual.
+D*) guardar grandes volumes de arquivos acessados por API.
+E) executar processos de computação em lote.
+explicacao: O armazenamento de objetos guarda arquivos com metadados em buckets, acessados por API HTTP, com alta durabilidade e escalabilidade. Volumes de blocos servem a discos de máquinas virtuais.
+---
+assunto: Computação em nuvem
+fundamento: Nuvem — computação sem servidor
+dificuldade: 3
+enunciado: Na computação sem servidor (serverless), como em funções sob demanda, o desenvolvedor
+A) administra o sistema operacional de cada servidor.
+B*) executa código sem gerenciar servidores, pagando pelo uso.
+C) precisa dimensionar as máquinas antes de qualquer execução.
+D) mantém os servidores ligados continuamente, mesmo sem uso.
+E) dispensa o código, pois a plataforma escreve o programa.
+explicacao: No modelo serverless, o provedor cuida do provisionamento e do escalonamento, e o cliente paga pelo tempo de execução ou pelo número de chamadas.
+---
+assunto: Computação em nuvem
+fundamento: Nuvem — escalabilidade
+dificuldade: 3
+enunciado: A escalabilidade horizontal consiste em
+A) trocar a máquina por outra com mais memória e CPU.
+B) reduzir o consumo de energia dos servidores.
+C*) acrescentar instâncias para dividir a carga.
+D) reescrever o sistema em outra linguagem.
+E) aumentar o tamanho do disco de um servidor.
+explicacao: A escala horizontal adiciona nós, o que exige balanceamento de carga, e a vertical aumenta os recursos de uma única máquina.
+---
+assunto: Computação em nuvem
+fundamento: Nuvem — regiões e zonas de disponibilidade
+dificuldade: 3
+enunciado: Em um provedor de nuvem, as zonas de disponibilidade existem para
+A) cobrar tarifas diferentes por país.
+B) limitar o número de usuários por conta.
+C) impedir o uso de balanceadores de carga.
+D*) tolerar a falha de um datacenter.
+E) armazenar somente cópias de segurança.
+explicacao: Cada região tem zonas isoladas, com energia e rede independentes, e distribuir as instâncias entre elas aumenta a disponibilidade.
+---
+assunto: Computação em nuvem
+fundamento: Nuvem — modelo de custos
+dificuldade: 2
+enunciado: No modelo de pagamento por uso, típico da nuvem, a organização
+A) paga uma taxa fixa, independentemente do consumo.
+B) compra antecipadamente todos os equipamentos.
+C) negocia um contrato único por cinco anos.
+D) paga apenas pela instalação, sem custos recorrentes.
+E*) paga conforme os recursos que efetivamente consome.
+explicacao: O pagamento por uso converte custos de capital em despesas operacionais, e permite ajustar os gastos à demanda.
+---
+assunto: Computação em nuvem
+fundamento: Computação em nuvem — lock-in
+dificuldade: 3
+enunciado: O risco conhecido como aprisionamento tecnológico (vendor lock-in) refere-se à
+A) perda de dados por falha de energia.
+B) lentidão de acesso por distância geográfica.
+C) invasão do provedor por atacantes externos.
+D*) dificuldade de migrar para outro provedor.
+E) falta de acesso à internet nos escritórios.
+explicacao: O uso de serviços proprietários pode tornar custosa a migração. Padrões abertos, contêineres e arquiteturas portáveis reduzem o risco.
+---
+assunto: Computação em nuvem
+fundamento: Computação em nuvem — contratação pela administração
+dificuldade: 3
+enunciado: Ao contratar serviços de nuvem, o órgão público deve atentar, entre outros pontos, à
+A*) localização dos dados e à proteção de dados pessoais.
+B) escolha da cor do painel de gerenciamento.
+C) quantidade de e-mails promocionais enviados.
+D) preferência do provedor por determinada linguagem de programação.
+E) cor dos equipamentos do datacenter.
+explicacao: A contratação deve considerar segurança, soberania e localização dos dados, conformidade com a LGPD, cláusulas de saída e continuidade do serviço.
+---
+assunto: Inteligência artificial
+fundamento: IA generativa — modelos de linguagem
+dificuldade: 2
+enunciado: Os grandes modelos de linguagem (LLMs) são treinados, em essência, para
+A) executar apenas consultas SQL em bancos relacionais.
+B*) prever o próximo trecho do texto.
+C) substituir o sistema operacional dos servidores.
+D) cifrar dados com chaves assimétricas.
+E) classificar apenas imagens de satélite.
+explicacao: Os LLMs aprendem padrões estatísticos da linguagem em grandes volumes de texto, e geram texto continuando o contexto. Por isso podem produzir afirmações incorretas, as chamadas alucinações.
+---
+assunto: Inteligência artificial
+fundamento: IA generativa — alucinação
+dificuldade: 2
+enunciado: No contexto de modelos de linguagem, a alucinação é a
+A) técnica de compactação do modelo para uso em celulares.
+B) falha de hardware que interrompe o treinamento.
+C*) geração de informação plausível, mas falsa.
+D) tradução automática entre dois idiomas.
+E) criptografia do texto gerado pelo modelo.
+explicacao: O modelo pode produzir respostas fluentes, mas incorretas, e por isso é necessário verificar as informações em fontes confiáveis.
+---
+assunto: Inteligência artificial
+fundamento: IA — viés algorítmico
+dificuldade: 2
+enunciado: O viés algorítmico em sistemas de IA decorre, com frequência,
+A) da velocidade do processador usado no treinamento.
+B) do tamanho da tela do dispositivo do usuário.
+C) do idioma em que o código-fonte foi comentado.
+D*) de dados de treino enviesados.
+E) da cor da interface do sistema.
+explicacao: Modelos reproduzem padrões presentes nos dados, e dados históricos enviesados podem gerar discriminação. Por isso a auditoria e a diversidade dos dados são importantes.
+---
+assunto: Inteligência artificial
+fundamento: IA — engenharia de prompt
+dificuldade: 2
+enunciado: A engenharia de prompt consiste em
+A) reescrever a arquitetura interna do modelo.
+B) treinar o modelo do zero com novos dados.
+C) trocar o hardware usado na inferência.
+D) criptografar o histórico de conversas.
+E*) elaborar instruções para orientar o modelo.
+explicacao: Instruções claras, exemplos e restrições de formato melhoram a qualidade das respostas, sem alterar os parâmetros do modelo.
+---
+assunto: Inteligência artificial
+fundamento: IA — RAG
+dificuldade: 3
+enunciado: Na técnica de geração aumentada por recuperação (RAG), o sistema
+A) apaga os documentos após cada pergunta.
+B) dispensa por completo o uso de um modelo de linguagem.
+C*) busca trechos de uma base e os dá ao modelo.
+D) treina o modelo novamente a cada consulta.
+E) substitui o banco de dados por uma planilha.
+explicacao: O RAG recupera informações relevantes, em geral com busca vetorial, e as inclui no prompt, o que reduz alucinações e permite usar dados atualizados ou privados.
+---
+assunto: Inteligência artificial
+fundamento: IA — aprendizado por reforço
+dificuldade: 3
+enunciado: No aprendizado por reforço, o agente aprende
+A) a partir de exemplos rotulados, apenas.
+B) apenas agrupando dados sem rótulos.
+C) por memorização de todo o conjunto de dados.
+D*) por tentativa e erro, com recompensas.
+E) por regras escritas manualmente.
+explicacao: O agente interage com o ambiente, recebe recompensas e ajusta a política de ações para maximizá-las.
+---
+assunto: Inteligência artificial
+fundamento: IA — validação cruzada
+dificuldade: 3
+enunciado: A validação cruzada (k-fold) é usada para
+A) criptografar o conjunto de dados.
+B) aumentar o tamanho da base com dados falsos.
+C) remover os atributos categóricos.
+D) compactar o modelo.
+E*) estimar o desempenho em dados novos.
+explicacao: O conjunto é dividido em k partes, e o modelo é treinado e testado em rodadas alternadas. O resultado dá estimativa mais robusta de generalização.
+---
+assunto: Inteligência artificial
+fundamento: IA — árvores de decisão
+dificuldade: 2
+enunciado: Uma vantagem das árvores de decisão em relação a redes neurais profundas é, em geral,
+A) a maior capacidade em reconhecer imagens complexas.
+B) o uso obrigatório de GPUs.
+C) a necessidade de muitos milhões de exemplos.
+D*) a facilidade de interpretar as regras da decisão.
+E) a impossibilidade de sobreajuste.
+explicacao: As árvores produzem regras do tipo se-então, legíveis por pessoas. Podem sofrer sobreajuste, e métodos como poda e florestas aleatórias ajudam a mitigá-lo.
+---
+assunto: Inteligência artificial
+fundamento: IA — processamento de linguagem natural
+dificuldade: 2
+enunciado: O processamento de linguagem natural (PLN) trata de
+A) criar circuitos eletrônicos para redes locais.
+B) projetar bancos de dados distribuídos.
+C) comprimir vídeos para transmissão.
+D) detectar falhas em cabos de fibra óptica.
+E*) permitir que máquinas tratem a linguagem humana.
+explicacao: O PLN abrange tarefas como tradução, análise de sentimento, resumo e reconhecimento de entidades.
+---
+assunto: Engenharia de software
+fundamento: Padrões de projeto — Strategy
+dificuldade: 3
+enunciado: O padrão Strategy permite
+A) garantir a existência de uma única instância.
+B*) trocar o algoritmo de um objeto em execução.
+C) acrescentar responsabilidades a um objeto.
+D) fornecer uma interface simplificada para subsistemas.
+E) converter a interface de uma classe em outra.
+explicacao: O Strategy encapsula uma família de algoritmos em classes intercambiáveis. As demais opções correspondem a Singleton, Decorator, Facade e Adapter.
+---
+assunto: Engenharia de software
+fundamento: Padrões de projeto — Adapter
+dificuldade: 3
+enunciado: O padrão Adapter tem como finalidade
+A) criar objetos sem conhecer sua classe concreta.
+B) notificar observadores sobre mudanças de estado.
+C*) fazer classes de interfaces incompatíveis cooperarem.
+D) restringir o acesso a um objeto por meio de um substituto.
+E) definir o esqueleto de um algoritmo em uma superclasse.
+explicacao: O Adapter converte a interface de uma classe na interface esperada pelo cliente, e é usado para integrar código legado ou bibliotecas de terceiros.
+---
+assunto: Engenharia de software
+fundamento: Padrões de projeto — Facade
+dificuldade: 3
+enunciado: O padrão Facade fornece
+A) uma única instância global da classe.
+B) um mecanismo para desfazer operações.
+C) uma cópia profunda de objetos complexos.
+D*) uma interface simples para subsistemas.
+E) uma forma de percorrer coleções sem expor sua estrutura.
+explicacao: O Facade oculta a complexidade dos subsistemas atrás de uma interface única. O padrão que percorre coleções sem expor sua estrutura é o Iterator.
+---
+assunto: Engenharia de software
+fundamento: Padrões de projeto — Template Method
+dificuldade: 3
+enunciado: O padrão Template Method define
+A*) o esqueleto de um algoritmo, com passos nas subclasses.
+B) uma família de objetos relacionados sem classes concretas.
+C) um objeto que centraliza a comunicação entre vários objetos.
+D) uma cadeia de objetos que tratam uma requisição.
+E) um modo de salvar e restaurar o estado de um objeto.
+explicacao: A superclasse define a sequência de passos, e as subclasses implementam os passos variáveis, o que promove reutilização e controle do fluxo.
+---
+assunto: Engenharia de software
+fundamento: Padrões de projeto — categorias GoF
+dificuldade: 3
+enunciado: Entre os padrões abaixo, o classificado como padrão de criação é o
+A) Adapter.
+B) Observer.
+C*) Builder.
+D) Decorator.
+E) Strategy.
+explicacao: Builder, Singleton, Factory Method, Abstract Factory e Prototype são de criação. Adapter e Decorator são estruturais, e Observer e Strategy são comportamentais.
+---
+assunto: Engenharia de software
+fundamento: Domain-Driven Design
+dificuldade: 3
+enunciado: No Domain-Driven Design, o contexto delimitado (bounded context) é
+A) um servidor dedicado a cada microsserviço.
+B) a lista de classes de um pacote qualquer.
+C) o conjunto de testes de integração do sistema.
+D*) a fronteira em que um modelo de domínio tem significado.
+E) o banco de dados corporativo do órgão.
+explicacao: Cada contexto delimitado tem seu modelo e sua linguagem ubíqua. Termos iguais podem ter significados diferentes em contextos distintos.
+---
+assunto: Engenharia de software
+fundamento: Código limpo — boas práticas
+dificuldade: 2
+enunciado: Uma boa prática de código limpo é
+A) usar nomes curtos e sem significado, para economizar espaço.
+B) concentrar toda a lógica em uma função extensa.
+C) copiar e colar trechos, para ganhar velocidade.
+D*) manter funções pequenas, com uma única responsabilidade.
+E) dispensar a escrita de testes automatizados.
+explicacao: Funções coesas, nomes expressivos e ausência de duplicação (DRY) facilitam a leitura, os testes e a manutenção.
+---
+assunto: Engenharia de software
+fundamento: Débito técnico
+dificuldade: 2
+enunciado: O conceito de débito técnico refere-se
+A) ao valor devido a fornecedores de software.
+B) ao custo de licenciamento de ferramentas de desenvolvimento.
+C*) ao custo futuro de retrabalho por soluções rápidas.
+D) ao imposto cobrado sobre a venda de sistemas.
+E) ao orçamento reservado para treinamento da equipe.
+explicacao: Atalhos no projeto ou no código geram custo de manutenção maior depois, como juros. A refatoração e os testes ajudam a pagar o débito.
+---
+assunto: Engenharia de software
+fundamento: Revisão de código
+dificuldade: 2
+enunciado: A revisão de código por pares (code review) contribui principalmente para
+A) eliminar a necessidade de testes automatizados.
+B) reduzir o tamanho do código-fonte, sempre.
+C) aumentar o tempo de resposta do sistema.
+D) substituir a documentação do projeto.
+E*) achar defeitos cedo e compartilhar conhecimento.
+explicacao: A revisão melhora a qualidade e a aderência a padrões, além de disseminar conhecimento. Complementa os testes, sem substituí-los.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Python — compreensão de listas
+dificuldade: 2
+enunciado: Em Python, a expressão [x * 2 for x in [1, 2, 3]] resulta em
+A) [1, 2, 3].
+B) [1, 4, 9].
+C*) [2, 4, 6].
+D) [3, 6, 9].
+E) 12.
+explicacao: A compreensão de lista aplica a expressão a cada elemento e devolve uma nova lista, que aqui é [2, 4, 6].
+---
+assunto: Programação e desenvolvimento web
+fundamento: Python — dicionários
+dificuldade: 2
+enunciado: Em Python, dado d = {"a": 1, "b": 2}, a expressão d["b"] retorna
+A) "b".
+B) 1.
+C) {"b": 2}.
+D*) 2.
+E) um erro, pois a chave não existe.
+explicacao: O dicionário associa chaves a valores, e d["b"] devolve o valor associado à chave "b", ou seja, 2.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Python — fatiamento
+dificuldade: 3
+enunciado: Em Python, dada a lista x = [10, 20, 30, 40, 50], a expressão x[1:3] retorna
+A) [10, 20, 30].
+B) [20, 30, 40].
+C) [10, 20].
+D*) [20, 30].
+E) [30, 40].
+explicacao: O fatiamento inclui o índice inicial e exclui o final: posições 1 e 2, ou seja, 20 e 30.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Python — mutabilidade
+dificuldade: 3
+enunciado: Em Python, ao executar a = [1, 2]; b = a; b.append(3), o valor de a será
+A) [1, 2], pois b é uma cópia independente.
+B) [3], pois a foi sobrescrita.
+C) um erro, pois listas não podem ser atribuídas a variáveis.
+D) [1, 2, 3, 3], pois há duas operações.
+E*) [1, 2, 3], pois a e b são a mesma lista.
+explicacao: A atribuição copia a referência, e não a lista. Para uma cópia independente, usa-se a.copy() ou list(a).
+---
+assunto: Programação e desenvolvimento web
+fundamento: JavaScript — tipos e igualdade
+dificuldade: 3
+enunciado: Em JavaScript, a expressão typeof null retorna
+A) "null".
+B) "undefined".
+C) "number".
+D*) "object".
+E) "string".
+explicacao: O resultado "object" é uma peculiaridade histórica da linguagem. Para testar nulo, usa-se a comparação com null.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JavaScript — arrow functions
+dificuldade: 2
+enunciado: Em JavaScript, a função de seta (x) => x * 3, ao receber 4, retorna
+A) 7.
+B) 34.
+C) 43.
+D) 4.
+E*) 12.
+explicacao: A função multiplica o argumento por 3, e 4 × 3 = 12.
+---
+assunto: Programação e desenvolvimento web
+fundamento: SQL — injeção versus consultas parametrizadas
+dificuldade: 2
+enunciado: Em Java, a interface PreparedStatement é recomendada, entre outras razões, porque
+A) dispensa a conexão com o banco de dados.
+B) elimina a necessidade de transações.
+C*) separa o SQL dos valores e previne injeção.
+D) executa as consultas sempre em memória.
+E) cifra todos os dados armazenados.
+explicacao: Os parâmetros são enviados separadamente do texto SQL, o que impede que a entrada do usuário altere a estrutura do comando.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — JVM
+dificuldade: 2
+enunciado: O bytecode gerado pelo compilador Java é executado
+A) diretamente pelo processador, sem camadas intermediárias.
+B*) pela máquina virtual Java (JVM).
+C) pelo navegador, exclusivamente.
+D) por um banco de dados relacional.
+E) apenas em sistemas operacionais da Microsoft.
+explicacao: O Java compila o código-fonte para bytecode, executado pela JVM, o que permite portabilidade entre plataformas.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — coletor de lixo
+dificuldade: 2
+enunciado: O coletor de lixo (garbage collector) da JVM tem como função
+A) compilar o código-fonte para bytecode.
+B) apagar arquivos temporários do disco.
+C) cifrar objetos armazenados na memória.
+D) encerrar threads inativas do sistema.
+E*) liberar a memória de objetos sem referência.
+explicacao: O GC recupera automaticamente a memória de objetos inacessíveis, o que reduz vazamentos, embora não os elimine por completo.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — String e StringBuilder
+dificuldade: 3
+enunciado: Em Java, as instâncias da classe String
+A) podem ser alteradas por meio de seus métodos.
+B) só aceitam caracteres ASCII.
+C) são sempre armazenadas na pilha de execução.
+D*) são imutáveis.
+E) não podem ser comparadas com equals.
+explicacao: Uma String não muda após a criação, e operações como concatenação geram novos objetos. Para muitas alterações, usa-se o StringBuilder.

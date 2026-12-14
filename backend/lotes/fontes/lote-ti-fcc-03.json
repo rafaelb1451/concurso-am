@@ -1,0 +1,876 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — categorias de comandos",
+    "dificuldade": 1,
+    "enunciado": "Em SQL, os comandos CREATE, ALTER e DROP pertencem à linguagem de",
+    "alternativas": [
+      "definição de dados (DDL).",
+      "manipulação de dados (DML).",
+      "controle de dados (DCL).",
+      "controle de transações (TCL).",
+      "consulta de dados (DQL), exclusivamente."
+    ],
+    "correta": 0,
+    "explicacao": "CREATE, ALTER e DROP definem e alteram a estrutura dos objetos do banco, e por isso são DDL. INSERT, UPDATE e DELETE são DML, GRANT e REVOKE são DCL e COMMIT e ROLLBACK são TCL.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — categorias de comandos",
+    "dificuldade": 1,
+    "enunciado": "Os comandos GRANT e REVOKE, utilizados para conceder e retirar privilégios de usuários, pertencem à linguagem",
+    "alternativas": [
+      "de definição de dados (DDL).",
+      "de manipulação de dados (DML).",
+      "de controle de transações (TCL).",
+      "de consulta de dados (DQL).",
+      "de controle de dados (DCL)."
+    ],
+    "correta": 4,
+    "explicacao": "GRANT e REVOKE tratam de permissões e compõem a DCL. DDL define estruturas, DML altera dados e TCL controla transações.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — funções de agregação",
+    "dificuldade": 2,
+    "enunciado": "Na tabela PEDIDO, a coluna VALOR possui 10 linhas, e 2 delas contêm NULL. A consulta SELECT COUNT(VALOR) FROM PEDIDO retorna",
+    "alternativas": [
+      "10, pois conta todas as linhas.",
+      "2, pois conta apenas os nulos.",
+      "0, pois há valores nulos na coluna.",
+      "8, pois ignora valores nulos.",
+      "um erro, pois COUNT não aceita coluna."
+    ],
+    "correta": 3,
+    "explicacao": "COUNT(coluna) conta apenas valores não nulos, e por isso retorna 8. Para contar todas as linhas usa-se COUNT(*).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — subconsultas",
+    "dificuldade": 2,
+    "enunciado": "Considere a consulta SELECT nome FROM servidor WHERE salario > (SELECT AVG(salario) FROM servidor). Ela retorna os nomes dos servidores cujo salário é",
+    "alternativas": [
+      "igual à média dos salários.",
+      "menor que a média dos salários.",
+      "maior que a média dos salários.",
+      "o maior da tabela.",
+      "distinto de todos os demais."
+    ],
+    "correta": 2,
+    "explicacao": "A subconsulta calcula a média salarial, e a consulta externa filtra quem recebe mais que ela. A subconsulta retorna um único valor, por isso pode ser comparada com o operador de maioria.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — DELETE e TRUNCATE",
+    "dificuldade": 3,
+    "enunciado": "Em SGBDs relacionais, a diferença entre DELETE sem cláusula WHERE e TRUNCATE TABLE é que o",
+    "alternativas": [
+      "DELETE é comando DDL, e o TRUNCATE é comando DML.",
+      "DELETE é DML e aceita WHERE; o TRUNCATE esvazia a tabela, sem filtro.",
+      "TRUNCATE aceita cláusula WHERE, e o DELETE não aceita.",
+      "TRUNCATE remove a estrutura da tabela, e o DELETE mantém as linhas dela.",
+      "DELETE só funciona em tabelas sem índices."
+    ],
+    "correta": 1,
+    "explicacao": "O DELETE é comando DML, aceita WHERE e permite desfazer a operação pela transação. O TRUNCATE esvazia a tabela inteira, sem filtro, e em geral com menos registro em log. Já o DROP é que remove a estrutura.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — GROUP BY",
+    "dificuldade": 2,
+    "enunciado": "A consulta SELECT setor, COUNT(*) FROM servidor GROUP BY setor retorna",
+    "alternativas": [
+      "uma única linha com o total de servidores.",
+      "uma linha para cada servidor, com o setor dele.",
+      "uma linha por setor, com a quantidade de servidores.",
+      "apenas os setores sem servidores.",
+      "um erro, pois falta a cláusula HAVING."
+    ],
+    "correta": 2,
+    "explicacao": "O GROUP BY forma um grupo para cada valor de setor, e COUNT(*) conta as linhas de cada grupo. HAVING é opcional e serve para filtrar grupos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — operadores de conjunto",
+    "dificuldade": 2,
+    "enunciado": "Entre os operadores de conjunto do SQL, aquele que une os resultados de duas consultas e elimina as linhas duplicadas é o",
+    "alternativas": [
+      "UNION.",
+      "UNION ALL.",
+      "INTERSECT.",
+      "EXCEPT.",
+      "JOIN."
+    ],
+    "correta": 0,
+    "explicacao": "UNION combina os resultados e remove duplicatas, enquanto UNION ALL mantém todas. INTERSECT retorna as linhas comuns e EXCEPT as que estão só na primeira consulta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — valores nulos",
+    "dificuldade": 2,
+    "enunciado": "Para testar se uma coluna possui valor nulo, a condição correta em SQL é",
+    "alternativas": [
+      "coluna = NULL.",
+      "coluna == NULL.",
+      "coluna LIKE NULL.",
+      "coluna IN NULL.",
+      "coluna IS NULL."
+    ],
+    "correta": 4,
+    "explicacao": "NULL representa valor desconhecido, e comparações com os operadores de igualdade resultam em desconhecido. O teste correto usa IS NULL ou IS NOT NULL.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SQL — LIKE",
+    "dificuldade": 1,
+    "enunciado": "A condição nome LIKE 'Ma%' seleciona os registros cujo nome",
+    "alternativas": [
+      "termina com as letras Ma.",
+      "contém as letras Ma em qualquer posição.",
+      "tem exatamente duas letras.",
+      "começa com as letras Ma.",
+      "é diferente de Ma."
+    ],
+    "correta": 3,
+    "explicacao": "O curinga % substitui qualquer sequência de caracteres. Como aparece depois de Ma, o padrão casa nomes que começam com Ma.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Procedimentos armazenados e gatilhos",
+    "dificuldade": 2,
+    "enunciado": "Um gatilho (trigger) em um banco de dados é um objeto que",
+    "alternativas": [
+      "precisa ser chamado manualmente pelo usuário a cada operação.",
+      "dispara sozinho ao ocorrer um evento, como INSERT ou UPDATE.",
+      "apenas guarda uma consulta para uso posterior como tabela virtual.",
+      "cria cópias de segurança periódicas das tabelas.",
+      "substitui o controle de transações do SGBD."
+    ],
+    "correta": 1,
+    "explicacao": "O trigger dispara sozinho ao ocorrer o evento associado à tabela, e serve para auditoria e regras de integridade. A tabela virtual definida por consulta é a visão, e a rotina chamada explicitamente é o procedimento armazenado.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelagem — cardinalidade",
+    "dificuldade": 2,
+    "enunciado": "No modelo entidade-relacionamento, um aluno pode se matricular em várias disciplinas, e cada disciplina pode ter vários alunos. A cardinalidade do relacionamento entre as entidades é",
+    "alternativas": [
+      "um para um.",
+      "um para muitos.",
+      "muitos para muitos.",
+      "muitos para um.",
+      "zero para um."
+    ],
+    "correta": 2,
+    "explicacao": "Há vários de cada lado, então o relacionamento é N:N. No modelo relacional, ele é implementado por uma tabela associativa que guarda as chaves das duas entidades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelagem — tabela associativa",
+    "dificuldade": 2,
+    "enunciado": "Ao converter um relacionamento muitos para muitos do modelo conceitual para o modelo relacional, é necessário",
+    "alternativas": [
+      "incluir a chave de uma entidade na outra, sem criar tabelas.",
+      "criar tabela associativa com as chaves das duas entidades.",
+      "eliminar uma das duas entidades que se relacionam.",
+      "transformar o relacionamento em um atributo multivalorado.",
+      "usar uma visão no lugar das tabelas originais."
+    ],
+    "correta": 1,
+    "explicacao": "O modelo relacional não representa N:N diretamente. A tabela associativa guarda chaves estrangeiras das duas entidades e, se preciso, atributos do relacionamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Normalização — terceira forma normal",
+    "dificuldade": 3,
+    "enunciado": "Em uma tabela FUNCIONARIO(matricula, nome, cod_depto, nome_depto), o atributo nome_depto depende de cod_depto, que depende de matricula. Essa tabela descumpre a",
+    "alternativas": [
+      "primeira forma normal, por ter mais de uma coluna.",
+      "segunda forma normal, por ter chave composta.",
+      "primeira forma normal, por não ter chave primária.",
+      "quarta forma normal, por haver dependência multivalorada.",
+      "terceira forma normal, por haver dependência transitiva."
+    ],
+    "correta": 4,
+    "explicacao": "A chave é simples, então não há dependência parcial. Como nome_depto depende de cod_depto, atributo não chave, existe dependência transitiva, o que viola a 3FN. A solução é criar a tabela DEPARTAMENTO.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Transações — níveis de isolamento",
+    "dificuldade": 3,
+    "enunciado": "A leitura suja (dirty read) ocorre quando uma transação",
+    "alternativas": [
+      "lê dados confirmados por outra transação antes do término.",
+      "bloqueia a tabela inteira durante toda a leitura.",
+      "lê o mesmo dado duas vezes e obtém sempre o mesmo valor.",
+      "lê dados alterados por outra transação não confirmada.",
+      "executa um COMMIT sem alterações pendentes."
+    ],
+    "correta": 3,
+    "explicacao": "Na leitura suja, a transação vê alterações ainda não confirmadas, que podem ser desfeitas por ROLLBACK. O nível de isolamento READ COMMITTED, ou superior, impede esse fenômeno.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Controle de concorrência — bloqueios",
+    "dificuldade": 2,
+    "enunciado": "Em um bloqueio compartilhado (shared lock) sobre um dado, outras transações",
+    "alternativas": [
+      "podem também ler o dado, mas não gravar nele.",
+      "podem ler e gravar o dado simultaneamente.",
+      "ficam impedidas de ler, mas podem gravar.",
+      "são encerradas automaticamente.",
+      "só podem acessá-lo após o COMMIT, mesmo para leitura."
+    ],
+    "correta": 0,
+    "explicacao": "O bloqueio compartilhado permite várias leituras simultâneas e impede escritas. O bloqueio exclusivo impede qualquer outro acesso, o que protege a gravação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backup de banco de dados",
+    "dificuldade": 2,
+    "enunciado": "O backup incremental de um banco de dados copia",
+    "alternativas": [
+      "os dados alterados desde a última cópia de qualquer tipo.",
+      "todos os dados do banco, sempre.",
+      "somente a estrutura das tabelas, sem os dados.",
+      "os dados alterados desde o último backup completo, só.",
+      "os índices e as visões, sem os dados."
+    ],
+    "correta": 0,
+    "explicacao": "O incremental guarda o que mudou desde a última cópia de qualquer tipo, e por isso é rápido e pequeno, mas exige a cadeia completa para restaurar. O diferencial copia o que mudou desde o último completo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backup de banco de dados",
+    "dificuldade": 2,
+    "enunciado": "O backup diferencial copia",
+    "alternativas": [
+      "todos os dados, em cada execução.",
+      "os dados alterados desde o último backup completo.",
+      "os dados alterados desde o último backup incremental.",
+      "somente os dados excluídos.",
+      "apenas o log de transações."
+    ],
+    "correta": 1,
+    "explicacao": "O diferencial acumula tudo que mudou desde o último completo, e a restauração usa o completo mais o último diferencial. O incremental guarda só as mudanças desde a cópia anterior.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Replicação e alta disponibilidade",
+    "dificuldade": 2,
+    "enunciado": "Em um esquema de replicação mestre-escravo (primário-réplica), a prática comum é",
+    "alternativas": [
+      "gravar em todas as réplicas e ler apenas do mestre.",
+      "não existir cópia dos dados entre os servidores.",
+      "gravar somente nas réplicas, para proteger o primário.",
+      "gravar no primário e ler das réplicas.",
+      "trocar a função dos nós a cada consulta feita."
+    ],
+    "correta": 3,
+    "explicacao": "As escritas vão para o primário, que propaga as alterações às réplicas. As leituras podem ser distribuídas entre elas, o que alivia a carga e melhora a disponibilidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Teorema CAP",
+    "dificuldade": 3,
+    "enunciado": "Segundo o teorema CAP, em um sistema distribuído sujeito a partição de rede é possível garantir, ao mesmo tempo, apenas",
+    "alternativas": [
+      "consistência e disponibilidade, sempre ambas.",
+      "consistência, disponibilidade e tolerância a partições, todas ao mesmo tempo.",
+      "disponibilidade e tolerância a partições, sem nenhuma escolha possível.",
+      "nenhuma das propriedades, pois todas ficam comprometidas.",
+      "consistência ou disponibilidade, escolhendo-se uma delas durante a partição."
+    ],
+    "correta": 4,
+    "explicacao": "Quando há partição, o sistema precisa escolher entre manter a consistência, recusando requisições, ou manter a disponibilidade, aceitando divergência temporária. Não é possível ter as três garantias plenas ao mesmo tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Álgebra relacional",
+    "dificuldade": 3,
+    "enunciado": "Na álgebra relacional, a operação que seleciona um subconjunto das colunas de uma relação, eliminando duplicatas, é a",
+    "alternativas": [
+      "seleção.",
+      "junção.",
+      "projeção.",
+      "união.",
+      "diferença."
+    ],
+    "correta": 2,
+    "explicacao": "A projeção (π) escolhe atributos. A seleção (σ) escolhe linhas conforme uma condição, a junção combina relações, a união reúne tuplas e a diferença retorna as tuplas só da primeira.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelagem dimensional — esquema estrela",
+    "dificuldade": 2,
+    "enunciado": "No esquema estrela de um data warehouse, a tabela central, que armazena as medidas numéricas e as chaves das dimensões, é a tabela",
+    "alternativas": [
+      "dimensão.",
+      "de domínio.",
+      "de log.",
+      "fato.",
+      "temporária."
+    ],
+    "correta": 3,
+    "explicacao": "A tabela fato guarda as métricas, como valor e quantidade, e referencia as dimensões, como tempo, produto e local, que dão o contexto da análise.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "OLAP — operações",
+    "dificuldade": 2,
+    "enunciado": "Em OLAP, a operação que permite navegar de uma visão resumida para uma visão mais detalhada dos dados, como de ano para mês, é o",
+    "alternativas": [
+      "roll-up.",
+      "slice.",
+      "drill-down.",
+      "pivot.",
+      "dice."
+    ],
+    "correta": 2,
+    "explicacao": "O drill-down detalha os dados descendo na hierarquia. O roll-up faz o caminho inverso, agregando. Slice fixa um valor de uma dimensão, dice seleciona um subcubo e pivot gira os eixos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Data mart",
+    "dificuldade": 2,
+    "enunciado": "Em data warehousing, um data mart é",
+    "alternativas": [
+      "um conjunto de tabelas temporárias de um sistema transacional.",
+      "um sistema de gerenciamento de arquivos na nuvem.",
+      "uma cópia de segurança diária do banco de dados operacional.",
+      "uma ferramenta de edição de planilhas.",
+      "um repositório de um assunto, em geral parte do data warehouse."
+    ],
+    "correta": 4,
+    "explicacao": "O data mart atende a um departamento ou tema, como vendas ou recursos humanos, e pode ser derivado do data warehouse corporativo ou construído de forma independente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Dimensões de variação lenta",
+    "dificuldade": 3,
+    "enunciado": "Em um data warehouse, a técnica que preserva o histórico de uma dimensão ao registrar uma nova linha a cada alteração de atributo é a dimensão de variação lenta do",
+    "alternativas": [
+      "tipo 1, que sobrescreve o valor antigo.",
+      "tipo 2, que insere nova linha e mantém a antiga.",
+      "tipo 0, que impede qualquer mudança no atributo.",
+      "tipo 5, que remove todo o histórico.",
+      "tipo 4, que apaga a linha antiga sempre."
+    ],
+    "correta": 1,
+    "explicacao": "No tipo 2 cada mudança gera uma nova linha, em geral com datas de vigência, e o histórico é preservado. No tipo 1 o valor é sobrescrito e o histórico se perde.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Business Intelligence e data warehouse",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Data lake",
+    "dificuldade": 2,
+    "enunciado": "Em comparação com um data warehouse, um data lake caracteriza-se por",
+    "alternativas": [
+      "guardar dados brutos, estruturados ou não.",
+      "armazenar apenas dados estruturados e já transformados antes.",
+      "exigir esquema definido antes de qualquer carga de dados.",
+      "servir somente a relatórios financeiros padronizados.",
+      "não permitir análises avançadas ou aprendizado de máquina."
+    ],
+    "correta": 0,
+    "explicacao": "O data lake recebe dados brutos de várias fontes e aplica o esquema na leitura (schema-on-read). O data warehouse armazena dados tratados e com esquema definido antes da carga (schema-on-write).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Aprendizado de máquina — tipos",
+    "dificuldade": 2,
+    "enunciado": "No aprendizado supervisionado, o modelo é treinado com",
+    "alternativas": [
+      "dados sem rótulo, buscando agrupamentos.",
+      "recompensas e punições, sem exemplos prévios.",
+      "apenas regras escritas manualmente por especialistas.",
+      "dados exclusivamente numéricos e sem ruído.",
+      "dados rotulados, com entradas e respostas esperadas."
+    ],
+    "correta": 4,
+    "explicacao": "Aprendizado supervisionado usa exemplos com a resposta correta, como classificação e regressão. Agrupar dados sem rótulo é aprendizado não supervisionado, e o uso de recompensas é aprendizado por reforço.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Aprendizado de máquina — clustering",
+    "dificuldade": 2,
+    "enunciado": "Um algoritmo que agrupa clientes em segmentos de comportamento semelhante, sem rótulos previamente definidos, é um exemplo de",
+    "alternativas": [
+      "classificação supervisionada com rótulos.",
+      "regressão linear simples.",
+      "aprendizado por reforço.",
+      "agrupamento (clustering), não supervisionado.",
+      "validação cruzada do modelo."
+    ],
+    "correta": 3,
+    "explicacao": "O K-means é um exemplo de clustering, que descobre estruturas sem usar rótulos. Classificação e regressão exigem rótulos nos dados de treino.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Overfitting",
+    "dificuldade": 3,
+    "enunciado": "Um modelo que apresenta ótimo desempenho nos dados de treino e desempenho ruim em dados novos sofre de",
+    "alternativas": [
+      "subajuste (underfitting).",
+      "sobreajuste (overfitting).",
+      "normalização.",
+      "viés de seleção, necessariamente.",
+      "redução de dimensionalidade."
+    ],
+    "correta": 1,
+    "explicacao": "No sobreajuste o modelo memoriza ruídos do treino e generaliza mal. O subajuste ocorre quando o modelo é simples demais e vai mal até no treino. Regularização e mais dados ajudam a reduzir o overfitting.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Métricas de classificação",
+    "dificuldade": 3,
+    "enunciado": "Em um classificador binário, a métrica que mede a proporção de positivos reais que foram corretamente identificados é a",
+    "alternativas": [
+      "revocação (recall).",
+      "precisão (precision).",
+      "acurácia, apenas.",
+      "especificidade.",
+      "erro quadrático médio."
+    ],
+    "correta": 0,
+    "explicacao": "Revocação = verdadeiros positivos / (verdadeiros positivos + falsos negativos). A precisão considera os positivos previstos que estavam certos, e o erro quadrático médio é métrica de regressão.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Mineração de dados — regras de associação",
+    "dificuldade": 2,
+    "enunciado": "Uma análise que identifica itens frequentemente comprados juntos, como no caso de pão e manteiga, utiliza",
+    "alternativas": [
+      "regressão logística.",
+      "redes neurais convolucionais.",
+      "regras de associação.",
+      "análise de séries temporais.",
+      "árvores de decisão de classificação."
+    ],
+    "correta": 2,
+    "explicacao": "Regras de associação, como as do algoritmo Apriori, descobrem relações entre itens em transações, e usam medidas como suporte e confiança.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Processo de mineração — CRISP-DM",
+    "dificuldade": 3,
+    "enunciado": "No modelo CRISP-DM, a primeira fase do processo de mineração de dados é",
+    "alternativas": [
+      "o entendimento do negócio.",
+      "a modelagem.",
+      "a implantação.",
+      "a avaliação do modelo.",
+      "a preparação dos dados."
+    ],
+    "correta": 0,
+    "explicacao": "As fases são entendimento do negócio, entendimento dos dados, preparação dos dados, modelagem, avaliação e implantação. O processo começa pelos objetivos do negócio.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Redes neurais artificiais",
+    "dificuldade": 2,
+    "enunciado": "Em uma rede neural artificial, o processo de ajuste dos pesos das conexões com base no erro da saída, geralmente por retropropagação, denomina-se",
+    "alternativas": [
+      "inferência.",
+      "normalização.",
+      "pré-processamento.",
+      "amostragem.",
+      "treinamento."
+    ],
+    "correta": 4,
+    "explicacao": "No treinamento a rede compara a saída com o valor esperado e ajusta os pesos para reduzir o erro. A inferência é o uso do modelo já treinado.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Pré-processamento de dados",
+    "dificuldade": 2,
+    "enunciado": "A normalização de atributos numéricos, antes do treinamento de um modelo, tem como objetivo principal",
+    "alternativas": [
+      "remover todas as linhas que tenham valores nulos.",
+      "criar rótulos novos para os dados.",
+      "aumentar o número de colunas do conjunto.",
+      "deixar os atributos em escalas comparáveis.",
+      "transformar o texto em imagens."
+    ],
+    "correta": 3,
+    "explicacao": "Atributos com escalas muito diferentes podem dominar o cálculo de distâncias e o ajuste dos pesos. A normalização, ou padronização, coloca-os em faixas comparáveis.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Ciência de dados e aprendizado de máquina",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Inteligência artificial — aprendizado profundo",
+    "dificuldade": 2,
+    "enunciado": "O aprendizado profundo (deep learning) é caracterizado pelo uso de",
+    "alternativas": [
+      "árvores de decisão com uma única decisão.",
+      "regras de produção escritas pelo programador.",
+      "redes neurais com muitas camadas.",
+      "consultas SQL otimizadas em tabelas grandes.",
+      "planilhas eletrônicas com fórmulas encadeadas."
+    ],
+    "correta": 2,
+    "explicacao": "Deep learning usa redes neurais profundas, com várias camadas ocultas, que aprendem representações complexas, como em reconhecimento de imagens e de linguagem natural.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Dados abertos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Dados abertos — formatos",
+    "dificuldade": 2,
+    "enunciado": "Entre os formatos abaixo, o que melhor atende ao princípio de dados abertos, por ser não proprietário e processável por máquina, é o",
+    "alternativas": [
+      "PDF com imagem digitalizada da tabela.",
+      "CSV.",
+      "planilha em formato proprietário protegida por senha.",
+      "imagem da tabela em formato JPEG.",
+      "documento de texto com tabelas em formato fechado."
+    ],
+    "correta": 1,
+    "explicacao": "O CSV é aberto, simples e legível por máquina. Imagens e PDFs digitalizados não permitem extração fácil, e formatos proprietários ou protegidos limitam o reuso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Dados abertos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Princípios de dados abertos governamentais",
+    "dificuldade": 2,
+    "enunciado": "Entre os princípios dos dados abertos governamentais, a característica de estarem disponíveis para a maior quantidade de usuários e finalidades, sem exigir cadastro, relaciona-se à",
+    "alternativas": [
+      "primariedade.",
+      "acessibilidade e não discriminação.",
+      "integridade.",
+      "confidencialidade.",
+      "rastreabilidade."
+    ],
+    "correta": 1,
+    "explicacao": "Os dados devem estar disponíveis a qualquer pessoa, sem obrigar a identificação ou o registro. A primariedade exige dados coletados na fonte, com o maior nível de detalhe possível.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Dados abertos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Metadados",
+    "dificuldade": 1,
+    "enunciado": "Os metadados de um conjunto de dados são",
+    "alternativas": [
+      "os próprios dados, sem qualquer informação adicional.",
+      "cópias de segurança do próprio conjunto.",
+      "dados que descrevem outros dados.",
+      "senhas de acesso ao conjunto de dados.",
+      "programas que processam o conjunto de dados."
+    ],
+    "correta": 2,
+    "explicacao": "Metadados descrevem e dão contexto aos dados, e facilitam a busca, o entendimento e o reuso do conjunto.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Dados abertos",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Dados abertos — esquema de cinco estrelas",
+    "dificuldade": 3,
+    "enunciado": "No modelo de dados abertos de cinco estrelas, proposto por Tim Berners-Lee, os dados mais bem avaliados são os que",
+    "alternativas": [
+      "usam URIs e se ligam a dados de outras fontes.",
+      "estão na web, em qualquer formato, com licença aberta.",
+      "usam formato proprietário e estruturado.",
+      "usam formato aberto, não proprietário, como CSV.",
+      "usam apenas imagens digitalizadas."
+    ],
+    "correta": 0,
+    "explicacao": "A quinta estrela exige URIs, identificação das coisas e ligação com outros dados, os linked open data. A primeira estrela é apenas dados na web com licença aberta, e a terceira usa formato aberto como CSV.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

@@ -1,0 +1,876 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DNS — função",
+    "dificuldade": 1,
+    "enunciado": "O serviço DNS (Domain Name System) tem como função principal",
+    "alternativas": [
+      "atribuir endereços IP automaticamente aos computadores da rede local.",
+      "cifrar a comunicação entre o navegador e o servidor web.",
+      "transferir arquivos entre servidores usando conexão autenticada.",
+      "traduzir nomes de domínio em endereços IP.",
+      "sincronizar o relógio de todos os equipamentos de uma rede."
+    ],
+    "correta": 3,
+    "explicacao": "O DNS resolve nomes em endereços IP, e vice-versa na resolução reversa. A atribuição automática de IP é do DHCP, e a sincronização de relógios é feita pelo NTP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DNS — tipos de registro",
+    "dificuldade": 2,
+    "enunciado": "No DNS, o registro que associa um nome de domínio a um endereço IPv4 é o do tipo",
+    "alternativas": [
+      "MX.",
+      "CNAME.",
+      "NS.",
+      "PTR.",
+      "A."
+    ],
+    "correta": 4,
+    "explicacao": "O registro A mapeia nome para IPv4 (AAAA para IPv6). O MX indica servidores de e-mail, o CNAME cria apelido, o NS indica servidores de nomes e o PTR faz a resolução reversa.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DNS — registros MX",
+    "dificuldade": 2,
+    "enunciado": "Os servidores responsáveis por receber o correio eletrônico de um domínio são indicados no DNS por registros do tipo",
+    "alternativas": [
+      "MX.",
+      "A.",
+      "TXT.",
+      "SOA.",
+      "SRV."
+    ],
+    "correta": 0,
+    "explicacao": "O registro MX (Mail Exchanger) aponta os servidores de e-mail do domínio, com prioridades. O TXT guarda texto livre, usado, por exemplo, em SPF, e o SOA descreve a zona.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "TCP — estabelecimento de conexão",
+    "dificuldade": 2,
+    "enunciado": "O estabelecimento de uma conexão TCP é feito por meio de um handshake de três vias, cujas mensagens são, na ordem,",
+    "alternativas": [
+      "ACK, SYN e FIN.",
+      "SYN, ACK e RST.",
+      "SYN, SYN-ACK e ACK.",
+      "FIN, ACK e SYN.",
+      "RST, SYN e ACK."
+    ],
+    "correta": 2,
+    "explicacao": "O cliente envia SYN, o servidor responde SYN-ACK e o cliente confirma com ACK. FIN encerra a conexão e RST a interrompe de forma abrupta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "UDP — características",
+    "dificuldade": 2,
+    "enunciado": "O protocolo UDP é indicado para aplicações como streaming de voz e vídeo porque",
+    "alternativas": [
+      "garante a entrega ordenada de todos os pacotes.",
+      "tem baixa sobrecarga e não retransmite.",
+      "estabelece conexão e retransmite os pacotes perdidos.",
+      "cifra automaticamente todo o tráfego.",
+      "opera na camada de enlace do modelo OSI."
+    ],
+    "correta": 1,
+    "explicacao": "O UDP não tem conexão, controle de fluxo nem retransmissão, e por isso tem baixa latência, adequada a aplicações que toleram perdas. Entrega ordenada e retransmissão são do TCP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IPv4 — classes e endereços privados",
+    "dificuldade": 2,
+    "enunciado": "Entre os endereços abaixo, o que pertence a uma faixa de endereços IPv4 privados é",
+    "alternativas": [
+      "8.8.8.8.",
+      "172.32.0.10.",
+      "192.168.10.20.",
+      "200.10.5.1.",
+      "11.0.0.1."
+    ],
+    "correta": 2,
+    "explicacao": "As faixas privadas são 10.0.0.0/8, 172.16.0.0/12 (172.16 a 172.31) e 192.168.0.0/16. O 172.32.0.10 está fora do intervalo 172.16 a 172.31.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "NAT",
+    "dificuldade": 2,
+    "enunciado": "A tradução de endereços de rede (NAT) é usada, principalmente, para",
+    "alternativas": [
+      "permitir que IPs privados acessem a internet por IP público.",
+      "cifrar o conteúdo dos pacotes na saída da rede.",
+      "atribuir nomes de domínio aos hosts da rede interna.",
+      "aumentar a velocidade de transmissão do enlace.",
+      "bloquear todo o tráfego de entrada, por padrão e sem regras."
+    ],
+    "correta": 0,
+    "explicacao": "O NAT reescreve endereços, e muitos hosts com IP privado compartilham poucos endereços públicos. Ele não cifra, e a proteção que oferece é efeito colateral da tradução.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Máscara de sub-rede — CIDR",
+    "dificuldade": 2,
+    "enunciado": "A notação CIDR 192.168.1.0/24 equivale à máscara de sub-rede",
+    "alternativas": [
+      "255.255.0.0.",
+      "255.255.255.128.",
+      "255.255.255.192.",
+      "255.0.0.0.",
+      "255.255.255.0."
+    ],
+    "correta": 4,
+    "explicacao": "O prefixo /24 tem 24 bits em 1, o que equivale a 255.255.255.0. O /16 é 255.255.0.0, o /25 é 255.255.255.128 e o /26 é 255.255.255.192.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sub-redes — número de hosts",
+    "dificuldade": 3,
+    "enunciado": "Em uma rede 10.0.0.0/22, o número de endereços utilizáveis para hosts é",
+    "alternativas": [
+      "254.",
+      "1.022.",
+      "510.",
+      "1.020.",
+      "1.024."
+    ],
+    "correta": 1,
+    "explicacao": "Com /22 sobram 10 bits para host, e 2^10 = 1.024 endereços. Descontados o de rede e o de broadcast, restam 1.022.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sub-redes — endereço de broadcast",
+    "dificuldade": 3,
+    "enunciado": "O endereço de broadcast da sub-rede 192.168.10.64/26 é",
+    "alternativas": [
+      "192.168.10.63.",
+      "192.168.10.65.",
+      "192.168.10.255.",
+      "192.168.10.127.",
+      "192.168.10.128."
+    ],
+    "correta": 3,
+    "explicacao": "Com /26, cada bloco tem 64 endereços. A sub-rede 192.168.10.64 vai até 192.168.10.127, e este último é o endereço de broadcast.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Camada de enlace — switches",
+    "dificuldade": 2,
+    "enunciado": "Um switch de camada 2 encaminha os quadros com base",
+    "alternativas": [
+      "no endereço IP de destino.",
+      "no endereço MAC de destino.",
+      "na porta de origem da conexão TCP.",
+      "no nome de domínio solicitado.",
+      "no conteúdo da carga de aplicação."
+    ],
+    "correta": 1,
+    "explicacao": "O switch aprende os endereços MAC e os associa às portas, e encaminha o quadro à porta correta. Roteadores decidem por endereço IP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Domínios de colisão e de broadcast",
+    "dificuldade": 3,
+    "enunciado": "Em uma rede com um switch simples, sem VLANs, cada porta forma um domínio de",
+    "alternativas": [
+      "broadcast distinto.",
+      "roteamento distinto.",
+      "colisão distinto, no mesmo domínio de broadcast.",
+      "difusão restrita ao endereço IP.",
+      "colisão único, compartilhado por todas as portas."
+    ],
+    "correta": 2,
+    "explicacao": "O switch separa os domínios de colisão por porta, mas encaminha broadcast a todas elas, o que mantém um único domínio de broadcast. Para dividi-lo, usam-se VLANs ou roteadores.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Spanning Tree Protocol",
+    "dificuldade": 3,
+    "enunciado": "O protocolo Spanning Tree (STP), definido no padrão IEEE 802.1D, tem como objetivo",
+    "alternativas": [
+      "atribuir endereços IP às portas do switch.",
+      "cifrar os quadros entre switches.",
+      "aumentar a taxa de transmissão dos enlaces.",
+      "traduzir endereços MAC em endereços IP.",
+      "evitar laços de camada 2 em caminhos redundantes."
+    ],
+    "correta": 4,
+    "explicacao": "O STP bloqueia enlaces redundantes para formar uma topologia sem laços, e os reativa se houver falha. Sem ele, o broadcast circularia indefinidamente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Roteamento — vetor de distância",
+    "dificuldade": 2,
+    "enunciado": "O protocolo RIP é classificado como um protocolo de roteamento",
+    "alternativas": [
+      "de estado de enlace, com métrica de largura de banda.",
+      "entre sistemas autônomos, baseado em políticas.",
+      "de camada de enlace, voltado a switches.",
+      "de vetor de distância, com métrica de saltos.",
+      "de estado de enlace, com áreas hierárquicas."
+    ],
+    "correta": 3,
+    "explicacao": "O RIP troca tabelas de rotas com os vizinhos e usa a contagem de saltos, com limite de 15. O OSPF é de estado de enlace, e o BGP opera entre sistemas autônomos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "BGP",
+    "dificuldade": 3,
+    "enunciado": "O BGP (Border Gateway Protocol) é usado para",
+    "alternativas": [
+      "trocar rotas entre sistemas autônomos na internet.",
+      "rotear pacotes dentro de uma rede local de pequeno porte.",
+      "atribuir endereços IP aos clientes em uma LAN.",
+      "resolver nomes de domínio dentro de uma rede corporativa.",
+      "controlar o acesso de usuários a redes sem fio."
+    ],
+    "correta": 0,
+    "explicacao": "O BGP é o protocolo de roteamento entre domínios (EGP) da internet, e decide as rotas com base em políticas e atributos de caminho.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "HTTP — versões",
+    "dificuldade": 3,
+    "enunciado": "O HTTP/2, em relação ao HTTP/1.1, caracteriza-se por",
+    "alternativas": [
+      "usar exclusivamente conexões não cifradas.",
+      "abrir uma conexão nova para cada requisição.",
+      "transmitir os cabeçalhos sempre em texto puro.",
+      "multiplexar várias requisições em uma única conexão.",
+      "ser definido para o protocolo UDP, e não para o TCP."
+    ],
+    "correta": 3,
+    "explicacao": "O HTTP/2 multiplexa fluxos em uma conexão e comprime cabeçalhos. O HTTP/3 é que usa QUIC, baseado em UDP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "TLS — função",
+    "dificuldade": 2,
+    "enunciado": "O protocolo TLS, utilizado pelo HTTPS, oferece",
+    "alternativas": [
+      "apenas compressão das mensagens enviadas.",
+      "confidencialidade, integridade e autenticação.",
+      "tradução de endereços entre redes públicas e privadas.",
+      "atribuição de nomes aos servidores da rede.",
+      "balanceamento de carga entre servidores web."
+    ],
+    "correta": 1,
+    "explicacao": "O TLS cifra o canal, protege a integridade e autentica o servidor por meio de certificado digital, e opcionalmente também o cliente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SSH",
+    "dificuldade": 1,
+    "enunciado": "O protocolo SSH, que usa por padrão a porta 22, é empregado para",
+    "alternativas": [
+      "acessar remotamente um terminal de forma cifrada.",
+      "navegar em páginas sem criptografia.",
+      "transferir mensagens de e-mail entre servidores.",
+      "resolver nomes de domínio.",
+      "atribuir endereços IP dinamicamente."
+    ],
+    "correta": 0,
+    "explicacao": "O SSH substitui o Telnet com acesso remoto cifrado e autenticado, e também permite transferência de arquivos (SFTP, SCP) e túneis.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "FTP — portas",
+    "dificuldade": 2,
+    "enunciado": "O FTP utiliza, por padrão, a porta",
+    "alternativas": [
+      "25 para dados e 21 para comandos.",
+      "80 para comandos e 443 para dados.",
+      "443 para dados.",
+      "110 para controle e 25 para dados.",
+      "21 para controle e 20 para dados."
+    ],
+    "correta": 4,
+    "explicacao": "O FTP usa a porta 21 para o canal de controle e a porta 20 para dados no modo ativo. O SFTP, que roda sobre o SSH, usa a porta 22.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Portas de e-mail",
+    "dificuldade": 2,
+    "enunciado": "A porta padrão do protocolo POP3 sem criptografia é a",
+    "alternativas": [
+      "25.",
+      "143.",
+      "110.",
+      "993.",
+      "587."
+    ],
+    "correta": 2,
+    "explicacao": "O POP3 usa a porta 110. A 143 é do IMAP, a 993 do IMAP sobre TLS, a 25 do SMTP entre servidores e a 587 é a de submissão de mensagens.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Cabeamento estruturado",
+    "dificuldade": 2,
+    "enunciado": "Em redes Ethernet, o cabo de par trançado categoria 6 suporta, em até 100 metros, taxa de",
+    "alternativas": [
+      "10 Mbps, no máximo, em qualquer cabo.",
+      "100 Mbps, no máximo, nesse trecho.",
+      "100 Gbps, em qualquer distância.",
+      "1 Gbps, e 10 Gbps em trechos curtos.",
+      "1 Tbps, com conectores comuns."
+    ],
+    "correta": 3,
+    "explicacao": "Cat6 opera com 1 Gbps no limite de 100 m, e 10 Gbps em trechos curtos. Cat6a mantém 10 Gbps em 100 m.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Fibra óptica",
+    "dificuldade": 2,
+    "enunciado": "Em comparação com o par trançado, a fibra óptica apresenta",
+    "alternativas": [
+      "imunidade a interferência eletromagnética e maior alcance.",
+      "maior suscetibilidade a interferência eletromagnética.",
+      "alcance menor e maior atenuação.",
+      "menor largura de banda, por usar luz em vez de eletricidade.",
+      "impossibilidade de uso em enlaces entre prédios."
+    ],
+    "correta": 0,
+    "explicacao": "A fibra transmite luz, não sofre interferência eletromagnética, tem baixa atenuação e grande largura de banda, adequada a enlaces longos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Qualidade de serviço",
+    "dificuldade": 3,
+    "enunciado": "Em redes, o jitter é a",
+    "alternativas": [
+      "perda total de pacotes em um enlace.",
+      "quantidade máxima de dados que o enlace transmite.",
+      "distância física entre origem e destino.",
+      "ocorrência de pacotes duplicados.",
+      "variação do atraso na chegada dos pacotes."
+    ],
+    "correta": 4,
+    "explicacao": "Jitter é a variação da latência entre pacotes, e prejudica aplicações em tempo real, como voz sobre IP. Latência é o atraso, e vazão é a taxa efetiva de transferência.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Qualidade de serviço",
+    "dificuldade": 2,
+    "enunciado": "As técnicas de QoS (Qualidade de Serviço) têm como objetivo",
+    "alternativas": [
+      "eliminar a necessidade de largura de banda adequada.",
+      "priorizar certos tipos de tráfego em relação a outros.",
+      "impedir qualquer perda de pacotes em qualquer cenário.",
+      "cifrar o tráfego de tempo real.",
+      "substituir os protocolos de roteamento."
+    ],
+    "correta": 1,
+    "explicacao": "A QoS classifica e prioriza o tráfego, como voz e vídeo, para controlar atraso, jitter e perda. Ela não substitui a capacidade do enlace nem garante ausência de perdas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Balanceamento de carga",
+    "dificuldade": 2,
+    "enunciado": "Um balanceador de carga (load balancer) tem como função",
+    "alternativas": [
+      "cifrar o armazenamento dos servidores.",
+      "traduzir nomes de domínio em endereços IP.",
+      "distribuir as requisições entre vários servidores.",
+      "atribuir endereços IP aos servidores por DHCP.",
+      "registrar apenas os acessos negados à rede."
+    ],
+    "correta": 2,
+    "explicacao": "O balanceador distribui a carga e aumenta a disponibilidade e o desempenho, e pode retirar da rotação servidores com falha, por verificações de saúde.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Proxy",
+    "dificuldade": 2,
+    "enunciado": "Um servidor proxy reverso, posicionado na frente dos servidores de aplicação, pode",
+    "alternativas": [
+      "receber as requisições e encaminhá-las aos servidores.",
+      "substituir o sistema operacional dos servidores.",
+      "impedir que os servidores usem endereços IP.",
+      "armazenar o código-fonte das aplicações.",
+      "funcionar apenas na camada física."
+    ],
+    "correta": 0,
+    "explicacao": "O proxy reverso atua em nome dos servidores, e pode fazer cache, terminar o TLS e balancear carga. O proxy direto, ao contrário, atua em nome dos clientes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Redes sem fio — segurança",
+    "dificuldade": 2,
+    "enunciado": "Entre os protocolos de segurança de redes Wi-Fi, o considerado mais seguro entre os abaixo é o",
+    "alternativas": [
+      "WEP.",
+      "WPA.",
+      "WPS.",
+      "WPA3.",
+      "WPA, com TKIP."
+    ],
+    "correta": 3,
+    "explicacao": "O WPA3 é a geração mais recente, com autenticação SAE e proteção contra ataques de dicionário offline. O WEP é inseguro e está obsoleto, e o WPA com TKIP também é considerado fraco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Redes sem fio — SSID",
+    "dificuldade": 1,
+    "enunciado": "O SSID de uma rede sem fio é",
+    "alternativas": [
+      "a senha da rede.",
+      "o endereço físico do ponto de acesso.",
+      "o nome que identifica a rede.",
+      "o canal de radiofrequência utilizado.",
+      "a chave de criptografia da rede."
+    ],
+    "correta": 2,
+    "explicacao": "O SSID é o nome da rede, anunciado pelo ponto de acesso. Ocultá-lo não é medida de segurança eficaz.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IPv6 — endereços",
+    "dificuldade": 3,
+    "enunciado": "Em IPv6, o endereço ::1 corresponde ao",
+    "alternativas": [
+      "endereço de broadcast.",
+      "endereço de loopback.",
+      "endereço de rede local ligada.",
+      "primeiro endereço multicast.",
+      "endereço padrão do roteador."
+    ],
+    "correta": 1,
+    "explicacao": "O ::1 é o endereço de loopback do IPv6, equivalente ao 127.0.0.1 do IPv4. O IPv6 não possui broadcast, que é substituído por multicast.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IPv6 — características",
+    "dificuldade": 2,
+    "enunciado": "Uma diferença do IPv6 em relação ao IPv4 é que o IPv6",
+    "alternativas": [
+      "usa endereços de 32 bits.",
+      "depende de NAT para funcionar.",
+      "não admite configuração automática de endereços.",
+      "usa broadcast para toda a comunicação em grupo.",
+      "usa endereços de 128 bits, e dispensa o NAT."
+    ],
+    "correta": 4,
+    "explicacao": "O IPv6 tem espaço de endereçamento muito maior, o que dispensa o NAT, e oferece autoconfiguração (SLAAC). Os grupos usam multicast, e não broadcast.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ICMP e ferramentas de diagnóstico",
+    "dificuldade": 2,
+    "enunciado": "O comando ping utiliza, para testar a conectividade, o protocolo",
+    "alternativas": [
+      "TCP.",
+      "UDP.",
+      "DNS.",
+      "ICMP.",
+      "SMTP."
+    ],
+    "correta": 3,
+    "explicacao": "O ping envia mensagens ICMP Echo Request e espera Echo Reply. O traceroute usa o TTL para mapear os saltos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ferramentas de diagnóstico — traceroute",
+    "dificuldade": 2,
+    "enunciado": "A ferramenta traceroute (tracert) é usada para",
+    "alternativas": [
+      "mostrar os roteadores do caminho até o destino.",
+      "listar as portas abertas em um servidor.",
+      "cifrar o tráfego entre dois hosts.",
+      "atribuir um endereço IP ao host.",
+      "medir a temperatura dos equipamentos."
+    ],
+    "correta": 0,
+    "explicacao": "O traceroute envia pacotes com TTL crescente e registra os roteadores que respondem, o que mostra o caminho e os atrasos em cada salto.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gerenciamento de rede — SNMP",
+    "dificuldade": 2,
+    "enunciado": "O protocolo SNMP é utilizado para",
+    "alternativas": [
+      "enviar mensagens de correio eletrônico.",
+      "transferir arquivos grandes entre servidores.",
+      "resolver nomes em endereços IP.",
+      "traduzir endereços em saídas para a internet.",
+      "monitorar e gerenciar equipamentos de rede."
+    ],
+    "correta": 4,
+    "explicacao": "O SNMP permite consultar e configurar roteadores, switches e servidores por meio de agentes e de uma base de informações (MIB). Opera, por padrão, nas portas UDP 161 e 162.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Telefonia IP",
+    "dificuldade": 3,
+    "enunciado": "Na telefonia sobre IP (VoIP), o protocolo mais usado para estabelecer, modificar e encerrar sessões de chamada é o",
+    "alternativas": [
+      "RTP, que apenas transporta o áudio.",
+      "SIP.",
+      "SMTP.",
+      "FTP.",
+      "SNMP."
+    ],
+    "correta": 1,
+    "explicacao": "O SIP trata da sinalização das sessões, e o RTP transporta a mídia, como o áudio e o vídeo, em tempo real.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "VPN",
+    "dificuldade": 2,
+    "enunciado": "Uma VPN (Rede Privada Virtual) permite",
+    "alternativas": [
+      "aumentar a velocidade do enlace de internet.",
+      "eliminar a necessidade de autenticação de usuários.",
+      "criar um canal seguro sobre uma rede pública.",
+      "bloquear todo o tráfego de saída da rede.",
+      "armazenar cópias de segurança na nuvem."
+    ],
+    "correta": 2,
+    "explicacao": "A VPN usa túneis cifrados, com protocolos como IPsec ou TLS, e estende a rede privada pela internet com confidencialidade e integridade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IPsec",
+    "dificuldade": 3,
+    "enunciado": "No IPsec, o protocolo que oferece confidencialidade, além de autenticação e integridade, é o",
+    "alternativas": [
+      "AH.",
+      "IKE.",
+      "ICMP.",
+      "ARP.",
+      "ESP."
+    ],
+    "correta": 4,
+    "explicacao": "O ESP (Encapsulating Security Payload) cifra o conteúdo e também autentica. O AH autentica e protege a integridade, mas não cifra, e o IKE negocia as chaves.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Topologias de rede",
+    "dificuldade": 1,
+    "enunciado": "Na topologia em estrela, todos os dispositivos se conectam a",
+    "alternativas": [
+      "um único cabo compartilhado em linha.",
+      "um dispositivo central, como um switch.",
+      "dois anéis simultâneos em sentidos opostos.",
+      "todos os demais dispositivos, em malha completa.",
+      "um servidor, exclusivamente por rádio."
+    ],
+    "correta": 1,
+    "explicacao": "Na estrela, cada nó liga-se ao ponto central, o que facilita o gerenciamento, mas concentra o risco de falha. O barramento usa um cabo único, e a malha liga todos os nós entre si.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelo OSI — camada de transporte",
+    "dificuldade": 2,
+    "enunciado": "No modelo OSI, a camada de transporte é a responsável por",
+    "alternativas": [
+      "definir as características elétricas do meio de transmissão.",
+      "rotear pacotes entre redes diferentes.",
+      "apresentar dados ao usuário em formato gráfico.",
+      "a comunicação fim a fim entre processos, com portas.",
+      "controlar o acesso ao meio físico."
+    ],
+    "correta": 3,
+    "explicacao": "A camada de transporte, onde atuam TCP e UDP, identifica processos por portas e, no TCP, controla fluxo e erros. O roteamento é da camada de rede.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

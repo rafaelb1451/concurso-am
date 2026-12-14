@@ -1,0 +1,853 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Criptografia simétrica",
+    "dificuldade": 1,
+    "enunciado": "Na criptografia simétrica, a cifragem e a decifragem são feitas com",
+    "alternativas": [
+      "a mesma chave, compartilhada pelas partes.",
+      "um par de chaves, uma pública e outra privada.",
+      "duas chaves públicas, distribuídas por uma autoridade certificadora.",
+      "uma chave que é descartada logo depois da cifragem.",
+      "funções de resumo, sem nenhuma chave secreta envolvida."
+    ],
+    "correta": 0,
+    "explicacao": "Na simétrica, as duas pontas usam a mesma chave secreta, o que exige um meio seguro para distribuí-la. A assimétrica usa par de chaves, e as funções de hash não usam chave.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Algoritmos criptográficos",
+    "dificuldade": 2,
+    "enunciado": "Entre os algoritmos abaixo, é de criptografia simétrica o",
+    "alternativas": [
+      "RSA.",
+      "ECC.",
+      "Diffie-Hellman.",
+      "DSA.",
+      "AES."
+    ],
+    "correta": 4,
+    "explicacao": "O AES é cifra simétrica de bloco, padrão atual. RSA e ECC são assimétricos, o DSA é de assinatura digital e o Diffie-Hellman serve para acordo de chaves.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Algoritmos criptográficos",
+    "dificuldade": 2,
+    "enunciado": "O RSA é um algoritmo de criptografia",
+    "alternativas": [
+      "simétrica, baseada em blocos de 128 bits.",
+      "de resumo, que gera hashes de tamanho fixo.",
+      "assimétrica, baseada em fatoração de primos grandes.",
+      "simétrica, baseada em cifras de fluxo e chave única.",
+      "de compressão de dados, sem uso de chaves."
+    ],
+    "correta": 2,
+    "explicacao": "A segurança do RSA se apoia na dificuldade de fatorar o produto de dois primos grandes. Pode ser usado para cifrar e para assinar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Tamanhos de chave e blocos",
+    "dificuldade": 3,
+    "enunciado": "O algoritmo AES opera com blocos de dados de",
+    "alternativas": [
+      "56 bits.",
+      "64 bits.",
+      "256 bits fixos.",
+      "128 bits.",
+      "512 bits."
+    ],
+    "correta": 3,
+    "explicacao": "O AES usa blocos de 128 bits e chaves de 128, 192 ou 256 bits. O DES usava blocos de 64 bits e chave efetiva de 56 bits.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Funções de hash — algoritmos",
+    "dificuldade": 2,
+    "enunciado": "Entre os algoritmos abaixo, é considerado inseguro para fins criptográficos, por ter colisões conhecidas, o",
+    "alternativas": [
+      "SHA-256.",
+      "MD5.",
+      "SHA-512.",
+      "SHA-3.",
+      "BLAKE2."
+    ],
+    "correta": 1,
+    "explicacao": "O MD5 tem colisões práticas conhecidas e não deve ser usado em assinaturas nem para integridade com segurança. SHA-256, SHA-512 e SHA-3 são considerados seguros.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Assinatura digital e integridade",
+    "dificuldade": 2,
+    "enunciado": "Uma assinatura digital garante, além da integridade, o",
+    "alternativas": [
+      "sigilo do conteúdo do documento.",
+      "anonimato do signatário.",
+      "desempenho da transmissão.",
+      "compressão do arquivo assinado.",
+      "não repúdio e a autoria."
+    ],
+    "correta": 4,
+    "explicacao": "Como só o titular da chave privada pode assinar, a assinatura comprova a autoria e impede que ele negue tê-la feito. Ela não cifra o documento, e sigilo exige criptografia.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Envelope digital",
+    "dificuldade": 3,
+    "enunciado": "Em um sistema que combina criptografia simétrica e assimétrica, é comum cifrar o conteúdo com uma chave simétrica e, em seguida,",
+    "alternativas": [
+      "enviar a chave simétrica em texto claro ao destinatário.",
+      "cifrar a chave simétrica com a chave privada do destinatário.",
+      "descartar a chave simétrica, pois o conteúdo já está cifrado.",
+      "cifrar a chave simétrica com a chave pública do destinatário.",
+      "cifrar a chave simétrica com a chave pública do remetente."
+    ],
+    "correta": 3,
+    "explicacao": "A cifra simétrica é rápida para grandes volumes, e a assimétrica protege a distribuição da chave de sessão. Só o destinatário, com a chave privada, consegue recuperá-la.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ICP-Brasil",
+    "dificuldade": 2,
+    "enunciado": "No Brasil, a infraestrutura de chaves públicas que dá validade jurídica aos documentos em forma eletrônica é a",
+    "alternativas": [
+      "ABIN.",
+      "ANPD.",
+      "ICP-Brasil.",
+      "CERT.br.",
+      "CGI.br."
+    ],
+    "correta": 2,
+    "explicacao": "A ICP-Brasil foi instituída pela Medida Provisória 2.200-2/2001 e é gerida pelo ITI, que atua como Autoridade Certificadora Raiz.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Certificados digitais — revogação",
+    "dificuldade": 3,
+    "enunciado": "A lista que contém os certificados digitais revogados antes do término de sua validade é a",
+    "alternativas": [
+      "lista de certificados revogados (CRL).",
+      "lista de controle de acesso (ACL).",
+      "lista de chaves privadas.",
+      "tabela de roteamento.",
+      "lista de hosts confiáveis (hosts file)."
+    ],
+    "correta": 0,
+    "explicacao": "A AC publica a LCR com os certificados revogados, por exemplo por perda da chave. O protocolo OCSP permite consultar o status em tempo real.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Autenticação multifator",
+    "dificuldade": 1,
+    "enunciado": "A autenticação em dois fatores, que combina senha e um código enviado ao celular, utiliza os fatores",
+    "alternativas": [
+      "algo que você sabe e algo que você sabe.",
+      "algo que você sabe e algo que você possui.",
+      "algo que você é e algo que você é.",
+      "algo que você possui e algo que você possui.",
+      "algo que você sabe e algo que você é."
+    ],
+    "correta": 1,
+    "explicacao": "A senha é algo que se sabe, e o celular que recebe o código é algo que se possui. A biometria é algo que se é. Dois fatores do mesmo tipo não caracterizam multifator.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Autenticação — biometria",
+    "dificuldade": 2,
+    "enunciado": "A impressão digital e o reconhecimento facial correspondem, na classificação dos fatores de autenticação, a",
+    "alternativas": [
+      "algo que o usuário é.",
+      "algo que o usuário sabe.",
+      "algo que o usuário possui.",
+      "algo que o usuário aprendeu.",
+      "algo que o usuário esqueceu."
+    ],
+    "correta": 0,
+    "explicacao": "Biometria usa características físicas ou comportamentais do usuário, e é fator de inerência: algo que se é.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Kerberos",
+    "dificuldade": 3,
+    "enunciado": "No Kerberos, o componente que emite os tickets de autenticação aos clientes é o",
+    "alternativas": [
+      "servidor de arquivos da rede.",
+      "servidor DNS interno da rede.",
+      "proxy reverso da organização.",
+      "roteador de borda da rede.",
+      "centro de distribuição de chaves."
+    ],
+    "correta": 4,
+    "explicacao": "O KDC, composto por serviço de autenticação e serviço de concessão de tickets, emite os tickets. O Kerberos usa criptografia simétrica e é a base da autenticação do Active Directory.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SSO e federação",
+    "dificuldade": 3,
+    "enunciado": "O login único (SSO) permite que o usuário",
+    "alternativas": [
+      "use a mesma senha em todos os sistemas, sem integração entre eles.",
+      "se autentique uma vez e acesse vários sistemas sem novo login.",
+      "acesse sistemas sem qualquer forma de autenticação.",
+      "compartilhe sua conta com outros usuários da equipe.",
+      "cifre todas as senhas em um único arquivo local."
+    ],
+    "correta": 1,
+    "explicacao": "No SSO a autenticação é centralizada, e os sistemas confiam nela. Protocolos usados incluem SAML, OpenID Connect e Kerberos. Reutilizar a mesma senha em vários sistemas é prática insegura.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Controle de acesso — modelos",
+    "dificuldade": 3,
+    "enunciado": "No controle de acesso baseado em papéis (RBAC), as permissões são",
+    "alternativas": [
+      "concedidas diretamente a cada usuário, individualmente.",
+      "definidas pelo proprietário do recurso, caso a caso.",
+      "decididas apenas por rótulos de classificação da informação.",
+      "atribuídas a papéis, aos quais os usuários são associados.",
+      "dispensadas para usuários com função de administrador."
+    ],
+    "correta": 3,
+    "explicacao": "No RBAC os papéis agrupam permissões, e o usuário as recebe ao ser associado a um papel, o que simplifica a administração. O acesso discricionário (DAC) deixa a decisão ao dono do recurso, e o obrigatório (MAC) usa rótulos de classificação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Princípio do menor privilégio",
+    "dificuldade": 1,
+    "enunciado": "O princípio do menor privilégio determina que cada usuário ou processo receba",
+    "alternativas": [
+      "todos os privilégios do sistema, por precaução.",
+      "as permissões do usuário mais antigo da equipe.",
+      "só as permissões necessárias à sua função.",
+      "permissões temporárias que nunca são revisadas.",
+      "as permissões de seu gerente imediato."
+    ],
+    "correta": 2,
+    "explicacao": "Limitar as permissões ao necessário reduz a superfície de ataque e o impacto de erros ou invasões.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Engenharia social",
+    "dificuldade": 1,
+    "enunciado": "O ataque em que o criminoso se faz passar por um funcionário do banco para obter dados do cliente por telefone é um exemplo de",
+    "alternativas": [
+      "negação de serviço.",
+      "injeção de código.",
+      "varredura de portas.",
+      "engenharia social.",
+      "ataque de força bruta."
+    ],
+    "correta": 3,
+    "explicacao": "A engenharia social explora a confiança das pessoas, e não falhas técnicas. Quando feita por telefone, chama-se vishing, e por mensagens, smishing.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Phishing",
+    "dificuldade": 1,
+    "enunciado": "O phishing caracteriza-se por",
+    "alternativas": [
+      "enganar a vítima por mensagens falsas para obter dados.",
+      "sobrecarregar um servidor com requisições simultâneas.",
+      "quebrar senhas testando todas as combinações possíveis.",
+      "interceptar o tráfego de uma rede sem fio aberta.",
+      "explorar falhas de memória em um programa."
+    ],
+    "correta": 0,
+    "explicacao": "O phishing usa e-mails, mensagens e páginas falsas para enganar a vítima. O spear phishing é direcionado a pessoas ou organizações específicas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataque man-in-the-middle",
+    "dificuldade": 2,
+    "enunciado": "No ataque man-in-the-middle, o atacante",
+    "alternativas": [
+      "apenas impede o acesso ao serviço de destino.",
+      "se interpõe entre duas partes e lê ou altera mensagens.",
+      "tenta senhas sucessivamente em uma conta de usuário.",
+      "instala um programa que cifra os arquivos da vítima.",
+      "envia mensagens em massa com anexos infectados."
+    ],
+    "correta": 1,
+    "explicacao": "O atacante intercepta e, se possível, altera as mensagens sem que as partes percebam. O uso de TLS com validação de certificados e de VPN reduz o risco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ataque de força bruta e dicionário",
+    "dificuldade": 2,
+    "enunciado": "Uma medida eficaz para dificultar ataques de força bruta contra contas de usuário é",
+    "alternativas": [
+      "permitir tentativas ilimitadas de login.",
+      "usar senhas curtas e fáceis de lembrar.",
+      "armazenar senhas em texto claro.",
+      "exibir ao usuário qual campo do login está incorreto.",
+      "limitar tentativas de login e exigir senhas fortes."
+    ],
+    "correta": 4,
+    "explicacao": "Limitar tentativas, atrasar respostas e exigir senhas longas e MFA tornam o ataque inviável. Informar qual campo está errado ajuda o atacante.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Armazenamento seguro de senhas",
+    "dificuldade": 3,
+    "enunciado": "A forma mais adequada de armazenar senhas de usuários em um banco de dados é",
+    "alternativas": [
+      "em texto claro, protegido por controle de acesso.",
+      "cifradas com uma chave única guardada no mesmo banco.",
+      "como hash com sal, com função como bcrypt ou Argon2.",
+      "codificadas em Base64.",
+      "como hash simples, sem sal."
+    ],
+    "correta": 2,
+    "explicacao": "O sal impede ataques com tabelas pré-calculadas, e funções lentas, como bcrypt, scrypt e Argon2, dificultam a força bruta. Base64 é apenas codificação, sem segurança.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CSRF",
+    "dificuldade": 3,
+    "enunciado": "No ataque CSRF (Cross-Site Request Forgery), o atacante",
+    "alternativas": [
+      "injeta comandos SQL em um formulário de busca.",
+      "intercepta a comunicação entre cliente e servidor.",
+      "induz o navegador da vítima a enviar requisições.",
+      "explora estouro de buffer em um serviço de rede local.",
+      "obtém acesso físico ao servidor de aplicação."
+    ],
+    "correta": 2,
+    "explicacao": "O CSRF aproveita a sessão ativa da vítima. Tokens anti-CSRF e cookies SameSite são defesas comuns.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "OWASP Top 10",
+    "dificuldade": 2,
+    "enunciado": "O projeto OWASP é conhecido, entre outras iniciativas, por publicar",
+    "alternativas": [
+      "as normas técnicas de cabeamento estruturado.",
+      "o padrão de criptografia adotado pelo governo.",
+      "os requisitos para a emissão de certificados digitais.",
+      "o modelo de maturidade de gerenciamento de projetos.",
+      "a lista dos dez principais riscos em aplicações web."
+    ],
+    "correta": 4,
+    "explicacao": "O OWASP Top 10 reúne os riscos mais críticos em aplicações web, como controle de acesso quebrado, falhas criptográficas e injeção.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Zero-day",
+    "dificuldade": 2,
+    "enunciado": "Uma vulnerabilidade zero-day é aquela que",
+    "alternativas": [
+      "é explorada antes de existir correção.",
+      "já possui correção disponível há mais de um ano.",
+      "só pode ser explorada fisicamente no equipamento.",
+      "afeta somente sistemas que estejam desativados.",
+      "é detectada exclusivamente por antivírus."
+    ],
+    "correta": 0,
+    "explicacao": "O termo indica que o fornecedor teve \"zero dias\" para corrigir a falha antes de seu uso por atacantes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Botnet",
+    "dificuldade": 2,
+    "enunciado": "Em segurança, uma botnet é",
+    "alternativas": [
+      "um conjunto de firewalls trabalhando de forma integrada.",
+      "uma rede de computadores infectados e controlados.",
+      "um tipo de vírus que só afeta arquivos de texto.",
+      "uma rede privada virtual entre filiais da empresa.",
+      "um sistema de detecção de intrusos em nuvem."
+    ],
+    "correta": 1,
+    "explicacao": "Os dispositivos comprometidos (bots) são comandados por um servidor de comando e controle, e usados, por exemplo, em ataques DDoS e envio de spam.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backdoor e trojan",
+    "dificuldade": 2,
+    "enunciado": "O programa que parece legítimo, mas executa funções maliciosas sem o conhecimento do usuário, é o",
+    "alternativas": [
+      "worm, que se replica sozinho pela rede.",
+      "adware, que apenas exibe anúncios.",
+      "firewall pessoal.",
+      "cavalo de troia (trojan).",
+      "sniffer de rede."
+    ],
+    "correta": 3,
+    "explicacao": "O trojan se disfarça de programa útil e permite, por exemplo, a instalação de backdoors. O worm se propaga por conta própria, explorando vulnerabilidades.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Vírus, worm e cavalo de troia",
+    "dificuldade": 2,
+    "enunciado": "O worm diferencia-se do vírus por",
+    "alternativas": [
+      "se propagar pelas redes sem arquivo hospedeiro.",
+      "depender sempre da execução de um arquivo hospedeiro.",
+      "só infectar arquivos de documentos.",
+      "ser inofensivo, por não causar danos.",
+      "exigir a abertura de um anexo por parte do usuário."
+    ],
+    "correta": 0,
+    "explicacao": "O worm é um programa independente que explora vulnerabilidades para se espalhar, enquanto o vírus se anexa a outros arquivos e depende deles para se propagar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de vulnerabilidades",
+    "dificuldade": 2,
+    "enunciado": "A varredura de vulnerabilidades (vulnerability scan) tem como objetivo",
+    "alternativas": [
+      "invadir os sistemas para provar a falha encontrada.",
+      "cifrar os discos de todos os servidores da rede.",
+      "identificar falhas já conhecidas dos sistemas.",
+      "substituir o firewall da organização por scanner.",
+      "eliminar a necessidade de aplicar atualizações."
+    ],
+    "correta": 2,
+    "explicacao": "O scan busca falhas conhecidas, e o teste de intrusão (pentest) vai além, ao explorá-las de forma controlada para medir o impacto.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Teste de intrusão",
+    "dificuldade": 2,
+    "enunciado": "O teste de intrusão (pentest) consiste em",
+    "alternativas": [
+      "apenas instalar antivírus nas estações de trabalho.",
+      "simular ataques autorizados para avaliar a segurança.",
+      "apagar logs de segurança para reduzir o espaço em disco.",
+      "publicar as vulnerabilidades da empresa na internet.",
+      "substituir os sistemas legados por sistemas mais novos."
+    ],
+    "correta": 1,
+    "explicacao": "O pentest é realizado com autorização e escopo definidos, e emprega técnicas de atacantes para encontrar e explorar falhas, ao fim das quais se entrega um relatório.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de incidentes",
+    "dificuldade": 2,
+    "enunciado": "Em resposta a incidentes de segurança, a etapa de contenção tem como objetivo",
+    "alternativas": [
+      "restaurar o ambiente ao estado normal de produção.",
+      "apurar a responsabilidade legal do atacante.",
+      "divulgar o incidente à imprensa.",
+      "revisar as lições aprendidas ao fim do processo.",
+      "limitar a propagação e o impacto do incidente."
+    ],
+    "correta": 4,
+    "explicacao": "Após a detecção, a contenção isola os sistemas afetados para evitar que o incidente se espalhe. Seguem-se a erradicação, a recuperação e as lições aprendidas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SIEM",
+    "dificuldade": 3,
+    "enunciado": "Uma solução SIEM tem como função principal",
+    "alternativas": [
+      "cifrar as comunicações entre as filiais da empresa.",
+      "substituir os firewalls de borda da rede.",
+      "distribuir endereços IP aos dispositivos.",
+      "correlacionar eventos e logs para detectar ameaças.",
+      "emitir certificados digitais para usuários."
+    ],
+    "correta": 3,
+    "explicacao": "O SIEM centraliza logs de várias fontes, correlaciona eventos e gera alertas, o que apoia a detecção e a investigação de incidentes.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança física e ambiental",
+    "dificuldade": 1,
+    "enunciado": "Entre os controles de segurança física de um datacenter, NÃO se inclui o(a)",
+    "alternativas": [
+      "controle de acesso por crachá ou biometria.",
+      "sistema de detecção e combate a incêndio.",
+      "filtragem de pacotes por regras de firewall.",
+      "circuito fechado de televisão.",
+      "fornecimento redundante de energia."
+    ],
+    "correta": 2,
+    "explicacao": "Firewall é controle lógico, de rede. Os demais itens protegem as instalações físicas e o ambiente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backup — regra 3-2-1",
+    "dificuldade": 2,
+    "enunciado": "A regra de backup 3-2-1 recomenda manter",
+    "alternativas": [
+      "três cópias, em duas mídias, uma delas fora do local.",
+      "três cópias em um único local e dois tipos de mídia.",
+      "uma cópia em duas mídias, em três locais.",
+      "dois backups completos e três incrementais por dia.",
+      "um backup em nuvem, dois em disco e três em fita, sempre."
+    ],
+    "correta": 0,
+    "explicacao": "A regra 3-2-1 prevê três cópias, em dois tipos de mídia, com uma cópia off-site, o que protege contra falhas de mídia e desastres locais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Classificação da informação",
+    "dificuldade": 2,
+    "enunciado": "A classificação da informação tem como objetivo",
+    "alternativas": [
+      "apagar as informações mais antigas da organização.",
+      "definir a proteção conforme o valor da informação.",
+      "definir o formato dos arquivos usados nos sistemas.",
+      "padronizar os nomes das pastas da rede.",
+      "garantir que todas as informações sejam públicas."
+    ],
+    "correta": 1,
+    "explicacao": "A classificação, por exemplo em pública, interna, confidencial e secreta, orienta os controles aplicáveis a cada tipo de informação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Política de segurança da informação",
+    "dificuldade": 1,
+    "enunciado": "A política de segurança da informação de uma organização deve ser",
+    "alternativas": [
+      "mantida em sigilo da maioria dos colaboradores.",
+      "definida pela equipe de suporte, sem aval da direção.",
+      "revisada somente após um incidente de grande impacto.",
+      "restrita aos sistemas de tecnologia da informação.",
+      "aprovada pela direção e divulgada aos colaboradores."
+    ],
+    "correta": 4,
+    "explicacao": "A norma ISO/IEC 27001 exige que a política seja aprovada pela direção, comunicada e revisada em intervalos planejados.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Análise de riscos",
+    "dificuldade": 2,
+    "enunciado": "Na análise de riscos, o risco é usualmente estimado a partir da combinação entre",
+    "alternativas": [
+      "o custo do firewall e o número de usuários.",
+      "a quantidade de servidores e a de aplicações.",
+      "o tamanho da equipe e o orçamento de TI.",
+      "a probabilidade de ocorrência e o impacto.",
+      "a idade do sistema e a do fornecedor."
+    ],
+    "correta": 3,
+    "explicacao": "O nível de risco resulta da probabilidade de uma ameaça explorar uma vulnerabilidade e do impacto sobre o ativo ou o negócio.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ativo, ameaça e vulnerabilidade",
+    "dificuldade": 2,
+    "enunciado": "Em segurança da informação, a vulnerabilidade é",
+    "alternativas": [
+      "uma fraqueza que pode ser explorada por uma ameaça.",
+      "qualquer causa potencial de um incidente indesejado.",
+      "o valor monetário de um ativo para a organização.",
+      "a medida preventiva que reduz a ocorrência de incidentes.",
+      "o ato de invadir um sistema de informação."
+    ],
+    "correta": 0,
+    "explicacao": "A ameaça é a causa potencial do incidente, e a vulnerabilidade, a fraqueza explorada por ela. O controle é a medida que reduz o risco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança em redes sem fio e BYOD",
+    "dificuldade": 2,
+    "enunciado": "Uma política de BYOD (traga seu próprio dispositivo) exige, em geral, a adoção de",
+    "alternativas": [
+      "acesso irrestrito dos dispositivos pessoais à rede interna.",
+      "proibição total de senhas nos dispositivos.",
+      "remoção de todos os controles de segurança da rede.",
+      "uso exclusivo de redes públicas e abertas.",
+      "controles como MDM e separação dos dados corporativos."
+    ],
+    "correta": 4,
+    "explicacao": "Dispositivos pessoais ampliam os riscos, e o MDM permite exigir senha, cifrar dados e apagar remotamente as informações corporativas em caso de perda.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

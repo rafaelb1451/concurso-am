@@ -1,0 +1,443 @@
+# Lote autoral — Tecnologia da Informação, estilo FCC (TRF4 e DPE-AM, cargos de TI)
+# 40 questões, 8 assuntos x 5. Conceitos estáveis; artigos da LGPD (Lei 13.709/2018) só onde há certeza.
+# Escrito em 14/12/2026. Conferir o programa de cada edital quando sair.
+---
+assunto: Banco de dados
+fundamento: SQL — cláusulas WHERE e HAVING
+dificuldade: 1
+enunciado: Em uma consulta SQL que utiliza GROUP BY, a cláusula adequada para filtrar os grupos formados com base no resultado de uma função de agregação, como COUNT ou SUM, é
+A) WHERE, aplicada depois da formação dos grupos.
+B) ORDER BY, que descarta os grupos que não atendem à condição.
+C*) HAVING, avaliada depois do agrupamento.
+D) DISTINCT, que elimina os grupos sem agregação.
+E) UNION, que une apenas os grupos que atendem à condição.
+explicacao: HAVING filtra grupos depois do GROUP BY e aceita funções de agregação. WHERE filtra linhas antes do agrupamento e não pode usar agregação. ORDER BY só ordena, DISTINCT elimina linhas repetidas e UNION combina resultados de consultas.
+---
+assunto: Banco de dados
+fundamento: Normalização — segunda forma normal
+dificuldade: 2
+enunciado: Em uma tabela de itens de pedido, a chave primária é composta por id_pedido e id_produto, e o atributo nome_produto depende apenas de id_produto. Essa situação descumpre a
+A) primeira forma normal, pois há atributo multivalorado.
+B) terceira forma normal, pois há dependência transitiva.
+C) quarta forma normal, pois há dependência multivalorada.
+D*) segunda forma normal, pois há dependência parcial da chave.
+E) primeira forma normal, pois não há chave primária definida.
+explicacao: A 2FN exige que todo atributo não chave dependa da chave primária inteira. Se nome_produto depende só de parte da chave composta, há dependência parcial. Não há atributo multivalorado nem dependência transitiva entre atributos não chave, e a chave está definida.
+---
+assunto: Banco de dados
+fundamento: Transações — propriedades ACID
+dificuldade: 1
+enunciado: A propriedade das transações que garante que todas as operações sejam efetivadas ou, em caso de falha, nenhuma delas produza efeito, é a
+A) consistência.
+B*) atomicidade.
+C) isolamento.
+D) durabilidade.
+E) integridade referencial.
+explicacao: Atomicidade é o "tudo ou nada" da transação. Consistência leva o banco de um estado válido a outro, isolamento evita interferência entre transações concorrentes e durabilidade mantém o resultado do commit mesmo após falhas.
+---
+assunto: Banco de dados
+fundamento: Modelo relacional — chave estrangeira e integridade referencial
+dificuldade: 1
+enunciado: Em um banco de dados relacional, a restrição que impede que uma linha da tabela filha referencie um valor inexistente na tabela pai é implementada por meio de chave
+A) primária.
+B) candidata.
+C) alternativa.
+D) substituta.
+E*) estrangeira.
+explicacao: A chave estrangeira estabelece a integridade referencial: seu valor deve existir como chave na tabela referenciada ou ser nulo, quando permitido. A chave primária identifica a própria linha.
+---
+assunto: Banco de dados
+fundamento: SQL — junções externas
+dificuldade: 2
+enunciado: Para listar todos os clientes, inclusive os que nunca fizeram pedido, junto com os pedidos existentes, a consulta "SELECT ... FROM clientes c ____ pedidos p ON p.id_cliente = c.id" deve usar
+A*) LEFT JOIN.
+B) INNER JOIN.
+C) RIGHT JOIN.
+D) CROSS JOIN.
+E) SELF JOIN.
+explicacao: O LEFT JOIN preserva todas as linhas da tabela da esquerda (clientes), preenchendo com nulos as colunas de pedidos quando não há correspondência. O INNER JOIN descarta clientes sem pedido, o RIGHT JOIN preserva os pedidos, o CROSS JOIN gera o produto cartesiano e o SELF JOIN relaciona a tabela com ela mesma.
+---
+assunto: Engenharia de software
+fundamento: Scrum — Guia do Scrum, Product Owner
+dificuldade: 1
+enunciado: No Scrum, a responsabilidade por maximizar o valor do produto e por gerenciar o Product Backlog é do
+A) Scrum Master.
+B) time de Developers.
+C*) Product Owner.
+D) Stakeholder.
+E) Agile Coach.
+explicacao: O Guia do Scrum atribui ao Product Owner a responsabilidade pelo valor do produto e pela gestão do Product Backlog. O Scrum Master cuida da eficácia do Scrum, e os Developers criam o incremento utilizável a cada Sprint.
+---
+assunto: Engenharia de software
+fundamento: UML — diagrama de casos de uso
+dificuldade: 1
+enunciado: Na UML, o diagrama utilizado para representar, do ponto de vista do usuário, as funcionalidades oferecidas pelo sistema e os atores que interagem com elas é o diagrama de
+A) classes.
+B) sequência.
+C) componentes.
+D*) casos de uso.
+E) implantação.
+explicacao: O diagrama de casos de uso mostra atores e as funcionalidades do sistema que eles utilizam, e é apoio típico para levantamento de requisitos funcionais. Classes mostra estrutura, sequência mostra troca de mensagens no tempo, componentes mostra módulos e implantação mostra a distribuição física.
+---
+assunto: Engenharia de software
+fundamento: Testes de software — regressão
+dificuldade: 2
+enunciado: Após uma correção de defeito no módulo de faturamento, a equipe reexecutou testes já existentes de outras funcionalidades para verificar se elas continuavam funcionando. Esse procedimento é denominado teste de
+A*) regressão.
+B) aceitação.
+C) unidade.
+D) carga.
+E) caixa-preta apenas funcional, sem reexecução.
+explicacao: Teste de regressão reexecuta testes após mudanças para confirmar que o que funcionava continua funcionando. Aceitação valida o sistema com o cliente, unidade testa componentes isolados e carga mede comportamento sob volume de uso.
+---
+assunto: Engenharia de software
+fundamento: Requisitos — funcionais e não funcionais
+dificuldade: 2
+enunciado: O requisito "o sistema deve responder às consultas de processos em, no máximo, 2 segundos, com 500 usuários simultâneos" classifica-se como requisito
+A) funcional, pois descreve uma consulta.
+B*) não funcional, de desempenho.
+C) funcional, de regra de negócio.
+D) não funcional, de usabilidade.
+E) de domínio, de segurança.
+explicacao: Tempo de resposta sob carga é atributo de qualidade do sistema, e não uma função em si: é requisito não funcional de desempenho. Requisito funcional descreve o que o sistema faz, e usabilidade trata da facilidade de uso.
+---
+assunto: Engenharia de software
+fundamento: Princípios SOLID — responsabilidade única
+dificuldade: 2
+enunciado: O princípio de projeto orientado a objetos segundo o qual uma classe deve ter apenas um motivo para mudar é o da
+A) segregação de interfaces.
+B) inversão de dependência.
+C) substituição de Liskov.
+D) abertura e fechamento.
+E*) responsabilidade única.
+explicacao: O princípio da responsabilidade única (SRP) diz que cada classe deve cuidar de uma única responsabilidade. Aberto/fechado trata de extensão sem modificação, Liskov trata de substituição por subtipos, segregação de interfaces evita interfaces grandes e inversão de dependência faz módulos dependerem de abstrações.
+---
+assunto: Redes e infraestrutura
+fundamento: TCP/IP — camada de transporte
+dificuldade: 1
+enunciado: Na camada de transporte da arquitetura TCP/IP, o protocolo orientado à conexão, que oferece entrega confiável, controle de fluxo e retransmissão de segmentos perdidos, é o
+A) UDP.
+B*) TCP.
+C) ICMP.
+D) ARP.
+E) IP.
+explicacao: O TCP estabelece conexão e garante entrega ordenada e confiável. O UDP é sem conexão e sem garantias, ICMP e ARP são protocolos auxiliares de rede e enlace, e o IP trata do endereçamento e roteamento na camada de rede.
+---
+assunto: Redes e infraestrutura
+fundamento: Portas padrão de serviços
+dificuldade: 1
+enunciado: A porta padrão utilizada pelo protocolo HTTPS é a
+A) 21.
+B) 22.
+C) 80.
+D*) 443.
+E) 3389.
+explicacao: O HTTPS usa por padrão a porta TCP 443. A 80 é a do HTTP, a 22 do SSH, a 21 do controle do FTP e a 3389 do RDP.
+---
+assunto: Redes e infraestrutura
+fundamento: Serviços de rede — DHCP
+dificuldade: 1
+enunciado: O protocolo que atribui automaticamente endereço IP, máscara de sub-rede e gateway padrão aos hosts de uma rede é o
+A) DNS.
+B) ARP.
+C*) DHCP.
+D) SNMP.
+E) NTP.
+explicacao: O DHCP concede configuração de rede dinamicamente. O DNS traduz nomes em endereços, o ARP resolve IP em endereço MAC, o SNMP gerencia dispositivos e o NTP sincroniza relógios.
+---
+assunto: Redes e infraestrutura
+fundamento: Endereçamento IPv4 — máscara de sub-rede
+dificuldade: 2
+enunciado: Em uma rede IPv4 com máscara /26, o número de endereços utilizáveis para hosts em cada sub-rede é
+A*) 62.
+B) 30.
+C) 64.
+D) 126.
+E) 254.
+explicacao: Com /26 sobram 6 bits para hosts, que dão 2^6 = 64 endereços. Descontam-se o endereço de rede e o de broadcast, restando 62. O valor 64 ignora esse desconto, 30 corresponde a /27, 126 a /25 e 254 a /24.
+---
+assunto: Redes e infraestrutura
+fundamento: IPv6 — tamanho do endereço
+dificuldade: 1
+enunciado: Um endereço IPv6 possui comprimento, em bits, de
+A) 32.
+B) 48.
+C) 64.
+D) 96.
+E*) 128.
+explicacao: O IPv6 usa 128 bits, normalmente escritos em oito grupos hexadecimais. O IPv4 usa 32 bits, o endereço MAC tem 48 bits e 64 bits é o tamanho típico do identificador de interface em um endereço IPv6.
+---
+assunto: Segurança da informação
+fundamento: Assinatura digital — criptografia assimétrica
+dificuldade: 2
+enunciado: Em uma assinatura digital baseada em criptografia assimétrica, o remetente assina o documento com a sua chave
+A) pública, e o destinatário verifica com a chave privada do remetente.
+B) privada, e o destinatário verifica com a chave privada do destinatário.
+C) pública, e o destinatário verifica com a chave pública do destinatário.
+D*) privada, e o destinatário verifica com a chave pública do remetente.
+E) simétrica compartilhada, e qualquer terceiro verifica com a mesma chave.
+explicacao: Quem assina usa a chave privada, que só ele possui; quem verifica usa a chave pública correspondente, que pode ser divulgada. Isso garante autenticidade e não repúdio, além de integridade quando combinada com função de hash.
+---
+assunto: Segurança da informação
+fundamento: Pilares da segurança — disponibilidade
+dificuldade: 1
+enunciado: Um ataque de negação de serviço distribuído (DDoS) que torna um sistema inacessível aos usuários legítimos compromete, principalmente, a
+A) confidencialidade.
+B*) disponibilidade.
+C) integridade.
+D) autenticidade.
+E) irretratabilidade.
+explicacao: O DDoS sobrecarrega recursos até o serviço deixar de responder, afetando a disponibilidade. Confidencialidade trata de acesso indevido à informação e integridade trata de alteração indevida.
+---
+assunto: Segurança da informação
+fundamento: Funções de hash criptográficas
+dificuldade: 2
+enunciado: Sobre as funções de hash criptográficas, é correto afirmar que
+A*) uma pequena alteração na entrada produz um resumo completamente diferente.
+B) permitem recuperar a mensagem original a partir do resumo, com a chave correta.
+C) geram resumos de tamanho proporcional ao tamanho da mensagem de entrada.
+D) exigem um par de chaves, uma pública e outra privada, para gerar o resumo.
+E) garantem a confidencialidade do conteúdo do arquivo resumido.
+explicacao: A sensibilidade a pequenas mudanças (efeito avalanche) permite detectar alteração, ou seja, verificar integridade. O hash é unidirecional, produz resumo de tamanho fixo, não usa chaves por si só e não oculta o conteúdo.
+---
+assunto: Segurança da informação
+fundamento: Malware — ransomware
+dificuldade: 1
+enunciado: O tipo de código malicioso que cifra os arquivos da vítima e exige pagamento para fornecer a chave de decifração é denominado
+A) spyware.
+B) rootkit.
+C*) ransomware.
+D) adware.
+E) keylogger.
+explicacao: Ransomware sequestra dados mediante cifragem e exige resgate. Spyware coleta informações, rootkit oculta a presença do invasor, adware exibe anúncios e keylogger registra teclas digitadas.
+---
+assunto: Segurança da informação
+fundamento: ABNT NBR ISO/IEC 27001
+dificuldade: 2
+enunciado: A norma que especifica os requisitos para estabelecer, implementar, manter e melhorar continuamente um Sistema de Gestão de Segurança da Informação (SGSI) é a ABNT NBR ISO/IEC
+A) 27002.
+B) 27005.
+C) 20000.
+D) 38500.
+E*) 27001.
+explicacao: A 27001 traz os requisitos do SGSI. A 27002 é o código de práticas com controles, a 27005 trata da gestão de riscos de segurança, a 20000 da gestão de serviços de TI e a 38500 da governança corporativa de TI.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL 4 — cadeia de valor de serviço
+dificuldade: 2
+enunciado: No ITIL 4, o conjunto de atividades inter-relacionadas que a organização executa para entregar um produto ou serviço valioso aos consumidores é denominado
+A*) cadeia de valor de serviço.
+B) ciclo de vida do serviço.
+C) acordo de nível de serviço.
+D) catálogo de serviços.
+E) estratégia de serviço.
+explicacao: A cadeia de valor de serviço é o componente operacional do sistema de valor de serviço do ITIL 4. Ciclo de vida e estratégia de serviço são termos do ITIL v3, e SLA e catálogo são instrumentos de gestão.
+---
+assunto: Governança e gestão de TI
+fundamento: COBIT 2019 — domínio de governança EDM
+dificuldade: 2
+enunciado: No COBIT 2019, o domínio que reúne os objetivos de governança, voltados a avaliar, dirigir e monitorar, é o
+A) APO — Alinhar, Planejar e Organizar.
+B) BAI — Construir, Adquirir e Implementar.
+C) DSS — Entregar, Serviço e Suporte.
+D) MEA — Monitorar, Avaliar e Analisar.
+E*) EDM — Avaliar, Dirigir e Monitorar.
+explicacao: O EDM contém os objetivos de governança. Os domínios APO, BAI, DSS e MEA reúnem objetivos de gestão.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — gerenciamento de problemas
+dificuldade: 2
+enunciado: Em gerenciamento de serviços de TI, a causa, real ou potencial, de um ou mais incidentes é definida como
+A) mudança.
+B) requisição de serviço.
+C*) problema.
+D) evento.
+E) item de configuração.
+explicacao: Problema é a causa de um ou mais incidentes, e seu gerenciamento busca a causa-raiz para evitar recorrência. Incidente é a interrupção ou degradação do serviço, e a requisição é um pedido formal de algo previsto no catálogo.
+---
+assunto: Governança e gestão de TI
+fundamento: Níveis de serviço — SLA, OLA e UC
+dificuldade: 1
+enunciado: O instrumento que formaliza as metas mensuráveis de qualidade de serviço entre o prestador de TI e o cliente é o
+A) OLA.
+B*) SLA.
+C) RFC.
+D) CMDB.
+E) KPI.
+explicacao: O SLA (acordo de nível de serviço) é firmado entre prestador e cliente. O OLA é um acordo entre áreas internas, a RFC é uma requisição de mudança, o CMDB guarda itens de configuração e o KPI é um indicador.
+---
+assunto: Governança e gestão de TI
+fundamento: Continuidade de negócios — RPO e RTO
+dificuldade: 2
+enunciado: Na gestão da continuidade de negócios, o indicador que expressa a quantidade máxima de dados que a organização aceita perder, medida em tempo, é o
+A) RTO.
+B) MTTR.
+C) SLA.
+D*) RPO.
+E) BIA.
+explicacao: O RPO (objetivo de ponto de recuperação) define até quando no passado os dados devem ser recuperáveis, o que orienta a frequência do backup. O RTO é o tempo-alvo para restaurar o serviço, e o BIA é a análise de impacto nos negócios.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTTP — métodos e idempotência
+dificuldade: 2
+enunciado: Em uma API REST, o método HTTP usado para substituir integralmente um recurso existente, com semântica idempotente, é o
+A) GET.
+B) POST.
+C) HEAD.
+D) PATCH.
+E*) PUT.
+explicacao: O PUT substitui a representação completa do recurso, e repetir a mesma requisição produz o mesmo estado. O PATCH aplica alteração parcial, o POST em geral cria recursos ou dispara processamento, e GET e HEAD apenas consultam.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTTP — códigos de status
+dificuldade: 1
+enunciado: Uma API REST recebeu uma requisição POST válida e criou o novo recurso. O código de status HTTP mais apropriado para a resposta é
+A*) 201.
+B) 204.
+C) 301.
+D) 400.
+E) 404.
+explicacao: O 201 (Created) indica que a requisição teve êxito e criou um recurso. O 204 indica sucesso sem conteúdo, o 301 é redirecionamento permanente, o 400 é requisição inválida e o 404 é recurso não encontrado.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Orientação a objetos — polimorfismo
+dificuldade: 1
+enunciado: Na programação orientada a objetos, a capacidade de objetos de classes diferentes responderem à mesma mensagem de formas distintas denomina-se
+A) encapsulamento.
+B) herança.
+C) abstração.
+D*) polimorfismo.
+E) coesão.
+explicacao: Polimorfismo permite que a mesma chamada de método tenha comportamentos distintos conforme a classe do objeto. Encapsulamento oculta detalhes internos, herança reaproveita características de outra classe e abstração destaca o essencial.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JSON — tipos de valor
+dificuldade: 2
+enunciado: Entre os tipos de valor definidos nativamente pelo formato JSON, NÃO se encontra o tipo
+A) array.
+B) object.
+C*) date.
+D) boolean.
+E) null.
+explicacao: O JSON define string, number, object, array, boolean e null. Datas são representadas por convenção, em geral como string em formato ISO 8601.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JavaScript — operadores de igualdade
+dificuldade: 2
+enunciado: Em JavaScript, os resultados das expressões (5 == "5") e (5 === "5") são, respectivamente,
+A) true e true.
+B*) true e false.
+C) false e true.
+D) false e false.
+E) true e erro de execução.
+explicacao: O operador == converte os tipos antes de comparar, e por isso "5" é tratado como 5 e o resultado é true. O operador === compara valor e tipo sem conversão, e número e string são tipos diferentes, então o resultado é false.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — permissões e chmod
+dificuldade: 2
+enunciado: No Linux, após executar "chmod 754 relatorio.sh", as permissões do arquivo passam a ser
+A) dono: leitura e execução; grupo: leitura, escrita e execução; outros: leitura.
+B*) dono: leitura, escrita e execução; grupo: leitura e execução; outros: leitura.
+C) dono: leitura, escrita e execução; grupo: leitura e escrita; outros: execução.
+D) dono: leitura, escrita e execução; grupo: leitura e execução; outros: nenhuma.
+E) dono: leitura e escrita; grupo: leitura e execução; outros: leitura e escrita.
+explicacao: Na notação octal, leitura vale 4, escrita 2 e execução 1. O 7 do dono é rwx (4+2+1), o 5 do grupo é r-x (4+1) e o 4 dos demais usuários é r-- (4).
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Linux — monitoramento de processos
+dificuldade: 1
+enunciado: O comando do Linux que exibe, em tempo real e de forma contínua, os processos em execução e o consumo de CPU e de memória é o
+A) ps, pois atualiza a lista automaticamente a cada segundo.
+B) df, pois mostra o uso de CPU por processo.
+C*) top.
+D) ls, pois lista os processos do diretório /proc.
+E) kill, pois monitora e encerra processos ociosos.
+explicacao: O top apresenta a lista de processos atualizada continuamente. O ps mostra um retrato do momento, o df mostra o uso de espaço dos sistemas de arquivos, o ls lista arquivos e o kill envia sinais a processos.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: RAID — nível 5
+dificuldade: 2
+enunciado: Um arranjo RAID 5, com no mínimo três discos, distribui os dados e a informação de paridade entre os discos e, por isso,
+A*) tolera a falha de um disco sem perder dados.
+B) tolera a falha de dois discos quaisquer sem perder dados.
+C) usa um disco exclusivo para a paridade, o que o torna igual ao RAID 4.
+D) espelha todos os dados, e a capacidade útil é metade da total.
+E) não oferece redundância, apenas ganho de desempenho.
+explicacao: No RAID 5 a paridade é distribuída, e o arranjo suporta a falha de um disco. Duas falhas simultâneas causam perda de dados. O disco de paridade exclusivo é característica do RAID 4, o espelhamento é do RAID 1 e a ausência de redundância é do RAID 0.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Virtualização — hipervisores
+dificuldade: 2
+enunciado: O hipervisor que é executado diretamente sobre o hardware, sem a necessidade de um sistema operacional hospedeiro, é classificado como do tipo
+A) 0, ou emulador de aplicações.
+B) 2, ou hospedado.
+C) 3, ou de contêiner.
+D) 4, ou de rede.
+E*) 1, ou nativo (bare metal).
+explicacao: O hipervisor tipo 1 roda direto no hardware e gerencia as máquinas virtuais. O tipo 2 é executado como aplicativo sobre um sistema operacional hospedeiro. As demais classificações não existem na taxonomia usual.
+---
+assunto: Infraestrutura, hardware e sistemas
+fundamento: Windows Server — Active Directory e GPO
+dificuldade: 2
+enunciado: Em um domínio Active Directory, a aplicação centralizada de configurações e restrições a usuários e computadores é feita por meio de
+A) DNS reverso.
+B) arquivos de lote (.bat) distribuídos manualmente.
+C) listas de controle de acesso de rede.
+D*) objetos de política de grupo (GPO).
+E) servidores de impressão.
+explicacao: As GPOs permitem definir configurações de segurança, de área de trabalho e de software para usuários e computadores de um domínio, vinculadas a sites, domínios ou unidades organizacionais.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 5º, II
+dificuldade: 2
+enunciado: Segundo a Lei Geral de Proteção de Dados Pessoais, é considerado dado pessoal sensível o dado
+A) referente ao endereço de e-mail do titular.
+B) relativo ao número do CPF do titular.
+C) de nome completo vinculado ao local de trabalho.
+D*) biométrico, quando vinculado a uma pessoa natural.
+E) de endereço residencial do titular.
+explicacao: O art. 5º, II, da LGPD inclui entre os dados sensíveis o dado genético ou biométrico, quando vinculado a pessoa natural, além de origem racial ou étnica, convicção religiosa, opinião política, saúde e vida sexual. Os demais itens são dados pessoais comuns.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 5º, VI e VII
+dificuldade: 2
+enunciado: De acordo com a LGPD, a pessoa natural ou jurídica a quem competem as decisões referentes ao tratamento de dados pessoais é o
+A*) controlador.
+B) operador.
+C) encarregado.
+D) titular.
+E) agente de fiscalização.
+explicacao: O controlador toma as decisões sobre o tratamento (art. 5º, VI). O operador realiza o tratamento em nome do controlador (VII), o encarregado é o canal de comunicação (VIII) e o titular é a pessoa a quem os dados se referem (V).
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 5º, VIII
+dificuldade: 1
+enunciado: Na LGPD, a pessoa indicada pelo controlador e pelo operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD) é o
+A) operador.
+B) titular.
+C) controlador conjunto.
+D) auditor interno.
+E*) encarregado.
+explicacao: O art. 5º, VIII, define o encarregado como canal de comunicação entre controlador, titulares e ANPD. Ele não se confunde com o operador, que realiza o tratamento em nome do controlador.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 12
+dificuldade: 3
+enunciado: Em relação aos dados anonimizados, a LGPD estabelece que
+A) são sempre considerados dados pessoais, para qualquer finalidade.
+B*) não são considerados dados pessoais, salvo se o processo de anonimização puder ser revertido.
+C) só podem ser tratados com o consentimento expresso do titular.
+D) devem ser eliminados imediatamente após a anonimização.
+E) estão sujeitos às mesmas regras dos dados pessoais sensíveis.
+explicacao: Segundo o art. 12, dados anonimizados não são dados pessoais, salvo quando o processo de anonimização for revertido com meios próprios ou, com esforços razoáveis, puder ser revertido. Por isso a lei só se aplica a eles nessa hipótese.
+---
+assunto: LGPD e proteção de dados
+fundamento: Lei 13.709/2018, art. 48
+dificuldade: 2
+enunciado: Quando ocorre um incidente de segurança que possa acarretar risco ou dano relevante aos titulares, a LGPD determina que o controlador
+A) aguarde a notificação da ANPD para só então informar os titulares.
+B) comunique apenas aos titulares, sem necessidade de informar a ANPD.
+C*) comunique à ANPD e ao titular a ocorrência do incidente.
+D) registre o fato internamente e comunique somente se houver indenização.
+E) comunique apenas ao operador, a quem cabe informar as autoridades.
+explicacao: O art. 48 impõe ao controlador comunicar à autoridade nacional e ao titular o incidente de segurança que possa acarretar risco ou dano relevante. A comunicação deve conter, entre outros itens, a descrição da natureza dos dados afetados e as medidas adotadas.

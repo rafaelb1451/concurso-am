@@ -1,0 +1,853 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelo OSI — camada de rede",
+    "dificuldade": 1,
+    "enunciado": "No modelo OSI, o roteamento de pacotes entre redes é função da camada",
+    "alternativas": [
+      "física.",
+      "de enlace.",
+      "de rede.",
+      "de sessão.",
+      "de aplicação."
+    ],
+    "correta": 2,
+    "explicacao": "A camada de rede (3) trata do endereçamento lógico e do roteamento, e o IP é seu principal protocolo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelo OSI — camada de enlace",
+    "dificuldade": 2,
+    "enunciado": "O endereço MAC é utilizado na camada de",
+    "alternativas": [
+      "aplicação.",
+      "transporte.",
+      "rede.",
+      "enlace.",
+      "apresentação."
+    ],
+    "correta": 3,
+    "explicacao": "O MAC identifica a interface na camada de enlace de dados, e o IP atua na camada de rede.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Protocolo ARP",
+    "dificuldade": 2,
+    "enunciado": "O protocolo ARP é usado para descobrir",
+    "alternativas": [
+      "o nome de domínio de um host.",
+      "a rota até um servidor remoto.",
+      "a velocidade do enlace.",
+      "o tamanho da janela do TCP.",
+      "o endereço MAC a partir do endereço IP."
+    ],
+    "correta": 4,
+    "explicacao": "O ARP mapeia o IP no MAC dentro da rede local, por meio de broadcast.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "ICMP — ping",
+    "dificuldade": 2,
+    "enunciado": "O comando ping utiliza, para testar a conectividade, o protocolo",
+    "alternativas": [
+      "ICMP.",
+      "HTTP.",
+      "SMTP.",
+      "FTP.",
+      "SNMP."
+    ],
+    "correta": 0,
+    "explicacao": "O ping envia mensagens ICMP echo request e aguarda o echo reply, e mede o tempo de ida e volta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Portas conhecidas",
+    "dificuldade": 1,
+    "enunciado": "A porta padrão do protocolo HTTPS é a",
+    "alternativas": [
+      "21.",
+      "443.",
+      "25.",
+      "80.",
+      "3306."
+    ],
+    "correta": 1,
+    "explicacao": "O HTTPS usa a 443, e o HTTP, a 80. O FTP usa a 21, o SMTP, a 25, e o MySQL, a 3306.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Máscara de sub-rede",
+    "dificuldade": 2,
+    "enunciado": "A máscara 255.255.255.0 corresponde ao prefixo",
+    "alternativas": [
+      "/24.",
+      "/8.",
+      "/16.",
+      "/28.",
+      "/30."
+    ],
+    "correta": 0,
+    "explicacao": "Três octetos completos têm 24 bits em 1, o que dá /24, com 254 hosts úteis.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sub-redes — cálculo",
+    "dificuldade": 3,
+    "enunciado": "Uma rede /27 de IPv4 oferece quantos endereços utilizáveis para hosts?",
+    "alternativas": [
+      "14.",
+      "30.",
+      "16.",
+      "32.",
+      "64."
+    ],
+    "correta": 1,
+    "explicacao": "Em /27 restam 5 bits para hosts: 2^5 = 32 endereços, dos quais 2 são reservados (rede e broadcast), restando 30.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "NAT",
+    "dificuldade": 2,
+    "enunciado": "O NAT permite que",
+    "alternativas": [
+      "os pacotes sejam cifrados na origem.",
+      "o DNS resolva nomes mais rápido.",
+      "as redes usem apenas IPv6.",
+      "o switch aprenda endereços MAC.",
+      "hosts privados usem um IP público."
+    ],
+    "correta": 4,
+    "explicacao": "O NAT traduz endereços privados em públicos, e economiza endereços IPv4.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Firewall — stateful",
+    "dificuldade": 3,
+    "enunciado": "Um firewall com inspeção de estado (stateful) decide sobre os pacotes",
+    "alternativas": [
+      "olhando apenas o endereço MAC de origem.",
+      "sem registrar nenhuma informação das conexões.",
+      "considerando o estado da conexão.",
+      "apenas pelo conteúdo das páginas web.",
+      "somente pela hora do dia."
+    ],
+    "correta": 2,
+    "explicacao": "A tabela de estados permite aceitar respostas de conexões iniciadas internamente, ao contrário do filtro de pacotes simples.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Proxy reverso e balanceador",
+    "dificuldade": 3,
+    "enunciado": "Um balanceador de carga tem como finalidade",
+    "alternativas": [
+      "cifrar as senhas dos usuários.",
+      "armazenar cópias de segurança.",
+      "compilar o código das aplicações.",
+      "distribuir requisições entre servidores.",
+      "bloquear apenas os vírus."
+    ],
+    "correta": 3,
+    "explicacao": "O balanceador melhora a disponibilidade e o desempenho, e pode verificar a saúde dos servidores e redirecionar o tráfego.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Processos e threads",
+    "dificuldade": 3,
+    "enunciado": "Em um sistema operacional, as threads de um mesmo processo",
+    "alternativas": [
+      "não compartilham memória.",
+      "compartilham a memória do processo.",
+      "rodam sempre em computadores diferentes.",
+      "têm cada uma sua própria tabela de arquivos.",
+      "só podem existir em número de uma."
+    ],
+    "correta": 1,
+    "explicacao": "As threads dividem código, dados e arquivos abertos, e têm pilha e registradores próprios. Por isso a criação e a troca de contexto são mais leves.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Escalonamento de processos",
+    "dificuldade": 3,
+    "enunciado": "No escalonamento Round Robin, cada processo recebe",
+    "alternativas": [
+      "uma fatia de tempo, em rodízio.",
+      "a CPU até terminar, sem interrupção.",
+      "a CPU apenas se tiver a maior prioridade.",
+      "a CPU na ordem alfabética do nome.",
+      "um núcleo exclusivo."
+    ],
+    "correta": 0,
+    "explicacao": "O Round Robin é preemptivo, e cada processo executa durante um quantum, voltando ao fim da fila se não terminar.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Deadlock — condições",
+    "dificuldade": 3,
+    "enunciado": "Entre as condições necessárias para um deadlock, inclui-se a",
+    "alternativas": [
+      "preempção forçada de recursos.",
+      "ausência de exclusão mútua.",
+      "liberação imediata dos recursos.",
+      "execução em um único processo.",
+      "espera circular entre processos."
+    ],
+    "correta": 4,
+    "explicacao": "As quatro condições são exclusão mútua, posse e espera, não preempção e espera circular. Eliminar uma delas previne o deadlock.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Memória virtual — paginação",
+    "dificuldade": 3,
+    "enunciado": "Na paginação, a memória é dividida em blocos de",
+    "alternativas": [
+      "tamanho variável, definidos pelo programa.",
+      "apenas um byte cada.",
+      "tamanho fixo, as páginas.",
+      "tamanho igual ao do disco rígido.",
+      "dados ordenados por nome."
+    ],
+    "correta": 2,
+    "explicacao": "A paginação elimina a fragmentação externa, e a tabela de páginas faz o mapeamento entre endereços virtuais e físicos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Memória virtual — thrashing",
+    "dificuldade": 3,
+    "enunciado": "O thrashing ocorre quando o sistema",
+    "alternativas": [
+      "executa muitos processos sem usar memória.",
+      "fica com a memória totalmente livre.",
+      "usa somente discos de estado sólido.",
+      "gasta mais tempo trocando páginas.",
+      "desativa a memória virtual por completo."
+    ],
+    "correta": 3,
+    "explicacao": "Com muitos processos e pouca memória, há excesso de faltas de página, e o desempenho cai de forma acentuada.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Sistemas de arquivos — inode",
+    "dificuldade": 3,
+    "enunciado": "Em sistemas de arquivos Unix, o inode armazena",
+    "alternativas": [
+      "apenas o nome do arquivo.",
+      "o conteúdo integral do arquivo.",
+      "a senha do dono do arquivo.",
+      "o histórico de acessos do usuário.",
+      "os metadados do arquivo."
+    ],
+    "correta": 4,
+    "explicacao": "O inode guarda dono, permissões, tamanho, datas e ponteiros para os blocos de dados. O nome fica no diretório.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "CPU — pipeline",
+    "dificuldade": 3,
+    "enunciado": "O pipeline de instruções em um processador permite",
+    "alternativas": [
+      "cifrar o código dos programas.",
+      "aumentar a memória disponível.",
+      "sobrepor etapas de instruções.",
+      "substituir o sistema operacional.",
+      "reduzir o consumo de disco."
+    ],
+    "correta": 2,
+    "explicacao": "Dividir a execução em estágios sobrepõe instruções, e aumenta a vazão, ainda que cada instrução leve o mesmo tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Cache de CPU",
+    "dificuldade": 2,
+    "enunciado": "A memória cache da CPU tem como objetivo",
+    "alternativas": [
+      "guardar arquivos do usuário em definitivo.",
+      "reduzir o tempo de acesso a dados frequentes.",
+      "substituir o disco rígido.",
+      "ampliar a quantidade de RAM.",
+      "armazenar o sistema operacional."
+    ],
+    "correta": 1,
+    "explicacao": "A cache fica entre a CPU e a RAM, e explora a localidade de referência. Os níveis L1, L2 e L3 variam em velocidade e tamanho.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "SSD e HD",
+    "dificuldade": 1,
+    "enunciado": "Em comparação com o disco rígido (HD), o SSD",
+    "alternativas": [
+      "é mais lento no acesso aleatório.",
+      "tem partes mecânicas móveis.",
+      "perde os dados ao ser desligado.",
+      "acessa os dados com menor latência.",
+      "só funciona em servidores."
+    ],
+    "correta": 3,
+    "explicacao": "O SSD usa memória flash, sem partes móveis, e tem baixa latência. Porém tem vida útil limitada por ciclos de escrita.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Banco de dados — ACID",
+    "dificuldade": 2,
+    "enunciado": "Na sigla ACID, a propriedade \"I\" refere-se a",
+    "alternativas": [
+      "isolamento.",
+      "integridade referencial.",
+      "indexação.",
+      "interoperabilidade.",
+      "imutabilidade."
+    ],
+    "correta": 0,
+    "explicacao": "ACID significa atomicidade, consistência, isolamento e durabilidade.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Banco de dados — chave estrangeira",
+    "dificuldade": 2,
+    "enunciado": "A chave estrangeira serve para",
+    "alternativas": [
+      "garantir a unicidade de uma coluna.",
+      "ordenar os registros da tabela.",
+      "criptografar os valores da coluna.",
+      "acelerar as consultas de agregação.",
+      "manter a integridade entre tabelas."
+    ],
+    "correta": 4,
+    "explicacao": "A chave estrangeira exige que o valor exista na tabela referenciada, o que evita registros órfãos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Banco de dados",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Modelo dimensional — fato e dimensão",
+    "dificuldade": 2,
+    "enunciado": "Em um data warehouse, a tabela fato armazena",
+    "alternativas": [
+      "as medidas numéricas dos eventos.",
+      "as descrições dos atributos de análise.",
+      "apenas os dados cadastrais de usuários.",
+      "as regras de acesso aos dados.",
+      "as cópias de segurança do banco."
+    ],
+    "correta": 0,
+    "explicacao": "A tabela fato guarda métricas, como valor e quantidade, ligadas às dimensões, como tempo, produto e cliente.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Ciclo de vida — modelo cascata",
+    "dificuldade": 2,
+    "enunciado": "No modelo em cascata, as fases do desenvolvimento ocorrem",
+    "alternativas": [
+      "em ciclos curtos, com entregas semanais.",
+      "em sequência, uma após a outra.",
+      "todas ao mesmo tempo.",
+      "apenas no final do projeto.",
+      "por decisão individual dos programadores."
+    ],
+    "correta": 1,
+    "explicacao": "O cascata tem fases sequenciais, como requisitos, projeto, codificação, testes e manutenção, e é pouco flexível a mudanças.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Integração contínua",
+    "dificuldade": 2,
+    "enunciado": "A integração contínua propõe que os desenvolvedores",
+    "alternativas": [
+      "trabalhem isolados até o fim do projeto.",
+      "testem o sistema só na entrega final.",
+      "integrem o código com frequência.",
+      "mantenham versões locais por meses.",
+      "enviem código apenas por e-mail."
+    ],
+    "correta": 2,
+    "explicacao": "Integrações frequentes, com build e testes automáticos, revelam conflitos e defeitos cedo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Manutenção de software",
+    "dificuldade": 3,
+    "enunciado": "A manutenção adaptativa de um software consiste em",
+    "alternativas": [
+      "corrigir defeitos encontrados em produção.",
+      "melhorar o desempenho sem mudar o ambiente.",
+      "incluir uma funcionalidade pedida pelo usuário.",
+      "alterar o sistema por mudanças no ambiente.",
+      "reestruturar o código sem alterar o comportamento."
+    ],
+    "correta": 3,
+    "explicacao": "A corretiva trata de defeitos, a adaptativa, de mudanças de ambiente, como novo sistema operacional, a perfectiva, de melhorias, e a preventiva, de prevenção de problemas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Engenharia de software",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Refatoração",
+    "dificuldade": 2,
+    "enunciado": "A refatoração é a atividade de",
+    "alternativas": [
+      "melhorar o código sem mudar o comportamento.",
+      "acrescentar novas funcionalidades ao sistema.",
+      "corrigir erros de segurança conhecidos.",
+      "reescrever o sistema em outra linguagem.",
+      "apagar o histórico do repositório."
+    ],
+    "correta": 0,
+    "explicacao": "Refatorar melhora a legibilidade e a manutenibilidade, e depende de testes automatizados para garantir que o comportamento se mantenha.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Princípios — menor privilégio",
+    "dificuldade": 2,
+    "enunciado": "O princípio do menor privilégio determina que cada usuário receba",
+    "alternativas": [
+      "acesso total, para agilizar o trabalho.",
+      "as permissões de seu superior hierárquico.",
+      "os mesmos acessos de todos os colegas.",
+      "acessos temporários sem registro.",
+      "só as permissões necessárias às tarefas."
+    ],
+    "correta": 4,
+    "explicacao": "Limitar os privilégios reduz o impacto de erros, abusos e contas comprometidas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Criptografia assimétrica",
+    "dificuldade": 2,
+    "enunciado": "Na criptografia assimétrica, a mensagem cifrada com a chave pública do destinatário só pode ser decifrada",
+    "alternativas": [
+      "com a mesma chave pública.",
+      "por qualquer pessoa na rede.",
+      "com a chave privada do destinatário.",
+      "com a chave pública do remetente.",
+      "sem nenhuma chave."
+    ],
+    "correta": 2,
+    "explicacao": "O par de chaves é matematicamente ligado. Só a privada, mantida em sigilo, abre o que a pública cifrou.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Assinatura digital",
+    "dificuldade": 3,
+    "enunciado": "Na assinatura digital, o signatário gera a assinatura usando",
+    "alternativas": [
+      "a chave pública do destinatário.",
+      "uma senha compartilhada com o destinatário.",
+      "a chave secreta do servidor de e-mail.",
+      "a própria chave privada, sobre o hash.",
+      "o endereço IP do computador."
+    ],
+    "correta": 3,
+    "explicacao": "Qualquer um verifica a assinatura com a chave pública do signatário, o que comprova autoria, integridade e não repúdio.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Hash — propriedades",
+    "dificuldade": 3,
+    "enunciado": "Uma função de hash criptográfica deve ser",
+    "alternativas": [
+      "reversível, para recuperar o texto original.",
+      "unidirecional e resistente a colisões.",
+      "lenta apenas na verificação.",
+      "dependente de uma chave pública.",
+      "capaz de gerar saídas de tamanho variável."
+    ],
+    "correta": 1,
+    "explicacao": "O hash produz resumo de tamanho fixo, de modo que é inviável obter a entrada a partir da saída, ou achar duas entradas com o mesmo resumo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backup e ransomware",
+    "dificuldade": 3,
+    "enunciado": "A melhor medida para recuperar dados após um ataque de ransomware é manter",
+    "alternativas": [
+      "apenas o antivírus atualizado.",
+      "a cópia na mesma rede do servidor principal.",
+      "o pagamento do resgate como plano.",
+      "backups isolados e testados.",
+      "todos os arquivos em uma única unidade."
+    ],
+    "correta": 3,
+    "explicacao": "Cópias isoladas (offline ou imutáveis) não são alcançadas pelo malware, e os testes de restauração comprovam a recuperação.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Phishing",
+    "dificuldade": 1,
+    "enunciado": "O phishing é uma técnica em que o atacante",
+    "alternativas": [
+      "quebra senhas por tentativa e erro.",
+      "derruba servidores por excesso de tráfego.",
+      "explora uma falha no sistema operacional.",
+      "instala hardware oculto na rede.",
+      "tenta enganar a vítima para obter dados."
+    ],
+    "correta": 4,
+    "explicacao": "Usa mensagens falsas que imitam instituições, e a defesa é a atenção do usuário, a verificação do remetente e o uso de MFA.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Segurança de e-mail — SPF e DKIM",
+    "dificuldade": 3,
+    "enunciado": "O mecanismo SPF, no e-mail, serve para",
+    "alternativas": [
+      "criptografar o conteúdo da mensagem.",
+      "comprimir os anexos.",
+      "listar os servidores de envio do domínio.",
+      "bloquear anexos executáveis.",
+      "arquivar as mensagens por anos."
+    ],
+    "correta": 2,
+    "explicacao": "O SPF lista, no DNS, os servidores autorizados a enviar pelo domínio. O DKIM assina as mensagens, e o DMARC define a política.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Plano de recuperação de desastres",
+    "dificuldade": 3,
+    "enunciado": "O RTO (Recovery Time Objective) indica",
+    "alternativas": [
+      "o tempo máximo para restaurar um serviço.",
+      "a quantidade máxima de dados que pode ser perdida.",
+      "o custo total do plano de continuidade.",
+      "o número de backups mantidos.",
+      "o tempo de vida de um certificado."
+    ],
+    "correta": 0,
+    "explicacao": "O RTO é o prazo de recuperação, e o RPO é a perda máxima de dados, medida em tempo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Plano de recuperação — RPO",
+    "dificuldade": 3,
+    "enunciado": "Se o RPO de um sistema é de 4 horas, o backup deve ocorrer",
+    "alternativas": [
+      "a cada 24 horas.",
+      "a cada 4 horas, no máximo.",
+      "uma vez por semana.",
+      "uma vez por mês.",
+      "somente após os incidentes."
+    ],
+    "correta": 1,
+    "explicacao": "O RPO limita a perda tolerável de dados. Com 4 horas, a frequência de cópia ou replicação deve ser igual ou menor que esse intervalo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Antivírus e EDR",
+    "dificuldade": 3,
+    "enunciado": "As soluções EDR (Endpoint Detection and Response) diferenciam-se do antivírus tradicional por",
+    "alternativas": [
+      "funcionar apenas por assinatura de vírus.",
+      "atuar somente em roteadores.",
+      "dispensar qualquer telemetria.",
+      "bloquear apenas anexos de e-mail.",
+      "monitorar o comportamento dos endpoints."
+    ],
+    "correta": 4,
+    "explicacao": "O EDR coleta telemetria contínua, detecta comportamentos suspeitos e permite isolar máquinas e investigar, além da detecção por assinatura.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Segurança da informação",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Gestão de patches",
+    "dificuldade": 2,
+    "enunciado": "A gestão de correções (patches) de segurança é importante porque",
+    "alternativas": [
+      "torna desnecessário o uso de firewalls.",
+      "impede qualquer ataque de engenharia social.",
+      "elimina vulnerabilidades conhecidas.",
+      "dispensa o controle de acesso.",
+      "substitui os backups."
+    ],
+    "correta": 2,
+    "explicacao": "Muitos ataques exploram falhas já corrigidas, e atualizar de forma planejada e testada reduz a janela de exposição.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

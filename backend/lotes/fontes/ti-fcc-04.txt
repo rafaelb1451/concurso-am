@@ -1,0 +1,419 @@
+# Lote 04 — Programação, orientação a objetos e web (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Orientação a objetos — encapsulamento
+dificuldade: 1
+enunciado: Na orientação a objetos, o encapsulamento consiste em
+A*) ocultar o estado interno do objeto e expô-lo por métodos.
+B) permitir que qualquer classe altere livremente seus atributos.
+C) criar subclasses que reaproveitam todos os métodos da classe pai.
+D) executar o mesmo método de formas diferentes em cada classe.
+E) separar o código do programa em arquivos físicos distintos.
+explicacao: O encapsulamento protege o estado do objeto, em geral com atributos privados e acesso por métodos públicos. Reaproveitar código de uma classe pai é herança, e variar o comportamento de um método é polimorfismo.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Orientação a objetos — herança
+dificuldade: 1
+enunciado: A herança permite que uma classe
+A) oculte seus atributos de todas as outras classes do sistema.
+B*) herde atributos e métodos de uma superclasse.
+C) seja instanciada diretamente, sem construtor definido.
+D) execute duas tarefas ao mesmo tempo em threads distintas.
+E) armazene objetos de qualquer tipo em uma lista genérica.
+explicacao: Na herança, a subclasse recebe características da superclasse e pode estendê-las ou redefini-las. Isso promove reutilização de código e relação do tipo "é um".
+---
+assunto: Programação e desenvolvimento web
+fundamento: Orientação a objetos — classe abstrata e interface
+dificuldade: 2
+enunciado: Em Java, uma classe abstrata difere de uma interface porque a classe abstrata
+A) não pode conter nenhum método com implementação.
+B) pode ser instanciada diretamente com o operador new.
+C*) pode ter atributos de instância e métodos prontos.
+D) permite herança múltipla de classes.
+E) não pode ser estendida por outras classes.
+explicacao: A classe abstrata pode declarar atributos de instância e métodos concretos, e não pode ser instanciada. Já a interface define contrato, sem estado de instância, e uma classe pode implementar várias interfaces, enquanto só estende uma única classe.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — tratamento de exceções
+dificuldade: 2
+enunciado: Em Java, o bloco finally, associado a um try, é executado
+A) apenas quando ocorre uma exceção no bloco try.
+B) apenas quando o bloco try termina sem exceções.
+C) somente se houver um bloco catch correspondente.
+D*) com ou sem exceção, para liberar recursos.
+E) nunca, quando o método possui a instrução return.
+explicacao: O finally é executado em ambos os casos e serve para liberar recursos, como arquivos e conexões. Ele roda mesmo com return no try, e só deixa de rodar em situações extremas, como o encerramento da JVM.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — exceções verificadas
+dificuldade: 3
+enunciado: Em Java, as exceções verificadas (checked exceptions), como IOException, são aquelas que
+A) o compilador não exige que sejam tratadas nem declaradas.
+B) só ocorrem em tempo de compilação, nunca em execução.
+C) herdam de RuntimeException e Error.
+D) encerram a JVM obrigatoriamente quando ocorrem.
+E*) o compilador exige tratar com catch ou throws.
+explicacao: As exceções verificadas são subclasses de Exception que não herdam de RuntimeException, e o compilador exige o tratamento ou a declaração. As não verificadas herdam de RuntimeException ou de Error.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — coleções
+dificuldade: 2
+enunciado: Entre as estruturas da API de coleções de Java, aquela que NÃO admite elementos duplicados é a
+A) ArrayList.
+B) LinkedList.
+C*) HashSet.
+D) Vector.
+E) ArrayDeque.
+explicacao: Set representa conjuntos sem repetição, e o HashSet é sua implementação baseada em tabela hash. List admite repetição, e ArrayList, LinkedList e Vector são listas. O ArrayDeque é uma fila dupla.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — Map
+dificuldade: 2
+enunciado: A interface Map, em Java, associa
+A) cada elemento a um índice numérico sequencial.
+B) cada elemento a sua posição na memória.
+C) elementos duplicados em uma sequência ordenada.
+D*) chaves únicas a valores.
+E) apenas objetos de tipos primitivos entre si.
+explicacao: Um Map guarda pares chave-valor, e as chaves não se repetem. Implementações comuns são HashMap, LinkedHashMap e TreeMap.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — generics
+dificuldade: 3
+enunciado: O uso de generics em Java, como em List<String>, tem como principal benefício
+A) acelerar a execução do programa pelo uso de tipos primitivos.
+B) dispensar a declaração de tipos nas variáveis locais.
+C) permitir armazenar valores de tipos diferentes na mesma lista.
+D) eliminar a necessidade de coletor de lixo.
+E*) checar tipos na compilação e evitar conversões.
+explicacao: Com generics o compilador garante que a coleção só receba o tipo declarado, e dispensa casts na leitura. A informação de tipo é apagada em execução (type erasure).
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — palavra-chave static
+dificuldade: 2
+enunciado: Em Java, um atributo declarado como static
+A) é criado separadamente para cada objeto instanciado.
+B*) é da classe e compartilhado entre as instâncias.
+C) só pode ser lido, nunca modificado.
+D) existe apenas durante a execução de um método.
+E) é sempre privado e inacessível a outras classes.
+explicacao: Um membro estático é associado à classe e não ao objeto, e existe uma única cópia dele. Impedir a modificação é função de final.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — sobrecarga e sobrescrita
+dificuldade: 2
+enunciado: A sobrescrita (override) de métodos ocorre quando
+A) uma classe define vários métodos de mesmo nome e parâmetros diferentes.
+B) um método é declarado como privado em uma interface.
+C*) a subclasse redefine um método herdado, com a mesma assinatura.
+D) dois objetos compartilham o mesmo endereço de memória.
+E) uma variável local recebe o mesmo nome de um atributo.
+explicacao: Na sobrescrita, a subclasse oferece nova implementação para um método da superclasse e mantém a assinatura. Métodos de mesmo nome com parâmetros diferentes na mesma classe configuram sobrecarga.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Python — tipos de dados mutáveis
+dificuldade: 2
+enunciado: Em Python, entre os tipos abaixo, o que é imutável é a
+A) lista.
+B) lista aninhada.
+C) dicionário.
+D*) tupla.
+E) conjunto (set).
+explicacao: Tuplas e strings são imutáveis. Listas, dicionários e conjuntos podem ser alterados após a criação.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Python — resultado de expressão
+dificuldade: 2
+enunciado: Em Python 3, o resultado da expressão 7 // 2 + 7 % 2 é
+A) 3.
+B*) 4.
+C) 5.
+D) 3.5.
+E) 4.5.
+explicacao: A divisão inteira 7 // 2 resulta em 3, e o resto 7 % 2 resulta em 1. A soma é 4.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Python — indexação de listas
+dificuldade: 2
+enunciado: Em Python, dada a lista x = [10, 20, 30, 40, 50], a expressão x[-2] retorna
+A) 20.
+B) 30.
+C) 50.
+D*) 40.
+E) um erro de índice.
+explicacao: Índices negativos contam a partir do fim, e -1 é o último elemento. Assim, x[-2] é o penúltimo, ou seja, 40.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Lógica de programação — laços
+dificuldade: 2
+enunciado: O trecho "s = 0; para i de 1 até 5, passo 2: s = s + i" resulta, ao final, em s igual a
+A) 6.
+B) 8.
+C*) 9.
+D) 15.
+E) 5.
+explicacao: Com passo 2, i assume 1, 3 e 5, e a soma é 9. Somar todos os inteiros de 1 a 5 daria 15.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Algoritmos — recursão
+dificuldade: 3
+enunciado: Uma função recursiva, para terminar corretamente, precisa ter
+A) apenas chamadas a si mesma, sem condição alguma.
+B) um laço enquanto dentro de cada chamada.
+C) variáveis globais para armazenar o resultado.
+D*) um caso base que interrompa as chamadas.
+E) parâmetros do tipo inteiro, obrigatoriamente.
+explicacao: Sem caso base a recursão continua indefinidamente e estoura a pilha de chamadas. Cada chamada deve também aproximar-se do caso base.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTML5 — elementos semânticos
+dificuldade: 1
+enunciado: Entre as marcações do HTML5, a que representa o rodapé de uma página ou de uma seção é
+A) <header>.
+B) <section>.
+C) <nav>.
+D) <aside>.
+E*) <footer>.
+explicacao: O elemento footer representa o rodapé. O header é o cabeçalho, o nav agrupa links de navegação, o aside traz conteúdo relacionado e o section divide o conteúdo em seções temáticas.
+---
+assunto: Programação e desenvolvimento web
+fundamento: CSS — seletores
+dificuldade: 2
+enunciado: Em CSS, o seletor .aviso aplica o estilo aos elementos que
+A) possuem o identificador (id) aviso.
+B) são do tipo de marcação aviso.
+C*) possuem a classe aviso.
+D) são filhos diretos do corpo da página.
+E) estão em estado de foco no navegador.
+explicacao: O ponto indica seletor de classe, e o cerquilha (#) indica seletor de id. O nome sem prefixo seleciona o tipo de elemento.
+---
+assunto: Programação e desenvolvimento web
+fundamento: CSS — modelo de caixa
+dificuldade: 2
+enunciado: No modelo de caixa do CSS, a área entre o conteúdo e a borda do elemento é denominada
+A) margem (margin).
+B*) preenchimento (padding).
+C) contorno (outline).
+D) espaçamento de células (spacing).
+E) fundo (background).
+explicacao: O padding é o espaço interno entre o conteúdo e a borda. A margin é o espaço externo, que separa o elemento dos vizinhos.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JavaScript — declaração de variáveis
+dificuldade: 2
+enunciado: Em JavaScript moderno, a palavra-chave que declara uma constante cujo identificador não pode ser reatribuído é
+A) var.
+B) let.
+C) function.
+D*) const.
+E) static.
+explicacao: A const impede a reatribuição do identificador, embora o conteúdo de um objeto referenciado possa mudar. A let declara variável com escopo de bloco, e var tem escopo de função.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JavaScript — assincronismo
+dificuldade: 3
+enunciado: Em JavaScript, uma Promise representa
+A) um laço que bloqueia a execução até terminar.
+B*) o resultado futuro de uma operação assíncrona.
+C) uma variável com escopo global obrigatório.
+D) uma função que só pode ser chamada uma vez.
+E) um evento exclusivo do carregamento da página.
+explicacao: A Promise é um objeto que representa o desfecho eventual de uma operação assíncrona, com os estados pendente, cumprida e rejeitada. É consumida com then, catch ou async/await.
+---
+assunto: Programação e desenvolvimento web
+fundamento: DOM
+dificuldade: 2
+enunciado: O DOM (Document Object Model) é
+A) uma linguagem de marcação para criar páginas.
+B) um protocolo de transferência de arquivos.
+C) um banco de dados que roda no navegador.
+D) uma biblioteca de estilos de interface.
+E*) uma árvore de objetos do documento, manipulável por scripts.
+explicacao: O navegador transforma o HTML em uma árvore de objetos, e os scripts podem ler e alterar nós, atributos e estilos, o que atualiza a página.
+---
+assunto: Programação e desenvolvimento web
+fundamento: REST — características
+dificuldade: 2
+enunciado: Uma das restrições da arquitetura REST é a ausência de estado entre requisições (stateless), o que significa que
+A) o servidor guarda a sessão do cliente entre as requisições.
+B*) cada requisição traz o necessário para ser processada.
+C) o cliente não pode fazer mais de uma requisição.
+D) os recursos não possuem identificadores.
+E) o servidor não pode devolver dados em JSON.
+explicacao: No REST, o servidor não depende de contexto armazenado de requisições anteriores, e isso facilita a escalabilidade. A autenticação, por exemplo, é enviada a cada chamada, como em um token.
+---
+assunto: Programação e desenvolvimento web
+fundamento: REST — verbo e idempotência
+dificuldade: 3
+enunciado: Entre os métodos HTTP abaixo, NÃO é idempotente o
+A) GET.
+B) PUT.
+C) DELETE.
+D*) POST.
+E) HEAD.
+explicacao: Repetir um POST pode criar vários recursos, e por isso ele não é idempotente. GET, HEAD, PUT e DELETE produzem o mesmo estado no servidor quando repetidos.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTTP — códigos de status
+dificuldade: 1
+enunciado: O código de status HTTP 404 indica que
+A) a requisição foi concluída com sucesso.
+B) o servidor apresentou erro interno.
+C) o cliente não está autenticado.
+D*) o recurso solicitado não foi encontrado.
+E) o acesso ao recurso foi proibido.
+explicacao: O 404 (Not Found) indica que o recurso não existe no endereço pedido. O 500 é erro interno, o 401 exige autenticação e o 403 indica acesso proibido.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTTP — códigos de status
+dificuldade: 2
+enunciado: O código de status HTTP 401 indica
+A) recurso movido permanentemente.
+B) requisição bem-sucedida, sem conteúdo.
+C*) ausência de credenciais válidas de autenticação.
+D) erro interno do servidor.
+E) tempo esgotado no gateway.
+explicacao: O 401 informa que é preciso autenticar-se com credenciais válidas. O 403 indica que o servidor entendeu a requisição, mas se recusa a atendê-la.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Segurança web — cookies
+dificuldade: 3
+enunciado: O atributo HttpOnly em um cookie tem como finalidade
+A) obrigar o uso de HTTP sem criptografia.
+B) impedir que o navegador envie o cookie ao servidor.
+C) limitar o cookie a uma única página.
+D*) impedir o acesso ao cookie por scripts no navegador.
+E) tornar o cookie permanente após o fechamento do navegador.
+explicacao: Com HttpOnly, o JavaScript não lê o cookie, o que reduz o roubo de sessão por XSS. O atributo Secure restringe o envio a conexões HTTPS.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Formatos — JSON e XML
+dificuldade: 2
+enunciado: Em comparação com o XML, o JSON caracteriza-se por
+A) exigir esquema obrigatório para qualquer documento.
+B) permitir comentários e atributos nas marcações.
+C*) ser mais compacto e de leitura simples.
+D) usar marcações de abertura e fechamento para cada campo.
+E) ser exclusivo da linguagem Java.
+explicacao: O JSON usa pares chave-valor, objetos e arrays, com menos redundância que o XML, e é amplamente usado em APIs. O XML usa marcações e atributos, e admite validação por XSD.
+---
+assunto: Programação e desenvolvimento web
+fundamento: SOAP e REST
+dificuldade: 2
+enunciado: Em relação aos serviços web, o SOAP caracteriza-se por
+A) usar exclusivamente mensagens em JSON.
+B) não possuir contrato formal de interface.
+C) depender apenas do método HTTP GET.
+D*) usar mensagens XML, descritas por um contrato WSDL.
+E) ser incompatível com HTTP.
+explicacao: O SOAP troca mensagens em XML e é descrito por WSDL, e pode trafegar sobre HTTP. O REST, em geral, usa HTTP e JSON, com menos formalismo.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Autenticação — OAuth 2.0
+dificuldade: 3
+enunciado: O OAuth 2.0 é um protocolo voltado principalmente a
+A) cifrar dados armazenados em bancos de dados.
+B*) delegar acesso a recursos sem compartilhar a senha.
+C) mapear nomes de domínio em endereços IP.
+D) transferir arquivos entre servidores com segurança.
+E) compactar mensagens de e-mail.
+explicacao: O OAuth 2.0 permite que um aplicativo acesse recursos em nome do usuário por meio de tokens, sem receber a senha. O OpenID Connect acrescenta a camada de autenticação sobre ele.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JWT
+dificuldade: 3
+enunciado: Um JSON Web Token (JWT) é composto, em sua forma usual, por
+A) uma chave privada, uma chave pública e um certificado.
+B) um endereço IP, uma porta e um protocolo.
+C) uma senha, um sal e um hash.
+D*) cabeçalho, carga útil (payload) e assinatura.
+E) um nome de usuário e uma data de validade apenas.
+explicacao: O JWT tem três partes codificadas em Base64URL: cabeçalho, payload com as declarações e assinatura, que permite verificar a integridade. O payload é codificado, e não cifrado, e por isso não deve guardar segredos.
+---
+assunto: Arquitetura de software
+fundamento: Microsserviços
+dificuldade: 2
+enunciado: Em uma arquitetura de microsserviços, cada serviço deve
+A) compartilhar o mesmo banco de dados e o mesmo código com os demais.
+B*) ser implantável de forma independente, com escopo definido.
+C) ser implantado junto com todos os outros, como um único pacote.
+D) usar obrigatoriamente a mesma linguagem de programação.
+E) depender de uma única equipe responsável por todo o sistema.
+explicacao: Os microsserviços são pequenos, autônomos, com limites bem definidos e implantação independente. Um sistema monolítico, ao contrário, é implantado como uma unidade.
+---
+assunto: Arquitetura de software
+fundamento: Arquitetura monolítica
+dificuldade: 2
+enunciado: Uma vantagem frequentemente atribuída aos microsserviços em relação ao monólito é
+A) menor complexidade operacional, por haver menos componentes.
+B) transações sempre mais simples entre os módulos.
+C*) escalar de forma independente cada parte do sistema.
+D) ausência de comunicação em rede entre os módulos.
+E) depuração mais simples, pois há um único processo.
+explicacao: Cada serviço pode escalar de acordo com sua carga. Em contrapartida, aumentam a complexidade operacional, a comunicação em rede e a consistência de dados distribuídos.
+---
+assunto: Arquitetura de software
+fundamento: API Gateway
+dificuldade: 3
+enunciado: Em uma arquitetura de microsserviços, o API Gateway tem como função
+A) armazenar os dados de todos os serviços em um único banco.
+B) compilar o código-fonte dos serviços a cada alteração.
+C) substituir o balanceador de carga na camada de rede.
+D*) ser a entrada que roteia requisições e centraliza a autenticação.
+E) executar os testes automatizados do sistema.
+explicacao: O gateway recebe as chamadas dos clientes e as encaminha aos serviços, e pode aplicar autenticação, limitação de taxa e registro em um só lugar.
+---
+assunto: Arquitetura de software
+fundamento: Arquitetura em camadas — MVC
+dificuldade: 2
+enunciado: No padrão MVC, o componente responsável por receber a entrada do usuário e coordenar o modelo e a visão é o
+A) modelo.
+B) banco de dados.
+C*) controlador.
+D) template.
+E) repositório.
+explicacao: O controlador interpreta a entrada, aciona o modelo e escolhe a visão. O modelo contém dados e regras, e a visão apresenta as informações.
+---
+assunto: Arquitetura de software
+fundamento: Acoplamento e coesão
+dificuldade: 2
+enunciado: Um bom projeto de software busca
+A) alto acoplamento e baixa coesão entre os módulos.
+B) baixo acoplamento e baixa coesão entre os módulos.
+C) alto acoplamento e alta coesão entre os módulos.
+D*) baixo acoplamento e alta coesão.
+E) ausência de módulos e de interfaces.
+explicacao: A coesão alta mantém no módulo elementos que têm relação entre si, e o acoplamento baixo reduz a dependência entre módulos, o que facilita a manutenção e os testes.
+---
+assunto: Arquitetura de software
+fundamento: SOLID — inversão de dependência
+dificuldade: 3
+enunciado: O princípio da inversão de dependência estabelece que módulos de alto nível devem
+A) depender de módulos de baixo nível concretos.
+B*) depender de abstrações, e não de classes concretas.
+C) instanciar diretamente todas as suas dependências.
+D) evitar o uso de interfaces em seu projeto.
+E) ser reescritos sempre que o banco de dados mudar.
+explicacao: O DIP orienta que módulos de alto e baixo nível dependam de abstrações, o que facilita a substituição de implementações e os testes, por exemplo com injeção de dependência.
+---
+assunto: Arquitetura de software
+fundamento: Padrões de projeto — Factory Method
+dificuldade: 3
+enunciado: O padrão Factory Method tem como finalidade
+A) garantir uma única instância de uma classe.
+B) notificar objetos dependentes de uma mudança de estado.
+C) acrescentar comportamento a um objeto dinamicamente.
+D*) delegar às subclasses a decisão sobre qual classe instanciar.
+E) encapsular uma requisição como um objeto.
+explicacao: O Factory Method define uma interface para criar objetos e deixa as subclasses decidirem qual classe instanciar. As demais descrições correspondem a Singleton, Observer, Decorator e Command.
+---
+assunto: Arquitetura de software
+fundamento: Padrões de projeto — Decorator
+dificuldade: 3
+enunciado: O padrão Decorator permite
+A) criar famílias de objetos relacionados sem especificar suas classes.
+B*) acrescentar responsabilidades a um objeto sem alterar sua classe.
+C) fornecer uma interface única para um conjunto de interfaces.
+D) definir o esqueleto de um algoritmo, adiando passos às subclasses.
+E) permitir que um objeto altere seu comportamento conforme o estado.
+explicacao: O Decorator envolve o objeto original e adiciona comportamento, como alternativa flexível à herança. As demais opções descrevem Abstract Factory, Facade, Template Method e State.

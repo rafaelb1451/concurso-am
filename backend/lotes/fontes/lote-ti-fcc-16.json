@@ -1,0 +1,807 @@
+[
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — permissões numéricas",
+    "dificuldade": 2,
+    "enunciado": "No Linux, a permissão numérica 755 de um arquivo concede ao dono",
+    "alternativas": [
+      "apenas leitura.",
+      "leitura e escrita, sem execução.",
+      "apenas execução.",
+      "nenhuma permissão.",
+      "leitura, escrita e execução."
+    ],
+    "correta": 4,
+    "explicacao": "No 755, o dono recebe 7 (rwx), e o grupo e os demais, 5 (r-x).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — chmod",
+    "dificuldade": 2,
+    "enunciado": "O comando chmod 644 arquivo.txt define, para o grupo e os demais usuários, permissão de",
+    "alternativas": [
+      "apenas leitura.",
+      "leitura e escrita.",
+      "leitura e execução.",
+      "escrita e execução.",
+      "nenhum acesso."
+    ],
+    "correta": 0,
+    "explicacao": "644 significa rw- para o dono e r-- para o grupo e demais usuários.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — redirecionamento",
+    "dificuldade": 2,
+    "enunciado": "No shell do Linux, o operador >> acrescenta a saída de um comando",
+    "alternativas": [
+      "ao início do arquivo, apagando o conteúdo.",
+      "ao terminal, sem gravar.",
+      "a outro comando, como entrada.",
+      "ao final do arquivo, sem apagá-lo.",
+      "à lixeira do sistema."
+    ],
+    "correta": 3,
+    "explicacao": "O > sobrescreve o arquivo, e o >> acrescenta ao final. O pipe (|) envia a saída a outro comando.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — pipe",
+    "dificuldade": 2,
+    "enunciado": "O comando ls | grep \".log\" faz com que a saída do ls seja",
+    "alternativas": [
+      "gravada no arquivo .log.",
+      "apagada após a listagem.",
+      "usada como entrada do grep.",
+      "enviada à impressora padrão.",
+      "copiada para outro diretório."
+    ],
+    "correta": 2,
+    "explicacao": "O pipe liga a saída padrão de um comando à entrada padrão do seguinte, e o grep filtra as linhas com \".log\".",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — processos",
+    "dificuldade": 2,
+    "enunciado": "No Linux, o comando kill -9 PID envia ao processo o sinal",
+    "alternativas": [
+      "de pausa temporária.",
+      "de encerramento imediato.",
+      "de reinício gracioso.",
+      "de leitura de configuração.",
+      "de mudança de prioridade."
+    ],
+    "correta": 1,
+    "explicacao": "O sinal 9 (SIGKILL) encerra o processo de imediato e não pode ser ignorado. O 15 (SIGTERM) pede o encerramento de forma cooperativa.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — diretórios do sistema",
+    "dificuldade": 2,
+    "enunciado": "No padrão de hierarquia de arquivos do Linux, o diretório /etc contém, em geral,",
+    "alternativas": [
+      "os dispositivos de hardware.",
+      "as configurações do sistema.",
+      "os arquivos temporários dos usuários.",
+      "os dados de processos em execução.",
+      "as bibliotecas do kernel."
+    ],
+    "correta": 1,
+    "explicacao": "O /etc guarda configurações. O /dev tem os dispositivos, o /tmp, os temporários, e o /proc, informações dos processos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — gerenciamento de pacotes",
+    "dificuldade": 2,
+    "enunciado": "Em distribuições baseadas no Debian, o comando usado para instalar pacotes é o",
+    "alternativas": [
+      "yum.",
+      "rpm -q.",
+      "pacman.",
+      "apt.",
+      "zypper."
+    ],
+    "correta": 3,
+    "explicacao": "Distribuições Debian e Ubuntu usam apt/dpkg. O yum e o dnf pertencem à família Red Hat, o pacman ao Arch, e o zypper ao SUSE.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — cron",
+    "dificuldade": 3,
+    "enunciado": "No Linux, o serviço cron é utilizado para",
+    "alternativas": [
+      "compilar o kernel automaticamente.",
+      "monitorar a temperatura dos discos rígidos.",
+      "criar partições no disco.",
+      "gerenciar contas de e-mail.",
+      "agendar tarefas em horários definidos."
+    ],
+    "correta": 4,
+    "explicacao": "O crontab define minuto, hora, dia do mês, mês e dia da semana para a execução das tarefas.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — systemd",
+    "dificuldade": 3,
+    "enunciado": "Em sistemas Linux modernos, o comando systemctl é usado para",
+    "alternativas": [
+      "listar os arquivos do diretório atual.",
+      "alterar as permissões de arquivos.",
+      "gerenciar serviços do systemd.",
+      "configurar interfaces de rede sem fio.",
+      "agendar tarefas do usuário."
+    ],
+    "correta": 2,
+    "explicacao": "O systemctl inicia, para, habilita e consulta unidades do systemd, como serviços.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Linux — sistema de arquivos",
+    "dificuldade": 3,
+    "enunciado": "O sistema de arquivos ext4 é típico de",
+    "alternativas": [
+      "distribuições Linux.",
+      "sistemas Windows.",
+      "sistemas macOS antigos.",
+      "cartões de memória de câmeras.",
+      "unidades ópticas."
+    ],
+    "correta": 0,
+    "explicacao": "O ext4 é o sistema de arquivos padrão de muitas distribuições, com journaling. O NTFS é o do Windows.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows — Active Directory",
+    "dificuldade": 2,
+    "enunciado": "O Active Directory é um serviço de diretório que permite",
+    "alternativas": [
+      "compilar programas em ambiente Windows Server.",
+      "criar máquinas virtuais.",
+      "editar imagens e documentos.",
+      "navegar em sites seguros.",
+      "gerenciar usuários e grupos."
+    ],
+    "correta": 4,
+    "explicacao": "O AD DS centraliza a autenticação e a autorização em domínios, e usa Kerberos e LDAP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows — GPO",
+    "dificuldade": 3,
+    "enunciado": "As políticas de grupo (GPO) do Active Directory são usadas para",
+    "alternativas": [
+      "apenas criar contas de usuário.",
+      "aplicar configurações padronizadas.",
+      "fazer cópias de segurança de arquivos.",
+      "monitorar o tráfego de rede.",
+      "instalar o sistema operacional pela rede local."
+    ],
+    "correta": 1,
+    "explicacao": "As GPOs configuram segurança, ambiente e restrições de forma centralizada, aplicadas a sites, domínios ou unidades organizacionais.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Windows — NTFS",
+    "dificuldade": 3,
+    "enunciado": "O sistema de arquivos NTFS oferece, entre outros recursos,",
+    "alternativas": [
+      "permissões por arquivo e registro em diário.",
+      "apenas acesso de leitura aos arquivos.",
+      "ausência de controle de acesso por usuário.",
+      "limite de 4 GB por arquivo.",
+      "compatibilidade exclusiva com discos ópticos."
+    ],
+    "correta": 0,
+    "explicacao": "O NTFS suporta ACLs, criptografia (EFS), compressão, cotas e journaling, e arquivos grandes, ao contrário do FAT32, limitado a 4 GB por arquivo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Virtualização — hypervisor tipo 1",
+    "dificuldade": 3,
+    "enunciado": "Um hypervisor do tipo 1, como o VMware ESXi, executa",
+    "alternativas": [
+      "sobre um sistema operacional convencional já instalado.",
+      "apenas dentro de um navegador.",
+      "diretamente sobre o hardware do servidor.",
+      "somente em dispositivos móveis.",
+      "no interior de um contêiner."
+    ],
+    "correta": 2,
+    "explicacao": "O tipo 1 (bare metal) roda direto no hardware, e o tipo 2 roda como aplicativo sobre um sistema hospedeiro, como o VirtualBox.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Armazenamento — SAN e NAS",
+    "dificuldade": 3,
+    "enunciado": "O armazenamento em rede do tipo NAS entrega ao cliente",
+    "alternativas": [
+      "blocos de disco brutos, por rede dedicada.",
+      "apenas fitas de backup.",
+      "memória RAM compartilhada.",
+      "arquivos, por protocolos como NFS e SMB.",
+      "processadores virtuais."
+    ],
+    "correta": 3,
+    "explicacao": "O NAS entrega compartilhamento de arquivos. A SAN entrega blocos, em geral por Fibre Channel ou iSCSI.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backup — regra 3-2-1",
+    "dificuldade": 3,
+    "enunciado": "A regra de backup 3-2-1 recomenda manter",
+    "alternativas": [
+      "duas cópias, em três locais, todas on-line.",
+      "uma cópia, em dois locais, offline.",
+      "três cópias, em um só tipo de mídia, no mesmo prédio.",
+      "três cópias, em duas mídias, uma delas externa.",
+      "dois backups completos por dia."
+    ],
+    "correta": 3,
+    "explicacao": "A regra 3-2-1 protege contra falhas de mídia e desastres locais: três cópias, em duas mídias, e ao menos uma externa.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Backup — incremental",
+    "dificuldade": 2,
+    "enunciado": "O backup incremental copia",
+    "alternativas": [
+      "todos os dados, em qualquer execução.",
+      "apenas os arquivos de sistema.",
+      "o que mudou desde o último backup.",
+      "os dados alterados desde o último backup completo.",
+      "somente os arquivos excluídos."
+    ],
+    "correta": 2,
+    "explicacao": "O incremental é rápido e ocupa pouco espaço, mas a restauração exige a cadeia completa. O diferencial copia o que mudou desde o último completo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "RAID 5",
+    "dificuldade": 3,
+    "enunciado": "Um arranjo RAID 5 com 4 discos de 1 TB oferece capacidade útil de",
+    "alternativas": [
+      "1 TB.",
+      "2 TB.",
+      "4 TB.",
+      "5 TB.",
+      "3 TB."
+    ],
+    "correta": 4,
+    "explicacao": "O RAID 5 usa paridade distribuída equivalente a um disco, e a capacidade útil é (n-1) × tamanho = 3 TB, tolerando a falha de um disco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Infraestrutura, hardware e sistemas",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "RAID 1",
+    "dificuldade": 2,
+    "enunciado": "Em um RAID 1 com dois discos de 2 TB, a capacidade útil é de",
+    "alternativas": [
+      "2 TB.",
+      "1 TB.",
+      "3 TB.",
+      "4 TB.",
+      "6 TB."
+    ],
+    "correta": 0,
+    "explicacao": "O RAID 1 espelha os dados, e a capacidade útil é a de um disco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DNS — registros",
+    "dificuldade": 2,
+    "enunciado": "No DNS, o registro do tipo MX indica",
+    "alternativas": [
+      "o endereço IPv6 de um host.",
+      "o servidor de e-mail do domínio.",
+      "o apelido de outro nome.",
+      "o responsável pela zona.",
+      "a resolução reversa de um endereço."
+    ],
+    "correta": 1,
+    "explicacao": "O MX aponta para os servidores de e-mail do domínio. O A traz o IPv4, o AAAA, o IPv6, o CNAME, o apelido, e o PTR, a resolução reversa.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "DHCP — funcionamento",
+    "dificuldade": 2,
+    "enunciado": "O protocolo DHCP tem como função",
+    "alternativas": [
+      "traduzir nomes em endereços IP.",
+      "cifrar o tráfego entre redes.",
+      "filtrar pacotes na borda da rede.",
+      "atribuir configurações aos hosts.",
+      "sincronizar relógios de servidores."
+    ],
+    "correta": 3,
+    "explicacao": "O DHCP fornece endereço IP, máscara, gateway e DNS, por concessão (lease).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Roteamento — protocolos",
+    "dificuldade": 3,
+    "enunciado": "O BGP é um protocolo de roteamento usado, sobretudo,",
+    "alternativas": [
+      "dentro de pequenas redes locais.",
+      "entre sistemas autônomos.",
+      "entre computadores de uma mesma sala.",
+      "para a resolução de nomes.",
+      "para a atribuição de endereços IP."
+    ],
+    "correta": 1,
+    "explicacao": "O BGP troca informações de roteamento entre sistemas autônomos. OSPF e RIP são protocolos internos (IGP).",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Roteamento — OSPF",
+    "dificuldade": 3,
+    "enunciado": "O OSPF é um protocolo de roteamento que utiliza",
+    "alternativas": [
+      "contagem de saltos como única métrica.",
+      "apenas rotas estáticas configuradas manualmente.",
+      "o DNS para descobrir rotas.",
+      "o protocolo ARP entre roteadores.",
+      "algoritmo de estado de enlace."
+    ],
+    "correta": 4,
+    "explicacao": "O OSPF é de estado de enlace, e cada roteador calcula o caminho de menor custo com o algoritmo de Dijkstra. O RIP usa vetor de distância e contagem de saltos.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Camada de transporte — TCP e UDP",
+    "dificuldade": 2,
+    "enunciado": "Entre as aplicações abaixo, a que costuma preferir o UDP ao TCP é a",
+    "alternativas": [
+      "transferência de arquivos por FTP.",
+      "navegação em páginas por HTTP.",
+      "transmissão de voz em tempo real.",
+      "envio de e-mails por SMTP.",
+      "acesso remoto seguro por SSH."
+    ],
+    "correta": 2,
+    "explicacao": "O UDP é leve e sem retransmissão, adequado a voz e vídeo, em que o atraso é pior que a perda. As demais usam o TCP.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "TCP — three-way handshake",
+    "dificuldade": 2,
+    "enunciado": "O estabelecimento de uma conexão TCP usa a sequência",
+    "alternativas": [
+      "SYN, SYN+ACK, ACK.",
+      "ACK, SYN, FIN.",
+      "FIN, ACK, RST.",
+      "RST, SYN, ACK.",
+      "PSH, URG, FIN."
+    ],
+    "correta": 0,
+    "explicacao": "O cliente envia SYN, o servidor responde SYN+ACK, e o cliente confirma com ACK. É o handshake de três vias.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Endereçamento IPv4 — classes privadas",
+    "dificuldade": 2,
+    "enunciado": "Entre os endereços abaixo, é de uso privado, conforme a RFC 1918, o",
+    "alternativas": [
+      "8.8.8.8.",
+      "192.168.10.5.",
+      "172.15.0.1.",
+      "192.169.1.1.",
+      "200.10.10.1."
+    ],
+    "correta": 1,
+    "explicacao": "Os blocos privados são 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16. O 172.15.0.1 está fora do bloco 172.16–172.31.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "IPv6 — características",
+    "dificuldade": 2,
+    "enunciado": "O endereço IPv6 possui comprimento de",
+    "alternativas": [
+      "32 bits.",
+      "48 bits.",
+      "64 bits.",
+      "128 bits.",
+      "256 bits."
+    ],
+    "correta": 3,
+    "explicacao": "O IPv6 tem 128 bits, escritos em oito grupos hexadecimais. O IPv4 tem 32 bits.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "VLAN — função",
+    "dificuldade": 3,
+    "enunciado": "As VLANs permitem, em uma rede comutada,",
+    "alternativas": [
+      "separar domínios de broadcast.",
+      "aumentar o alcance do sinal sem fio.",
+      "cifrar as quadros ethernet.",
+      "eliminar a necessidade de roteamento.",
+      "substituir o protocolo IP."
+    ],
+    "correta": 0,
+    "explicacao": "A VLAN separa redes lógicas no mesmo switch (IEEE 802.1Q). A comunicação entre VLANs exige roteamento.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Spanning Tree",
+    "dificuldade": 3,
+    "enunciado": "O protocolo Spanning Tree (STP) tem como objetivo",
+    "alternativas": [
+      "acelerar a velocidade dos enlaces.",
+      "cifrar quadros em redes com vários switches.",
+      "traduzir endereços entre redes.",
+      "distribuir endereços IP.",
+      "evitar laços de camada 2 na rede."
+    ],
+    "correta": 4,
+    "explicacao": "O STP bloqueia caminhos redundantes para impedir loops e tempestades de broadcast, e reativa-os em caso de falha.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Qualidade de serviço (QoS)",
+    "dificuldade": 3,
+    "enunciado": "Mecanismos de QoS em uma rede servem para",
+    "alternativas": [
+      "aumentar a quantidade de usuários cadastrados.",
+      "cifrar todos os pacotes igualmente.",
+      "priorizar tipos de tráfego, como voz.",
+      "impedir o uso de roteadores.",
+      "substituir o endereçamento IP."
+    ],
+    "correta": 2,
+    "explicacao": "O QoS classifica e prioriza o tráfego sensível a atraso, como voz e vídeo, e controla filas e banda.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "VPN — IPsec",
+    "dificuldade": 3,
+    "enunciado": "O IPsec oferece, na camada de rede,",
+    "alternativas": [
+      "autenticação dos pacotes IP.",
+      "apenas compressão de pacotes.",
+      "tradução de nomes de domínio.",
+      "distribuição de endereços IP.",
+      "controle de acesso a páginas web."
+    ],
+    "correta": 0,
+    "explicacao": "O IPsec usa AH e ESP, em modo transporte ou túnel, e é base de muitas VPNs.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Wi-Fi — segurança",
+    "dificuldade": 3,
+    "enunciado": "Entre os protocolos de segurança de redes sem fio, o considerado mais frágil e já obsoleto é o",
+    "alternativas": [
+      "WPA3.",
+      "WPA2.",
+      "WEP.",
+      "WPA2-Enterprise.",
+      "802.1X."
+    ],
+    "correta": 2,
+    "explicacao": "O WEP é vulnerável e foi substituído por WPA, WPA2 e WPA3. O 802.1X é padrão de controle de acesso por porta.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Inglês técnico — termos de TI",
+    "dificuldade": 2,
+    "enunciado": "Em inglês técnico, o termo \"backup\" refere-se a",
+    "alternativas": [
+      "a program that removes viruses.",
+      "a device that increases the signal.",
+      "a tool that creates new passwords.",
+      "a copy of data kept to restore it.",
+      "a type of network cable."
+    ],
+    "correta": 3,
+    "explicacao": "\"Backup\" é cópia de segurança. As outras alternativas descrevem antivírus, repetidor, gerador de senhas e cabo.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Inglês técnico — leitura",
+    "dificuldade": 2,
+    "enunciado": "No trecho \"The server failed because the disk ran out of space\", a causa da falha foi",
+    "alternativas": [
+      "a perda de energia.",
+      "a falta de espaço em disco.",
+      "o ataque de um invasor.",
+      "a falta de memória RAM.",
+      "a queda da conexão."
+    ],
+    "correta": 1,
+    "explicacao": "A expressão \"ran out of space\" indica que o espaço acabou, e a causa da falha foi a falta de espaço em disco.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  },
+  {
+    "materia": "Tecnologia da Informação",
+    "assunto": "Redes e infraestrutura",
+    "origem": "AUTORAL",
+    "banca": "FCC",
+    "fundamento": "Inglês técnico — verbos",
+    "dificuldade": 3,
+    "enunciado": "Em \"Users must authenticate before accessing the system\", o verbo \"authenticate\" indica",
+    "alternativas": [
+      "instalar um programa.",
+      "apagar dados antigos.",
+      "atualizar o sistema.",
+      "copiar arquivos.",
+      "provar a identidade."
+    ],
+    "correta": 4,
+    "explicacao": "Authenticate significa autenticar, ou seja, provar a identidade antes de obter acesso.",
+    "concursos": [
+      "TRF4-TI",
+      "DPE-AM-TI"
+    ],
+    "verificadoEm": "2026-12-14"
+  }
+]

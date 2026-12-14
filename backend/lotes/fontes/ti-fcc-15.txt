@@ -1,0 +1,364 @@
+# Lote 15 — Governança, gestão de serviços e projetos de TI (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL 4 — cadeia de valor de serviço
+dificuldade: 2
+enunciado: No ITIL 4, o sistema de valor de serviço (SVS) tem como componente central a
+A*) cadeia de valor de serviço.
+B) matriz de responsabilidades.
+C) base de dados de gerência de mudanças.
+D) árvore de decisão de incidentes.
+E) pirâmide de acordos de nível.
+explicacao: O SVS do ITIL 4 inclui princípios, governança, cadeia de valor de serviço, práticas e melhoria contínua. A cadeia de valor tem as atividades planejar, melhorar, engajar, projetar e fazer a transição, obter ou construir, e entregar e suportar.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL 4 — incidente e problema
+dificuldade: 2
+enunciado: No ITIL, o problema é definido como a
+A) interrupção não planejada de um serviço.
+B) solicitação de acesso feita por um usuário.
+C) mudança aprovada pelo comitê.
+D*) causa de um ou mais incidentes.
+E) redução da qualidade de um serviço contratado.
+explicacao: O incidente é a interrupção ou redução de qualidade. O problema é a causa dos incidentes, e seu tratamento busca a eliminação da causa raiz.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — requisição de serviço
+dificuldade: 1
+enunciado: Uma requisição de serviço, no ITIL, corresponde a um pedido
+A) de correção de falha em produção.
+B*) de algo previsto no catálogo de serviços.
+C) de investigação de causa raiz.
+D) de mudança emergencial no ambiente.
+E) de auditoria externa.
+explicacao: Requisições são pedidos padronizados, como acesso, equipamento ou instalação, tratados por procedimentos conhecidos, ao contrário dos incidentes.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — gerenciamento de mudanças
+dificuldade: 3
+enunciado: No ITIL 4, a prática de habilitação de mudanças busca
+A) impedir qualquer alteração em produção.
+B) transferir as mudanças para o fornecedor.
+C) registrar apenas as mudanças já concluídas.
+D) reduzir o número de testes antes da implantação.
+E*) maximizar mudanças bem-sucedidas.
+explicacao: A prática classifica as mudanças em padrão, normal e emergencial, e define a autorização conforme o risco, de modo ágil e seguro.
+---
+assunto: Governança e gestão de TI
+fundamento: ITIL — SLA, OLA e UC
+dificuldade: 3
+enunciado: Um acordo de nível operacional (OLA) é firmado entre
+A) a organização e seus clientes externos.
+B) o fornecedor e a autoridade reguladora.
+C*) áreas internas da mesma organização de TI.
+D) o gestor do contrato e os auditores.
+E) os usuários finais e o provedor de nuvem.
+explicacao: O SLA é acordado com o cliente, o OLA, entre áreas internas, e o contrato de apoio (UC), com fornecedores externos.
+---
+assunto: Governança e gestão de TI
+fundamento: COBIT 2019 — governança e gestão
+dificuldade: 3
+enunciado: No COBIT 2019, a governança distingue-se da gestão porque a governança
+A) executa as atividades operacionais diárias.
+B) é conduzida pela equipe técnica de suporte.
+C) trata apenas do orçamento anual de TI.
+D*) avalia e direciona, e a gestão opera.
+E) é opcional nas organizações públicas.
+explicacao: O COBIT separa os domínios EDM (avaliar, dirigir e monitorar), de governança, e APO, BAI, DSS e MEA, de gestão.
+---
+assunto: Governança e gestão de TI
+fundamento: COBIT 2019 — domínios de gestão
+dificuldade: 3
+enunciado: No COBIT 2019, o domínio DSS (Deliver, Service and Support) trata
+A) do alinhamento estratégico e do planejamento.
+B) da construção e aquisição de soluções.
+C) da avaliação do desempenho e da conformidade.
+D) da definição da estrutura de governança.
+E*) da entrega, do serviço e do suporte operacional.
+explicacao: O DSS abrange operações, incidentes, continuidade e segurança. APO é alinhar, planejar e organizar, BAI é construir, adquirir e implementar, e MEA é monitorar e avaliar.
+---
+assunto: Governança e gestão de TI
+fundamento: Gerenciamento de projetos — PMBOK
+dificuldade: 2
+enunciado: Segundo o PMBOK, um projeto é um esforço
+A) contínuo e repetitivo, sem data de término.
+B*) temporário, que cria um resultado único.
+C) permanente, voltado à operação rotineira.
+D) restrito a obras de engenharia.
+E) sem escopo definido, ajustado ao longo do tempo.
+explicacao: Projeto é temporário e único. Operações são contínuas e repetitivas, e o projeto tem início e fim definidos.
+---
+assunto: Governança e gestão de TI
+fundamento: PMBOK — estrutura analítica do projeto
+dificuldade: 3
+enunciado: A estrutura analítica do projeto (EAP) consiste na
+A) lista dos riscos priorizados do projeto.
+B) matriz de comunicação com as partes interessadas.
+C) agenda de reuniões do comitê gestor.
+D*) decomposição hierárquica do escopo em entregas.
+E) tabela de custos por fornecedor.
+explicacao: A EAP divide o trabalho em pacotes de trabalho, e serve de base ao cronograma, aos custos e ao controle do escopo.
+---
+assunto: Governança e gestão de TI
+fundamento: PMBOK — caminho crítico
+dificuldade: 3
+enunciado: O caminho crítico de um projeto é a sequência de atividades
+A) de menor custo no cronograma.
+B) com a maior folga entre todas.
+C*) sem folga, que define o prazo mínimo.
+D) executada por menos pessoas.
+E) concluída antes das demais.
+explicacao: Atrasar uma atividade do caminho crítico atrasa o projeto, pois a folga delas é zero. O caminho é o mais longo da rede.
+---
+assunto: Governança e gestão de TI
+fundamento: PMBOK — gerenciamento de riscos
+dificuldade: 3
+enunciado: Na resposta a um risco negativo, a estratégia de transferir significa
+A) aceitar o impacto sem qualquer ação.
+B) eliminar a causa do risco.
+C) reduzir a probabilidade por controles.
+D) monitorar o risco só no encerramento.
+E*) passar o impacto a terceiro.
+explicacao: As estratégias para ameaças são evitar, transferir, mitigar e aceitar. A transferência não elimina o risco, apenas muda o responsável pelo impacto.
+---
+assunto: Governança e gestão de TI
+fundamento: Scrum — papéis
+dificuldade: 2
+enunciado: No Scrum, a responsabilidade por ordenar o backlog do produto cabe ao
+A) Scrum Master.
+B) time de desenvolvimento.
+C) gerente de projetos.
+D*) Product Owner.
+E) patrocinador.
+explicacao: O Product Owner maximiza o valor do produto e gerencia o backlog. O Scrum Master cuida do processo, e os desenvolvedores constroem o incremento.
+---
+assunto: Governança e gestão de TI
+fundamento: Scrum — eventos
+dificuldade: 2
+enunciado: A reunião em que o time inspeciona o incremento e adapta o backlog com as partes interessadas é a
+A) reunião diária.
+B*) revisão da sprint.
+C) retrospectiva da sprint.
+D) planejamento da sprint.
+E) refinamento do portfólio.
+explicacao: Na revisão, o time demonstra o incremento e colhe feedback. A retrospectiva trata da melhoria do processo da equipe.
+---
+assunto: Governança e gestão de TI
+fundamento: Scrum — definição de pronto
+dificuldade: 3
+enunciado: No Scrum, a definição de pronto (Definition of Done) é
+A) o prazo final negociado com o cliente.
+B) a lista de funcionalidades do produto.
+C*) o conjunto de critérios de conclusão.
+D) a ata de aceite assinada pelo gestor.
+E) o relatório final do projeto.
+explicacao: A DoD cria entendimento comum sobre o que significa concluído, e aplica-se a todos os itens do incremento.
+---
+assunto: Governança e gestão de TI
+fundamento: Kanban — limite de trabalho em progresso
+dificuldade: 3
+enunciado: No Kanban, limitar o trabalho em progresso (WIP) serve para
+A) aumentar o número de tarefas em paralelo.
+B) distribuir tarefas por prioridade política.
+C) eliminar a necessidade de reuniões.
+D*) evidenciar gargalos e acelerar o fluxo.
+E) substituir o planejamento da equipe.
+explicacao: Ao limitar o que fica em andamento, a equipe termina antes de começar. Isso reduz a espera e o tempo de ciclo.
+---
+assunto: Governança e gestão de TI
+fundamento: Métodos ágeis — Manifesto
+dificuldade: 2
+enunciado: Segundo o Manifesto Ágil, valoriza-se mais
+A) o seguimento de um plano que a resposta a mudanças.
+B) a documentação abrangente que o software funcionando.
+C) os processos e ferramentas que os indivíduos e interações.
+D) a negociação de contratos que a colaboração com o cliente.
+E*) o software funcionando que a documentação abrangente.
+explicacao: O Manifesto não rejeita os itens à direita, mas valora mais os da esquerda: indivíduos, software funcionando, colaboração e resposta a mudanças.
+---
+assunto: Governança e gestão de TI
+fundamento: BPM — BPMN
+dificuldade: 2
+enunciado: A notação BPMN é utilizada para
+A*) modelar processos em diagramas padronizados.
+B) projetar tabelas em bancos de dados.
+C) representar o endereçamento de redes.
+D) descrever classes de um sistema orientado a objetos.
+E) planejar a capacidade de servidores.
+explicacao: A BPMN descreve fluxos de processos com eventos, atividades e portões (gateways), e é mantida pela OMG.
+---
+assunto: Governança e gestão de TI
+fundamento: BPM — ciclo de vida
+dificuldade: 3
+enunciado: Na gestão de processos de negócio, a etapa que compara o desempenho real com o esperado e propõe melhorias é a
+A) modelagem do estado atual.
+B) definição da arquitetura corporativa.
+C) contratação de fornecedores.
+D) elaboração do manual de normas.
+E*) análise e melhoria do processo.
+explicacao: O ciclo costuma incluir mapear o processo atual, analisá-lo, redesenhá-lo, implantar e monitorar, e é contínuo.
+---
+assunto: Governança e gestão de TI
+fundamento: ISO/IEC 20000 — gestão de serviços
+dificuldade: 3
+enunciado: A norma ISO/IEC 20000 estabelece requisitos para
+A) gestão da segurança da informação.
+B*) a gestão de serviços de TI.
+C) a gestão da qualidade em geral.
+D) a avaliação da maturidade de software.
+E) a continuidade de negócios.
+explicacao: A ISO/IEC 20000-1 especifica o sistema de gestão de serviços. A segurança é tratada na família ISO/IEC 27000, e a continuidade, na ISO 22301.
+---
+assunto: Governança e gestão de TI
+fundamento: CMMI — níveis de maturidade
+dificuldade: 3
+enunciado: No CMMI, o nível de maturidade 3 é chamado de
+A) inicial.
+B) gerenciado.
+C*) definido.
+D) quantitativamente gerenciado.
+E) em otimização.
+explicacao: Os níveis são 1 (inicial), 2 (gerenciado), 3 (definido), 4 (quantitativamente gerenciado) e 5 (em otimização).
+---
+assunto: Governança e gestão de TI
+fundamento: MPS.BR e qualidade de software
+dificuldade: 3
+enunciado: O modelo MPS.BR, voltado à melhoria do processo de software, foi desenvolvido
+A) pela Organização Internacional de Normalização.
+B) pelo Software Engineering Institute, nos Estados Unidos.
+C) por consórcio de bancos centrais.
+D*) com apoio da Softex, para a realidade brasileira.
+E) pelo Project Management Institute.
+explicacao: O MPS.BR é coordenado pela Softex e baseado em normas internacionais, sendo voltado a empresas de diferentes portes.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de riscos — ISO 31000
+dificuldade: 3
+enunciado: Segundo a ISO 31000, o risco é o efeito da
+A) probabilidade sobre os resultados passados.
+B*) incerteza sobre os objetivos.
+C) falha técnica sobre o orçamento.
+D) mudança sobre o cronograma.
+E) auditoria sobre os controles.
+explicacao: A norma define risco como efeito da incerteza nos objetivos, que pode ser positivo, negativo ou ambos.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de riscos — tratamento
+dificuldade: 3
+enunciado: Quando a organização decide não iniciar a atividade que gera o risco, adota-se a resposta de
+A) aceitar.
+B) transferir.
+C) mitigar.
+D*) evitar.
+E) compartilhar.
+explicacao: Evitar significa eliminar a exposição ao risco, e não realizar a atividade. As demais respostas mantêm o risco em algum grau.
+---
+assunto: Governança e gestão de TI
+fundamento: Plano Diretor de TI
+dificuldade: 3
+enunciado: O plano diretor de tecnologia da informação (PDTI) é
+A*) instrumento de planejamento e gestão da TI.
+B) a lista de equipamentos obsoletos para descarte.
+C) o contrato padrão para compra de licenças.
+D) o manual de uso dos sistemas pelos usuários.
+E) o relatório de incidentes do período.
+explicacao: O PDTI alinha as ações de TI à estratégia da organização, com diagnóstico, necessidades, metas e plano de ações.
+---
+assunto: Governança e gestão de TI
+fundamento: Contratação de TI — fiscalização
+dificuldade: 3
+enunciado: A fiscalização técnica do contrato de TI verifica, em especial,
+A*) a conformidade da entrega com os requisitos.
+B) o valor do salário dos empregados da contratada.
+C) a escolha dos subcontratados pela contratada.
+D) o regime tributário da contratada.
+E) a localização física da sede da contratada.
+explicacao: O fiscal técnico acompanha a execução e atesta o cumprimento dos requisitos, dos prazos e dos indicadores de nível de serviço previstos no contrato.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de portfólio de TI
+dificuldade: 3
+enunciado: A gestão de portfólio de projetos de TI tem como foco
+A*) priorizar projetos segundo a estratégia.
+B) detalhar o cronograma de cada tarefa.
+C) escrever o código dos sistemas.
+D) controlar o acesso físico aos datacenters.
+E) executar os testes de aceitação.
+explicacao: O portfólio equilibra benefícios, riscos e recursos entre projetos, e orienta quais iniciar, manter ou encerrar.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão de ativos de TI
+dificuldade: 2
+enunciado: A gerência de configuração e ativos de serviço mantém informações sobre
+A*) os itens de configuração e relações.
+B) as metas individuais dos servidores.
+C) o histórico de cursos da equipe.
+D) as reuniões do comitê gestor.
+E) as propostas dos fornecedores.
+explicacao: A base de dados de gerenciamento de configuração (CMDB) registra os itens de configuração, como servidores e aplicações, e suas dependências.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão da capacidade
+dificuldade: 3
+enunciado: A gestão da capacidade de TI procura garantir que
+A*) os recursos atendam à demanda, de forma econômica.
+B) todos os servidores operem sempre em carga máxima.
+C) o orçamento seja gasto integralmente no exercício.
+D) o número de usuários seja o menor possível.
+E) a equipe de suporte trabalhe em turnos fixos.
+explicacao: A prática prevê a demanda e dimensiona recursos para atender aos níveis de serviço sem desperdício.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão da disponibilidade
+dificuldade: 3
+enunciado: Um serviço que opera 24 horas por dia e ficou fora do ar por 7,2 horas em um mês de 720 horas teve disponibilidade de
+A) 90%.
+B) 98%.
+C) 98,5%.
+D*) 99%.
+E) 99,9%.
+explicacao: A indisponibilidade foi de 7,2/720 = 1%, e a disponibilidade, 99%.
+---
+assunto: Governança e gestão de TI
+fundamento: Indicadores — MTTR e MTBF
+dificuldade: 3
+enunciado: O MTTR, em gestão de serviços, indica o tempo
+A) médio entre falhas consecutivas.
+B) máximo permitido para um chamado.
+C*) médio para reparar o serviço.
+D) total de manutenção programada.
+E) médio de resposta do usuário.
+explicacao: O MTTR é o tempo médio de reparo, e o MTBF é o tempo médio entre falhas. Disponibilidade pode ser estimada por MTBF/(MTBF+MTTR).
+---
+assunto: Governança e gestão de TI
+fundamento: Balanced Scorecard
+dificuldade: 3
+enunciado: Entre as quatro perspectivas clássicas do Balanced Scorecard, inclui-se a de
+A) auditoria.
+B) tecnologia.
+C) conformidade.
+D*) aprendizado e crescimento.
+E) infraestrutura.
+explicacao: As perspectivas são financeira, clientes, processos internos e aprendizado e crescimento.
+---
+assunto: Governança e gestão de TI
+fundamento: Arquitetura corporativa — TOGAF
+dificuldade: 3
+enunciado: O método de desenvolvimento da arquitetura (ADM) é parte do
+A) ITIL.
+B) COBIT.
+C) PMBOK.
+D) CMMI.
+E*) TOGAF.
+explicacao: O ADM do TOGAF é o ciclo para desenvolver a arquitetura corporativa, com fases como visão, negócio, sistemas de informação, tecnologia e implementação.
+---
+assunto: Governança e gestão de TI
+fundamento: Gestão por competências e equipes de TI
+dificuldade: 2
+enunciado: Uma matriz RACI é usada para
+A*) definir responsabilidades de cada papel.
+B) calcular a margem de lucro do projeto.
+C) medir a disponibilidade dos servidores.
+D) planejar a capacidade de rede.
+E) priorizar defeitos por gravidade.
+explicacao: A RACI atribui, a cada atividade, quem é responsável (R), quem responde pelo resultado (A), quem é consultado (C) e quem é informado (I).

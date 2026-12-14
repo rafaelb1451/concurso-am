@@ -1,0 +1,375 @@
+# Lote 18 — Modelagem de dados, orientação a objetos, APIs e web (TRF4-TI, DPE-AM-TI). Escrito em 15/12/2026.
+---
+assunto: Banco de dados
+fundamento: Modelagem — cardinalidade
+dificuldade: 2
+enunciado: Em um modelo entidade-relacionamento, a cardinalidade N:N entre duas entidades é implementada, no modelo relacional, por meio de
+A) uma coluna extra em uma das tabelas envolvidas.
+B*) uma tabela associativa com as chaves das duas.
+C) a fusão das duas entidades em uma só tabela.
+D) um índice composto criado nas duas tabelas.
+E) uma visão materializada com os dois conjuntos.
+explicacao: O relacionamento muitos-para-muitos gera uma tabela intermediária, cuja chave é composta pelas chaves estrangeiras das duas entidades.
+---
+assunto: Banco de dados
+fundamento: Normalização — 1FN
+dificuldade: 2
+enunciado: Uma tabela está na primeira forma normal (1FN) quando
+A) não possui dependências transitivas entre as colunas.
+B) todos os atributos dependem da chave inteira.
+C*) os atributos são atômicos.
+D) possui duas chaves candidatas distintas.
+E) não tem chaves estrangeiras declaradas.
+explicacao: A 1FN exige valores atômicos. A 2FN elimina dependências parciais da chave, e a 3FN, as dependências transitivas.
+---
+assunto: Banco de dados
+fundamento: Normalização — 2FN
+dificuldade: 3
+enunciado: A segunda forma normal (2FN) busca eliminar
+A) valores nulos nas colunas da tabela.
+B) tabelas com mais de cem colunas.
+C) grupos de valores repetidos em uma coluna.
+D*) dependências parciais da chave.
+E) índices redundantes sobre a chave primária da tabela.
+explicacao: Na 2FN, todo atributo não chave deve depender da chave inteira, e não apenas de parte dela. Isso importa quando a chave é composta.
+---
+assunto: Banco de dados
+fundamento: Normalização — 3FN
+dificuldade: 3
+enunciado: Uma tabela viola a terceira forma normal (3FN) quando
+A*) um atributo não chave depende de outro.
+B) todos os atributos dependem só da chave primária.
+C) a chave primária é composta por duas colunas.
+D) há uma chave estrangeira apontando para outra tabela.
+E) existe mais de uma linha com o mesmo nome.
+explicacao: A dependência transitiva, em que um atributo não chave determina outro, viola a 3FN. A solução é separar o atributo em outra tabela.
+---
+assunto: Banco de dados
+fundamento: SQL — GROUP BY e HAVING
+dificuldade: 2
+enunciado: Em SQL, a cláusula HAVING é usada para
+A) filtrar linhas antes do agrupamento.
+B) ordenar o resultado final.
+C*) filtrar grupos depois da agregação.
+D) limitar o número de linhas devolvidas.
+E) criar um alias para as colunas.
+explicacao: O WHERE filtra linhas antes do GROUP BY, e o HAVING filtra os grupos, em geral com funções de agregação.
+---
+assunto: Banco de dados
+fundamento: SQL — LIKE
+dificuldade: 1
+enunciado: Em SQL, a condição nome LIKE 'Ma%' retorna os registros cujo nome
+A) termine com as letras Ma.
+B) contenha exatamente duas letras.
+C) seja igual a Ma, sem variações.
+D*) comece com as letras Ma.
+E) não contenha as letras Ma.
+explicacao: O curinga % substitui qualquer sequência de caracteres. Assim, 'Ma%' casa com nomes que começam por Ma.
+---
+assunto: Banco de dados
+fundamento: SQL — valores nulos
+dificuldade: 2
+enunciado: Em SQL, para testar se uma coluna está sem valor, usa-se
+A) coluna = NULL.
+B) coluna == NULL.
+C) coluna = ''.
+D*) coluna IS NULL.
+E) coluna LIKE NULL.
+explicacao: O NULL representa ausência de valor, e comparações com = resultam em desconhecido. O teste correto é IS NULL.
+---
+assunto: Banco de dados
+fundamento: SQL — UNION
+dificuldade: 3
+enunciado: O operador UNION, em SQL, combina o resultado de duas consultas
+A) mantendo todas as linhas, inclusive as duplicadas.
+B*) eliminando as linhas duplicadas do resultado.
+C) devolvendo só as linhas presentes nas duas.
+D) devolvendo só as linhas presentes na primeira.
+E) multiplicando as linhas entre si.
+explicacao: O UNION remove duplicatas. O UNION ALL as mantém, e é mais rápido. O INTERSECT retorna as comuns.
+---
+assunto: Banco de dados
+fundamento: SQL — views
+dificuldade: 2
+enunciado: Uma visão (view) em um banco relacional é
+A) uma cópia física da tabela original.
+B) um índice criado sobre uma coluna.
+C) um backup agendado do banco.
+D) uma transação de longa duração.
+E*) uma consulta armazenada como tabela.
+explicacao: A view guarda a definição da consulta, e pode simplificar o acesso e restringir colunas. A visão materializada, por sua vez, armazena os dados.
+---
+assunto: Banco de dados
+fundamento: SQL — stored procedures e triggers
+dificuldade: 3
+enunciado: Uma trigger (gatilho) é um objeto do banco que
+A*) dispara sozinho em resposta a um evento.
+B) só roda quando o administrador a chama.
+C) armazena os dados da tabela em arquivo.
+D) controla o acesso de usuários à rede.
+E) cria cópias de segurança diárias.
+explicacao: A trigger dispara em inserções, atualizações ou exclusões, e é útil em auditoria e regras de integridade, mas pode ocultar lógica.
+---
+assunto: Banco de dados
+fundamento: Concorrência — bloqueios
+dificuldade: 3
+enunciado: Um deadlock em um banco de dados ocorre quando
+A*) duas transações esperam uma à outra.
+B) o servidor reinicia durante uma consulta.
+C) o disco fica sem espaço livre.
+D) uma consulta demora mais que o esperado.
+E) o índice precisa ser reconstruído.
+explicacao: No deadlock, cada transação detém um recurso de que a outra precisa. O SGBD detecta o ciclo e aborta uma delas.
+---
+assunto: Banco de dados
+fundamento: Backup de banco de dados
+dificuldade: 3
+enunciado: O arquivo de log de transações de um SGBD é usado principalmente para
+A) guardar os dados em formato legível.
+B) listar os usuários conectados.
+C*) recuperar o banco após falhas.
+D) armazenar as senhas de forma cifrada.
+E) registrar as consultas de relatórios.
+explicacao: O log registra as alterações antes da gravação definitiva (write-ahead logging), o que garante durabilidade e permite recuperação.
+---
+assunto: Banco de dados
+fundamento: Teorema CAP
+dificuldade: 3
+enunciado: O teorema CAP afirma que, em um sistema distribuído sob partição de rede, é preciso escolher entre
+A) velocidade e custo.
+B) segurança e usabilidade.
+C) escalabilidade e portabilidade.
+D*) consistência e disponibilidade.
+E) criptografia e desempenho.
+explicacao: Sob partição, o sistema não pode garantir ao mesmo tempo consistência e disponibilidade. Sistemas AP priorizam disponibilidade, e CP, consistência.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Orientação a objetos — encapsulamento
+dificuldade: 2
+enunciado: O encapsulamento, na orientação a objetos, consiste em
+A) criar uma classe a partir de outra.
+B) usar o mesmo método com formas diferentes.
+C*) ocultar o estado interno do objeto.
+D) converter um objeto em outro tipo.
+E) copiar um objeto para outra variável.
+explicacao: Atributos ficam privados e são acessados por métodos. A herança deriva classes, e o polimorfismo permite comportamentos distintos para a mesma mensagem.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Orientação a objetos — polimorfismo
+dificuldade: 2
+enunciado: O polimorfismo permite que
+A) uma classe tenha um único objeto.
+B) um objeto seja criado sem classe.
+C) os atributos fiquem sempre públicos.
+D*) classes distintas respondam à mesma chamada de modos diversos.
+E) o código seja executado sem compilação prévia.
+explicacao: Via sobrescrita e interfaces, a chamada de um método produz comportamento específico do tipo real do objeto.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Orientação a objetos — classe abstrata
+dificuldade: 2
+enunciado: Uma classe abstrata, em Java,
+A*) não pode ser instanciada.
+B) não pode ter métodos implementados.
+C) só pode ter atributos estáticos.
+D) é sempre final.
+E) substitui o uso de interfaces.
+explicacao: A classe abstrata serve de base para subclasses e pode ter métodos abstratos e concretos, mas não gera objetos por si.
+---
+assunto: Programação e desenvolvimento web
+fundamento: SOLID — responsabilidade única
+dificuldade: 3
+enunciado: O princípio da responsabilidade única (SRP) estabelece que uma classe deve
+A) herdar de uma única superclasse.
+B*) ter apenas um motivo para mudar.
+C) conter um único método público.
+D) ser usada em um único módulo.
+E) possuir somente um atributo.
+explicacao: O SRP é o S do SOLID, e uma classe coesa é mais fácil de entender, testar e manter.
+---
+assunto: Programação e desenvolvimento web
+fundamento: SOLID — inversão de dependência
+dificuldade: 3
+enunciado: O princípio da inversão de dependência recomenda que os módulos de alto nível dependam
+A*) de abstrações, e não de classes concretas.
+B) dos módulos de baixo nível diretamente.
+C) apenas de classes finais.
+D) de bibliotecas de terceiros.
+E) do banco de dados em uso.
+explicacao: O DIP desacopla as camadas, e facilita a troca de implementações e os testes com dublês. A injeção de dependência é uma técnica para aplicá-lo.
+---
+assunto: Programação e desenvolvimento web
+fundamento: SOLID — Liskov
+dificuldade: 3
+enunciado: O princípio de substituição de Liskov afirma que
+A) uma classe não pode ter subclasses.
+B) as interfaces devem ter muitos métodos.
+C*) subtipos possam substituir seus tipos base.
+D) as classes devem ser abertas para modificação.
+E) os atributos devem ser sempre estáticos.
+explicacao: Uma subclasse deve respeitar o contrato da superclasse. Violações indicam hierarquias mal modeladas.
+---
+assunto: Programação e desenvolvimento web
+fundamento: APIs REST — verbos HTTP
+dificuldade: 2
+enunciado: Em uma API REST, o verbo HTTP usado, por convenção, para criar um novo recurso é o
+A) GET.
+B) DELETE.
+C) HEAD.
+D*) POST.
+E) OPTIONS.
+explicacao: O GET lê, o POST cria, o PUT substitui, o PATCH altera parcialmente e o DELETE remove.
+---
+assunto: Programação e desenvolvimento web
+fundamento: APIs REST — códigos de status
+dificuldade: 2
+enunciado: O código de status HTTP 404 indica que
+A) a requisição foi bem-sucedida.
+B) o servidor sofreu um erro interno.
+C*) o recurso não foi encontrado.
+D) o cliente não está autenticado.
+E) o recurso foi movido em definitivo.
+explicacao: A família 4xx indica erro do cliente. O 401 é falta de autenticação, o 403, proibido, e o 500, erro interno do servidor.
+---
+assunto: Programação e desenvolvimento web
+fundamento: APIs REST — códigos de status
+dificuldade: 3
+enunciado: O código HTTP 201 é retornado, em geral, quando
+A) a requisição é redirecionada.
+B*) um recurso é criado com sucesso.
+C) não há conteúdo a devolver.
+D) o acesso é proibido.
+E) o servidor está indisponível.
+explicacao: O 201 (Created) confirma a criação. O 204 indica sucesso sem conteúdo, e o 200, sucesso geral.
+---
+assunto: Programação e desenvolvimento web
+fundamento: APIs REST — statelessness
+dificuldade: 3
+enunciado: A restrição stateless da arquitetura REST significa que
+A) o servidor guarda a sessão de cada cliente.
+B) as requisições dependem da anterior.
+C) os dados nunca são armazenados.
+D*) cada requisição traga o necessário.
+E) a API não pode usar autenticação.
+explicacao: Sem estado de sessão no servidor, a aplicação escala melhor, pois qualquer instância pode atender qualquer requisição.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTTP — cabeçalhos e cookies
+dificuldade: 3
+enunciado: O atributo HttpOnly em um cookie tem como efeito
+A) impedir o envio do cookie por HTTPS.
+B) fazer o cookie expirar ao fechar a página.
+C) permitir o acesso ao cookie por qualquer script.
+D) compartilhar o cookie entre domínios.
+E*) impedir que scripts leiam o cookie.
+explicacao: O HttpOnly reduz o impacto de XSS no roubo de sessão. O Secure restringe ao HTTPS, e o SameSite limita o envio entre sites.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTTP/2 e HTTP/3
+dificuldade: 3
+enunciado: Uma vantagem do HTTP/2 sobre o HTTP/1.1 é
+A) usar somente conexões sem criptografia.
+B) enviar uma requisição por conexão, sempre.
+C) dispensar o uso do TCP e do UDP.
+D*) multiplexar requisições numa conexão.
+E) eliminar o uso de cabeçalhos.
+explicacao: O HTTP/2 tem multiplexação, compressão de cabeçalhos e priorização. O HTTP/3 usa o QUIC, sobre UDP.
+---
+assunto: Programação e desenvolvimento web
+fundamento: HTML5 — semântica
+dificuldade: 1
+enunciado: Em HTML5, a marcação semântica adequada para o menu principal de navegação é a tag
+A) <div>.
+B) <section>.
+C) <article>.
+D) <aside>.
+E*) <nav>.
+explicacao: Tags semânticas, como nav, header, main e footer, melhoram a acessibilidade e a indexação.
+---
+assunto: Programação e desenvolvimento web
+fundamento: CSS — seletores
+dificuldade: 2
+enunciado: Em CSS, o seletor .alerta aplica o estilo aos elementos
+A) com o identificador alerta.
+B*) da classe alerta.
+C) chamados alerta.
+D) filhos diretos de alerta.
+E) que seguem o elemento alerta.
+explicacao: O ponto indica classe, e o # indica identificador. O nome de elemento é escrito sem prefixo.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Acessibilidade — WCAG
+dificuldade: 2
+enunciado: Para tornar uma imagem acessível a leitores de tela, deve-se incluir
+A*) um texto alternativo.
+B) uma imagem de maior resolução.
+C) um tamanho fixo em pixels.
+D) um efeito de animação.
+E) uma cor de fundo contrastante.
+explicacao: O atributo alt descreve o conteúdo da imagem, o que atende ao princípio da perceptibilidade das WCAG.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JavaScript — promessas
+dificuldade: 3
+enunciado: Em JavaScript, uma Promise representa
+A) uma variável que nunca muda de valor.
+B) um laço executado em paralelo pelo navegador.
+C*) o resultado futuro de uma operação assíncrona.
+D) uma função sempre executada de forma síncrona.
+E) um objeto que armazena cookies.
+explicacao: A Promise pode estar pendente, cumprida ou rejeitada, e async/await oferece sintaxe mais simples para usá-la.
+---
+assunto: Programação e desenvolvimento web
+fundamento: JavaScript — escopo
+dificuldade: 3
+enunciado: Em JavaScript, uma variável declarada com let
+A*) tem escopo de bloco.
+B) é sempre global.
+C) não pode receber novo valor.
+D) pode ser redeclarada no mesmo bloco.
+E) existe antes da declaração, com valor definido.
+explicacao: O let tem escopo de bloco e permite reatribuição. O const impede a reatribuição, e o var tem escopo de função.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — coleções
+dificuldade: 2
+enunciado: Em Java, a interface Set caracteriza-se por
+A) permitir elementos repetidos na coleção.
+B) manter a ordem por índice.
+C) associar chaves a valores.
+D*) não admitir elementos duplicados.
+E) funcionar apenas como fila.
+explicacao: O Set modela conjuntos sem duplicatas. A List permite repetidos com índice, e o Map associa chaves a valores.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — tratamento de exceções
+dificuldade: 2
+enunciado: Em Java, o bloco finally é executado
+A) apenas quando não ocorre exceção.
+B) apenas quando ocorre exceção.
+C) somente se houver um bloco catch.
+D) uma única vez por execução do programa.
+E*) em geral, ao final, com ou sem exceção.
+explicacao: O finally é usado para liberar recursos, como arquivos e conexões, e o try-with-resources automatiza esse fechamento.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Java — interface
+dificuldade: 2
+enunciado: Em Java, uma classe pode
+A) estender várias classes.
+B*) estender uma classe e implementar interfaces.
+C) implementar uma única interface.
+D) herdar somente de interfaces.
+E) ser abstrata e final ao mesmo tempo, sempre.
+explicacao: Java tem herança simples de classes, e a implementação de várias interfaces permite múltiplos tipos.
+---
+assunto: Programação e desenvolvimento web
+fundamento: Spring — injeção de dependência
+dificuldade: 3
+enunciado: Em frameworks como o Spring, a injeção de dependência consiste em
+A) o próprio objeto criar todas as suas dependências.
+B*) o contêiner fornecer ao objeto suas dependências.
+C) copiar as classes de um projeto para outro.
+D) acessar o banco por meio de variáveis globais.
+E) compilar o código em tempo de execução.
+explicacao: A injeção inverte o controle de criação das dependências, e reduz o acoplamento e facilita os testes.
