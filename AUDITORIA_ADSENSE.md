@@ -151,3 +151,21 @@ variables → Actions → Variables). É opcional, porque o `ads.txt` também ve
 Backend: 219 testes passando (`AnunciosIntegrationTest`, `SeoIntegrationTest`, `MateriaisUnificadosTest`). Frontend: 91 passando
 (`consentimento.test.ts`), tipos e build sem erro. Não existe script de lint. A combinação Caddy + app foi
 testada com o `Caddyfile` real. **Não testado:** AdSense verdadeiro, que depende de conta aprovada.
+
+## 8. Diagnóstico de 15/12/2026: "o anúncio não aparece"
+
+Teste em produção com navegador (Playwright): o aviso de cookies aparece, o "Aceitar" carrega
+`adsbygoogle.js`, a página recebe `com-anuncios` e o Google responde às três requisições de bloco com
+`data-ad-status="unfilled"` (anúncio pedido, nenhum devolvido). Ou seja, **o código, a CSP, o `ads.txt`,
+o publisher e os slots estão certos**; o que falta está do lado do Google. Causas prováveis, em ordem:
+
+1. Blocos criados em 10/12/2026: o AdSense leva de horas a alguns dias para começar a preencher blocos novos.
+2. Conta aprovada, mas pagamento/endereço/telefone (PIN) pendentes no painel do AdSense.
+3. Pouco tráfego e pouca história do site: o leilão tem poucos anunciantes até o domínio ganhar histórico.
+4. Visitante sem aceite do aviso, com GPC / Não rastrear, ou com bloqueador de anúncio: não carrega nada.
+5. Anúncios automáticos ainda ligados no painel (passo 7) ou mensagem de consentimento (passo 6) pendente.
+
+Conferir no painel: Sites → status do site, Pagamentos, Anúncios → Por bloco, Privacidade e mensagens.
+Na página só aparece o rótulo "Publicidade" e o espaço em branco enquanto o Google devolve `unfilled`.
+`/editais/dpe-am-ti` não tinha anúncio por não ter material (menos de 300 palavras); com os materiais de
+15/12/2026 passa a ter.
