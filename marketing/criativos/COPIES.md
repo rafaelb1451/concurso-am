@@ -14,6 +14,12 @@ PNGs prontos em `png/`. Para editar um texto, mude o `.html` e regere (comando n
 
 Stories deixam ~220 px livres em cima e ~260 px embaixo (zona da interface do Instagram).
 
+## 08–21 — Perguntas para stories (1080×1920)
+Sete questões autorais (estilo FGV), cada uma em dois stories: pergunta (nº par) e gabarito com fundamento (nº ímpar). Poste a pergunta, use o adesivo de enquete/caixa de perguntas do Instagram por cima e, algumas horas depois, o gabarito.
+Constitucional (08/09), Penal (10/11), Art. 37 CF (12/13), Processo Penal (14/15), Português (16/17), RLM (18/19), Art. 144 CF (20/21).
+**CTA:** Fazer 10 grátis → qbconcurso.com.br
+Os HTMLs foram gerados por script; para trocar a questão, edite o `.html` e regere o PNG como descrito abaixo.
+
 ---
 
 ## 01 — Hero
