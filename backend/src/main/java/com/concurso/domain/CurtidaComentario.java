@@ -34,4 +34,5 @@ public class CurtidaComentario {
     public void setComentarioId(Long comentarioId) { this.comentarioId = comentarioId; }
     public Long getUsuarioId() { return usuarioId; }
     public void setUsuarioId(Long usuarioId) { this.usuarioId = usuarioId; }
+    public Instant getCriadaEm() { return criadaEm; }
 }

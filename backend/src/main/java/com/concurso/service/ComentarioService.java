@@ -31,6 +31,9 @@ public class ComentarioService {
 
     static final int MAX_TEXTO = 1000;
     static final int MAX_MOTIVO = 300;
+    /** Dono do comentario cujo autor saiu, mas que ficou no lugar para as respostas dos outros alunos. */
+    private static final long SEM_AUTOR = 0L;
+    private static final String TEXTO_REMOVIDO = "Comentário removido pelo autor.";
 
     private final ComentarioQuestaoRepository comentarios;
     private final CurtidaComentarioRepository curtidas;
@@ -50,7 +53,7 @@ public class ComentarioService {
 
     public record ComentarioView(Long id, Long respostaDe, String autor, String texto, Instant criadoEm,
                                  boolean meu, boolean podeApagar, long curtidas, boolean curtiu,
-                                 boolean denunciado) {
+                                 boolean denunciado, boolean removido) {
     }
 
     public record CurtidaView(long curtidas, boolean curtiu) {
@@ -97,7 +100,7 @@ public class ComentarioService {
             Usuario a = autores.get(c.getUsuarioId());
             return new ComentarioView(c.getId(), c.getParentId(), autor(a == null ? null : a.getNome()),
                     c.getTexto(), c.getCriadoEm(), meu, meu || admin, totalCurtidas.getOrDefault(c.getId(), 0L),
-                    minhasCurtidas.contains(c.getId()), minhasDenuncias.contains(c.getId()));
+                    minhasCurtidas.contains(c.getId()), minhasDenuncias.contains(c.getId()), removido(c));
         }).toList();
     }
 
@@ -129,13 +132,13 @@ public class ComentarioService {
         comentarios.save(c);
         Usuario a = usuarios.findById(usuarioId).orElse(null);
         return new ComentarioView(c.getId(), c.getParentId(), autor(a == null ? null : a.getNome()), c.getTexto(),
-                c.getCriadoEm(), true, true, 0, false, false);
+                c.getCriadoEm(), true, true, 0, false, false, false);
     }
 
     /** Curtir/descurtir (alterna). */
     @Transactional
     public CurtidaView curtir(Long usuarioId, Long comentarioId) {
-        exigir(comentarioId);
+        exigirComAutor(comentarioId);
         var atual = curtidas.findByComentarioIdAndUsuarioId(comentarioId, usuarioId);
         boolean curtiu;
         if (atual.isPresent()) {
@@ -154,7 +157,7 @@ public class ComentarioService {
 
     @Transactional
     public void denunciar(Long usuarioId, Long comentarioId, String motivo) {
-        ComentarioQuestao c = exigir(comentarioId);
+        ComentarioQuestao c = exigirComAutor(comentarioId);
         if (c.getUsuarioId().equals(usuarioId)) {
             throw new IllegalArgumentException("Você não pode denunciar o seu próprio comentário.");
         }
@@ -176,7 +179,11 @@ public class ComentarioService {
         if (!admin && !c.getUsuarioId().equals(usuarioId)) {
             throw new IllegalArgumentException("Você só pode apagar os seus comentários.");
         }
-        remover(c);
+        if (c.getUsuarioId().equals(usuarioId)) {
+            removerDoAutor(c);
+        } else {
+            remover(c); // moderacao: sai o comentario com as respostas
+        }
     }
 
     // ---- moderacao (admin) ----
@@ -227,12 +234,12 @@ public class ComentarioService {
 
     // ---- LGPD ----
 
-    /** Apaga tudo do aluno: comentarios (com respostas, curtidas e denuncias deles), curtidas e denuncias feitas. */
+    /** Apaga tudo do aluno: comentarios, curtidas e denuncias feitas. Respostas de outros alunos ficam. */
     @Transactional
     public void excluirDoUsuario(Long usuarioId) {
         for (ComentarioQuestao c : comentarios.findByUsuarioId(usuarioId)) {
             if (comentarios.existsById(c.getId())) {
-                remover(c);
+                removerDoAutor(c);
             }
         }
         curtidas.deleteByUsuarioId(usuarioId);
@@ -246,6 +253,50 @@ public class ComentarioService {
         }
         limparDependencias(c.getId());
         comentarios.delete(c);
+    }
+
+    /**
+     * O autor apaga o proprio comentario (ou exclui a conta): o texto e a ligacao com ele somem. Se outros
+     * alunos responderam, fica so' um marcador no lugar, para as respostas deles nao se perderem.
+     */
+    private void removerDoAutor(ComentarioQuestao c) {
+        Long autorId = c.getUsuarioId();
+        boolean temRespostaDeOutro = false;
+        for (ComentarioQuestao r : comentarios.findByParentId(c.getId())) {
+            if (r.getUsuarioId().equals(autorId)) {
+                limparDependencias(r.getId());
+                comentarios.delete(r);
+            } else {
+                temRespostaDeOutro = true;
+            }
+        }
+        limparDependencias(c.getId());
+        if (temRespostaDeOutro) {
+            c.setUsuarioId(SEM_AUTOR);
+            c.setTexto(TEXTO_REMOVIDO);
+            comentarios.save(c);
+            return;
+        }
+        comentarios.delete(c);
+        // era a ultima resposta de um marcador: o marcador nao tem mais por que existir
+        if (c.getParentId() != null) {
+            comentarios.flush();
+            comentarios.findById(c.getParentId())
+                    .filter(p -> removido(p) && comentarios.findByParentId(p.getId()).isEmpty())
+                    .ifPresent(comentarios::delete);
+        }
+    }
+
+    private static boolean removido(ComentarioQuestao c) {
+        return c.getUsuarioId() == SEM_AUTOR;
+    }
+
+    private ComentarioQuestao exigirComAutor(Long id) {
+        ComentarioQuestao c = exigir(id);
+        if (removido(c)) {
+            throw new IllegalArgumentException("Comentário não encontrado.");
+        }
+        return c;
     }
 
     private void limparDependencias(Long comentarioId) {
@@ -271,7 +322,11 @@ public class ComentarioService {
             return "Aluno";
         }
         String[] partes = nome.strip().split("\\s+");
-        if (partes.length == 1) {
+        // conta Google sem nome guarda o e-mail no campo: nunca exibir
+        if (partes[0].contains("@")) {
+            return "Aluno";
+        }
+        if (partes.length == 1 || partes[partes.length - 1].contains("@")) {
             return partes[0];
         }
         return partes[0] + " " + partes[partes.length - 1].substring(0, 1).toUpperCase() + ".";

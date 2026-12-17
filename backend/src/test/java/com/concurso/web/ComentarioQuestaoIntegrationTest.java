@@ -174,9 +174,18 @@ class ComentarioQuestaoIntegrationTest {
         assertEquals(1, mapper.readTree(chamar("GET", url, null, b).body()).size());
         assertEquals(0, mapper.readTree(chamar("GET", "/api/admin/comentarios/denuncias", null, admin).body()).size());
 
-        // b responde a "a"; ao excluir a conta de "a" o comentário dele e as respostas somem
-        chamar("POST", url, "{\"texto\":\"Re\",\"respostaDe\":" + raiz + "}", b);
+        // b responde a "a"; ao excluir a conta de "a" sobra um marcador sem autor nem texto, e a resposta fica
+        long re = mapper.readTree(chamar("POST", url, "{\"texto\":\"Re\",\"respostaDe\":" + raiz + "}", b)
+                .body()).get("id").asLong();
         assertEquals(200, chamar("DELETE", "/api/conta", null, a).statusCode());
+        JsonNode depois = mapper.readTree(chamar("GET", url, null, b).body());
+        assertEquals(2, depois.size());
+        assertTrue(depois.get(0).get("removido").asBoolean());
+        assertEquals("Comentário removido pelo autor.", depois.get(0).get("texto").asString());
+        assertEquals("Re", depois.get(1).get("texto").asString());
+        assertEquals(400, chamar("POST", "/api/comentarios/" + raiz + "/curtir", "{}", b).statusCode());
+        // apagada a última resposta, o marcador também some
+        assertEquals(200, chamar("DELETE", "/api/comentarios/" + re, null, b).statusCode());
         assertEquals(0, mapper.readTree(chamar("GET", url, null, b).body()).size());
     }
 }

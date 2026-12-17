@@ -80,8 +80,8 @@ A exclusão também invalida a sessão (logout). Após a exclusão, as rotas aut
 O titular pode baixar uma cópia dos próprios dados:
 
 - Endpoint autenticado: **`GET /api/usuario/dados`**.
-- Na interface: **Conta e privacidade → "Exportar meus dados"** (JSON com perfil, respostas e
-  sessões de estudo).
+- Na interface: **Conta e privacidade → "Exportar meus dados"** (JSON com perfil, respostas,
+  sessões de estudo, comentários, curtidas e denúncias de comentários).
 
 ## 7. Transparência sobre o uso de IA
 

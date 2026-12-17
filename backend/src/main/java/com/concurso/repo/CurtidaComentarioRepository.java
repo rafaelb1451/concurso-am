@@ -18,4 +18,6 @@ public interface CurtidaComentarioRepository extends JpaRepository<CurtidaComent
     void deleteByComentarioId(Long comentarioId);
 
     void deleteByUsuarioId(Long usuarioId);
+
+    List<CurtidaComentario> findByUsuarioId(Long usuarioId);
 }

@@ -56,7 +56,8 @@ artigo, súmula ou tema sem certeza, usar súmula superada ou doutrina como lei.
 - Questão sem `assunto`, com alternativa vazia ou dificuldade fora de 1–3 é recusada (só um `WARN` no log).
 - Corrigir questão existente: `backend/revisoes/rev-NN.json` + `node tools/revisoes.mjs montar`. Nunca muda o gabarito
   nem a ordem das alternativas.
-- Tirar do ar: `backend/revisoes/desativar.json` (coluna `ativa`), nunca apagar.
+- Tirar do ar: `backend/revisoes/desativar.json` (coluna `ativa`), nunca apagar. O que o admin decide pelo painel
+  (`circulacao_manual`) vale acima das revisões.
 - `seed-revisoes.json` e `seed-certames.json` são gerados: não editar à mão. Lote novo pede
   `node tools/mapear-certames.mjs` e `node tools/relatorio-dificuldade.mjs lote.json` (reprova acima de 25%).
 - Mudar nome de matéria ou assunto usado em edital exige migration (ver `V14`): o progresso do aluno usa

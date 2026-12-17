@@ -584,8 +584,12 @@ export function EstudoQuestao(props: {
           <div>
             <ReportarErro questaoId={questao.id} />
           </div>
-          <Comentarios questaoId={questao.id} />
         </div>
+      ) : null}
+      {resposta ? (
+        <Card className="p-4 sm:p-5">
+          <Comentarios questaoId={questao.id} />
+        </Card>
       ) : null}
     </div>
   )

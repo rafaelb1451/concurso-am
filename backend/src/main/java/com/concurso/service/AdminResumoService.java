@@ -98,7 +98,7 @@ public class AdminResumoService {
                 usuarios.countByCriadaEmAfter(agora.minus(Duration.ofDays(7))),
                 usuarios.countByCriadaEmAfter(agora.minus(Duration.ofDays(30))),
                 ativas + emAtraso, emAtraso, canceladas,
-                assinaturas.countByCriadaEmAfterAndStatusIn(agora.minus(Duration.ofDays(30)),
+                assinaturas.contarNovasPagas(agora.minus(Duration.ofDays(30)),
                         List.of(StatusAssinatura.ATIVA, StatusAssinatura.EM_ATRASO,
                                 StatusAssinatura.CANCELADA, StatusAssinatura.EXPIRADA)),
                 receita,
@@ -131,6 +131,7 @@ public class AdminResumoService {
     public QuestaoAdmin definirAtiva(Long id, boolean ativa) {
         Question q = questoes.findById(id).orElseThrow(() -> new IllegalArgumentException("Questão não encontrada."));
         q.setAtiva(ativa);
+        q.setCirculacaoManual(true);
         return view(q);
     }
 

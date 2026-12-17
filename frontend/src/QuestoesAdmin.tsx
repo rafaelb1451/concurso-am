@@ -55,6 +55,9 @@ export default function QuestoesAdmin() {
         <Database className="h-4 w-4 text-brand-700" aria-hidden="true" />
         Gestão de questões
       </h2>
+      <p className="text-xs text-ink-500">
+        O que você decidir aqui vale mesmo depois de um novo deploy, acima das revisões de conteúdo.
+      </p>
       <form
         className="flex flex-wrap items-end gap-2"
         onSubmit={(e) => {

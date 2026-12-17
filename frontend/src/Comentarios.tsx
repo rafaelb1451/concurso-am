@@ -100,7 +100,12 @@ export default function Comentarios({ questaoId }: { questaoId: number }) {
       <li key={c.id} className={`rounded-xl border border-ink-200 bg-surface p-3 ${resposta ? 'ml-4 sm:ml-6' : ''}`}>
         <div className="flex items-center justify-between gap-2 text-xs text-ink-600">
           <span>
-            <strong className="font-semibold text-ink-800">{c.autor}</strong> · {quando(c.criadoEm)}
+            {c.removido ? null : (
+              <>
+                <strong className="font-semibold text-ink-800">{c.autor}</strong> ·{' '}
+              </>
+            )}
+            {quando(c.criadoEm)}
           </span>
           {c.podeApagar ? (
             <button
@@ -115,7 +120,7 @@ export default function Comentarios({ questaoId }: { questaoId: number }) {
           ) : null}
         </div>
         <p className="mt-1 whitespace-pre-line break-words text-sm leading-relaxed text-ink-800">{c.texto}</p>
-        <div className="mt-1 flex flex-wrap items-center gap-3 text-xs">
+        <div className={`mt-1 flex-wrap items-center gap-3 text-xs ${c.removido ? 'hidden' : 'flex'}`}>
           <button
             type="button"
             onClick={() => void curtir(c.id)}
@@ -164,7 +169,7 @@ export default function Comentarios({ questaoId }: { questaoId: number }) {
   }
 
   return (
-    <section aria-label="Comentários dos alunos" className="mt-4 border-t border-ink-200/70 pt-4">
+    <section aria-label="Comentários dos alunos">
       <h2 className="flex items-center gap-1.5 text-sm font-bold text-ink-900">
         <MessageSquare className="h-4 w-4" aria-hidden="true" />
         Comentários dos alunos{principais.length > 0 ? ` (${principais.length})` : ''}

@@ -25,4 +25,6 @@ public interface DenunciaComentarioRepository extends JpaRepository<DenunciaCome
     void deleteByComentarioId(Long comentarioId);
 
     void deleteByUsuarioId(Long usuarioId);
+
+    List<DenunciaComentario> findByUsuarioId(Long usuarioId);
 }

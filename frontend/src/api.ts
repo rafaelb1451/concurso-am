@@ -366,6 +366,8 @@ export interface ComentarioQuestao {
   curtidas: number
   curtiu: boolean
   denunciado: boolean
+  /** O autor apagou: fica só o marcador, para preservar as respostas. */
+  removido: boolean
 }
 
 /** Números de operação do painel admin. */
