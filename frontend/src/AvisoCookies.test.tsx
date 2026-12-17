@@ -18,7 +18,7 @@ describe('AvisoCookies', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Aceitar' }))
     expect(screen.queryByRole('dialog')).toBeNull()
     const c = JSON.parse(localStorage.getItem(CHAVE_CONSENTIMENTO)!)
-    expect(c).toMatchObject({ versao: 1, anuncios: true })
+    expect(c).toMatchObject({ versao: 2, anuncios: true })
     expect(lerConsentimento()).toBe(true)
   })
 
@@ -29,7 +29,7 @@ describe('AvisoCookies', () => {
   })
 
   it('não aparece se já respondeu', () => {
-    localStorage.setItem(CHAVE_CONSENTIMENTO, JSON.stringify({ versao: 1, anuncios: false, em: Date.now() }))
+    localStorage.setItem(CHAVE_CONSENTIMENTO, JSON.stringify({ versao: 2, anuncios: false, em: Date.now() }))
     render(<AvisoCookies />)
     expect(screen.queryByRole('dialog')).toBeNull()
   })
@@ -38,7 +38,7 @@ describe('AvisoCookies', () => {
 describe('Novidades', () => {
   beforeEach(() => localStorage.clear())
   const responder = () =>
-    localStorage.setItem(CHAVE_CONSENTIMENTO, JSON.stringify({ versao: 1, anuncios: false, em: Date.now() }))
+    localStorage.setItem(CHAVE_CONSENTIMENTO, JSON.stringify({ versao: 2, anuncios: false, em: Date.now() }))
 
   it('espera o aviso de cookies e o login', () => {
     const { rerender } = render(<Novidades usuario={usuario} />)

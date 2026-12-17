@@ -69,13 +69,25 @@ public class SeoService {
      * Matérias unificadas em 09/12/2026 (backend/revisoes/unificar-materias.json) cujo nome novo não
      * lembra o antigo: sem isto, o endereço já indexado pelo Google vira 404.
      */
-    private static final Map<String, String> UNIFICADAS = Map.of(
-            "nocoes-de-administracao-publica", "direito-administrativo",
-            "etica-no-servico-publico", "direito-administrativo",
-            "saude-publica", "legislacao-do-sus",
-            "jurisprudencia-previdenciaria", "direito-previdenciario",
-            "auditoria", "controle-interno-e-auditoria",
-            "direito-penal-e-processual-penal", "direito-penal");
+    private static final Map<String, String> UNIFICADAS = Map.ofEntries(
+            Map.entry("nocoes-de-administracao-publica", "direito-administrativo"),
+            Map.entry("etica-no-servico-publico", "direito-administrativo"),
+            Map.entry("saude-publica", "legislacao-do-sus"),
+            Map.entry("jurisprudencia-previdenciaria", "direito-previdenciario"),
+            Map.entry("auditoria", "controle-interno-e-auditoria"),
+            Map.entry("direito-penal-e-processual-penal", "direito-penal"),
+            // nomes compostos de lotes antigos que o Google indexou e davam 404 (17/12/2026)
+            Map.entry("administracao-conhecimentos-especificos", "administracao-geral"),
+            Map.entry("administracao-e-conhecimentos-especificos", "administracao-geral"),
+            Map.entry("auditoria-fiscal", "controle-interno-e-auditoria"),
+            Map.entry("direito-tributario-regionalidades-norte-ambiental", "direito-tributario"),
+            Map.entry("matematica", "raciocinio-logico-matematico"),
+            Map.entry("processo-penal", "direito-processual-penal"),
+            Map.entry("raciocinio-logico-ti-administracao-publica-e-regionalidade", "raciocinio-logico-matematico"),
+            Map.entry("raciocinio-logico-ti-administracao-regionalidades", "raciocinio-logico-matematico"),
+            Map.entry("saude-publica-sus-e-epidemiologia", "legislacao-do-sus"),
+            Map.entry("saude-publica-sus-epidemiologia", "legislacao-do-sus"),
+            Map.entry("saude-publica-sus-vigilancia", "legislacao-do-sus"));
 
     private static final java.util.Set<String> VAZIAS = java.util.Set.of(
             "de", "da", "do", "das", "dos", "e", "a", "o", "em", "nocoes", "basicas", "basicos", "conhecimentos");

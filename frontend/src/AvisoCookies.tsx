@@ -32,12 +32,14 @@ export default function AvisoCookies() {
             preferências. Se você aceitar, também permitimos anúncios de terceiros nas páginas abertas
             de conteúdo.
           </p>
-          <a
-            href="/privacidade.html"
-            className="mt-1.5 inline-block text-[13px] font-semibold text-brand-700 underline underline-offset-2"
-          >
-            Ler a Política de Privacidade
-          </a>
+          <p className="mt-1.5 flex flex-wrap gap-x-4 gap-y-1 text-[13px] font-semibold text-brand-700">
+            <a href="/privacidade.html" className="underline underline-offset-2">
+              Política de Privacidade
+            </a>
+            <a href="/termos.html" className="underline underline-offset-2">
+              Termos de Uso
+            </a>
+          </p>
         </div>
       </div>
       <div className="mt-4 grid grid-cols-2 gap-2">

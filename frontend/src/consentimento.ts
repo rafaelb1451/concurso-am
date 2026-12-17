@@ -4,7 +4,7 @@
  * páginas públicas de conteúdo (e vice-versa).
  */
 export const CHAVE_CONSENTIMENTO = 'qb_consentimento'
-const VERSAO = 1
+const VERSAO = 2
 const VALIDADE_MS = 180 * 24 * 60 * 60 * 1000
 export const EVENTO_CONSENTIMENTO = 'qb-consentimento'
 

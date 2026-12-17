@@ -10,7 +10,7 @@
 (function () {
   'use strict'
   var CHAVE = 'qb_consentimento'
-  var VERSAO = 1 // mudou a finalidade ou entrou fornecedor novo: somar 1 pergunta de novo a todos
+  var VERSAO = 2 // mudou a finalidade, os termos ou entrou fornecedor novo: somar 1 pergunta de novo a todos
   var VALIDADE_MS = 180 * 24 * 60 * 60 * 1000
   var atual = document.currentScript
   var cliente = atual ? atual.getAttribute('data-cliente') : ''

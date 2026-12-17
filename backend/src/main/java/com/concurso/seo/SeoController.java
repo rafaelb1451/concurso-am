@@ -122,6 +122,11 @@ public class SeoController {
                 "/materiais", jsonLd, corpo.toString());
     }
 
+    /** Materiais que mudaram de endereco e seguem no indice do Google. */
+    private static final Map<String, String> RENOMEADOS = Map.of(
+            "lingua-portuguesa-pdf", "lingua-portuguesa",
+            "regimento-interno-crea-am", "regimento-crea-am");
+
     @GetMapping(value = "/materiais/{slug}", produces = MediaType.TEXT_HTML_VALUE)
     public ResponseEntity<String> material(@PathVariable String slug, HttpServletRequest req) {
         Optional<MateriaisUnificados.Pagina> disciplina = unificados.pagina(slug);
@@ -134,6 +139,9 @@ public class SeoController {
             return redirecionar("/materiais/" + substituta.get().slug());
         }
         Optional<MaterialEstudo> encontrado = seo.material(slug);
+        if (encontrado.isEmpty() && RENOMEADOS.containsKey(slug)) {
+            return redirecionar("/materiais/" + RENOMEADOS.get(slug));
+        }
         if (encontrado.isEmpty()) {
             return naoEncontrada();
         }

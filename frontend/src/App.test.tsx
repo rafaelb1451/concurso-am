@@ -24,8 +24,8 @@ afterEach(() => {
 beforeEach(() => {
   localStorage.setItem('qb_token', 'token-teste')
   // avisos de cookies e novidades têm testes próprios; aqui só atrapalhariam os diálogos
-  localStorage.setItem('qb_consentimento', JSON.stringify({ versao: 1, anuncios: false, em: Date.now() }))
-  localStorage.setItem('qb_novidades_visto', '2026-12-12')
+  localStorage.setItem('qb_consentimento', JSON.stringify({ versao: 2, anuncios: false, em: Date.now() }))
+  localStorage.setItem('qb_novidades_visto', '2026-12-17')
 })
 
 function rotearApi(

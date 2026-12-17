@@ -64,7 +64,7 @@ describe('consentimento de publicidade', () => {
 
   it('escolha vencida pergunta de novo', () => {
     const velha = Date.now() - 181 * 24 * 60 * 60 * 1000
-    localStorage.setItem('qb_consentimento', JSON.stringify({ versao: 1, anuncios: true, em: velha }))
+    localStorage.setItem('qb_consentimento', JSON.stringify({ versao: 2, anuncios: true, em: velha }))
     abrirPagina()
     expect(aviso().hidden).toBe(false)
     expect(doGoogle()).toBe(0)
