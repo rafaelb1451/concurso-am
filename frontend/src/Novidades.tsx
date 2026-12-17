@@ -17,12 +17,25 @@ function jaVisto(): boolean {
   }
 }
 
-/** "O que mudou": aparece uma vez por versão, para quem está logado e já respondeu o aviso de cookies. */
-export default function Novidades({ usuario }: { usuario: Usuario | null }) {
+/**
+ * "O que mudou": aparece uma vez por versão, depois de respondido o aviso de cookies, para quem está
+ * logado e para o visitante que está voltando. Visitante novo não vê: nada "mudou" para ele, e um
+ * popup na chegada atrapalha a primeira visita e a busca no celular.
+ */
+export default function Novidades({
+  usuario,
+  voltando = false,
+  onEntrar,
+}: {
+  usuario: Usuario | null
+  voltando?: boolean
+  onEntrar?: () => void
+}) {
   const [visto, setVisto] = useState(jaVisto)
   const [cookiesRespondidos, setCookiesRespondidos] = useState(() => lerConsentimento() !== null)
   const botao = useRef<HTMLButtonElement>(null)
-  const aberto = !!usuario && !visto && cookiesRespondidos
+  const dialogo = useRef<HTMLDivElement>(null)
+  const aberto = (!!usuario || voltando) && !visto && cookiesRespondidos
 
   useEffect(() => {
     const atualizar = () => setCookiesRespondidos(lerConsentimento() !== null)
@@ -47,8 +60,11 @@ export default function Novidades({ usuario }: { usuario: Usuario | null }) {
     const aoTeclar = (e: KeyboardEvent) => {
       if (e.key === 'Escape') fechar()
       if (e.key === 'Tab') {
-        e.preventDefault() // só há um botão de ação: mantém o foco dentro do diálogo
-        botao.current?.focus()
+        // mantém o foco dentro do diálogo, alternando entre os botões
+        e.preventDefault()
+        const botoes = Array.from(dialogo.current?.querySelectorAll('button') ?? [])
+        const atual = botoes.indexOf(document.activeElement as HTMLButtonElement)
+        botoes[(atual + (e.shiftKey ? -1 : 1) + botoes.length) % botoes.length]?.focus()
       }
     }
     document.addEventListener('keydown', aoTeclar)
@@ -63,6 +79,7 @@ export default function Novidades({ usuario }: { usuario: Usuario | null }) {
   return (
     <div className="fixed inset-0 z-[70] flex items-end justify-center bg-brand-900/50 p-0 backdrop-blur-[2px] sm:items-center sm:p-6">
       <div
+        ref={dialogo}
         role="dialog"
         aria-modal="true"
         aria-labelledby="novidades-titulo"
@@ -105,9 +122,28 @@ export default function Novidades({ usuario }: { usuario: Usuario | null }) {
         </ul>
 
         <footer className="border-t border-ink-100 bg-ink-50/60 px-6 py-4">
-          <button ref={botao} type="button" className="qb-btn w-full" onClick={fechar}>
-            Entendi
-          </button>
+          {usuario ? (
+            <button ref={botao} type="button" className="qb-btn w-full" onClick={fechar}>
+              Entendi
+            </button>
+          ) : (
+            <div className="grid grid-cols-2 gap-2">
+              <button type="button" className="qb-btn-ghost" onClick={fechar}>
+                Agora não
+              </button>
+              <button
+                ref={botao}
+                type="button"
+                className="qb-btn"
+                onClick={() => {
+                  fechar()
+                  onEntrar?.()
+                }}
+              >
+                Entrar para comentar
+              </button>
+            </div>
+          )}
         </footer>
       </div>
     </div>

@@ -2,6 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from 'react
 import CentralAjuda from './CentralAjuda'
 import AvisoCookies from './AvisoCookies'
 import Novidades from './Novidades'
+import { visitouAntes } from './novidades'
 import {
   api,
   ApiError,
@@ -74,6 +75,8 @@ export default function App() {
   const paginaInicial: PaginaPublica = abaDaUrl === 'pratica' ? 'pratica' : 'inicio'
   const [paginaPublica, setPaginaPublica] = useState<PaginaPublica>(paginaInicial)
   const [mostrarAuth, setMostrarAuth] = useState(false)
+  // lido na abertura, antes de a pessoa responder o aviso de cookies desta visita
+  const [voltandoAoSite] = useState(visitouAntes)
   /** Se o login foi aberto pelo botão "Assinar", volta direto para Planos. */
   const [intentAuth, setIntentAuth] = useState<'planos' | null>(null)
   const [modoAuth, setModoAuth] = useState<'login' | 'cadastro'>('login')
@@ -606,6 +609,7 @@ export default function App() {
         <SiteFooter />
         <CentralAjuda />
         <AvisoCookies />
+        <Novidades usuario={null} voltando={voltandoAoSite} onEntrar={() => abrirAuth('login')} />
       </div>
     )
   }

@@ -1,9 +1,9 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { beforeEach, describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
 import AvisoCookies from './AvisoCookies'
 import Novidades from './Novidades'
-import { NOVIDADES, CHAVE_NOVIDADES } from './novidades'
+import { NOVIDADES, CHAVE_NOVIDADES, visitouAntes } from './novidades'
 import { CHAVE_CONSENTIMENTO, lerConsentimento } from './consentimento'
 import type { Usuario } from './api'
 
@@ -57,5 +57,26 @@ describe('Novidades', () => {
     unmount()
     render(<Novidades usuario={usuario} />)
     expect(screen.queryByText('O que mudou')).toBeNull()
+  })
+
+  it('visitante que volta vê o popup e pode ir para o login', async () => {
+    responder()
+    const entrar = vi.fn()
+    render(<Novidades usuario={null} voltando onEntrar={entrar} />)
+    await userEvent.click(screen.getByRole('button', { name: 'Entrar para comentar' }))
+    expect(entrar).toHaveBeenCalled()
+    expect(localStorage.getItem(CHAVE_NOVIDADES)).toBe(NOVIDADES.id)
+    expect(screen.queryByText('O que mudou')).toBeNull()
+  })
+
+  it('reconhece quem já esteve no site, não quem chegou agora', () => {
+    expect(visitouAntes()).toBe(false)
+    responder() // respondeu o aviso nesta mesma versão
+    expect(visitouAntes()).toBe(false)
+    localStorage.setItem(CHAVE_CONSENTIMENTO, JSON.stringify({ versao: 1, anuncios: true, em: Date.now() }))
+    expect(visitouAntes()).toBe(true)
+    localStorage.clear()
+    localStorage.setItem(CHAVE_NOVIDADES, '2026-12-12')
+    expect(visitouAntes()).toBe(true)
   })
 })
