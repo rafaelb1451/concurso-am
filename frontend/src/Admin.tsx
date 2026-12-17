@@ -2,7 +2,10 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Ban, Gift, Search, ShieldCheck, Tag } from 'lucide-react'
 import { api, type AdminUsuario, type Concurso, type Plano } from './api'
 import ReportesAdmin from './ReportesAdmin'
+import DenunciasComentariosAdmin from './DenunciasComentariosAdmin'
 import FunilAdmin from './FunilAdmin'
+import VisaoGeralAdmin from './VisaoGeralAdmin'
+import QuestoesAdmin from './QuestoesAdmin'
 import EditaisAdmin from './planejamento/EditaisAdmin'
 import { Card, ErrorBanner, LoadingState, PageHeader, StatCard, SuccessBanner } from './ui'
 import Sheet from './Sheet'
@@ -190,7 +193,9 @@ export default function Admin() {
       {erro ? <ErrorBanner>{erro}</ErrorBanner> : null}
       {mensagem ? <SuccessBanner>{mensagem}</SuccessBanner> : null}
 
-      <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
+      <VisaoGeralAdmin />
+
+      <div id="admin-alunos" className="grid grid-cols-2 gap-3 lg:grid-cols-4">
         <StatCard label="Alunos" value={String(contagem.TODOS)} hint="cadastrados" />
         <StatCard label="Com acesso pago" value={String(contagem.PRO)} hint="Básico ou Plus ativos" destaque />
         <StatCard label="Checkout pendente" value={String(contagem.PENDENTE)} hint="iniciaram e não pagaram" />
@@ -494,7 +499,15 @@ export default function Admin() {
 
       <FunilAdmin />
 
-      <ReportesAdmin />
+      <div id="admin-reportes">
+        <ReportesAdmin />
+      </div>
+
+      <div id="admin-denuncias">
+        <DenunciasComentariosAdmin />
+      </div>
+
+      <QuestoesAdmin />
 
       <EditaisAdmin />
     </div>

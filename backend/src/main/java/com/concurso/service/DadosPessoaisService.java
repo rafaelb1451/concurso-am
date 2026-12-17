@@ -33,6 +33,22 @@ public class DadosPessoaisService {
     private com.concurso.repo.ProgressoTopicoRepository progressoTopicos;
     private com.concurso.repo.RevisaoAgendadaRepository revisoes;
     private com.concurso.repo.MarcacaoQuestaoRepository marcacoes;
+    private com.concurso.repo.ComentarioQuestaoRepository comentarios;
+
+    private com.concurso.repo.CurtidaComentarioRepository curtidas;
+    private com.concurso.repo.DenunciaComentarioRepository denuncias;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setReacoes(com.concurso.repo.CurtidaComentarioRepository curtidas,
+                    com.concurso.repo.DenunciaComentarioRepository denuncias) {
+        this.curtidas = curtidas;
+        this.denuncias = denuncias;
+    }
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setComentarios(com.concurso.repo.ComentarioQuestaoRepository comentarios) {
+        this.comentarios = comentarios;
+    }
 
     @org.springframework.beans.factory.annotation.Autowired
     void setMarcacoes(com.concurso.repo.MarcacaoQuestaoRepository marcacoes) {
@@ -77,6 +93,24 @@ public class DadosPessoaisService {
             exportacao.put("questoesComDuvida", marcacoes.findByUsuarioId(usuarioId).stream()
                     .filter(com.concurso.domain.MarcacaoQuestao::isDuvida)
                     .map(m -> Map.<String, Object>of("questaoId", m.getQuestionId(), "marcadaEm", m.getAtualizadaEm()))
+                    .toList());
+        }
+        if (comentarios != null) {
+            exportacao.put("comentarios", comentarios.findByUsuarioId(usuarioId).stream()
+                    .map(c -> Map.<String, Object>of("questaoId", c.getQuestionId(), "texto", c.getTexto(),
+                            "criadoEm", c.getCriadoEm()))
+                    .toList());
+        }
+        if (curtidas != null) {
+            exportacao.put("curtidasEmComentarios", curtidas.findByUsuarioId(usuarioId).stream()
+                    .map(c -> Map.<String, Object>of("comentarioId", c.getComentarioId(), "criadaEm", c.getCriadaEm()))
+                    .toList());
+        }
+        if (denuncias != null) {
+            exportacao.put("denunciasDeComentarios", denuncias.findByUsuarioId(usuarioId).stream()
+                    .map(d -> Map.<String, Object>of("comentarioId", d.getComentarioId(),
+                            "motivo", d.getMotivo() == null ? "" : d.getMotivo(),
+                            "situacao", d.getStatus().name(), "criadaEm", d.getCriadaEm()))
                     .toList());
         }
         if (planos != null) {

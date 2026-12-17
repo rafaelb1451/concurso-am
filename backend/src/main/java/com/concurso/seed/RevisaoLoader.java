@@ -179,7 +179,8 @@ public class RevisaoLoader implements ApplicationRunner {
             if (reclassificou) {
                 paraSalvar.add(q);
             }
-            boolean mudaAtiva = rev.ativa() != null && rev.ativa() != q.isAtiva();
+            // decisao do admin no painel vale mais que a circulacao definida pela revisao
+            boolean mudaAtiva = !q.isCirculacaoManual() && rev.ativa() != null && rev.ativa() != q.isAtiva();
             if (rev.alternativas() == null && rev.ativa() != null
                     && (rev.explicacao() == null || rev.explicacao().isBlank())) {
                 // revisão só de circulação (ex.: tirar questão defeituosa do ar); com comentário

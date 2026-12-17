@@ -166,6 +166,13 @@ public class Question {
     public java.util.Set<String> getConcursos() { return concursos; }
     public void setConcursos(java.util.Set<String> concursos) { this.concursos = concursos; }
 
+    /** O admin decidiu pelo painel: as revisoes aplicadas no boot nao mudam mais {@code ativa}. */
+    @Column(name = "circulacao_manual", nullable = false, columnDefinition = "BOOLEAN DEFAULT FALSE")
+    private boolean circulacaoManual;
+
+    public boolean isCirculacaoManual() { return circulacaoManual; }
+    public void setCirculacaoManual(boolean circulacaoManual) { this.circulacaoManual = circulacaoManual; }
+
     public boolean isAtiva() { return ativa; }
     public void setAtiva(boolean ativa) { this.ativa = ativa; }
 

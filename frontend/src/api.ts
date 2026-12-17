@@ -353,6 +353,67 @@ export interface RespostaPublica {
   fundamento: string | null
 }
 
+/** Comentário de aluno em uma questão (autor já abreviado pelo servidor). */
+export interface ComentarioQuestao {
+  id: number
+  /** Id do comentário principal, quando este é uma resposta. */
+  respostaDe: number | null
+  autor: string
+  texto: string
+  criadoEm: string
+  meu: boolean
+  podeApagar: boolean
+  curtidas: number
+  curtiu: boolean
+  denunciado: boolean
+  /** O autor apagou: fica só o marcador, para preservar as respostas. */
+  removido: boolean
+}
+
+/** Números de operação do painel admin. */
+export interface ResumoAdmin {
+  alunos: number
+  novos7: number
+  novos30: number
+  assinaturasPagas: number
+  emAtraso: number
+  canceladas: number
+  novasAssinaturas30: number
+  /** Estimativa: soma dos planos das assinaturas pagas ativas e em atraso (plano anual ÷ 12). */
+  receitaMensalCentavos: number
+  porPlano: { plano: string; ativas: number }[]
+  reportesAbertos: number
+  denunciasAbertas: number
+  questoesAtivas: number
+  questoesInativas: number
+}
+
+export interface QuestaoAdmin {
+  id: number
+  materia: string | null
+  assunto: string | null
+  banca: string | null
+  ano: number | null
+  origem: string | null
+  enunciado: string
+  ativa: boolean
+}
+
+export type StatusDenuncia = 'ABERTA' | 'RESOLVIDA' | 'DESCARTADA'
+
+/** Denúncia de comentário, como o admin vê na fila (texto nulo se o comentário já saiu do ar). */
+export interface DenunciaComentarioAdmin {
+  id: number
+  comentarioId: number
+  questaoId: number | null
+  autor: string | null
+  texto: string | null
+  motivo: string | null
+  status: StatusDenuncia
+  criadaEm: string
+  resolvidaEm: string | null
+}
+
 export type MotivoReporte = 'GABARITO' | 'ENUNCIADO' | 'ALTERNATIVAS' | 'COMENTARIO' | 'DESATUALIZADA' | 'OUTRO'
 export type StatusReporte = 'ABERTO' | 'RESOLVIDO' | 'DESCARTADO'
 
@@ -487,6 +548,23 @@ export const api = {
       `/questoes/pdf${qs({ banca, concurso, materia, assunto, quantidade, gabarito: gabarito ? 'true' : undefined })}`,
       'Não foi possível gerar o PDF das questões.',
     ),
+  comentarios: (id: number) => get<ComentarioQuestao[]>(`/questoes/${id}/comentarios`),
+  comentar: (id: number, texto: string, respostaDe?: number) =>
+    post<ComentarioQuestao>(`/questoes/${id}/comentarios`, { texto, respostaDe: respostaDe ?? null }),
+  curtirComentario: (id: number) =>
+    post<{ curtidas: number; curtiu: boolean }>(`/comentarios/${id}/curtir`, {}),
+  denunciarComentario: (id: number, motivo: string) =>
+    post<{ ok: boolean }>(`/comentarios/${id}/denunciar`, { motivo }),
+  adminResumo: () => get<ResumoAdmin>('/admin/resumo'),
+  adminQuestoes: (q: string, situacao: 'TODAS' | 'ATIVAS' | 'INATIVAS') =>
+    get<QuestaoAdmin[]>(`/admin/questoes?q=${encodeURIComponent(q)}&situacao=${situacao}`),
+  adminDefinirQuestaoAtiva: (id: number, ativa: boolean) =>
+    post<QuestaoAdmin>(`/admin/questoes/${id}/ativa`, { ativa }),
+  adminDenuncias: (status: StatusDenuncia | 'TODOS' = 'ABERTA') =>
+    get<DenunciaComentarioAdmin[]>(`/admin/comentarios/denuncias?status=${status}`),
+  adminTratarDenuncia: (id: number, acao: 'REMOVER' | 'DESCARTAR') =>
+    post<{ ok: boolean }>(`/admin/comentarios/denuncias/${id}`, { acao }),
+  apagarComentario: (id: number) => remover<{ ok: boolean }>(`/comentarios/${id}`),
   reportarQuestao: (id: number, motivo: MotivoReporte, descricao: string) =>
     post<{ ok: boolean }>(`/questoes/${id}/reportar`, { motivo, descricao }),
   adminReportes: (status: StatusReporte | 'TODOS' = 'ABERTO') =>
