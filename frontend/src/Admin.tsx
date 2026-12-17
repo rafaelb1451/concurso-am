@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { Ban, Gift, Search, ShieldCheck, Tag } from 'lucide-react'
 import { api, type AdminUsuario, type Concurso, type Plano } from './api'
 import ReportesAdmin from './ReportesAdmin'
+import DenunciasComentariosAdmin from './DenunciasComentariosAdmin'
 import FunilAdmin from './FunilAdmin'
 import EditaisAdmin from './planejamento/EditaisAdmin'
 import { Card, ErrorBanner, LoadingState, PageHeader, StatCard, SuccessBanner } from './ui'
@@ -495,6 +496,8 @@ export default function Admin() {
       <FunilAdmin />
 
       <ReportesAdmin />
+
+      <DenunciasComentariosAdmin />
 
       <EditaisAdmin />
     </div>

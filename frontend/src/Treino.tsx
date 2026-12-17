@@ -6,6 +6,7 @@ import PomodoroEstudo, { type ModoTempo } from './PomodoroEstudo'
 import MarcadorTexto from './MarcadorTexto'
 import Rascunho from './Rascunho'
 import ReportarErro from './ReportarErro'
+import Comentarios from './Comentarios'
 import { Card, PageHeader, ProgressBar } from './ui'
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E']
@@ -583,6 +584,7 @@ export function EstudoQuestao(props: {
           <div>
             <ReportarErro questaoId={questao.id} />
           </div>
+          <Comentarios questaoId={questao.id} />
         </div>
       ) : null}
     </div>
