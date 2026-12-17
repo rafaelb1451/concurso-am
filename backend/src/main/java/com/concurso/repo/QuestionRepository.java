@@ -25,6 +25,25 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
 
     List<Question> findByAtivaTrue();
 
+    long countByAtivaFalse();
+
+    /**
+     * Busca do admin (inclui inativas). Parametros sempre preenchidos (evita parametro nulo no PostgreSQL):
+     * {@code busca} "" = sem filtro; {@code materia} "" = todas; {@code situacao} 0 todas, 1 ativas, 2 inativas.
+     */
+    @Query("""
+            select q from Question q
+            where (:situacao = 0 or (:situacao = 1 and q.ativa = true) or (:situacao = 2 and q.ativa = false))
+              and (:materia = '' or q.materia = :materia)
+              and (:busca = '' or lower(q.enunciado) like concat('%', :busca, '%')
+                   or lower(q.assunto) like concat('%', :busca, '%')
+                   or lower(q.banca) like concat('%', :busca, '%'))
+            order by q.id desc
+            """)
+    List<Question> buscarAdmin(@Param("busca") String busca, @Param("materia") String materia,
+                               @Param("situacao") int situacao,
+                               org.springframework.data.domain.Pageable pageable);
+
     long countByAtivaTrue();
 
     long countByAtivaTrueAndOrigem(com.concurso.domain.Origem origem);

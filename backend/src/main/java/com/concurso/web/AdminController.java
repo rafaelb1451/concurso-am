@@ -37,9 +37,12 @@ public class AdminController {
     private final AcessoService acesso;
     private final RateLimiter limiter;
     private final PlanoRepository planos;
+    private final com.concurso.service.AdminResumoService resumo;
 
     public AdminController(AdminAssinaturaService admin, AssinaturaService assinaturas,
-                           AcessoService acesso, RateLimiter limiter, PlanoRepository planos) {
+                           AcessoService acesso, RateLimiter limiter, PlanoRepository planos,
+                           com.concurso.service.AdminResumoService resumo) {
+        this.resumo = resumo;
         this.admin = admin;
         this.assinaturas = assinaturas;
         this.acesso = acesso;
@@ -87,6 +90,36 @@ public class AdminController {
     }
 
     public record AssinaturaAdminView(String plano, String status, Instant periodoFim, boolean liberaPro) {
+    }
+
+    public record AtivaRequest(boolean ativa) {
+    }
+
+    @GetMapping("/resumo")
+    public com.concurso.service.AdminResumoService.Resumo resumo(
+            @RequestAttribute(AuthInterceptor.ATTR_ADMIN) Boolean adminFlag) {
+        exigirAdmin(adminFlag);
+        return resumo.resumo();
+    }
+
+    @GetMapping("/questoes")
+    public List<com.concurso.service.AdminResumoService.QuestaoAdmin> questoes(
+            @RequestAttribute(AuthInterceptor.ATTR_ADMIN) Boolean adminFlag,
+            @RequestParam(required = false) String q,
+            @RequestParam(required = false) String materia,
+            @RequestParam(required = false, defaultValue = "TODAS") String situacao) {
+        exigirAdmin(adminFlag);
+        return resumo.buscar(q, materia, situacao);
+    }
+
+    @PostMapping("/questoes/{id}/ativa")
+    public com.concurso.service.AdminResumoService.QuestaoAdmin definirAtiva(
+            @RequestAttribute(AuthInterceptor.ATTR_ADMIN) Boolean adminFlag,
+            @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long adminId,
+            @PathVariable Long id, @RequestBody AtivaRequest request) {
+        exigirAdmin(adminFlag);
+        limiter.exigir("admin-questao:" + adminId, 120);
+        return resumo.definirAtiva(id, request.ativa());
     }
 
     @GetMapping("/usuarios")

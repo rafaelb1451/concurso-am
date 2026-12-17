@@ -25,4 +25,15 @@ public interface AssinaturaRepository extends JpaRepository<Assinatura, Long> {
             @org.springframework.data.repository.query.Param("ate") java.time.Instant ate);
 
     void deleteByUsuarioId(Long usuarioId);
+
+    long countByStatus(com.concurso.domain.StatusAssinatura status);
+
+    /** Assinaturas por plano e status (para o resumo do admin); exclui as concedidas manualmente. */
+    @org.springframework.data.jpa.repository.Query(
+            "select a.planoId, a.status, count(a) from Assinatura a "
+                    + "where a.gateway <> 'manual' or a.gateway is null group by a.planoId, a.status")
+    java.util.List<Object[]> contagemPagas();
+
+    long countByCriadaEmAfterAndStatusIn(java.time.Instant desde,
+            java.util.Collection<com.concurso.domain.StatusAssinatura> status);
 }

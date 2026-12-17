@@ -368,6 +368,35 @@ export interface ComentarioQuestao {
   denunciado: boolean
 }
 
+/** Números de operação do painel admin. */
+export interface ResumoAdmin {
+  alunos: number
+  novos7: number
+  novos30: number
+  assinaturasPagas: number
+  emAtraso: number
+  canceladas: number
+  novasAssinaturas30: number
+  /** Estimativa: soma dos planos das assinaturas pagas ativas e em atraso (plano anual ÷ 12). */
+  receitaMensalCentavos: number
+  porPlano: { plano: string; ativas: number }[]
+  reportesAbertos: number
+  denunciasAbertas: number
+  questoesAtivas: number
+  questoesInativas: number
+}
+
+export interface QuestaoAdmin {
+  id: number
+  materia: string | null
+  assunto: string | null
+  banca: string | null
+  ano: number | null
+  origem: string | null
+  enunciado: string
+  ativa: boolean
+}
+
 export type StatusDenuncia = 'ABERTA' | 'RESOLVIDA' | 'DESCARTADA'
 
 /** Denúncia de comentário, como o admin vê na fila (texto nulo se o comentário já saiu do ar). */
@@ -524,6 +553,11 @@ export const api = {
     post<{ curtidas: number; curtiu: boolean }>(`/comentarios/${id}/curtir`, {}),
   denunciarComentario: (id: number, motivo: string) =>
     post<{ ok: boolean }>(`/comentarios/${id}/denunciar`, { motivo }),
+  adminResumo: () => get<ResumoAdmin>('/admin/resumo'),
+  adminQuestoes: (q: string, situacao: 'TODAS' | 'ATIVAS' | 'INATIVAS') =>
+    get<QuestaoAdmin[]>(`/admin/questoes?q=${encodeURIComponent(q)}&situacao=${situacao}`),
+  adminDefinirQuestaoAtiva: (id: number, ativa: boolean) =>
+    post<QuestaoAdmin>(`/admin/questoes/${id}/ativa`, { ativa }),
   adminDenuncias: (status: StatusDenuncia | 'TODOS' = 'ABERTA') =>
     get<DenunciaComentarioAdmin[]>(`/admin/comentarios/denuncias?status=${status}`),
   adminTratarDenuncia: (id: number, acao: 'REMOVER' | 'DESCARTAR') =>
