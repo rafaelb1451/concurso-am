@@ -72,6 +72,12 @@ export const PERGUNTAS: Pergunta[] = [
       'Em Editais você vê os concursos, o edital verticalizado em tópicos e marca o que já estudou. Em Certames ficam o material do edital e as questões por concurso-alvo (PM-AM, PC-AM, CREA-AM e outros com material publicado).',
   },
   {
+    tema: 'Abas do app',
+    pergunta: 'O que é a aba Jurisprudência?',
+    resposta:
+      'É a consulta aos enunciados dos tribunais superiores (súmulas e súmulas vinculantes do STF, teses de repercussão geral e de recursos repetitivos, orientações jurisprudenciais e teses de IRR do TST), coletados das fontes oficiais de cada tribunal, com link para a fonte de cada enunciado. Dá para filtrar por tribunal, tipo, matéria e situação e buscar no texto. Atenção à situação: enunciado vigente ou tese firmada é o entendimento atual; cancelada, revogada ou superada é histórico e não deve ser usada como fundamento.',
+  },
+  {
     tema: 'Plano de estudos',
     pergunta: 'Como funcionam o cronograma e a revisão espaçada?',
     resposta:

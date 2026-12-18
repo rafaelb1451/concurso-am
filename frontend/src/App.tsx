@@ -37,6 +37,7 @@ const Admin = lazy(() => import('./Admin'))
 const Hoje = lazy(() => import('./planejamento/Hoje'))
 const Editais = lazy(() => import('./planejamento/Editais'))
 const RevisaoQuestoes = lazy(() => import('./RevisaoQuestoes'))
+const Jurisprudencia = lazy(() => import('./Jurisprudencia'))
 
 type Fase = 'inicio' | 'estudando' | 'fim'
 
@@ -723,6 +724,8 @@ export default function App() {
           {aba === 'revisao' ? (
             <RevisaoQuestoes concursos={concursosVisiveis} onRefazer={refazerQuestoes} />
           ) : null}
+
+          {aba === 'jurisprudencia' ? <Jurisprudencia /> : null}
 
           {aba === 'editais' ? <Editais onPraticar={praticarTopico} onPlanoSalvo={() => undefined} /> : null}
 

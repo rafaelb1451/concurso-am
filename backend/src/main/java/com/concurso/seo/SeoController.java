@@ -515,6 +515,13 @@ public class SeoController {
                 new String[]{"O que o plano gratuito inclui?",
                         "A conta gratuita permite responder até 10 questões por dia, com comentário "
                                 + "e fundamento, além da prática aberta sem cadastro."},
+                new String[]{"O QB Concurso tem área de jurisprudência?",
+                        "Sim, para quem tem conta: a aba Jurisprudência reúne súmulas, teses de "
+                                + "repercussão geral e de recursos repetitivos e orientações dos "
+                                + "tribunais superiores, coletadas das fontes oficiais de cada "
+                                + "tribunal, com filtro por tribunal, tipo, matéria e situação "
+                                + "(vigente, cancelada, revogada) e link para a fonte oficial de "
+                                + "cada enunciado."},
                 new String[]{"O QB Concurso tem tutor de IA?",
                         "Sim. O tutor responde dúvidas sobre a questão em estudo, com foco na letra "
                                 + "da lei. Ele faz parte do plano Plus e fica na área de fixação."},

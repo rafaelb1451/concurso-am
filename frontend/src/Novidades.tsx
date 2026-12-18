@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState, type ComponentType } from 'react'
-import { FileText, MessageSquare, Sparkles, X } from 'lucide-react'
+import { BookOpen, Scale, Sparkles, X } from 'lucide-react'
 import type { Usuario } from './api'
 import { EVENTO_CONSENTIMENTO, lerConsentimento } from './consentimento'
 import { CHAVE_NOVIDADES, NOVIDADES } from './novidades'
 
 const ICONES: Record<string, ComponentType<{ className?: string }>> = {
-  comentarios: MessageSquare,
-  termos: FileText,
+  jurisprudencia: Scale,
+  questoes: BookOpen,
 }
 
 function jaVisto(): boolean {

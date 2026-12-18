@@ -1,20 +1,22 @@
 import { CHAVE_CONSENTIMENTO } from './consentimento'
 
 /** Mude `id` a cada novidade que valha avisar: o popup volta a aparecer uma vez para cada aluno. */
-export type IconeNovidade = 'comentarios' | 'termos'
+export type IconeNovidade = 'jurisprudencia' | 'questoes'
 
 export const NOVIDADES = {
-  id: '2026-12-17',
+  id: '2026-12-18',
   itens: [
     {
-      icone: 'comentarios',
-      titulo: 'Comentários nas questões',
-      texto: 'Depois de responder, deixe um macete ou o fundamento, responda colegas e curta os comentários úteis.',
+      icone: 'jurisprudencia',
+      titulo: 'Nova aba: Jurisprudência',
+      texto:
+        'Mais de 5.500 súmulas, teses e orientações do STF, STJ, TST, TSE e STM, com filtro por tribunal, tipo, matéria e situação e link para a fonte oficial.',
     },
     {
-      icone: 'termos',
-      titulo: 'Termos e privacidade atualizados',
-      texto: 'Incluímos as regras para os comentários. Eles aparecem com seu primeiro nome e a inicial do sobrenome.',
+      icone: 'questoes',
+      titulo: 'Banco de questões ampliado',
+      texto:
+        'Mais de 3.800 questões novas, com foco em jurisprudência, cada uma com comentário e fundamento. Confira sempre a situação do enunciado antes de usar como base.',
     },
   ],
 }

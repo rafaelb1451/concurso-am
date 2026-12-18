@@ -45,6 +45,8 @@ concurso:
   # Seeds opcionais: sem o arquivo, o boot segue normalmente.
   seed:
     extra-arquivo: classpath:seed-extra.json
+  jurisprudencia:
+    arquivo: classpath:seed-jurisprudencia.json
   materiais:
     arquivo: classpath:materiais.json
     # site publico: uma pagina por disciplina no lugar dos resumos repetidos de cada certame

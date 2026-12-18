@@ -93,6 +93,45 @@ public final class Dtos {
     ) {
     }
 
+    /** Enunciado de jurisprudencia de tribunal superior, como a tela de consulta mostra. */
+    public record JurisprudenciaView(
+            Long id,
+            String tribunal,
+            String tipo,
+            String numeroTema,
+            String materia,
+            String enunciado,
+            String situacao,
+            String dataAprovacaoPublicacao,
+            String fonteUrl,
+            String observacoes
+    ) {
+    }
+
+    /** Pagina de jurisprudencias (pagina base 0). */
+    public record JurisprudenciaPaginaView(
+            List<JurisprudenciaView> itens,
+            long total,
+            int pagina,
+            int tamanho,
+            int totalPaginas
+    ) {
+    }
+
+    /** Valor de filtro com a quantidade de registros que ele seleciona. */
+    public record FiltroContagemView(String valor, long total) {
+    }
+
+    /** Valores disponiveis para os filtros da tela de jurisprudencia. */
+    public record JurisprudenciaFiltrosView(
+            long total,
+            List<FiltroContagemView> tribunais,
+            List<FiltroContagemView> tipos,
+            List<FiltroContagemView> materias,
+            List<FiltroContagemView> situacoes
+    ) {
+    }
+
     /** Ramo do mapa mental: titulo curto e ate' quatro frases do texto. */
     public record RamoMapa(String titulo, List<String> itens) {
     }
