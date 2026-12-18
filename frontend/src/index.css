@@ -315,7 +315,7 @@
   /* ---------------------------------------------------------------- navegação */
   .qb-nav-tab {
     @apply relative inline-flex min-h-11 shrink-0 snap-start items-center gap-2 whitespace-nowrap
-      rounded-t-lg px-3 text-[13px] font-semibold text-ink-600 transition-colors
+      rounded-t-lg px-2.5 text-[13px] font-semibold text-ink-600 transition-colors
       hover:bg-ink-50 hover:text-ink-900;
   }
 
@@ -326,8 +326,8 @@
   .qb-nav-tab[aria-current="page"]::after {
     content: "";
     position: absolute;
-    left: 0.65rem;
-    right: 0.65rem;
+    left: 0.5rem;
+    right: 0.5rem;
     bottom: -1px;
     height: 2px;
     border-radius: 9999px;

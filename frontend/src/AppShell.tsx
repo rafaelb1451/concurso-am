@@ -244,7 +244,7 @@ export function AppHeader({
               aria-current={aba === item.id ? 'page' : undefined}
               className="qb-nav-tab"
             >
-              <item.Icon className="hidden h-4 w-4 lg:block" aria-hidden="true" />
+              <item.Icon className="hidden h-4 w-4 2xl:block" aria-hidden="true" />
               {item.rotulo}
             </button>
           ))}
