@@ -58,16 +58,16 @@ class JurisprudenciaIntegrationTest {
     void listaCompletaOrdenadaPorTribunalTipoENumero() throws Exception {
         JsonNode pagina = json("/api/jurisprudencias", login());
 
-        assertEquals(7, pagina.get("total").asLong());
+        assertEquals(5, pagina.get("total").asLong(), "so' as vigentes mais cobradas");
         assertEquals(0, pagina.get("pagina").asInt());
         assertEquals(20, pagina.get("tamanho").asInt());
         assertEquals(1, pagina.get("totalPaginas").asInt());
-        // tribunal, tipo e numero (comprimento, depois lexical): 2 vem antes de 10
-        assertEquals(List.of("1", "2", "10", "101", "145", "100", "1"),
-                textos(pagina.get("itens"), "numeroTema"));
+        // ano desc (sem ano por ultimo); dentro do ano, tribunal, tipo e numero (2 antes de 10)
+        assertEquals(List.of("100", "101", "10", "2", "1"), textos(pagina.get("itens"), "numeroTema"));
         JsonNode primeiro = pagina.get("itens").get(0);
-        assertEquals("STF", primeiro.get("tribunal").asString());
-        assertEquals("sumula", primeiro.get("tipo").asString());
+        assertEquals("STJ", primeiro.get("tribunal").asString());
+        assertEquals("tese_repetitivo", primeiro.get("tipo").asString());
+        assertEquals(2020, primeiro.get("ano").asInt());
         assertTrue(primeiro.has("enunciado"));
         assertTrue(primeiro.has("situacao"));
         assertTrue(primeiro.has("dataAprovacaoPublicacao"));
@@ -80,9 +80,11 @@ class JurisprudenciaIntegrationTest {
         String token = login();
 
         assertEquals(4, total("/api/jurisprudencias?tribunal=stf", token));
-        assertEquals(2, total("/api/jurisprudencias?tipo=SUMULA", token));
-        assertEquals(2, total("/api/jurisprudencias?materia=" + codificar("direito penal"), token));
-        assertEquals(1, total("/api/jurisprudencias?situacao=cancelada", token));
+        assertEquals(1, total("/api/jurisprudencias?tipo=SUMULA", token));
+        assertEquals(1, total("/api/jurisprudencias?materia=" + codificar("direito penal"), token));
+        assertEquals(0, total("/api/jurisprudencias?situacao=cancelada", token), "cancelada nao aparece");
+        assertEquals(1, total("/api/jurisprudencias?ano=2008", token));
+        assertEquals(0, total("/api/jurisprudencias?ano=1995", token), "fora das mais cobradas");
         assertEquals(1, total("/api/jurisprudencias?tribunal=STJ&situacao=vigente", token));
         assertEquals(0, total("/api/jurisprudencias?tribunal=STJ&situacao=tese_firmada", token));
     }
@@ -92,7 +94,8 @@ class JurisprudenciaIntegrationTest {
         String token = login();
 
         assertEquals(1, total("/api/jurisprudencias?q=PRESCRICAO", token));
-        assertEquals(1, total("/api/jurisprudencias?q=145", token));
+        assertEquals(0, total("/api/jurisprudencias?q=145", token), "sumula cancelada fica de fora");
+        assertEquals(1, total("/api/jurisprudencias?q=101", token));
         assertEquals(1, total("/api/jurisprudencias?q=constitucional", token));
         // curinga de LIKE digitado pelo aluno e' texto, nao "tudo"
         assertEquals(0, total("/api/jurisprudencias?q=" + codificar("%"), token));
@@ -102,33 +105,34 @@ class JurisprudenciaIntegrationTest {
     void paginacaoEClampDoTamanho() throws Exception {
         String token = login();
 
-        JsonNode ultima = json("/api/jurisprudencias?tamanho=3&pagina=2", token);
-        assertEquals(7, ultima.get("total").asLong());
-        assertEquals(3, ultima.get("totalPaginas").asInt());
-        assertEquals(2, ultima.get("pagina").asInt());
-        assertEquals(1, ultima.get("itens").size());
-        assertEquals("TST", ultima.get("itens").get(0).get("tribunal").asString());
+        JsonNode ultima = json("/api/jurisprudencias?tamanho=3&pagina=1", token);
+        assertEquals(5, ultima.get("total").asLong());
+        assertEquals(2, ultima.get("totalPaginas").asInt());
+        assertEquals(1, ultima.get("pagina").asInt());
+        assertEquals(2, ultima.get("itens").size());
+        assertEquals("1", ultima.get("itens").get(1).get("numeroTema").asString());
 
         JsonNode teto = json("/api/jurisprudencias?tamanho=500", token);
         assertEquals(100, teto.get("tamanho").asInt(), "tamanho maximo e' 100");
-        assertEquals(7, teto.get("itens").size());
+        assertEquals(5, teto.get("itens").size());
     }
 
     @Test
     void filtrosAgregados() throws Exception {
         JsonNode filtros = json("/api/jurisprudencias/filtros", login());
 
-        assertEquals(7, filtros.get("total").asLong());
-        assertEquals(List.of("STF", "STJ", "TST"), textos(filtros.get("tribunais"), "valor"));
+        assertEquals(5, filtros.get("total").asLong());
+        assertEquals(List.of("STF", "STJ"), textos(filtros.get("tribunais"), "valor"));
         assertEquals(4, filtros.get("tribunais").get(0).get("total").asLong());
-        assertEquals(List.of("sumula", "sumula_vinculante", "tese_irr",
+        assertEquals(List.of("sumula", "sumula_vinculante",
                         "tese_repercussao_geral", "tese_repetitivo"),
                 textos(filtros.get("tipos"), "valor"));
         // materias por total desc (empate por nome); materia nula nao entra
-        assertEquals(List.of("Direito Administrativo", "Direito Penal", "Direito Constitucional"),
+        assertEquals(List.of("Direito Administrativo", "Direito Constitucional", "Direito Penal"),
                 textos(filtros.get("materias"), "valor"));
         assertEquals("vigente", filtros.get("situacoes").get(0).get("valor").asString());
         assertEquals(4, filtros.get("situacoes").get(0).get("total").asLong());
+        assertEquals(List.of("2020", "2016", "2008", "2007"), textos(filtros.get("anos"), "valor"));
     }
 
     private long total(String caminho, String token) throws Exception {

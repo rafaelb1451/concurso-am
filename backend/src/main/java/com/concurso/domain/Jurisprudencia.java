@@ -78,6 +78,13 @@ public class Jurisprudencia {
     @Column(columnDefinition = "TEXT")
     private String observacoes;
 
+    /** Vigente e dos assuntos mais cobrados em concurso: so' estes aparecem na consulta do aluno. */
+    @Column(name = "mais_cobrada", nullable = false, columnDefinition = "boolean default false")
+    private boolean maisCobrada;
+
+    /** Ano de aprovacao/publicacao do enunciado; nulo quando a fonte nao traz a data. */
+    private Integer ano;
+
     @Column(name = "atualizado_em", nullable = false)
     private Instant atualizadoEm = Instant.now();
 
@@ -112,6 +119,12 @@ public class Jurisprudencia {
 
     public String getObservacoes() { return observacoes; }
     public void setObservacoes(String observacoes) { this.observacoes = observacoes; }
+
+    public boolean isMaisCobrada() { return maisCobrada; }
+    public void setMaisCobrada(boolean maisCobrada) { this.maisCobrada = maisCobrada; }
+
+    public Integer getAno() { return ano; }
+    public void setAno(Integer ano) { this.ano = ano; }
 
     public Instant getAtualizadoEm() { return atualizadoEm; }
     public void setAtualizadoEm(Instant atualizadoEm) { this.atualizadoEm = atualizadoEm; }

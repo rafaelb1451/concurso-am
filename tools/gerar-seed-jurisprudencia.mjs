@@ -18,6 +18,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { curar } from './jurisprudencia-cobrada.mjs';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const entradaPadrao = join(
@@ -57,7 +58,7 @@ dataset.forEach((registro, i) => {
     return;
   }
   vistos.add(chave);
-  seed.push({
+  seed.push(curar({
     tribunal,
     tipo,
     numeroTema: String(numeroTema),
@@ -67,7 +68,7 @@ dataset.forEach((registro, i) => {
     dataAprovacaoPublicacao: opcional(registro.data_aprovacao_publicacao),
     fonteUrl: opcional(registro.fonte_url),
     observacoes: opcional(registro.observacoes),
-  });
+  }));
 });
 
 if (problemas.length > 0) {

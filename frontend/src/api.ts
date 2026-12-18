@@ -968,6 +968,8 @@ export interface Jurisprudencia {
   dataAprovacaoPublicacao: string | null
   fonteUrl: string | null
   observacoes: string | null
+  /** Ano de aprovação/publicação; nulo quando a fonte não traz a data. */
+  ano: number | null
 }
 
 export interface PaginaJurisprudencias {
@@ -989,6 +991,7 @@ export interface FiltrosJurisprudencia {
   tipos: OpcaoFiltro[]
   materias: OpcaoFiltro[]
   situacoes: OpcaoFiltro[]
+  anos: OpcaoFiltro[]
 }
 
 export interface FiltroJurisprudencia {
@@ -996,6 +999,7 @@ export interface FiltroJurisprudencia {
   tipo?: string
   materia?: string
   situacao?: string
+  ano?: number
   q?: string
   pagina?: number
   tamanho?: number

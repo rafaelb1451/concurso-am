@@ -33,11 +33,11 @@ public class JurisprudenciaService {
     @Transactional(readOnly = true)
     public Dtos.JurisprudenciaPaginaView listar(String tribunal, String tipo, String materia,
                                                 String situacao, String q,
-                                                int pagina, int tamanho) {
+                                                Integer ano, int pagina, int tamanho) {
         int paginaSegura = Math.max(0, pagina);
         int tamanhoSeguro = tamanho < 1 ? TAMANHO_PADRAO : Math.min(tamanho, TAMANHO_MAXIMO);
         Page<Jurisprudencia> resultado = jurisprudencias.buscar(
-                filtro(tribunal), filtro(tipo), filtro(materia), filtro(situacao),
+                ano == null ? 0 : ano, filtro(tribunal), filtro(tipo), filtro(materia), filtro(situacao),
                 busca(q), PageRequest.of(paginaSegura, tamanhoSeguro));
         return new Dtos.JurisprudenciaPaginaView(
                 resultado.getContent().stream().map(JurisprudenciaService::view).toList(),
@@ -51,18 +51,21 @@ public class JurisprudenciaService {
     @Transactional(readOnly = true)
     public Dtos.JurisprudenciaFiltrosView filtros() {
         return new Dtos.JurisprudenciaFiltrosView(
-                jurisprudencias.count(),
+                jurisprudencias.countByMaisCobradaTrue(),
                 contagens(jurisprudencias.contarPorTribunal()),
                 contagens(jurisprudencias.contarPorTipo()),
                 contagens(jurisprudencias.contarPorMateria()),
-                contagens(jurisprudencias.contarPorSituacao()));
+                contagens(jurisprudencias.contarPorSituacao()),
+                jurisprudencias.contarPorAno().stream()
+                        .map(l -> new Dtos.FiltroContagemView(String.valueOf(l[0]), ((Number) l[1]).longValue()))
+                        .toList());
     }
 
     private static Dtos.JurisprudenciaView view(Jurisprudencia j) {
         return new Dtos.JurisprudenciaView(
                 j.getId(), j.getTribunal(), j.getTipo(), j.getNumeroTema(), j.getMateria(),
                 j.getEnunciado(), j.getSituacao(), j.getDataAprovacaoPublicacao(),
-                j.getFonteUrl(), j.getObservacoes());
+                j.getFonteUrl(), j.getObservacoes(), j.getAno());
     }
 
     private static List<Dtos.FiltroContagemView> contagens(List<Object[]> linhas) {

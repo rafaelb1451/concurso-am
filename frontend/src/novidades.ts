@@ -10,7 +10,7 @@ export const NOVIDADES = {
       icone: 'jurisprudencia',
       titulo: 'Nova aba: Jurisprudência',
       texto:
-        'Mais de 5.500 súmulas, teses e orientações do STF, STJ, TST, TSE e STM, com filtro por tribunal, tipo, matéria e situação e link para a fonte oficial.',
+        'Mais de 2.500 súmulas e teses vigentes dos assuntos mais cobrados em concursos (STF, STJ, TST, TSE e STM), separadas por ano e com link para a fonte oficial.',
     },
     {
       icone: 'questoes',

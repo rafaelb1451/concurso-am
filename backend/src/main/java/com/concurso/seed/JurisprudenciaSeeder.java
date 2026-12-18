@@ -161,6 +161,8 @@ public class JurisprudenciaSeeder implements ApplicationRunner {
         registro.setDataAprovacaoPublicacao(truncar(limpar(p.dataAprovacaoPublicacao()), 40));
         registro.setFonteUrl(truncar(limpar(p.fonteUrl()), 300));
         registro.setObservacoes(limpar(p.observacoes()));
+        registro.setMaisCobrada(Boolean.TRUE.equals(p.maisCobrada()));
+        registro.setAno(p.ano());
         registro.setAtualizadoEm(Instant.now());
         return registro;
     }
@@ -190,6 +192,14 @@ public class JurisprudenciaSeeder implements ApplicationRunner {
         }
         if (!Objects.equals(destino.getObservacoes(), origem.getObservacoes())) {
             destino.setObservacoes(origem.getObservacoes());
+            mudou = true;
+        }
+        if (destino.isMaisCobrada() != origem.isMaisCobrada()) {
+            destino.setMaisCobrada(origem.isMaisCobrada());
+            mudou = true;
+        }
+        if (!Objects.equals(destino.getAno(), origem.getAno())) {
+            destino.setAno(origem.getAno());
             mudou = true;
         }
         return mudou;

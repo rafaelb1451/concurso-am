@@ -75,7 +75,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Abas do app',
     pergunta: 'O que é a aba Jurisprudência?',
     resposta:
-      'É a consulta aos enunciados dos tribunais superiores (súmulas e súmulas vinculantes do STF, teses de repercussão geral e de recursos repetitivos, orientações jurisprudenciais e teses de IRR do TST), coletados das fontes oficiais de cada tribunal, com link para a fonte de cada enunciado. Dá para filtrar por tribunal, tipo, matéria e situação e buscar no texto. Atenção à situação: enunciado vigente ou tese firmada é o entendimento atual; cancelada, revogada ou superada é histórico e não deve ser usada como fundamento.',
+      'É a consulta aos enunciados vigentes dos tribunais superiores que mais caem em concursos: súmulas e súmulas vinculantes (STF, STJ, TST, TSE e STM) e as teses de repercussão geral e de recursos repetitivos dos assuntos de maior incidência (penal, processual penal, constitucional, administrativo, ECA e consumidor). Vêm das fontes oficiais, separados por ano de aprovação, com link para a fonte de cada enunciado. Dá para filtrar por tribunal, tipo, matéria e ano e buscar no texto. Enunciados cancelados, revogados ou superados não aparecem.',
   },
   {
     tema: 'Plano de estudos',

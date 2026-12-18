@@ -37,11 +37,12 @@ public class JurisprudenciaController {
             @RequestParam(required = false) String materia,
             @RequestParam(required = false) String situacao,
             @RequestParam(required = false) String q,
+            @RequestParam(required = false) Integer ano,
             @RequestParam(defaultValue = "0") int pagina,
             @RequestParam(defaultValue = "20") int tamanho,
             @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
         limiter.exigir("jurisprudencias:" + usuarioId, CONSULTAS_POR_MINUTO);
-        return jurisprudencias.listar(tribunal, tipo, materia, situacao, q, pagina, tamanho);
+        return jurisprudencias.listar(tribunal, tipo, materia, situacao, q, ano, pagina, tamanho);
     }
 
     @GetMapping("/filtros")

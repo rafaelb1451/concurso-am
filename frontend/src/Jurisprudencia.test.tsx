@@ -25,6 +25,10 @@ const filtros: FiltrosJurisprudencia = {
     { valor: 'Direito Penal', total: 10 },
     { valor: 'Direito do Trabalho', total: 8 },
   ],
+  anos: [
+    { valor: '2024', total: 3 },
+    { valor: '2009', total: 2 },
+  ],
   situacoes: [
     { valor: 'vigente', total: 30 },
     { valor: 'cancelada', total: 5 },
@@ -43,6 +47,7 @@ function item(parcial: Partial<Item> & Pick<Item, 'id'>): Item {
     dataAprovacaoPublicacao: null,
     fonteUrl: 'https://example.com/fonte-oficial',
     observacoes: null,
+    ano: 2024,
     ...parcial,
   }
 }
@@ -55,6 +60,7 @@ const paginaInicial: PaginaJurisprudencias = {
       numeroTema: '14',
       enunciado: 'Enunciado da súmula vinculante quatorze.',
       dataAprovacaoPublicacao: '2009-02-02',
+      ano: 2009,
     }),
     item({
       id: 2,
@@ -151,7 +157,10 @@ describe('Jurisprudencia', () => {
     // selects populados de /filtros, com contagens e rótulos amigáveis
     expect(screen.getByRole('option', { name: 'STF (20)' })).toBeInTheDocument()
     expect(screen.getByRole('option', { name: 'Súmula vinculante (5)' })).toBeInTheDocument()
-    expect(screen.getByRole('option', { name: 'Sem repercussão geral (4)' })).toBeInTheDocument()
+    expect(screen.getByRole('option', { name: '2024 (3)' })).toBeInTheDocument()
+    // separado por ano: o cabeçalho do ano aparece quando muda
+    expect(screen.getByText('2024', { selector: 'li' })).toBeInTheDocument()
+    expect(screen.getByText('2009', { selector: 'li' })).toBeInTheDocument()
   })
 
   it('filtra por tribunal voltando para a primeira página', async () => {

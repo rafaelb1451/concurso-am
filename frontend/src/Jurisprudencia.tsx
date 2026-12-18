@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from 'react'
+import { Fragment, useEffect, useId, useState } from 'react'
 import { ChevronDown, ExternalLink, Scale, Search } from 'lucide-react'
 import {
   api,
@@ -155,7 +155,7 @@ export default function Jurisprudencia() {
   const [tribunal, setTribunal] = useState('')
   const [tipo, setTipo] = useState('')
   const [materia, setMateria] = useState('')
-  const [situacao, setSituacao] = useState('')
+  const [ano, setAno] = useState('')
   const [busca, setBusca] = useState('')
   const [q, setQ] = useState('')
   const [pagina, setPagina] = useState(0)
@@ -194,7 +194,7 @@ export default function Jurisprudencia() {
         tribunal: tribunal || undefined,
         tipo: tipo || undefined,
         materia: materia || undefined,
-        situacao: situacao || undefined,
+        ano: ano ? Number(ano) : undefined,
         q: q || undefined,
         pagina,
         tamanho: TAMANHO,
@@ -207,15 +207,15 @@ export default function Jurisprudencia() {
     return () => {
       ativo = false
     }
-  }, [tribunal, tipo, materia, situacao, q, pagina, tentativa])
+  }, [tribunal, tipo, materia, ano, q, pagina, tentativa])
 
-  const filtrando = Boolean(tribunal || tipo || materia || situacao || q)
+  const filtrando = Boolean(tribunal || tipo || materia || ano || q)
 
   function limparFiltros() {
     setTribunal('')
     setTipo('')
     setMateria('')
-    setSituacao('')
+    setAno('')
     setBusca('')
     setQ('')
     setPagina(0)
@@ -230,7 +230,7 @@ export default function Jurisprudencia() {
       <PageHeader
         eyebrow="Jurisprudência"
         title="Súmulas e teses dos tribunais superiores"
-        description="Enunciados do STF, STJ, TST e demais tribunais superiores, coletados das fontes oficiais de cada tribunal. Confira sempre a situação: enunciado cancelado, revogado ou superado não serve de fundamento."
+        description="Só o que está vigente e é mais cobrado em concursos: súmulas e súmulas vinculantes do STF, STJ, TST, TSE e STM e as teses de repercussão geral e de recursos repetitivos dos assuntos de maior incidência. Organizado por ano de aprovação, com link para a fonte oficial."
       />
 
       <Card padded>
@@ -291,14 +291,13 @@ export default function Jurisprudencia() {
             }}
           />
           <FiltroSelect
-            id={`${idBase}-situacao`}
-            rotulo="Situação"
-            valor={situacao}
-            opcoes={opcoes?.situacoes ?? []}
-            rotuloTodos="Todas"
-            rotuloOpcao={(valor) => rotuloSituacao(valor)?.rotulo ?? valor}
+            id={`${idBase}-ano`}
+            rotulo="Ano"
+            valor={ano}
+            opcoes={opcoes?.anos ?? []}
+            rotuloTodos="Todos"
             onChange={(valor) => {
-              setSituacao(valor)
+              setAno(valor)
               setPagina(0)
             }}
           />
@@ -352,8 +351,15 @@ export default function Jurisprudencia() {
             {carregando ? ' · atualizando…' : ''}
           </p>
           <ul className="space-y-3" aria-busy={carregando}>
-            {dados.itens.map((item) => (
-              <Item key={item.id} item={item} />
+            {dados.itens.map((item, i) => (
+              <Fragment key={item.id}>
+                {i === 0 || item.ano !== dados.itens[i - 1].ano ? (
+                  <li className="list-none pt-2 text-lg font-extrabold text-brand-800">
+                    {item.ano ?? 'Sem data'}
+                  </li>
+                ) : null}
+                <Item item={item} />
+              </Fragment>
             ))}
           </ul>
           {totalPaginas > 1 ? (

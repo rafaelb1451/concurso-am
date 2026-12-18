@@ -104,7 +104,8 @@ public final class Dtos {
             String situacao,
             String dataAprovacaoPublicacao,
             String fonteUrl,
-            String observacoes
+            String observacoes,
+            Integer ano
     ) {
     }
 
@@ -128,7 +129,8 @@ public final class Dtos {
             List<FiltroContagemView> tribunais,
             List<FiltroContagemView> tipos,
             List<FiltroContagemView> materias,
-            List<FiltroContagemView> situacoes
+            List<FiltroContagemView> situacoes,
+            List<FiltroContagemView> anos
     ) {
     }
 

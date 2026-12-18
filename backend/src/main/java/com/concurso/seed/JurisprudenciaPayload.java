@@ -14,6 +14,8 @@ public record JurisprudenciaPayload(
         String situacao,
         String dataAprovacaoPublicacao,
         String fonteUrl,
-        String observacoes
+        String observacoes,
+        Boolean maisCobrada,
+        Integer ano
 ) {
 }
