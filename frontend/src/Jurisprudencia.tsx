@@ -105,7 +105,16 @@ export function rotuloSituacao(situacao: string | null): { rotulo: string; tom: 
     case 'revogada':
       return { rotulo: 'Revogada', tom: 'negativo' }
     case 'superada':
+    case 'tese_superada':
       return { rotulo: 'Superada', tom: 'negativo' }
+    case 'alterada':
+      return { rotulo: 'Alterada', tom: 'atencao' }
+    case 'tese_firmada_aguardando_publicacao':
+      return { rotulo: 'Tese firmada (aguarda publicação)', tom: 'atencao' }
+    case 'desafetado_sem_tese':
+      return { rotulo: 'Desafetado, sem tese', tom: 'neutro' }
+    case 'pendente de publicação':
+      return { rotulo: 'Pendente de publicação', tom: 'atencao' }
     case 'revisada':
       return { rotulo: 'Revisada', tom: 'atencao' }
     case 'pendente_questao_juridica':
@@ -114,6 +123,7 @@ export function rotuloSituacao(situacao: string | null): { rotulo: string; tom: 
       break
   }
   // Temas do STF: "Há; Trânsito em Julgado" / "Não há (questão infraconstitucional); …".
+  if (chave.endsWith('cancelado')) return { rotulo: 'Cancelado', tom: 'negativo' }
   if (chave.startsWith('não há')) return { rotulo: 'Sem repercussão geral', tom: 'neutro' }
   if (chave.startsWith('há')) return { rotulo: 'Com repercussão geral', tom: 'positivo' }
   return { rotulo: valor, tom: 'neutro' }

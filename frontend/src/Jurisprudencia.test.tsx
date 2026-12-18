@@ -211,6 +211,8 @@ describe('rótulos da jurisprudência', () => {
   it('mapeia a situação sem inventar: desconhecida aparece como veio', () => {
     expect(rotuloSituacao('vigente')?.rotulo).toBe('Vigente')
     expect(rotuloSituacao('pendente_questao_juridica')?.rotulo).toBe('Pendente')
+    expect(rotuloSituacao('tese_superada')?.tom).toBe('negativo')
+    expect(rotuloSituacao('Há; Cancelado')?.rotulo).toBe('Cancelado')
     expect(rotuloSituacao('Não há (questão infraconstitucional); Trânsito em Julgado')?.rotulo)
       .toBe('Sem repercussão geral')
     expect(rotuloSituacao('Há; Trânsito em Julgado')?.rotulo).toBe('Com repercussão geral')
