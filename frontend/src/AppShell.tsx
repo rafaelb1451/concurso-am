@@ -235,16 +235,19 @@ export function AppHeader({
       </div>
 
       <div className="mx-auto hidden w-full max-w-6xl px-4 sm:px-6 md:block">
-        <nav aria-label="Seções do app" className="qb-tab-scroll -mb-px flex overflow-x-auto">
+        <nav
+          aria-label="Seções do app"
+          className="qb-tab-scroll -mb-px flex overflow-x-auto [&>button:first-child]:ml-auto [&>button:last-child]:mr-auto"
+        >
           {abas.map((item) => (
             <button
               key={item.id}
               type="button"
               onClick={() => onAba(item.id)}
               aria-current={aba === item.id ? 'page' : undefined}
-              className="qb-nav-tab"
+              className="qb-nav-tab lg:min-h-14 lg:flex-col lg:justify-center lg:gap-1 lg:text-xs"
             >
-              <item.Icon className="hidden h-4 w-4 2xl:block" aria-hidden="true" />
+              <item.Icon className="hidden h-4 w-4 lg:block" aria-hidden="true" />
               {item.rotulo}
             </button>
           ))}
