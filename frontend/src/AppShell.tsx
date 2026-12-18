@@ -9,6 +9,7 @@ import {
   ListChecks,
   LogOut,
   Menu,
+  Scale,
   ShieldCheck,
   Timer,
   TrendingUp,
@@ -30,6 +31,7 @@ export type Aba =
   | 'simulado'
   | 'evolucao'
   | 'certames'
+  | 'jurisprudencia'
   | 'planos'
   | 'conta'
   | 'admin'
@@ -106,6 +108,14 @@ export const ABAS: AbaInfo[] = [
     rotuloCurto: 'Certames',
     descricao: 'Material do edital e questões por concurso-alvo.',
     Icon: Trophy,
+    primaria: false,
+  },
+  {
+    id: 'jurisprudencia',
+    rotulo: 'Jurisprudência',
+    rotuloCurto: 'Jurisprudência',
+    descricao: 'Súmulas, teses e orientações dos tribunais superiores, com a fonte oficial.',
+    Icon: Scale,
     primaria: false,
   },
   {

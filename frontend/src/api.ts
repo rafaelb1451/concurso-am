@@ -632,6 +632,11 @@ export const api = {
   refazerQuestoes: (filtro: FiltroRevisao, quantidade: number) =>
     post<Question[]>('/revisao-questoes/refazer', { ...filtro, quantidade, embaralhar: true }),
 
+  // jurisprudência dos tribunais superiores (súmulas, teses e orientações)
+  jurisprudencias: (filtro: FiltroJurisprudencia = {}) =>
+    get<PaginaJurisprudencias>(`/jurisprudencias${qs({ ...filtro })}`),
+  filtrosJurisprudencia: () => get<FiltrosJurisprudencia>('/jurisprudencias/filtros'),
+
   adminAtualizarEdital: (certame: string, dados: EditalAdminDados) =>
     enviar<EditalResumo>(`/admin/editais/${encodeURIComponent(certame)}`, 'PUT', dados),
 }
@@ -941,4 +946,57 @@ export interface DetalheRevisao {
   fundamento: string | null
   duvida: boolean
   tentativas: { escolhida: number; letra: string; acertou: boolean; em: string }[]
+}
+
+// ---------------------------------------------------------------- jurisprudência
+
+/**
+ * Tipos conhecidos: `sumula_vinculante`, `sumula`, `tese_repercussao_geral`,
+ * `tese_repetitivo`, `orientacao_jurisprudencial` e `tese_irr`. Fica `string`
+ * para um tipo novo do backend não quebrar a tela (a UI mostra o valor cru).
+ */
+export interface Jurisprudencia {
+  id: number
+  tribunal: string
+  tipo: string
+  /** Número do enunciado/tema como vem da fonte (ex.: "14", "1234", "SDI-1-123"). */
+  numeroTema: string | null
+  materia: string | null
+  enunciado: string
+  /** Valores variados da fonte (vigente, cancelada, "Há; Trânsito em Julgado"…). */
+  situacao: string | null
+  dataAprovacaoPublicacao: string | null
+  fonteUrl: string | null
+  observacoes: string | null
+}
+
+export interface PaginaJurisprudencias {
+  itens: Jurisprudencia[]
+  total: number
+  pagina: number
+  tamanho: number
+  totalPaginas: number
+}
+
+export interface OpcaoFiltro {
+  valor: string
+  total: number
+}
+
+export interface FiltrosJurisprudencia {
+  total: number
+  tribunais: OpcaoFiltro[]
+  tipos: OpcaoFiltro[]
+  materias: OpcaoFiltro[]
+  situacoes: OpcaoFiltro[]
+}
+
+export interface FiltroJurisprudencia {
+  tribunal?: string
+  tipo?: string
+  materia?: string
+  situacao?: string
+  q?: string
+  pagina?: number
+  tamanho?: number
 }
