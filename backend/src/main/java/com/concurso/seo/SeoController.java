@@ -2,6 +2,7 @@ package com.concurso.seo;
 
 import com.concurso.domain.MaterialEstudo;
 import com.concurso.domain.Plano;
+import com.concurso.service.planejamento.EditalService;
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
@@ -48,16 +49,18 @@ public class SeoController {
     private final ObjectMapper mapper;
     private final Anuncios anuncios;
     private final MateriaisUnificados unificados;
+    private final SeoTextos textos;
     private final String baseUrl;
 
     public SeoController(SeoService seo, com.concurso.service.planejamento.EditalService editais, ObjectMapper mapper,
-                         Anuncios anuncios, MateriaisUnificados unificados,
+                         Anuncios anuncios, MateriaisUnificados unificados, SeoTextos textos,
                          @Value("${concurso.seo.url:https://qbconcurso.com.br}") String baseUrl) {
         this.seo = seo;
         this.editais = editais;
         this.mapper = mapper;
         this.anuncios = anuncios;
         this.unificados = unificados;
+        this.textos = textos;
         this.baseUrl = baseUrl.endsWith("/") ? baseUrl.substring(0, baseUrl.length() - 1) : baseUrl;
     }
 
@@ -75,6 +78,12 @@ public class SeoController {
                 .append("federais (PF e PRF). Primeiro, as disciplinas que caem em quase todos; ")
                 .append("depois, o que é próprio de cada certame. ")
                 .append(total).append(" materiais publicados.</p>");
+        corpo.append("<p>Os materiais do QB Concurso são resumos de apoio escritos para quem estuda por edital: "
+                + "cada página junta o que mais cai de uma disciplina, aponta a norma de referência e mostra onde "
+                + "o assunto aparece nos concursos atendidos. Eles não substituem a lei nem o edital, que "
+                + "prevalecem em caso de diferença. Depois de ler, treine nas <a href=\"/materias\">questões por "
+                + "matéria</a> e confira a ordem de estudo nos <a href=\"/editais\">editais verticalizados</a>. "
+                + "Sobre quem escreve e revisa, veja a página <a href=\"/sobre\">Sobre</a>.</p>");
         if (!disciplinas.isEmpty()) {
             corpo.append("<h2>Por disciplina</h2><ul class=\"lista\">");
             for (MateriaisUnificados.Pagina p : disciplinas) {
@@ -267,7 +276,13 @@ public class SeoController {
         corpo.append(migalha(List.of(new String[]{"Início", "/"}, new String[]{"Matérias", "/materias"})));
         corpo.append("<h1>Matérias dos concursos</h1>");
         corpo.append("<p class=\"sub\">Matérias cobradas pelas bancas (FGV, Cebraspe, FCC, IDECAN e outras) ")
-                .append("nos concursos atendidos, com o número de questões no banco.</p><ul class=\"lista\">");
+                .append("nos concursos atendidos, com o número de questões no banco.</p>");
+        corpo.append("<p>Cada matéria tem uma página própria com a explicação do conteúdo, o que costuma cair, "
+                + "uma sugestão de como estudar, os assuntos mais cobrados e os concursos que a incluem no edital. "
+                + "As questões vêm de provas oficiais (com banca, ano e órgão) e de questões autorais, sempre "
+                + "identificadas, e o gabarito comentado fica na área do aluno. Para uma visão por concurso, "
+                + "consulte os <a href=\"/editais\">editais verticalizados</a>; para ler o resumo de uma disciplina, "
+                + "os <a href=\"/materiais\">materiais de estudo</a>.</p><ul class=\"lista\">");
         for (SeoService.Materia m : lista) {
             corpo.append("<li><a href=\"/materias/").append(h(m.slug())).append("\">")
                     .append(h(m.nome())).append("</a><span>")
@@ -315,6 +330,34 @@ public class SeoController {
                 .append(" questões no banco, de provas oficiais e autorais, com comentário.</p>");
 
         List<SeoService.Assunto> assuntos = seo.assuntos(m.nome());
+        Optional<SeoTextos.Materia> texto = textos.materia(m.slug());
+        List<EditalService.EditalDaMateria> cobrem = editais.editaisPorMateria().getOrDefault(m.nome(), List.of());
+        if (texto.isPresent()) {
+            corpo.append("<h2>O que é ").append(h(m.nome())).append(" nos concursos</h2><p>")
+                    .append(h(texto.get().intro())).append("</p>");
+            corpo.append("<h2>Como a banca costuma cobrar</h2><p>").append(h(texto.get().cai())).append("</p>");
+            corpo.append("<h2>Como estudar</h2><p>").append(h(texto.get().estudar())).append("</p>");
+        } else {
+            corpo.append("<h2>Sobre esta matéria</h2><p>").append(h(m.nome())).append(" reúne ").append(m.questoes())
+                    .append(" questões no banco do QB Concurso, distribuídas em ").append(assuntos.size())
+                    .append(assuntos.size() == 1 ? " assunto" : " assuntos").append(". ");
+            if (!cobrem.isEmpty()) {
+                corpo.append("Ela consta no edital de ").append(cobrem.size())
+                        .append(cobrem.size() == 1 ? " concurso" : " concursos")
+                        .append(" atendidos pela plataforma, o que ajuda a entender o peso que as bancas dão ao tema. ");
+            }
+            corpo.append("Comece pelos assuntos com mais questões, que indicam o que a banca mais repete, e use o "
+                    + "resultado das questões para decidir o que revisar. Confira sempre o conteúdo programático "
+                    + "do seu edital, que define a profundidade exigida.</p>");
+        }
+        if (!cobrem.isEmpty()) {
+            corpo.append("<h2>Concursos que cobram ").append(h(m.nome())).append("</h2><ul class=\"relacionados\">");
+            for (EditalService.EditalDaMateria c : cobrem) {
+                corpo.append("<li><a href=\"/editais/").append(h(c.certame().toLowerCase(Locale.ROOT))).append("\">")
+                        .append(h(c.titulo())).append("</a></li>");
+            }
+            corpo.append("</ul>");
+        }
         if (!assuntos.isEmpty()) {
             corpo.append("<h2>O que mais cai em ").append(h(m.nome())).append("</h2>");
             corpo.append("<p>O banco reúne questões de ").append(assuntos.size())
@@ -393,7 +436,14 @@ public class SeoController {
         corpo.append("<h1>Editais verticalizados</h1>");
         corpo.append("<p class=\"sub\">").append(lista.size())
                 .append(" concursos com o conteúdo organizado matéria a matéria, tópico a tópico, ")
-                .append("para estudar com cronograma e revisões programadas.</p><ul class=\"lista\">");
+                .append("para estudar com cronograma e revisões programadas.</p>");
+        corpo.append("<p>O edital verticalizado transforma o conteúdo programático do concurso numa lista de "
+                + "tópicos ordenada, para que você saiba exatamente o que estudar e acompanhe o que já cobriu. "
+                + "Cada página mostra as matérias do cargo, os tópicos de cada uma e quantas questões do banco "
+                + "tratam deles, além de um resumo de como a banca costuma cobrar. Escolha seu concurso abaixo; "
+                + "para aprofundar uma disciplina, use os <a href=\"/materiais\">materiais de estudo</a> e as "
+                + "<a href=\"/materias\">questões por matéria</a>. As datas e situações dos editais mudam: "
+                + "confirme sempre no edital oficial.</p><ul class=\"lista\">");
         for (var e : lista) {
             corpo.append("<li><a href=\"/editais/").append(h(e.certame().toLowerCase(Locale.ROOT))).append("\">")
                     .append(h(e.orgao())).append(" — ").append(h(e.cargo())).append("</a><span>")
@@ -434,12 +484,39 @@ public class SeoController {
                 .append(" · ").append(h(SITUACOES.getOrDefault(e.situacao(), e.situacao())))
                 .append(". ").append(d.materias().size()).append(" matérias e ").append(d.totalTopicos())
                 .append(" tópicos, na ordem de cobrança da banca.</p>");
+        corpo.append("<h2>Sobre este concurso</h2>");
+        corpo.append("<p>").append(h(textos.edital(e.certame()).orElse(
+                "O edital de " + e.orgao() + " para " + e.cargo() + " está organizado aqui por matéria e tópico."))).append("</p>");
+        var maiores = d.materias().stream()
+                .sorted(java.util.Comparator.comparingInt((com.concurso.web.DtosPlanejamento.MateriaView mv) -> mv.totalTopicos()).reversed())
+                .limit(3).toList();
+        if (!maiores.isEmpty()) {
+            corpo.append("<p>São ").append(d.materias().size()).append(" matérias e ").append(d.totalTopicos())
+                    .append(" tópicos. As de maior extensão são ");
+            for (int i = 0; i < maiores.size(); i++) {
+                corpo.append(i > 0 ? (i == maiores.size() - 1 ? " e " : ", ") : "")
+                        .append(h(maiores.get(i).materia())).append(" (").append(maiores.get(i).totalTopicos())
+                        .append(" tópicos)");
+            }
+            corpo.append(": é onde o estudo costuma exigir mais tempo, então planeje as revisões com antecedência.</p>");
+        }
+        textos.banca(e.banca()).ifPresent(t -> corpo.append("<h2>Como a banca ").append(h(e.banca()))
+                .append(" costuma cobrar</h2><p>").append(h(t)).append("</p>"));
+        corpo.append("<p>Os números de questões abaixo são as do banco do QB Concurso, e servem para mostrar o "
+                + "que a banca mais repete. As situações e datas do concurso mudam: confirme no edital oficial.</p>");
         int secao = 0;
         for (var m : d.materias()) {
             if (secao++ == 3) {
                 corpo.append(Anuncios.Formato.LISTA.marca());
             }
-            corpo.append("<h2>").append(h(m.materia())).append("</h2><ul class=\"lista\">");
+            corpo.append("<h2>");
+            String slugMateria = Slug.de(m.materia());
+            if (seo.materia(slugMateria).isPresent()) {
+                corpo.append("<a href=\"/materias/").append(h(slugMateria)).append("\">").append(h(m.materia())).append("</a>");
+            } else {
+                corpo.append(h(m.materia()));
+            }
+            corpo.append("</h2><ul class=\"lista\">");
             for (var t : m.topicos()) {
                 corpo.append("<li>").append(h(t.nome())).append("<span>").append(t.questoes())
                         .append(" questões</span></li>");
@@ -478,8 +555,9 @@ public class SeoController {
             }
             corpo.append("</p><p>");
             corpo.append(p.ilimitado()
-                    ? "Questões ilimitadas, com comentário e fundamento."
-                    : "Até " + p.getLimiteDiarioQuestoes() + " questões por dia, com comentário.");
+                    ? descricaoPlano(p)
+                    : "Até " + p.getLimiteDiarioQuestoes() + " questões por dia, com comentário, edital verticalizado, "
+                    + "cronograma com revisões e modo de revisão. Não pede cartão.");
             corpo.append("</p></div>");
         }
         corpo.append(caixaCta("Criar conta grátis", "Leva menos de um minuto e não pede cartão."));
@@ -555,31 +633,39 @@ public class SeoController {
 
     // ------------------------------------------------------------------ institucional
 
-    private static final String EMAIL = "contato@qbconcurso.online";
     private static final String FORNECEDOR = "<p><strong>QB Concurso</strong><br>CNPJ 70.349.443/0001-78<br>"
             + "Rua Raul de Azevedo, 180, Santo Antônio<br>Manaus/AM, CEP 69029-080</p>";
 
-    // Autoria: o site não nomeia uma pessoa, e a página diz isso com clareza (a empresa responde pelo conteúdo).
-    // Se o responsável técnico quiser aparecer com nome e formação, acrescentar em "Quem é o responsável".
     @GetMapping(value = "/sobre", produces = MediaType.TEXT_HTML_VALUE)
     public ResponseEntity<String> sobre() {
+        String oab = textos.juridicoOab().isBlank() ? "" : ", OAB " + h(textos.juridicoOab());
         String corpo = migalha(List.of(new String[]{"Início", "/"}, new String[]{"Sobre", "/sobre"}))
                 + """
                 <h1>Sobre o QB Concurso</h1>
                 <p>O QB Concurso é uma plataforma de estudo para concursos públicos, feita em Manaus. QB vem de
                 “Quebrando a Banca”: a ideia é treinar com o tipo de questão que a banca cobra e entender por que
-                cada gabarito é o que é.</p>
+                cada gabarito é o que é. O foco são os concursos do Amazonas e da Região Norte, como Polícia Militar
+                e Polícia Civil do Amazonas, e também carreiras federais, como PF e PRF.</p>
                 <h2>O que você encontra aqui</h2>
                 <ul>
                 <li><a href="/editais">Editais verticalizados</a>, com o conteúdo matéria a matéria;</li>
-                <li><a href="/materiais">materiais de estudo</a> por concurso;</li>
+                <li><a href="/materiais">materiais de estudo</a> por disciplina;</li>
                 <li>questões por <a href="/materias">matéria</a>, com comentário e fundamento;</li>
                 <li>cronograma com revisões programadas e simulados, para quem cria conta.</li>
                 </ul>
+                <h2>Quem responde pelo conteúdo</h2>
+                <div class="caixa">
+                <p><strong>%1$s</strong><br>%2$s%3$s.</p>
+                <p><strong>%4$s</strong><br>%5$s%6$s.</p>
+                </div>
+                <p>A responsável editorial define o que entra no site e a forma de apresentá-lo; a revisão jurídica
+                cuida da conferência das questões, dos comentários e dos materiais que tratam de lei. A empresa
+                mantenedora, identificada ao fim da página, responde pelo site perante os usuários.</p>
                 <h2>De onde vem o conteúdo</h2>
                 <p>As questões de prova vêm de cadernos e gabaritos publicados pelas bancas e aparecem com banca, ano
-                e órgão. As questões criadas pela plataforma são sempre marcadas como “Autoral”. Os materiais são
-                resumos de apoio: não substituem a lei nem o edital, que prevalecem em caso de diferença.</p>
+                e órgão. As questões criadas pela plataforma são sempre marcadas como “Autoral” e trazem o fundamento
+                na lei e, quando cabe, na jurisprudência. Os materiais são resumos de apoio: não substituem a lei nem
+                o edital, que prevalecem em caso de diferença.</p>
                 <h2>Como o conteúdo é produzido e revisado</h2>
                 <p>Os comentários das questões, os materiais e os editais verticalizados são redigidos com apoio de
                 ferramentas de inteligência artificial e conferidos pela equipe do QB Concurso. A conferência usa o
@@ -594,10 +680,11 @@ public class SeoController {
                 <h2>Como o site se mantém</h2>
                 <p>Pelos <a href="/planos">planos pagos</a>. As páginas abertas de conteúdo também podem exibir
                 publicidade, sempre identificada e só com a sua autorização. Anunciantes não interferem no conteúdo.</p>
-                <h2>Quem é o responsável</h2>
-                <p>O site é mantido pela empresa abaixo, que responde pelo conteúdo publicado e atende as
-                solicitações pelo e-mail de <a href="/contato">contato</a>.</p>
-                """ + FORNECEDOR;
+                <h2>Empresa responsável</h2>
+                """.formatted(h(textos.editorNome()), h(textos.editorFuncao()),
+                        textos.editorFormacao().isBlank() ? "" : ", " + h(textos.editorFormacao()),
+                        h(textos.juridicoNome()), h(textos.juridicoFuncao()), oab)
+                + FORNECEDOR;
         String jsonLd = json(mapa(
                 "@context", "https://schema.org",
                 "@type", "AboutPage",
@@ -629,7 +716,7 @@ public class SeoController {
                 <li><strong>Direitos autorais:</strong> o endereço da página e a identificação da obra.</li>
                 </ul>
                 <h2>Endereço</h2>
-                """.formatted(EMAIL) + FORNECEDOR;
+                """.formatted(textos.contatoEmail()) + FORNECEDOR;
         String jsonLd = json(mapa(
                 "@context", "https://schema.org",
                 "@type", "ContactPage",
@@ -783,6 +870,20 @@ public class SeoController {
     private static String caixaCta(String titulo, String texto) {
         return "<div class=\"caixa\"><strong>" + h(titulo) + "</strong><p>" + h(texto)
                 + "</p><a class=\"cta\" href=\"/\">Criar conta grátis</a></div>";
+    }
+
+    private static String descricaoPlano(Plano p) {
+        if (Plano.PLUS.equals(p.getCodigo())) {
+            return "Para quem presta mais de um concurso: questões ilimitadas com comentário e fundamento, "
+                    + "até " + p.getCertamesMaximos() + " certames ao mesmo tempo, material de estudo e simulados "
+                    + "de cada um, e o tutor de IA para tirar dúvidas sobre a questão em estudo, com cota diária.";
+        }
+        if (Plano.BASICO.equals(p.getCodigo())) {
+            return "Para quem foca um único concurso: questões ilimitadas com comentário e fundamento, "
+                    + p.getCertamesMaximos() + " certame com material de estudo e simulados, cronograma e revisões. "
+                    + "Não inclui o tutor de IA.";
+        }
+        return "Questões ilimitadas, com comentário e fundamento.";
     }
 
     private static String preco(Plano plano) {

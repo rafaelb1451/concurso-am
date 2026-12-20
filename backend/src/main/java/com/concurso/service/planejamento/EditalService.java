@@ -107,6 +107,27 @@ public class EditalService {
                 .toList();
     }
 
+    /** Edital (certame e titulo) que cobra cada materia, para as paginas publicas. */
+    public record EditalDaMateria(String certame, String titulo) {
+    }
+
+    @Transactional(readOnly = true)
+    public Map<String, List<EditalDaMateria>> editaisPorMateria() {
+        Map<Long, java.util.Set<String>> materiasPorEdital = new HashMap<>();
+        for (EditalTopico t : topicos.findAll()) {
+            if (t.isAtivo()) {
+                materiasPorEdital.computeIfAbsent(t.getEditalId(), k -> new java.util.HashSet<>()).add(t.getMateria());
+            }
+        }
+        Map<String, List<EditalDaMateria>> saida = new LinkedHashMap<>();
+        for (Edital e : editais.findAllByOrderByTituloAsc()) {
+            for (String materia : materiasPorEdital.getOrDefault(e.getId(), java.util.Set.of())) {
+                saida.computeIfAbsent(materia, k -> new ArrayList<>()).add(new EditalDaMateria(e.getCertame(), e.getTitulo()));
+            }
+        }
+        return saida;
+    }
+
     private static int ordemSituacao(String situacao) {
         return switch (situacao) {
             case "ABERTO" -> 0;

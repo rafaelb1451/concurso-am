@@ -226,11 +226,11 @@ export function SiteFooter() {
             Política de privacidade
           </a>
           <a
-            href="mailto:contato@qbconcurso.online"
+            href="mailto:contato@qbconcurso.com.br"
             className="inline-flex min-h-11 items-center gap-2 hover:text-brand-700"
           >
             <Mail className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-            contato@qbconcurso.online
+            contato@qbconcurso.com.br
           </a>
         </nav>
         <address className="not-italic leading-relaxed">

@@ -1,0 +1,304 @@
+{
+ "materias": {
+  "direito-administrativo": {
+   "intro": "Direito Administrativo estuda a organização da Administração Pública e as regras que disciplinam a atuação de quem exerce função administrativa: princípios, poderes, atos, contratos, licitações, serviços públicos, agentes públicos, responsabilidade do Estado e controle. É a matéria com mais questões no banco e aparece em quase todos os editais de carreira pública.",
+   "cai": "O ponto de partida é o art. 37 da Constituição (legalidade, impessoalidade, moralidade, publicidade e eficiência), seguido de atos administrativos (atributos, elementos, extinção), poderes administrativos, licitações e contratos pela Lei 14.133/2021, processo administrativo (Lei 9.784/1999), improbidade (Lei 8.429/1992, com as alterações da Lei 14.230/2021) e, nos cargos estatutários, o regime dos servidores. Nas provas de múltipla escolha a pegadinha costuma estar na troca de um conceito por outro parecido, como revogação e anulação, ou autotutela e tutela.",
+   "estudar": "Estude por blocos: princípios e organização primeiro, depois atos e poderes, e só então licitações e servidores, que têm mais artigos. Leia o texto da lei junto com o resumo e resolva questões do assunto logo em seguida; o erro costuma mostrar a distinção que você ainda não fixou. Confira sempre se o edital pede a lei federal ou o estatuto do estado ou município do cargo."
+  },
+  "direito-constitucional": {
+   "intro": "Direito Constitucional trata da Constituição Federal de 1988: princípios fundamentais, direitos e garantias, organização do Estado e dos Poderes, controle de constitucionalidade, defesa do Estado e ordem social. Serve de base para quase todas as outras disciplinas jurídicas do edital.",
+   "cai": "Os temas mais frequentes são direitos e garantias fundamentais (art. 5º e seguintes), remédios constitucionais, organização político-administrativa, Poderes Legislativo, Executivo e Judiciário, controle de constitucionalidade, e, nas carreiras policiais, segurança pública (art. 144). As questões costumam cobrar o texto constitucional quase literal, com troca de prazo, quórum ou competência.",
+   "estudar": "A leitura repetida dos artigos é insubstituível: faça um quadro de prazos, quóruns e competências e revise-o com frequência. Complemente com a jurisprudência do STF apenas nos temas que o edital destaca, e use questões para treinar a atenção aos detalhes do texto."
+  },
+  "lingua-portuguesa": {
+   "intro": "Língua Portuguesa avalia leitura e uso da língua: interpretação de texto, coesão e coerência, classes de palavras, concordância, regência, crase, pontuação, reescrita de frases e, em alguns cargos, redação oficial. Está presente em praticamente todos os concursos, de qualquer nível de escolaridade.",
+   "cai": "O maior peso costuma ficar em interpretação e reescrita, em que a banca troca conectivos, desloca termos ou muda a pontuação e pergunta se o sentido foi mantido. Concordância, regência e crase aparecem como questões isoladas de gramática normativa. Textos longos e de temas atuais são comuns, e a resposta correta está sempre apoiada no que o texto diz, não no que você pensa sobre o assunto.",
+   "estudar": "Treine com muitos textos e leia o enunciado com atenção: o que a banca pede (inferir, identificar, substituir) define a estratégia. Estude gramática em função do erro: se errou crase, revise crase. Para redação oficial, use o manual indicado no edital."
+  },
+  "tecnologia-da-informacao": {
+   "intro": "Tecnologia da Informação reúne os conteúdos técnicos dos cargos da área: banco de dados, engenharia de software, redes, segurança, sistemas operacionais, governança e gestão de TI, programação e infraestrutura. Em geral é cobrada em cargos de analista e técnico de TI.",
+   "cai": "O peso muda bastante de edital para edital, então comece sempre pelo seu. Banco de dados (modelagem e SQL), redes (modelo OSI e TCP/IP), segurança da informação e engenharia de software aparecem com regularidade; governança (COBIT, ITIL) e a Lei Geral de Proteção de Dados também entram em carreiras de órgãos públicos. As provas misturam definição, comparação entre conceitos e pequenos cenários práticos.",
+   "estudar": "Monte a base por tema e confirme na prática: rode consultas SQL, desenhe uma rede simples, leia a norma ou o guia citado no edital. Questões ajudam a descobrir quais siglas e conceitos a banca prefere, e vale revisar versões e normas, que mudam com o tempo."
+  },
+  "legislacao-profissional": {
+   "intro": "Legislação Profissional reúne as normas que regulam o exercício de uma profissão e a atuação do seu conselho: lei de criação, atribuições, registro, fiscalização, infrações, penalidades e código de ética. Aparece nos concursos de conselhos profissionais, como o CREA-AM.",
+   "cai": "As questões cobrem o texto da lei que regula a profissão, o regimento e as resoluções do conselho, as penalidades por infração e o processo de fiscalização. A cobrança é de literalidade: prazo, órgão competente e rol de penalidades, com frequência em questões do tipo EXCETO.",
+   "estudar": "Baixe as normas indicadas no edital e leia na ordem. Faça listas de penalidades, competências e prazos e revise-as. Como o conteúdo é restrito a poucos textos, repetir a leitura com questões resolvidas dá o melhor retorno."
+  },
+  "direito-do-trabalho": {
+   "intro": "Direito do Trabalho disciplina a relação entre empregado e empregador: contrato de trabalho, jornada, remuneração, férias, rescisão, estabilidades, segurança e saúde, além do direito coletivo. A base é a CLT (Decreto-Lei 5.452/1943), com a Constituição e a legislação esparsa.",
+   "cai": "Os temas recorrentes são caracterização da relação de emprego, jornada e horas extras, intervalos, férias, rescisão e verbas, estabilidades, FGTS e a reforma trabalhista de 2017. A prova costuma apresentar um caso e pedir a consequência jurídica, o que exige conhecer a regra e a exceção.",
+   "estudar": "Estude a CLT com a Constituição ao lado, e atualize-se com a reforma trabalhista. Resolva questões por assunto e anote as exceções, que são o que a banca usa para derrubar candidatos."
+  },
+  "raciocinio-logico-matematico": {
+   "intro": "Raciocínio Lógico-Matemático avalia a capacidade de argumentar e calcular: lógica proposicional, tabelas-verdade, diagramas, sequências, análise combinatória, probabilidade, porcentagem, razão e proporção e problemas de contagem.",
+   "cai": "Em provas de nível médio e superior aparecem equivalências lógicas, negação de proposições, argumentos válidos, problemas com diagramas, porcentagem e regra de três. A dificuldade vem mais de ler o enunciado com cuidado do que de fórmulas complicadas.",
+   "estudar": "Pratique por tipo de problema e refaça os que errou: o ganho vem da repetição. Aprenda as equivalências e negações de cor, desenhe diagramas e confira o resultado voltando ao enunciado."
+  },
+  "direito-tributario": {
+   "intro": "Direito Tributário estuda as normas que regem a instituição, a cobrança e a fiscalização de tributos: sistema tributário nacional, competência, limitações ao poder de tributar, obrigação e crédito tributário, impostos e processo administrativo fiscal. A base é o Código Tributário Nacional (Lei 5.172/1966) e a Constituição.",
+   "cai": "Aparecem muito as limitações constitucionais ao poder de tributar (legalidade, anterioridade, imunidades), as espécies de tributo, os elementos da obrigação, suspensão, extinção e exclusão do crédito, e os impostos de cada ente. Em carreiras fiscais a cobrança é mais profunda e inclui legislação estadual.",
+   "estudar": "Domine o CTN artigo por artigo e ligue cada instituto ao seu fundamento constitucional. Monte esquemas das hipóteses de suspensão, extinção e exclusão do crédito, e use questões para fixar as diferenças entre elas."
+  },
+  "direito-processual-civil": {
+   "intro": "Direito Processual Civil trata do processo e dos procedimentos nas ações de natureza cível, regulados pelo Código de Processo Civil (Lei 13.105/2015): jurisdição, partes, atos processuais, prazos, tutelas provisórias, procedimento comum, provas, sentença, recursos e cumprimento de sentença.",
+   "cai": "Costumam ser cobrados competência, litisconsórcio, prazos e sua contagem, tutela provisória, ônus da prova, recursos e execução. Muitas questões testam o texto do CPC com alteração de prazo ou de legitimado.",
+   "estudar": "Estude seguindo a ordem do processo, do ajuizamento à execução, e faça quadros de prazos e recursos. Resolva questões após cada bloco e leia a lei com atenção a verbos e prazos."
+  },
+  "direito-penal": {
+   "intro": "Direito Penal trata do crime e da pena: aplicação da lei penal, teoria do crime, excludentes, concurso de pessoas, penas, extinção da punibilidade e os crimes em espécie do Código Penal (Decreto-Lei 2.848/1940).",
+   "cai": "Nas carreiras policiais, as questões se concentram em teoria do crime, crimes contra a pessoa e o patrimônio, contra a administração pública e extinção da punibilidade. A banca gosta de situações concretas em que é preciso identificar o tipo, o elemento subjetivo ou a causa de exclusão.",
+   "estudar": "Aprenda a teoria geral antes de decorar tipos, e depois estude cada crime pela estrutura: conduta, sujeito, consumação e pena. Resolver casos curtos ajuda a enxergar a diferença entre figuras parecidas, como furto e roubo, ou peculato e concussão."
+  },
+  "direito-processual-penal": {
+   "intro": "Direito Processual Penal disciplina como o Estado apura e julga crimes, nos termos do Código de Processo Penal (Decreto-Lei 3.689/1941): inquérito policial, ação penal, competência, provas, prisões e medidas cautelares, procedimentos e recursos.",
+   "cai": "É essencial para carreiras policiais: inquérito, prisão em flagrante e cautelares, provas e sua licitude, ação penal pública e privada e competência. As questões trazem situações do dia a dia da investigação e pedem a medida cabível.",
+   "estudar": "Estude o rito na ordem em que acontece e preste atenção às mudanças legislativas recentes, como as trazidas pelo pacote anticrime (Lei 13.964/2019) e a audiência de custódia. Faça esquemas das espécies de prisão e use questões para treinar o caso concreto."
+  },
+  "direito-civil": {
+   "intro": "Direito Civil regula as relações privadas entre pessoas: pessoas e bens, fatos e negócios jurídicos, obrigações, contratos, responsabilidade civil, família e sucessões, segundo o Código Civil (Lei 10.406/2002) e a Lei de Introdução às Normas do Direito Brasileiro.",
+   "cai": "Aparecem capacidade, negócio jurídico e seus defeitos, prescrição e decadência, obrigações e contratos, responsabilidade civil e posse e propriedade. As provas misturam letra da lei e jurisprudência dos tribunais superiores.",
+   "estudar": "Entenda primeiro a Parte Geral, que sustenta o resto, e depois avance por livros. Prescrição e decadência, capacidade e defeitos do negócio merecem revisão frequente por serem muito cobrados."
+  },
+  "direito-eleitoral": {
+   "intro": "Direito Eleitoral cuida do processo democrático: direitos políticos, alistamento, partidos, registro de candidaturas, propaganda, crimes eleitorais e Justiça Eleitoral. Base: Código Eleitoral (Lei 4.737/1965), Lei das Eleições (Lei 9.504/1997) e Lei dos Partidos Políticos.",
+   "cai": "É típica de concursos da Justiça Eleitoral e de tribunais. Os temas mais cobrados são inelegibilidades, condições de elegibilidade, organização da Justiça Eleitoral, propaganda e prazos do calendário eleitoral.",
+   "estudar": "A legislação muda com frequência, então use sempre texto atualizado e confira prazos do calendário. Faça tabelas de elegibilidade e inelegibilidade e reforce com questões recentes."
+  },
+  "direito-processual-do-trabalho": {
+   "intro": "Direito Processual do Trabalho estuda o processo nas causas trabalhistas: competência da Justiça do Trabalho, partes, audiência, provas, prazos, recursos e execução, com base na CLT e na aplicação subsidiária do CPC.",
+   "cai": "Os temas centrais são competência, prazos e recursos (recurso ordinário, revista, agravos), tutela e execução trabalhista. É comum a cobrança de mudanças da reforma de 2017, como honorários de sucumbência e regras de custas.",
+   "estudar": "Estude junto com o Direito do Trabalho e organize quadros de recursos com prazo e cabimento. Atenção à relação entre a CLT e o CPC."
+  },
+  "legislacao-institucional": {
+   "intro": "Legislação Institucional reúne as normas próprias do órgão do concurso: lei de organização, estatuto da carreira, regulamentos disciplinares e regimentos. Cada edital define quais textos entram.",
+   "cai": "A cobrança é de literalidade: estrutura do órgão, direitos e deveres, regime disciplinar, transgressões e sanções, e hierarquia. Por serem normas específicas, a lista do edital manda.",
+   "estudar": "Faça a leitura integral dos textos do edital, destacando prazos, penalidades e competências. Questões ajudam a identificar o que é mais perguntado de cada norma."
+  },
+  "direito-previdenciario": {
+   "intro": "Direito Previdenciário estuda a seguridade social, os regimes de previdência e os benefícios. Base: art. 194 e seguintes da Constituição, Lei 8.212/1991 (custeio) e Lei 8.213/1991 (benefícios do Regime Geral), além das regras dos regimes próprios de servidores.",
+   "cai": "As questões tratam de segurados e dependentes, carência, qualidade de segurado, aposentadorias, auxílios, pensão por morte e custeio. Para carreiras de previdência própria, como a MANAUSPREV, entram regras do regime próprio e a reforma da previdência.",
+   "estudar": "Organize cada benefício por requisitos, carência e cálculo, e atualize-se com as emendas constitucionais. Use quadros comparativos entre regime geral e regimes próprios."
+  },
+  "administracao-geral": {
+   "intro": "Administração Geral apresenta as teorias e funções da administração: planejamento, organização, direção e controle, gestão de pessoas, processos, qualidade, projetos e comportamento organizacional.",
+   "cai": "As questões cobram escolas da administração, funções administrativas, estruturas organizacionais, liderança e motivação, e gestão de processos e projetos. A banca costuma pedir a associação entre autor, teoria e ideia central.",
+   "estudar": "Faça quadros de teorias com autor e conceito-chave e relacione com exemplos. Resolva questões para se acostumar com a redação das alternativas."
+  },
+  "conhecimentos-pedagogicos": {
+   "intro": "Conhecimentos Pedagógicos aborda os fundamentos da educação e da prática docente: teorias da aprendizagem, currículo, planejamento, avaliação, didática, gestão democrática e inclusão. É base dos concursos para professores.",
+   "cai": "Aparecem Piaget, Vygotsky e outros teóricos, avaliação formativa e somativa, projeto político-pedagógico, currículo e educação inclusiva, em geral ligados à legislação educacional.",
+   "estudar": "Estude os autores relacionando conceito e aplicação em sala. Leia a legislação educacional do edital junto, pois as bancas misturam teoria e norma."
+  },
+  "legislacao-penal-especial": {
+   "intro": "Legislação Penal Especial reúne leis penais fora do Código Penal: drogas (Lei 11.343/2006), Estatuto do Desarmamento (Lei 10.826/2003), crimes hediondos (Lei 8.072/1990), violência doméstica (Lei 11.340/2006), tortura, abuso de autoridade e outras.",
+   "cai": "É muito cobrada em carreiras policiais. As questões pedem a tipificação correta, penas, causas de aumento e as regras processuais próprias de cada lei, em casos práticos.",
+   "estudar": "Estude lei por lei, com a estrutura de cada crime e suas particularidades. Atualize-se com as alterações recentes e treine com casos concretos."
+  },
+  "direito-do-consumidor": {
+   "intro": "Direito do Consumidor estuda a proteção do consumidor segundo o Código de Defesa do Consumidor (Lei 8.078/1990): conceitos de consumidor e fornecedor, direitos básicos, responsabilidade, práticas abusivas, cláusulas abusivas, contratos e sanções.",
+   "cai": "Os temas frequentes são responsabilidade pelo fato e pelo vício do produto ou serviço, prazos decadenciais e prescricionais, práticas e cláusulas abusivas e o direito de arrependimento.",
+   "estudar": "Leia o CDC integralmente, com atenção aos prazos, e distinga fato de vício. Questões de caso concreto ajudam a fixar a aplicação."
+  },
+  "direitos-humanos": {
+   "intro": "Direitos Humanos estuda a proteção internacional e nacional da pessoa: teoria geral, Declaração Universal de 1948, tratados e sistemas de proteção, e sua incorporação ao direito brasileiro, inclusive o Pacto de San José (Decreto 678/1992).",
+   "cai": "São cobrados a hierarquia dos tratados no direito interno (art. 5º, §§ 2º e 3º, da Constituição), sistemas global e interamericano, grupos vulneráveis e legislação correlata, como a de combate à tortura. Em carreiras policiais, uso da força e abordagem entram com frequência.",
+   "estudar": "Distinga bem os sistemas e as fontes, e monte um quadro dos principais tratados. Leia os documentos citados no edital e confira questões sobre o texto."
+  },
+  "historia-do-amazonas": {
+   "intro": "História do Amazonas percorre a formação da região: povos indígenas, colonização portuguesa, Cabanagem, ciclo da borracha, Zona Franca de Manaus e a organização político-administrativa do estado. É conteúdo regional dos concursos do Amazonas.",
+   "cai": "Aparecem fatos, datas e processos como a ocupação colonial, o Diretório dos Índios, tratados de limites, o auge e o declínio da borracha e a criação da Zona Franca. As provas exigem relacionar fatos a seus contextos econômicos e sociais.",
+   "estudar": "Estude em ordem cronológica e faça uma linha do tempo. Relacione economia, território e povos, em vez de decorar datas isoladas."
+  },
+  "geografia-do-amazonas": {
+   "intro": "Geografia do Amazonas trata do território: relevo, hidrografia, clima, vegetação, população, economia, fronteiras e questões ambientais. É conteúdo regional de concursos do estado.",
+   "cai": "Costumam cair a bacia hidrográfica, as fronteiras internacionais, a dinâmica populacional, a Zona Franca como polo econômico e os desafios ambientais da floresta e das unidades de conservação.",
+   "estudar": "Use mapas e dados do IBGE para fixar a localização e os números. Relacione geografia física e atividade econômica."
+  },
+  "filosofia": {
+   "intro": "Filosofia, nos concursos que a cobram, aborda os grandes períodos e temas do pensamento: Antiguidade, Medieval, Moderna e Contemporânea, ética, política, teoria do conhecimento e lógica.",
+   "cai": "As questões associam pensador e ideia central e pedem interpretação de trechos. Platão, Aristóteles, Descartes, Kant e Marx aparecem com frequência.",
+   "estudar": "Faça fichas por autor com conceito-chave e contexto, e leia trechos curtos dos textos. Questões ajudam a reconhecer a linguagem de cada corrente."
+  },
+  "direito-empresarial": {
+   "intro": "Direito Empresarial regula a atividade econômica organizada: empresário, sociedades, títulos de crédito, contratos mercantis, propriedade industrial e recuperação e falência (Lei 11.101/2005). Base: Código Civil e Lei das S.A. (Lei 6.404/1976).",
+   "cai": "Os temas cobrados são tipos societários, responsabilidade dos sócios, desconsideração da personalidade jurídica, títulos de crédito e recuperação judicial e extrajudicial.",
+   "estudar": "Compare os tipos de sociedade em quadro e estude a lei de falências artigo por artigo. Questões ajudam a distinguir recuperação e falência."
+  },
+  "biologia": {
+   "intro": "Biologia, em concursos de nível médio e de professores, cobre citologia, genética, evolução, ecologia, fisiologia e saúde. Também é cobrada com enfoque ambiental na região amazônica.",
+   "cai": "Aparecem leis de Mendel, divisão celular, ecossistemas, cadeias alimentares, doenças e prevenção, com interpretação de gráficos e esquemas.",
+   "estudar": "Estude com esquemas e resolva exercícios de genética e ecologia, que valem pela prática. Relacione conteúdo com saúde pública e meio ambiente."
+  },
+  "contabilidade": {
+   "intro": "Contabilidade ensina a registrar, classificar e demonstrar fatos que afetam o patrimônio: princípios contábeis, balanço patrimonial, DRE, escrituração, custos e contabilidade pública, conforme as normas aplicáveis ao setor.",
+   "cai": "Os pontos recorrentes são estrutura do balanço, regimes de caixa e competência, depreciação, estoques, demonstrações contábeis e, no setor público, receita, despesa e restos a pagar.",
+   "estudar": "Pratique lançamentos e resolva muitos exercícios numéricos: contabilidade se aprende fazendo. Confira se o edital pede contabilidade privada ou pública."
+  },
+  "direito-ambiental": {
+   "intro": "Direito Ambiental trata da proteção do meio ambiente: art. 225 da Constituição, Política Nacional do Meio Ambiente (Lei 6.938/1981), licenciamento, unidades de conservação, responsabilidade ambiental e crimes ambientais (Lei 9.605/1998).",
+   "cai": "As questões abordam princípios (prevenção, precaução, poluidor-pagador), responsabilidade civil objetiva, licenciamento e infrações e crimes, com peso maior em concursos do Amazonas.",
+   "estudar": "Entenda os princípios e depois os instrumentos da política ambiental. Faça um quadro das três esferas de responsabilidade e leia a lei de crimes ambientais."
+  },
+  "historia": {
+   "intro": "História, nos editais que a incluem, cobre o Brasil e o mundo: colônia, império, república, e temas de história geral como revoluções e guerras mundiais.",
+   "cai": "Aparecem processos históricos, relações de causa e efeito e interpretação de documentos, mais do que datas isoladas.",
+   "estudar": "Estude em linha do tempo e relacione economia, política e sociedade em cada período. Treine com questões de interpretação de texto histórico."
+  },
+  "quimica": {
+   "intro": "Química cobre estrutura da matéria, tabela periódica, ligações, soluções, reações, estequiometria, termoquímica e química orgânica básica, em concursos de nível médio e para professores.",
+   "cai": "São frequentes balanceamento, cálculo de concentração, estequiometria e funções orgânicas, em questões que misturam teoria e conta.",
+   "estudar": "Resolva exercícios e memorize as relações-chave. Revise unidades e proporções antes de calcular."
+  },
+  "geografia": {
+   "intro": "Geografia, em concursos gerais, cobre território brasileiro, população, economia, urbanização, meio ambiente e geopolítica.",
+   "cai": "As bancas pedem dados e conceitos de regiões brasileiras, matriz energética, questões ambientais e atualidades de geopolítica.",
+   "estudar": "Use mapas e indicadores do IBGE, e relacione os temas com notícias recentes."
+  },
+  "direito-da-crianca-e-do-adolescente": {
+   "intro": "Direito da Criança e do Adolescente estuda a proteção integral prevista no art. 227 da Constituição e no Estatuto da Criança e do Adolescente (Lei 8.069/1990).",
+   "cai": "Os temas mais cobrados são direitos fundamentais, medidas de proteção, ato infracional e medidas socioeducativas, conselho tutelar e crimes contra crianças.",
+   "estudar": "Leia o ECA integralmente e distinga medida de proteção de medida socioeducativa. Atente a idades e prazos, que as bancas trocam."
+  },
+  "sociologia": {
+   "intro": "Sociologia apresenta as teorias que explicam a vida em sociedade: Durkheim, Weber e Marx, cultura, desigualdade, instituições e movimentos sociais.",
+   "cai": "As provas associam autor e conceito e pedem interpretação de situações sociais à luz das teorias.",
+   "estudar": "Faça fichas por autor e treine aplicar o conceito em exemplos atuais."
+  },
+  "ingles": {
+   "intro": "Inglês, nos concursos que o cobram, avalia leitura e compreensão de textos, vocabulário e estruturas gramaticais básicas.",
+   "cai": "A maior parte é interpretação de texto, com questões sobre ideia central, inferência e referentes de pronomes.",
+   "estudar": "Leia textos curtos em inglês todos os dias e aprenda palavras-chave e conectivos. Na prova, leia as perguntas antes do texto."
+  },
+  "fisica": {
+   "intro": "Física cobre mecânica, termologia, óptica, ondulatória e eletricidade, com ênfase em problemas numéricos em concursos de nível médio e para professores.",
+   "cai": "Aparecem cinemática, leis de Newton, energia, calorimetria e circuitos simples.",
+   "estudar": "Resolva problemas e confira as unidades. Memorize as fórmulas centrais e entenda a situação que cada uma descreve."
+  },
+  "direito-penal-militar": {
+   "intro": "Direito Penal Militar trata dos crimes militares definidos no Código Penal Militar (Decreto-Lei 1.001/1969): aplicação da lei, crime militar em tempo de paz, penas e os crimes em espécie, como deserção, insubordinação e abandono de posto.",
+   "cai": "É essencial para Soldado PM e carreiras militares. As questões pedem a distinção do crime propriamente e impropriamente militar e a tipificação em casos de caserna.",
+   "estudar": "Estude o CPM em conjunto com o regulamento disciplinar da corporação. Faça quadros de crimes contra a autoridade e o serviço militar."
+  },
+  "legislacao-do-sus": {
+   "intro": "Legislação do SUS reúne a Constituição (art. 196 a 200), a Lei 8.080/1990, a Lei 8.142/1990 e as normas de organização do sistema, além de temas de saúde pública e vigilância.",
+   "cai": "Aparecem princípios e diretrizes do SUS, competências de cada ente, financiamento, controle social e vigilância epidemiológica e sanitária, com literalidade das leis.",
+   "estudar": "Leia as duas leis com o texto constitucional ao lado e faça quadro de competências. Questões ajudam a distinguir conselhos e conferências."
+  },
+  "controle-interno-e-auditoria": {
+   "intro": "Controle Interno e Auditoria trata da fiscalização da gestão pública e privada: controle interno e externo (art. 70 a 75 da Constituição), tipos de auditoria, normas e papéis de trabalho.",
+   "cai": "As questões distinguem controle interno de externo, tribunais de contas, tipos de auditoria e princípios de planejamento e evidência.",
+   "estudar": "Estude os artigos constitucionais e compare tipos de auditoria em quadro."
+  },
+  "direito-processual-penal-militar": {
+   "intro": "Direito Processual Penal Militar disciplina o processo dos crimes militares, nos termos do Código de Processo Penal Militar (Decreto-Lei 1.002/1969): inquérito policial militar, ação penal, Justiça Militar e conselhos de justiça.",
+   "cai": "São cobrados o inquérito policial militar, a competência da Justiça Militar, a prisão e o procedimento ordinário.",
+   "estudar": "Estude em paralelo com o CPP, observando as diferenças."
+  },
+  "legislacao-educacional": {
+   "intro": "Legislação Educacional reúne as normas da educação brasileira: LDB (Lei 9.394/1996), Plano Nacional de Educação, Estatuto da Criança e do Adolescente no que toca à escola e normas do sistema estadual.",
+   "cai": "Aparecem níveis e modalidades de ensino, financiamento, gestão democrática, formação docente e a organização da educação básica.",
+   "estudar": "Leia a LDB artigo por artigo, destacando o que cada nível exige."
+  },
+  "legislacao-estadual": {
+   "intro": "Legislação Estadual reúne as leis do estado do cargo: estatuto dos servidores, organização do órgão e normas de carreira, conforme cada edital.",
+   "cai": "A cobrança é de literalidade e depende do edital: direitos, deveres, regime disciplinar e estrutura.",
+   "estudar": "Use a lei atualizada do estado e destaque prazos e penalidades."
+  },
+  "direito-bancario": {
+   "intro": "Direito Bancário estuda o sistema financeiro e os contratos com bancos: Lei 4.595/1964, crédito, contratos bancários e a aplicação do Código de Defesa do Consumidor, reconhecida pela Súmula 297 do STJ.",
+   "cai": "Os temas são estrutura do sistema financeiro, juros e contratos de crédito, e proteção do cliente bancário.",
+   "estudar": "Estude a estrutura do sistema financeiro e os principais contratos, relacionando com o CDC."
+  },
+  "administracao-financeira-e-orcamentaria": {
+   "intro": "Administração Financeira e Orçamentária trata do ciclo orçamentário e da gestão dos recursos públicos: PPA, LDO e LOA, receita e despesa, créditos adicionais, Lei 4.320/1964 e Lei de Responsabilidade Fiscal (Lei Complementar 101/2000).",
+   "cai": "As questões cobram princípios orçamentários, estágios da receita e da despesa, créditos adicionais e limites da LRF.",
+   "estudar": "Memorize as definições da Lei 4.320 e os limites da LRF em quadros e treine classificação de receitas e despesas."
+  },
+  "medicina-legal": {
+   "intro": "Medicina Legal aplica o conhecimento médico a questões jurídicas: perícias, lesões corporais, tanatologia, asfixias, toxicologia e sexologia forense.",
+   "cai": "É cobrada em carreiras policiais e periciais, sobre tipos de lesão, sinais de morte e conceitos de perícia.",
+   "estudar": "Estude por capítulos e relacione cada conceito ao crime correspondente no Código Penal."
+  },
+  "legislacao-de-transito": {
+   "intro": "Legislação de Trânsito tem como base o Código de Trânsito Brasileiro (Lei 9.503/1997): sistema nacional, normas de circulação, habilitação, infrações, penalidades e crimes de trânsito.",
+   "cai": "São essenciais em carreiras como a PRF. Aparecem velocidades, pontuação, infrações e medidas administrativas, com literalidade.",
+   "estudar": "Leia o CTB e monte quadros de infrações, pontos e penalidades."
+  },
+  "atualidades": {
+   "intro": "Atualidades cobra fatos recentes do Brasil e do mundo: política, economia, meio ambiente, ciência e cultura.",
+   "cai": "As provas pedem conhecimento de acontecimentos dos últimos meses antes do exame e sua contextualização.",
+   "estudar": "Acompanhe jornais de qualidade e resuma por tema. Relacione cada notícia ao assunto do edital."
+  },
+  "matematica-financeira-e-estatistica": {
+   "intro": "Matemática Financeira e Estatística reúne juros simples e compostos, descontos, séries de pagamentos, medidas de posição e dispersão, probabilidade e inferência básica.",
+   "cai": "As questões cobram cálculo de montante e taxa equivalente, amortização, média, mediana, desvio padrão e distribuições.",
+   "estudar": "Treine contas, domine as fórmulas e resolva muitos exercícios. Confira a calculadora permitida em prova."
+  },
+  "criminologia": {
+   "intro": "Criminologia estuda o crime, o criminoso, a vítima e o controle social: escolas, teorias do delito, prevenção e política criminal.",
+   "cai": "As provas associam teoria, autor e ideia, como a Escola Clássica e Positiva, a teoria das janelas quebradas e a vitimologia.",
+   "estudar": "Faça quadro das escolas e teorias, com autor e conceito, e treine reconhecer cada uma em casos."
+  },
+  "direito-financeiro": {
+   "intro": "Direito Financeiro regula as finanças públicas: orçamento, receita, despesa e crédito público, com a Constituição (arts. 163 a 169), a Lei 4.320/1964 e a Lei de Responsabilidade Fiscal.",
+   "cai": "Aparecem leis orçamentárias, princípios, limites de despesa com pessoal e transparência fiscal.",
+   "estudar": "Estude a Constituição junto com a LRF e faça quadro de limites e prazos."
+  },
+  "arquivologia": {
+   "intro": "Arquivologia trata da gestão de documentos: ciclo de vida, classificação, avaliação, preservação e a Política Nacional de Arquivos (Lei 8.159/1991).",
+   "cai": "As questões abordam idades dos arquivos, tabelas de temporalidade, princípios arquivísticos e protocolo.",
+   "estudar": "Aprenda os conceitos por esquema e resolva questões sobre idades documentais e classificação."
+  },
+  "nocoes-de-informatica": {
+   "intro": "Noções de Informática cobra o uso do computador no dia a dia profissional: sistemas operacionais, editores de texto e planilhas, internet, correio eletrônico, segurança e conceitos básicos de hardware e redes.",
+   "cai": "As provas de nível médio pedem atalhos de teclado, funções de planilha, recursos do editor de texto, navegação e boas práticas de segurança, como phishing e backup. A banca costuma indicar a versão do programa.",
+   "estudar": "Pratique no próprio programa em vez de apenas ler. Treine as funções mais usadas e confira a versão do software citada no edital."
+  }
+ },
+ "editais": {
+  "PM-AM": "O concurso de Soldado da Polícia Militar do Amazonas de 2021 (FGV) segue em fase de convocações, e um novo concurso é apontado pela imprensa para 2027, sem autorização oficial ou banca confirmadas. O conteúdo no QB combina Português, Raciocínio Lógico, Informática, História e Geografia do Amazonas e a base jurídica da carreira: Constitucional, Penal, Processual Penal, Penal Militar, Direitos Humanos e legislação institucional. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PC-AM": "A Polícia Civil do Amazonas anunciou, em outubro de 2026, novo concurso, que a imprensa aponta para 2027, sem edital, banca ou número de vagas oficiais. O concurso anterior foi organizado pela FGV. O conteúdo no QB tem peso grande em Direito Administrativo, Constitucional, Penal e Processual Penal, com Legislação Penal Especial, Direitos Humanos, Medicina Legal e Criminologia, além de Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PC-TO": "A Polícia Civil do Tocantins teve editais publicados em dezembro de 2026 (Delegado, Oficial Investigador e Perito), com banca CEBRASPE, 452 vagas, inscrições a partir de 11 de janeiro de 2027 e provas previstas para abril de 2027. O conteúdo no QB reúne a base jurídica policial, Medicina Legal, Criminologia, Português, Raciocínio Lógico e Informática, no estilo de itens certo ou errado. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "POLITEC-RO": "Não há novo edital da Politec de Rondônia: os atos publicados em 2026 pertencem ao concurso de 2022 (CEBRASPE). O conteúdo no QB reúne a base jurídica policial, Medicina Legal e Criminologia, além de Português, Raciocínio Lógico e Informática; conhecimentos específicos de cada cargo pericial estão no edital. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PC-AC": "A Polícia Civil do Acre teve o Edital nº 001/2026 publicado em 6 de novembro de 2026, com 139 vagas, banca IDECAN, inscrições de 11/11 a 14/12 (já encerradas) e prova prevista para 24 de janeiro de 2027. O conteúdo no QB reúne a base jurídica policial (Administrativo, Constitucional, Penal, Processual Penal, Legislação Penal Especial, Direitos Humanos, Medicina Legal e Criminologia), Português, Raciocínio Lógico e Informática. Cargos e vagas por cargo estão no edital. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PM-AC": "A Polícia Militar do Acre teve a banca IDECAN contratada em novembro de 2026 para o concurso de Aluno Soldado, com cerca de 260 vagas autorizadas (as fontes variam entre 248 e 262), e o edital ainda não foi publicado. O conteúdo no QB reúne Português, Raciocínio Lógico, Informática e a base jurídica da carreira, com Direito Penal Militar e Processual Penal Militar e a legislação institucional. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PC-PA": "A Polícia Civil do Pará tem concurso autorizado com 237 vagas, entre áreas policial e administrativa, e comissão organizadora formada em agosto de 2026; a banca ainda não foi definida e o edital não foi publicado. O conteúdo no QB reúne a base jurídica policial, Medicina Legal, Criminologia, Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PM-RR": "A Polícia Militar de Roraima tem concurso anunciado, com a UERR como banca do curso de oficiais, sem edital publicado até o fechamento desta página. O conteúdo no QB reúne Direito Administrativo, Constitucional, Penal, Processual Penal, Penal Militar, Processual Penal Militar, Legislação Penal Especial e Direitos Humanos, além de Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PM-RR-SOLDADO": "A PM de Roraima anunciou concurso de Soldado com cerca de 600 vagas, sem edital e com a banca ainda por definir (o último, de 2018, foi da UERR). O conteúdo no QB reúne Português, Raciocínio Lógico, Informática, base jurídica e legislação militar. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PRF": "O concurso da Polícia Rodoviária Federal é nacional e cobrado pelo CEBRASPE; a seleção de 2021 vale até 21 de dezembro de 2026, e um novo pedido de vagas aguarda autorização, sem edital. O conteúdo no QB reúne Direito Administrativo, Constitucional, Penal e Processual Penal, Legislação Penal Especial, Direitos Humanos, Legislação de Trânsito, Inglês, Física, Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "PF": "O concurso da Polícia Federal é nacional e cobrado pelo CEBRASPE para Agente, Escrivão, Papiloscopista e Delegado. O conteúdo no QB reúne o núcleo jurídico (Administrativo, Constitucional, Penal, Processual Penal, Legislação Penal Especial, Direitos Humanos) e Português, Raciocínio Lógico, Informática, Contabilidade e Matemática Financeira e Estatística. Disciplinas específicas de cada cargo estão no edital. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "CREA-AM": "O edital do CREA-AM é voltado a cargos administrativos e técnicos, e pede Língua Portuguesa, Informática, Legislação Profissional e conhecimentos do conselho. A norma de regência da engenharia é a base do conteúdo específico. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "TJ-AM": "O Tribunal de Justiça do Amazonas anunciou em 2026 novo concurso com cerca de 400 vagas para Assistente e Analista Judiciário, sem edital e com banca ainda por definir (o concurso de 2019 foi do CEBRASPE). O conteúdo no QB reúne Direito Administrativo, Constitucional, Civil, Processual Civil, Penal e Processual Penal, Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "TJ-AP": "O concurso do Tribunal de Justiça do Amapá aberto em 2026, com a FGV, é o de Juiz de Direito Substituto, com prova prevista para 24 de janeiro de 2027. Para servidores (Analista e Técnico) não há edital confirmado. O conteúdo no QB para servidores reúne Direito Administrativo, Constitucional, Civil, Processual Civil, Penal, Processual Penal e Previdenciário, Administração, Contabilidade, Auditoria, Tecnologia da Informação, Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "DPE-AM": "A Defensoria Pública do Amazonas tem o Edital nº 01/2026, em prova da FCC, com 5 vagas imediatas e cadastro de reserva para Assistente (nível médio) e Analista (nível superior), e inscrições até 4 de janeiro de 2027. O conteúdo no QB reúne Direito Administrativo, Constitucional, Administração Geral, Legislação Institucional, Português, Raciocínio Lógico e Informática. Cargos, especialidades e conteúdo exato estão no edital. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SEFAZ-AC": "A Fazenda do Acre realizou concurso em prova do CEBRASPE, com 164 vagas, vigente até fevereiro de 2027, e não há novo edital previsto para 2026. O conteúdo no QB tem peso em Direito Tributário, Contabilidade, Administração Financeira e Orçamentária, Direito Financeiro e Matemática Financeira e Estatística, além de Administrativo, Constitucional, Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SEFAZ-PA": "A Fazenda do Pará (Sefa) teve o edital nº 01/2025 publicado em 23 de dezembro de 2025, em prova da FADESP, com inscrições de 13/01 a 13/02 de 2026 e provas objetivas em março de 2026. O conteúdo no QB reúne Direito Tributário, Financeiro, Administrativo e Constitucional, Contabilidade, Administração Financeira e Orçamentária e Matemática Financeira e Estatística, além de Português, Raciocínio Lógico e Informática, e serve de referência para o próximo ciclo. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "ITERPA": "O Instituto de Terras do Pará tem quadro efetivo com cargos administrativos e técnicos, em prova da AOCP. O conteúdo no QB reúne Direito Administrativo, Constitucional, Civil e Ambiental, além de Português, Raciocínio Lógico e Informática. Os conhecimentos específicos de cada cargo devem ser buscados no edital. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "MANAUSPREV": "A MANAUSPREV, instituto de previdência dos servidores de Manaus, teve edital publicado em agosto de 2026, em prova da FCC, para Analista e Técnico Previdenciário, com inscrições de 31/08 a 29/09 e prova objetiva em 6 de dezembro de 2026. O conteúdo no QB reúne Direito Previdenciário, Administrativo, Constitucional, Matemática Financeira e Estatística, Português, Raciocínio Lógico e Informática; vale como referência de estilo da banca para o próximo certame. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SEDUC-AM": "A Secretaria de Educação do Amazonas tem concurso autorizado com cerca de 7,8 mil vagas, e o governo prometeu o edital ainda em 2026; a banca não está confirmada. O conteúdo no QB reúne Conhecimentos Pedagógicos, Legislação Educacional, Direito Administrativo e Constitucional, Português, Raciocínio Lógico e Informática. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "ALEPA": "A Assembleia Legislativa do Pará já teve concurso encerrado (CETAP), útil como referência de estilo. O conteúdo no QB reúne Direito Administrativo, Constitucional, Português, Raciocínio Lógico e Informática; conhecimentos do cargo e legislativos ficam por conta do edital. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SEDUC-TO": "A Secretaria de Educação do Tocantins, em prova da FGV, abrange cargos de magistério e apoio educacional, com Conhecimentos Pedagógicos, Legislação Educacional e Português. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SEDUC-PA": "A Secretaria de Educação do Pará teve edital publicado em 31 de agosto de 2026, com a FGV, 2.000 vagas imediatas e cadastro de reserva, inscrições até 1º de outubro e provas em 29 de novembro. O conteúdo no QB reúne Conhecimentos Pedagógicos, Legislação Educacional, Direito Administrativo e Constitucional, Português, Raciocínio Lógico e Informática; o conteúdo específico de cada cargo está no edital. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "IPAM-PORTO-VELHO": "O Instituto de Previdência de Porto Velho oferece Analista e Técnico Previdenciário, em prova do IBADE. O conteúdo no QB reúne Direito Previdenciário, Administrativo e Constitucional, Português, Raciocínio Lógico e Informática. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SESAU-RO": "A Secretaria de Saúde de Rondônia tem concurso com cerca de 2.395 vagas previstas e banca IDECAN confirmada; o edital era esperado para 2026 e não foi confirmado como publicado. No QB, o conteúdo disponível é a base comum (Português, Raciocínio Lógico, Informática e Legislação do SUS); os conhecimentos específicos da profissão estão no edital. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SAUDE-AP": "A Saúde do Amapá, com a AOCP, abrange cargos da saúde, e pede Legislação do SUS, Português e os conhecimentos específicos da profissão. No QB, o conteúdo disponível é a base comum (Português, Raciocínio Lógico, Informática e Legislação do SUS); os conhecimentos específicos da profissão estão no edital. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SESACRE": "A Secretaria de Saúde do Acre abrange cargos da saúde, com Legislação do SUS, Português e conhecimentos específicos de cada função. No QB, o conteúdo disponível é a base comum (Português, Raciocínio Lógico, Informática e Legislação do SUS); os conhecimentos específicos da profissão estão no edital. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SESPA-PA": "A Secretaria de Saúde do Pará reúne cargos da saúde, com Legislação do SUS, saúde pública e conteúdo específico por cargo. No QB, o conteúdo disponível é a base comum (Português, Raciocínio Lógico, Informática e Legislação do SUS); os conhecimentos específicos da profissão estão no edital. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "SUSAM-AM": "A Secretaria de Saúde do Amazonas (SUSAM), em prova da FGV, abrange cargos da saúde, com Legislação do SUS, Português, saúde pública e conhecimentos específicos da profissão. No QB, o conteúdo disponível é a base comum (Português, Raciocínio Lógico, Informática e Legislação do SUS); os conhecimentos específicos da profissão estão no edital. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "DPE-AM-TI": "O edital de Tecnologia da Informação da Defensoria do Amazonas, com a FCC, cobra conteúdo técnico da área. No QB ele está reunido em Tecnologia da Informação, com assuntos como banco de dados, redes, segurança e engenharia de software. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece.",
+  "TRF4-TI": "O último concurso do TRF da 4ª Região, com a FCC, foi realizado em 2025 e já teve o resultado final homologado. O conteúdo de Apoio Especializado em TI está no QB reunido em Tecnologia da Informação, com assuntos como banco de dados, redes, segurança e engenharia de software, e serve de referência de estilo da banca. Situação conforme notícias de imprensa até 20/12/2026: confirme no edital oficial. O QB organiza o conteúdo previsto para o cargo; quando o edital oficial for publicado, ele prevalece."
+ },
+ "bancas": {
+  "FGV": "A FGV aplica provas de múltipla escolha com cinco alternativas, enunciados longos e muitos casos concretos. Costuma misturar disciplinas numa mesma questão, cobrar a letra da lei e, em Direito, a jurisprudência recente dos tribunais superiores. Treinar com questões da própria banca é o caminho mais direto para se acostumar com a redação.",
+  "CEBRASPE": "O CEBRASPE (antigo Cespe) tradicionalmente usa itens para julgar como certo ou errado, e em muitas provas um item errado anula um item certo. Por isso, chutar sem critério custa pontos. Os textos de apoio são extensos e a cobrança é muito próxima do texto da lei e da jurisprudência consolidada.",
+  "FCC": "A FCC elabora provas de múltipla escolha com forte apego ao texto da lei e a conceitos clássicos. As alternativas costumam trocar prazos, órgãos e expressões do texto normativo, de modo que a leitura atenta da norma rende mais do que a doutrina.",
+  "IDECAN": "O IDECAN aplica provas objetivas de múltipla escolha, com cobrança de literalidade e conteúdo básico de cada disciplina. Resolver provas anteriores do próprio órgão é a melhor forma de calibrar o nível.",
+  "ACCESS": "A ACCESS organiza concursos de conselhos e órgãos públicos com provas objetivas centradas na legislação do próprio órgão. A atenção deve ir para as normas citadas no edital.",
+  "AOCP": "A AOCP aplica provas objetivas de múltipla escolha. Provas anteriores mostram o padrão de cobrança e o peso de cada disciplina, e a legislação indicada no edital deve ser lida com atenção.",
+  "FADESP": "A FADESP, ligada à universidade federal do Pará, aplica concursos regionais com provas objetivas. O melhor material de preparação são as provas anteriores e a legislação indicada no edital.",
+  "CETAP": "A CETAP realiza concursos da região Norte, entre eles o da ALEPA, com provas objetivas centradas no conteúdo do edital. As provas anteriores indicam o estilo.",
+  "IBADE": "O IBADE organiza concursos municipais e estaduais com provas objetivas de múltipla escolha, em que o texto do edital e a legislação local definem o que estudar.",
+  "UERR": "A Universidade Estadual de Roraima, banca do concurso, aplica provas objetivas conforme o edital; como o histórico é menor, vale reforçar as matérias com questões de outras bancas."
+ }
+}

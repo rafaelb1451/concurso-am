@@ -198,6 +198,66 @@ class SeoIntegrationTest {
     }
 
     @Test
+    void sobreNomeOsResponsaveisEContatoUsaODominioDoSite() throws Exception {
+        String sobre = get("/sobre").body();
+        assertTrue(sobre.contains("Marineide Ferreira Brito"));
+        assertTrue(sobre.contains("mestre em educação"));
+        assertTrue(sobre.contains("Renê Vieira Peres Neto"));
+        assertFalse(sobre.contains("OAB"), "a OAB so' aparece se configurada");
+        String contato = get("/contato").body();
+        assertTrue(contato.contains("mailto:contato@qbconcurso.com.br"));
+        assertFalse(contato.contains("qbconcurso.online"));
+    }
+
+    @Test
+    void materiaEEditalTemTextoEditorialSemGabarito() throws Exception {
+        String materia = get("/materias/lingua-portuguesa").body();
+        assertTrue(materia.contains("Como a banca costuma cobrar"));
+        assertTrue(materia.contains("Como estudar"));
+        assertTrue(materia.contains("<!--anuncio") == false);
+        String edital = get("/editais/pc-am").body();
+        assertTrue(edital.contains("Sobre este concurso"));
+        assertTrue(edital.contains("Como a banca FGV costuma cobrar"));
+        assertFalse(edital.contains("Gabarito"));
+        assertFalse(get("/editais").body().isBlank());
+    }
+
+    @Test
+    void planosPagosTemDescricoesDiferentes() throws Exception {
+        String planos = get("/planos").body();
+        assertTrue(planos.contains("tutor de IA"));
+        assertTrue(planos.contains("Não inclui o tutor de IA"));
+    }
+
+    @Test
+    void linksInternosDasPaginasPublicasNaoQuebram() throws Exception {
+        java.util.Set<String> paginas = new java.util.TreeSet<>();
+        java.util.regex.Matcher loc = java.util.regex.Pattern
+                .compile("<loc>https://qbconcurso.com.br([^<]*)</loc>").matcher(get("/sitemap.xml").body());
+        while (loc.find()) {
+            paginas.add(loc.group(1).isEmpty() ? "/" : loc.group(1));
+        }
+        java.util.Set<String> alvos = new java.util.TreeSet<>();
+        for (String pagina : paginas) {
+            if (pagina.endsWith(".html") || pagina.equals("/")) {
+                continue;
+            }
+            java.util.regex.Matcher href = java.util.regex.Pattern.compile("href=\"(/[^\"#?]*)\"")
+                    .matcher(get(pagina).body());
+            while (href.find()) {
+                alvos.add(href.group(1));
+            }
+        }
+        for (String alvo : alvos) {
+            if (alvo.equals("/") || alvo.endsWith(".html") || alvo.endsWith(".png") || alvo.endsWith(".svg")) {
+                continue;
+            }
+            int status = get(alvo).statusCode();
+            assertTrue(status == 200 || status == 301, alvo + " respondeu " + status);
+        }
+    }
+
+    @Test
     void semConfiguracaoNaoHaNadaDeAnuncio() throws Exception {
         HttpResponse<String> edital = get("/editais/pc-am");
         for (String proibido : new String[]{"adsbygoogle", "consentimento", "google-adsense-account", "<!--anuncio"}) {

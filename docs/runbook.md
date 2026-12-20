@@ -204,7 +204,7 @@ Três camadas, cada uma cobrindo a falha que a anterior não vê:
 | Monitor externo (UptimeRobot + Healthchecks.io) | fora da VM | **VM inteira fora**, rede, Caddy, cron morto | e-mail/app do serviço |
 
 Os e-mails saem pelo SMTP do `.env` (o mesmo do app) via `scripts/enviar-alerta.sh`. Destino:
-`ALERTA_EMAIL`, senão `SUPORTE_EMAIL`, senão `SMTP_FROM` (hoje `contato@qbconcurso.online`). A
+`ALERTA_EMAIL`, senão `SUPORTE_EMAIL`, senão `SMTP_FROM` (`contato@qbconcurso.com.br` (era `.online`; o domínio do site precisa ter a caixa configurada)). A
 senha do SMTP chega ao `curl` pela entrada padrão — não aparece em `ps` nem em log. Logs locais em
 `/root/backups/{vigia,saude,prune}.log`.
 

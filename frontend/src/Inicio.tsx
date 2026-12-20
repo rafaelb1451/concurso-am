@@ -175,6 +175,53 @@ export default function Inicio({
         </div>
       </section>
 
+      {/* ------------------------------------------------------------ o que é (conteúdo editorial aberto) */}
+      <section id="sobre-o-qb" className="qb-container py-14 sm:py-16">
+        <div className="max-w-3xl space-y-4 text-[15.5px] leading-relaxed text-ink-700">
+          <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">
+            O que é o QB Concurso
+          </h2>
+          <p>
+            O QB Concurso é uma plataforma de estudo para concursos públicos, feita em Manaus. QB vem de
+            “Quebrando a Banca”: a ideia é treinar com o tipo de questão que a banca realmente cobra e entender,
+            pela letra da lei, por que cada gabarito é o que é. O foco são os concursos do Amazonas e da Região
+            Norte, como a <a className="qb-link" href="/editais/pm-am">Polícia Militar do Amazonas (Soldado PM)</a>{' '}
+            e a <a className="qb-link" href="/editais/pc-am">Polícia Civil do Amazonas (Investigador, Escrivão e Delegado)</a>,
+            e também carreiras federais, como PF e PRF, tribunais, defensorias, fazendas estaduais e secretarias de
+            saúde e educação.
+          </p>
+          <h3 className="pt-2 text-[19px] font-bold text-ink-900">Como funciona o estudo por questões comentadas</h3>
+          <p>
+            Estudar só lendo resumos dá a sensação de progresso, mas é resolvendo questões que você descobre o que
+            realmente fixou. No QB, cada questão vem identificada como de <strong>prova oficial</strong> (com banca,
+            ano e órgão) ou <strong>autoral</strong>, e depois da resposta traz o comentário com o fundamento: o
+            artigo, o parágrafo ou o inciso que resolve o problema. O erro vira informação: as questões que você errou
+            voltam no modo de revisão, e o cronograma encaixa revisões de 1, 7 e 30 dias para o que foi estudado.
+          </p>
+          <p>
+            Antes de praticar, você pode ler o conteúdo de cada disciplina. Os{' '}
+            <a className="qb-link" href="/materiais">materiais de estudo</a> são abertos, sem cadastro, e resumem o
+            que mais cai, com a norma de referência. Os{' '}
+            <a className="qb-link" href="/editais">editais verticalizados</a> mostram, concurso por concurso, quais
+            matérias e tópicos estudar e em que ordem. E as páginas de{' '}
+            <a className="qb-link" href="/materias">matérias</a> explicam o que cada disciplina cobra, como a banca
+            costuma perguntar e uma sugestão de como estudar.
+          </p>
+          <h3 className="pt-2 text-[19px] font-bold text-ink-900">Quem responde pelo conteúdo</h3>
+          <p>
+            O conteúdo é redigido com apoio de ferramentas de inteligência artificial e conferido pela equipe, com
+            responsável editorial e revisão jurídica identificados na página <a className="qb-link" href="/sobre">Sobre</a>.
+            Nenhum texto garante aprovação, e nada aqui substitui a lei ou o edital. Para dúvidas, correções ou pedidos
+            sobre dados pessoais, use a página de <a className="qb-link" href="/contato">contato</a>.
+          </p>
+          <p>
+            Para começar sem criar conta, resolva as <button type="button" onClick={() => onNavegar('pratica')} className="qb-link">10 primeiras questões grátis</button>.
+            A conta gratuita guarda o seu progresso e libera 10 questões por dia; os{' '}
+            <a className="qb-link" href="/planos">planos pagos</a> tiram o limite.
+          </p>
+        </div>
+      </section>
+
       {/* ------------------------------------------------------------ planos */}
       <section className="qb-container py-14 sm:py-16">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
