@@ -279,7 +279,7 @@ Detalhes em `docs/planejamento-estudos.md`. Resumo:
   id, e-mail da conta e plano. Anti-abuso: 3/min por IP e por usuário (429), assunto ≤ 120 sem
   quebra de linha, mensagem 10–4.000, honeypot `site` (preenchido → 200 e descarta).
 - Sem SMTP: `envioDisponivel=false`, o POST responde **503** e a tela mostra só o `mailto:`
-  (fallback `contato@qbconcurso.online`). Testes: `SuporteIntegrationTest`, `CentralAjuda.test.tsx`.
+  (fallback `contato@qbconcurso.com.br`; contato público em `concurso.site.contato-email` / `SITE_CONTATO_EMAIL`). Testes: `SuporteIntegrationTest`, `CentralAjuda.test.tsx`.
 
 ## Páginas legais e operação
 

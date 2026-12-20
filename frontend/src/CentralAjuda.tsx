@@ -4,7 +4,7 @@ import Sheet from './Sheet'
 import { api, ApiError, type SuporteInfo } from './api'
 
 /** Usado quando o servidor não informa o e-mail do suporte (mesmo endereço do rodapé). */
-export const EMAIL_SUPORTE_PADRAO = 'contato@qbconcurso.online'
+export const EMAIL_SUPORTE_PADRAO = 'contato@qbconcurso.com.br'
 
 const MAX_ASSUNTO = 120
 const MAX_MENSAGEM = 4000
