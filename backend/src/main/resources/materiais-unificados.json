@@ -547,7 +547,7 @@
   "titulo": "Medicina Legal e Criminalística para concursos",
   "resumo": "Instrumentos e lesões, fenômenos cadavéricos, vestígio, evidência e indício e as dez etapas da cadeia de custódia.",
   "materia": "medicina-legal",
-  "atualizadoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-20",
   "reune": [
    "politec-ro-medicina-legal",
    "pc-am-medicina-legal",
@@ -587,6 +587,27 @@
     "paragrafos": [
      "**Conceito.** Conjunto de procedimentos que documenta a história do vestígio, do reconhecimento ao descarte. Entrou no CPP pela Lei 13.964/2019.",
      "**As dez etapas, em ordem.** Reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte."
+    ]
+   },
+   {
+    "titulo": "Asfixias e agentes físicos e químicos",
+    "paragrafos": [
+     "**Asfixias mecânicas.** No enforcamento, a constrição do pescoço decorre do peso do próprio corpo, e o sulco tende a ser oblíquo, ascendente e descontínuo. No estrangulamento, o laço é acionado por força externa e o sulco costuma ser horizontal e contínuo. Na esganadura, a compressão é manual, podendo deixar escoriações e equimoses de dedos e unhas. Na sufocação, há obstrução das vias aéreas ou compressão do tórax. No afogamento, podem aparecer cogumelo de espuma nas vias aéreas, pele anserina e maceração da pele, mas nenhum sinal isolado é patognomônico: o diagnóstico é de conjunto.",
+     "**Queimaduras, eletricidade e monóxido de carbono.** Queimaduras de primeiro grau atingem a epiderme, com eritema; as de segundo formam bolhas; as de terceiro destroem a espessura total da pele. Descargas atmosféricas podem deixar figuras ramificadas na pele, as figuras de Lichtenberg, enquanto a eletroplessão decorre de corrente elétrica artificial. O monóxido de carbono liga-se à hemoglobina formando carboxi-hemoglobina, que confere coloração vermelho-cereja ao sangue e aos livores; a confirmação é laboratorial."
+    ]
+   },
+   {
+    "titulo": "Identificação humana e áreas especiais",
+    "paragrafos": [
+     "**Datiloscopia e antropologia forense.** Os desenhos papilares são perenes, imutáveis em condições normais e diferentes entre indivíduos, inclusive gêmeos univitelinos, o que sustenta a identificação datiloscópica. A antropologia forense estima o perfil biológico a partir de restos esqueletizados — sexo, idade, estatura e ancestralidade — sempre em intervalos e margens; a identificação positiva exige método individualizante, como DNA, odontologia forense ou impressões digitais.",
+     "**Sexologia, obstetrícia e psiquiatria forenses.** Hímen complacente pode permitir penetração sem rotura, e roturas podem ter outras causas, de modo que o exame sexológico deve ser integrado aos demais vestígios e conduzido com respeito à vítima. No aborto e no infanticídio (art. 123 do Código Penal), a perícia descreve achados objetivos e suas limitações: as docimasias testam se houve respiração ao nascer, mas sofrem interferência de putrefação, respiração artificial e atelectasia; o estado puerperal é avaliação clínica e jurídica, não da docimasia. Na psiquiatria forense, a imputabilidade exige capacidade de entender a ilicitude e de se autodeterminar ao tempo da conduta, pelo critério biopsicológico do art. 26 do Código Penal."
+    ]
+   },
+   {
+    "titulo": "Corpo de delito, perito oficial e laudo",
+    "paragrafos": [
+     "**Indispensabilidade do exame.** Nos crimes que deixam vestígios, o exame de corpo de delito, direto ou indireto, é indispensável, e a confissão do acusado não o supre (art. 158 do CPP). O exame é realizado por perito oficial, portador de diploma de curso superior; na sua falta, nomeiam-se dois peritos idôneos com diploma, preferencialmente na área específica (art. 159).",
+     "**Laudo pericial.** O laudo deve ser elaborado no prazo máximo de dez dias, prorrogável em casos excepcionais a requerimento dos peritos (art. 160 do CPP), descrevendo o que foi examinado, as respostas aos quesitos e as conclusões fundamentadas. As partes podem formular quesitos e indicar assistente técnico, que atua após a conclusão dos exames e a elaboração do laudo pelos peritos oficiais."
     ]
    }
   ]
@@ -655,7 +676,7 @@
   "titulo": "SUS: legislação e políticas de saúde",
   "resumo": "Princípios da Lei 8.080/1990, controle social, financiamento, regionalização, atenção básica e redes de atenção.",
   "materia": "legislacao-do-sus",
-  "atualizadoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-20",
   "reune": [
    "sesau-ro-sus",
    "saude-ap-sus",
@@ -716,6 +737,27 @@
      "**Estratégia Saúde da Família.** É o modelo prioritário, com equipe multiprofissional e base territorial.",
      "**Redes de Atenção.** Organização regionalizada, com integração e regulação entre níveis de complexidade.",
      "**Promoção da saúde.** Ações de vários setores para prevenir agravos: alimentação saudável, atividade física e redução de riscos."
+    ]
+   },
+   {
+    "titulo": "Saúde na Constituição (arts. 196 a 200)",
+    "paragrafos": [
+     "**Direito de todos e relevância pública.** A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços de promoção, proteção e recuperação (art. 196). As ações e serviços de saúde são de relevância pública: cabe ao poder público regulamentar, fiscalizar e controlar sua execução, feita diretamente ou por terceiros (art. 197).",
+     "**Iniciativa privada e competências do SUS.** A assistência à saúde é livre à iniciativa privada, que pode participar de forma complementar ao SUS mediante contrato ou convênio, com preferência para entidades filantrópicas e sem fins lucrativos; são vedados o repasse de recursos públicos a instituições privadas com fins lucrativos e a comercialização de órgãos, tecidos e substâncias humanas (art. 199). Ao SUS compete, entre outras atribuições do art. 200, controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde, executar vigilância sanitária e epidemiológica e saúde do trabalhador, ordenar a formação de recursos humanos e colaborar na proteção do meio ambiente."
+    ]
+   },
+   {
+    "titulo": "Lei 8.080/1990: conceito, objetivos e organização",
+    "paragrafos": [
+     "**Conceito ampliado de saúde.** A Lei Orgânica da Saúde reconhece a saúde como direito fundamental e dever do Estado, sem excluir o das pessoas, da família, das empresas e da sociedade. Seus determinantes e condicionantes incluem alimentação, moradia, saneamento básico, meio ambiente, trabalho, renda, educação, transporte e lazer (art. 3º). São objetivos do SUS identificar e divulgar fatores condicionantes, formular a política de saúde e assistir as pessoas com ações integradas de promoção, proteção e recuperação (art. 5º).",
+     "**Organização e competências.** O SUS organiza-se em rede regionalizada e hierarquizada, em níveis de complexidade crescente, com direção única em cada esfera de governo e possibilidade de consórcios intermunicipais. À União cabe formular políticas, coordenar sistemas nacionais e definir normas; aos Estados, promover a descentralização para os Municípios e coordenar redes estaduais; aos Municípios, planejar, organizar, controlar, avaliar e executar os serviços públicos de saúde; o Distrito Federal acumula competências estaduais e municipais. Comissões intersetoriais nacionais, subordinadas ao Conselho Nacional de Saúde, articulam políticas de áreas afins."
+    ]
+   },
+   {
+    "titulo": "Participação complementar e recursos humanos",
+    "paragrafos": [
+     "**Quando o SUS recorre ao privado.** Sendo insuficiente a cobertura assistencial da rede pública, recorre-se à iniciativa privada mediante contrato ou convênio, observadas as normas de direito público e a preferência por entidades filantrópicas e sem fins lucrativos (arts. 24 a 26 da Lei 8.080/1990). Os critérios e valores da remuneração são fixados pela direção nacional do SUS, aprovados no Conselho Nacional de Saúde, e os serviços contratados submetem-se às normas técnicas e administrativas do sistema.",
+     "**Trabalhadores do SUS.** A política de recursos humanos deve valorizar a dedicação exclusiva aos serviços do SUS, com formação em todos os níveis, planos de cargos, carreiras e salários e programas de aperfeiçoamento permanente (arts. 27 a 30). Cargos e funções de chefia, direção e assessoramento no SUS só podem ser exercidos em regime de tempo integral."
     ]
    }
   ]
@@ -916,7 +958,7 @@
   "titulo": "Direito Penal e Processual Penal Militar para concursos",
   "resumo": "Crime militar, deserção, motim e revolta, inquérito policial militar e competência da Justiça Militar estadual.",
   "materia": "direito-penal-militar",
-  "atualizadoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-20",
   "reune": [
    "pm-rr-penal-militar",
    "pm-ac-penal-militar"
@@ -951,6 +993,27 @@
      "**O que ela julga (art. 125, § 4º, da Constituição).** Militares dos Estados nos crimes militares definidos em lei e ações judiciais contra atos disciplinares militares. Crime doloso contra a vida de civil vai ao Tribunal do Júri. A Justiça Militar estadual não julga civil (Súmula 53 do STJ).",
      "**Juiz singular e Conselho (art. 125, § 5º).** O juiz de direito do juízo militar julga sozinho os crimes militares cometidos contra civis e as ações contra atos disciplinares. O Conselho de Justiça, presidido por ele, julga os demais crimes militares.",
      "**Crime em outro Estado (Súmula 78 do STJ).** A Justiça Militar julga o policial da corporação estadual ainda que o delito tenha sido praticado em outra unidade da federação."
+    ]
+   },
+   {
+    "titulo": "Parte geral do CPM: conceitos e culpabilidade",
+    "paragrafos": [
+     "**Militar e superior hierárquico.** O Código Penal Militar adota conceito funcional de militar: quem é incorporado às Forças Armadas para nelas servir, em posto ou graduação ou sujeito à disciplina militar (art. 22); a licença, por si só, não afasta essa condição. Superior é quem tem precedência hierárquica por posto ou graduação, ou exerce autoridade sobre outro militar (art. 24). A Lei 13.491/2017 ampliou o crime militar por extensão: crimes previstos no CPM e na legislação penal comum podem ser militares quando praticados nas condições do art. 9º, II, como por militar da ativa em serviço ou atuando em razão da função.",
+     "**Dolo, culpa, erro e obediência.** Há dolo quando o agente quer o resultado ou assume o risco de produzi-lo, e culpa quando o resultado decorre de inobservância do dever de cautela (art. 33). A ignorância ou errada compreensão da lei não exime de pena, podendo atenuá-la se escusável (art. 35). A obediência a ordem de superior só exclui a culpabilidade se a ordem não for manifestamente ilegal (art. 38): ordem manifestamente criminosa deve ser descumprida, respondendo quem a executou e quem a ordenou."
+    ]
+   },
+   {
+    "titulo": "Exclusão de ilicitude, inimputabilidade, penas e prescrição",
+    "paragrafos": [
+     "**Excludentes.** Não há crime quando o fato é praticado em estado de necessidade, legítima defesa, estrito cumprimento de dever legal ou exercício regular de direito (art. 42 do CPM). O estado de necessidade exige perigo atual, não provocado voluntariamente, inevitabilidade por outro modo e inexigibilidade do sacrifício do direito protegido (art. 39); a legítima defesa, agressão injusta atual ou iminente repelida com meios necessários e moderação (art. 44).",
+     "**Inimputabilidade, concurso, penas e prescrição.** É isento de pena quem, por doença mental ou desenvolvimento mental incompleto ou retardado, era inteiramente incapaz de entender a ilicitude ou de se autodeterminar ao tempo da conduta (art. 48), e o menor de 18 anos é inimputável (art. 50). No concurso de agentes, todos os que concorrem incidem nas penas do crime, na medida de sua culpabilidade (art. 53). As penas principais incluem morte, reclusão, detenção, prisão, impedimento e penas de natureza funcional (art. 55), mas a pena de morte só é admitida em caso de guerra declarada (art. 5º, XLVII, da Constituição). A prescrição, da pretensão punitiva e executória, é regulada nos arts. 123 e seguintes, com prazos proporcionais à pena."
+    ]
+   },
+   {
+    "titulo": "Outros crimes militares em espécie",
+    "paragrafos": [
+     "**Contra a autoridade e a disciplina.** Violência contra superior (art. 157) distingue-se do desrespeito (art. 160), ofensa à dignidade sem violência física. Recusa de obediência (art. 163) pune não obedecer a ordem de superior sobre matéria de serviço ou dever legal ou regulamentar. Insubmissão (art. 183) é o crime do convocado que não se apresenta para incorporação no prazo ou se ausenta antes do ato oficial, ao passo que a deserção pressupõe militar já incorporado. Dormir em serviço (art. 203) consuma-se com o sono durante o serviço, sem exigir abandono do posto nem prejuízo material.",
+     "**Contra a administração militar.** Peculato (art. 303) é apropriar-se ou desviar bem de que se tem posse em razão do cargo ou comissão. Corrupção passiva (art. 308) é solicitar ou receber vantagem indevida em razão da função; a ativa (art. 309), oferecer ou prometer. Não se confundem com concussão, que é exigir vantagem, nem com prevaricação, que é retardar ou omitir ato de ofício por interesse ou sentimento pessoal."
     ]
    }
   ]
@@ -1013,7 +1076,7 @@
   "titulo": "Legislação Educacional: LDB, ECA e inclusão",
   "resumo": "LDB, Novo Ensino Médio, educação bilíngue de surdos, inclusão, FUNDEB e o dever de comunicação do ECA.",
   "materia": "legislacao-educacional",
-  "atualizadoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-20",
   "reune": [
    "seduc-to-ldb",
    "seduc-pa-ldb",
@@ -1062,6 +1125,33 @@
     "paragrafos": [
      "**Formação docente (art. 62).** Exige licenciatura plena em nível superior. Para a educação infantil e os cinco primeiros anos do fundamental, admite-se a formação de nível médio, na modalidade normal.",
      "**FUNDEB (art. 212-A da Constituição).** No mínimo 70% dos recursos anuais de cada fundo, excluída a complementação ligada a resultados (VAAR), pagam os profissionais da educação básica em efetivo exercício."
+    ]
+   },
+   {
+    "titulo": "Educação na Constituição (arts. 205 a 214)",
+    "paragrafos": [
+     "**Direito, princípios e dever do Estado.** A educação, direito de todos e dever do Estado e da família, visa ao pleno desenvolvimento da pessoa, ao preparo para a cidadania e à qualificação para o trabalho (art. 205). Entre os princípios do art. 206 estão igualdade de acesso e permanência, liberdade de aprender e ensinar, pluralismo de ideias, gratuidade do ensino público, valorização dos profissionais, gestão democrática, garantia de padrão de qualidade e piso salarial profissional nacional. O dever do Estado compreende educação básica obrigatória e gratuita dos 4 aos 17 anos, inclusive para quem não teve acesso na idade própria, atendimento educacional especializado preferencialmente na rede regular, ensino noturno regular e programas suplementares de material, transporte, alimentação e assistência à saúde (art. 208).",
+     "**Ensino privado, conteúdos e sistemas.** O ensino é livre à iniciativa privada, desde que cumpridas as normas gerais da educação nacional e obtidas autorização e avaliação de qualidade pelo poder público (art. 209). O ensino fundamental tem conteúdos mínimos que assegurem formação básica comum, o ensino religioso é de matrícula facultativa nas escolas públicas e as comunidades indígenas têm assegurado o uso de suas línguas maternas (art. 210). União, Estados, Distrito Federal e Municípios organizam seus sistemas em regime de colaboração: os Municípios atuam prioritariamente no ensino fundamental e na educação infantil; Estados e Distrito Federal, no fundamental e no médio (art. 211). A União aplica no mínimo 18% da receita de impostos em manutenção e desenvolvimento do ensino; Estados, Distrito Federal e Municípios, no mínimo 25% (art. 212)."
+    ]
+   },
+   {
+    "titulo": "LDB: organização, escolas e docentes",
+    "paragrafos": [
+     "**Abrangência e direito público subjetivo.** A Lei 9.394/1996 disciplina a educação escolar, sem ignorar que a educação abrange processos formativos na família, na convivência, no trabalho e nas manifestações culturais. O acesso à educação básica obrigatória é direito público subjetivo, exigível por cidadãos, associações, sindicatos, entidades de classe e Ministério Público, e a matrícula é obrigatória a partir dos 4 anos, por dever dos pais ou responsáveis.",
+     "**Incumbências.** À União cabe elaborar o Plano Nacional de Educação em colaboração com os entes federados, estabelecer diretrizes, assegurar avaliação nacional e exercer função redistributiva e supletiva. As escolas devem elaborar e executar sua proposta pedagógica, administrar pessoal e recursos, zelar pela aprendizagem e notificar ao Conselho Tutelar faltas acima de 30% do permitido, maus-tratos e evasão. Os docentes participam da proposta pedagógica, elaboram e cumprem o plano de trabalho e estabelecem estratégias de recuperação. As instituições classificam-se em públicas e privadas, estas em particulares, comunitárias, confessionais e filantrópicas."
+    ]
+   },
+   {
+    "titulo": "Níveis, etapas e modalidades",
+    "paragrafos": [
+     "**Educação infantil e fundamental.** A educação básica compõe-se de educação infantil, ensino fundamental e ensino médio; acima dela, a educação superior. A infantil atende crianças até 5 anos, em creches até 3 anos e pré-escolas de 4 e 5 anos, com avaliação por acompanhamento e registro, sem objetivo de promoção. O ensino fundamental dura 9 anos, com início aos 6 anos, carga mínima de 800 horas em 200 dias letivos, e currículo com base nacional comum complementada por parte diversificada conforme as características regionais e locais.",
+     "**EJA e educação especial.** A educação de jovens e adultos destina-se a quem não teve acesso ou continuidade de estudos na idade própria, com exames de conclusão a partir dos 15 anos para o fundamental e dos 18 para o médio. A educação especial é modalidade oferecida preferencialmente na rede regular de ensino a educandos com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, com serviços de apoio especializado quando necessários."
+    ]
+   },
+   {
+    "titulo": "Manutenção e desenvolvimento do ensino",
+    "paragrafos": [
+     "**O que conta como MDE.** São despesas de manutenção e desenvolvimento do ensino, entre outras, remuneração e aperfeiçoamento dos profissionais da educação, aquisição e manutenção de instalações e equipamentos, uso de bens e serviços vinculados ao ensino e levantamentos estatísticos (art. 70 da LDB). Não constituem MDE, por exemplo, subvenções a instituições privadas, formação de quadros especiais para a Administração, obras de infraestrutura urbana, merenda escolar e assistência médica ao aluno (art. 71), ainda que realizadas em benefício da rede escolar. A valorização dos profissionais assegura planos de carreira, piso salarial, aperfeiçoamento continuado e condições adequadas de trabalho (art. 67)."
     ]
    }
   ]
@@ -1177,7 +1267,7 @@
   "titulo": "Direito Financeiro e Orçamento para concursos",
   "resumo": "PPA, LDO e LOA, princípios orçamentários, estágios da despesa, créditos adicionais e limites da LRF.",
   "materia": "direito-financeiro",
-  "atualizadoEm": "2026-12-09",
+  "atualizadoEm": "2026-12-20",
   "reune": [
    "sefax-ac-financeiro",
    "sefax-pa-financeiro"
@@ -1223,6 +1313,27 @@
      "**O que controla.** Metas fiscais, despesa com pessoal, endividamento e renúncia de receita.",
      "**Limite de pessoal (art. 19).** Sobre a receita corrente líquida: 50% na União e 60% nos Estados e nos Municípios. Ao passar de 95% do limite, o Poder ou órgão fica proibido de conceder aumento e de criar cargo, entre outras restrições (art. 22, parágrafo único).",
      "**Renúncia de receita (art. 14).** Exige estimativa do impacto orçamentário e financeiro e a demonstração de que não prejudica as metas fiscais ou medidas de compensação."
+    ]
+   },
+   {
+    "titulo": "Finanças públicas, dívida e Banco Central",
+    "paragrafos": [
+     "**Lei complementar de finanças (art. 163 da Constituição).** Cabe à lei complementar dispor sobre finanças públicas, dívida pública externa e interna, concessão de garantias pelas entidades públicas, emissão e resgate de títulos da dívida pública, fiscalização financeira da Administração e operações de câmbio realizadas por órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios. A Lei de Responsabilidade Fiscal cumpre parte desse papel ao fixar limites para endividamento, garantias e despesa com pessoal.",
+     "**Banco Central e disponibilidades de caixa (art. 164).** A competência da União para emitir moeda é exercida exclusivamente pelo Banco Central, ao qual é vedado conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira. O Banco Central pode comprar e vender títulos de emissão do Tesouro para regular a oferta de moeda e a taxa de juros. As disponibilidades de caixa da União são depositadas no Banco Central; as dos Estados, do Distrito Federal, dos Municípios e de seus órgãos, em instituições financeiras oficiais, ressalvados os casos previstos em lei."
+    ]
+   },
+   {
+    "titulo": "Emendas ao orçamento e vedações constitucionais",
+    "paragrafos": [
+     "**Emendas (art. 166).** As emendas ao projeto de LOA só podem ser aprovadas se forem compatíveis com o PPA e com a LDO e indicarem os recursos necessários, admitidos apenas os provenientes de anulação de despesa, com vedações quanto a dotações de pessoal e encargos, serviço da dívida e transferências constitucionais. As emendas individuais ao projeto orçamentário são de execução obrigatória até o limite constitucional calculado sobre a receita corrente líquida prevista, metade destinada a ações e serviços públicos de saúde.",
+     "**Vedações (art. 167).** São vedados, entre outros: iniciar programas ou projetos não incluídos na LOA; realizar despesas ou assumir obrigações diretas que excedam os créditos orçamentários ou adicionais; transpor, remanejar ou transferir recursos de uma categoria de programação para outra ou de um órgão para outro sem prévia autorização legislativa; conceder ou utilizar créditos ilimitados; e transferir voluntariamente recursos para pagamento de despesas com pessoal de outro ente. A instituição de fundos de qualquer natureza depende de prévia autorização legislativa, e a Lei 4.320/1964 disciplina os fundos especiais nos arts. 71 a 74."
+    ]
+   },
+   {
+    "titulo": "Duodécimos, pessoal e dívida pública",
+    "paragrafos": [
+     "**Duodécimos e despesa com pessoal.** Os recursos correspondentes às dotações dos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública são entregues até o dia 20 de cada mês, em duodécimos (art. 168 da Constituição). A concessão de vantagem ou aumento de remuneração e a criação de cargos só podem ser feitas se houver prévia dotação orçamentária e autorização específica na LDO (art. 169). Ultrapassados os limites de despesa com pessoal, o ente deve adotar medidas como redução de cargos em comissão e, em último caso, exoneração de servidores estáveis, na forma da Constituição e da LRF.",
+     "**Dívida flutuante e consolidada.** A dívida flutuante compreende os restos a pagar, os serviços da dívida a pagar, os depósitos e os débitos de tesouraria (art. 92 da Lei 4.320/1964). A dívida pública consolidada ou fundada é o montante total das obrigações financeiras do ente assumidas por leis, contratos, convênios ou tratados, com prazo de amortização superior a doze meses, incluídas as operações de crédito de prazo inferior cujas receitas tenham constado do orçamento (art. 29, I, da LRF). O regime orçamentário brasileiro é misto: a receita segue o regime de caixa e a despesa, o de competência, pois pertencem ao exercício as despesas nele legalmente empenhadas (art. 35 da Lei 4.320/1964)."
     ]
    }
   ]
@@ -1682,6 +1793,1149 @@
     "paragrafos": [
      "**Aprendizado profundo.** Redes neurais com muitas camadas aprendem representações. As convolucionais (CNN) se destacam em imagens, as recorrentes (RNN, LSTM) em sequências e os Transformers, com o mecanismo de atenção, são a base dos modelos de linguagem atuais.",
      "**IA generativa.** Os grandes modelos de linguagem geram texto por probabilidade e podem produzir respostas falsas com aparência de verdade (alucinação). O RAG reduz esse risco ao buscar documentos confiáveis antes de responder. No setor público, pesam a LGPD, a explicabilidade e o viés dos dados de treino."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "administracao-financeira-e-orcamentaria",
+  "titulo": "Administração Financeira e Orçamentária para concursos",
+  "resumo": "PPA, LDO e LOA, princípios orçamentários, receitas e despesas, estágios da despesa, créditos adicionais e limites da LRF.",
+  "materia": "administracao-financeira-e-orcamentaria",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "O ciclo das leis orçamentárias (art. 165 da Constituição)",
+    "paragrafos": [
+     "**Plano plurianual (PPA).** Estabelece, de forma regionalizada, as diretrizes, os objetivos e as metas da Administração para as despesas de capital e para os programas de duração continuada. Sua vigência é de quatro anos e nenhum investimento cuja execução ultrapasse um exercício financeiro pode ser iniciado sem previsão no PPA ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.",
+     "**Lei de diretrizes orçamentárias (LDO) e lei orçamentária anual (LOA).** A LDO define metas e prioridades, orienta a elaboração da LOA, dispõe sobre alterações na legislação tributária e, por força da Lei de Responsabilidade Fiscal, trata também de metas fiscais e de critérios de limitação de empenho. A LOA estima a receita e fixa a despesa do exercício, reunindo o orçamento fiscal, o de investimento das empresas estatais e o da seguridade social. As três leis são de iniciativa do Poder Executivo."
+    ]
+   },
+   {
+    "titulo": "Princípios orçamentários",
+    "paragrafos": [
+     "**Unidade, universalidade e anualidade.** O orçamento é uno, deve conter todas as receitas e despesas do ente e vale para o exercício financeiro, que coincide com o ano civil. A Lei 4.320/1964 consagra unidade, universalidade e anualidade já no seu art. 2º.",
+     "**Exclusividade e não afetação.** A LOA não pode conter dispositivo estranho à previsão da receita e à fixação da despesa, ressalvadas a autorização para abertura de créditos suplementares e a contratação de operações de crédito (art. 165, § 8º, da Constituição). Já a vedação de vincular receita de impostos a órgão, fundo ou despesa (art. 167, IV) admite exceções expressas, como a repartição constitucional de receitas e os percentuais mínimos de saúde e educação."
+    ]
+   },
+   {
+    "titulo": "Receitas e despesas públicas (Lei 4.320/1964)",
+    "paragrafos": [
+     "**Receitas correntes e de capital.** São correntes as receitas tributária, de contribuições, patrimonial, agropecuária, industrial, de serviços e as transferências correntes. São de capital as operações de crédito, a alienação de bens, a amortização de empréstimos e as transferências de capital. O regime de caixa rege o reconhecimento da receita: pertencem ao exercício as arrecadadas nele, ainda que se refiram a exercícios anteriores.",
+     "**Despesas correntes e de capital.** As correntes se dividem em despesas de custeio e transferências correntes; as de capital, em investimentos, inversões financeiras e transferências de capital. Subvenções sociais e econômicas são transferências correntes, ao passo que a aquisição de imóvel já em utilização é inversão financeira, e não investimento."
+    ]
+   },
+   {
+    "titulo": "Estágios da despesa e restos a pagar",
+    "paragrafos": [
+     "**Empenho, liquidação e pagamento.** O empenho cria a obrigação de pagamento pendente de condição (art. 58 da Lei 4.320/1964) e é vedada a realização de despesa sem prévio empenho (art. 60). A liquidação verifica o direito do credor com base nos títulos e documentos comprobatórios do crédito (art. 63). Só depois dela o pagamento é ordenado e efetuado. O empenho pode ser ordinário, por estimativa ou global, conforme o conhecimento prévio do valor e do vencimento.",
+     "**Restos a pagar (art. 36).** São as despesas empenhadas e não pagas até 31 de dezembro. As processadas já foram liquidadas e representam direito líquido do credor; as não processadas ainda dependem de liquidação e, por isso, seguem regras mais restritas de manutenção e cancelamento."
+    ]
+   },
+   {
+    "titulo": "Créditos adicionais",
+    "paragrafos": [
+     "**Três espécies (art. 41 da Lei 4.320/1964).** Suplementares reforçam dotação insuficiente; especiais atendem despesa para a qual não há dotação específica; extraordinários atendem despesa urgente e imprevisível, como guerra, comoção interna ou calamidade pública. Suplementares e especiais dependem de autorização legislativa e são abertos por decreto do Executivo; os extraordinários, na União, são abertos por medida provisória, com comunicação imediata ao Legislativo (art. 167, § 3º, da Constituição).",
+     "**Fontes de recursos (art. 43).** A abertura depende da existência de recursos disponíveis, como o superávit financeiro apurado em balanço patrimonial, o excesso de arrecadação, a anulação parcial ou total de dotações e o produto de operações de crédito autorizadas."
+    ]
+   },
+   {
+    "titulo": "Lei de Responsabilidade Fiscal e regra de ouro",
+    "paragrafos": [
+     "**Receita corrente líquida e pessoal.** A RCL é a soma das receitas correntes deduzidas, entre outras parcelas, das transferências constitucionais e legais e das contribuições previdenciárias dos servidores (art. 2º, IV, da LRF). Sobre ela incidem os limites de despesa total com pessoal: 50% para a União e 60% para Estados e Municípios (art. 19), repartidos entre os Poderes e órgãos pelo art. 20.",
+     "**Relatórios e regra de ouro.** O relatório resumido da execução orçamentária é publicado pelo Executivo até 30 dias após o encerramento de cada bimestre (art. 165, § 3º, da Constituição, e art. 52 da LRF); o relatório de gestão fiscal, ao final de cada quadrimestre, é emitido pelos titulares dos Poderes e órgãos (art. 54). A regra de ouro (art. 167, III) veda operações de crédito que excedam o montante das despesas de capital, ressalvadas as autorizadas por créditos suplementares ou especiais aprovados por maioria absoluta."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "arquivologia",
+  "titulo": "Arquivologia para concursos",
+  "resumo": "Princípios arquivísticos, ciclo vital dos documentos, avaliação e temporalidade, descrição, protocolo e documentos digitais.",
+  "materia": "arquivologia",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Conceitos e princípios",
+    "paragrafos": [
+     "**Arquivo.** A Lei 8.159/1991 define arquivos como os conjuntos de documentos produzidos e recebidos por órgãos públicos, instituições públicas, entidades privadas e pessoas físicas, qualquer que seja o suporte ou a natureza dos documentos. É dever do poder público a gestão documental e a proteção especial a esses documentos, como instrumento de apoio à administração, à cultura e ao desenvolvimento científico e como elemento de prova e informação (art. 1º).",
+     "**Princípios.** A proveniência (respeito aos fundos) determina que os documentos de um mesmo produtor formam um fundo e não se misturam aos de outros. A ordem original preserva o arranjo dado pelo produtor quando ele reflete suas funções; a organicidade expressa a relação natural entre os documentos nascidos das atividades; e a unicidade lembra que cada documento é único no seu contexto de produção."
+    ]
+   },
+   {
+    "titulo": "Ciclo vital e gestão de documentos",
+    "paragrafos": [
+     "**Três idades (art. 8º da Lei 8.159/1991).** O arquivo corrente guarda documentos em curso ou de consulta frequente; o intermediário, os de uso pouco frequente que aguardam a destinação final; o permanente, os de valor histórico, probatório e informativo, de guarda definitiva. A passagem do corrente ao intermediário chama-se transferência; a entrada no permanente, recolhimento.",
+     "**Gestão de documentos (art. 3º).** É o conjunto de procedimentos de produção, tramitação, uso, avaliação e arquivamento nas fases corrente e intermediária, voltado à eliminação ou ao recolhimento para guarda permanente. Gestão bem feita começa na produção: documento desnecessário não deveria sequer nascer."
+    ]
+   },
+   {
+    "titulo": "Avaliação, eliminação e guarda permanente",
+    "paragrafos": [
+     "**Valores e tabela de temporalidade.** A avaliação pondera o valor primário do documento (administrativo, legal e fiscal) e o secundário (informativo e probatório para a pesquisa e a memória). A tabela de temporalidade e destinação fixa os prazos de guarda nas fases corrente e intermediária e o destino final: eliminação ou guarda permanente.",
+     "**Eliminação e proteção.** Documentos públicos só podem ser eliminados mediante autorização da instituição arquivística pública competente (art. 9º), com os procedimentos da Resolução CONARQ 40/2014, como listagem de eliminação, edital de ciência e termo de eliminação. Os documentos permanentes são inalienáveis e imprescritíveis (art. 10). Arquivos privados de interesse público e social não podem ser alienados com dispersão ou perda da unidade nem transferidos ao exterior. O CONARQ define a política nacional de arquivos; o SINAR é o Sistema Nacional de Arquivos."
+    ]
+   },
+   {
+    "titulo": "Classificação, arranjo e descrição",
+    "paragrafos": [
+     "**Classificação e estrutura.** Classificar é agrupar documentos em classes segundo um plano estruturado pelas funções e atividades do produtor — para as atividades-meio da Administração federal, o código aprovado pela Resolução CONARQ 14/2001. A estrutura vai do fundo (mesma proveniência) às séries (mesma função ou atividade) e aos dossiês ou processos (mesmo assunto, pessoa ou ação). Coleção, ao contrário, é reunião artificial de documentos de origens diversas.",
+     "**Descrição e instrumentos de pesquisa.** A descrição multinível, nos moldes da ISAD(G) e da NOBRADE, descreve do geral para o particular, sem repetir em cada nível o que já foi dito no superior. Os instrumentos de pesquisa incluem o guia, de visão geral dos acervos; o inventário, de fundo ou séries; o catálogo, analítico; o índice, remissivo de nomes, lugares ou assuntos; e o repertório, de documentos de mesmo tipo ou tema."
+    ]
+   },
+   {
+    "titulo": "Protocolo, métodos e tipologia documental",
+    "paragrafos": [
+     "**Protocolo.** É a atividade de recebimento, registro, autuação, classificação, distribuição, tramitação, expedição e controle da movimentação de documentos e processos. É a porta de entrada e o termômetro da tramitação: sem registro confiável, não há como localizar nem cobrar prazos.",
+     "**Métodos e tipologia.** Os métodos de arquivamento podem ser alfabético, numérico, geográfico, ideográfico (por assunto) e cronológico, combináveis entre si. Quanto à tipologia, espécie é a forma do documento (ofício, ata, parecer); tipo é a espécie ligada à atividade que a gerou (ata de posse, relatório de auditoria); gênero é a forma de registro (textual, iconográfico, sonoro, audiovisual, cartográfico, informático)."
+    ]
+   },
+   {
+    "titulo": "Documentos digitais, acesso e preservação",
+    "paragrafos": [
+     "**Gestão arquivística digital.** O e-ARQ Brasil fixa requisitos para sistemas informatizados de gestão arquivística de documentos (SIGAD), de modo a assegurar autenticidade (o documento é o que afirma ser), integridade (está completo e inalterado) e confiabilidade do conteúdo, com metadados e trilhas de auditoria. A digitalização com padrões técnicos, certificado digital ICP-Brasil e metadados, nos termos da Lei 12.682/2012 e do Decreto 10.278/2020, confere ao documento digitalizado o mesmo valor probatório do original, ressalvadas as hipóteses legais.",
+     "**Acesso e conservação.** A Lei de Acesso à Informação (Lei 12.527/2011) estabelece a publicidade como regra e o sigilo como exceção, com prazos máximos de restrição de 25 anos para a informação ultrassecreta, 15 para a secreta e 5 para a reservada; informações pessoais podem ficar restritas por até 100 anos. A conservação preventiva — controle de temperatura e umidade, higienização, acondicionamento adequado e proteção contra luz, poeira, pragas e sinistros — evita que a restauração, intervenção curativa e cara, seja necessária."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "atualidades",
+  "titulo": "Atualidades para concursos",
+  "resumo": "Inteligência artificial, clima e transição energética, reforma tributária, desinformação, demografia e geopolítica.",
+  "materia": "atualidades",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Tecnologia, inteligência artificial e dados",
+    "paragrafos": [
+     "**Regulação por risco.** O debate mundial sobre inteligência artificial convergiu para modelos que graduam obrigações conforme o risco da aplicação: a União Europeia aprovou em 2024 o AI Act, que proíbe usos considerados inaceitáveis e impõe deveres reforçados de transparência e supervisão humana aos sistemas de alto risco, como os que afetam emprego, crédito e serviços essenciais. No Brasil, a discussão legislativa segue lógica semelhante, combinada com a proteção de dados pessoais da LGPD.",
+     "**Desinformação, eleições e cibersegurança.** Conteúdos sintéticos, como deepfakes de áudio e vídeo, pressionam a integridade eleitoral e exigem rotulagem, verificação e resposta rápida das plataformas e da Justiça Eleitoral. No campo da segurança, ataques de ransomware contra órgãos públicos e empresas reforçaram a importância de cópias de segurança, autenticação multifator e planos de resposta a incidentes."
+    ]
+   },
+   {
+    "titulo": "Clima, Amazônia e transição energética",
+    "paragrafos": [
+     "**Acordo de Paris e emissões.** O acordo de 2015 compromete os países a limitar o aquecimento global bem abaixo de 2 °C, buscando 1,5 °C, com metas nacionais de redução de emissões (contribuições nacionalmente determinadas). No Brasil, a maior fonte de emissões está ligada ao uso da terra e ao desmatamento, o que coloca a Amazônia no centro da política climática: a floresta presta serviços ecossistêmicos como o transporte de umidade pelos chamados rios voadores e a estocagem de carbono.",
+     "**Energia limpa e minerais críticos.** A matriz elétrica brasileira é majoritariamente renovável, com hidrelétricas, eólica e solar em expansão, e o país discute hidrogênio de baixo carbono e o aproveitamento de minerais críticos, como lítio, níquel e terras raras, essenciais a baterias e turbinas. A transição energética também é disputa industrial: semicondutores e cadeias globais de suprimento viraram tema de segurança econômica entre as grandes potências."
+    ]
+   },
+   {
+    "titulo": "Economia e reformas no Brasil",
+    "paragrafos": [
+     "**Reforma tributária do consumo.** A Emenda Constitucional 132/2023 redesenhou a tributação sobre o consumo, substituindo gradualmente tributos como PIS, Cofins, ICMS e ISS por um modelo de imposto sobre valor agregado dual, com o IBS, de estados e municípios, e a CBS, da União, além do Imposto Seletivo sobre bens e serviços prejudiciais à saúde ou ao meio ambiente. A transição é longa e escalonada, e a tributação passa a seguir o princípio do destino.",
+     "**Arcabouço fiscal e inclusão financeira.** A Lei Complementar 200/2023 instituiu o regime fiscal sustentável, que limita o crescimento real da despesa primária federal a uma fração do crescimento da receita, combinando metas de resultado primário com bandas de tolerância. No cotidiano, o Pix e o Open Finance ampliaram a inclusão financeira digital, permitindo pagamentos instantâneos gratuitos para pessoas físicas e o compartilhamento consentido de dados entre instituições."
+    ]
+   },
+   {
+    "titulo": "Sociedade: demografia, saúde e direitos",
+    "paragrafos": [
+     "**Envelhecimento e cidades.** A queda da fecundidade e o aumento da expectativa de vida fazem o Brasil envelhecer: cresce a proporção de idosos e, com ela, a pressão sobre previdência, saúde e cuidados de longa duração. Nas cidades, déficit habitacional, mobilidade precária e saneamento incompleto — cuja universalização é a meta do marco legal da Lei 14.026/2020 — seguem como desafios estruturais, ao lado da segurança alimentar e da saúde mental, agravada por trabalho intenso e uso problemático de redes sociais.",
+     "**Ações afirmativas e povos indígenas.** A Lei 12.711/2012, atualizada pela Lei 14.723/2023, mantém as cotas no ensino federal, com reserva para estudantes de escola pública e subcotas raciais, indígenas, quilombolas e para pessoas com deficiência, além da prioridade de acesso a auxílios estudantis. Em 2023, o Supremo Tribunal Federal rejeitou a tese do marco temporal para a demarcação de terras indígenas no RE 1.017.365, afirmando que os direitos originários não dependem da ocupação na data da promulgação da Constituição."
+    ]
+   },
+   {
+    "titulo": "Geopolítica, migrações e segurança",
+    "paragrafos": [
+     "**Ordem multipolar.** A rivalidade entre Estados Unidos e China, a guerra na Ucrânia, os conflitos no Oriente Médio e a expansão de agrupamentos como o BRICS desenham uma ordem internacional mais fragmentada, em que comércio, tecnologia e energia viram instrumentos de poder. Migrações internacionais e deslocamentos forçados, por guerras, crises econômicas e eventos climáticos, pressionam países de destino e reacendem debates sobre refúgio, integração e fronteiras.",
+     "**Violência, drogas e trabalho.** Facções criminosas e mercados ilícitos — drogas, armas, contrabando e crimes digitais — desafiam a segurança pública e pedem inteligência, integração federativa e políticas de prevenção. Em 2024, no RE 635.659, o STF descriminalizou o porte de maconha para uso pessoal, mantida a ilicitude administrativa e a repressão ao tráfico. No trabalho, plataformas digitais, teletrabalho e automação redesenham ocupações e exigem qualificação contínua e novas formas de proteção social."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "criminalistica",
+  "titulo": "Criminalística para concursos",
+  "resumo": "Local de crime, cadeia de custódia, papiloscopia, balística, exames laboratoriais e perícias especiais.",
+  "materia": "criminalistica",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Local de crime: preservação e exame",
+    "paragrafos": [
+     "**Preservação (art. 169 do CPP).** A autoridade deve providenciar para que não se alterem o estado e a conservação das coisas até a chegada dos peritos. Isolar o local, controlar o acesso e registrar quem entrou são medidas básicas. O socorro à vida prevalece sobre a preservação, mas as alterações inevitáveis devem ser documentadas para que o perito saiba o que foi mexido.",
+     "**Documentação do exame.** A fotografia forense registra o local como encontrado, do geral ao detalhe, com escala e identificação. O croqui é a representação esquemática e medida do espaço, complementar à fotografia e à descrição escrita do laudo. Local violado não gera nulidade automática: as alterações são descritas e avaliadas quanto ao impacto sobre as conclusões."
+    ]
+   },
+   {
+    "titulo": "Cadeia de custódia e acondicionamento",
+    "paragrafos": [
+     "**Coleta sem contaminação.** Cada vestígio deve ser coletado com técnica própria, evitando contaminação cruzada, e acondicionado, identificado e lacrado de imediato, com registro contínuo de quem o manteve — é a cadeia de custódia dos arts. 158-A a 158-F do CPP, que documenta a história do vestígio do reconhecimento ao descarte.",
+     "**Acondicionamento adequado.** Amostra biológica úmida precisa secar de forma controlada e ir em embalagem de papel, pois a umidade favorece mofo e degradação do DNA. Vestígios diferentes vão em embalagens separadas, e material cortante ou contaminado exige recipientes rígidos e sinalização de risco."
+    ]
+   },
+   {
+    "titulo": "Papiloscopia e impressões",
+    "paragrafos": [
+     "**Revelação de impressões digitais.** Em superfícies não porosas, como vidro e metal, usam-se pós e vapor de cianoacrilato; em superfícies porosas, como papel, a ninidrina é o reagente clássico. O desenho papilar é perene e, em condições normais, imutável, e varia entre indivíduos, inclusive gêmeos univitelinos.",
+     "**Confronto.** O tipo fundamental do desenho é característica de classe; a individualização exige pontos característicos concordantes em número e qualidade suficientes e ausência de divergências relevantes. O mesmo raciocínio vale para pegadas e impressões de calçados: desenho da sola, desgaste e particularidades, registrados com escala ou moldagem, permitem o confronto com o padrão."
+    ]
+   },
+   {
+    "titulo": "Balística forense",
+    "paragrafos": [
+     "**Arma, munição e projétil.** O cartucho completo reúne estojo, espoleta, propelente e projétil. Ao disparar, o raiamento do cano imprime estrias no projétil e o mecanismo deixa marcas no estojo percutido. O confronto microscópico compara o projétil questionado com projéteis-padrão disparados da arma suspeita: características de classe, como calibre e número de raias, filtram; as marcas individuais individualizam.",
+     "**Resíduo de disparo e identificação da arma.** Partículas de resíduo de disparo podem decorrer de atirar, manusear arma ou estar próximo ao disparo, e sua ausência não prova que a pessoa não atirou, pois lavagem e tempo as removem; a coleta deve ser precoce e a interpretação, conjunta com as demais provas. A descrição completa da arma, seu teste de funcionamento e eventual rasura do número de série são fatos periciais relevantes."
+    ]
+   },
+   {
+    "titulo": "Exames laboratoriais e digitais",
+    "paragrafos": [
+     "**Sangue latente, DNA e toxicologia.** O luminol é teste presuntivo para sangue latente ou lavado: reage também com outras substâncias, de modo que resultado positivo pede confirmação e, quando possível, exame de DNA. A genética forense identifica por comparação de perfis, e os bancos de perfis genéticos têm hipóteses e sigilo definidos em lei (Leis 12.037/2009 e 12.654/2012). Na toxicologia, a matriz — sangue, urina, cabelo — deve ser escolhida conforme a substância e a janela de detecção, com conservação refrigerada e registro de medicações administradas.",
+     "**Documentoscopia e informática forense.** A grafoscopia compara a escrita questionada com padrões autênticos, adequados e contemporâneos, e o laudo deve declarar as limitações do material. No exame digital, trabalha-se sobre imagem forense do dispositivo, com hash para verificar a integridade, sem alterar o original. A entomologia forense, por sua vez, usa a sucessão e o desenvolvimento de insetos necrófagos, dependentes de espécie e temperatura, para estimar o intervalo post-mortem, sobretudo em prazos maiores."
+    ]
+   },
+   {
+    "titulo": "Perícias especiais e quesitos",
+    "paragrafos": [
+     "**Incêndio e acidente de trânsito.** Na perícia de incêndio, origem e causa resultam da análise sistemática de padrões de queima, ventilação e fontes de ignição; o ponto de maior dano nem sempre é a origem, e odor isolado não prova crime. Na reconstrução de acidente de trânsito, valem os vestígios físicos medidos — marcas de frenagem, deformações, posição final — mais do que os relatos dos envolvidos.",
+     "**Corpo de delito e quesitos.** Nos crimes que deixam vestígios, o exame de corpo de delito, direto ou indireto, é indispensável e a confissão não o supre (art. 158 do CPP); o indireto supre o desaparecimento dos vestígios com outros elementos probatórios. As partes podem formular quesitos e indicar assistente técnico (art. 159, § 5º), sob controle judicial de pertinência."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "criminologia",
+  "titulo": "Criminologia para concursos",
+  "resumo": "Escolas clássica e positiva, teorias sociológicas do crime, vitimologia, prevenção e justiça restaurativa.",
+  "materia": "criminologia",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Objeto e escolas clássicas",
+    "paragrafos": [
+     "**O que estuda a criminologia.** É a ciência empírica e interdisciplinar que estuda o crime, o criminoso, a vítima e o controle social, buscando explicar o fenômeno criminal e orientar a prevenção. Difere do direito penal, que é normativo: a criminologia descreve e explica; o direito penal prescreve e sanciona.",
+     "**Escola Clássica e Escola Positiva.** Para Beccaria e os clássicos, o crime é ente jurídico e o criminoso, ser livre e racional que escolhe delinquir; a pena deve ser certa, pronta e proporcional, com função de dissuasão. A Escola Positiva, de Lombroso, Ferri e Garofalo, deslocou o foco para o delinquente e suas causas biológicas, psicológicas e sociais, defendendo medidas de defesa social ajustadas à periculosidade — ideias hoje criticadas pelo determinismo, mas decisivas para o nascimento da criminologia científica."
+    ]
+   },
+   {
+    "titulo": "Crime, sociedade e aprendizagem",
+    "paragrafos": [
+     "**Durkheim e Merton.** Para Durkheim, o crime é fato social normal, presente em toda sociedade, e pode até reforçar a consciência coletiva ao provocar a reação punitiva. A anomia é o enfraquecimento das normas reguladoras; Merton a reformulou como tensão entre metas culturais valorizadas, como o sucesso econômico, e os meios legítimos disponíveis para alcançá-las, da qual nascem adaptações como a inovação delinquente.",
+     "**Associação diferencial e subculturas.** Sutherland sustentou que o comportamento criminoso é aprendido na interação com grupos que definem favoravelmente a violação da lei — teoria que ele também aplicou ao crime de colarinho branco, praticado por pessoas respeitáveis no exercício da profissão. As teorias das subculturas, como a de Cohen, veem grupos juvenis que invertem os valores dominantes, e as técnicas de neutralização, de Sykes e Matza, descrevem as justificativas com que o infrator suspende temporariamente a norma."
+    ]
+   },
+   {
+    "titulo": "Controle, oportunidade e ambiente",
+    "paragrafos": [
+     "**Vínculo social e autocontrole.** Hirschi atribuiu a conformidade aos vínculos com a sociedade — apego, compromisso, envolvimento e crença — e, com Gottfredson, propôs que o baixo autocontrole, formado na infância, explica grande parte dos delitos. As teorias do controle perguntam menos por que as pessoas delinquem e mais por que a maioria não delinque.",
+     "**Oportunidade e prevenção situacional.** A teoria das atividades rotineiras, de Cohen e Felson, reúne infrator motivado, alvo adequado e ausência de guardião capaz. A escolha racional e a prevenção situacional buscam tornar o crime mais difícil, arriscado e menos recompensador. Na mesma família estão a desorganização social da Escola de Chicago, que liga crime a bairros com instituições fracas, e a tese das janelas quebradas, de Wilson e Kelling, sobre desordem visível e percepção de ausência de controle."
+    ]
+   },
+   {
+    "titulo": "Rotulação, crítica e abolicionismo",
+    "paragrafos": [
+     "**Labelling approach.** Para Becker e os interacionistas, o desvio não é qualidade do ato, mas resultado da reação social: grupos poderosos criam as regras e rotulam quem as infringe. O rótulo de criminoso pode consolidar carreiras delinquentes, no processo chamado de desvio secundário.",
+     "**Criminologia crítica e abolicionismo.** A criminologia crítica, de matriz marxista, denuncia a seletividade do sistema penal, que criminaliza sobretudo os mais pobres e protege os interesses dominantes — a chamada criminalização secundária, operada por polícia, Ministério Público e Judiciário sobre quem já foi selecionado. O abolicionismo penal, de Hulsman e Christie, propõe substituir a punição estatal por formas de resolução de conflitos centradas nas pessoas envolvidas. A criminologia verde estende o olhar aos danos ambientais, mesmo quando não tipificados como crime."
+    ]
+   },
+   {
+    "titulo": "Vitimologia, cifras e prevenção",
+    "paragrafos": [
+     "**Vítima e cifras negras.** A vitimologia, associada a Mendelsohn e von Hentig, estuda a vítima, sua participação no fato e sua proteção, hoje com ênfase em direitos e reparação. As cifras negras são os crimes não registrados nas estatísticas oficiais, revelados por pesquisas de vitimização; sem elas, qualquer leitura dos números da criminalidade fica distorcida.",
+     "**Prevenção e justiça restaurativa.** A prevenção primária atua sobre causas sociais gerais; a secundária, sobre grupos e lugares de risco; a terciária, sobre quem já delinquiu, para evitar a reincidência. A justiça restaurativa, sistematizada por Zehr, troca a pergunta sobre qual lei foi violada e qual pena cabe por quem foi atingido, quais necessidades surgiram e como reparar o dano, com participação de vítima, ofensor e comunidade."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-agrario",
+  "titulo": "Direito Agrário para concursos",
+  "resumo": "Função social da propriedade rural, reforma agrária, Estatuto da Terra, classificação dos imóveis e usucapião especial rural.",
+  "materia": "direito-agrario",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Função social e desapropriação para reforma agrária",
+    "paragrafos": [
+     "**Função social (art. 186 da Constituição).** A propriedade rural cumpre sua função social quando atende, simultaneamente, ao aproveitamento racional e adequado, à utilização adequada dos recursos naturais e à preservação do meio ambiente, à observância das disposições que regulam as relações de trabalho e à exploração que favoreça o bem-estar dos proprietários e dos trabalhadores. Não basta produzir: os quatro requisitos são cumulativos.",
+     "**Desapropriação-sanção (art. 184).** Compete à União desapropriar, por interesse social, para fins de reforma agrária, o imóvel rural que não esteja cumprindo sua função social. A indenização é prévia e justa, paga em títulos da dívida agrária, resgatáveis em até vinte anos a partir do segundo ano de emissão; as benfeitorias úteis e necessárias são indenizadas em dinheiro. O procedimento judicial é sumário, com contraditório especial, e a União deve imitir-se na posse com rapidez para dar destino produtivo à área."
+    ]
+   },
+   {
+    "titulo": "Imóveis insuscetíveis e beneficiários",
+    "paragrafos": [
+     "**Proteção à pequena, média e produtiva (art. 185).** São insuscetíveis de desapropriação para reforma agrária a pequena e a média propriedade rural, desde que o proprietário não possua outra, e a propriedade produtiva. A Lei 8.629/1993 classifica os imóveis pelo módulo fiscal: minifúndio, abaixo de um módulo; pequena propriedade, de um a quatro; média, de quatro a quinze; grande, acima de quinze módulos fiscais. Produtiva é a que atinge graus de utilização da terra e de eficiência na exploração fixados em lei.",
+     "**Beneficiários e títulos (art. 189).** Os beneficiários da distribuição de imóveis rurais pela reforma agrária recebem títulos de domínio ou de concessão de uso, inegociáveis pelo prazo de dez anos, de modo a impedir a reconcentração imediata da terra. A política de assentamentos também deve compatibilizar-se com a política agrícola e com o plano nacional de reforma agrária."
+    ]
+   },
+   {
+    "titulo": "Estatuto da Terra: conceitos",
+    "paragrafos": [
+     "**Reforma agrária e política agrícola (Lei 4.504/1964).** O Estatuto da Terra define reforma agrária como o conjunto de medidas que visam promover melhor distribuição da terra, mediante modificações no regime de sua posse e uso, para atender aos princípios da justiça social e ao aumento da produtividade. Política agrícola, por sua vez, é o conjunto de providências de amparo à propriedade da terra, destinadas a orientar, no interesse da economia rural, as atividades agropecuárias. A Constituição trata da política agrícola no art. 187, com planejamento e participação dos setores envolvidos.",
+     "**Imóvel rural, módulo e empresa rural.** Imóvel rural é o prédio rústico de área contínua, qualquer que seja a localização, destinado à exploração extrativa, agrícola, pecuária ou agroindustrial. O módulo rural é a área necessária ao sustento de uma família, variável conforme a região e o tipo de exploração. Abaixo dele está o minifúndio; o latifúndio é o imóvel de grande extensão mantido inexplorado ou explorado de forma deficiente. Empresa rural é o empreendimento que explora econômica e racionalmente o imóvel, com área mínima equivalente ao módulo e aproveitamento conforme padrões fixados."
+    ]
+   },
+   {
+    "titulo": "Terras públicas, devolutas e acesso à terra",
+    "paragrafos": [
+     "**Destinação das terras públicas (art. 188).** A destinação de terras públicas e devolutas deve compatibilizar-se com a política agrícola e com o plano nacional de reforma agrária. A alienação ou concessão, a qualquer título, de terras públicas com área superior a dois mil e quinhentos hectares depende de prévia aprovação do Congresso Nacional, ressalvadas as destinadas à reforma agrária. Lei estadual pode discriminar terras devolutas e destiná-las ao assentamento de agricultores.",
+     "**Acesso à terra.** O Estatuto da Terra assegura a todos a oportunidade de acesso à propriedade da terra, condicionada pela sua função social, e prevê instrumentos como a desapropriação, a tributação progressiva do imóvel improdutivo e a colonização. O imposto territorial rural, de competência da União, tem alíquotas progressivas conforme área e grau de utilização, para desestimular a manutenção de propriedades improdutivas."
+    ]
+   },
+   {
+    "titulo": "Usucapião especial rural",
+    "paragrafos": [
+     "**Requisitos (art. 191 da Constituição).** Adquire a propriedade quem, não sendo proprietário de imóvel rural ou urbano, possua como sua, por cinco anos ininterruptos e sem oposição, área de terra em zona rural não superior a cinquenta hectares, tornando-a produtiva por seu trabalho ou de sua família e tendo nela sua moradia. É a usucapião especial rural, também chamada pro labore, voltada a quem vive da terra.",
+     "**Limites.** Imóveis públicos não podem ser adquiridos por usucapião. O título de domínio e a concessão de uso obtidos por essa via são conferidos ao homem ou à mulher, ou a ambos, independentemente do estado civil. Não se confunde com a usucapião especial urbana, do art. 183, de área até duzentos e cinquenta metros quadrados usada para moradia."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-assistencial",
+  "titulo": "Direito Assistencial e SUAS para concursos",
+  "resumo": "Assistência social na seguridade, LOAS, SUAS e proteções, CRAS e CREAS, BPC e financiamento.",
+  "materia": "direito-assistencial",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Assistência social na seguridade social",
+    "paragrafos": [
+     "**Um dos três pilares.** A seguridade social reúne saúde, previdência e assistência social (art. 194 da Constituição). A saúde é direito de todos e dever do Estado; a previdência é contributiva e de filiação obrigatória; a assistência é prestada a quem dela necessitar, independentemente de contribuição (art. 203). Essa gratuidade é a marca que mais cai em prova.",
+     "**Objetivos constitucionais (art. 203).** Proteção à família, à maternidade, à infância, à adolescência e à velhice; amparo às crianças e adolescentes carentes; promoção da integração ao mercado de trabalho; habilitação e reabilitação de pessoas com deficiência e sua integração à vida comunitária; e a garantia de um salário mínimo mensal à pessoa com deficiência e ao idoso que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida pela família."
+    ]
+   },
+   {
+    "titulo": "LOAS: conceito, princípios e diretrizes",
+    "paragrafos": [
+     "**Lei 8.742/1993.** A Lei Orgânica da Assistência Social define a assistência como direito do cidadão e dever do Estado, política de seguridade social não contributiva que provê os mínimos sociais por meio de conjunto integrado de ações de iniciativa pública e da sociedade. Entre seus objetivos estão a proteção social, a vigilância socioassistencial e a defesa de direitos.",
+     "**Princípios e diretrizes.** São princípios a supremacia do atendimento às necessidades sociais, a universalização dos direitos sociais, o respeito à dignidade do cidadão, a igualdade de direitos no acesso e a divulgação ampla dos benefícios e serviços. As diretrizes, espelhadas no art. 204 da Constituição, são a descentralização político-administrativa, com comando único em cada esfera, a participação da população por meio de organizações representativas e a primazia da responsabilidade do Estado na condução da política."
+    ]
+   },
+   {
+    "titulo": "SUAS: proteções, CRAS e CREAS",
+    "paragrafos": [
+     "**Sistema Único de Assistência Social.** O SUAS, incorporado à LOAS pela Lei 12.435/2011, organiza a gestão compartilhada entre União, Estados, Distrito Federal e Municípios, com cofinanciamento e comando único em cada esfera. A proteção social básica previne situações de risco e fortalece vínculos familiares e comunitários; a especial atende famílias e indivíduos em situação de risco pessoal ou social por violação de direitos, dividindo-se em média e alta complexidade — esta última inclui acolhimento institucional e familiar.",
+     "**CRAS e CREAS.** O Centro de Referência de Assistência Social é a unidade pública estatal de base territorial da proteção básica, porta de entrada do SUAS, onde se oferta o Serviço de Proteção e Atendimento Integral à Família. O Centro de Referência Especializado atende a proteção especial de média complexidade, com o Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos. As equipes de referência e os trabalhadores do SUAS seguem a NOB-RH/SUAS."
+    ]
+   },
+   {
+    "titulo": "Benefício de prestação continuada (BPC)",
+    "paragrafos": [
+     "**Quem tem direito.** O BPC garante um salário mínimo mensal ao idoso com 65 anos ou mais e à pessoa com deficiência de qualquer idade que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida pela família (art. 20 da LOAS). Para a pessoa com deficiência, exige-se impedimento de longo prazo que, em interação com barreiras, obstrua a participação plena na sociedade, nos termos da Lei 13.146/2015, com avaliação biopsicossocial.",
+     "**Critério de renda e natureza.** Considera-se incapaz de prover a manutenção a família cuja renda mensal per capita seja inferior a um quarto do salário mínimo, critério que o Supremo Tribunal Federal, nos RE 567.985 e 580.963, entendeu não ser o único meio de prova da miserabilidade. A lei prevê exclusões no cálculo, como o benefício de até um salário mínimo recebido por idoso ou pessoa com deficiência da mesma família. O BPC não é aposentadoria: não exige contribuição, não gera pensão por morte, não pode ser acumulado com outro benefício da seguridade, salvo assistência médica e pensões especiais de natureza indenizatória, e passa por revisão periódica. A inscrição no Cadastro Único é requisito para concessão e manutenção."
+    ]
+   },
+   {
+    "titulo": "Benefícios eventuais, serviços e entidades",
+    "paragrafos": [
+     "**Benefícios eventuais e serviços.** Os benefícios eventuais (art. 22 da LOAS) atendem situações de vulnerabilidade temporária, como nascimento, morte, calamidade pública e outras contingências, conforme regulamentação dos entes. Serviços, programas e projetos são as atividades continuadas voltadas à melhoria de vida da população, como o serviço de convivência e fortalecimento de vínculos e os programas de transferência de renda, a exemplo do Bolsa Família, recriado pela Lei 14.601/2023.",
+     "**Entidades e CEBAS.** Entidades e organizações de assistência social são as sem fins lucrativos que prestam atendimento, assessoramento ou defesa e garantia de direitos, devendo inscrever-se nos conselhos municipais ou distrital. A certificação de entidade beneficente (CEBAS), regulada pela Lei Complementar 187/2021, é requisito para a imunidade de contribuições sociais prevista no art. 195, § 7º, da Constituição."
+    ]
+   },
+   {
+    "titulo": "Financiamento, conselhos e vigilância",
+    "paragrafos": [
+     "**Financiamento.** A assistência social é financiada com recursos do orçamento da seguridade social e de outras fontes, por meio dos fundos de assistência social — no plano federal, o Fundo Nacional de Assistência Social — com repasses fundo a fundo e cofinanciamento das três esferas, conforme critérios dos conselhos.",
+     "**Controle social e vigilância.** Os conselhos de assistência social, nos três níveis, são instâncias deliberativas do SUAS, com composição paritária entre governo e sociedade civil, e as conferências avaliam a política e definem diretrizes. A vigilância socioassistencial produz e sistematiza informações sobre situações de vulnerabilidade e risco nos territórios, para orientar o planejamento das ações."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-bancario",
+  "titulo": "Direito Bancário para concursos",
+  "resumo": "Sistema Financeiro Nacional, Banco Central e CVM, sigilo bancário, FGC, títulos de crédito e serviços bancários.",
+  "materia": "direito-bancario",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Sistema Financeiro Nacional e seus órgãos",
+    "paragrafos": [
+     "**Estrutura.** O Sistema Financeiro Nacional, regulado pela Lei 4.595/1964 e pelo art. 192 da Constituição, é constituído pelo Conselho Monetário Nacional, pelo Banco Central do Brasil, pela Comissão de Valores Mobiliários, pelas instituições financeiras públicas e privadas e pelas demais instituições autorizadas. O CMN é o órgão normativo máximo: formula a política da moeda e do crédito, disciplina o crédito e as operações cambiais e regula a constituição e o funcionamento das instituições.",
+     "**Banco Central e CVM.** O Banco Central executa a política monetária, emite moeda, fiscaliza as instituições financeiras e administra as reservas internacionais; desde a Lei Complementar 179/2021, tem autonomia formal, com objetivo fundamental de assegurar a estabilidade de preços e mandatos fixos e não coincidentes para sua diretoria, no regime de metas de inflação definidas pelo CMN. A CVM, criada pela Lei 6.385/1976, regula e fiscaliza o mercado de valores mobiliários — ações, debêntures e fundos de investimento."
+    ]
+   },
+   {
+    "titulo": "Sigilo bancário, lavagem de dinheiro e crimes financeiros",
+    "paragrafos": [
+     "**Sigilo e suas exceções.** A Lei Complementar 105/2001 impõe sigilo às operações e serviços das instituições financeiras, que só pode ser afastado nas hipóteses legais, como por ordem judicial, por comissões parlamentares de inquérito e pelo compartilhamento com autoridades fiscais para fins tributários, cuja constitucionalidade foi reconhecida pelo STF no RE 601.314. A quebra indevida gera responsabilidade civil, administrativa e penal.",
+     "**Prevenção à lavagem e crimes contra o SFN.** A Lei 9.613/1998 obriga instituições financeiras e outros setores a identificar clientes, manter registros e comunicar operações suspeitas ao Conselho de Controle de Atividades Financeiras, o COAF, unidade de inteligência financeira. A Lei 7.492/1986 define os crimes contra o sistema financeiro nacional, como gerir fraudulentamente instituição financeira e promover a evasão de divisas, que é enviar moeda ou valores ao exterior sem autorização legal."
+    ]
+   },
+   {
+    "titulo": "Proteção do cliente bancário",
+    "paragrafos": [
+     "**Fundo Garantidor de Créditos.** O FGC, entidade privada mantida pelas instituições associadas, garante depósitos e investimentos como poupança, CDB e LCI até o limite regulamentar por pessoa e por instituição, com teto global por período, em caso de intervenção, liquidação ou falência da instituição. Não cobre fundos de investimento nem ações, cujo risco é do investidor.",
+     "**Consumidor e responsabilidade.** O Código de Defesa do Consumidor aplica-se às instituições financeiras (Súmula 297 do STJ). A responsabilidade por fraudes e delitos praticados por terceiros no âmbito das operações bancárias é objetiva, por fortuito interno (Súmula 479 do STJ). A capitalização mensal de juros é admitida nos contratos bancários celebrados após a Medida Provisória 2.170-36/2001, desde que expressamente pactuada (Súmulas 539 e 541 do STJ). Serviços essenciais, como fornecimento de cartão de débito e número mínimo de saques e extratos, devem ser oferecidos gratuitamente às pessoas físicas, conforme normas do CMN e do Banco Central."
+    ]
+   },
+   {
+    "titulo": "Títulos de crédito",
+    "paragrafos": [
+     "**Princípios.** Os títulos de crédito, disciplinados nos arts. 887 e seguintes do Código Civil e em leis especiais, incorporam o direito neles mencionado e se regem pela cartularidade, pela literalidade e pela autonomia das obrigações. São exemplos a letra de câmbio, a nota promissória, o cheque e a duplicata.",
+     "**Endosso e aval.** O endosso transfere o título e, em regra, garante o pagamento; o aval é garantia pessoal prestada por terceiro ou por signatário do título, com autonomia em relação à obrigação avalizada. O cheque, regulado pela Lei 7.357/1985, é ordem de pagamento à vista: o prazo de apresentação é de 30 dias, se emitido no lugar do pagamento, ou 60 dias, se em outro lugar do país, e a ação de execução prescreve em seis meses do fim desse prazo."
+    ]
+   },
+   {
+    "titulo": "Instituições e produtos",
+    "paragrafos": [
+     "**Tipos de instituição.** Bancos múltiplos operam com pelo menos duas carteiras, entre comercial, de investimento, de desenvolvimento, de crédito imobiliário e de arrendamento mercantil, sempre incluindo a comercial ou a de investimento. Cooperativas de crédito, reguladas pela Lei Complementar 130/2009, são sociedades de pessoas voltadas aos associados. Instituições de pagamento, da Lei 12.865/2013, viabilizam serviços como o Pix, arranjo de pagamentos instantâneos criado pelo Banco Central, e o Open Finance permite o compartilhamento consentido de dados entre instituições, sob a LGPD.",
+     "**Produtos frequentes.** No crédito consignado, da Lei 10.820/2003, as parcelas são descontadas diretamente da folha de pagamento ou do benefício, o que reduz o risco e os juros. No consórcio, da Lei 11.795/2008, um grupo autofinancia a aquisição de bens ou serviços, com contemplação por sorteio ou lance. No arrendamento mercantil, da Lei 6.099/1974, o arrendador adquire o bem e o cede ao arrendatário, que ao final pode optar pela compra, pela renovação ou pela devolução."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-coletivo",
+  "titulo": "Direito Coletivo do Trabalho para concursos",
+  "resumo": "Liberdade e unicidade sindical, contribuições, greve, negociação coletiva, dissídio coletivo e representação dos trabalhadores.",
+  "materia": "direito-coletivo",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Liberdade sindical e unicidade",
+    "paragrafos": [
+     "**Liberdade com unicidade (art. 8º da Constituição).** É livre a associação profissional ou sindical, vedado ao poder público interferir ou intervir na organização sindical, mas a lei não pode exigir autorização do Estado para a fundação do sindicato, ressalvas o registro no órgão competente. Ao mesmo tempo, vigora a unicidade: é vedada a criação de mais de um sindicato representativo da mesma categoria profissional ou econômica, na mesma base territorial, que não pode ser inferior à área de um município. É o modelo brasileiro, distinto da pluralidade sindical preconizada pela Convenção 87 da OIT, não ratificada pelo Brasil; a Convenção 98, sobre negociação coletiva e proteção contra atos antissindicais, foi ratificada.",
+     "**Defesa da categoria.** Ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas (art. 8º, III), atuando como substituto processual. Ninguém é obrigado a filiar-se ou manter-se filiado, e o aposentado filiado tem direito a votar e ser votado nas organizações sindicais."
+    ]
+   },
+   {
+    "titulo": "Contribuições sindicais",
+    "paragrafos": [
+     "**Três contribuições, três regimes.** A contribuição sindical, prevista nos arts. 578 e 579 da CLT, tornou-se facultativa com a Lei 13.467/2017: só é devida por quem prévia e expressamente a autorizar. A contribuição confederativa, do art. 8º, IV, da Constituição, é fixada em assembleia geral para custear o sistema confederativo, mas só pode ser exigida dos filiados ao sindicato (Súmula Vinculante 40).",
+     "**Contribuição assistencial.** Prevista em convenção ou acordo coletivo para custear as atividades sindicais, o STF, no Tema 935 da repercussão geral, reconheceu sua constitucionalidade mesmo para não sindicalizados, assegurado o direito de oposição. A assembleia geral é o órgão soberano do sindicato, inclusive para fixar contribuições e autorizar a negociação coletiva."
+    ]
+   },
+   {
+    "titulo": "Dirigente sindical e estrutura",
+    "paragrafos": [
+     "**Estabilidade do dirigente.** É vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical até um ano após o fim do mandato, salvo se cometer falta grave devidamente apurada (art. 8º, VIII, da Constituição, e art. 543 da CLT). A garantia alcança titulares e suplentes, dentro dos limites legais de número de dirigentes.",
+     "**Estrutura confederativa.** Sindicatos se organizam em federações, que reúnem sindicatos da mesma categoria ou de atividades similares, e confederações, de âmbito nacional, nos termos dos arts. 534 e 535 da CLT. As centrais sindicais, reconhecidas pela Lei 11.648/2007, representam os trabalhadores em fóruns de discussão de políticas públicas, sem poder de negociação coletiva em nome das categorias. A categoria profissional, base do enquadramento sindical, define-se pela atividade preponderante do empregador, ressalvadas as categorias diferenciadas (art. 511 da CLT)."
+    ]
+   },
+   {
+    "titulo": "Direito de greve",
+    "paragrafos": [
+     "**Greve na Constituição e na lei.** O art. 9º da Constituição assegura o direito de greve, cabendo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender; abusos sujeitam os responsáveis às penas da lei. A Lei 7.783/1989 exige, em regra, frustração da negociação, assembleia que delibere sobre a paralisação e comunicação prévia aos empregadores e usuários: 48 horas, e 72 horas nos serviços essenciais.",
+     "**Serviços essenciais e limites.** São essenciais, entre outros, tratamento e abastecimento de água, energia elétrica, gás e combustíveis, assistência médica e hospitalar, transporte coletivo e telecomunicações. Neles, deve ser mantido o atendimento das necessidades inadiáveis da comunidade, sob pena de a Justiça do Trabalho determinar a prestação dos serviços. O lockout, paralisação patronal para frustrar negociação ou dificultar o atendimento de reivindicações, é vedado (art. 17). Durante a greve, o contrato de trabalho fica suspenso e o pagamento dos dias parados depende de acordo, convenção, sentença normativa ou decisão judicial. Piquetes pacíficos são permitidos, mas a Justiça do Trabalho não pode, por interdito proibitório, esvaziar o exercício do direito de greve (Súmula Vinculante 23)."
+    ]
+   },
+   {
+    "titulo": "Negociação coletiva e dissídio",
+    "paragrafos": [
+     "**Convenção e acordo.** Convenção coletiva é o pacto entre sindicatos de empregados e de empregadores; acordo coletivo, entre sindicato de empregados e uma ou mais empresas (art. 611 da CLT). A reforma trabalhista introduziu o negociado sobre o legislado: o art. 611-A lista temas em que a negociação prevalece sobre a lei, como jornada e banco de horas, enquanto o art. 611-B protege direitos indisponíveis, como salário mínimo, FGTS e normas de saúde e segurança. O STF, no Tema 1.046, validou a prevalência do negociado, desde que respeitados os direitos absolutamente indisponíveis. É vedada a ultratividade: as cláusulas não se incorporam ao contrato após o fim da vigência do instrumento (art. 614, § 3º).",
+     "**Dissídio coletivo e representação.** Frustrada a negociação, as partes podem eleger árbitros ou, de comum acordo, ajuizar dissídio coletivo na Justiça do Trabalho (art. 114, § 2º, da Constituição); o Ministério Público do Trabalho pode ajuizá-lo em caso de greve em atividade essencial com possibilidade de lesão ao interesse público. Nas empresas com mais de duzentos empregados, é assegurada a eleição de um representante dos trabalhadores para promover-lhes o entendimento direto com os empregadores (art. 11 da Constituição e arts. 510-A a 510-D da CLT), sem que essa comissão substitua o sindicato."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-internacional",
+  "titulo": "Direito Internacional para concursos",
+  "resumo": "Fontes e tratados, incorporação e hierarquia no Brasil, nacionalidade, extradição, imunidades e organizações internacionais.",
+  "materia": "direito-internacional",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Fontes do Direito Internacional",
+    "paragrafos": [
+     "**Art. 38 do Estatuto da Corte Internacional de Justiça.** São fontes os tratados internacionais, o costume internacional, os princípios gerais de direito reconhecidos pelas nações civilizadas e, como meios auxiliares de determinação das regras, as decisões judiciárias e a doutrina dos publicistas mais qualificados. O costume exige dois elementos: a prática geral e consistente dos Estados e a convicção de que ela é juridicamente obrigatória, a opinio juris.",
+     "**Jus cogens.** São normas imperativas de direito internacional geral, aceitas e reconhecidas pela comunidade internacional como um todo, das quais nenhuma derrogação é permitida e que só podem ser modificadas por norma posterior da mesma natureza (art. 53 da Convenção de Viena sobre o Direito dos Tratados). A proibição do genocídio, da escravidão e da tortura são exemplos clássicos; tratado que conflite com norma de jus cogens é nulo."
+    ]
+   },
+   {
+    "titulo": "Tratados: celebração, reservas e incorporação",
+    "paragrafos": [
+     "**Convenção de Viena de 1969.** Promulgada no Brasil pelo Decreto 7.030/2009, consagra o pacta sunt servanda: todo tratado em vigor obriga as partes e deve ser cumprido de boa-fé, e nenhum Estado pode invocar disposições de seu direito interno para justificar o descumprimento. Reservas são declarações unilaterais que excluem ou modificam o efeito jurídico de certas disposições, admitidas salvo se proibidas pelo tratado ou incompatíveis com seu objeto e finalidade.",
+     "**Incorporação no Brasil.** Compete ao Presidente da República celebrar tratados, sujeitos a referendo do Congresso Nacional (arts. 84, VIII, e 49, I, da Constituição). Aprovado o texto por decreto legislativo, o tratado é ratificado e depois promulgado por decreto presidencial, quando passa a vigorar internamente. Quanto à hierarquia, os tratados de direitos humanos aprovados pelo rito das emendas constitucionais equivalem a elas (art. 5º, § 3º); os demais tratados de direitos humanos têm status supralegal, acima das leis e abaixo da Constituição, conforme o STF no RE 466.343; os tratados comuns têm força de lei ordinária."
+    ]
+   },
+   {
+    "titulo": "Princípios, nacionalidade e estrangeiros",
+    "paragrafos": [
+     "**Relações internacionais do Brasil (art. 4º).** Independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre os Estados, defesa da paz, solução pacífica dos conflitos, repúdio ao terrorismo e ao racismo, cooperação entre os povos para o progresso da humanidade e concessão de asilo político. O parágrafo único manda buscar a integração econômica, política, social e cultural dos povos da América Latina.",
+     "**Nacionalidade e saída compulsória.** São brasileiros natos, entre outros, os nascidos no Brasil, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país, e os nascidos no estrangeiro de pai ou mãe brasileiros nas hipóteses do art. 12, I. Nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum praticado antes da naturalização ou de comprovado envolvimento em tráfico de drogas; não será concedida extradição de estrangeiro por crime político ou de opinião. Asilo político e refúgio não se confundem: o refúgio, regulado pela Lei 9.474/1997, protege quem sofre perseguição por raça, religião, nacionalidade, grupo social ou opiniões políticas. A Lei de Migração (Lei 13.445/2017) disciplina deportação, expulsão e extradição, institutos distintos de retirada do estrangeiro."
+    ]
+   },
+   {
+    "titulo": "Imunidades e responsabilidade do Estado",
+    "paragrafos": [
+     "**Imunidade diplomática.** A Convenção de Viena sobre Relações Diplomáticas, promulgada pelo Decreto 56.435/1965, garante a inviolabilidade pessoal do agente diplomático e a imunidade de jurisdição penal do Estado acreditante, além da inviolabilidade dos locais da missão. A imunidade não é impunidade: o Estado de origem pode renunciar a ela ou julgar o agente, e o Estado acreditado pode declarar o diplomata persona non grata.",
+     "**Imunidade do Estado estrangeiro e responsabilidade.** Distinguem-se atos de império, cobertos por imunidade de jurisdição, de atos de gestão, de natureza privada ou comercial, em que a imunidade é relativizada pela jurisprudência. A responsabilidade internacional do Estado nasce de ato ilícito internacional atribuível a ele, gerando deveres de cessação e reparação, conforme os Artigos da Comissão de Direito Internacional de 2001. A proteção diplomática é o exercício, pelo Estado de nacionalidade, da reclamação em favor de seu nacional lesado no exterior, após o esgotamento dos recursos internos."
+    ]
+   },
+   {
+    "titulo": "Organizações e tribunais internacionais",
+    "paragrafos": [
+     "**ONU e sistema interamericano.** O Conselho de Segurança da ONU, com quinze membros, cinco deles permanentes com poder de veto, é o órgão responsável pela manutenção da paz e da segurança internacionais, podendo adotar medidas coercitivas com base no Capítulo VII da Carta. No sistema interamericano, a Comissão e a Corte Interamericana de Direitos Humanos fiscalizam o cumprimento do Pacto de San José da Costa Rica, promulgado pelo Decreto 678/1992, e o Brasil reconheceu a jurisdição contenciosa da Corte.",
+     "**Tribunal Penal Internacional e Mercosul.** O Estatuto de Roma, promulgado pelo Decreto 4.388/2002, criou o TPI para julgar indivíduos por genocídio, crimes contra a humanidade, crimes de guerra e agressão, de forma complementar às jurisdições nacionais; a Constituição, no art. 5º, § 4º, prevê a submissão do Brasil à sua jurisdição. O Mercosul, criado pelo Tratado de Assunção de 1991 e dotado de personalidade jurídica pelo Protocolo de Ouro Preto de 1994, é bloco de integração econômica da América do Sul. No direito do mar, a Convenção de Montego Bay define mar territorial de até 12 milhas náuticas e zona econômica exclusiva de até 200 milhas."
+    ]
+   },
+   {
+    "titulo": "Direito internacional privado",
+    "paragrafos": [
+     "**LINDB.** A Lei de Introdução às Normas do Direito Brasileiro traz as regras de conexão: a lei do país em que a pessoa é domiciliada determina as regras sobre começo e fim da personalidade, nome, capacidade e direitos de família (art. 7º); as obrigações regem-se pela lei do país em que se constituíram (art. 9º); e a autoridade judiciária brasileira é competente quando o réu for domiciliado no Brasil ou aqui tiver de ser cumprida a obrigação (art. 12). Declarações de vontade e atos que ofendam a soberania nacional, a ordem pública e os bons costumes não têm eficácia no Brasil (art. 17)."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direitos-coletivos",
+  "titulo": "Direitos Coletivos e Tutela Coletiva para concursos",
+  "resumo": "Interesses difusos, coletivos e individuais homogêneos, ação civil pública, ação popular e coisa julgada coletiva.",
+  "materia": "direitos-coletivos",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "As três categorias do art. 81 do CDC",
+    "paragrafos": [
+     "**Difusos e coletivos stricto sensu.** Interesses ou direitos difusos são os transindividuais, de natureza indivisível, de que são titulares pessoas indeterminadas e ligadas por circunstâncias de fato, como o meio ambiente equilibrado. Coletivos em sentido estrito são os transindividuais, de natureza indivisível, de que seja titular grupo, categoria ou classe de pessoas ligadas entre si ou com a parte contrária por uma relação jurídica base, como os alunos de uma mesma escola em relação à instituição.",
+     "**Individuais homogêneos.** São os decorrentes de origem comum, divisíveis e de titulares determináveis, como consumidores lesados pelo mesmo produto defeituoso. A distinção importa porque define legitimidade, coisa julgada e forma de reparação: nos difusos e coletivos, a tutela é indivisível; nos homogêneos, há condenação genérica seguida de liquidação e execução individuais."
+    ]
+   },
+   {
+    "titulo": "Ação civil pública: objeto e legitimados",
+    "paragrafos": [
+     "**Objeto.** A Lei 7.347/1985 disciplina a ação civil pública de responsabilidade por danos morais e patrimoniais causados ao meio ambiente, ao consumidor, a bens e direitos de valor artístico, estético, histórico, turístico e paisagístico, a qualquer outro interesse difuso ou coletivo, por infração da ordem econômica e urbanística e ao patrimônio público e social. A Constituição atribui ao Ministério Público a função de promover o inquérito civil e a ação civil pública para proteger o patrimônio público e social, o meio ambiente e outros interesses difusos e coletivos (art. 129, III).",
+     "**Legitimados.** Podem propor a ação o Ministério Público, a Defensoria Pública, a União, os Estados, o Distrito Federal, os Municípios, autarquias, empresas públicas, fundações e sociedades de economia mista, além de associações constituídas há pelo menos um ano e que incluam, entre suas finalidades institucionais, a defesa dos interesses tutelados — requisitos que o juiz pode dispensar quando haja manifesto interesse social. A legitimidade da Defensoria foi confirmada pelo STF na ADI 3.943. Se a associação desistir ou abandonar a ação, o Ministério Público ou outro legitimado assumirá a titularidade."
+    ]
+   },
+   {
+    "titulo": "Outros instrumentos coletivos",
+    "paragrafos": [
+     "**Ação popular e mandado de segurança coletivo.** Qualquer cidadão é parte legítima para propor ação popular que vise anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando isento de custas e do ônus da sucumbência, salvo comprovada má-fé (art. 5º, LXXIII, da Constituição, e Lei 4.717/1965). O mandado de segurança coletivo pode ser impetrado por partido político com representação no Congresso Nacional, organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados (art. 5º, LXX).",
+     "**Inquérito civil e termo de ajustamento.** O inquérito civil, presidido pelo Ministério Público, apura fatos para fundamentar a ação civil pública. Os órgãos públicos legitimados podem tomar dos interessados compromisso de ajustamento de conduta às exigências legais, com eficácia de título executivo extrajudicial, o conhecido TAC."
+    ]
+   },
+   {
+    "titulo": "Coisa julgada e reparação coletiva",
+    "paragrafos": [
+     "**Regime do CDC.** A sentença faz coisa julgada erga omnes nos interesses difusos e ultra partes, limitada ao grupo, nos coletivos, salvo se o pedido for julgado improcedente por insuficiência de provas, caso em que qualquer legitimado pode propor nova ação com nova prova. Nos individuais homogêneos, a coisa julgada é erga omnes apenas em caso de procedência, para beneficiar todas as vítimas e sucessores, que então liquidam e executam individualmente a sentença genérica.",
+     "**Limites territoriais e fluid recovery.** O STF, no Tema 1.075, declarou inconstitucional a limitação territorial da eficácia da sentença em ação civil pública prevista no art. 16 da Lei 7.347/1985. Se, decorrido um ano da condenação genérica, não houver habilitações individuais em número compatível com a gravidade do dano, os legitimados podem promover a liquidação e a execução da indenização devida, revertendo o valor ao Fundo de Defesa de Direitos Difusos, que também recebe as condenações por danos a interesses difusos."
+    ]
+   },
+   {
+    "titulo": "Questões processuais da tutela coletiva",
+    "paragrafos": [
+     "**Competência, custas e prova.** A ação civil pública é proposta no foro do local onde ocorrer o dano, cujo juízo tem competência funcional; nas ações coletivas de consumo, o CDC fixa foros conforme a extensão do dano. Não há adiantamento de custas, emolumentos, honorários periciais ou outras despesas, e a associação autora só é condenada em honorários e custas em caso de comprovada má-fé (art. 18 da Lei 7.347/1985; Súmula 472 do STJ). No processo coletivo consumerista, é cabível a inversão do ônus da prova, e o STJ admite sua aplicação também em ação civil pública ambiental (Súmula 618).",
+     "**Dano moral coletivo e obrigação de fazer.** A jurisprudência reconhece o dano moral coletivo quando a lesão a interesse difuso ou coletivo atinge valores fundamentais da sociedade, com indenização revertida a fundo. A ação pode ter por objeto condenação em dinheiro ou o cumprimento de obrigação de fazer ou não fazer, sob pena de multa diária, inclusive em tutela de urgência. O Ministério Público tem legitimidade para defender direitos individuais homogêneos quando houver relevância social (Súmula 643 do STF), e leis especiais reforçam a tutela de grupos vulneráveis, como pessoas com deficiência, crianças e adolescentes e idosos."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "etica-profissional",
+  "titulo": "Ética Profissional para concursos",
+  "resumo": "Conceitos de ética e moral, código de ética do servidor, Lei 8.112/1990, improbidade, conflito de interesses e integridade.",
+  "materia": "etica-profissional",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Conceitos fundamentais",
+    "paragrafos": [
+     "**Ética, moral e deontologia.** Moral é o conjunto de costumes, valores e normas de conduta vigentes em um grupo ou sociedade. Ética é a reflexão crítica e fundamentada sobre esses valores e condutas; nos códigos profissionais, traduz-se em deveres exigíveis. Deontologia é o estudo dos deveres profissionais. Entre as teorias clássicas, a ética das virtudes de Aristóteles valoriza o caráter e os hábitos; Kant funda a moral no dever e no imperativo categórico, tratando as pessoas sempre também como fins; o utilitarismo de Bentham e Mill avalia a correção moral pelas consequências e pelo bem-estar do maior número.",
+     "**Virtudes profissionais.** Honestidade, competência, diligência, prudência, lealdade e respeito a clientes, colegas e sociedade orientam o exercício de qualquer profissão, com vedação à concorrência desleal. A responsabilidade social amplia o olhar para os impactos das decisões sobre empregados, comunidade, meio ambiente e demais partes interessadas, além do simples cumprimento das obrigações legais."
+    ]
+   },
+   {
+    "titulo": "Ética na Administração Pública",
+    "paragrafos": [
+     "**Princípios constitucionais.** O art. 37, caput, da Constituição submete a Administração direta e indireta aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência. A moralidade administrativa exige honestidade, boa-fé, lealdade e probidade, além da conformidade formal com a lei: ato formalmente legal, mas desviado de sua finalidade ou voltado a interesse pessoal, viola o princípio.",
+     "**Nepotismo e transparência.** A Súmula Vinculante 13 do STF veda a nomeação de cônjuge, companheiro ou parente até o terceiro grau para cargo em comissão, de confiança ou função gratificada, inclusive nas designações recíprocas; cargos efetivos providos por concurso não são alcançados. A publicidade é a regra e o sigilo, a exceção, conforme a Lei de Acesso à Informação (Lei 12.527/2011), e a accountability combina prestação de contas e controle interno, externo e social."
+    ]
+   },
+   {
+    "titulo": "Código de Ética do servidor federal (Decreto 1.171/1994)",
+    "paragrafos": [
+     "**Regras deontológicas e deveres.** Dignidade, decoro, zelo, eficácia e consciência dos princípios morais são primados do servidor, dentro e fora do cargo, pois seus atos repercutem na confiança da sociedade. São deveres fundamentais desempenhar a tempo as atribuições, exercer a função com rapidez, perfeição e rendimento, manter-se atualizado, tratar os usuários com urbanidade e zelar pelo patrimônio público e pela economia do material.",
+     "**Vedações e comissões de ética.** É vedado usar o cargo para favorecimento, receber vantagens, gratificações ou doações em razão da função, valer-se de informações privilegiadas, prejudicar a reputação de colegas, retirar documentos sem autorização e exercer atividade incompatível com o cargo. As comissões de ética orientam e aconselham sobre ética profissional e aplicam a pena de censura, sem prejuízo das sanções administrativas, civis ou penais. Não confunda: censura é pena ética; advertência, suspensão e demissão são penalidades disciplinares."
+    ]
+   },
+   {
+    "titulo": "Lei 8.112/1990: deveres, proibições e penalidades",
+    "paragrafos": [
+     "**Deveres e proibições.** O art. 116 impõe zelo e dedicação, lealdade às instituições, observância das normas, cumprimento de ordens superiores, exceto as manifestamente ilegais, atendimento com presteza, sigilo sobre assuntos da repartição e conduta compatível com a moralidade administrativa. O art. 117 proíbe, entre outras condutas, valer-se do cargo para proveito pessoal, receber propina, comissão, presente ou vantagem, atuar como procurador junto a repartições, salvo exceções legais, exercer atividade incompatível com o cargo e proceder de forma desidiosa.",
+     "**Penalidades (art. 127).** Advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e destituição de função comissionada, aplicadas conforme a natureza e a gravidade da infração, os danos causados e os antecedentes do servidor, sempre com contraditório e ampla defesa no processo administrativo disciplinar."
+    ]
+   },
+   {
+    "titulo": "Probidade, conflito de interesses e integridade",
+    "paragrafos": [
+     "**Improbidade administrativa.** A Lei 8.429/1992, reformada pela Lei 14.230/2021, pune atos de enriquecimento ilícito, de lesão ao erário e contra os princípios da Administração, este último com rol taxativo. Após a reforma, exige-se dolo: mera culpa ou irregularidade formal não configura improbidade. As sanções incluem perda dos bens acrescidos ilicitamente, ressarcimento, multa, suspensão dos direitos políticos e proibição de contratar com o poder público, conforme a modalidade.",
+     "**Conflito de interesses e Lei Anticorrupção.** A Lei 12.813/2013 define situações de conflito, como prestar serviço a quem tenha interesse em decisão do agente público e divulgar informação privilegiada, e permite consulta prévia à Comissão de Ética Pública ou à Controladoria-Geral da União. A Lei 12.846/2013 prevê responsabilidade objetiva, administrativa e civil, de pessoas jurídicas por atos contra a Administração; a existência de programa de integridade efetivo é considerada na dosimetria das sanções, sem excluir automaticamente a punição. Princípios como probidade, transparência, planejamento e segregação de funções também regem as licitações (Lei 14.133/2021) e o processo administrativo (Lei 9.784/1999)."
+    ]
+   },
+   {
+    "titulo": "Sigilo, publicidade profissional e assédio",
+    "paragrafos": [
+     "**Sigilo e publicidade.** O sigilo profissional protege fatos conhecidos no exercício da profissão, ressalvadas hipóteses legais e excepcionais dos códigos de ética, como justa causa e defesa própria; na advocacia, sua inviolabilidade é direito do advogado (Lei 8.906/1994). A publicidade profissional deve ser informativa, discreta e verdadeira, vedadas mercantilização, captação indevida de clientela, sensacionalismo e promessa de resultado garantido.",
+     "**Assédio moral.** É a exposição reiterada a humilhações e constrangimentos que atentam contra a dignidade e degradam o ambiente de trabalho. Não se confunde com cobrança legítima de metas, avaliação objetiva de desempenho ou exercício regular do poder disciplinar, desde que respeitosos e proporcionais."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "fisica",
+  "titulo": "Física para concursos",
+  "resumo": "Cinemática, dinâmica, energia, hidrostática, termologia, ondas, óptica, eletricidade e radioatividade.",
+  "materia": "fisica",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Cinemática",
+    "paragrafos": [
+     "**Velocidade e aceleração médias.** Velocidade média é a razão entre o deslocamento e o intervalo de tempo, v = Δs/Δt; para converter km/h em m/s, divide-se por 3,6. Aceleração média é a variação da velocidade no tempo, a = Δv/Δt. Em movimento uniformemente variado, valem v = v0 + at e s = s0 + v0t + at²/2.",
+     "**Queda livre e movimento circular.** Desprezada a resistência do ar, a queda livre é um movimento uniformemente acelerado com aceleração g: h = gt²/2 e v = gt. No movimento circular uniforme, a velocidade muda de direção e surge a aceleração centrípeta, acp = v²/R, dirigida ao centro da trajetória."
+    ]
+   },
+   {
+    "titulo": "Dinâmica: leis de Newton",
+    "paragrafos": [
+     "**Segunda lei e peso.** A força resultante é o produto da massa pela aceleração, F = ma: dobrar a massa com a mesma força reduz a aceleração à metade. O peso é a força gravitacional sobre o corpo, P = mg; massa se mede em quilogramas e peso, em newtons — confundi-los é erro clássico de prova. Pela primeira lei, corpo sem força resultante mantém repouso ou movimento retilíneo uniforme; pela terceira, ação e reação têm mesmo módulo, mesma direção e sentidos opostos, atuando em corpos diferentes.",
+     "**Atrito.** A força de atrito cinético é fat = μN, em que N é a força normal; em superfície horizontal sem outras forças verticais, N = mg. O atrito estático tem valor variável até o máximo μeN e é ele que, por exemplo, permite caminhar e faz o carro acelerar sem derrapar."
+    ]
+   },
+   {
+    "titulo": "Trabalho, energia, potência e quantidade de movimento",
+    "paragrafos": [
+     "**Trabalho e energia cinética.** O trabalho de força constante é τ = F·d·cosθ, nulo quando a força é perpendicular ao deslocamento. A energia cinética é Ec = mv²/2: dobrar a velocidade quadruplica a energia. O teorema trabalho-energia afirma que o trabalho da força resultante iguala a variação da energia cinética.",
+     "**Energia potencial e potência.** A energia potencial gravitacional é Ep = mgh, medida em relação a um nível de referência. Sem atrito, a energia mecânica, soma da cinética com a potencial, conserva-se. Potência média é a rapidez com que o trabalho é realizado, P = τ/Δt, medida em watts.",
+     "**Conservação do momento.** A quantidade de movimento é Q = mv, grandeza vetorial. Sem forças externas relevantes, o momento total de um sistema conserva-se nas colisões, mesmo quando a energia cinética não se conserva. No choque perfeitamente inelástico, os corpos seguem juntos após a colisão e a perda de energia cinética é máxima; no elástico ideal, conservam-se momento e energia cinética."
+    ]
+   },
+   {
+    "titulo": "Gravitação e hidrostática",
+    "paragrafos": [
+     "**Gravitação universal.** A força gravitacional entre dois corpos é diretamente proporcional ao produto das massas e inversamente proporcional ao quadrado da distância: dobrar a distância reduz a força a um quarto. É essa lei que explica órbitas e a variação de g com a altitude.",
+     "**Pressão e empuxo.** Pressão é força por unidade de área, p = F/A, e a pressão hidrostática cresce com a profundidade. Pelo princípio de Arquimedes, o empuxo sobre um corpo imerso iguala o peso do fluido deslocado; o corpo flutua quando o empuxo equilibra seu peso."
+    ]
+   },
+   {
+    "titulo": "Termologia, ondas e óptica",
+    "paragrafos": [
+     "**Calor e gases.** O calor sensível, que altera a temperatura sem mudar o estado físico, é Q = mcΔT. Em transformação isotérmica de gás ideal, temperatura constante implica PV constante: dobrar o volume reduz a pressão à metade. Na adiabática não há troca de calor; na isobárica, a pressão é constante.",
+     "**Ondas e luz.** A velocidade de propagação da onda é v = λf, produto do comprimento de onda pela frequência. O espelho plano forma imagem virtual, direita e do mesmo tamanho do objeto. Na refração do ar para a água, a luz desacelera e o raio aproxima-se da normal; da água para o ar ocorre o afastamento, fenômeno por trás da reflexão total e das fibras ópticas."
+    ]
+   },
+   {
+    "titulo": "Eletricidade e radioatividade",
+    "paragrafos": [
+     "**Circuitos.** A primeira lei de Ohm relaciona tensão, resistência e corrente, V = Ri. A potência elétrica dissipada é P = Vi, também escrita como Ri² ou V²/R. Resistores em série somam-se; em paralelo, somam-se os inversos, 1/Req = 1/R1 + 1/R2, e a resistência equivalente fica menor que a menor delas. Em série a corrente é a mesma; em paralelo, a tensão é a mesma.",
+     "**Meia-vida.** É o tempo necessário para que reste metade de uma amostra radioativa. Após n meias-vidas, resta (1/2)^n da quantidade inicial: depois de três meias-vidas, um oitavo. O decaimento é exponencial e independe de temperatura e pressão nas condições usuais."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "geografia",
+  "titulo": "Geografia para concursos",
+  "resumo": "Cartografia, dinâmica da Terra, clima e biomas brasileiros, população, urbanização, economia e geopolítica.",
+  "materia": "geografia",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Cartografia e dinâmica da Terra",
+    "paragrafos": [
+     "**Coordenadas, escala e fusos.** Latitude mede-se a partir do Equador, para norte ou sul; longitude, a partir do meridiano de Greenwich, para leste ou oeste. Na escala 1:N, a distância real é a distância no mapa multiplicada por N, com atenção à conversão de centímetros para metros e quilômetros. Como a Terra gira 15° por hora, cada fuso de 15° corresponde a uma hora: a leste, a hora é adiantada; a oeste, atrasada.",
+     "**Projeções.** Nenhuma projeção plana preserva ao mesmo tempo forma, área e distância. A de Mercator é conforme, preserva ângulos e a forma local, útil à navegação, mas deforma muito as áreas em altas latitudes. Projeções equivalentes preservam as áreas deformando as formas. A escolha depende da finalidade do mapa.",
+     "**Placas tectônicas.** Limites convergentes geram fossas oceânicas, vulcanismo e cadeias montanhosas; limites divergentes geram dorsais oceânicas e afastamento dos continentes; limites transformantes produzem falhas e terremotos. O Brasil está no interior da placa Sul-Americana, sobre estruturas geológicas antigas e muito erodidas, o que explica a predominância de planaltos e depressões e a ausência de dobramentos modernos e de vulcanismo ativo."
+    ]
+   },
+   {
+    "titulo": "Clima e massas de ar",
+    "paragrafos": [
+     "**Massas de ar sobre o Brasil.** A massa equatorial continental, quente e úmida, forma-se sobre a Amazônia e influencia grande parte do país no verão. A massa polar atlântica, fria e úmida, avança pelo Sul e Sudeste, sobretudo no inverno, provocando quedas bruscas de temperatura. A massa tropical atlântica, quente e úmida, atua no litoral leste.",
+     "**Semiárido nordestino.** A irregularidade das chuvas no sertão liga-se à variabilidade da Zona de Convergência Intertropical, faixa de baixa pressão que migra conforme as estações. Quando ela não desce o suficiente sobre o Nordeste, instala-se a seca. O problema central é menos a média de chuva e mais sua concentração e irregularidade, somadas à alta evaporação."
+    ]
+   },
+   {
+    "titulo": "Hidrografia, biomas e Amazônia",
+    "paragrafos": [
+     "**Rios e bacias.** O São Francisco nasce em Minas Gerais, atravessa o semiárido e deságua no Atlântico, com grande aproveitamento hidrelétrico e papel na integração regional. A bacia Amazônica é a maior do mundo em vazão, e a do Paraná concentra importante geração de energia. Bacias hidrográficas são unidades naturais de planejamento, pois integram relevo, clima, vegetação e uso da água.",
+     "**Biomas e rios voadores.** Hotspots de biodiversidade combinam alta diversidade e endemismo com forte ameaça, caso do Cerrado sob expansão agropecuária e da Mata Atlântica. Os rios voadores são fluxos atmosféricos de vapor d'água gerados pela evapotranspiração da floresta amazônica, importantes para as chuvas do Centro-Oeste, Sudeste e Sul. Desmatar a Amazônia, portanto, afeta o regime de chuvas de regiões distantes."
+    ]
+   },
+   {
+    "titulo": "População e urbanização",
+    "paragrafos": [
+     "**Transição demográfica.** Primeiro cai a mortalidade, com saneamento, vacinas e medicina, acelerando o crescimento vegetativo; depois cai a fecundidade e o crescimento desacelera. A pirâmide etária brasileira mostra base mais estreita e topo mais largo, sinais de baixa natalidade e envelhecimento populacional, com impactos sobre previdência, saúde e mercado de trabalho.",
+     "**Urbanização e problemas urbanos.** O Brasil é majoritariamente urbano, com metrópoles que concentram serviços, empregos e também moradia precária. Conurbação é a integração física das manchas urbanas de municípios vizinhos. A segregação socioespacial concentra população de baixa renda em periferias com menos infraestrutura, transporte longo e maior exposição a riscos como enchentes e deslizamentos."
+    ]
+   },
+   {
+    "titulo": "Economia brasileira e regionalização",
+    "paragrafos": [
+     "**Agropecuária, indústria e energia.** A soja expandiu-se com mecanização e mercado externo pelo Centro-Oeste e pelo Matopiba, fronteira que reúne Maranhão, Tocantins, Piauí e Bahia. A indústria, historicamente concentrada no Sudeste, desconcentrou-se relativamente por incentivos fiscais e custos menores em outras regiões. A matriz elétrica é predominantemente renovável, com hidrelétricas e crescimento de eólica e solar; nas cargas, o predomínio rodoviário eleva custos e emissões para granéis em longas distâncias, frente a ferrovia e hidrovia.",
+     "**Regionalização e blocos.** Na divisão regional do IBGE, o Maranhão pertence ao Nordeste, e o Tocantins, ao Norte. Quanto à integração econômica, a zona de livre comércio elimina tarifas internas; a união aduaneira acrescenta tarifa externa comum; o mercado comum inclui ainda livre circulação de pessoas, serviços e capitais. A globalização desterritorializa processos econômicos e culturais sem eliminar os Estados nacionais."
+    ]
+   },
+   {
+    "titulo": "Ambiente, solos e oceanos",
+    "paragrafos": [
+     "**Solos, erosão e efeito estufa.** Sem cobertura vegetal, encostas sofrem mais erosão pelo escoamento superficial, com perda de solo fértil e assoreamento de rios. O dióxido de carbono e outros gases intensificam o efeito estufa ao absorver a radiação infravermelha emitida pela superfície, elevando a temperatura média do planeta.",
+     "**Correntes marítimas.** A corrente do Brasil é quente e segue para o sul ao longo da costa, influenciando o clima do litoral leste e sul. Correntes frias, como a de Humboldt no Pacífico sul-americano, favorecem a pesca pela ressurgência de nutrientes, mas também a aridez costeira."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "ingles",
+  "titulo": "Inglês para concursos",
+  "resumo": "Tempos verbais, comparativos, modais, voz passiva, condicionais, discurso indireto e interpretação de texto.",
+  "materia": "ingles",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Verb tenses: present perfect, past simple e futuro",
+    "paragrafos": [
+     "**Present perfect x past simple.** O present perfect, formado por have ou has mais particípio, liga o passado ao presente e combina com since, para o ponto de partida, e for, para a duração: she has lived here since 2019. Com marcador de tempo definido e encerrado, como yesterday e last week, usa-se o past simple: I saw him yesterday. Misturar present perfect com yesterday é erro clássico.",
+     "**Futuro com going to.** Be going to expressa planos já decididos e previsões com evidência presente: look at the clouds, it is going to rain. Will aparece em decisões espontâneas, promessas e previsões sem evidência imediata."
+    ]
+   },
+   {
+    "titulo": "Comparatives and superlatives",
+    "paragrafos": [
+     "**Formação.** Adjetivos curtos fazem o comparativo com -er e o superlativo com the mais -est: high, higher, the highest; easy vira easier e the easiest, com troca do y por i. Adjetivos longos usam more e the most. Não se combina more com -er, nem superlativo com than: o comparativo compara dois elementos; o superlativo destaca um em um grupo. Irregulares frequentes: good, better, the best; bad, worse, the worst; far, farther, the farthest."
+    ]
+   },
+   {
+    "titulo": "Modal verbs, passive voice and conditionals",
+    "paragrafos": [
+     "**Modais.** Must expressa obrigação forte e também dedução lógica: he must be tired. Have to indica obrigação externa; should, recomendação; may e might, possibilidade. Na forma negativa, must not é proibição, enquanto do not have to é ausência de obrigação — distinção muito cobrada.",
+     "**Voz passiva e condicionais.** A voz passiva forma-se com o verbo be no tempo adequado mais o particípio: 50 workers were hired. Na first conditional, hipótese provável, if mais presente e will mais verbo. Na second conditional, hipótese improvável ou imaginária, if mais passado, com were para todas as pessoas, e would mais verbo."
+    ]
+   },
+   {
+    "titulo": "Reported speech and relative pronouns",
+    "paragrafos": [
+     "**Discurso indireto.** Ao relatar a fala de outra pessoa, há recuo temporal, am vira was, will vira would, além de ajuste de pronomes e de marcadores de tempo e lugar: today vira that day, here vira there. Perguntas relatadas perdem a inversão e o ponto de interrogação, e ordens são relatadas com tell ou ask mais infinitivo.",
+     "**Pronomes relativos.** Who retoma pessoas como sujeito; whom, como objeto; which, coisas; whose indica posse; that pode substituir who e which em orações restritivas. Where retoma lugares e when, tempos."
+    ]
+   },
+   {
+    "titulo": "Prepositions, phrasal verbs and false cognates",
+    "paragrafos": [
+     "**Preposições.** At para horas e pontos específicos, on para dias e datas, in para meses, anos e períodos longos. Verbos e adjetivos pedem preposições fixas: depend on, interested in, good at, afraid of. Phrasal verbs frequentes: turn off, desligar; look after, cuidar de; give up, desistir; find out, descobrir.",
+     "**Falsos cognatos.** Actually significa na verdade, e não atualmente, que é currently. Pretend é fingir; pretender é intend. Parents são pais, e não parentes, que é relatives. Library é biblioteca, e não livraria, bookstore. Push é empurrar, e não puxar, pull."
+    ]
+   },
+   {
+    "titulo": "Vocabulary, connectors and reading comprehension",
+    "paragrafos": [
+     "**Conectores e quantificadores.** Although e however introduzem contraste ou concessão; therefore e consequently, consequência; moreover, adição; in spite of, concessão seguida de substantivo ou gerúndio. Much usa-se com incontáveis, much water; many, com contáveis, many people. A ou an depende do som inicial: an honest person, an excellent teacher. Enjoy e outros verbos pedem gerúndio: enjoy reading; já want e decide pedem infinitivo com to.",
+     "**Interpretação.** Distinga informação explícita de inferência apoiada no texto e desconfie de opções que invertem relações, extrapolam o que foi dito ou trocam o alcance de palavras como some, most e all. Vocabulário em contexto resolve-se pelo sentido geral da frase: reduce aproxima-se de decrease, e increase, de rise."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "legislacao-de-transito",
+  "titulo": "Legislação de Trânsito para concursos",
+  "resumo": "Código de Trânsito Brasileiro: habilitação, circulação, sinalização, infrações, penalidades e crimes de trânsito.",
+  "materia": "legislacao-de-transito",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Habilitação e categorias",
+    "paragrafos": [
+     "**Requisitos (art. 140 do CTB).** Para habilitar-se, o candidato deve ser penalmente imputável, saber ler e escrever, possuir documento de identidade e CPF, além de ser aprovado nos exames de aptidão física e mental, avaliação psicológica, prova teórica e prova prática de direção. A CNH tem validade conforme a idade do condutor: dez anos para quem tem menos de 50 anos, cinco anos entre 50 e 69 anos e três anos a partir dos 70 anos, nos termos da Lei 14.071/2020.",
+     "**Categorias (art. 143).** A categoria A habilita para motocicletas e similares; a B, para automóveis de até 3.500 kg e até oito lugares além do motorista; a C, para veículos de carga acima desse peso; a D, para transporte de passageiros com mais de oito lugares; e a E, para combinações de veículos com unidade acoplada acima de 6.000 kg. A progressão exige tempo mínimo de habilitação e ausência de infrações graves ou gravíssimas no período legal."
+    ]
+   },
+   {
+    "titulo": "Circulação, velocidade e preferência",
+    "paragrafos": [
+     "**Regras de circulação.** O trânsito de veículos segue pelo lado direito da via, admitidas exceções sinalizadas. A ultrapassagem faz-se pela esquerda, salvo quando o veículo da frente sinalizar que vai entrar à esquerda, e é proibida em curvas, aclives e declives sem visibilidade, faixas de pedestres, pontes, viadutos e túneis. Em cruzamento sem sinalização, tem preferência quem vier pela direita; nas rotatórias, quem já estiver circulando por ela.",
+     "**Velocidades máximas (art. 61).** Onde não houver sinalização regulamentadora, os limites são, nas vias urbanas, 80 km/h nas de trânsito rápido, 60 km/h nas arteriais, 40 km/h nas coletoras e 30 km/h nas locais. Nas rodovias de pista dupla, automóveis, camionetas e motocicletas podem atingir 110 km/h; nas de pista simples, 100 km/h; para os demais veículos, 90 km/h. Veículos de emergência, com dispositivos sonoros e luminosos acionados, têm prioridade de passagem, devendo os demais condutores facilitar-lhes o deslocamento."
+    ]
+   },
+   {
+    "titulo": "Sinalização e segurança dos ocupantes",
+    "paragrafos": [
+     "**Sinalização (art. 89).** A sinalização de trânsito compreende sinais verticais, horizontais, dispositivos auxiliares, sinais luminosos, sonoros e gestos do agente e do condutor. Na ordem de prevalência, as ordens do agente prevalecem sobre as normas de circulação e outros sinais; a indicação do semáforo, sobre os demais sinais; e as indicações dos sinais sobre as demais normas de trânsito.",
+     "**Cinto e crianças.** O uso do cinto de segurança é obrigatório para condutor e passageiros em todas as vias do território nacional, salvo exceções regulamentadas (art. 65). Crianças com menos de dez anos que não tenham atingido 1,45 m de altura devem ser transportadas nos bancos traseiros, com dispositivo de retenção adequado à idade, peso e altura (art. 64). Falar ou manusear celular ao volante é infração gravíssima."
+    ]
+   },
+   {
+    "titulo": "Infrações, penalidades e medidas administrativas",
+    "paragrafos": [
+     "**Natureza e penalidades.** As infrações classificam-se em leves, médias, graves e gravíssimas, com multas e pontuação correspondentes (art. 258). As penalidades incluem advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH ou da permissão, frequência obrigatória em curso de reciclagem e cassação do documento de habilitação (art. 256). Não se confundem com medidas administrativas, como retenção e remoção do veículo, recolhimento da CNH e realização de teste de alcoolemia (art. 269), que têm caráter acautelatório e não punitivo.",
+     "**Pontuação e suspensão.** Desde a Lei 14.071/2020, o limite de pontos em doze meses é de 40, se o condutor não tiver infração gravíssima; 30, se tiver uma; e 20, se tiver duas ou mais. Atingido o limite, instaura-se processo de suspensão do direito de dirigir, com prazo de seis meses a um ano, e de oito meses a dois anos na reincidência em doze meses. Estacionar em local proibido gera infrações de natureza variável conforme o local, como calçadas, faixas de pedestres e vagas reservadas."
+    ]
+   },
+   {
+    "titulo": "Álcool ao volante: infração e crime",
+    "paragrafos": [
+     "**Infração administrativa.** Dirigir sob influência de álcool ou de substância psicoativa é infração gravíssima, com multa multiplicada por dez e suspensão do direito de dirigir por doze meses (art. 165). Recusar-se a se submeter ao teste do etilômetro ou a outros procedimentos de verificação também é infração gravíssima com as mesmas consequências (art. 165-A), cuja constitucionalidade foi reconhecida pelo STF, pois ninguém é compelido a produzir prova contra si, mas a recusa tem consequências administrativas previstas em lei.",
+     "**Crime de embriaguez.** Conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou outra substância psicoativa é crime, com detenção de seis meses a três anos, multa e suspensão ou proibição de obter a habilitação (art. 306). A alteração pode ser constatada por concentração de álcool no sangue ou no ar alveolar acima dos limites legais, ou por sinais que indiquem, na forma disciplinada, a alteração da capacidade. Infração e crime podem coexistir, pois têm naturezas distintas."
+    ]
+   },
+   {
+    "titulo": "Crimes de trânsito e registro de veículos",
+    "paragrafos": [
+     "**Crimes em espécie.** O homicídio culposo na direção de veículo automotor tem pena de detenção de dois a quatro anos e suspensão ou proibição de dirigir, com causas de aumento, como dirigir sem habilitação, em faixa de pedestres ou sob influência de álcool (art. 302). Deixar de prestar socorro à vítima, podendo fazê-lo sem risco pessoal, é crime próprio do condutor envolvido no acidente (art. 304). Dirigir sem habilitação só é crime quando gera perigo de dano (art. 309); sem esse perigo, é infração administrativa gravíssima.",
+     "**Registro e licenciamento.** Todo veículo automotor deve ser registrado no órgão executivo de trânsito do Estado ou do Distrito Federal do domicílio do proprietário, com expedição do certificado de registro, e licenciado anualmente, com expedição do certificado de licenciamento mediante quitação de débitos e tributos (arts. 120, 123 e 130). Transferência de propriedade, mudança de município e alterações de características exigem novo certificado."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "matematica-financeira-e-estatistica",
+  "titulo": "Matemática Financeira e Estatística para concursos",
+  "resumo": "Juros simples e compostos, descontos, taxas, amortização, medidas estatísticas, probabilidade e regressão.",
+  "materia": "matematica-financeira-e-estatistica",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Juros simples e compostos",
+    "paragrafos": [
+     "**Juros simples.** Os juros incidem sempre sobre o capital inicial: J = C·i·n e montante M = C(1 + i·n), com taxa e prazo na mesma unidade de tempo. O crescimento é linear, em progressão aritmética.",
+     "**Juros compostos.** Os juros de cada período incorporam-se ao capital e rendem juros no período seguinte: M = C(1 + i)^n. O crescimento é exponencial, em progressão geométrica. Para descobrir em quanto tempo um capital dobra, resolve-se (1 + i)^n = 2, ou seja, n = ln 2 / ln(1 + i). A regra prática de dividir 72 pela taxa percentual aproxima esse prazo."
+    ]
+   },
+   {
+    "titulo": "Descontos e taxas",
+    "paragrafos": [
+     "**Desconto comercial e racional.** No desconto comercial simples, também chamado por fora, o desconto incide sobre o valor nominal: D = N·i·n e valor atual A = N(1 − i·n). No desconto racional simples, ou por dentro, o desconto incide sobre o valor atual: A = N/(1 + i·n). Para a mesma taxa e prazo, o desconto comercial é maior que o racional.",
+     "**Taxas equivalentes, nominal e efetiva.** Em juros compostos, taxas equivalentes relacionam-se por capitalização: (1 + i_anual) = (1 + i_mensal)^12. Taxa nominal é a anunciada com capitalização em período diverso, como 12% ao ano com capitalização mensal; a efetiva correspondente é (1 + 0,12/12)^12 − 1, maior que a nominal. Em juros simples, taxas proporcionais e equivalentes coincidem."
+    ]
+   },
+   {
+    "titulo": "Valor presente, payback e amortização",
+    "paragrafos": [
+     "**VPL e payback.** O valor presente líquido desconta os fluxos de caixa futuros à taxa mínima de atratividade e subtrai o investimento inicial: VPL = Σ FC_t/(1 + i)^t − investimento. VPL positivo indica projeto que cria valor àquela taxa. O payback simples é o tempo necessário para recuperar o investimento com os fluxos recebidos, sem desconto; o descontado considera o valor do dinheiro no tempo.",
+     "**SAC e Price.** No Sistema de Amortização Constante, a amortização é fixa e as prestações decrescem, pois os juros incidem sobre saldo devedor cada vez menor. Na tabela Price, as prestações são constantes, calculadas por PMT = PV·i(1 + i)^n/((1 + i)^n − 1), com amortização crescente e juros decrescentes. Para o mesmo prazo e taxa, o total de juros do SAC é menor que o da Price."
+    ]
+   },
+   {
+    "titulo": "Medidas de tendência central e dispersão",
+    "paragrafos": [
+     "**Média, mediana e moda.** A média aritmética soma os valores e divide pela quantidade, sendo sensível a valores extremos. A mediana é o valor central dos dados ordenados, robusta a extremos. A moda é o valor mais frequente, podendo não existir ou ser múltipla. Em distribuição simétrica, as três coincidem; assimetria à direita puxa a média para cima da mediana.",
+     "**Variância, desvio-padrão e amplitude.** A variância é a média dos quadrados dos desvios em relação à média; o desvio-padrão é sua raiz quadrada, voltando à unidade original dos dados. A amplitude total é a diferença entre o maior e o menor valor, medida simples e muito sensível a extremos. O coeficiente de variação, desvio-padrão dividido pela média, permite comparar dispersões de conjuntos com médias ou unidades diferentes."
+    ]
+   },
+   {
+    "titulo": "Probabilidade e contagem",
+    "paragrafos": [
+     "**Probabilidade clássica e independência.** Em espaço amostral equiprovável, a probabilidade é a razão entre casos favoráveis e casos possíveis. Eventos independentes têm probabilidade conjunta igual ao produto das probabilidades individuais: sair cara em dois lançamentos de moeda é 1/2 × 1/2 = 1/4. Eventos mutuamente exclusivos somam as probabilidades.",
+     "**Arranjo e combinação.** Quando a ordem importa, usa-se arranjo, A(n,p) = n!/(n−p)!; quando não importa, combinação, C(n,p) = n!/(p!(n−p)!). Escolher uma comissão é combinação; montar um pódio ou uma senha é arranjo. Permutação é o arranjo de todos os elementos."
+    ]
+   },
+   {
+    "titulo": "Distribuição normal, correlação e regressão",
+    "paragrafos": [
+     "**Normal.** A distribuição normal é simétrica em torno da média, em forma de sino, e fica definida por média e desvio-padrão. Pela regra empírica, cerca de 68% dos valores estão a até um desvio-padrão da média, 95% a até dois e 99,7% a até três. Padronizar um valor, z = (x − média)/desvio-padrão, permite usar a tabela da normal padrão.",
+     "**Correlação e regressão linear.** O coeficiente de correlação de Pearson varia de −1 a 1 e mede a força e o sentido da associação linear entre duas variáveis, sem implicar causalidade. A regressão linear simples estima a reta que melhor ajusta os dados pelo método dos mínimos quadrados, permitindo prever a variável dependente a partir da independente, sempre com cautela fora do intervalo observado."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "sociologia",
+  "titulo": "Sociologia para concursos",
+  "resumo": "Durkheim, Weber e Marx, cultura e socialização, desigualdade, cidadania, trabalho e indústria cultural.",
+  "materia": "sociologia",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Durkheim: fato social, solidariedade e anomia",
+    "paragrafos": [
+     "**Fato social.** Para Durkheim, fundador da sociologia como ciência, fato social é toda maneira de agir, pensar e sentir exterior ao indivíduo, geral na sociedade e dotada de poder de coerção, como a língua, as leis e os costumes. Deve ser tratado como coisa, observado objetivamente, e não explicado por intenções individuais.",
+     "**Solidariedade e anomia.** A solidariedade mecânica, típica de sociedades tradicionais, baseia-se na semelhança entre os membros e numa consciência coletiva forte, com direito predominantemente repressivo. A orgânica, das sociedades modernas, nasce da divisão do trabalho e da interdependência entre funções diferentes. Anomia é o enfraquecimento das normas que regulam a conduta, associado, por exemplo, a crises econômicas ou a mudanças sociais bruscas, e ajuda a explicar variações nas taxas de suicídio estudadas por Durkheim."
+    ]
+   },
+   {
+    "titulo": "Weber: ação social e dominação",
+    "paragrafos": [
+     "**Ação social.** Para Weber, sociologia é a ciência que busca compreender interpretativamente a ação social, isto é, a conduta dotada de sentido subjetivo e orientada pelo comportamento de outros. Ele distingue ações racionais com relação a fins, racionais com relação a valores, afetivas e tradicionais, e constrói tipos ideais como instrumentos de análise.",
+     "**Dominação e ética protestante.** A dominação, probabilidade de obediência a uma ordem, pode ser tradicional, fundada no costume; carismática, nas qualidades extraordinárias do líder; e legal-racional, em regras impessoais e cargos, base da burocracia moderna. Em A ética protestante e o espírito do capitalismo, Weber mostrou a afinidade entre a disciplina, a poupança e o trabalho como vocação de certas correntes protestantes e o ethos do capitalismo moderno, sem reduzir um ao outro."
+    ]
+   },
+   {
+    "titulo": "Marx: classes, mais-valia e alienação",
+    "paragrafos": [
+     "**Materialismo histórico.** Marx lê a história das sociedades de classes como luta entre grupos de interesses opostos ligados à produção: senhores e escravos, senhores feudais e servos, burguesia e proletariado. A base material, as forças produtivas e as relações de produção, condiciona a superestrutura política, jurídica e ideológica.",
+     "**Mais-valia e alienação.** Mais-valia é o valor excedente produzido pelo trabalhador além do necessário para repor seu salário, apropriado pelo capitalista e fonte do lucro. Alienação é o estranhamento do trabalhador em relação ao produto que cria, ao processo de trabalho, a si mesmo e aos outros, por não ter controle nem propriedade sobre os meios de produção."
+    ]
+   },
+   {
+    "titulo": "Cultura, socialização e desigualdade",
+    "paragrafos": [
+     "**Etnocentrismo e relativismo.** Etnocentrismo é julgar outras culturas pelos valores da própria, tomando-a como superior. Relativismo cultural interpreta práticas em seu próprio contexto histórico e social. A tensão entre os dois atravessa debates sobre direitos humanos, diversidade e políticas culturais. **Socialização e instituições.** Socialização é o processo pelo qual o indivíduo internaliza normas, valores e papéis: a primária ocorre na infância, sobretudo na família; a secundária, em instituições como escola, trabalho e mídia. Instituições sociais — família, escola, religião, Estado, mercado — são conjuntos relativamente estáveis de normas e práticas que organizam a vida coletiva. A escola, além de transmitir saberes, certifica percursos e pode reproduzir desigualdades. Instituições sociais — família, escola, religião, Estado, mercado — são conjuntos relativamente estáveis de normas e práticas que organizam a vida coletiva.",
+     "**Estratificação e mobilidade.** Sociedades estratificam-se por renda, prestígio, poder, raça, gênero e território. Mobilidade social vertical ascendente é a passagem a posição mais elevada; a horizontal é a mudança sem alteração de status. Desigualdade de oportunidades decorre da posição social de origem, não apenas de escolhas individuais, o que fundamenta políticas de equalização.",
+     "**Raça e gênero no Brasil.** O mito da democracia racial é criticado por ocultar desigualdades raciais persistentes em renda, escolaridade, violência e representação. A divisão sexual do trabalho sobrecarrega historicamente as mulheres com o trabalho doméstico e de cuidado não remunerado e com a segregação ocupacional, mesmo com a maior escolaridade feminina."
+    ]
+   },
+   {
+    "titulo": "Cidadania, movimentos sociais e trabalho",
+    "paragrafos": [
+     "**Cidadania e movimentos.** Na formulação clássica de Marshall, a cidadania reúne direitos civis, como liberdades individuais; políticos, como votar e ser votado; e sociais, como educação, saúde e proteção social. Movimentos sociais caracterizam-se por reivindicações, identidade coletiva e continuidade no tempo, disputando reconhecimento e recursos com o Estado e a sociedade.",
+     "**Do fordismo à uberização.** Taylorismo é a organização científica do trabalho, com tarefas cronometradas e fragmentadas; fordismo acrescenta a linha de montagem e a produção em massa padronizada. A uberização descreve o trabalho mediado por plataformas digitais, com autonomia aparente, gestão por algoritmos e transferência de riscos e custos ao trabalhador, reacendendo o debate sobre vínculo empregatício e proteção social."
+    ]
+   },
+   {
+    "titulo": "Indústria cultural, Bourdieu e ambiente",
+    "paragrafos": [
+     "**Indústria cultural e capital cultural.** Para Adorno e Horkheimer, da Escola de Frankfurt, a indústria cultural produz bens padronizados para consumo de massa, promovendo conformismo e reproduzindo a ordem vigente. Em Bourdieu, capital cultural aparece em diplomas, domínio da língua culta e familiaridade com bens culturais valorizados, convertendo-se em vantagem escolar e social e ajudando a reproduzir desigualdades sob aparência de mérito.",
+     "**Globalização, violência e ambiente.** A globalização cultural também gera hibridização: elementos globais reelaborados localmente. A criminalidade deve ser analisada com desigualdade, instituições e políticas públicas, e não apenas como escolha individual. Racismo ambiental é a exposição desproporcional de grupos racializados e pobres a danos e riscos ambientais, como lixões, enchentes e poluição."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "direito-processual-penal-militar",
+  "titulo": "Direito Processual Penal Militar para concursos",
+  "resumo": "Fontes do CPPM, polícia judiciária militar, IPM, ação penal militar, competência, prisões e recursos.",
+  "materia": "direito-processual-penal-militar",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Fontes e polícia judiciária militar",
+    "paragrafos": [
+     "**Aplicação subsidiária do CPP.** O Código de Processo Penal Militar, Decreto-Lei 1.002/1969, regula o processo penal militar em tempo de paz e de guerra. Nos casos omissos, aplica-se subsidiariamente o Código de Processo Penal comum, sem prejuízo da índole do processo penal militar (art. 3º do CPPM). A Constituição e os tratados de direitos humanos também incidem, como nas garantias do silêncio e da inviolabilidade do domicílio.",
+     "**Polícia judiciária militar.** Cabe-lhe apurar os crimes militares e sua autoria, cumprir mandados e requisições da Justiça Militar e representar ao juiz por medidas cautelares, como busca e apreensão e prisão preventiva (arts. 7º e 8º do CPPM). É exercida, em regra, pelas autoridades militares com comando, por meio de oficiais encarregados, e não se confunde com a polícia ostensiva nem com o poder disciplinar."
+    ]
+   },
+   {
+    "titulo": "Inquérito policial militar e ação penal",
+    "paragrafos": [
+     "**Finalidade e prazos.** O IPM é a apuração sumária de fato que configure crime militar e de sua autoria, para servir de base à ação penal (art. 9º do CPPM). O encarregado é oficial de posto superior ou mais antigo que o indiciado. O prazo é de 20 dias com o indiciado preso, contados da execução da prisão, e de 40 dias com o indiciado solto, prorrogáveis por mais 20 pela autoridade judiciária militar (art. 20). Não confunda com os prazos do inquérito comum.",
+     "**Arquivamento.** Concluído o IPM, os autos vão ao Ministério Público Militar. Se este entender pelo arquivamento, requer ao juiz; discordando o juiz, aplica-se o mecanismo de remessa à chefia do Ministério Público, nos moldes do art. 25 do CPPM. Não há arquivamento definitivo pela própria autoridade militar: o controle é do Ministério Público e do Judiciário.",
+     "**Ação penal militar e denúncia.** A ação penal militar é, em regra, pública e promovida pelo Ministério Público Militar (art. 29 do CPPM), sem ação penal privada. Recebido o IPM ou as peças de informação, o prazo para a denúncia é de 5 dias com o acusado preso e de 15 dias com o acusado solto (art. 30), devendo a peça descrever o fato com suas circunstâncias e a classificação do crime."
+    ]
+   },
+   {
+    "titulo": "Competência da Justiça Militar",
+    "paragrafos": [
+     "**União e Estados.** À Justiça Militar da União compete processar e julgar os crimes militares definidos em lei (art. 124 da Constituição), incluídos os praticados por civis contra as Forças Armadas, conforme a Lei 8.457/1992. Aos juízes de direito e Conselhos de Justiça da Justiça Militar estadual compete processar e julgar os militares dos Estados nos crimes militares e as ações judiciais contra atos disciplinares militares (art. 125, § 4º); crime doloso contra a vida de civil é da competência do Tribunal do Júri, e a Justiça Militar estadual não julga civil.",
+     "**Juiz singular, Conselhos e lugar do crime.** Com a Lei 13.774/2018, o juiz federal da Justiça Militar julga singularmente os civis nas hipóteses legais e as ações contra atos disciplinares, mantidos os Conselhos de Justiça, presididos por ele, para o julgamento de militares. Na Justiça Militar estadual, o juiz de direito julga sozinho os crimes militares contra civis e os atos disciplinares, e o Conselho, os demais. Quanto ao lugar, prevalece o foro da consumação do crime, ou do último ato de execução na tentativa, ressalvadas regras especiais."
+    ]
+   },
+   {
+    "titulo": "Prisões e menagem",
+    "paragrafos": [
+     "**Flagrante e preventiva.** A prisão em flagrante no âmbito militar exige comunicação imediata ao juiz e ao Ministério Público, com remessa do auto, para controle de legalidade. A prisão preventiva depende de decisão judicial fundamentada, com prova da existência do crime, indícios suficientes de autoria e fundamento cautelar, como garantia da ordem pública, conveniência da instrução criminal ou asseguramento da aplicação da lei penal militar (arts. 254 e 255 do CPPM).",
+     "**Menagem.** É a liberdade provisória especial do processo penal militar (arts. 263 a 269 do CPPM): o acusado permanece em lugar designado, como o quartel ou a cidade, sob compromisso de não se ausentar e de comparecer aos atos do processo, podendo o benefício ser revogado em caso de descumprimento."
+    ]
+   },
+   {
+    "titulo": "Instrução: citação, provas e interrogatório",
+    "paragrafos": [
+     "**Citação e revelia.** Citado e não comparecendo, o acusado é declarado revel, mas a revelia não paralisa o processo nem equivale a confissão: assegura-se defesa técnica, inclusive por defensor dativo, e a instrução prossegue. Testemunha faltosa sem justificativa pode ser conduzida coercitivamente e sofrer sanções, como no processo comum.",
+     "**Prova pericial e garantias.** Nos crimes que deixam vestígios, o exame de corpo de delito é indispensável e a confissão não o supre, regra do CPP aplicada subsidiariamente. O interrogatório respeita o direito ao silêncio e à assistência de defensor (art. 5º, LXIII, da Constituição), e a busca domiciliar exige mandado judicial, salvo as exceções constitucionais de flagrante, desastre, socorro ou consentimento do morador (art. 5º, XI)."
+    ]
+   },
+   {
+    "titulo": "Procedimentos especiais, recursos e execução",
+    "paragrafos": [
+     "**Deserção e insubmissão.** O CPPM prevê procedimento especial para a deserção (arts. 451 a 457), com lavratura do termo de deserção e instrução própria, mas sempre com denúncia, defesa e julgamento judicial. No processo de insubmissão, verificada a aptidão, o convocado é incorporado e responde ao processo; a apresentação espontânea não extingue automaticamente a punibilidade.",
+     "**Recursos, habeas corpus e revisão.** Da sentença dos Conselhos de Justiça cabe apelação ao Superior Tribunal Militar, no prazo de 5 dias (arts. 504 e seguintes do CPPM); na Justiça Militar estadual, ao Tribunal de Justiça ou ao Tribunal de Justiça Militar onde houver. O habeas corpus protege a liberdade de locomoção contra ilegalidade ou abuso de poder (art. 5º, LXVIII, da Constituição). A revisão criminal é ação autônoma, posterior ao trânsito em julgado, em favor do condenado, nas hipóteses legais de sentença contrária à evidência dos autos, prova falsa ou novas provas de inocência. A execução da pena segue o CPPM e, subsidiariamente, a Lei de Execução Penal, sob controle judicial."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "historia-e-geografia-de-acre",
+  "titulo": "História e Geografia do Acre para concursos",
+  "resumo": "Revolução Acreana, Tratado de Petrópolis, emancipação, Chico Mendes, reservas extrativistas e geografia acreana.",
+  "materia": "historia-e-geografia-de-acre",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Formação histórica: do ciclo da borracha ao Tratado de Petrópolis",
+    "paragrafos": [
+     "**Território disputado.** A região do atual Acre, ocupada por seringueiros brasileiros desde o ciclo da borracha, pertencia formalmente à Bolívia. A tentativa boliviana de arrendar a área a um sindicato estrangeiro e de cobrar impostos dos seringueiros provocou a reação armada dos brasileiros, liderada por Plácido de Castro na Revolução Acreana, que proclamou o Estado Independente do Acre em 1902.",
+     "**Tratado de Petrópolis (1903).** Negociado pelo Barão do Rio Branco, o tratado reconheceu a soberania brasileira sobre o Acre em troca de compensação financeira, de territórios na bacia do Paraguai e do compromisso de construir a Estrada de Ferro Madeira-Mamoré, para dar escoamento à produção boliviana. É o marco jurídico da incorporação do Acre ao Brasil."
+    ]
+   },
+   {
+    "titulo": "De território a estado",
+    "paragrafos": [
+     "**Emancipação estadual.** O Acre foi organizado como território federal e elevado à condição de estado pela Lei 4.070, de 15 de junho de 1962, sendo o primeiro estado criado no século XX por elevação de território. Sua capital é Rio Branco, às margens do rio Acre, principal via histórica de ocupação e transporte da região.",
+     "**Municípios e regiões.** O estado organiza-se em 22 municípios, agrupados em regionais como Alto Acre, Baixo Acre, Purus, Tarauacá-Envira e Juruá. Cruzeiro do Sul, no vale do Juruá, é o segundo polo urbano e econômico, e a ligação rodoviária com Rio Branco pela BR-364 foi decisiva para a integração do oeste acreano."
+    ]
+   },
+   {
+    "titulo": "Geografia física",
+    "paragrafos": [
+     "**Fronteiras e extremos.** O Acre faz fronteira com Peru e Bolívia e divisa com Amazonas e Rondônia. No município de Mâncio Lima localiza-se o ponto extremo ocidental do Brasil, na nascente do rio Moa, o que faz do Acre o estado mais ocidental do país e explica seu fuso horário, uma hora atrás do horário de Brasília.",
+     "**Rios e relevo.** Os principais rios são o Acre, o Purus, o Juruá, o Tarauacá e o Envira, todos afluentes do Amazonas e fundamentais para transporte em áreas sem rodovias. O relevo é predominantemente de planícies e baixos planaltos, com destaque para a Serra do Divisor, junto à fronteira peruana, onde se situa parque nacional de grande biodiversidade."
+    ]
+   },
+   {
+    "titulo": "Extrativismo, Chico Mendes e meio ambiente",
+    "paragrafos": [
+     "**Economia extrativista.** Borracha e castanha-do-pará marcaram a economia acreana e ainda sustentam comunidades extrativistas, ao lado da pecuária, da agricultura familiar e dos serviços. A BR-364 e a BR-317 são os eixos rodoviários estruturantes, ligando o estado a Rondônia e à fronteira com o Peru.",
+     "**Chico Mendes e as reservas extrativistas.** O seringueiro e sindicalista Chico Mendes liderou, nos anos 1980, a resistência dos povos da floresta contra o desmatamento para pecuária, defendendo o uso sustentável da mata em pé. Assassinado em 1988, tornou-se símbolo mundial da causa socioambiental. As reservas extrativistas, previstas na Lei 9.985/2000, são unidades de conservação de uso sustentável em que populações tradicionais exploram os recursos naturais com manejo e proteção da biodiversidade, como a Reserva Extrativista Chico Mendes."
+    ]
+   },
+   {
+    "titulo": "Patrimônio e cultura",
+    "paragrafos": [
+     "**Geoglifos.** No leste do Acre foram descobertas grandes estruturas geométricas escavadas no solo, os geoglifos, atribuídas a povos pré-colombianos e protegidas como patrimônio arqueológico. Revelados em áreas desmatadas, indicam ocupação antiga e organizada da Amazônia ocidental, muito antes do ciclo da borracha."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "historia-e-geografia-de-piaui",
+  "titulo": "História e Geografia do Piauí para concursos",
+  "resumo": "Batalha do Jenipapo, Teresina, rio Parnaíba e seu delta, Serra da Capivara, cerrado e extrativismo.",
+  "materia": "historia-e-geografia-de-piaui",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "História: colonização e independência",
+    "paragrafos": [
+     "**Formação.** O Piauí foi ocupado a partir do século XVII pela pecuária extensiva que avançava do litoral para o interior, com fazendas de gado ao longo dos rios. A antiga capital, Oeiras, foi transferida para Teresina em 1852, cidade planejada às margens do rio Parnaíba e primeira capital brasileira fundada com traçado regular; o nome homenageia a imperatriz Teresa Cristina.",
+     "**Batalha do Jenipapo (1823).** Às margens do rio Jenipapo, perto de Campo Maior, forças piauienses e cearenses enfrentaram as tropas portuguesas de Fidié, que pretendiam manter o norte do Brasil sob domínio de Portugal após a independência. Mesmo com pesadas perdas, o confronto desgastou o exército português e contribuiu para a consolidação da independência no Nordeste."
+    ]
+   },
+   {
+    "titulo": "Geografia física e hidrografia",
+    "paragrafos": [
+     "**Rio Parnaíba e delta.** O Parnaíba, formado pela confluência de rios como o Balsas e o Gurgueia, marca a divisa com o Maranhão e deságua no Atlântico formando um delta de ilhas, canais e manguezais, área de proteção ambiental de grande valor ecológico. Teresina situa-se na confluência do Poti com o Parnaíba, na divisa com o Maranhão.",
+     "**Litoral, relevo e clima.** O Piauí tem o menor litoral entre os estados brasileiros banhados pelo Atlântico, com cerca de 66 km, onde fica Parnaíba, segunda maior cidade do estado. O relevo combina chapadas e serras, como a Serra da Capivara e a Serra das Confusões, e o clima é predominantemente semiárido no sudeste e tropical, com estação chuvosa definida, no restante."
+    ]
+   },
+   {
+    "titulo": "Vegetação e patrimônio natural e cultural",
+    "paragrafos": [
+     "**Transição de biomas.** O estado reúne caatinga no semiárido, cerrado no sul e no sudoeste e áreas de transição com a floresta amazônica no norte, além de carnaubais ao longo dos vales. Essa posição de encontro de biomas explica a diversidade de paisagens e de atividades econômicas.",
+     "**Serra da Capivara e Sete Cidades.** O Parque Nacional Serra da Capivara, em São Raimundo Nonato, guarda um dos mais importantes conjuntos de pinturas rupestres das Américas e é Patrimônio Mundial da UNESCO, central no debate sobre o povoamento antigo do continente. O Parque Nacional de Sete Cidades, entre Piracuruca e Brasileira, é conhecido por formações rochosas esculpidas pela erosão. Cidades históricas como Oeiras e Amarante preservam arquitetura e tradições do período colonial e imperial."
+    ]
+   },
+   {
+    "titulo": "Economia",
+    "paragrafos": [
+     "**Cerrado agrícola.** O sul do estado, na região dos cerrados de Bom Jesus e Uruçuí, integra a fronteira agrícola do Matopiba, com produção mecanizada de soja, milho e algodão voltada também à exportação. A pecuária e a agricultura familiar seguem importantes nas demais regiões.",
+     "**Extrativismo e energia.** A carnaúba, palmeira típica dos vales piauienses, fornece cera de grande valor industrial e cosmético, e o babaçu e o mel completam o extrativismo vegetal. O estado destaca-se ainda na geração de energia eólica e solar, favorecido por ventos constantes e alta irradiação, além das hidrelétricas do Parnaíba, como Boa Esperança."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "historia-e-geografia-de-rondonia",
+  "titulo": "História e Geografia de Rondônia para concursos",
+  "resumo": "Madeira-Mamoré, formação territorial, colonização agrícola, hidrografia e economia rondoniense.",
+  "materia": "historia-e-geografia-de-rondonia",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Formação territorial",
+    "paragrafos": [
+     "**Do Guaporé a Rondônia.** A região foi ocupada no período colonial em torno do rio Guaporé, onde o Real Forte Príncipe da Beira, construído no século XVIII, guardava a fronteira com os domínios espanhóis. Em 1943, o Decreto-Lei 5.812 criou o Território Federal do Guaporé, desmembrado de Mato Grosso e do Amazonas; em 1956, a Lei 2.731 mudou seu nome para Rondônia, em homenagem ao marechal Cândido Rondon, explorador e defensor dos povos indígenas.",
+     "**Emancipação estadual.** Rondônia foi elevada a estado pela Lei Complementar 41, de 22 de dezembro de 1981, e instalada em 1982. A capital é Porto Velho, às margens do rio Madeira, nascida como porto e base da construção da ferrovia Madeira-Mamoré."
+    ]
+   },
+   {
+    "titulo": "Estrada de Ferro Madeira-Mamoré",
+    "paragrafos": [
+     "**A ferrovia do ciclo da borracha.** Prevista no Tratado de Petrópolis de 1903, que incorporou o Acre ao Brasil, a Estrada de Ferro Madeira-Mamoré foi construída para contornar as cachoeiras dos rios Madeira e Mamoré e escoar a borracha boliviana e brasileira até Porto Velho, de onde seguia por via fluvial. Concluída em 1912, perdeu importância com a crise da borracha e a abertura de rodovias, e seu patrimônio é hoje protegido como bem histórico."
+    ]
+   },
+   {
+    "titulo": "Geografia física e transportes",
+    "paragrafos": [
+     "**Rios e limites.** Os principais rios são o Madeira, o Guaporé, o Mamoré, o Ji-Paraná e o Jamari. Rondônia faz divisa com Amazonas, Mato Grosso e Acre e fronteira com a Bolívia, em grande parte definida pelos rios Guaporé e Mamoré. O relevo é de planaltos e depressões, com a Chapada dos Parecis ao sul, e a vegetação original é predominantemente de floresta amazônica, com áreas de cerrado no sul.",
+     "**Rodovias e energia.** A BR-364 é o eixo estruturante do estado, ligando Porto Velho ao Acre e a Mato Grosso, complementada pela BR-429 e pela BR-319, em direção a Manaus. No rio Madeira foram construídas as usinas hidrelétricas de Santo Antônio e Jirau, que colocaram Rondônia entre os grandes geradores de energia do país."
+    ]
+   },
+   {
+    "titulo": "Colonização e economia",
+    "paragrafos": [
+     "**Colonização agrícola.** A partir dos anos 1970, projetos de colonização do INCRA ao longo da BR-364 atraíram migrantes de todo o Brasil, sobretudo do Sul e do Sudeste, formando cidades como Ji-Paraná, Ariquemes, Vilhena, Cacoal e Rolim de Moura. Esse processo acelerou o desmatamento e também conflitos fundiários e pressões sobre terras indígenas e unidades de conservação.",
+     "**Economia atual.** Rondônia destaca-se na pecuária de corte e de leite, na produção de café, soja, milho e cacau e na piscicultura, além da mineração de cassiterita e do setor de serviços concentrado em Porto Velho. Ji-Paraná é o segundo maior município e importante polo do centro do estado."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "historia-e-geografia-de-roraima",
+  "titulo": "História e Geografia de Roraima para concursos",
+  "resumo": "Forte São Joaquim, Questão do Pirara, emancipação de 1988, lavrados, Monte Roraima e fronteiras do norte.",
+  "materia": "historia-e-geografia-de-roraima",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Formação histórica",
+    "paragrafos": [
+     "**Vale do rio Branco.** A ocupação portuguesa do vale do rio Branco consolidou-se no século XVIII, com a construção do Forte São Joaquim, em 1775, na confluência dos rios Uraricoera e Tacutu, para guardar a fronteira com os domínios espanhóis e holandeses. Fazendas de gado da Coroa e missões marcaram o início da pecuária nos lavrados roraimenses.",
+     "**Questão do Pirara.** A disputa com a Guiana Britânica pela região do Pirara, na fronteira norte, foi submetida à arbitragem do rei da Itália, Vítor Emanuel III, que em 1904 dividiu o território disputado, atribuindo parte ao Brasil e parte à Guiana. É episódio clássico da diplomacia de fronteiras brasileira, ao lado das questões do Amapá e do Acre."
+    ]
+   },
+   {
+    "titulo": "De território a estado",
+    "paragrafos": [
+     "**Emancipação.** Criado como Território Federal do Rio Branco pelo Decreto-Lei 5.812/1943 e renomeado Roraima pela Lei 4.182/1962, foi transformado em estado pela Constituição de 1988, no art. 14 do Ato das Disposições Constitucionais Transitórias, com instalação em 1991. A capital é Boa Vista, às margens do rio Branco, cidade planejada em traçado radial e a única capital brasileira situada totalmente no hemisfério norte.",
+     "**População e municípios.** Roraima é o estado menos populoso do Brasil e um dos de menor densidade demográfica, com apenas 15 municípios. Boa Vista concentra a maior parte da população. A presença indígena é proporcionalmente a maior do país, com terras como a Yanomami e a Raposa Serra do Sol ocupando parcela expressiva do território."
+    ]
+   },
+   {
+    "titulo": "Geografia física",
+    "paragrafos": [
+     "**Fronteiras e posição.** Roraima faz fronteira com Venezuela e Guiana e divisa com Amazonas e Pará. É o estado mais setentrional do Brasil: nele fica o monte Caburaí, ponto extremo norte do país, próximo à fronteira com a Guiana.",
+     "**Relevo, vegetação e rios.** Ao norte erguem-se serras do planalto das Guianas, como o Monte Roraima, na tríplice fronteira com Venezuela e Guiana, e a Serra do Tepequém, antiga área de garimpo de diamantes e hoje destino turístico. No centro-leste predominam os lavrados, savanas naturais aproveitadas pela pecuária; ao sul e oeste, a floresta amazônica. Os principais rios são o Branco, formado pelo Uraricoera e pelo Tacutu, e seus afluentes, como o Mucajaí e o Catrimani."
+    ]
+   },
+   {
+    "titulo": "Economia e transportes",
+    "paragrafos": [
+     "**Economia.** A base econômica reúne serviços públicos, comércio, pecuária nos lavrados, agricultura, com destaque para soja, arroz e banana, e extrativismo. A mineração, historicamente marcada pelo garimpo de ouro e diamantes em terras indígenas, é tema sensível de fiscalização e de proteção aos povos originários.",
+     "**Ligações rodoviárias.** A BR-174 liga Boa Vista a Manaus e à fronteira com a Venezuela, sendo a principal via de abastecimento do estado; a BR-401 leva à fronteira com a Guiana, em Bonfim. O isolamento relativo torna a logística e a energia temas centrais para Roraima."
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "historia-e-geografia-de-tocantins",
+  "titulo": "História e Geografia de Tocantins para concursos",
+  "resumo": "Criação pela Constituição de 1988, Palmas, Jalapão, Ilha do Bananal, rios Tocantins e Araguaia e economia.",
+  "materia": "historia-e-geografia-de-tocantins",
+  "atualizadoEm": "2026-12-20",
+  "reune": [],
+  "secoes": [
+   {
+    "titulo": "Autonomismo e criação do estado",
+    "paragrafos": [
+     "**Luta pela autonomia.** O norte de Goiás, historicamente distante da capital e com identidade própria, alimentou por mais de um século movimentos autonomistas, desde o período imperial. A criação do Tocantins foi aprovada pela Assembleia Nacional Constituinte e consta do art. 13 do Ato das Disposições Constitucionais Transitórias da Constituição de 1988, com desmembramento do estado de Goiás.",
+     "**Instalação e capital.** O estado foi instalado em 1º de janeiro de 1989, tendo Miracema do Tocantins como capital provisória e Siqueira Campos como primeiro governador. Palmas, cidade planejada às margens do rio Tocantins e do lago formado pela usina de Lajeado, foi fundada em 1989 e tornou-se a capital definitiva, uma das mais jovens capitais brasileiras."
+    ]
+   },
+   {
+    "titulo": "Geografia física",
+    "paragrafos": [
+     "**Rios Tocantins e Araguaia.** O estado é drenado por duas grandes bacias: a do Tocantins, que o corta de sul a norte, e a do Araguaia, que define parte da divisa ocidental com Mato Grosso e Pará. Entre os dois rios fica a Ilha do Bananal, maior ilha fluvial do mundo, onde se situam o Parque Nacional do Araguaia e terras indígenas, como a dos Karajá e Javaé.",
+     "**Vegetação, relevo e fronteiras.** Predomina o cerrado, com áreas de transição para a floresta amazônica ao norte e para a caatinga a leste. O Tocantins faz divisa com Pará, Maranhão, Piauí, Bahia, Goiás e Mato Grosso, posição que o coloca como corredor entre o Centro-Oeste, o Norte e o Nordeste."
+    ]
+   },
+   {
+    "titulo": "Jalapão e patrimônio",
+    "paragrafos": [
+     "**Jalapão.** No leste do estado, o Parque Estadual do Jalapão protege um dos cenários mais conhecidos do cerrado brasileiro: dunas de areia alaranjada, fervedouros de águas cristalinas em que a pressão da nascente impede o corpo de afundar, cachoeiras e chapadas. A região abriga comunidades quilombolas, como a do Mumbuca, conhecida pelo artesanato em capim dourado.",
+     "**Cidades históricas.** Porto Nacional, às margens do Tocantins, e Natividade, antiga vila mineradora do ciclo do ouro, preservam casarões e igrejas dos séculos XVIII e XIX. Arraias e Dianópolis também guardam memória da mineração e da pecuária do antigo norte goiano."
+    ]
+   },
+   {
+    "titulo": "Economia e transportes",
+    "paragrafos": [
+     "**Agropecuária e energia.** A economia apoia-se na pecuária de corte, na agricultura de grãos em expansão, sobretudo soja e milho, e nos serviços da capital. O rio Tocantins concentra usinas hidrelétricas, como Lajeado, Peixe Angical e Estreito, esta na divisa com o Maranhão.",
+     "**Corredor logístico.** A rodovia Belém-Brasília, BR-153, corta o estado de norte a sul, e a Ferrovia Norte-Sul, que atravessa o Tocantins, liga a produção do Centro-Oeste aos portos do Maranhão. Araguaína, no norte, é o segundo maior município e polo comercial e de serviços."
     ]
    }
   ]
