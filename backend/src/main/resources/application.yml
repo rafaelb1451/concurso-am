@@ -27,6 +27,16 @@ concurso:
     # Sem SMTP configurado, o cadastro nasce verificado? true = sim (dev/teste);
     # produção usa false: sem e-mail, o cadastro falha em vez de criar conta "verificada".
     cadastro-sem-verificacao: ${CADASTRO_SEM_VERIFICACAO:true}
+  # Paginas publicas Sobre/Contato (padroes em SeoTextos.java; vazio = padrao)
+  site:
+    contato-email: ${SITE_CONTATO_EMAIL:contato@qbconcurso.com.br}
+  editorial:
+    nome: ${EDITORIAL_NOME:Marineide Ferreira Brito}
+    funcao: ${EDITORIAL_FUNCAO:Responsável editorial}
+    formacao: ${EDITORIAL_FORMACAO:mestre em educação}
+    juridico-nome: ${EDITORIAL_JURIDICO_NOME:Renê Vieira Peres Neto}
+    juridico-funcao: ${EDITORIAL_JURIDICO_FUNCAO:Advogado, responsável pela revisão jurídica}
+    juridico-oab: ${EDITORIAL_JURIDICO_OAB:}
   # Central de ajuda: destino do formulario "Falar com o suporte" (padrao: o SMTP_FROM).
   suporte:
     email: ${SUPORTE_EMAIL:}
