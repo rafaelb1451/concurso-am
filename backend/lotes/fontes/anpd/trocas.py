@@ -70,7 +70,6 @@ TROCAS = [
  ('especialmente se resultar no enfraquecimento das ferramentas de supervisão parental', 'salvo se resultar no enfraquecimento das ferramentas de supervisão parental', 'A lei veda essas manipulações, especialmente quando enfraquecem a supervisão parental.'),
  ('devem, por padrão, limitar essas funcionalidades', 'podem, por padrão, liberar integralmente essas funcionalidades', 'A lei manda limitar por padrão.'),
  ('É vedada a utilização de técnicas de perfilamento para direcionamento de publicidade comercial a crianças', 'É permitida a utilização de técnicas de perfilamento para direcionamento de publicidade comercial a crianças', 'A lei veda o perfilamento para publicidade a crianças e adolescentes.'),
- ('de até 16 anos de idade devem estar vinculados', 'de até 12 anos de idade devem estar vinculados', 'A idade-limite é de 16 anos.'),
  ('assim que comunicados pela vítima, por seus representantes, pelo Ministério Público ou por entidades representativas, independentemente de ordem judicial', 'somente após ordem judicial, ainda que comunicados pela vítima, por seus representantes, pelo Ministério Público ou por entidades representativas', 'A retirada independe de ordem judicial.'),
  ('vedada a denúncia anônima', 'admitida a denúncia anônima', 'A lei veda a denúncia anônima na notificação.'),
  ('mais de 1.000.000 de usuários registrados', 'mais de 10.000.000 de usuários registrados', 'O limiar é de um milhão de usuários.'),

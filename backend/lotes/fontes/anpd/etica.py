@@ -33,7 +33,7 @@ q(A,F+', art. 130','A suspensão é aplicada em caso de reincidência em faltas 
 q(A,F+', art. 131','Os registros da advertência e da suspensão são cancelados após três e cinco anos de efetivo exercício, respectivamente, se não houver nova infração no período.',True,'Art. 131.',3)
 q(A,F+', art. 138','Configura abandono de cargo a ausência intencional do servidor por mais de quinze dias consecutivos.',False,'O art. 138 exige mais de trinta dias consecutivos.',2)
 q(A,F+', art. 139','A inassiduidade habitual é a falta ao serviço, sem causa justificada, por sessenta dias interpolados durante o período de doze meses.',True,'Art. 139.',2)
-q(A,F+', art. 142, I','A ação disciplinar prescreve em cinco anos quanto às infrações puníveis com demissão, em dois anos quanto à suspensão e em 180 dias quanto à advertência.',True,'Art. 142, I a III.',2)
+q(A,F+', art. 142, I a III','A ação disciplinar prescreve em cinco anos quanto às infrações puníveis com demissão, em dois anos quanto à suspensão e em 180 dias quanto à advertência.',True,'Art. 142, I a III.',2)
 q(A,F+', art. 142, § 1º','O prazo de prescrição da ação disciplinar começa a correr da data em que o fato foi praticado.',False,'O art. 142, § 1º, conta o prazo da data em que o fato se tornou conhecido.',2)
 A='Conflito de interesses (Lei 12.813/2013)'; F='Lei 12.813/2013'
 q(A,F+', art. 3º, I','Conflito de interesses é a situação gerada pelo confronto entre interesses públicos e privados que possa comprometer o interesse coletivo ou influenciar de maneira imprópria o desempenho da função pública.',True,'Art. 3º, I.',1)

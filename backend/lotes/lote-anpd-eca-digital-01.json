@@ -837,13 +837,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 24",
     "dificuldade": 2,
-    "enunciado": "Os usuários ou contas de crianças e de adolescentes de até 12 anos de idade devem estar vinculados ao usuário ou à conta de um de seus responsáveis legais.",
+    "enunciado": "Os usuários ou contas de crianças e de adolescentes de até 16 anos de idade devem estar vinculados ao usuário ou à conta de um de seus responsáveis legais.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 1,
-    "explicacao": "Item errado. A idade-limite é de 16 anos.",
+    "correta": 0,
+    "explicacao": "Item certo. Art. 24, caput. O limite é 16 anos.",
     "concursos": [
       "ANPD"
     ],
