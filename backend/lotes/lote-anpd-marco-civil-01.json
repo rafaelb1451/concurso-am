@@ -285,7 +285,7 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 9º, § 3º",
     "dificuldade": 2,
-    "enunciado": "Na provisão de conexão à internet, onerosa ou gratuita, é permitido monitorar e analisar o conteúdo dos pacotes, desde que sem bloqueá-los de dados, respeitado o disposto no art. 9º.",
+    "enunciado": "Na provisão de conexão à internet, onerosa ou gratuita, é permitido monitorar e analisar o conteúdo dos pacotes de dados, desde que não haja bloqueio, respeitado o disposto no art. 9º.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -1435,7 +1435,7 @@
     "cargo": null,
     "fundamento": "Decreto 12.976/2026, art. 8º, § 1º",
     "dificuldade": 3,
-    "enunciado": "O dever de reduzir o alcance e a visibilidade de ataques coordenados contra mulheres depende de notificação prévia da vítima, devendo o provedor agir de ofício ao identificar os indicadores.",
+    "enunciado": "O dever de reduzir o alcance e a visibilidade de ataques coordenados contra mulheres depende de notificação prévia da vítima, não cabendo ao provedor agir de ofício.",
     "alternativas": [
       "Certo",
       "Errado"

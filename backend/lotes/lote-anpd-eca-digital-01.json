@@ -9,13 +9,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 1º",
     "dificuldade": 1,
-    "enunciado": "A Lei 15.211/2025 aplica-se a todo produto ou serviço de tecnologia da informação direcionado a crianças e a adolescentes no País ou de acesso provável por eles, independentemente de sua localização, desenvolvimento, fabricação, oferta, comercialização e operação.",
+    "enunciado": "A Lei 15.211/2025 aplica-se a todo produto ou serviço de tecnologia da informação direcionado a crianças e a adolescentes no País ou de acesso provável por eles, desde que desenvolvido e fabricado no Brasil.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Reproduz o art. 1º, caput. A lei alcança também fornecedores estrangeiros.",
+    "correta": 1,
+    "explicacao": "Item errado. A lei alcança os produtos e serviços no País ou de acesso provável, independentemente de onde sejam localizados ou desenvolvidos.",
     "concursos": [
       "ANPD"
     ],
@@ -78,13 +78,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 2º, IV",
     "dificuldade": 1,
-    "enunciado": "Caixa de recompensa é a funcionalidade, disponível em certos jogos eletrônicos, que permite ao jogador adquirir, mediante pagamento, itens virtuais consumíveis ou vantagens aleatórias, sem conhecimento prévio de seu conteúdo ou garantia de sua efetiva utilidade.",
+    "enunciado": "Caixa de recompensa é a funcionalidade, disponível em certos jogos eletrônicos, que permite ao jogador adquirir, mediante pagamento, itens virtuais consumíveis ou vantagens aleatórias, com conhecimento prévio de seu conteúdo e garantia de sua efetiva utilidade.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Definição literal do art. 2º, IV.",
+    "correta": 1,
+    "explicacao": "Item errado. A caixa de recompensa caracteriza-se justamente pela ausência de conhecimento prévio do conteúdo.",
     "concursos": [
       "ANPD"
     ],
@@ -147,13 +147,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 2º, XII",
     "dificuldade": 2,
-    "enunciado": "Impulsionamento é a ampliação artificial do alcance, da visibilidade ou da priorização de conteúdo mediante pagamento pecuniário ou valor estimável em dinheiro.",
+    "enunciado": "Impulsionamento é a ampliação artificial do alcance, da visibilidade ou da priorização de conteúdo gratuitamente, por decisão algorítmica sem qualquer pagamento.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. É a definição do art. 2º, XII.",
+    "correta": 1,
+    "explicacao": "Item errado. Impulsionamento, na lei, pressupõe pagamento pecuniário ou valor estimável em dinheiro.",
     "concursos": [
       "ANPD"
     ],
@@ -239,13 +239,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 3º, parágrafo único",
     "dificuldade": 2,
-    "enunciado": "A criança e o adolescente têm o direito de ser educados, orientados e acompanhados por seus pais ou responsáveis legais quanto ao uso da internet, cabendo a estes o exercício do cuidado ativo e contínuo, por meio de ferramentas de supervisão parental adequadas à idade e ao desenvolvimento.",
+    "enunciado": "A criança e o adolescente têm o direito de ser educados, orientados e acompanhados exclusivamente pelos fornecedores, sem participação dos pais ou responsáveis legais quanto ao uso da internet, cabendo a estes o exercício do cuidado ativo e contínuo, por meio de ferramentas de supervisão parental adequadas à idade e ao desenvolvimento.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Texto do parágrafo único do art. 3º.",
+    "correta": 1,
+    "explicacao": "Item errado. Cabe aos pais ou responsáveis o cuidado ativo e contínuo.",
     "concursos": [
       "ANPD"
     ],
@@ -262,13 +262,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 4º, II",
     "dificuldade": 1,
-    "enunciado": "Entre os fundamentos da utilização de produtos ou serviços de tecnologia da informação por crianças e adolescentes está a prevalência absoluta de seus interesses.",
+    "enunciado": "Entre os fundamentos da utilização de produtos ou serviços de tecnologia da informação por crianças e adolescentes está a prevalência relativa de seus interesses, ponderada com o interesse econômico do fornecedor.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 4º, II. O art. 4º também lista a proteção integral (I) e a condição peculiar de pessoa em desenvolvimento (III).",
+    "correta": 1,
+    "explicacao": "Item errado. A lei fala em prevalência absoluta.",
     "concursos": [
       "ANPD"
     ],
@@ -354,13 +354,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 7º",
     "dificuldade": 1,
-    "enunciado": "Os fornecedores devem garantir, por padrão e desde a concepção, a configuração no modelo mais protetivo disponível em relação à privacidade e à proteção de dados pessoais de crianças e adolescentes.",
+    "enunciado": "Os fornecedores devem garantir, por padrão e desde a concepção, a configuração no modelo menos restritivo disponível em relação à privacidade e à proteção de dados pessoais de crianças e adolescentes.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 7º, caput: privacidade por padrão (privacy by default).",
+    "correta": 1,
+    "explicacao": "Item errado. O padrão deve ser o modelo mais protetivo.",
     "concursos": [
       "ANPD"
     ],
@@ -446,13 +446,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 9º, § 1º",
     "dificuldade": 1,
-    "enunciado": "Os fornecedores que disponibilizarem conteúdo impróprio ou proibido para menores de 18 anos devem adotar mecanismos confiáveis de verificação de idade a cada acesso, sendo vedada a autodeclaração.",
+    "enunciado": "Os fornecedores que disponibilizarem conteúdo impróprio ou proibido para menores de 18 anos devem adotar mecanismos confiáveis de verificação de idade apenas no cadastro, admitida a autodeclaração.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 9º, § 1º: verificação confiável a cada acesso do usuário, vedada a autodeclaração.",
+    "correta": 1,
+    "explicacao": "Item errado. A lei exige verificação confiável a cada acesso e veda a autodeclaração.",
     "concursos": [
       "ANPD"
     ],
@@ -561,13 +561,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 13",
     "dificuldade": 1,
-    "enunciado": "Os dados coletados para a verificação de idade de crianças e adolescentes poderão ser utilizados unicamente para essa finalidade, vedado seu tratamento para qualquer outro propósito.",
+    "enunciado": "Os dados coletados para a verificação de idade de crianças e adolescentes poderão ser utilizados para essa e outras finalidades comerciais, permitido seu tratamento para qualquer outro propósito.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 13: finalidade exclusiva.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 13 limita o uso à verificação de idade.",
     "concursos": [
       "ANPD"
     ],
@@ -676,13 +676,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 18, § 2º",
     "dificuldade": 3,
-    "enunciado": "É vedado ao fornecedor projetar, modificar ou manipular interfaces com o objetivo ou efeito de comprometer a autonomia ou a escolha do usuário, especialmente se resultar no enfraquecimento das ferramentas de supervisão parental.",
+    "enunciado": "É vedado ao fornecedor projetar, modificar ou manipular interfaces com o objetivo ou efeito de comprometer a autonomia ou a escolha do usuário, salvo se resultar no enfraquecimento das ferramentas de supervisão parental.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 18, § 2º.",
+    "correta": 1,
+    "explicacao": "Item errado. A lei veda essas manipulações, especialmente quando enfraquecem a supervisão parental.",
     "concursos": [
       "ANPD"
     ],
@@ -768,13 +768,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 21, parágrafo único",
     "dificuldade": 2,
-    "enunciado": "Os jogos eletrônicos com funcionalidades de interação entre usuários devem, por padrão, limitar essas funcionalidades, de modo a assegurar o consentimento dos pais ou responsáveis legais.",
+    "enunciado": "Os jogos eletrônicos com funcionalidades de interação entre usuários podem, por padrão, liberar integralmente essas funcionalidades, de modo a assegurar o consentimento dos pais ou responsáveis legais.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 21, parágrafo único.",
+    "correta": 1,
+    "explicacao": "Item errado. A lei manda limitar por padrão.",
     "concursos": [
       "ANPD"
     ],
@@ -791,13 +791,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 22",
     "dificuldade": 2,
-    "enunciado": "É vedada a utilização de técnicas de perfilamento para direcionamento de publicidade comercial a crianças e a adolescentes, bem como o emprego de análise emocional, realidade aumentada, realidade estendida e realidade virtual para esse fim.",
+    "enunciado": "É permitida a utilização de técnicas de perfilamento para direcionamento de publicidade comercial a crianças e a adolescentes, bem como o emprego de análise emocional, realidade aumentada, realidade estendida e realidade virtual para esse fim.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 22.",
+    "correta": 1,
+    "explicacao": "Item errado. A lei veda o perfilamento para publicidade a crianças e adolescentes.",
     "concursos": [
       "ANPD"
     ],
@@ -837,13 +837,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 24",
     "dificuldade": 2,
-    "enunciado": "Os usuários ou contas de crianças e de adolescentes de até 16 anos de idade devem estar vinculados ao usuário ou à conta de um de seus responsáveis legais.",
+    "enunciado": "Os usuários ou contas de crianças e de adolescentes de até 12 anos de idade devem estar vinculados ao usuário ou à conta de um de seus responsáveis legais.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 24, caput. O limite é 16 anos.",
+    "correta": 1,
+    "explicacao": "Item errado. A idade-limite é de 16 anos.",
     "concursos": [
       "ANPD"
     ],
@@ -952,13 +952,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 29",
     "dificuldade": 2,
-    "enunciado": "Os fornecedores devem retirar o conteúdo que viola direitos de crianças e adolescentes assim que comunicados pela vítima, por seus representantes, pelo Ministério Público ou por entidades representativas, independentemente de ordem judicial.",
+    "enunciado": "Os fornecedores devem retirar o conteúdo que viola direitos de crianças e adolescentes somente após ordem judicial, ainda que comunicados pela vítima, por seus representantes, pelo Ministério Público ou por entidades representativas.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 29, caput: a retirada independe de ordem judicial.",
+    "correta": 1,
+    "explicacao": "Item errado. A retirada independe de ordem judicial.",
     "concursos": [
       "ANPD"
     ],
@@ -998,13 +998,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 29, §§ 2º e 4º",
     "dificuldade": 3,
-    "enunciado": "A notificação para retirada de conteúdo deve conter elementos que permitam a identificação técnica específica do conteúdo e do autor da notificação, vedada a denúncia anônima; os conteúdos jornalísticos e os submetidos a controle editorial não se sujeitam a esse procedimento de retirada.",
+    "enunciado": "A notificação para retirada de conteúdo deve conter elementos que permitam a identificação técnica específica do conteúdo e do autor da notificação, admitida a denúncia anônima; os conteúdos jornalísticos e os submetidos a controle editorial não se sujeitam a esse procedimento de retirada.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 29, §§ 2º e 4º.",
+    "correta": 1,
+    "explicacao": "Item errado. A lei veda a denúncia anônima na notificação.",
     "concursos": [
       "ANPD"
     ],
@@ -1044,13 +1044,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 31",
     "dificuldade": 2,
-    "enunciado": "Os provedores de aplicações com mais de 1.000.000 de usuários registrados na faixa etária de crianças e adolescentes devem elaborar relatórios semestrais, em língua portuguesa, publicados em seu sítio eletrônico.",
+    "enunciado": "Os provedores de aplicações com mais de 10.000.000 de usuários registrados na faixa etária de crianças e adolescentes devem elaborar relatórios semestrais, em língua portuguesa, publicados em seu sítio eletrônico.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 31, caput.",
+    "correta": 1,
+    "explicacao": "Item errado. O limiar é de um milhão de usuários.",
     "concursos": [
       "ANPD"
     ],
@@ -1159,13 +1159,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 35, I e II",
     "dificuldade": 2,
-    "enunciado": "As sanções previstas incluem advertência, com prazo de até 30 dias para medidas corretivas, e multa simples de até 10% do faturamento do grupo econômico no Brasil, limitada a R$ 50 milhões por infração.",
+    "enunciado": "As sanções previstas incluem advertência, com prazo de até 30 dias para medidas corretivas, e multa simples de até 2% do faturamento do grupo econômico no Brasil, limitada a R$ 50 milhões por infração.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 35, I e II.",
+    "correta": 1,
+    "explicacao": "Item errado. Na Lei 15.211 o teto é de 10% (na LGPD é 2%).",
     "concursos": [
       "ANPD"
     ],
@@ -1205,13 +1205,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 35, § 5º",
     "dificuldade": 3,
-    "enunciado": "A advertência e a multa simples são aplicadas pela autoridade administrativa autônoma; a suspensão temporária e a proibição de exercício das atividades são aplicadas pelo Poder Judiciário.",
+    "enunciado": "A advertência e a multa simples são aplicadas pela autoridade administrativa autônoma; a suspensão temporária e a proibição de exercício das atividades são aplicadas pela autoridade administrativa.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 35, § 5º.",
+    "correta": 1,
+    "explicacao": "Item errado. A suspensão e a proibição de atividades são aplicadas pelo Poder Judiciário.",
     "concursos": [
       "ANPD"
     ],
@@ -1251,13 +1251,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 35, § 2º",
     "dificuldade": 2,
-    "enunciado": "No caso de empresa estrangeira, respondem solidariamente pelo pagamento da multa sua filial, sucursal, escritório ou estabelecimento situado no País.",
+    "enunciado": "No caso de empresa estrangeira, respondem apenas subsidiariamente pelo pagamento da multa sua filial, sucursal, escritório ou estabelecimento situado no País.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 35, § 2º.",
+    "correta": 1,
+    "explicacao": "Item errado. A responsabilidade é solidária.",
     "concursos": [
       "ANPD"
     ],
@@ -1274,13 +1274,13 @@
     "cargo": null,
     "fundamento": "Lei 15.211/2025, art. 36-A",
     "dificuldade": 3,
-    "enunciado": "Os valores das multas aplicadas com base na lei são destinados, pelo prazo de cinco anos, ao Fundo Nacional para a Criança e o Adolescente.",
+    "enunciado": "Os valores das multas aplicadas com base na lei são destinados, pelo prazo de cinco anos, ao Fundo de Defesa de Direitos Difusos.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 36-A.",
+    "correta": 1,
+    "explicacao": "Item errado. O destino é o Fundo Nacional para a Criança e o Adolescente.",
     "concursos": [
       "ANPD"
     ],

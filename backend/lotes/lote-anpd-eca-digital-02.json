@@ -446,13 +446,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 17",
     "dificuldade": 2,
-    "enunciado": "O fornecedor que permita a visualização de imagens ou vídeos pornográficos deve, quando o usuário não estiver cadastrado ou a idade não for verificada, exibir normalmente mediante autodeclaração, sem precisar ocultar, desfocar ou não exibir o conteúdo por padrão, ou exigir verificação de idade para desbloqueio, vedada a mera autodeclaração.",
+    "enunciado": "O fornecedor que permita a visualização de imagens ou vídeos pornográficos deve, quando o usuário não estiver cadastrado ou a idade não for verificada, ocultar, desfocar ou não exibir o conteúdo por padrão, ou exigir verificação de idade para desbloqueio, admitida a mera autodeclaração.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "correta": 1,
-    "explicacao": "Item errado. O art. 17 exige ocultar, desfocar ou exigir verificação, vedada a autodeclaração.",
+    "explicacao": "Item errado. O art. 17 veda a mera autodeclaração.",
     "concursos": [
       "ANPD"
     ],

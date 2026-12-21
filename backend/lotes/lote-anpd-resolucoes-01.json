@@ -1090,7 +1090,7 @@
     "cargo": null,
     "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 7º",
     "dificuldade": 3,
-    "enunciado": "A legislação nacional se aplica à transferência internacional somente quando a operação de tratamento for realizada no território nacional e a sede do controlador estiver no Brasil, quando a atividade tiver por objetivo a oferta de bens ou serviços a indivíduos no Brasil ou quando os dados forem coletados no território nacional.",
+    "enunciado": "A legislação nacional se aplica à transferência internacional quando a operação de tratamento for realizada no território nacional, quando a atividade tiver por objetivo a oferta de bens ou serviços a indivíduos no Brasil e desde que a sede do controlador esteja no Brasil.",
     "alternativas": [
       "Certo",
       "Errado"
