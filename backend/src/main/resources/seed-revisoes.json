@@ -3078,6 +3078,340 @@
   "enunciado": "Em 01/12/X0, uma sociedade empresária adquiriu ações de emissão própria para mantê-las em tesouraria por R$100.000. Na aquisição, incorreu em custos de transação de R$15.000. Assinale a opção que indica a contabilização da aquisição pela sociedade empresária."
  },
  {
+  "hash": "ff8ff3bb36647a199866e17a26bad7dd",
+  "alternativas": [
+   "prisão imediata de dirigentes sindicais, como sanção penal automática prevista na lei de greve para ausência de aviso prévio a usuários de serviço essencial paralisado",
+   "é irrelevante, pois direito de greve dispensa qualquer comunicação prévia ao empregador",
+   "compromete a regularidade do movimento e pode fundamentar abusividade da greve",
+   "gera prisão imediata dos dirigentes sindicais",
+   "autoriza dispensa por justa causa de todos os grevistas"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 7.783/1989: o aviso prévio ao empregador é de 48 horas (art. 3º, parágrafo único); nas atividades essenciais, a comunicação ao empregador e aos usuários deve ocorrer com antecedência mínima de 72 horas (art. 13). A falta do aviso compromete a regularidade do movimento e pode fundamentar a abusividade (arts. 3º, 4º e 14); não há prisão automática nem justa causa de todos os grevistas."
+ },
+ {
+  "hash": "b2dedb48f8792c674377bd9807436d2f",
+  "alternativas": [
+   "No prazo de dois anos.",
+   "No prazo de dez anos.",
+   "Sem prazo definido.",
+   "Em até 30 dias.",
+   "Apenas após aprovação do Congresso Nacional."
+  ],
+  "correta": 0,
+  "explicacao": "O prazo de dois anos não está na CF: o art. 184, § 2º, só diz que o decreto declaratório autoriza a União a propor a ação. O prazo decadencial de dois anos, contado da publicação do decreto, está na LC 76/1993, art. 3º. Passado esse prazo sem ajuizamento, o decreto caduca e só pode ser renovado após um ano."
+ },
+ {
+  "hash": "7e5a0b70dd4b02c899ab51649ffb5d47",
+  "alternativas": [
+   "Indisponíveis.",
+   "Livremente alienáveis a particulares.",
+   "Usucapíveis em cinco anos.",
+   "Destinadas obrigatoriamente à mineração.",
+   "Transferíveis sem lei aos municípios."
+  ],
+  "correta": 0,
+  "explicacao": "Terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º; o art. 188 trata das terras públicas e da reforma agrária). Indisponíveis, não podem ser alienadas, nem usucapidas (art. 191, parágrafo único)."
+ },
+ {
+  "hash": "70fb2580f793fcb7405208c89333aa48",
+  "alternativas": [
+   "bem dos Estados fronteiriços, de livre disposição por eles.",
+   "área de propriedade privada sem qualquer restrição legal.",
+   "área fundamental à defesa do território nacional, regulada em lei.",
+   "território sob administração das Forças Armadas, sem lei específica.",
+   "zona de livre comércio isenta de fiscalização fundiária."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 20, § 2º: a faixa de fronteira, de até 150 km de largura ao longo das fronteiras terrestres, é fundamental para a defesa do território nacional, e sua ocupação e utilização são reguladas em lei (Lei 6.634/1979). A faixa não é, como um todo, bem da União: o art. 20, II, só atribui à União as terras devolutas indispensáveis à defesa das fronteiras. Há propriedade privada na faixa, sujeita a restrições legais."
+ },
+ {
+  "hash": "ad1a7704340153c9b95f80cc2bba053d",
+  "alternativas": [
+   "novas enfiteuses podem ser constituídas livremente por escritura pública .",
+   "todas as enfiteuses existentes foram extintas sem indenização.",
+   "a enfiteuse é o regime padrão dos assentamentos de reforma agrária.",
+   "o laudêmio é devido em dobro nas transmissões de bens aforados.",
+   "novas enfiteuses são vedadas; as existentes subsistem, sem laudêmio sobre construções"
+  ],
+  "correta": 4,
+  "explicacao": "CC, art. 2.038: ficam proibidas a constituição de enfiteuses e subenfiteuses; as existentes subsistem, regendo-se pelo CC/1916, até sua extinção. Nos aforamentos existentes é vedado cobrar laudêmio ou prestação análoga nas transmissões de bem aforado sobre o valor das construções ou plantações (§ 1º, I). Os terrenos de marinha seguem lei especial (§ 2º). Assentamentos de reforma agrária usam título de domínio ou concessão de uso, não enfiteuse."
+ },
+ {
+  "hash": "b0073719867d7fb89e29cfd214105162",
+  "alternativas": [
+   "desapropriadas com indenização prévia e justa em dinheiro.",
+   "apenas multadas, mantida a propriedade com o infrator.",
+   "expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem prejuízo de outras sanções legais.",
+   "arrendadas compulsoriamente a cooperativas de produtores.",
+   "revertidas ao Município para construção de equipamentos públicos , ressalvadas as hipóteses excepcionais previstas na legislação vigente sobre a matéria , sem prejuízo das regras especiais aplicáveis às situações excepcionais previstas em lei."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 243, com a redação da EC 81/2014: as propriedades rurais e urbanas onde forem localizadas culturas ilegais de plantas psicotrópicas ou a exploração de trabalho escravo são expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização e sem prejuízo de outras sanções. A destinação a \"assentamento de colonos para cultivo de produtos alimentícios e medicamentosos\" era a redação anterior à EC 81/2014."
+ },
+ {
+  "hash": "ed542cd6191bdac63e5b08ade90a587b",
+  "alternativas": [
+   "2 anos contados da publicação do decreto declaratório.",
+   "5 anos contados da vistoria prévia, prazo idêntico ao da desapropriação por utilidade pública em geral.",
+   "6 meses contados da notificação do proprietário, vedada qualquer prorrogação administrativa do decreto.",
+   "10 anos contados do registro imobiliário, período equivalente ao da inegociabilidade do título do assentado.",
+   "prazo indeterminado, pois decreto de interesse social para reforma agrária nunca perde eficácia pelo decurso do tempo."
+  ],
+  "correta": 0,
+  "explicacao": "A ação de desapropriação para reforma agrária deve ser proposta em até 2 anos contados da publicação do decreto declaratório (LC 76/1993, art. 3º); passado o prazo, o decreto caduca. Não se confunde com os prazos da desapropriação por utilidade pública nem com a inegociabilidade do título (10 anos, CF, art. 189)."
+ },
+ {
+  "hash": "ed39561b194951dd2eafd3e6a552fe0d",
+  "alternativas": [
+   "autorização exclusiva do município fronteiriço, sem qualquer participação de órgão federal de defesa ou segurança.",
+   "aprovação da assembleia legislativa estadual, competente para dispor sobre segurança nacional em área de fronteira.",
+   "licença ambiental simplificada apenas, dispensado exame de questões de defesa e de ocupação estrangeira.",
+   "registro em cartório de imóveis somente, formalidade suficiente para qualquer atividade na faixa de fronteira.",
+   "assentimento prévio do Conselho de Defesa Nacional, por serem consideradas de segurança nacional."
+  ],
+  "correta": 4,
+  "explicacao": "Na faixa de fronteira (CF, art. 20, § 2º), de até 150 km, a Lei 6.634/1979 submete certos atos e atividades ao assentimento prévio do Conselho de Defesa Nacional (antigo Conselho de Segurança Nacional; cf. CF, art. 91, § 1º, III)."
+ },
+ {
+  "hash": "68b330dcbbc9fd6bdf70e602847d21b9",
+  "alternativas": [
+   "título de domínio pleno e imediato, livremente negociável no mercado desde a assinatura do termo de assentamento pelo beneficiário.",
+   "escritura pública de compra e venda lavrada em cartório, com financiamento bancário comum e garantia hipotecária do lote recebido.",
+   "contrato de concessão de uso (CCU), podendo depois obter título de domínio ou concessão de direito real de uso, cumpridas as condições legais.",
+   "autorização precária verbal do INCRA, sem instrumento formal, até que o assentamento seja emancipado pela administração pública federal.",
+   "contrato de arrendamento rural com o INCRA, regido pelo Estatuto da Terra e com preço anual equivalente a percentual do valor do lote."
+  ],
+  "correta": 2,
+  "explicacao": "O assentado recebe inicialmente o contrato de concessão de uso (CCU) e, cumpridas as condições, o título de domínio ou a CDRU, inegociáveis por dez anos (Lei 8.629/1993, art. 18, § 1º; CF, art. 189)."
+ },
+ {
+  "hash": "476e34c7d5dbe3203e59c8466579cdb2",
+  "alternativas": [
+   "50% do valor de mercado do imóvel, percentual mínimo exigido para garantir remuneração adequada ao proprietário arrendador.",
+   "30% da produção obtida pelo arrendatário, forma obrigatória de pagamento prevista para todos os contratos de arrendamento rural.",
+   "15% do valor cadastral do imóvel, incluídas as benfeitorias que integrem o contrato.",
+   "100% do valor cadastral do imóvel por ano de contrato, limite destinado a estimular a oferta de terras para arrendamento.",
+   "qualquer valor livremente pactuado, pois o Estatuto da Terra não impõe teto ao preço do arrendamento rural entre particulares."
+  ],
+  "correta": 2,
+  "explicacao": "A retribuição do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), salvo exceção legal para glebas de exploração intensiva de alto rendimento."
+ },
+ {
+  "hash": "ab23b5f1e95226def8d8924f3ef205c0",
+  "alternativas": [
+   "propriedade dos Estados fronteiriços, sem restrições",
+   "área de livre ocupação por estrangeiros residentes",
+   "zona franca isenta de fiscalização federal permanente",
+   "propriedade dos Municípios limítrofes com outros países",
+   "área essencial à defesa nacional, com restrições legais de uso"
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 20, § 2º: a faixa de fronteira, de até 150 km, é fundamental para a defesa do território nacional e sua ocupação e utilização são reguladas em lei (Lei 6.634/1979), com restrições como o assentimento prévio do Conselho de Defesa Nacional para concessões e alienações de terras. A faixa não é, como um todo, bem da União: só o são as terras devolutas indispensáveis à defesa das fronteiras (art. 20, II)."
+ },
+ {
+  "hash": "18afb1b8160534ebc19bcae873e9ecc9",
+  "alternativas": [
+   "dois anos para exploração de lavoura permanente",
+   "dez anos para qualquer tipo de exploração rural",
+   "cinco anos para exploração de lavoura permanente ou de pecuária de grande porte.",
+   "um ano para pecuária de pequeno e médio porte",
+   "quatro anos para atividades florestais comerciais, ainda que presentes os demais requisitos exigidos para a hipótese"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b9724fea0d0d03ac7e3c0608bd6c029a",
+  "alternativas": [
+   "livre, podendo ser vendidas a particulares sem restrições, de acordo com o entendimento consolidado sobre a matéria em exame",
+   "compatível com essa finalidade, vedada sua alienação para outros fins",
+   "exclusivamente urbana, para expansão das cidades",
+   "reservada à instalação de indústrias de grande porte",
+   "destinada a loteamentos privados de alto padrão"
+  ],
+  "correta": 1,
+  "explicacao": "As terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º), e a destinação das terras públicas e devolutas é compatibilizada com a política agrícola e o plano nacional de reforma agrária (art. 188, caput). Alienações acima de 2.500 ha dependem de aprovação do Congresso (art. 188, § 1º)."
+ },
+ {
+  "hash": "8625243b045bb5c0a021475634feda9d",
+  "alternativas": [
+   "no prazo de cinco anos, contado da vistoria prévia realizada no imóvel a ser desapropriado, segundo a orientação predominante adotada para hipóteses dessa natureza",
+   "a qualquer tempo, pois o decreto expropriatório não está sujeito a prazo de caducidade",
+   "no prazo de dois anos, contado da publicação do decreto expropriatório, sob pena de caducidade",
+   "no prazo de cento e oitenta dias, contado da notificação pessoal do proprietário do imóvel",
+   "somente após o pagamento integral da indenização, em dinheiro, ao proprietário expropriado"
+  ],
+  "correta": 2,
+  "explicacao": "LC 76/1993, art. 3º: a ação de desapropriação deve ser proposta no prazo de dois anos contados da publicação do decreto declaratório, sob pena de caducidade. A CF (art. 184, § 2º) apenas diz que o decreto autoriza a União a propor a ação; a indenização é prévia, por depósito e títulos da dívida agrária."
+ },
+ {
+  "hash": "9cf7ffbeaf7cb914342bf786a8e139da",
+  "alternativas": [
+   "cinquenta por cento do valor de mercado do imóvel, apurado por avaliação judicial prévia à celebração",
+   "trinta por cento da produção obtida pelo arrendatário, qualquer que seja a cultura explorada no imóvel, de acordo com a regulamentação vigente sobre o tema aqui tratado",
+   "valor livremente ajustado pelas partes, sem qualquer limite legal, por força da autonomia da vontade",
+   "quinze por cento do valor cadastral do imóvel, incluídas as benfeitorias, ressalvadas hipóteses legais específicas",
+   "dez por cento do valor da terra nua, vedada a inclusão de benfeitorias no cálculo do preço máximo"
+  ],
+  "correta": 3,
+  "explicacao": "O preço do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), com regras próprias para glebas selecionadas de exploração intensiva de alto rendimento."
+ },
+ {
+  "hash": "b11931db71ad6649df3e83de8bd7ac5b",
+  "alternativas": [
+   "um ano, correspondente a uma safra.",
+   "dez anos, prazo mínimo de qualquer arrendamento rural.",
+   "três anos, por se tratar de lavoura temporária.",
+   "sete anos, prazo mínimo de toda exploração agrícola.",
+   "cinco anos, por se tratar de cultura de grande porte."
+  ],
+  "correta": 2,
+  "explicacao": "Pelo regulamento dos contratos agrários (Decreto 59.566/1966, art. 13), o arrendamento de lavoura temporária ou de pecuária de pequeno e médio porte tem prazo mínimo de três anos (cinco anos para lavoura permanente e pecuária de grande porte; sete para exploração florestal). Sem prazo ajustado, presume-se o prazo mínimo legal."
+ },
+ {
+  "hash": "2554f7ca1217b6e4d7ff33b7f8de7535",
+  "alternativas": [
+   "um ano, contado da data de emissão do cheque devolvido por insuficiência de fundos na conta do emitente",
+   "cinco anos, prazo geral de prescrição das pretensões de cobrança de dívidas líquidas constantes de instrumento público",
+   "três anos, contados da data do protesto do cheque por falta de pagamento lavrado perante o tabelião competente",
+   "dois anos, contados do dia em que se consumar a prescrição da ação de execução do cheque",
+   "dez anos, prazo correspondente à prescrição geral prevista no Código Civil para pretensões sem prazo específico"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 7.357/1985: a ação de execução do cheque prescreve em seis meses, contados da expiração do prazo de apresentação (art. 59); a ação de enriquecimento sem causa (locupletamento) prescreve em dois anos, contados do dia em que se consumar a prescrição da execução (art. 61). Os demais prazos não são os da Lei do Cheque."
+ },
+ {
+  "hash": "ba733471f384376b4b804d2d58229e2d",
+  "alternativas": [
+   "dois anos, como a convenção coletiva de trabalho.",
+   "um ano, renovável automaticamente por igual período.",
+   "quatro anos.",
+   "seis meses, contados da data-base da categoria profissional.",
+   "dez anos, para garantir estabilidade às relações coletivas."
+  ],
+  "correta": 2,
+  "explicacao": "CLT, art. 868, parágrafo único: o tribunal fixa o prazo de vigência da sentença normativa, que não pode ser superior a quatro anos. O limite de dois anos é o da convenção e do acordo coletivo (art. 614, § 3º)."
+ },
+ {
+  "hash": "7449e8f3f4761d57c7743da63412a898",
+  "alternativas": [
+   "criação automática de sindicato onde não há organização dos trabalhadores da categoria",
+   "aplicação de norma coletiva de categoria totalmente diversa",
+   "dispensa de publicação e depósito da norma estendida",
+   "extensão a empregados de outro país sem vínculo com categoria inorganizada brasileira, ainda que sem identidade de condições de trabalho com os trabalhadores abrangidos pela convenção coletiva originária",
+   "prevalência de norma estendida sobre lei federal imperativa"
+  ],
+  "correta": 0,
+  "explicacao": "A CLT admite que federação (e, na falta, confederação) celebre convenção para categoria inorganizada em sindicato (art. 611, § 2º), e prevê o procedimento do acordo coletivo quando o sindicato se recusa a negociar (art. 617); a extensão da norma coletiva exige requisitos formais. Nada disso cria sindicato automaticamente, afasta a publicidade/depósito (art. 614) ou permite norma abaixo dos direitos indisponíveis (art. 611-B)."
+ },
+ {
+  "hash": "c336636a7ea27d397cbbb1d2bd7002d4",
+  "alternativas": [
+   "a aposentadoria, transformando mandato temporário em estabilidade definitiva e vitalícia no emprego ocupado pelo trabalhador eleito",
+   "dois anos após o final do mandato, período de garantia de emprego previsto para cipeiro eleito em comissão interna de prevenção de acidentes constituída no estabelecimento empresarial empregador",
+   "o final do mandato, sem projeção, ainda que dispensado no dia seguinte ao encerramento por represália",
+   "um ano após o final do mandato exercido na comissão interna de prevenção",
+   "cinco anos após o mandato, como compensação pelos riscos assumidos na fiscalização das condições de segurança e saúde"
+  ],
+  "correta": 3,
+  "explicacao": "CF, ADCT, art. 10, II, a, e CLT, art. 165 (Súmula 339 do TST): o empregado eleito para cargo de direção da CIPA tem garantia contra dispensa arbitrária ou sem justa causa desde o registro da candidatura até um ano após o final do mandato. A finalidade da comissão é a prevenção de acidentes e doenças do trabalho."
+ },
+ {
+  "hash": "101a4af2dc1fdbb79f010a5ad44d5aaf",
+  "alternativas": [
+   "diretamente pelos empregados interessados, reunidos em comissão eleita no local de trabalho, sem qualquer participação de entidade sindical de grau superior da categoria profissional.",
+   "pelas federações correspondentes e, na falta destas, pelas confederações respectivas, no âmbito de sua representação, observadas as formalidades legais para a negociação coletiva.",
+   "pelo Ministério Público do Trabalho, na qualidade de substituto processual da categoria inorganizada, com poderes para pactuar condições de trabalho em nome dos trabalhadores abrangidos.",
+   "pela Justiça do Trabalho, mediante sentença normativa proferida de ofício, sempre que constatar a inexistência de sindicato representativo em determinada base territorial municipal.",
+   "pelas centrais sindicais de trabalhadores, que assumem, nessa hipótese, a representação legal da categoria para todos os fins de negociação coletiva e de celebração de normas coletivas."
+  ],
+  "correta": 1,
+  "explicacao": "CLT, art. 611, § 2º: as federações e, na falta delas, as confederações representativas de categorias econômicas ou profissionais podem celebrar convenções coletivas para as categorias a elas vinculadas e inorganizadas em sindicatos. O art. 617 trata do procedimento do acordo coletivo quando o sindicato se recusa a negociar. Empregados reunidos, MPT, Justiça do Trabalho e centrais não celebram convenção nesse caso."
+ },
+ {
+  "hash": "81344a0afc50ddd288fa01a639c5c401",
+  "alternativas": [
+   "imediatamente após a assinatura pelas partes, independentemente de depósito ou registro, ainda que o instrumento preveja expressamente data posterior para o início de sua vigência.",
+   "somente após a homologação do instrumento pela Justiça do Trabalho, em procedimento de jurisdição voluntária destinado a verificar a legalidade de todas as cláusulas econômicas pactuadas.",
+   "trinta dias após a publicação do extrato do instrumento em jornal de grande circulação da base territorial do sindicato, requisito indispensável para a eficácia perante terceiros interessados.",
+   "apenas no exercício financeiro seguinte ao da assinatura, para permitir o planejamento orçamentário das empresas abrangidas e a adequação de suas folhas de pagamento às novas condições.",
+   "três dias após a data da entrega do instrumento para depósito e registro."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "6e1a241f91d30521e441f292242379ac",
+  "alternativas": [
+   "é válida se aprovada em assembleia com participação majoritária de trabalhadoras da categoria.",
+   "é válida enquanto durar a convenção, por prevalecer o negociado sobre o legislado.",
+   "é nula, pois norma coletiva não pode suprimir a proibição de discriminação salarial por sexo.",
+   "só é nula se houver reclamação individual de empregada prejudicada pela cláusula coletiva.",
+   "pode ser mantida se a empresa conceder outro benefício compensatório às trabalhadoras."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 7º, XXX, veda diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo (v. também CLT, arts. 5º e 461). Essa proibição é direito constitucional indisponível: a norma coletiva não pode suprimi-la nem reduzi-la (CLT, art. 611-B, proteção do trabalho da mulher e direitos constitucionais)."
+ },
+ {
+  "hash": "7d3db93fe408464d9eaf8ac0a72b3a63",
+  "alternativas": [
+   "pode ser mantida mediante compensação financeira mensal paga às empregadas lactantes.",
+   "é nula, pois a proteção à maternidade está entre os direitos indisponíveis do art. 611-B.",
+   "depende apenas de aprovação em assembleia das trabalhadoras da categoria profissional.",
+   "é válida se a empresa mantiver creche no local de trabalho para os filhos das empregadas.",
+   "só é válida após o sexto mês de vida da criança, quando cessa a proteção legal expressa."
+  ],
+  "correta": 1,
+  "explicacao": "CLT, art. 611-B, XXX: não pode ser suprimida ou reduzida por norma coletiva a proteção prevista nos arts. 373-A, 390, 392, 392-A, 394, 394-A, 395, 396 e 400 da CLT, entre elas os intervalos para amamentação do art. 396. O inciso XIII trata da licença-maternidade de 120 dias."
+ },
+ {
+  "hash": "784b9e1ddfa34682c139e9876281568c",
+  "alternativas": [
+   "alcança todos os nomeados pela diretoria, sem qualquer limite numérico legal aplicável, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
+   "limita-se aos dirigentes e suplentes dentro do número legal de sete diretores e três membros do conselho fiscal, não alcançando cargos criados além desse limite.",
+   "limita-se apenas ao presidente do sindicato, excluídos os demais diretores eleitos.",
+   "alcança diretores adjuntos se o estatuto sindical assim dispuser expressamente.",
+   "depende de reconhecimento da estabilidade pelo empregador em acordo coletivo prévio."
+  ],
+  "correta": 1,
+  "explicacao": "TST, Súmula 369, II: o art. 522 da CLT foi recepcionado pela CF/88 e limita a sete o número de dirigentes sindicais com estabilidade (três membros no conselho fiscal, segundo o mesmo artigo). Diretores adjuntos criados além desse limite não gozam da garantia."
+ },
+ {
+  "hash": "3ff3dfb8dd1a1a78c8858bba98cf1e49",
+  "alternativas": [
+   "é nula, pois disposição de contrato individual que contrarie normas de convenção ou acordo coletivo de trabalho é considerada nula de pleno direito.",
+   "é válida, porque a vontade individual do empregado prevalece sobre a norma coletiva.",
+   "é válida se o empregado receber outros benefícios que compensem o piso salarial menor, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
+   "depende de impugnação pelo sindicato em até trinta dias da assinatura do contrato.",
+   "só é nula se o salário ficar abaixo do salário mínimo nacional vigente no país."
+  ],
+  "correta": 0,
+  "explicacao": "CLT, art. 619: nenhuma disposição de contrato individual de trabalho que contrarie normas de convenção ou acordo coletivo pode prevalecer na execução do contrato, sendo nula de pleno direito (o art. 622 trata da multa pelas condições contrárias). A concordância do empregado não convalida a cláusula."
+ },
+ {
+  "hash": "7a5514afaede67536f7eb122e54742bd",
+  "alternativas": [
+   "recurso ordinário para o Tribunal Superior do Trabalho, no prazo de oito dias, contra decisão definitiva em dissídio coletivo.",
+   "recurso de revista, por se tratar de decisão de tribunal regional em matéria trabalhista, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
+   "agravo de instrumento, dirigido ao próprio tribunal regional que proferiu a decisão.",
+   "recurso extraordinário direto ao Supremo Tribunal Federal, sem passagem pelo TST.",
+   "embargos de declaração apenas, vedado qualquer recurso contra sentença normativa."
+  ],
+  "correta": 0,
+  "explicacao": "CLT, art. 895, II: cabe recurso ordinário ao TST, em oito dias, das decisões definitivas ou terminativas dos Tribunais Regionais em processos de sua competência originária, inclusive nos dissídios coletivos. Recurso de revista é para dissídios individuais; não há recurso extraordinário direto."
+ },
+ {
+  "hash": "02a088145976591c094ed991f96833fc",
+  "alternativas": [
+   "a greve é juridicamente impossível, pois só sindicato pode deflagrar movimento paredista, ainda que presentes os demais requisitos formais previstos na legislação pertinente.",
+   "a assembleia geral dos trabalhadores interessados deliberará sobre a paralisação e constituirá comissão de negociação para representar a categoria.",
+   "os trabalhadores devem pedir autorização ao Ministério do Trabalho para entrar em greve.",
+   "a decisão cabe apenas aos empregados mais antigos da empresa, sem assembleia geral.",
+   "a comissão de negociação é nomeada pelo empregador entre os empregados da empresa."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 7.783/1989, art. 4º, § 2º: na falta de entidade sindical, a assembleia geral dos trabalhadores interessados deliberará sobre a paralisação, constituindo comissão de negociação (e o art. 5º atribui a essa comissão a representação nas negociações e perante a Justiça do Trabalho). O art. 3º, parágrafo único, trata do aviso de 48 horas ao empregador."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
