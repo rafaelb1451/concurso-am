@@ -73,6 +73,12 @@ export const PERGUNTAS: Pergunta[] = [
   },
   {
     tema: 'Abas do app',
+    pergunta: 'Como funciona o treino de discursiva?',
+    resposta:
+      'Na aba Discursiva você escolhe o certame (começando pela ANPD), abre um tema de redação ou de situação-problema e escreve com contador de linhas (estimado em cerca de 90 caracteres por linha) e cronômetro opcional. Dá para salvar rascunho. Ao enviar, aparece o espelho: critérios com pesos, resposta-modelo, erros comuns e fundamento. Você se avalia por critério e acompanha a evolução. O espelho é autoral, não é o gabarito oficial da banca. No plano Gratuito são 2 envios por semana; no Básico e no Plus não há limite de envios, nos certames do seu plano. A correção por IA é do plano Plus e usa a cota diária do Tutor; ela só envia o seu texto ao provedor quando você clica. Seus textos são só seus e são apagados com a conta.',
+  },
+  {
+    tema: 'Abas do app',
     pergunta: 'O que é a aba Jurisprudência?',
     resposta:
       'É a consulta aos enunciados vigentes dos tribunais superiores que mais caem em concursos: súmulas e súmulas vinculantes (STF, STJ, TST, TSE e STM) e as teses de repercussão geral e de recursos repetitivos dos assuntos de maior incidência (penal, processual penal, constitucional, administrativo, ECA e consumidor). Vêm das fontes oficiais, separados por ano de aprovação, com link para a fonte de cada enunciado. Dá para filtrar por tribunal, tipo, matéria e ano e buscar no texto. Enunciados cancelados, revogados ou superados não aparecem.',

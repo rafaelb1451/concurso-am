@@ -35,6 +35,13 @@ public class DadosPessoaisService {
     private com.concurso.repo.MarcacaoQuestaoRepository marcacoes;
     private com.concurso.repo.ComentarioQuestaoRepository comentarios;
 
+    private com.concurso.repo.DiscursivaRespostaRepository discursivas;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setDiscursivas(com.concurso.repo.DiscursivaRespostaRepository discursivas) {
+        this.discursivas = discursivas;
+    }
+
     private com.concurso.repo.CurtidaComentarioRepository curtidas;
     private com.concurso.repo.DenunciaComentarioRepository denuncias;
 
@@ -89,6 +96,21 @@ public class DadosPessoaisService {
         exportacao.put("perfil", perfil);
         exportacao.put("respostas", respostas);
         exportacao.put("sessoesEstudo", sessoes);
+        if (discursivas != null) {
+            exportacao.put("discursiva", discursivas.findByUsuarioIdOrderByIdAsc(usuarioId).stream()
+                    .filter(r -> !"APAGADA".equals(r.getStatus()))
+                    .map(r -> {
+                        Map<String, Object> m = new LinkedHashMap<>();
+                        m.put("temaId", r.getTemaId());
+                        m.put("status", r.getStatus());
+                        m.put("texto", r.getTexto());
+                        m.put("notaTotal", r.getNotaTotal());
+                        m.put("correcaoIa", r.getCorrecaoIa());
+                        m.put("criadaEm", r.getCriadaEm());
+                        m.put("enviadaEm", r.getEnviadaEm());
+                        return m;
+                    }).toList());
+        }
         if (marcacoes != null) {
             exportacao.put("questoesComDuvida", marcacoes.findByUsuarioId(usuarioId).stream()
                     .filter(com.concurso.domain.MarcacaoQuestao::isDuvida)

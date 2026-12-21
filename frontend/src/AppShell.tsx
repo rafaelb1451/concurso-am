@@ -9,6 +9,7 @@ import {
   ListChecks,
   LogOut,
   Menu,
+  PenLine,
   Scale,
   ShieldCheck,
   Timer,
@@ -32,6 +33,7 @@ export type Aba =
   | 'evolucao'
   | 'certames'
   | 'jurisprudencia'
+  | 'discursiva'
   | 'planos'
   | 'conta'
   | 'admin'
@@ -108,6 +110,14 @@ export const ABAS: AbaInfo[] = [
     rotuloCurto: 'Certames',
     descricao: 'Material do edital e questões por concurso-alvo.',
     Icon: Trophy,
+    primaria: false,
+  },
+  {
+    id: 'discursiva',
+    rotulo: 'Discursiva',
+    rotuloCurto: 'Discursiva',
+    descricao: 'Treino de redação e situação-problema com espelho e autoavaliação.',
+    Icon: PenLine,
     primaria: false,
   },
   {

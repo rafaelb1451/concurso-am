@@ -38,6 +38,7 @@ const Hoje = lazy(() => import('./planejamento/Hoje'))
 const Editais = lazy(() => import('./planejamento/Editais'))
 const RevisaoQuestoes = lazy(() => import('./RevisaoQuestoes'))
 const Jurisprudencia = lazy(() => import('./Jurisprudencia'))
+const Discursiva = lazy(() => import('./Discursiva'))
 
 type Fase = 'inicio' | 'estudando' | 'fim'
 
@@ -726,6 +727,8 @@ export default function App() {
           ) : null}
 
           {aba === 'jurisprudencia' ? <Jurisprudencia /> : null}
+
+          {aba === 'discursiva' ? <Discursiva onConhecerPlus={() => trocarAba('planos')} /> : null}
 
           {aba === 'editais' ? <Editais onPraticar={praticarTopico} onPlanoSalvo={() => undefined} /> : null}
 

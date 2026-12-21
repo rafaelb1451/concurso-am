@@ -102,6 +102,7 @@ artigo, súmula ou tema sem certeza, usar súmula superada ou doutrina como lei.
 | Editais, cronograma e revisão espaçada | `docs/planejamento-estudos.md` |
 | Acesso por plano e certame | `docs/access-control.md` |
 | Asaas | `docs/integracao-asaas.md` |
+| Treino de discursiva | `docs/discursiva.md` |
 | LGPD · SEO · AdSense | `docs/lgpd.md` · `docs/seo.md` · `AUDITORIA_ADSENSE.md` |
 | Escrever lote autoral | `docs/guia-lote-autoral.md` |
 | Segurança e riscos | `docs/auditoria.md` |
