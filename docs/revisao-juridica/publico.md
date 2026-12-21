@@ -1,0 +1,101 @@
+# Revisão jurídica — grupo "Direito público" (seed-extra, índice ≥ 13399)
+
+Escopo: questões **ativas** e **novas** (id `e<índice>` com índice ≥ 13399, fora de `desativar.json`) das matérias abaixo.
+Total no escopo: **4.360** questões. Não existem questões novas de Direito Tributário, Constitucional e Administrativo
+no `seed-extra.json` (índice ≥ 13399); as de Atualidades foram olhadas só quando trazem norma.
+
+Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (16 questões revisadas),
+`backend/revisoes/desativar-jur-publico.json` (3 ids, para o coordenador unir ao `desativar.json`) e este relatório.
+`seed-revisoes.json` foi regenerado por `node tools/revisoes.mjs montar` (0 erros). Gabarito e ordem das alternativas
+nunca foram alterados.
+
+## 1. Cobertura por matéria
+
+| Matéria | Ativas novas | Lidas uma a uma | Não lidas |
+|---|---|---|---|
+| Direito Previdenciário | 279 | 279 (todas) | 0 |
+| Direito Eleitoral | 120 | 120 (todas) | 0 |
+| Legislação Institucional (PM-AM) | 146 | 146 (todas) | 0 |
+| Direito Financeiro | 575 | 313 | 262 |
+| Administração Financeira e Orçamentária | 565 | 227 | 338 |
+| Direito Assistencial | 506 | 134 | 372 |
+| Legislação Educacional | 458 | 192 | 266 |
+| Legislação do SUS | 518 | 197 | 321 |
+| Ética Profissional | 497 | 121 | 376 |
+| Controle Interno e Auditoria | 239 | 59 | 180 |
+| Atualidades | 457 | 95 (só as que citam norma) | 362 |
+| **Total** | **4.360** | **1.883** | **2.477** |
+
+"Lidas" = enunciado, alternativa correta e fundamento conferidos. Nas matérias parciais, a seleção foi por heurística:
+questões cujo enunciado ou alternativa correta traz número, prazo, percentual, valor, artigo, súmula, tema ou
+número de lei/EC/decreto/resolução. Também foram checados à parte os pontos de maior risco de desatualização
+(EC 103/2019, EC 108/2020, EC 112/2021, EC 126/2022, EC 132/2023, LC 200/2023, Lei 14.230/2021, Lei 14.945/2024,
+LC 187/2021, Lei 15.230/2025).
+
+## 2. O que foi conferido contra fonte
+
+Fonte oficial consultada (Planalto, texto compilado, em dezembro de 2026):
+
+- Constituição Federal: art. 35, 100, 158, 159, 163, 166 (§§ 9º, 11, 12, 16), 166-A, ADCT art. 42 e 87.
+- Lei 9.504/1997: art. 8º, 9º, 10, 11 (§ 1º e § 2º, este alterado pela Lei 15.230/2025), 36 e 47.
+- Lei 8.213/1991: art. 24 (parágrafo único) e art. 27-A.
+- Lei Complementar 187/2021: art. 36 e 37 (validade da certificação).
+- Lei 9.394/1996 (LDB): art. 12, VIII (Lei 15.231/2025), art. 24, I (Lei 14.945/2024), art. 26, § 5º, art. 35-A.
+- Lei 14.237/2021: texto vigente (Auxílio Gás do Povo, MP 1.313/2025 e Lei 15.348/2026).
+- Legislação Institucional (PM-AM): conferida **somente** contra `docs/legislacao/` (Lei 3.514/2010, Lei 1.154/1975,
+  Lei 4.044/2014 e Constituição do Estado do Amazonas, art. 113). Todas corretas.
+
+O restante (Lei 8.212/8.213 fora dos artigos acima, Lei 9.717, LC 109, EC 103, LRF, Lei 4.320, Resoluções do Senado
+40 e 43/2001, Portaria 163/2001, LOAS, Lei 14.601, LC 141, Decreto 7.508, Lei 8.112, Lei 12.813, Lei 12.527, Lei 13.460,
+Lei 12.846 etc.) foi conferido **de memória/conhecimento** e a ausência de erro nesses itens não é verificação em
+fonte primária. Isso vale também para jurisprudência (SV 13, Tema 6, 500 e 793 do STF).
+
+## 3. Correções (16 questões, em `rev-jur-publico-01.json`)
+
+| id | Problema | Fonte |
+|---|---|---|
+| e29873 | Enunciado genérico: 1/3 é a regra do art. 24, p. único, mas o art. 27-A dá metade para incapacidade e salário-maternidade. Alternativas reescritas para deixar clara a regra geral; explicação cita o art. 27-A. | Lei 8.213, art. 24 e 27-A |
+| e26716 | Explicação omitia que a Lei 15.230/2025 mudou o art. 11, § 2º (vereador: data-limite do registro; demais Casas: posse presumida). Gabarito segue válido. | Lei 9.504, art. 11 § 2º |
+| e26788 | Alternativa dizia "desempenho nas eleições"; o critério legal é a representação na Câmara (90%) e a igualdade (10%). | Lei 9.504, art. 47 § 2º |
+| e13639 | Citava CF art. 167, VIII; fundos são o inciso **IX** (VIII é déficit de empresas). | CF art. 167 |
+| e17048 | ICMS aos municípios: 3/4 e 1/4 superado. Hoje 65% valor adicionado e até 35% por lei estadual (mín. 10 p.p. por indicadores de aprendizagem). | CF art. 158 (EC 108/2020) |
+| e17055 | Explicação citava art. 35, III; dívida fundada é o inciso **I**. Alternativa E também podia ser tida como correta (art. 35, III cobre ensino e saúde); reescrita. | CF art. 35 |
+| e17045 | Explicação sem a base completa: art. 166 § 16 (pessoal) combinado com art. 166-A § 1º (pessoal e endividamento). | CF art. 166, 166-A |
+| e19299 | FPM 24,5% desatualizado. Hoje FPE 21,5% e FPM 22,5% + 1% (dez.) + 1% (jul.) + 1% (set., EC 112/2021). | CF art. 159, I |
+| e19312, e20440 | "60 salários mínimos para a Fazenda federal" atribuído ao ADCT art. 87, que só trata de 40 (Estados/DF) e 30 (Municípios). O 60 vem da Lei 10.259/2001, art. 17 § 1º. | ADCT art. 87; Lei 10.259 |
+| e22613 | "Dívida pública mobiliária federal" não é a redação do art. 163 (dívida pública externa e interna). | CF art. 163 |
+| e23726 | Limite das emendas individuais (§ 11) é 2% da RCL após a EC 126/2022, não 1,2%. | CF art. 166 §§ 9º, 11 |
+| e14603 | Os 1,8% do Nordeste vêm da Lei 7.827/1989, art. 2º, não do texto constitucional. | Lei 7.827/1989 |
+| e22243 | Consórcio público é modalidade **71** (contrato de rateio); a 70 é instituição multigovernamental. | Portaria Interm. 163/2001 |
+| e18589 | Faltas a notificar ao Conselho Tutelar: **30%**, não 50% (Lei 15.231/2025; antes Lei 13.803/2019). | LDB art. 12, VIII |
+| e21940 | Carga horária mínima: 800 h (fundamental) e **1.000 h** (médio), por causa da Lei 14.945/2024. | LDB art. 24, I |
+
+## 4. Desativações propostas (`desativar-jur-publico.json`)
+
+| id | Motivo |
+|---|---|
+| e20469 | Enunciado diz "durante quinze anos" (ADCT, art. 42). Desde a EC 89/2015 são 40 anos. Enunciado não é editável. |
+| e22502 | Trata do "Auxílio Gás dos Brasileiros" (Lei 14.237/2021), hoje "Auxílio Gás do Povo", com modalidade de gratuidade (MP 1.313/2025, Lei 15.348/2026). A alternativa tida como errada (botijão gratuito) passou a existir. |
+| e23058 | Atribui ao art. 26, § 5º, da LDB a "preferência pelo espanhol"; esse parágrafo só prevê a língua inglesa a partir do 6º ano. A preferência pelo espanhol é do ensino médio (art. 35-A § 3º, outra premissa). |
+
+## 5. Achados sem alteração (para o coordenador)
+
+- e23934 (LDB art. 24, I): o enunciado diz que 800 horas valem para fundamental e médio. Desatualizado para o médio
+  (1.000 h), mas a pergunta é sobre os dias (200), cuja resposta segue certa. Mantida.
+- e23718 e e23727: o fundamento cita parágrafo diferente do art. 166-A. Sem efeito sobre o gabarito.
+- e22857 e e20676: o fundamento diz art. 117, III, mas "opor resistência injustificada ao andamento de documento e
+  processo" é o inciso **IV**. Sem efeito sobre o gabarito.
+- e15409 (ADCT art. 35 § 2º): "respectivamente" com três projetos e duas datas. Resposta correta, redação ambígua.
+- Campo `fundamento` não pode ser alterado por revisão; os itens acima ficam registrados aqui.
+
+## 6. O que NÃO foi verificado
+
+- **2.477 questões** não foram lidas (sem número ou norma nos critérios de seleção): 262 de Direito Financeiro, 338 de
+  AFO, 372 de Assistencial, 266 de Educacional, 321 de SUS, 376 de Ética, 180 de Controle Interno e 362 de Atualidades.
+  Entre elas há questões conceituais que podem ter erro; não houve checagem de "uma única alternativa correta".
+- Em Atualidades, as questões sobre fatos (eventos, acordos, geopolítica) não foram checadas.
+- Normas infralegais e manuais (Portaria 163/2001 além da modalidade 71, MCASP, PNAB, Calendário de Vacinação,
+  Protocolos do MS, NOB/SUAS, Tipificação Nacional, ISO 31000, COSO) foram conferidos só de memória.
+- Valores de 2026 do Direito Previdenciário (teto, salário mínimo, alíquotas) não foram recalculados: as questões
+  novas dessa matéria não citam valores em reais que dependam do ano.
+- O ponto do Cebraspe (e14085–e14087) é de prova real; o gabarito oficial não foi reaberto.

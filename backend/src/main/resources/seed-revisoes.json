@@ -3078,6 +3078,198 @@
   "enunciado": "Em 01/12/X0, uma sociedade empresária adquiriu ações de emissão própria para mantê-las em tesouraria por R$100.000. Na aquisição, incorreu em custos de transação de R$15.000. Assinale a opção que indica a contabilização da aquisição pela sociedade empresária."
  },
  {
+  "hash": "2fb8ce0e04ae50409d6d5a29ad123979",
+  "alternativas": [
+   "um terço do número de contribuições exigidas para a carência do benefício requerido, como regra geral do art. 24.",
+   "metade do número de contribuições exigidas para a carência, para qualquer benefício, sem exceção.",
+   "doze contribuições mensais, qualquer que seja o benefício requerido, em todas as hipóteses.",
+   "dois terços do número de contribuições exigidas, apenas se tiver mais de cinco anos de contribuição anterior.",
+   "a totalidade das contribuições exigidas para a carência, vertidas no período posterior à perda da qualidade."
+  ],
+  "correta": 0,
+  "explicacao": "Lei 8.213/1991, art. 24, parágrafo único: perdida a qualidade de segurado, as contribuições anteriores só contam para a carência depois que o segurado reunir, a partir da nova filiação, no mínimo 1/3 do número de contribuições exigidas para o benefício requerido. Essa é a regra geral. Há exceção específica no art. 27-A (Lei 13.457/2017): para auxílio por incapacidade temporária, aposentadoria por incapacidade permanente e salário-maternidade, a exigência após nova filiação é de metade dos períodos do art. 25, I e III (6 contribuições e 5, respectivamente). Por isso a alternativa da metade como regra para qualquer benefício está errada."
+ },
+ {
+  "hash": "c9f883af9f47da7873831fc1f399988a",
+  "alternativas": [
+   "data do pedido de registro de candidatura do interessado.",
+   "data do primeiro turno da eleição, em qualquer hipótese.",
+   "data da posse, salvo quando lei fixar data diversa.",
+   "data da realização da convenção partidária que o escolheu.",
+   "data da diplomação pela Justiça Eleitoral competente."
+  ],
+  "correta": 2,
+  "explicacao": "Lei 9.504/1997, art. 11, §2º: a idade mínima exigida como condição de elegibilidade é verificada tendo por referência a data da posse, salvo quando fixada data diversa na Constituição ou em lei. Atenção: a Lei 15.230/2025 alterou esse parágrafo, de modo que, para vereadores, a idade é aferida na data-limite para o pedido de registro, e, para os demais cargos legislativos, considera-se a posse presumida. O gabarito continua válido: a regra geral é a data da posse, salvo lei que fixe data diversa."
+ },
+ {
+  "hash": "a8567c27d584dd2c94b463cb7b5e2b36",
+  "alternativas": [
+   "o sorteio entre os partidos, realizado pela emissora de rádio.",
+   "a representação dos partidos na Câmara dos Deputados, na forma da lei.",
+   "a ordem alfabética do nome das legendas registradas no TSE.",
+   "a quantidade de recursos que cada partido arrecadou em doações.",
+   "o número de filiados de cada partido, apurado em cada Estado."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 9.504/1997, art. 47, §2º: o tempo do horário eleitoral gratuito é distribuído 90% proporcionalmente ao número de representantes na Câmara dos Deputados (para coligações, soma dos seis maiores partidos) e 10% igualitariamente. O critério é a representação na Câmara, e não o número de filiados, a arrecadação ou sorteio."
+ },
+ {
+  "hash": "4b6cf9338769a2a3c066187ea651a385",
+  "alternativas": [
+   "Depende de prévia autorização legislativa (CF, art. 167, IX).",
+   "Pode ser feita por decreto, sem lei, considerada a hipótese ordinária prevista para a situação",
+   "É livre para o Executivo em caso de urgência.",
+   "Depende apenas de registro no Tribunal de Contas.",
+   "Só é permitida para fundos de pensão privados."
+  ],
+  "correta": 0,
+  "explicacao": "CF, art. 167, IX: é vedada a instituição de fundos de qualquer natureza sem prévia autorização legislativa. O inciso VIII trata de utilização de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos. Os fundos especiais são regulados também pela Lei 4.320/1964, arts. 71 a 74."
+ },
+ {
+  "hash": "5b0afd83d644adc29eed51ed8ec81bbd",
+  "alternativas": [
+   "a totalidade é distribuída igualmente entre todos os municípios do estado, independentemente do valor adicionado gerado em seus respectivos territórios municipais.",
+   "pelo menos metade é distribuída na proporção da população municipal, e o restante conforme critérios livremente definidos pelo governador do estado interessado.",
+   "pelo menos três quartos são distribuídos conforme lei estadual, e até um quarto na proporção do valor adicionado das operações realizadas nos territórios municipais.",
+   "a totalidade é distribuída na proporção do valor adicionado, vedada qualquer parcela vinculada a critérios de desempenho educacional dos municípios beneficiários.",
+   "pelo menos 65% na proporção do valor adicionado das operações em seus territórios, e até 35% conforme lei estadual, com ao menos 10 pontos percentuais por indicadores de educação."
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 158, IV e parágrafo único, com redação da EC 108/2020: 25% do ICMS pertencem aos municípios. Desse total, I) pelo menos 65% na proporção do valor adicionado nas operações realizadas em seus territórios; II) até 35% conforme lei estadual, assegurado que pelo menos 10 pontos percentuais sejam distribuídos com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos. A divisão antiga em 3/4 e 1/4 foi superada pela EC 108/2020."
+ },
+ {
+  "hash": "fe24dcf3fbc23b9748be4d437f99dd8c",
+  "alternativas": [
+   "a despesa com pessoal ultrapassar o limite prudencial previsto na Lei de Responsabilidade Fiscal por um único quadrimestre de apuração.",
+   "o município deixar de realizar audiências públicas durante a elaboração do projeto de lei orçamentária anual do exercício financeiro seguinte.",
+   "não forem prestadas contas devidas na forma da lei, hipótese que, isoladamente, não autoriza intervenção estadual no município inadimplente.",
+   "não for paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada municipal devidamente reconhecida.",
+   "o município descumprir o limite de despesa com pessoal da LRF, hipótese prevista no art. 35 da Constituição."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 35, I: o estado intervém no município que deixar de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada. As demais hipóteses do art. 35 são: não prestação de contas devidas (II), não aplicação do mínimo exigido da receita municipal em ensino e em ações e serviços públicos de saúde (III), e necessidade de assegurar princípios constitucionais, observância de lei, ordem ou decisão judicial (IV). O descumprimento do limite de pessoal da LRF e a ausência de audiências públicas não estão entre elas."
+ },
+ {
+  "hash": "978d6c41a735a97d423d1fa1354c7dec",
+  "alternativas": [
+   "serão computadas integralmente na receita corrente líquida desses entes, elevando proporcionalmente seus limites de despesa com pessoal e de endividamento.",
+   "serão computadas apenas para o cálculo do limite de endividamento, mas não para o limite de despesa com pessoal dos entes federativos beneficiários.",
+   "serão computadas apenas para o cálculo do limite de despesa com pessoal, mas não para o limite de endividamento dos entes federativos beneficiários.",
+   "não serão computadas na receita corrente líquida desses entes para fins de cálculo dos limites de despesa com pessoal e de endividamento.",
+   "substituirão as transferências constitucionais devidas aos entes beneficiários, que deixarão de recebê-las no exercício da execução da emenda parlamentar."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 166, §16: as transferências obrigatórias da União para execução de emendas individuais destinadas a estados, DF e municípios não integram a receita corrente líquida do ente para fins de cálculo dos limites de despesa com pessoal (art. 166, §16) e de endividamento (art. 166-A, §1º, para as transferências especiais), e a execução não depende de convênio nas transferências especiais. As alternativas que as computam, em parte ou no todo, estão erradas."
+ },
+ {
+  "hash": "a51ce6354b9fa589686641509e76d83b",
+  "alternativas": [
+   "21,5% ao Fundo de Participação dos Municípios e 24,5% ao Fundo de Participação dos Estados e do Distrito Federal, invertidos os percentuais constitucionais.",
+   "20% ao Fundo de Participação dos Estados e 20% ao Fundo de Participação dos Municípios, reservado o restante aos fundos constitucionais regionais.",
+   "25% ao Fundo de Participação dos Estados e 25% ao Fundo de Participação dos Municípios, totalizando metade da arrecadação do imposto de renda e do IPI.",
+   "10% ao Fundo de Participação dos Estados e 10% ao Fundo de Participação dos Municípios, percentual idêntico ao do IPI sobre exportações de produtos industrializados.",
+   "21,5% ao FPE e 22,5% ao FPM, mais os acréscimos de 1% (dezembro), 1% (julho) e 1% (setembro) ao FPM."
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 159, I, a e b: do produto da arrecadação dos impostos sobre renda e IPI, a União entrega 50%, sendo 21,5% ao FPE e 22,5% ao FPM. O FPM recebe ainda 1% no primeiro decêndio de dezembro (EC 55/2007), 1% no primeiro decêndio de julho (EC 84/2014) e 1% no primeiro decêndio de setembro (EC 112/2021), chegando a 25,5% ao longo do ano. A base também inclui o imposto do art. 153, VIII (EC 132/2023)."
+ },
+ {
+  "hash": "6f2f0bc1b46648924a9442791029be9c",
+  "alternativas": [
+   "30 salários mínimos para a Fazenda federal, 40 para as Fazendas estaduais e distrital e 60 para as Fazendas municipais, invertidos os limites do ADCT.",
+   "60 salários mínimos para todas as Fazendas Públicas, independentemente da capacidade financeira do ente federativo devedor condenado judicialmente.",
+   "100 salários mínimos para a Fazenda federal, 60 para as Fazendas estaduais e 40 para as Fazendas municipais, conforme valores atualizados por lei ordinária.",
+   "60 salários mínimos para a Fazenda federal (Lei 10.259/2001), 40 para as Fazendas estaduais e distrital e 30 para as municipais (ADCT, art. 87).",
+   "20 salários mínimos para a Fazenda federal, 30 para as Fazendas estaduais e 40 para as Fazendas municipais, em ordem crescente de capacidade financeira."
+  ],
+  "correta": 3,
+  "explicacao": "ADCT, art. 87: até a edição de lei própria, consideram-se de pequeno valor os débitos de até 40 salários mínimos perante a Fazenda dos Estados e do DF e 30 salários mínimos perante a dos Municípios. O limite de 60 salários mínimos para a Fazenda federal vem da Lei 10.259/2001, art. 17, §1º, e não do ADCT."
+ },
+ {
+  "hash": "7bbf563574c1d88d1ed3b695a1ed7b0e",
+  "alternativas": [
+   "30 salários mínimos para todos os entes federativos, limite uniforme fixado pelo Ato das Disposições Constitucionais Transitórias da Constituição Federal.",
+   "60 salários mínimos para estados e municípios e 40 para a União, em razão da maior capacidade financeira dos entes subnacionais brasileiros atuais.",
+   "100 salários mínimos para a Fazenda federal e 60 para as fazendas estaduais e municipais, valores atualizados anualmente por resolução do Senado Federal.",
+   "60 salários mínimos para a Fazenda federal (Lei 10.259/2001), 40 para a estadual e do DF e 30 para a municipal (ADCT, art. 87).",
+   "o valor do maior benefício do regime geral de previdência social, critério adotado para todos os entes enquanto não editadas leis específicas próprias."
+  ],
+  "correta": 3,
+  "explicacao": "ADCT, art. 87: na ausência de lei própria, RPV de até 40 salários mínimos para Estados e DF (inciso I) e 30 para Municípios (inciso II). Para a União, o limite de 60 salários mínimos decorre da Lei 10.259/2001, art. 17, §1º."
+ },
+ {
+  "hash": "698dca6a9d1ac7f530da1251e7b5bb87",
+  "alternativas": [
+   "a fixação anual das alíquotas do imposto de renda",
+   "a organização interna de cada tribunal de contas estadual",
+   "finanças públicas e dívida pública externa e interna.",
+   "o valor nominal dos salários dos servidores municipais",
+   "a criação de cargos na administração direta federal"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 163: lei complementar disporá sobre finanças públicas; dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público; concessão de garantias pelas entidades públicas; emissão e resgate de títulos da dívida pública; fiscalização financeira da administração pública; operações de câmbio; e compatibilização das funções das instituições oficiais de crédito da União."
+ },
+ {
+  "hash": "1219adfd536833dc20b3fecf9c060219",
+  "alternativas": [
+   "2% da receita corrente líquida prevista para o exercício de execução da emenda parlamentar",
+   "1% da receita corrente líquida realizada no exercício anterior, incluídas as emendas de bancada",
+   "2% da receita corrente líquida realizada no exercício anterior.",
+   "0,5% do produto interno bruto apurado pelo Instituto Brasileiro de Geografia e Estatística",
+   "2,5% da receita tributária líquida arrecadada pela União no exercício financeiro anterior"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 166, §11, com redação da EC 126/2022: é obrigatória a execução das programações das emendas individuais em montante correspondente ao limite de que trata o §9º, ou seja, 2% da receita corrente líquida realizada no exercício anterior ao do encaminhamento do projeto (1,55% para as emendas de deputados e senadores, §9º-A, no regime atual de aprovação). A alternativa que fala em receita prevista para o exercício de execução está errada. As emendas de bancada têm limite próprio de 1% da RCL (§12)."
+ },
+ {
+  "hash": "0d6e9066035e5eda0c5500258cce7007",
+  "alternativas": [
+   "a totalidade dos três por cento, por ser a região mais populosa .",
+   "zero vírgula seis por cento, o mesmo que cabe ao Norte.",
+   "um vírgula oito por cento do total, metade ao semiárido.",
+   "apenas o que for definido em lei ordinária a cada exercício.",
+   "somente recursos de operações de crédito externas vinculadas."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 159, I, c: 3% do IR e do IPI são destinados a programas de financiamento do setor produtivo das regiões Norte, Nordeste e Centro-Oeste. A divisão entre as regiões é feita pela Lei 7.827/1989, art. 2º: 0,6% ao Norte (FNO), 1,8% ao Nordeste (FNE) e 0,6% ao Centro-Oeste (FCO). A Constituição assegura ao semiárido nordestino a metade dos recursos destinados ao Nordeste."
+ },
+ {
+  "hash": "081b6405bd3da93b0428b266daeb8eae",
+  "alternativas": [
+   "90, correspondente à aplicação direta dos recursos pela própria unidade orçamentária executora",
+   "40, destinada às transferências realizadas a municípios para execução de programas de governo",
+   "71, própria das transferências a consórcios públicos mediante contrato de rateio.",
+   "50, reservada às transferências a instituições privadas sem fins lucrativos de caráter assistencial",
+   "30, utilizada nas transferências efetuadas a estados e ao Distrito Federal pela União Federal"
+  ],
+  "correta": 2,
+  "explicacao": "Portaria Interministerial STN/SOF 163/2001: a modalidade 70 é de transferências a instituições multigovernamentais. Os repasses a consórcios públicos mediante contrato de rateio usam a modalidade 71 (e 72 para execução orçamentária delegada a consórcios). Aplicação direta é 90, municípios 40, privadas sem fins lucrativos 50 e estados e DF 30."
+ },
+ {
+  "hash": "783515a1609bdf1be0d5e608560a0ea5",
+  "alternativas": [
+   "todas as notas abaixo da média obtidas pelos alunos da escola pública",
+   "a lista de professores faltosos no mês anterior ao da notificação feita",
+   "os nomes dos alunos aprovados com distinção ao final do ano letivo",
+   "a relação dos alunos com faltas acima de 30% do percentual legal.",
+   "a relação de alunos aprovados por média ao final do ano letivo"
+  ],
+  "correta": 3,
+  "explicacao": "LDB, art. 12, VIII, a, com redação da Lei 15.231/2025 (antes, Lei 13.803/2019): os estabelecimentos de ensino notificam ao Conselho Tutelar a relação dos alunos com quantidade de faltas acima de 30% do percentual permitido em lei, além (alínea b) das ocorrências e dados sobre casos de violência que envolvam os alunos, especialmente automutilação, tentativas de suicídio e suicídios consumados. O percentual antigo de 50% foi superado."
+ },
+ {
+  "hash": "4246f691837d33045c22852664ea5afb",
+  "alternativas": [
+   "600 horas, distribuídas por 180 dias letivos, excluído o tempo reservado aos exames finais do ano escolar regular",
+   "1.000 horas obrigatórias para todas as escolas, independentemente de oferta de educação em tempo integral no sistema",
+   "800 horas no ensino fundamental e 1.000 horas no ensino médio.",
+   "720 horas, com mínimo de 160 dias letivos, podendo a diferença ser compensada apenas com atividades a distância",
+   "1.400 horas anuais como regra geral, carga correspondente à progressiva ampliação do tempo integral no ensino médio"
+  ],
+  "correta": 2,
+  "explicacao": "LDB, art. 24, I, com redação da Lei 14.945/2024: carga horária mínima anual de 800 horas para o ensino fundamental e de 1.000 horas para o ensino médio, distribuídas por no mínimo 200 dias de efetivo trabalho escolar, excluído o tempo de exames finais. A ampliação para 1.400 horas é progressiva (art. 24, §1º) e não regra geral."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
