@@ -94,7 +94,7 @@ Conteúdo comum aos dois concursos leva as duas marcas; matéria específica lev
 - [x] Simulado no formato do caderno da banca
 - [x] Deploy em container único com Caddy (HTTPS + senha) — ver `DEPLOY.md`
 - [x] Extração das provas reais da FGV (PM-AM 2022, PC-AM 2021)
-- [ ] Migração para PostgreSQL se o uso deixar de ser pessoal
+- [x] Migração para PostgreSQL se o uso deixar de ser pessoal
 
 ## Notas
 
