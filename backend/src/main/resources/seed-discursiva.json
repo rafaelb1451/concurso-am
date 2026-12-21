@@ -1,0 +1,470 @@
+[
+ {
+  "codigo": "anpd-redacao-dados-administracao-publica",
+  "certame": "ANPD",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Proteção de dados pessoais e administração pública",
+  "titulo": "Transparência e privacidade: dados pessoais na administração pública",
+  "enunciado": "O Estado coleta e trata grandes volumes de dados pessoais para executar políticas públicas e, ao mesmo tempo, deve prestar contas à sociedade. Redija um texto dissertativo, de até 20 linhas, sobre a proteção de dados pessoais na administração pública. Em seu texto, aborde, necessariamente: (1) a finalidade pública e o interesse público como fundamento do tratamento; (2) a convivência entre transparência e privacidade; (3) o papel da governança e da autoridade nacional de proteção de dados.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "O Estado só consegue prestar serviços públicos quando conhece seus cidadãos, o que o leva a tratar grande volume de dados pessoais. Esse poder, porém, não é ilimitado: a Lei Geral de Proteção de Dados admite o tratamento pelo poder público para atender à sua finalidade pública e executar competências legais, desde que o cidadão seja informado, de forma clara e acessível, sobre a previsão legal, a finalidade e os procedimentos adotados.\nÉ nesse ponto que transparência e privacidade se encontram. Longe de se excluírem, ambas decorrem do mesmo dever de prestar contas: a administração deve mostrar o que faz com os dados, mas não precisa expor a vida íntima de quem os forneceu. Divulgar a lista de beneficiários de um programa social com CPF e endereço, por exemplo, atende mal ao princípio da necessidade e pode causar dano ao titular.\nPor isso, a boa gestão depende de governança: indicação de encarregado, registro das operações, medidas de segurança e relatórios de impacto quando o risco for alto. A autoridade nacional, por sua vez, orienta, fiscaliza e pode determinar providências aos órgãos públicos.\nConclui-se que proteger dados pessoais é condição para a confiança no Estado. Cabe à administração tratar apenas o necessário, ser transparente sobre isso e prestar contas, sob a fiscalização da ANPD.",
+  "errosComuns": [
+   "Dizer que a LGPD impede o Estado de tratar dados: a lei prevê o tratamento pelo poder público, para finalidade pública e com informação ao titular.",
+   "Tratar transparência e privacidade como valores que se anulam, em vez de mostrar como se conciliam (publicar o necessário, proteger o dado pessoal).",
+   "Esquecer a autoridade nacional e a governança (encarregado, segurança, relatório de impacto).",
+   "Listar leis e artigos sem argumento próprio, ou citar número de artigo de que não tem certeza.",
+   "Introdução genérica (\"desde os primórdios...\") que gasta linhas sem apresentar o tema.",
+   "Passar de 20 linhas ou escrever título e assinatura."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.709/2018 (LGPD): art. 1º (objeto); art. 2º (fundamentos); art. 6º, I, III, VII e X (finalidade, necessidade, segurança, responsabilização e prestação de contas); art. 23 (tratamento pelo poder público para atender à finalidade pública, com informação clara ao titular e encarregado); art. 38 (relatório de impacto); art. 41 (encarregado); art. 55-J (competências da ANPD).",
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Explica que o poder público pode e deve tratar dados para finalidade pública (art. 23 da LGPD), com informação clara ao titular, e indica ao menos dois princípios do art. 6º (finalidade, necessidade, segurança, prestação de contas). Contempla os três aspectos pedidos no enunciado."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Defende uma tese própria sobre a conciliação entre transparência e privacidade, com exemplo concreto (ex.: divulgação de lista com dado pessoal desnecessário) e conclusão que decorre do que foi argumentado."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Texto dissertativo com introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão que retoma a tese; uso adequado de conectivos e de referenciação, sem repetições nem saltos de ideia."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, precisão vocabular, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas e ao gênero",
+    "pontosMax": 2,
+    "descricao": "Texto com no máximo 20 linhas, sem título obrigatório e sem identificação do autor; o que passa do limite não é considerado na correção. Pontue 2 se respeitou o limite e o gênero dissertativo, 1 se houve falha parcial e 0 se ultrapassou o limite de forma relevante ou não é dissertativo."
+   }
+  ],
+  "ordem": 1
+ },
+ {
+  "codigo": "anpd-redacao-regulacao-participacao",
+  "certame": "ANPD",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Regulação e agências reguladoras",
+  "titulo": "Regulação com autonomia, participação social e qualidade normativa",
+  "enunciado": "As agências reguladoras exercem função técnica de grande impacto sobre mercados e direitos, o que exige autonomia, mas também controle e legitimidade. Redija um texto dissertativo, de até 20 linhas, sobre a atuação regulatória do Estado brasileiro. Em seu texto, aborde, necessariamente: (1) a autonomia das agências e a necessidade de prestação de contas; (2) a participação da sociedade na produção de normas; (3) a importância de avaliar os impactos das normas antes de editá-las.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "A regulação é a forma pela qual o Estado corrige falhas de mercado e protege direitos sem executar diretamente toda atividade econômica. Para que seja técnica e estável, as agências reguladoras recebem natureza especial, caracterizada pela ausência de subordinação hierárquica e por autonomia funcional, decisória, administrativa e financeira. Autonomia, contudo, não significa ausência de controle.\nA legitimidade da decisão regulatória vem, sobretudo, de como ela é produzida. A participação social, por meio de consultas e audiências públicas, permite que consumidores, empresas e especialistas apontem custos e riscos que o regulador não enxergaria sozinho. Decisões colegiadas, reuniões públicas e a divulgação dos relatórios de participação tornam o processo verificável.\nO mesmo vale para a análise de impacto regulatório, que obriga a agência a demonstrar o problema, comparar alternativas e estimar efeitos antes de editar a norma. Com isso, evita-se a regulação baseada em intuição e a imposição de obrigações maiores que o necessário ao interesse público.\nPortanto, agências fortes são aquelas que combinam independência técnica com transparência, participação e avaliação de resultados, o que fortalece a segurança jurídica e a confiança da sociedade.",
+  "errosComuns": [
+   "Confundir autonomia com ausência de controle: a lei prevê controle externo, relatório anual, ouvidoria e processo decisório colegiado.",
+   "Falar de \"regulação\" apenas como fiscalização e punição, esquecendo a função normativa e a participação social.",
+   "Citar a AIR sem explicar para que serve (comparar alternativas e estimar impactos antes da norma).",
+   "Tratar consulta pública como mera formalidade, sem dizer que alimenta a decisão.",
+   "Afirmar prazos ou números sem certeza.",
+   "Texto sem posicionamento: apenas descreve institutos."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.848/2019: art. 3º (natureza especial: ausência de tutela ou subordinação hierárquica, autonomia funcional, decisória, administrativa e financeira, investidura a termo dos dirigentes); art. 4º (adequação entre meios e fins); art. 6º (Análise de Impacto Regulatório); art. 7º (decisão colegiada); art. 9º (consulta pública prévia, duração mínima de 45 dias, salvo urgência motivada); art. 10 (audiência pública); art. 14 (controle externo pelo Congresso Nacional, com auxílio do TCU); art. 22 (ouvidor).",
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Define a autonomia especial das agências (sem subordinação hierárquica; autonomia funcional, decisória, administrativa e financeira) e relaciona prestação de contas e controle. Trata dos três aspectos pedidos (autonomia e controle, participação social, avaliação de impacto)."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Sustenta com argumentos que a legitimidade da regulação depende do processo (consulta/audiência pública, decisão colegiada, AIR) e que a norma não pode exceder o necessário ao interesse público (art. 4º da Lei 13.848/2019)."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Texto dissertativo com introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão que retoma a tese; uso adequado de conectivos e de referenciação, sem repetições nem saltos de ideia."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, precisão vocabular, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas e ao gênero",
+    "pontosMax": 2,
+    "descricao": "Texto com no máximo 20 linhas, sem título obrigatório e sem identificação do autor; o que passa do limite não é considerado na correção. Pontue 2 se respeitou o limite e o gênero dissertativo, 1 se houve falha parcial e 0 se ultrapassou o limite de forma relevante ou não é dissertativo."
+   }
+  ],
+  "ordem": 2
+ },
+ {
+  "codigo": "anpd-redacao-transformacao-digital",
+  "certame": "ANPD",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Transformação digital e governo digital",
+  "titulo": "Transformação digital do Estado com segurança e confiança",
+  "enunciado": "A digitalização dos serviços públicos amplia o acesso do cidadão ao Estado, mas aumenta o volume de dados pessoais tratados e a exposição a incidentes. Redija um texto dissertativo, de até 20 linhas, sobre a transformação digital na administração pública. Em seu texto, aborde, necessariamente: (1) os ganhos de eficiência e de acesso; (2) o compartilhamento e a interoperabilidade de dados entre órgãos; (3) a segurança da informação e a confiança do cidadão.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "A transformação digital permite que o cidadão solicite um benefício, emita um documento ou acompanhe um processo sem sair de casa. Ao reduzir filas, retrabalho e custos, ela melhora a eficiência e aproxima o Estado de quem mais precisa dele, inclusive de regiões distantes dos grandes centros. Esses ganhos, porém, dependem de a tecnologia chegar a todos, o que exige atenção à inclusão digital.\nO uso compartilhado de dados entre órgãos é um dos pilares desse modelo. Dados mantidos em formato interoperável e estruturado evitam que o cidadão apresente a mesma informação várias vezes. Esse compartilhamento, contudo, deve atender a finalidades específicas de políticas públicas e respeitar os princípios da proteção de dados, como finalidade, necessidade e transparência.\nNo centro de tudo está a segurança. Quanto mais serviços digitais, maior o risco de vazamentos e acessos indevidos. Cabe aos órgãos adotar medidas técnicas e administrativas de proteção, manter registro das operações, comunicar incidentes relevantes à autoridade nacional e aos titulares e adotar boas práticas de governança.\nAssim, a transformação digital só se sustenta se for acompanhada de confiança. Eficiência sem proteção de dados corrói a legitimidade do serviço público.",
+  "errosComuns": [
+   "Tratar a digitalização só como ganho de eficiência, ignorando riscos e inclusão digital.",
+   "Dizer que compartilhar dados entre órgãos é livre: exige finalidade específica e respeito aos princípios da LGPD.",
+   "Falar de segurança de forma vaga (\"proteger os dados\") sem indicar medidas ou deveres (registro, comunicação de incidente, governança).",
+   "Misturar tecnologia (blockchain, IA etc.) sem relação com o tema, para \"enfeitar\" o texto.",
+   "Conclusão que apenas repete a introdução."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.709/2018 (LGPD): art. 6º, I, III, VII e VIII (finalidade, necessidade, segurança e prevenção); art. 25 (dados em formato interoperável e estruturado para uso compartilhado, execução de políticas públicas e prestação de serviços públicos); art. 26 (uso compartilhado de dados pelo Poder Público para finalidades específicas, respeitados os princípios do art. 6º); art. 37 (registro das operações); art. 46 (medidas de segurança); art. 48 (comunicação de incidente à autoridade nacional e ao titular); art. 50 (boas práticas e governança).",
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Apresenta ganhos de eficiência e de acesso e trata do compartilhamento/interoperabilidade (arts. 25 e 26 da LGPD) e da segurança (arts. 46 e 48), cobrindo os três aspectos do enunciado."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Constrói a tese de que eficiência e proteção de dados são complementares, com exemplos de serviço público digital e de medidas de governança, e conclui com proposta ou síntese coerente."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Texto dissertativo com introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão que retoma a tese; uso adequado de conectivos e de referenciação, sem repetições nem saltos de ideia."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, precisão vocabular, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas e ao gênero",
+    "pontosMax": 2,
+    "descricao": "Texto com no máximo 20 linhas, sem título obrigatório e sem identificação do autor; o que passa do limite não é considerado na correção. Pontue 2 se respeitou o limite e o gênero dissertativo, 1 se houve falha parcial e 0 se ultrapassou o limite de forma relevante ou não é dissertativo."
+   }
+  ],
+  "ordem": 3
+ },
+ {
+  "codigo": "anpd-redacao-criancas-ambiente-digital",
+  "certame": "ANPD",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Proteção de crianças e adolescentes no ambiente digital",
+  "titulo": "Proteção integral de crianças e adolescentes no ambiente digital",
+  "enunciado": "Crianças e adolescentes passam parte crescente da vida em jogos, redes sociais e aplicativos que coletam seus dados e influenciam seu comportamento. Redija um texto dissertativo, de até 20 linhas, sobre a proteção de crianças e adolescentes no ambiente digital. Em seu texto, aborde, necessariamente: (1) o princípio do melhor interesse e a proteção de dados dessas pessoas; (2) as responsabilidades de fornecedores, de famílias e do poder público; (3) o papel da fiscalização e da educação digital.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "O ambiente digital é, para crianças e adolescentes, espaço de aprendizado e de lazer, mas também de exposição a riscos como assédio, conteúdo impróprio e exploração comercial dos seus dados. Por serem pessoas em desenvolvimento, devem receber proteção prioritária, tendo como parâmetro o seu melhor interesse, conforme a legislação de proteção de dados e o Estatuto Digital da Criança e do Adolescente.\nEssa proteção começa na concepção dos produtos. Fornecedores de serviços de acesso provável por menores devem adotar, por padrão, as configurações mais protetivas de privacidade, oferecer ferramentas de supervisão parental e abster-se de perfilar crianças e adolescentes para direcionar publicidade comercial. No caso de crianças, a LGPD exige consentimento específico e em destaque de um dos pais ou responsável.\nA responsabilidade é compartilhada. Às famílias cabe o cuidado ativo e contínuo, mas elas não podem ser o único filtro: sem informação clara e ferramentas simples, a supervisão é inviável. Ao poder público compete fiscalizar, orientar e promover a educação digital.\nProteger crianças on-line é, portanto, dever de toda a cadeia digital, e a fiscalização eficaz, aliada à educação, é o que torna a norma efetiva.",
+  "errosComuns": [
+   "Atribuir a proteção apenas às famílias, ignorando o dever dos fornecedores e do Estado.",
+   "Defender vigilância massiva ou proibição genérica da internet: a lei veda mecanismos de vigilância massiva e privilegia proteção proporcional.",
+   "Confundir criança e adolescente na regra de consentimento: o consentimento de pelo menos um dos pais vale para crianças (art. 14, § 1º, LGPD).",
+   "Citar apenas o ECA físico, sem mencionar a LGPD e a lei específica do ambiente digital.",
+   "Não relacionar o melhor interesse a medidas concretas (privacidade por padrão, supervisão parental, vedação de perfilamento para publicidade).",
+   "Afirmar data de vigência ou sanção sem ter certeza."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.709/2018 (LGPD): art. 14, caput e §§ 1º, 2º e 4º (melhor interesse; consentimento específico e em destaque de ao menos um dos pais; informação pública; vedação de condicionar a participação em jogos e aplicações ao fornecimento de dados além do estritamente necessário). Lei 15.211/2025 (Estatuto Digital da Criança e do Adolescente): art. 3º (proteção prioritária e melhor interesse; parágrafo único sobre o acompanhamento pelos responsáveis); art. 7º (configuração mais protetiva por padrão); art. 17 (supervisão parental); art. 26 (vedado perfilamento comportamental para direcionar publicidade comercial); art. 34 (fiscalização por autoridade administrativa autônoma, vedada a vigilância massiva). Vigência a partir de 17/03/2026 (art. 41-A, incluído pela Lei 15.352/2026).",
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Indica o melhor interesse como parâmetro (art. 14 da LGPD; art. 3º da Lei 15.211/2025), cita ao menos duas medidas concretas (privacidade por padrão, supervisão parental, vedação de perfilamento para publicidade, consentimento dos pais) e cobre os três aspectos pedidos."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Argumenta que a responsabilidade é compartilhada (fornecedores, famílias, poder público) e que a fiscalização deve ser proporcional, sem vigilância massiva, acompanhada de educação digital."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Texto dissertativo com introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão que retoma a tese; uso adequado de conectivos e de referenciação, sem repetições nem saltos de ideia."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, precisão vocabular, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas e ao gênero",
+    "pontosMax": 2,
+    "descricao": "Texto com no máximo 20 linhas, sem título obrigatório e sem identificação do autor; o que passa do limite não é considerado na correção. Pontue 2 se respeitou o limite e o gênero dissertativo, 1 se houve falha parcial e 0 se ultrapassou o limite de forma relevante ou não é dissertativo."
+   }
+  ],
+  "ordem": 4
+ },
+ {
+  "codigo": "anpd-redacao-etica-publica",
+  "certame": "ANPD",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Ética pública",
+  "titulo": "Ética pública e confiança nas instituições",
+  "enunciado": "A confiança da sociedade nas instituições depende da conduta de quem exerce função pública, especialmente quando o servidor tem acesso a informações sensíveis de cidadãos e de empresas. Redija um texto dissertativo, de até 20 linhas, sobre a ética no serviço público. Em seu texto, aborde, necessariamente: (1) os princípios que orientam a administração pública; (2) o dever de sigilo e o uso responsável de informações; (3) mecanismos de integridade e de controle social.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "A ética pública é a exigência de que quem exerce função estatal atue em favor do interesse coletivo, e não de interesses pessoais. A Constituição Federal indica o caminho ao submeter a administração pública aos princípios da legalidade, da impessoalidade, da moralidade, da publicidade e da eficiência. Respeitá-los é o que diferencia o servidor do mero executor de tarefas.\nEssa exigência é maior quando o agente lida com informações sensíveis. Servidores de órgãos de fiscalização conhecem dados pessoais e segredos empresariais; usá-los para vantagem própria, vazá-los ou consultá-los sem necessidade viola a confiança que sustenta a instituição, além de gerar responsabilidade. O sigilo, porém, não pode servir de escudo para a omissão: a regra é a publicidade, e o segredo é a exceção justificada.\nPara que a ética não dependa só da boa vontade individual, são necessários mecanismos de integridade: códigos de conduta, tratamento de conflitos de interesse, canais de denúncia protegidos, trilhas de auditoria e prestação de contas. O controle social complementa esse sistema, ao permitir que a sociedade acompanhe e questione.\nAssim, ética pública combina valores, regras e controles, e é a base da legitimidade do Estado.",
+  "errosComuns": [
+   "Reduzir ética a \"honestidade\" individual, sem tratar de regras institucionais e controles.",
+   "Citar os princípios da administração pública de forma incompleta ou trocá-los por outros sem base (conferir o art. 37, caput, da Constituição).",
+   "Opor sigilo e publicidade como se fossem absolutos: a regra é a publicidade, e o sigilo exige justificativa legal.",
+   "Moralismo e generalizações (\"todo político é corrupto\") em vez de argumentos.",
+   "Não tratar de nenhum mecanismo concreto de integridade ou de controle social."
+  ],
+  "fundamento": "Constituição Federal, art. 37, caput (princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência; texto constitucional de conhecimento estável, não compilado em docs/legislacao). Lei 13.709/2018 (LGPD), conferida em docs/legislacao: art. 6º, X (responsabilização e prestação de contas); art. 46 (medidas de segurança); art. 50 (governança e boas práticas).",
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Lista corretamente os princípios do art. 37, caput, da Constituição (legalidade, impessoalidade, moralidade, publicidade e eficiência), trata do dever de sigilo e do uso responsável de informações e menciona mecanismos de integridade e de controle social."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Defende tese clara de que a ética depende de valores, regras e controles, com exemplos (conflito de interesses, canal de denúncia, auditoria, transparência), evitando moralismo e generalização."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Texto dissertativo com introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão que retoma a tese; uso adequado de conectivos e de referenciação, sem repetições nem saltos de ideia."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, precisão vocabular, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas e ao gênero",
+    "pontosMax": 2,
+    "descricao": "Texto com no máximo 20 linhas, sem título obrigatório e sem identificação do autor; o que passa do limite não é considerado na correção. Pontue 2 se respeitou o limite e o gênero dissertativo, 1 se houve falha parcial e 0 se ultrapassou o limite de forma relevante ou não é dissertativo."
+   }
+  ],
+  "ordem": 5
+ },
+ {
+  "codigo": "anpd-situacao-direito-divulgacao-indevida",
+  "certame": "ANPD",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": "DIREITO",
+  "materia": "Proteção de Dados Pessoais",
+  "assunto": "Tratamento de dados pelo poder público e atuação da ANPD",
+  "titulo": "Direito: lista de beneficiários publicada com dados pessoais e de saúde",
+  "enunciado": "Uma prefeitura publicou em seu portal, em arquivo aberto, a lista de beneficiários de um programa de assistência com nome, CPF, endereço completo e a condição de saúde que justificou a concessão do benefício. Titulares reclamaram ao órgão, sem resposta, e então apresentaram petição à ANPD. Na qualidade de especialista em regulação de proteção de dados com formação em Direito, elabore texto, de até 20 linhas, que: (1) classifique os dados e aponte o regime jurídico aplicável ao tratamento pelo poder público; (2) indique os princípios e deveres que a prefeitura parece ter descumprido; (3) descreva as providências esperadas da prefeitura e a atuação da ANPD no caso.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "Os dados divulgados são pessoais e, quanto à condição de saúde, sensíveis (LGPD, art. 5º, II), o que exige hipótese legal própria (art. 11). A prefeitura é controladora pessoa jurídica de direito público; seu tratamento deve atender à finalidade pública, informar ao cidadão base legal, finalidade e procedimentos e contar com encarregado (art. 23).\nA publicação indiscriminada parece violar os princípios da finalidade, da necessidade e da segurança (art. 6º, I, III e VII): a transparência do programa pode ser atendida sem CPF, endereço e dado de saúde. Há ainda possível falha em medidas de prevenção (art. 6º, VIII) e dano indenizável (art. 42).\nA prefeitura deve retirar imediatamente o arquivo, buscar a remoção de cópias em indexadores, avaliar o incidente e comunicar a ANPD e os titulares, com a descrição dos dados, dos riscos e das medidas adotadas (art. 48), além de responder às reclamações (art. 18) e republicar a lista apenas com os dados estritamente necessários.\nA ANPD, ao apreciar a petição após reclamação não solucionada (art. 55-J, V), pode requisitar informações, enviar informe com medidas para cessar a violação (art. 31) e, se for o caso, fiscalizar e aplicar sanções em processo com contraditório e ampla defesa (art. 55-J, IV).",
+  "errosComuns": [
+   "Não identificar o dado de saúde como sensível e, por isso, de tratamento mais restrito.",
+   "Defender que a publicação é lícita \"porque é transparência\", sem aplicar a necessidade e a finalidade.",
+   "Esquecer que o poder público também é agente de tratamento e responde pela LGPD (art. 23 e seguintes).",
+   "Propor apenas punição, sem providências imediatas de contenção (retirar o arquivo) e de comunicação do incidente.",
+   "Confundir as sanções do art. 52 com as medidas do art. 31 (informe com medidas cabíveis a órgão público) sem justificar.",
+   "Citar artigos da LGPD sem certeza do número."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.709/2018 (LGPD): art. 5º, II (dado pessoal sensível); art. 6º, I, III, VII e VIII; art. 11 (tratamento de dados sensíveis); art. 18 (direitos do titular); art. 23 (poder público); art. 31 (informe com medidas cabíveis em infração por órgão público); art. 42 (reparação de dano); art. 48 (comunicação de incidente de segurança); art. 52 (sanções administrativas, após procedimento com ampla defesa); art. 55-J, IV e V (fiscalização e petições de titular).",
+  "criterios": [
+   {
+    "nome": "Identificação do problema e domínio do conteúdo",
+    "pontosMax": 6,
+    "descricao": "Classifica os dados (pessoais e sensível, quanto à saúde), identifica o poder público como controlador sujeito ao art. 23 e reconhece o caso como incidente/tratamento irregular, atendendo aos três itens do enunciado."
+   },
+   {
+    "nome": "Fundamentação normativa e técnica",
+    "pontosMax": 4,
+    "descricao": "Aplica corretamente os princípios do art. 6º (finalidade, necessidade, segurança, prevenção), o art. 11 para dados sensíveis, o art. 48 (comunicação) e a competência da ANPD (art. 55-J, IV e V; art. 31), sem citar dispositivo inexistente."
+   },
+   {
+    "nome": "Providências ou solução proposta",
+    "pontosMax": 4,
+    "descricao": "Propõe providências concretas e na ordem certa: contenção (retirar o arquivo), comunicação à ANPD e aos titulares, resposta aos titulares e republicação mínima; descreve a atuação proporcional da ANPD (informe, fiscalização, processo com contraditório)."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Resposta organizada (diagnóstico, fundamento e providências), com parágrafos encadeados e conclusão objetiva."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza, precisão vocabular e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas",
+    "pontosMax": 2,
+    "descricao": "Resposta com no máximo 20 linhas; o que passa do limite não é considerado. Pontue 2 se respeitou, 1 se houve falha parcial e 0 se ultrapassou de forma relevante."
+   }
+  ],
+  "ordem": 6
+ },
+ {
+  "codigo": "anpd-situacao-ti-incidente-seguranca",
+  "certame": "ANPD",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": "TI",
+  "materia": "Segurança da Informação e Proteção de Dados",
+  "assunto": "Incidente de segurança em órgão público",
+  "titulo": "TI: ataque de ransomware em sistema que guarda dados de cidadãos",
+  "enunciado": "Um órgão público teve o sistema de cadastro de cidadãos paralisado por ransomware. A investigação preliminar encontrou: credenciais de administrador compartilhadas entre servidores, ausência de autenticação em dois fatores, backups semanais armazenados na mesma rede e inexistência de registro de acessos. Há indícios de cópia de dados antes da criptografia. Na qualidade de especialista com formação em Tecnologia da Informação, elabore texto, de até 20 linhas, que: (1) indique as falhas de segurança e de governança evidenciadas; (2) descreva as ações imediatas de contenção, recuperação e comunicação; (3) proponha medidas técnicas e administrativas para reduzir o risco de novos incidentes.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "As falhas evidenciadas são de controle de acesso (credenciais compartilhadas, sem autenticação multifator e sem privilégio mínimo), de resiliência (backup na mesma rede, vulnerável ao mesmo ataque) e de rastreabilidade (ausência de logs), o que contraria o dever de adotar medidas de segurança aptas a proteger os dados (LGPD, arts. 6º, VII, e 46) e de manter registro das operações (art. 37).\nNa resposta imediata, o órgão deve acionar o plano de resposta a incidentes: isolar os sistemas afetados, preservar evidências, revogar e trocar credenciais, restaurar a partir de cópias íntegras e verificadas e avaliar o alcance do vazamento. Havendo risco ou dano relevante aos titulares, deve comunicar a ANPD e os titulares em prazo razoável, descrevendo os dados afetados, os titulares envolvidos, os riscos e as medidas adotadas (art. 48).\nPara reduzir o risco, recomendam-se autenticação multifator, contas nominais com privilégio mínimo e revisão periódica de acessos; backups com cópia isolada ou imutável e testes de restauração; registro e monitoramento de logs; segmentação de rede e gestão de vulnerabilidades; criptografia dos dados. No plano administrativo: política de segurança, treinamento, plano de continuidade, relatório de impacto quando exigido (art. 38) e programa de governança (art. 50).",
+  "errosComuns": [
+   "Tratar o caso só como problema técnico, sem a comunicação à ANPD e aos titulares exigida pela LGPD.",
+   "Propor \"pagar o resgate\" como solução, sem plano de recuperação e sem avaliar o vazamento.",
+   "Listar ferramentas sem relacioná-las às falhas descritas (MFA para credenciais fracas, backup isolado para o backup exposto, logs para a falta de rastreabilidade).",
+   "Omitir medidas administrativas (política, treinamento, governança).",
+   "Citar prazo fixo de comunicação como se estivesse na LGPD: o art. 48, § 1º, fala em prazo razoável, conforme definido pela autoridade nacional.",
+   "Ultrapassar 20 linhas com generalidades."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.709/2018 (LGPD): art. 6º, VII e VIII (segurança e prevenção); art. 37 (registro das operações de tratamento); art. 38 (relatório de impacto); art. 46 (medidas de segurança técnicas e administrativas); art. 48 e § 1º (comunicação do incidente à autoridade nacional e ao titular, em prazo razoável, com o conteúdo mínimo indicado); art. 50 (boas práticas e governança).",
+  "criterios": [
+   {
+    "nome": "Identificação do problema e domínio do conteúdo",
+    "pontosMax": 6,
+    "descricao": "Identifica as quatro falhas apresentadas (credenciais compartilhadas, ausência de segundo fator, backup na mesma rede, falta de logs) e reconhece o caso como incidente de segurança com indício de vazamento, atendendo aos três itens do enunciado."
+   },
+   {
+    "nome": "Fundamentação normativa e técnica",
+    "pontosMax": 4,
+    "descricao": "Fundamenta nos arts. 46 e 48 da LGPD (e, se citar, nos arts. 6º, VII, 37, 38 e 50), indicando o conteúdo mínimo da comunicação e a noção de prazo razoável; não inventa prazos nem dispositivos."
+   },
+   {
+    "nome": "Providências ou solução proposta",
+    "pontosMax": 4,
+    "descricao": "Apresenta ações de contenção, recuperação e comunicação na sequência adequada e medidas técnicas (MFA, privilégio mínimo, backup isolado/imutável, logs, segmentação, criptografia) e administrativas (política, treinamento, continuidade, governança)."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Resposta organizada (diagnóstico, fundamento e providências), com parágrafos encadeados e conclusão objetiva."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza, precisão vocabular e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas",
+    "pontosMax": 2,
+    "descricao": "Resposta com no máximo 20 linhas; o que passa do limite não é considerado. Pontue 2 se respeitou, 1 se houve falha parcial e 0 se ultrapassou de forma relevante."
+   }
+  ],
+  "ordem": 7
+ },
+ {
+  "codigo": "anpd-situacao-dados-regulacao-regulamento",
+  "certame": "ANPD",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": "DADOS_REGULACAO",
+  "materia": "Regulação e Dados",
+  "assunto": "Processo regulatório baseado em evidências",
+  "titulo": "Dados e Regulação: crescimento de reclamações sobre reconhecimento facial",
+  "enunciado": "A área de fiscalização da ANPD observou, nos últimos dois anos, aumento expressivo de reclamações sobre o uso de reconhecimento facial para controle de entrada em condomínios, escolas e estabelecimentos comerciais. Os dados de reclamações, fiscalizações e de pesquisas são heterogêneos e há opiniões divergentes sobre editar norma específica. Na qualidade de especialista em regulação e análise de dados, elabore texto, de até 20 linhas, que: (1) proponha como usar os dados disponíveis para dimensionar o problema; (2) descreva as etapas do processo regulatório para decidir se e como regular, destacando participação social; (3) indique como monitorar e avaliar os resultados da medida adotada.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "Primeiro, é preciso dimensionar o problema com evidências: consolidar e padronizar as bases (reclamações, processos de fiscalização, notícias e estudos), definir indicadores como volume de reclamações por setor, número de titulares afetados, presença de dados sensíveis ou de crianças e reincidência, e verificar a qualidade e o viés dos dados antes de tirar conclusões. A análise deve separar o que é sintoma de conduta irregular do que é lacuna normativa.\nHavendo indício de que a norma é a resposta adequada, a ANPD deve inseri-la na agenda regulatória e realizar a Análise de Impacto Regulatório, que define o problema, compara alternativas (orientação, guia de boas práticas, fiscalização ou regulamento) e estima custos e benefícios, em respeito à adequação entre meios e fins. Em seguida, a minuta e o relatório de AIR vão à consulta pública, com prazo mínimo de 45 dias, salvo urgência motivada, podendo haver audiência pública. A decisão final é colegiada, motivada nos pressupostos de fato e de direito, e os relatórios de participação são divulgados.\nAprovada a medida, é preciso definir desde logo indicadores e metas (redução de reclamações, adequação dos agentes, incidentes), linha de base, responsável e prazo de revisão, e publicar os resultados para possibilitar ajustes ou revogação.",
+  "errosComuns": [
+   "Propor editar o regulamento direto, sem diagnóstico com dados nem comparação de alternativas (AIR).",
+   "Tratar a consulta pública como etapa opcional ou apenas informativa.",
+   "Esquecer que a decisão regulatória é colegiada e deve ser motivada.",
+   "Não definir indicadores de monitoramento e avaliação ex post.",
+   "Falar de análise de dados de forma genérica (\"usar big data\") sem indicar indicadores, qualidade e viés.",
+   "Citar prazo da consulta pública sem certeza (45 dias é o mínimo, salvo urgência motivada)."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.848/2019: art. 4º (adequação entre meios e fins); art. 5º (indicação dos pressupostos de fato e de direito das decisões); art. 6º (Análise de Impacto Regulatório); art. 7º (decisão colegiada); art. 9º (consulta pública, mínimo de 45 dias salvo urgência motivada); art. 10 (audiência pública); art. 12 (divulgação dos relatórios de participação); art. 21 (agenda regulatória). Lei 13.709/2018 (LGPD): art. 55-J, XIII e XIV (regulamentos e oitiva da sociedade).",
+  "criterios": [
+   {
+    "nome": "Identificação do problema e domínio do conteúdo",
+    "pontosMax": 6,
+    "descricao": "Identifica a necessidade de diagnóstico com dados (padronização, indicadores, qualidade e viés) antes de regular e entende o processo regulatório como sequência de etapas, atendendo aos três itens do enunciado."
+   },
+   {
+    "nome": "Fundamentação normativa e técnica",
+    "pontosMax": 4,
+    "descricao": "Fundamenta nas etapas legais: agenda regulatória, AIR (art. 6º), consulta pública prévia (art. 9º), audiência (art. 10), decisão colegiada e motivada (arts. 5º e 7º) e adequação entre meios e fins (art. 4º), sem erro de número ou de prazo."
+   },
+   {
+    "nome": "Providências ou solução proposta",
+    "pontosMax": 4,
+    "descricao": "Propõe plano de monitoramento e avaliação com indicadores, linha de base, metas, responsáveis e revisão, e indica alternativas ao regulamento (orientação, guia, fiscalização) comparadas na AIR."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Resposta organizada (diagnóstico, fundamento e providências), com parágrafos encadeados e conclusão objetiva."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza, precisão vocabular e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas",
+    "pontosMax": 2,
+    "descricao": "Resposta com no máximo 20 linhas; o que passa do limite não é considerado. Pontue 2 se respeitou, 1 se houve falha parcial e 0 se ultrapassou de forma relevante."
+   }
+  ],
+  "ordem": 8
+ },
+ {
+  "codigo": "anpd-situacao-qualquer-priorizacao-fiscalizacao",
+  "certame": "ANPD",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": "QUALQUER",
+  "materia": "Regulação e Fiscalização",
+  "assunto": "Priorização da atuação fiscalizatória",
+  "titulo": "Qualquer formação: três demandas na mesma semana e recursos limitados",
+  "enunciado": "Na mesma semana, a ANPD recebeu: (a) comunicação de vazamento de dados de saúde de milhares de pacientes de uma rede privada de hospitais; (b) reclamação individual de um titular que continua recebendo mensagens promocionais de uma loja após pedir a eliminação de seus dados; (c) denúncia de que uma rede social utiliza dados de adolescentes para direcionar publicidade. A equipe é pequena e não pode atuar em tudo ao mesmo tempo. Na qualidade de especialista em regulação de proteção de dados, elabore texto, de até 20 linhas, que: (1) proponha critérios para priorizar as demandas; (2) indique como você classificaria cada uma e o tipo de atuação adequado; (3) explique as garantias que a ANPD deve observar ao atuar.",
+  "limiteLinhas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "A priorização deve usar critérios objetivos e públicos de risco: gravidade e natureza da infração e dos direitos afetados, número de titulares, presença de dados sensíveis ou de crianças e adolescentes, grau do dano, reincidência, cooperação do agente e medidas corretivas já adotadas, além do impacto de uma decisão como precedente para o setor.\nPor esses critérios, o vazamento de dados de saúde (a) é a demanda mais urgente: envolve dado sensível, muitos titulares e risco imediato; exige verificar a comunicação do incidente, as medidas de contenção e determinar providências ao controlador. A denúncia de perfilamento de adolescentes para publicidade (c) vem em seguida: a lei veda a criação de perfis comportamentais de crianças e adolescentes para direcionar publicidade comercial, e a atuação pode ser estratégica e de efeito setorial. A reclamação individual (b) pode seguir o fluxo ordinário: o titular deve primeiro reclamar ao controlador, e a ANPD aprecia a petição se a reclamação não for solucionada; também podem ser úteis orientação e agregação de casos semelhantes.\nEm todas, a atuação deve ser proporcional e responsiva, priorizando orientação e correção quando suficientes e sanção quando necessário, sempre em processo que assegure contraditório, ampla defesa e recurso, com decisão motivada, de modo gradativo e adequado às peculiaridades do caso.",
+  "errosComuns": [
+   "Priorizar por ordem de chegada ou por repercussão na imprensa, sem critérios de risco.",
+   "Propor sanção máxima imediata, sem processo com contraditório e ampla defesa.",
+   "Ignorar que dados de saúde são sensíveis e que adolescentes têm proteção reforçada.",
+   "Descartar a reclamação individual (b) ou, ao contrário, tratá-la como prioridade máxima sem critério.",
+   "Não explicar a atuação responsiva (orientar, corrigir e, se preciso, sancionar).",
+   "Citar valor de multa ou prazo sem ter certeza do dispositivo."
+  ],
+  "fundamento": "Fundamento conferido nos textos compilados em docs/legislacao. Lei 13.709/2018 (LGPD): art. 5º, II (dado sensível); art. 11; art. 48 (comunicação de incidente e providências da autoridade); art. 52, § 1º (sanções após procedimento com ampla defesa, de forma gradativa, considerados gravidade, boa-fé, reincidência, grau do dano, cooperação, medidas corretivas e proporcionalidade); art. 55-J, IV e V (fiscalização e petições de titular após reclamação não solucionada). Lei 13.848/2019, art. 4º (adequação entre meios e fins). Lei 15.211/2025: art. 26 (vedação de perfis comportamentais de crianças e adolescentes para direcionar publicidade comercial); art. 34, § 2º (abordagem responsiva e tratamento proporcional).",
+  "criterios": [
+   {
+    "nome": "Identificação do problema e domínio do conteúdo",
+    "pontosMax": 6,
+    "descricao": "Reconhece a natureza de cada demanda (incidente com dado sensível, direito individual do titular, tratamento de dados de adolescentes para publicidade) e entende que a priorização é feita por risco, atendendo aos três itens do enunciado."
+   },
+   {
+    "nome": "Fundamentação normativa e técnica",
+    "pontosMax": 4,
+    "descricao": "Apoia os critérios no art. 52, § 1º, da LGPD, na competência do art. 55-J, IV e V, no art. 48 e na vedação de perfilamento de crianças e adolescentes para publicidade (Lei 15.211/2025, art. 26), sem citar dispositivo inexistente."
+   },
+   {
+    "nome": "Providências ou solução proposta",
+    "pontosMax": 4,
+    "descricao": "Propõe ordem e tipo de atuação coerentes para (a), (b) e (c) e as garantias do processo (contraditório, ampla defesa, recurso, motivação, proporcionalidade e atuação responsiva)."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Resposta organizada (diagnóstico, fundamento e providências), com parágrafos encadeados e conclusão objetiva."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza, precisão vocabular e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Respeito ao limite de linhas",
+    "pontosMax": 2,
+    "descricao": "Resposta com no máximo 20 linhas; o que passa do limite não é considerado. Pontue 2 se respeitou, 1 se houve falha parcial e 0 se ultrapassou de forma relevante."
+   }
+  ],
+  "ordem": 9
+ }
+]

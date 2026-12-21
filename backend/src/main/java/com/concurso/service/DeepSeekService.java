@@ -94,12 +94,32 @@ public class DeepSeekService {
             String papel = "assistant".equals(m.role()) ? "assistant" : "user";
             mensagens.add(Map.of("role", papel, "content", m.content()));
         }
+        return chamar(apiKey, mensagens, 900);
+    }
 
+    /**
+     * Uma chamada avulsa (sistema + usuário), sem histórico e sem cache. Usada na correção
+     * assistida de discursiva: o texto do aluno nunca passa pelo cache global do tutor.
+     * Mesma regra de erro do chat: o detalhe do provedor fica no log e sobe só uma
+     * {@link IllegalStateException} genérica.
+     */
+    public String completar(String sistema, String usuario, int maxTokens) {
+        String apiKey = chave();
+        if (apiKey == null) {
+            throw new IllegalStateException("Chave da DeepSeek nao configurada");
+        }
+        List<Map<String, String>> mensagens = new ArrayList<>();
+        mensagens.add(Map.of("role", "system", "content", sistema));
+        mensagens.add(Map.of("role", "user", "content", usuario));
+        return chamar(apiKey, mensagens, maxTokens);
+    }
+
+    private String chamar(String apiKey, List<Map<String, String>> mensagens, int maxTokens) {
         Map<String, Object> corpo = new LinkedHashMap<>();
         corpo.put("model", MODELO);
         corpo.put("messages", mensagens);
         corpo.put("temperature", 0.3);
-        corpo.put("max_tokens", 900);
+        corpo.put("max_tokens", maxTokens);
         corpo.put("stream", false);
 
         try {

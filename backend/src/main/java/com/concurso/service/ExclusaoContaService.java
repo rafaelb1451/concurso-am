@@ -53,6 +53,12 @@ public class ExclusaoContaService {
     private final com.concurso.repo.PlanoEstudoRepository planos;
     private final com.concurso.repo.PlanoMateriaRepository planoMaterias;
     private com.concurso.repo.MarcacaoQuestaoRepository marcacoes;
+    private com.concurso.repo.DiscursivaRespostaRepository discursivas;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setDiscursivas(com.concurso.repo.DiscursivaRespostaRepository discursivas) {
+        this.discursivas = discursivas;
+    }
     private ComentarioService comentarios;
 
     @org.springframework.beans.factory.annotation.Autowired
@@ -120,6 +126,11 @@ public class ExclusaoContaService {
         revisoes.deleteByUsuarioId(usuarioId);
         if (marcacoes != null) {
             marcacoes.deleteByUsuarioId(usuarioId);
+        }
+        if (discursivas != null) {
+            // textos da discursiva são dado pessoal: notas primeiro, depois as respostas
+            discursivas.apagarNotasDoUsuario(usuarioId);
+            discursivas.deleteByUsuarioId(usuarioId);
         }
         if (comentarios != null) {
             comentarios.excluirDoUsuario(usuarioId);
