@@ -1,44 +1,51 @@
 # Revisão jurídica — grupo "civil" (questões novas e ativas, índice ≥ 13399)
 
-Data: 21/12/2026. Arquivos: `backend/revisoes/rev-jur-civil-01.json` (31 correções) e
-`backend/revisoes/desativar-jur-civil.json` (13 desativações propostas). Gabarito e ordem das
+Data: 21/12/2026. Arquivos: `backend/revisoes/rev-jur-civil-01.json` (34 correções) e
+`backend/revisoes/desativar-jur-civil.json` (21 desativações propostas). Gabarito e ordem das
 alternativas não mudaram. `seed-extra.json` e `desativar.json` não foram editados.
 
 ## Atenção, coordenador
 
-- **`desativar-jur-civil.json` não é lido pelo `tools/revisoes.mjs`.** Os 13 ids precisam ser fundidos em
+- **`desativar-jur-civil.json` não é lido pelo `tools/revisoes.mjs`.** Os 21 ids precisam ser fundidos em
   `backend/revisoes/desativar.json`; até lá continuam no ar.
 - Rodar `node tools/revisoes.mjs montar` de novo depois de fundir os grupos (`seed-revisoes.json` é
   gerado e deve dar conflito).
 
-## Como foi conferido (limites)
+## Como foi conferido
 
-A conferência foi feita **de memória jurídica do revisor**, sem cotejar o texto em fonte oficial
-(Planalto/STF/STJ/TST). As consultas externas foram duas: uma busca web sobre o percentual do PNAE
-(Lei 15.226/2025) e o texto da [EC 131/2023 no Planalto](https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm), que confirma as quatro desativações de nacionalidade. "Sem erro encontrado" não é o mesmo que "conferido na fonte". Antes de tratar como
-definitivo, vale checar em fonte oficial principalmente as desativações por norma que mudou.
+**Leitura:** as 3408 questões foram lidas ao menos no enunciado e na alternativa correta (textos longos
+truncados). Dessas, 1470 (selecionadas por citarem número, artigo, súmula ou lei) foram lidas também com
+alternativas e explicação. Nas demais 1938 não houve checagem dos distratores ("duas corretas").
 
-| Matéria | Novas ativas | Lidas com alternativas e explicação¹ | Lidas só enunciado + correta¹ | Só varredura automática² |
-|---|---|---|---|---|
-| Agrário | 504 | 271 | 0 | 233 |
-| Bancário | 462 | 155 | 0 | 307 |
-| Coletivo (Trabalho) | 507 | 419 | 0 | 88 |
-| Internacional | 506 | 0 | 269 | 237 |
-| Direitos Coletivos | 509 | 244 | 162 | 103 |
-| Consumidor | 280 | 60 | 121 | 99 |
-| Ambiental | 280 | 60 | 38 | 182 |
-| Empresarial | 280 | 181 | 0 | 99 |
-| Civil | 80 | 80 | 0 | 0 |
-| **Total** | **3408** | **1470** | **590** | **1348** |
+| Matéria | Novas ativas | Com alternativas e explicação | Só enunciado + correta |
+|---|---|---|---|
+| Agrário | 504 | 271 | 233 |
+| Bancário | 462 | 155 | 307 |
+| Coletivo (Trabalho) | 507 | 419 | 88 |
+| Internacional | 506 | 0 | 506 |
+| Direitos Coletivos | 509 | 244 | 265 |
+| Consumidor | 280 | 60 | 220 |
+| Ambiental | 280 | 60 | 220 |
+| Empresarial | 280 | 181 | 99 |
+| Civil | 80 | 80 | 0 |
+| **Total** | **3408** | **1470** | **1938** |
 
-Processo Civil e Processo do Trabalho: **0 questões novas** (confirmado no `seed-extra.json`).
+Processo Civil e Processo do Trabalho: **0 questões novas**.
 
-¹ Priorizadas as que citam número, artigo, prazo, súmula, tema ou lei; texto longo foi lido truncado.
-Na leitura reduzida não houve checagem de "duas corretas" entre os distratores.
-² Busca por termos (EIRELI, leis revogadas, súmulas canceladas, perda de nacionalidade), alternativas
-repetidas e correta contida em distrator. **Não é revisão.**
+**Conferido na fonte oficial (Planalto):** CF (arts. 7º, XXX; 20; 91; 184; 188; 189; 225; 243), EC 131/2023,
+CLT (arts. 165, 522, 543, 611 a 623, 868, 895), Leis 4.504, 6.634, 7.347, 7.357 (arts. 59 e 61), 7.783,
+8.629 (art. 18), 9.514 (art. 27), 11.101 (art. 163), 11.947 e 15.226, 13.189, 13.709 (art. 22), 15.040,
+LC 76, DL 911, Decreto 59.566 e CC (arts. 897, 903, 1.158, 1.160, 2.038 e revogação do seguro).
 
-## Desativações propostas (13)
+**Conferido só por busca na web (fontes secundárias, sites do STJ/TST não abriram):** Súmulas 565 e 608 do
+STJ, Tema 958, Súmulas 339 e 369 e OJ 365 do TST, ADI 4.296 do STF.
+
+**Só lido (memória do revisor, sem abrir a fonte):** todo o restante, inclusive a maioria dos dispositivos
+citados nas questões que não apresentaram suspeita, tratados internacionais, resoluções do CMN/BCB, CDC,
+Código Florestal, SNUC, Lei 9.605, Lei das S.A. e os demais temas e súmulas. "Sem erro encontrado" não é
+o mesmo que "conferido na fonte".
+
+## Desativações propostas (21)
 
 | id | Motivo |
 |---|---|
@@ -55,8 +62,16 @@ repetidas e correta contida em distrator. **Não é revisão.**
 | e15934 | Idem: adquirir outra nacionalidade já não gera perda. |
 | e17114 | Idem. |
 | e19360 | Idem (premissa das exceções antigas). |
+| e23656 | A correta dá estabilidade a membros do conselho fiscal (OJ 365 do TST diz o contrário). |
+| e18120 | Enunciado dá estabilidade ao conselho fiscal (OJ 365). |
+| e21467 | Lei 9.514, art. 27, § 2º-B: a preferência vai até o segundo leilão, não até o auto de arrematação. |
+| e18098 | Duas respostas defensáveis sobre aval parcial (CC, art. 897, par. único). |
+| e27709 | Quórum da recuperação extrajudicial é mais da metade (Lei 11.101, art. 163), não três quintos. |
+| e29616 | DL 911, art. 2º, § 2º: mora se comprova por carta com AR (Lei 13.043/2014). |
+| e27630 | CC, art. 1.160: designar o objeto na denominação da S.A. é facultativo. |
+| e30545 | ADI 4.296: inconstitucional a audiência prévia do art. 22, § 2º, da Lei 12.016. |
 
-## Correções (31; * = muda também o texto de uma alternativa)
+## Correções (34; * = muda também o texto de uma alternativa)
 
 | id | Erro corrigido | Base |
 |---|---|---|
@@ -84,23 +99,24 @@ repetidas e correta contida em distrator. **Não é revisão.**
 | e20378* | Alternativa correta acrescentava exceção inexistente | CLT, art. 614, § 1º |
 | e22595 | Inciso errado do art. 611-B | CF, art. 7º, XXX |
 | e22609 | Amamentação no inciso XIII | CLT, art. 611-B, XXX |
-| e23656 | Súmula 369, item I | Súmula 369, II, TST |
 | e23676 | Nulidade atribuída ao art. 622 | CLT, art. 619 |
 | e23684 | Recurso ordinário no inciso I | CLT, art. 895, II |
 | e23685 | Greve sem sindicato: art. 3º | Lei 7.783, art. 4º, § 2º |
 | e13741 | Citava a Súmula 472/STJ (comissão de permanência) | Lei 7.347, art. 18 |
 | e18357 | Inciso errado do art. 1º da LACP | Lei 7.347, art. 1º, IV |
 | e29404 | Fundamento em súmula cancelada (469) | Súmula 608/STJ |
+| e22525 | Cita artigos do CC revogados (seguro) | Lei 15.040, art. 89 |
+| e22526 | Idem | Lei 15.040, art. 94 |
+| e22551 | Idem | Lei 15.040, art. 116 |
+| e27669 | Idem | Lei 15.040, arts. 37 e 56 |
 
 A revisão só troca `explicacao` e `alt`: o campo `fundamento` e o enunciado continuam como estavam.
 
 ## Sem conferência (dúvidas em aberto, mantidas no ar)
 
+- e14504: a correta fala em "viés" da Selic, instrumento em desuso.
 - e14842: o fundamento cita o art. 42, § 3º, da LGPD; o dispositivo direto é o art. 22. Não corrigido porque o `montar` recusa revisar a questão (correta muito mais longa que os distratores).
 - e27416: leitura da Súmula 532/STJ como dano moral presumido.
-- e20376: quórum do art. 612 da CLT após a reforma.
-- e21467: marco final da preferência do devedor fiduciante (Lei 9.514, art. 27, § 2º-B, após a Lei 14.711/2023).
-- e30356: prazo da preferência do arrendatário.
 - e29404: a correta ("plano de saúde") é verdadeira com a ressalva das autogestões.
 - Qualidade: várias questões das ondas 18xxx–19xxx têm distratores repetidos ou quase iguais e enunciados
   em frase inacabada (ex.: e18109, e18111, e18112, e18146, e18370, e19274, e19278). Não quebram o gabarito
