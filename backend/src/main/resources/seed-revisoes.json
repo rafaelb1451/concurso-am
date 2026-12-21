@@ -3750,6 +3750,30 @@
   "explicacao": "CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação."
  },
  {
+  "hash": "a89557e7520a94c9e02f4bfebf42e02f",
+  "alternativas": [
+   "infração grave, sujeita a multa e remoção do veículo.",
+   "infração gravíssima, por ocupar área destinada à separação dos fluxos e à segurança viária",
+   "infração leve, punida apenas com advertência por escrito na primeira ocorrência registrada",
+   "parada regulamentar, equivalente ao estacionamento junto à guia da calçada da avenida",
+   "conduta permitida em fins de semana, quando o fluxo de veículos na avenida é menor"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 181, VIII: estacionar ao lado ou sobre canteiro central é infração grave, punida com multa, com a medida administrativa de remoção do veículo. Não é infração gravíssima nem leve, e não há exceção para fins de semana."
+ },
+ {
+  "hash": "1ea03c096f8143fa83476a06bda265d8",
+  "alternativas": [
+   "ter o limite de velocidade sinalizado na via e o medidor visível, sem ocultação.",
+   "ser totalmente oculta, para surpreender condutores em excesso de velocidade",
+   "ocorrer apenas em vias urbanas centrais de grande movimento comercial",
+   "dispensar qualquer aferição metrológica do equipamento utilizado na via",
+   "ser realizada somente por agentes uniformizados posicionados na pista"
+  ],
+  "correta": 0,
+  "explicacao": "A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e não admite equipamento escondido. Não é preciso placa avisando que há radar. O medidor passa por aferição metrológica."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
