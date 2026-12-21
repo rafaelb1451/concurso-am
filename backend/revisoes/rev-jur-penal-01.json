@@ -328,5 +328,33 @@
    "1": "omissão de notificação de doença, crime do médico militar previsto no CPM."
   },
   "explicacao": "CPM, art. 297: deixar o médico militar, no exercício da função, de denunciar à autoridade pública doença cuja notificação é compulsória, com detenção de seis meses a dois anos. O CPM tem tipo próprio, semelhante ao art. 269 do Código Penal."
+ },
+ {
+  "id": "e21686",
+  "alt": {
+   "2": "novo recurso em sentido estrito, contra a decisão que não recebe apelação ou recurso."
+  },
+  "explicacao": "CPPM, art. 516, q: cabe recurso em sentido estrito da decisão que não receber a apelação ou recurso. O CPPM não prevê carta testemunhável. A apelação ataca sentença, o agravo de instrumento é do processo civil e os embargos de declaração só esclarecem a decisão."
+ },
+ {
+  "id": "e21692",
+  "alt": {
+   "3": "depende do local: se concedida em residência ou cidade, não conta no cumprimento da pena."
+  },
+  "explicacao": "CPPM, art. 268: a menagem concedida em residência ou cidade não é levada em conta no cumprimento da pena. Não é verdade, portanto, que todo tempo de menagem se compute, nem que a regra dependa do posto do condenado."
+ },
+ {
+  "id": "e14771",
+  "alt": {
+   "0": "auxiliar a acusação, propor meios de prova, juntar documentos e arrazoar recursos do Ministério Público."
+  },
+  "explicacao": "CPPM, art. 65: o assistente pode propor meios de prova, requerer perguntas às testemunhas, apresentar quesitos, juntar documentos, arrazoar os recursos do Ministério Público e participar do debate oral. O § 1º veda que ele interponha recursos, salvo contra o despacho que indeferir a assistência."
+ },
+ {
+  "id": "e14786",
+  "alt": {
+   "3": "não recebe a denúncia, decide sobre prisão preventiva ou concede ou nega a menagem, nos casos legais."
+  },
+  "explicacao": "CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação."
  }
 ]

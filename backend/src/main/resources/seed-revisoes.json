@@ -3702,6 +3702,54 @@
   "explicacao": "CPM, art. 297: deixar o médico militar, no exercício da função, de denunciar à autoridade pública doença cuja notificação é compulsória, com detenção de seis meses a dois anos. O CPM tem tipo próprio, semelhante ao art. 269 do Código Penal."
  },
  {
+  "hash": "def90ec1f66480ca9c79ad62be1e99b3",
+  "alternativas": [
+   "agravo de instrumento, recurso típico do processo civil e cabível contra qualquer decisão interlocutória militar.",
+   "apelação, ainda que não exista sentença de mérito e o ato impugnado seja apenas o indeferimento do recurso.",
+   "novo recurso em sentido estrito, contra a decisão que não recebe apelação ou recurso.",
+   "mandado de segurança como única via, sendo a carta testemunhável instituto extinto do processo penal brasileiro.",
+   "embargos de declaração, que servem para suprir omissão e também para destrancar recurso denegado na origem."
+  ],
+  "correta": 2,
+  "explicacao": "CPPM, art. 516, q: cabe recurso em sentido estrito da decisão que não receber a apelação ou recurso. O CPPM não prevê carta testemunhável. A apelação ataca sentença, o agravo de instrumento é do processo civil e os embargos de declaração só esclarecem a decisão."
+ },
+ {
+  "hash": "abe820ed36e2dbb0327b1b9c39d17523",
+  "alternativas": [
+   "nunca é computado, pois menagem é benefício e não restrição à liberdade do acusado militar processado.",
+   "só é computado se o condenado for oficial, sendo vedada a detração para praças das Forças Armadas.",
+   "é computado em dobro, como compensação automática por ter permanecido fora do estabelecimento prisional.",
+   "depende do local: se concedida em residência ou cidade, não conta no cumprimento da pena.",
+   "extingue a pena por completo, independentemente da duração da menagem e do quantum da condenação imposta."
+  ],
+  "correta": 3,
+  "explicacao": "CPPM, art. 268: a menagem concedida em residência ou cidade não é levada em conta no cumprimento da pena. Não é verdade, portanto, que todo tempo de menagem se compute, nem que a regra dependa do posto do condenado."
+ },
+ {
+  "hash": "8d827a608bfb4df8b5ace1517b5658f4",
+  "alternativas": [
+   "auxiliar a acusação, propor meios de prova, juntar documentos e arrazoar recursos do Ministério Público.",
+   "substituir o Ministério Público Militar na titularidade da ação penal pública, oferecendo denúncia em seu lugar.",
+   "julgar o acusado juntamente com o conselho de justiça, votando sobre condenação e fixação da pena aplicável.",
+   "impedir arquivamento de inquérito determinado judicialmente a pedido do Ministério Público Militar competente.",
+   "aplicar pena disciplinar ao acusado durante o processo, independentemente de decisão do órgão jurisdicional."
+  ],
+  "correta": 0,
+  "explicacao": "CPPM, art. 65: o assistente pode propor meios de prova, requerer perguntas às testemunhas, apresentar quesitos, juntar documentos, arrazoar os recursos do Ministério Público e participar do debate oral. O § 1º veda que ele interponha recursos, salvo contra o despacho que indeferir a assistência."
+ },
+ {
+  "hash": "0499a5b2a75e6f08f0d7e22461115594",
+  "alternativas": [
+   "condena o acusado a pena privativa de liberdade, hipótese típica de apelação contra sentença de mérito proferida.",
+   "absolve o acusado por insuficiência de provas, decisão impugnável apenas por revisão criminal após trânsito em julgado, sem que caiba interpretação conforme a legislação vigente sobre o assunto.",
+   "determina simples juntada de documento aos autos, ato ordinatório sem conteúdo decisório relevante para as partes.",
+   "não recebe a denúncia, decide sobre prisão preventiva ou concede ou nega a menagem, nos casos legais.",
+   "homologa acordo disciplinar interno da unidade, matéria estranha à jurisdição da Justiça Militar competente."
+  ],
+  "correta": 3,
+  "explicacao": "CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
