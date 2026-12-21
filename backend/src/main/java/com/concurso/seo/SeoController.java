@@ -600,6 +600,12 @@ public class SeoController {
                                 + "superiores), coletados das fontes oficiais, separados por ano, com "
                                 + "filtro por tribunal, tipo e matéria e link para a fonte oficial de "
                                 + "cada enunciado."},
+                new String[]{"O QB Concurso tem treino de prova discursiva?",
+                        "Sim, para quem tem conta: a aba Discursiva traz temas de redação e de "
+                                + "situação-problema com limite de linhas, espelho de correção e "
+                                + "autoavaliação por critério. O plano gratuito envia 2 textos por semana; "
+                                + "os planos pagos não têm limite de envios nos certames contratados, e a "
+                                + "correção assistida por IA é do plano Plus."},
                 new String[]{"O QB Concurso tem tutor de IA?",
                         "Sim. O tutor responde dúvidas sobre a questão em estudo, com foco na letra "
                                 + "da lei. Ele faz parte do plano Plus e fica na área de fixação."},

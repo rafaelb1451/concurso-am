@@ -93,6 +93,8 @@ class DiscursivaIntegrationTest {
     private DiscursivaSeeder seeder;
     @Autowired
     private ExclusaoContaService exclusao;
+    @Autowired
+    private com.concurso.service.DadosPessoaisService dadosPessoais;
 
     @MockitoBean
     private DeepSeekService ia;
@@ -367,6 +369,10 @@ class DiscursivaIntegrationTest {
                 notasJson(enviada.get("espelho").get("criterios"), -1)), 200);
         chamar(a, "PUT", "/api/discursiva/temas/" + temaId + "/rascunho", corpo("outro rascunho de teste", 1));
         assertTrue(notas.findByRespostaId(id).size() > 0);
+
+        // a exportação (LGPD) leva os textos do aluno
+        assertTrue(dadosPessoais.exportar(a.usuario().getId()).get("discursiva").toString()
+                .contains("outro rascunho de teste"));
 
         exclusao.excluir(a.usuario().getId());
 

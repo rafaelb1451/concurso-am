@@ -637,6 +637,35 @@ export const api = {
     get<PaginaJurisprudencias>(`/jurisprudencias${qs({ ...filtro })}`),
   filtrosJurisprudencia: () => get<FiltrosJurisprudencia>('/jurisprudencias/filtros'),
 
+  // treino de discursiva
+  discursivaAcesso: () => get<DiscursivaAcesso>('/discursiva/acesso'),
+  discursivaCertames: () => get<DiscursivaCertame[]>('/discursiva/certames'),
+  discursivaTemas: (certame: string) =>
+    get<DiscursivaTemaResumo[]>(`/discursiva/temas${qs({ certame })}`),
+  discursivaTema: (id: number) => get<DiscursivaTema>(`/discursiva/temas/${id}`),
+  discursivaSalvarRascunho: (temaId: number, texto: string, tempoSegundos: number) =>
+    put<DiscursivaResposta>(`/discursiva/temas/${temaId}/rascunho`, { texto, tempoSegundos }),
+  discursivaEnviar: (temaId: number, texto: string, tempoSegundos: number) =>
+    post<DiscursivaResposta>(`/discursiva/temas/${temaId}/respostas`, { texto, tempoSegundos }),
+  discursivaHistorico: (temaId?: number) =>
+    get<DiscursivaRespostaResumo[]>(`/discursiva/respostas${qs({ temaId })}`),
+  discursivaResposta: (id: number) => get<DiscursivaResposta>(`/discursiva/respostas/${id}`),
+  discursivaAutoavaliar: (id: number, notas: { criterioId: number; nota: number }[]) =>
+    put<DiscursivaResposta>(`/discursiva/respostas/${id}/autoavaliacao`, { notas }),
+  discursivaCorrecaoIa: (id: number) =>
+    post<DiscursivaResposta>(`/discursiva/respostas/${id}/correcao-ia`, {}),
+  discursivaExcluir: async (id: number) => {
+    const response = await fetch(`${BASE}/discursiva/respostas/${id}`, {
+      method: 'DELETE',
+      headers: cabecalhos(),
+      credentials: 'same-origin',
+    })
+    if (!response.ok) {
+      const erro = (await response.json().catch(() => null)) as { message?: string } | null
+      throw new ApiError(response.status, erro?.message ?? 'Erro ao excluir')
+    }
+  },
+
   adminAtualizarEdital: (certame: string, dados: EditalAdminDados) =>
     enviar<EditalResumo>(`/admin/editais/${encodeURIComponent(certame)}`, 'PUT', dados),
 }
@@ -1003,4 +1032,88 @@ export interface FiltroJurisprudencia {
   q?: string
   pagina?: number
   tamanho?: number
+}
+
+/* ---- treino de discursiva ---- */
+
+export interface DiscursivaAcesso {
+  plano: string
+  limiteSemanal: number | null
+  enviadasSemana: number
+  restantesSemana: number | null
+  correcaoIa: boolean
+  caracteresPorLinha: number
+  maxCaracteres: number
+}
+
+export interface DiscursivaCertame {
+  certame: string
+  temas: number
+  redacoes: number
+  situacoes: number
+  liberado: boolean
+}
+
+export interface DiscursivaTemaResumo {
+  id: number
+  codigo: string
+  certame: string
+  tipo: 'REDACAO' | 'SITUACAO_PROBLEMA' | string
+  formacao: string | null
+  materia: string
+  assunto: string
+  titulo: string
+  limiteLinhas: number
+  pontuacaoMaxima: number
+  tentativas: number
+  melhorNota: number | null
+  temRascunho: boolean
+}
+
+export interface DiscursivaTema {
+  tema: DiscursivaTemaResumo
+  enunciado: string
+  rascunho: DiscursivaResposta | null
+}
+
+export interface DiscursivaCriterio {
+  id: number
+  ordem: number
+  nome: string
+  descricao: string
+  pontosMax: number
+}
+
+export interface DiscursivaEspelho {
+  criterios: DiscursivaCriterio[]
+  respostaModelo: string
+  errosComuns: string[]
+  fundamento: string | null
+}
+
+export interface DiscursivaRespostaResumo {
+  id: number
+  temaId: number
+  temaTitulo: string
+  certame: string
+  tipo: string
+  status: 'RASCUNHO' | 'ENVIADA' | string
+  linhas: number
+  caracteres: number
+  palavras: number
+  tempoSegundos: number | null
+  criadaEm: string
+  enviadaEm: string | null
+  notaTotal: number | null
+  pontuacaoMaxima: number
+}
+
+export interface DiscursivaResposta {
+  resumo: DiscursivaRespostaResumo
+  texto: string
+  limiteLinhas: number
+  notas: { criterioId: number; nota: number }[]
+  correcaoIa: string | null
+  correcaoIaEm: string | null
+  espelho: DiscursivaEspelho | null
 }

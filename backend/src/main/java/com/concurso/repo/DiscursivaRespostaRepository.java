@@ -15,6 +15,8 @@ public interface DiscursivaRespostaRepository extends JpaRepository<DiscursivaRe
     /** Sempre filtrado pelo dono: é o que impede um aluno de ler a resposta de outro. */
     Optional<DiscursivaResposta> findByIdAndUsuarioId(Long id, Long usuarioId);
 
+    List<DiscursivaResposta> findByUsuarioIdOrderByIdAsc(Long usuarioId);
+
     Optional<DiscursivaResposta> findFirstByUsuarioIdAndTemaIdAndStatusOrderByIdDesc(
             Long usuarioId, Long temaId, String status);
 
