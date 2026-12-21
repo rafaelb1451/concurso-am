@@ -339,5 +339,16 @@
     "escolaridade": "MEDIO_SUPERIOR",
     "uf": null,
     "situacao": "A_CONFIRMAR"
+  },
+  {
+    "certame": "ANPD",
+    "titulo": "Agência Nacional de Proteção de Dados — Especialista em Regulação de Proteção de Dados",
+    "orgao": "Agência Nacional de Proteção de Dados",
+    "cargo": "Especialista em Regulação de Proteção de Dados",
+    "banca": "CEBRASPE",
+    "area": "ADMINISTRATIVA",
+    "escolaridade": "SUPERIOR",
+    "uf": null,
+    "situacao": "PREVISTO"
   }
 ]

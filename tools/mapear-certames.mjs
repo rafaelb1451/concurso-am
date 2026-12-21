@@ -105,6 +105,11 @@ Object.assign(EDITAIS, {
   // Só entram questões já comentadas: as que ganharem comentário entram na próxima rodada.
   'PF': { ...nacional('BR', BASICO, JURIDICO, POLICIAL, 'Contabilidade', 'Matemática Financeira e Estatística'), soComentadas: true },
   'PRF': { ...nacional('BR', BASICO, JURIDICO, POLICIAL, 'Física', 'Inglês', 'Legislação de Trânsito'), soComentadas: true },
+  // ANPD (Cebraspe), Edital nº 1 de 18/12/2026: básicos = Português, Ética Pública, Regulação, Direito Administrativo e
+  // Proteção de Dados; específicos por formação (Direito, Dados e Regulação, Qualquer Formação, TI). Não há Inglês nem
+  // Raciocínio Lógico no edital. As matérias 'Proteção de Dados Pessoais (LGPD)' e 'Regulação e Agências Reguladoras'
+  // entram só pela etiqueta própria (concursos: ["ANPD"]) dos lotes autorais C/E.
+  'ANPD': { ...nacional('BR', 'Língua Portuguesa', 'Ética Profissional', JURIDICO, 'Tecnologia da Informação'), soComentadas: true },
 })
 
 // Nomes que amarram a questão a um Estado. Distrito Federal fica de fora: aparece em questão de

@@ -1,0 +1,646 @@
+[
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Natureza especial e autonomia",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 3º",
+  "dificuldade": 1,
+  "enunciado": "A natureza especial da agência reguladora é caracterizada pela ausência de tutela ou de subordinação hierárquica, pela autonomia funcional, decisória, administrativa e financeira e pela investidura a termo de seus dirigentes, com estabilidade durante os mandatos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Reproduz o art. 3º da Lei das Agências Reguladoras.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Natureza especial e autonomia",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 3º",
+  "dificuldade": 1,
+  "enunciado": "A natureza especial da agência reguladora decorre de sua subordinação hierárquica ao ministério supervisor, que pode rever suas decisões em recurso hierárquico.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 3º caracteriza a natureza especial justamente pela ausência de tutela ou subordinação hierárquica.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Natureza especial e autonomia",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 2º, XII (Lei 15.352/2026, art. 8º)",
+  "dificuldade": 2,
+  "enunciado": "A Agência Nacional de Proteção de Dados está entre as agências reguladoras às quais se aplica a Lei 13.848/2019.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. A Lei 15.352/2026, art. 8º, acrescentou o inciso XII ao art. 2º da Lei 13.848/2019, incluindo a ANPD.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Atuação e decisão",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 4º",
+  "dificuldade": 2,
+  "enunciado": "A agência reguladora deve observar a adequação entre meios e fins, sendo vedada a imposição de obrigações, restrições e sanções em medida superior à necessária ao atendimento do interesse público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 4º.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Atuação e decisão",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 5º",
+  "dificuldade": 2,
+  "enunciado": "A agência reguladora deve indicar os pressupostos de fato e de direito que determinarem suas decisões, inclusive a respeito da edição ou não de atos normativos.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 5º (motivação das decisões regulatórias).",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Atuação e decisão",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 7º",
+  "dificuldade": 1,
+  "enunciado": "O processo de decisão da agência reguladora referente a regulação tem caráter colegiado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 7º.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Análise de Impacto Regulatório",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 6º, caput e § 5º",
+  "dificuldade": 2,
+  "enunciado": "A adoção e as propostas de alteração de atos normativos de interesse geral dos agentes econômicos, consumidores ou usuários são precedidas de Análise de Impacto Regulatório, nos termos de regulamento; quando não realizada, deve ser disponibilizada ao menos nota técnica ou documento equivalente que fundamente a proposta.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 6º, caput e § 5º.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Análise de Impacto Regulatório",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 6º, § 1º",
+  "dificuldade": 2,
+  "enunciado": "A realização da AIR é obrigatória em todas as hipóteses, sendo vedada sua dispensa pelo regulamento.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 6º, § 1º, remete ao regulamento a definição dos casos em que a AIR é obrigatória e daqueles em que pode ser dispensada.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Participação social",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 9º, caput e § 2º",
+  "dificuldade": 2,
+  "enunciado": "Ressalvada exigência diversa em legislação específica, acordo ou tratado, a consulta pública sobre minutas de atos normativos de interesse geral tem duração mínima de 45 dias, salvo caso excepcional de urgência e relevância devidamente motivado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 9º, § 2º.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Participação social",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 9º, § 2º",
+  "dificuldade": 2,
+  "enunciado": "O período mínimo da consulta pública sobre atos normativos de interesse geral é de 30 dias, sem exceções.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O prazo mínimo é de 45 dias (art. 9º, § 2º), ressalvado caso excepcional de urgência e relevância, motivado.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Participação social",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 10",
+  "dificuldade": 2,
+  "enunciado": "A agência reguladora, por decisão colegiada, pode convocar audiência pública para formação de juízo e tomada de decisão sobre matéria relevante, facultada a manifestação oral por quaisquer interessados.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 10, caput e § 1º.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Transparência e controle",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 8º, caput e § 1º",
+  "dificuldade": 2,
+  "enunciado": "As reuniões deliberativas do conselho diretor ou da diretoria colegiada são públicas e gravadas em meio eletrônico, e a pauta deve ser divulgada no sítio da agência com antecedência mínima de três dias úteis.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 8º, caput e § 1º.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Transparência e controle",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 8º, §§ 1º a 5º",
+  "dificuldade": 3,
+  "enunciado": "A pauta da reunião deliberativa deve ser divulgada com antecedência mínima de quinze dias, sem nenhuma exceção para matérias urgentes.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. A antecedência mínima é de três dias úteis (§ 1º), e o § 5º afasta a regra para matérias urgentes e relevantes, a critério do presidente.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Transparência e controle",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 14",
+  "dificuldade": 1,
+  "enunciado": "O controle externo das agências reguladoras é exercido pelo Congresso Nacional, com auxílio do Tribunal de Contas da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 14.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Transparência e controle",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, arts. 22 e 23",
+  "dificuldade": 3,
+  "enunciado": "O ouvidor da agência reguladora atua sem subordinação hierárquica, sem acumulação com outras funções, e é escolhido e nomeado pelo Presidente da República após prévia aprovação do Senado Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Arts. 22 e 23.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Planejamento",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 21",
+  "dificuldade": 2,
+  "enunciado": "A agenda regulatória é o instrumento de planejamento da atividade normativa da agência, com o conjunto dos temas prioritários a serem regulamentados durante sua vigência.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 21.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Planejamento",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 17",
+  "dificuldade": 3,
+  "enunciado": "O plano estratégico da agência reguladora é elaborado para cada período anual, e o plano de gestão anual dispensa alinhamento a ele.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O plano estratégico é quadrienal (art. 17) e o plano de gestão anual deve estar alinhado às suas diretrizes (art. 18).",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Carreira da ANPD",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 10.871/2004, art. 1º, XXI (Lei 15.352/2026)",
+  "dificuldade": 2,
+  "enunciado": "A carreira de Regulação e Fiscalização de Proteção de Dados é composta por cargos de nível superior de Especialista em Regulação de Proteção de Dados, com atribuições voltadas a regulação, inspeção, fiscalização e controle de proteção dos dados pessoais.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Lei 10.871/2004, art. 1º, XXI, na redação da Lei 15.352/2026.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Carreira da ANPD",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 10.871/2004, art. 14, § 6º (Lei 15.352/2026)",
+  "dificuldade": 2,
+  "enunciado": "O curso de formação específica integra obrigatoriamente o concurso para o cargo de Especialista em Regulação de Proteção de Dados, com efeito eliminatório e classificatório.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Lei 10.871/2004, art. 14, § 6º, acrescido pela Lei 15.352/2026, que abrange o inciso XXI do art. 1º.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Carreira da ANPD",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 10.871/2004, art. 3º, parágrafo único (Lei 15.352/2026)",
+  "dificuldade": 3,
+  "enunciado": "No exercício de atribuições fiscais ou decorrentes do poder de polícia, os ocupantes do cargo de Especialista em Regulação de Proteção de Dados podem promover a interdição de estabelecimentos e a apreensão de bens, mas não podem requisitar auxílio de força policial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O parágrafo único do art. 3º assegura também a prerrogativa de requisitar, quando necessário, auxílio de força policial federal ou estadual, em caso de desacato ou embaraço.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Carreira da ANPD",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 15.352/2026, arts. 12 e 15",
+  "dificuldade": 3,
+  "enunciado": "Os mandatos dos membros do Conselho Diretor da ANPD em curso na data da entrada em vigor da Lei 15.352/2026 são mantidos até o término original, e a ANPD sucede a Autoridade Nacional de Proteção de Dados nas obrigações, direitos e lides, afastada a legitimidade passiva da União.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 12 (mantidos os mandatos) e art. 15, parágrafo único (sucessão e afastamento da legitimidade passiva da União).",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Carreira da ANPD",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 15.352/2026, art. 14, parágrafo único",
+  "dificuldade": 3,
+  "enunciado": "Enquanto não for editado o ato que definirá a nova Estrutura Regimental da ANPD, ficam mantidos a Estrutura Regimental e o Quadro Demonstrativo de cargos em comissão e funções de confiança do Decreto 10.474/2020.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 14, parágrafo único. Atenção: o texto vale até a edição do novo ato; se já saiu decreto novo, conferir antes de integrar ao banco.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Transparência e controle",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 14",
+  "dificuldade": 1,
+  "enunciado": "O controle externo das agências reguladoras é exercido pelo Poder Judiciário, com auxílio do Ministério Público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 14 atribui o controle externo ao Congresso Nacional, com auxílio do Tribunal de Contas da União.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Transparência e controle",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 23",
+  "dificuldade": 2,
+  "enunciado": "O ouvidor da agência reguladora é escolhido e nomeado pelo ministro supervisor, sem participação do Senado Federal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 23 prevê escolha pelo Presidente da República e nomeação após prévia aprovação do Senado Federal.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Atuação e decisão",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 5º",
+  "dificuldade": 2,
+  "enunciado": "A agência reguladora precisa motivar suas decisões, mas está dispensada de indicar os pressupostos de fato e de direito quando decide não editar ato normativo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 5º exige indicar os pressupostos de fato e de direito, inclusive a respeito da edição ou não de atos normativos.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Transparência e controle",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 13.848/2019, art. 8º",
+  "dificuldade": 2,
+  "enunciado": "As reuniões deliberativas do conselho diretor ou da diretoria colegiada são, como regra, reservadas, sendo públicas apenas quando houver determinação judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 8º determina que as reuniões deliberativas sejam públicas e gravadas, ressalvadas as exceções do § 6º (documentos sigilosos e matéria administrativa).",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Carreira da ANPD",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 15.352/2026, art. 14",
+  "dificuldade": 3,
+  "enunciado": "O ato que definirá a nova Estrutura Regimental da ANPD é de competência do Ministro da Justiça e Segurança Pública.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 14 atribui a definição da nova Estrutura Regimental a ato do Presidente da República.",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ },
+ {
+  "materia": "Regulação e Agências Reguladoras",
+  "assunto": "Carreira da ANPD",
+  "origem": "AUTORAL",
+  "banca": "CEBRASPE",
+  "ano": null,
+  "orgao": null,
+  "cargo": null,
+  "fundamento": "Lei 15.352/2026, art. 16",
+  "dificuldade": 3,
+  "enunciado": "A ANPD deve divulgar o planejamento de adequação de sua regulamentação à Lei 15.352/2026 no prazo de 90 dias contados da publicação da própria Lei.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 1,
+  "explicacao": "Item errado. O art. 16 fixa 30 dias, contados da publicação do ato que define a nova Estrutura Regimental (art. 14).",
+  "concursos": [
+   "ANPD"
+  ],
+  "precedente": null,
+  "verificadoEm": "2026-12-12"
+ }
+]

@@ -746559,5 +746559,2144 @@
       "SEEC-RN"
     ],
     "verificadoEm": "2026-12-20"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Fundamentos e aplicação",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 2º, II e V",
+    "dificuldade": 1,
+    "enunciado": "A autodeterminação informativa e o desenvolvimento econômico e tecnológico e a inovação estão entre os fundamentos da disciplina da proteção de dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. O art. 2º elenca, entre os fundamentos, a autodeterminação informativa (inciso II) e o desenvolvimento econômico e tecnológico e a inovação (inciso V).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Fundamentos e aplicação",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 2º, VI",
+    "dificuldade": 1,
+    "enunciado": "Como a LGPD protege a pessoa natural, a livre iniciativa, a livre concorrência e a defesa do consumidor ficaram fora do rol de fundamentos da proteção de dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 2º, VI, inclui expressamente a livre iniciativa, a livre concorrência e a defesa do consumidor entre os fundamentos.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Fundamentos e aplicação",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 3º, caput e I",
+    "dificuldade": 2,
+    "enunciado": "A LGPD aplica-se a qualquer operação de tratamento realizada por pessoa natural ou jurídica, de direito público ou privado, independentemente do país de sua sede ou do país onde estejam localizados os dados, desde que, entre outras hipóteses, a operação seja realizada no território nacional.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. É a redação do art. 3º, caput e inciso I: a aplicação independe do meio, do país da sede e do país em que estão os dados.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Conceitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 5º, II",
+    "dificuldade": 1,
+    "enunciado": "Dado biométrico, quando vinculado a uma pessoa natural, é dado pessoal sensível nos termos da LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. O art. 5º, II, inclui os dados genético ou biométrico, quando vinculados a uma pessoa natural, no conceito de dado pessoal sensível.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Conceitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 5º, III e XI",
+    "dificuldade": 2,
+    "enunciado": "Dado anonimizado é aquele relativo a titular que não possa ser identificado, considerados os meios técnicos razoáveis e disponíveis na ocasião de seu tratamento.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Reproduz o art. 5º, III. A anonimização (inciso XI) também depende de meios técnicos razoáveis e disponíveis no momento do tratamento.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Conceitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 5º, VI, VII e IX",
+    "dificuldade": 2,
+    "enunciado": "O encarregado, ao lado do controlador e do operador, é um dos agentes de tratamento previstos na LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. Agentes de tratamento são apenas o controlador e o operador (art. 5º, IX). O encarregado é o canal de comunicação entre controlador, titulares e ANPD (art. 5º, VIII).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Conceitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 5º, VI e VII",
+    "dificuldade": 1,
+    "enunciado": "Operador é a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. A definição descreve o controlador (art. 5º, VI). O operador apenas realiza o tratamento em nome do controlador (art. 5º, VII).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Conceitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 5º, XVII",
+    "dificuldade": 2,
+    "enunciado": "O relatório de impacto à proteção de dados pessoais é documentação do controlador que descreve os processos de tratamento que podem gerar riscos às liberdades civis e aos direitos fundamentais, com as medidas de mitigação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Conforme o art. 5º, XVII, é documentação do controlador, com a descrição dos processos de risco e as medidas, salvaguardas e mecanismos de mitigação.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Princípios",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 6º, III",
+    "dificuldade": 1,
+    "enunciado": "Pelo princípio da necessidade, o tratamento deve limitar-se ao mínimo necessário à realização de suas finalidades, com dados pertinentes, proporcionais e não excessivos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. É a definição literal do art. 6º, III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Princípios",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 6º, I e II",
+    "dificuldade": 2,
+    "enunciado": "O princípio da adequação consiste na realização do tratamento para propósitos legítimos, específicos, explícitos e informados ao titular, sem possibilidade de tratamento posterior incompatível com essas finalidades.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. A descrição corresponde ao princípio da finalidade (art. 6º, I). A adequação (inciso II) é a compatibilidade do tratamento com as finalidades informadas, conforme o contexto.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Princípios",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 6º, IV",
+    "dificuldade": 1,
+    "enunciado": "O princípio do livre acesso garante aos titulares consulta facilitada e gratuita sobre a forma e a duração do tratamento e sobre a integralidade de seus dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Está no art. 6º, IV. A gratuidade da consulta é elemento do princípio.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Princípios",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 6º, X",
+    "dificuldade": 3,
+    "enunciado": "O princípio da responsabilização e prestação de contas exige que o agente demonstre a adoção de medidas eficazes e capazes de comprovar a observância das normas de proteção de dados, sendo dispensável comprovar a eficácia dessas medidas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 6º, X, exige demonstrar as medidas e, \"inclusive\", a eficácia delas. Não há dispensa.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Bases legais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 7º",
+    "dificuldade": 1,
+    "enunciado": "O tratamento de dados pessoais somente pode ser realizado mediante o consentimento do titular, sendo esta a única hipótese que o autoriza.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º traz dez hipóteses, entre elas cumprimento de obrigação legal, execução de políticas públicas, execução de contrato, proteção da vida, tutela da saúde, legítimo interesse e proteção do crédito.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Bases legais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 7º, § 4º",
+    "dificuldade": 2,
+    "enunciado": "É dispensada a exigência de consentimento para o tratamento de dados tornados manifestamente públicos pelo titular, resguardados os direitos do titular e os princípios da LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. É o art. 7º, § 4º. A dispensa não afasta os princípios nem os direitos do titular.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Bases legais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 7º, § 6º",
+    "dificuldade": 2,
+    "enunciado": "Quando o consentimento é dispensado, o agente de tratamento fica desobrigado de observar os princípios gerais e de garantir os direitos do titular.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, § 6º, diz o contrário: a dispensa do consentimento não desobriga os agentes das demais obrigações, especialmente dos princípios e dos direitos do titular.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Bases legais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 7º, IX",
+    "dificuldade": 2,
+    "enunciado": "O legítimo interesse do controlador ou de terceiro autoriza o tratamento mesmo quando prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, IX, ressalva exatamente esse caso: o legítimo interesse não serve quando prevalecem os direitos e liberdades fundamentais do titular.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Bases legais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 7º, § 5º",
+    "dificuldade": 3,
+    "enunciado": "O controlador que obteve o consentimento do titular e precisa compartilhar os dados com outros controladores deve obter consentimento específico para esse fim, salvo nas hipóteses legais de dispensa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Previsto no art. 7º, § 5º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Dados sensíveis",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 11, I",
+    "dificuldade": 2,
+    "enunciado": "O tratamento de dados pessoais sensíveis com base no consentimento exige que o titular ou seu responsável legal consinta de forma específica e destacada, para finalidades específicas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. É a redação do art. 11, I.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Dados sensíveis",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 11, II, g",
+    "dificuldade": 3,
+    "enunciado": "É admitido o tratamento de dado pessoal sensível, sem consentimento do titular, para garantia da prevenção à fraude e da segurança do titular nos processos de identificação e autenticação de cadastro em sistemas eletrônicos, resguardados os direitos do art. 9º e salvo prevalência de direitos e liberdades fundamentais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Hipótese do art. 11, II, \"g\", com as ressalvas citadas no próprio dispositivo.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Dados sensíveis",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 11, § 5º",
+    "dificuldade": 3,
+    "enunciado": "A LGPD permite que as operadoras de planos privados de assistência à saúde tratem dados de saúde para selecionar riscos na contratação de beneficiários, desde que haja consentimento.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 11, § 5º, veda às operadoras o tratamento de dados de saúde para a prática de seleção de riscos, tanto na contratação quanto na exclusão de beneficiários.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Crianças e adolescentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 14, caput e § 1º",
+    "dificuldade": 1,
+    "enunciado": "O tratamento de dados pessoais de crianças deve ser realizado em seu melhor interesse e com o consentimento específico e em destaque dado por pelo menos um dos pais ou pelo responsável legal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Redação do art. 14, caput e § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Crianças e adolescentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 14, § 3º",
+    "dificuldade": 3,
+    "enunciado": "Podem ser coletados dados pessoais de crianças sem o consentimento dos pais quando a coleta for necessária para contatá-los, desde que os dados sejam usados uma única vez e sem armazenamento, ou para a proteção da criança.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. É a exceção do art. 14, § 3º. Em nenhum caso os dados podem ser repassados a terceiro sem o consentimento de que trata o § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Direitos do titular",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 18, VI",
+    "dificuldade": 2,
+    "enunciado": "O titular tem direito à eliminação dos dados pessoais tratados com o seu consentimento, exceto nas hipóteses de conservação previstas no art. 16 da LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Direito do art. 18, VI, com a ressalva do art. 16.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Direitos do titular",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 18, § 7º",
+    "dificuldade": 3,
+    "enunciado": "A portabilidade de dados a outro fornecedor de serviço ou produto abrange também os dados que já tenham sido anonimizados pelo controlador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 18, § 7º, exclui da portabilidade os dados já anonimizados pelo controlador.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Direitos do titular",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 18, § 5º",
+    "dificuldade": 2,
+    "enunciado": "O requerimento do titular para exercer seus direitos perante o controlador será atendido sem custos para ele, nos prazos e termos previstos em regulamento.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Previsto no art. 18, § 5º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Direitos do titular",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 18, §§ 1º e 8º",
+    "dificuldade": 2,
+    "enunciado": "O titular pode peticionar contra o controlador perante a autoridade nacional e, também, perante os organismos de defesa do consumidor.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. O § 1º dá o direito de petição à autoridade nacional e o § 8º estende seu exercício aos organismos de defesa do consumidor.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Direitos do titular",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 18, § 2º",
+    "dificuldade": 2,
+    "enunciado": "O titular não pode opor-se a tratamento fundamentado em hipótese de dispensa de consentimento, ainda que o controlador descumpra a LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 18, § 2º, permite ao titular opor-se ao tratamento feito com fundamento em dispensa de consentimento, em caso de descumprimento da Lei.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Poder Público",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 23, I e III",
+    "dificuldade": 2,
+    "enunciado": "As pessoas jurídicas de direito público referidas na Lei de Acesso à Informação devem informar as hipóteses em que tratam dados pessoais, com previsão legal, finalidade, procedimentos e práticas, e indicar encarregado quando realizarem operações de tratamento.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Resume o art. 23, incisos I e III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Poder Público",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 52, § 3º",
+    "dificuldade": 3,
+    "enunciado": "A multa simples e a multa diária previstas na LGPD não se aplicam às entidades e aos órgãos públicos, aos quais podem ser impostas, entre outras, a advertência, a publicização da infração e o bloqueio dos dados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. O art. 52, § 3º, lista os incisos I, IV, V, VI, X, XI e XII, aplicáveis a órgãos e entidades públicos. Os incisos II e III (multas) ficam de fora.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 33, I e II",
+    "dificuldade": 2,
+    "enunciado": "A transferência internacional de dados é permitida para países ou organismos que proporcionem grau de proteção adequado ao da LGPD e também quando o controlador oferecer e comprovar garantias, como cláusulas-padrão contratuais ou normas corporativas globais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Hipóteses do art. 33, I, e II, \"b\" e \"c\".",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 33, VIII",
+    "dificuldade": 2,
+    "enunciado": "A transferência internacional de dados mediante consentimento do titular exige consentimento específico e em destaque, com informação prévia sobre o caráter internacional da operação, distinguindo-a de outras finalidades.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. É o art. 33, VIII.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Agentes de tratamento e encarregado",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 37",
+    "dificuldade": 1,
+    "enunciado": "O controlador e o operador devem manter registro das operações de tratamento de dados pessoais que realizarem, especialmente quando baseado no legítimo interesse.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Redação do art. 37.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Agentes de tratamento e encarregado",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 38",
+    "dificuldade": 2,
+    "enunciado": "O relatório de impacto à proteção de dados pessoais é elaborado pela ANPD a respeito das operações de tratamento de cada controlador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O relatório é elaborado pelo controlador. A ANPD pode determinar sua elaboração (art. 38) e edita regulamentos sobre ele (art. 55-J, XIII).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Agentes de tratamento e encarregado",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 41, §§ 1º e 3º",
+    "dificuldade": 3,
+    "enunciado": "A identidade e as informações de contato do encarregado devem ser divulgadas publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador, e a ANPD pode estabelecer hipóteses de dispensa de sua indicação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Arts. 41, § 1º e § 3º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Responsabilidade e ressarcimento",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 42, § 1º, I",
+    "dificuldade": 2,
+    "enunciado": "O operador responde solidariamente pelos danos causados pelo tratamento quando descumprir as obrigações da legislação de proteção de dados ou não seguir as instruções lícitas do controlador, hipótese em que se equipara ao controlador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Previsto no art. 42, § 1º, I.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Responsabilidade e ressarcimento",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 43, III",
+    "dificuldade": 3,
+    "enunciado": "Os agentes de tratamento são isentos de responsabilidade sempre que o titular dos dados tiver concorrido, em alguma medida, para o dano.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 43, III, só afasta a responsabilidade quando o dano decorre de culpa exclusiva do titular ou de terceiro. Culpa concorrente não basta.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Responsabilidade e ressarcimento",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 42, § 2º",
+    "dificuldade": 2,
+    "enunciado": "No processo civil, o juiz poderá inverter o ônus da prova em favor do titular dos dados quando for verossímil a alegação, houver hipossuficiência para a produção de prova ou a produção de prova for excessivamente onerosa para o titular.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Previsto no art. 42, § 2º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Segurança e incidentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 46, § 2º",
+    "dificuldade": 1,
+    "enunciado": "As medidas de segurança, técnicas e administrativas, devem ser observadas desde a fase de concepção do produto ou do serviço até a sua execução.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 46, § 2º (segurança desde a concepção).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Segurança e incidentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 48, caput e § 1º",
+    "dificuldade": 2,
+    "enunciado": "Segundo a LGPD, a comunicação à ANPD e ao titular sobre incidente de segurança deve ser feita em 48 horas, prazo fixado na própria lei.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 48, § 1º, fala em prazo razoável, conforme definido pela autoridade nacional. A lei não fixa 48 horas.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Segurança e incidentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 48, § 3º",
+    "dificuldade": 3,
+    "enunciado": "No juízo de gravidade do incidente de segurança, a ANPD avalia eventual comprovação de que foram adotadas medidas técnicas que tornem os dados afetados ininteligíveis para terceiros não autorizados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Previsto no art. 48, § 3º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Sanções administrativas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 52, II",
+    "dificuldade": 2,
+    "enunciado": "A multa simples prevista na LGPD pode chegar a 4% do faturamento da pessoa jurídica no Brasil no último exercício, limitada, no total, a R$ 50 milhões por infração.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 52, II, fixa o teto em 2% do faturamento (excluídos os tributos), limitado a R$ 50 milhões por infração. Os 4% são do regulamento europeu, não da LGPD.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Sanções administrativas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 52, § 6º, I",
+    "dificuldade": 3,
+    "enunciado": "A suspensão do exercício da atividade de tratamento de dados só pode ser aplicada depois de imposta, para o mesmo caso concreto, ao menos uma das sanções de multa simples, multa diária, publicização da infração, bloqueio ou eliminação dos dados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 52, § 6º, I: as sanções dos incisos X, XI e XII exigem que antes tenha sido imposta ao menos uma das dos incisos II a VI. A advertência (inciso I) não conta nesse rol.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Sanções administrativas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 52, § 1º",
+    "dificuldade": 1,
+    "enunciado": "As sanções administrativas da LGPD são aplicadas após procedimento que assegure ampla defesa, de forma gradativa, isolada ou cumulativa, conforme as peculiaridades do caso concreto.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 52, § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Sanções administrativas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 52, § 5º",
+    "dificuldade": 2,
+    "enunciado": "O produto da arrecadação das multas aplicadas pela ANPD é destinado ao Fundo de Defesa de Direitos Difusos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 52, § 5º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 55-A (Lei 15.352/2026)",
+    "dificuldade": 2,
+    "enunciado": "A ANPD é autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública, dotada de autonomia funcional, técnica, decisória, administrativa e financeira, com sede e foro no Distrito Federal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Redação do art. 55-A da LGPD dada pela Lei 15.352/2026.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 55-A (Lei 15.352/2026)",
+    "dificuldade": 2,
+    "enunciado": "Nos termos da LGPD, a ANPD é órgão da Presidência da República, subordinado hierarquicamente à Casa Civil.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 55-A, na redação da Lei 15.352/2026, a define como autarquia de natureza especial, vinculada ao Ministério da Justiça e Segurança Pública e com autonomia funcional, técnica, decisória, administrativa e financeira.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 55-J, V",
+    "dificuldade": 2,
+    "enunciado": "Compete à ANPD apreciar petições de titular contra controlador após comprovada a apresentação de reclamação ao controlador não solucionada no prazo estabelecido em regulamentação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 55-J, V.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 55-J, §§ 1º e 2º",
+    "dificuldade": 3,
+    "enunciado": "Os regulamentos e normas da ANPD devem ser precedidos de consulta e audiência públicas e de análises de impacto regulatório, e a imposição de condicionantes ao tratamento por agente privado deve observar a exigência de mínima intervenção.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 55-J, § 1º (mínima intervenção) e § 2º (consulta, audiência e AIR).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 55-J, XX e XVII",
+    "dificuldade": 3,
+    "enunciado": "A ANPD delibera, na esfera administrativa, em caráter terminativo, sobre a interpretação da LGPD e pode celebrar compromisso com agentes de tratamento para eliminar irregularidade, incerteza jurídica ou situação contenciosa em processos administrativos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 55-J, incisos XX e XVII.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 55-J, XVI",
+    "dificuldade": 2,
+    "enunciado": "A competência da ANPD para realizar auditorias sobre o tratamento de dados pessoais não alcança o poder público, que se submete apenas ao controle interno.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 55-J, XVI, prevê auditorias sobre o tratamento efetuado pelos agentes de tratamento, \"incluído o poder público\".",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Fundamentos e aplicação",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 3º, caput",
+    "dificuldade": 2,
+    "enunciado": "A LGPD somente alcança operações de tratamento quando os dados estiverem armazenados em servidores localizados no território nacional.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 3º aplica a Lei independentemente do país onde estejam localizados os dados, desde que presente uma das hipóteses dos incisos (por exemplo, tratamento realizado no território nacional).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Bases legais",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 7º, VIII",
+    "dificuldade": 2,
+    "enunciado": "A tutela da saúde autoriza o tratamento de dados pessoais por qualquer controlador que atue no setor, ainda que o procedimento não seja realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, VIII, admite a hipótese exclusivamente em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Dados sensíveis",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 11, I",
+    "dificuldade": 2,
+    "enunciado": "Para tratar dado pessoal sensível com base no consentimento, basta que o titular concorde de forma genérica, para finalidades gerais, ainda que sem destaque.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 11, I, exige consentimento específico e destacado, para finalidades específicas.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Crianças e adolescentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 14, § 1º",
+    "dificuldade": 2,
+    "enunciado": "O tratamento de dados pessoais de crianças depende do consentimento específico e em destaque de ambos os pais, não bastando o de apenas um deles.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 14, § 1º, exige o consentimento de pelo menos um dos pais ou do responsável legal.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Direitos do titular",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 18, VI",
+    "dificuldade": 3,
+    "enunciado": "O titular pode exigir a eliminação dos dados tratados com seu consentimento em qualquer hipótese, sem exceções, inclusive quando houver dever legal de conservação pelo controlador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 18, VI, ressalva as hipóteses do art. 16, que autorizam a conservação, por exemplo, para cumprimento de obrigação legal ou regulatória pelo controlador.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Direitos do titular",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 18, § 5º",
+    "dificuldade": 1,
+    "enunciado": "O controlador pode condicionar o atendimento do requerimento do titular ao pagamento de taxa que cubra seus custos operacionais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 18, § 5º, determina o atendimento sem custos para o titular.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 33",
+    "dificuldade": 2,
+    "enunciado": "A transferência internacional de dados pessoais só é permitida mediante autorização prévia da ANPD, em todos os casos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 33 traz várias hipóteses independentes, como país com grau de proteção adequado, cláusulas-padrão, cooperação jurídica internacional e consentimento específico. A autorização da ANPD é só uma delas (inciso V).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Agentes de tratamento e encarregado",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 37",
+    "dificuldade": 2,
+    "enunciado": "A obrigação de manter registro das operações de tratamento recai somente sobre o controlador, e não sobre o operador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 37 obriga o controlador e o operador.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Agentes de tratamento e encarregado",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 41, § 1º",
+    "dificuldade": 1,
+    "enunciado": "A identidade e as informações de contato do encarregado são de acesso restrito ao controlador e à ANPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 41, § 1º, manda divulgá-las publicamente, de forma clara e objetiva, preferencialmente no sítio eletrônico do controlador.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Responsabilidade e ressarcimento",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 42, § 1º, II",
+    "dificuldade": 2,
+    "enunciado": "Os controladores diretamente envolvidos no tratamento do qual decorreram danos ao titular respondem apenas subsidiariamente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 42, § 1º, II, prevê responsabilidade solidária, salvo as exclusões do art. 43.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Segurança e incidentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 46, § 2º",
+    "dificuldade": 1,
+    "enunciado": "As medidas de segurança só precisam ser adotadas após a ocorrência de incidente que exponha dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 46, § 2º, exige as medidas desde a concepção do produto ou serviço até a execução. Prevenção é também princípio (art. 6º, VIII).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Segurança e incidentes",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 48, caput",
+    "dificuldade": 2,
+    "enunciado": "Ocorrido incidente de segurança que possa acarretar risco ou dano relevante, o controlador deve comunicar a ANPD, mas a comunicação ao titular é facultativa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 48, caput, determina a comunicação à autoridade nacional e ao titular.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Sanções administrativas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 52, X",
+    "dificuldade": 2,
+    "enunciado": "A suspensão parcial do funcionamento do banco de dados a que se refere a infração pode durar até um ano, sem possibilidade de prorrogação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 52, X, fixa o máximo de seis meses, prorrogável por igual período, até a regularização da atividade.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Sanções administrativas",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 52, § 5º",
+    "dificuldade": 2,
+    "enunciado": "O produto da arrecadação das multas aplicadas pela ANPD é destinado ao orçamento do Ministério da Justiça e Segurança Pública.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 52, § 5º, destina a arrecadação ao Fundo de Defesa de Direitos Difusos.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.709/2018, art. 55-J, IV",
+    "dificuldade": 2,
+    "enunciado": "A ANPD pode aplicar sanções por tratamento realizado em descumprimento à legislação mediante decisão sumária, dispensado o processo administrativo quando houver urgência.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 55-J, IV, exige processo administrativo que assegure contraditório, ampla defesa e direito de recurso.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Natureza especial e autonomia",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 3º",
+    "dificuldade": 1,
+    "enunciado": "A natureza especial da agência reguladora é caracterizada pela ausência de tutela ou de subordinação hierárquica, pela autonomia funcional, decisória, administrativa e financeira e pela investidura a termo de seus dirigentes, com estabilidade durante os mandatos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Reproduz o art. 3º da Lei das Agências Reguladoras.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Natureza especial e autonomia",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 3º",
+    "dificuldade": 1,
+    "enunciado": "A natureza especial da agência reguladora decorre de sua subordinação hierárquica ao ministério supervisor, que pode rever suas decisões em recurso hierárquico.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 3º caracteriza a natureza especial justamente pela ausência de tutela ou subordinação hierárquica.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Natureza especial e autonomia",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 2º, XII (Lei 15.352/2026, art. 8º)",
+    "dificuldade": 2,
+    "enunciado": "A Agência Nacional de Proteção de Dados está entre as agências reguladoras às quais se aplica a Lei 13.848/2019.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. A Lei 15.352/2026, art. 8º, acrescentou o inciso XII ao art. 2º da Lei 13.848/2019, incluindo a ANPD.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Atuação e decisão",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 4º",
+    "dificuldade": 2,
+    "enunciado": "A agência reguladora deve observar a adequação entre meios e fins, sendo vedada a imposição de obrigações, restrições e sanções em medida superior à necessária ao atendimento do interesse público.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 4º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Atuação e decisão",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 5º",
+    "dificuldade": 2,
+    "enunciado": "A agência reguladora deve indicar os pressupostos de fato e de direito que determinarem suas decisões, inclusive a respeito da edição ou não de atos normativos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 5º (motivação das decisões regulatórias).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Atuação e decisão",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 7º",
+    "dificuldade": 1,
+    "enunciado": "O processo de decisão da agência reguladora referente a regulação tem caráter colegiado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 7º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Análise de Impacto Regulatório",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 6º, caput e § 5º",
+    "dificuldade": 2,
+    "enunciado": "A adoção e as propostas de alteração de atos normativos de interesse geral dos agentes econômicos, consumidores ou usuários são precedidas de Análise de Impacto Regulatório, nos termos de regulamento; quando não realizada, deve ser disponibilizada ao menos nota técnica ou documento equivalente que fundamente a proposta.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 6º, caput e § 5º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Análise de Impacto Regulatório",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 6º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A realização da AIR é obrigatória em todas as hipóteses, sendo vedada sua dispensa pelo regulamento.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 6º, § 1º, remete ao regulamento a definição dos casos em que a AIR é obrigatória e daqueles em que pode ser dispensada.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Participação social",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 9º, caput e § 2º",
+    "dificuldade": 2,
+    "enunciado": "Ressalvada exigência diversa em legislação específica, acordo ou tratado, a consulta pública sobre minutas de atos normativos de interesse geral tem duração mínima de 45 dias, salvo caso excepcional de urgência e relevância devidamente motivado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 9º, § 2º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Participação social",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 9º, § 2º",
+    "dificuldade": 2,
+    "enunciado": "O período mínimo da consulta pública sobre atos normativos de interesse geral é de 30 dias, sem exceções.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O prazo mínimo é de 45 dias (art. 9º, § 2º), ressalvado caso excepcional de urgência e relevância, motivado.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Participação social",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 10",
+    "dificuldade": 2,
+    "enunciado": "A agência reguladora, por decisão colegiada, pode convocar audiência pública para formação de juízo e tomada de decisão sobre matéria relevante, facultada a manifestação oral por quaisquer interessados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 10, caput e § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Transparência e controle",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 8º, caput e § 1º",
+    "dificuldade": 2,
+    "enunciado": "As reuniões deliberativas do conselho diretor ou da diretoria colegiada são públicas e gravadas em meio eletrônico, e a pauta deve ser divulgada no sítio da agência com antecedência mínima de três dias úteis.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 8º, caput e § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Transparência e controle",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 8º, §§ 1º a 5º",
+    "dificuldade": 3,
+    "enunciado": "A pauta da reunião deliberativa deve ser divulgada com antecedência mínima de quinze dias, sem nenhuma exceção para matérias urgentes.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. A antecedência mínima é de três dias úteis (§ 1º), e o § 5º afasta a regra para matérias urgentes e relevantes, a critério do presidente.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Transparência e controle",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 14",
+    "dificuldade": 1,
+    "enunciado": "O controle externo das agências reguladoras é exercido pelo Congresso Nacional, com auxílio do Tribunal de Contas da União.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 14.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Transparência e controle",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, arts. 22 e 23",
+    "dificuldade": 3,
+    "enunciado": "O ouvidor da agência reguladora atua sem subordinação hierárquica, sem acumulação com outras funções, e é escolhido e nomeado pelo Presidente da República após prévia aprovação do Senado Federal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Arts. 22 e 23.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Planejamento",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 21",
+    "dificuldade": 2,
+    "enunciado": "A agenda regulatória é o instrumento de planejamento da atividade normativa da agência, com o conjunto dos temas prioritários a serem regulamentados durante sua vigência.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 21.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Planejamento",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 17",
+    "dificuldade": 3,
+    "enunciado": "O plano estratégico da agência reguladora é elaborado para cada período anual, e o plano de gestão anual dispensa alinhamento a ele.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O plano estratégico é quadrienal (art. 17) e o plano de gestão anual deve estar alinhado às suas diretrizes (art. 18).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Carreira da ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 10.871/2004, art. 1º, XXI (Lei 15.352/2026)",
+    "dificuldade": 2,
+    "enunciado": "A carreira de Regulação e Fiscalização de Proteção de Dados é composta por cargos de nível superior de Especialista em Regulação de Proteção de Dados, com atribuições voltadas a regulação, inspeção, fiscalização e controle de proteção dos dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Lei 10.871/2004, art. 1º, XXI, na redação da Lei 15.352/2026.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Carreira da ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 10.871/2004, art. 14, § 6º (Lei 15.352/2026)",
+    "dificuldade": 2,
+    "enunciado": "O curso de formação específica integra obrigatoriamente o concurso para o cargo de Especialista em Regulação de Proteção de Dados, com efeito eliminatório e classificatório.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Lei 10.871/2004, art. 14, § 6º, acrescido pela Lei 15.352/2026, que abrange o inciso XXI do art. 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Carreira da ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 10.871/2004, art. 3º, parágrafo único (Lei 15.352/2026)",
+    "dificuldade": 3,
+    "enunciado": "No exercício de atribuições fiscais ou decorrentes do poder de polícia, os ocupantes do cargo de Especialista em Regulação de Proteção de Dados podem promover a interdição de estabelecimentos e a apreensão de bens, mas não podem requisitar auxílio de força policial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O parágrafo único do art. 3º assegura também a prerrogativa de requisitar, quando necessário, auxílio de força policial federal ou estadual, em caso de desacato ou embaraço.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Carreira da ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 15.352/2026, arts. 12 e 15",
+    "dificuldade": 3,
+    "enunciado": "Os mandatos dos membros do Conselho Diretor da ANPD em curso na data da entrada em vigor da Lei 15.352/2026 são mantidos até o término original, e a ANPD sucede a Autoridade Nacional de Proteção de Dados nas obrigações, direitos e lides, afastada a legitimidade passiva da União.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 12 (mantidos os mandatos) e art. 15, parágrafo único (sucessão e afastamento da legitimidade passiva da União).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Carreira da ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 15.352/2026, art. 14, parágrafo único",
+    "dificuldade": 3,
+    "enunciado": "Enquanto não for editado o ato que definirá a nova Estrutura Regimental da ANPD, ficam mantidos a Estrutura Regimental e o Quadro Demonstrativo de cargos em comissão e funções de confiança do Decreto 10.474/2020.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 14, parágrafo único. Atenção: o texto vale até a edição do novo ato; se já saiu decreto novo, conferir antes de integrar ao banco.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Transparência e controle",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 14",
+    "dificuldade": 1,
+    "enunciado": "O controle externo das agências reguladoras é exercido pelo Poder Judiciário, com auxílio do Ministério Público.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 14 atribui o controle externo ao Congresso Nacional, com auxílio do Tribunal de Contas da União.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Transparência e controle",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 23",
+    "dificuldade": 2,
+    "enunciado": "O ouvidor da agência reguladora é escolhido e nomeado pelo ministro supervisor, sem participação do Senado Federal.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 23 prevê escolha pelo Presidente da República e nomeação após prévia aprovação do Senado Federal.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Atuação e decisão",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 5º",
+    "dificuldade": 2,
+    "enunciado": "A agência reguladora precisa motivar suas decisões, mas está dispensada de indicar os pressupostos de fato e de direito quando decide não editar ato normativo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 5º exige indicar os pressupostos de fato e de direito, inclusive a respeito da edição ou não de atos normativos.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Transparência e controle",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 13.848/2019, art. 8º",
+    "dificuldade": 2,
+    "enunciado": "As reuniões deliberativas do conselho diretor ou da diretoria colegiada são, como regra, reservadas, sendo públicas apenas quando houver determinação judicial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 8º determina que as reuniões deliberativas sejam públicas e gravadas, ressalvadas as exceções do § 6º (documentos sigilosos e matéria administrativa).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Carreira da ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 15.352/2026, art. 14",
+    "dificuldade": 3,
+    "enunciado": "O ato que definirá a nova Estrutura Regimental da ANPD é de competência do Ministro da Justiça e Segurança Pública.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 14 atribui a definição da nova Estrutura Regimental a ato do Presidente da República.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
+  },
+  {
+    "materia": "Regulação e Agências Reguladoras",
+    "assunto": "Carreira da ANPD",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 15.352/2026, art. 16",
+    "dificuldade": 3,
+    "enunciado": "A ANPD deve divulgar o planejamento de adequação de sua regulamentação à Lei 15.352/2026 no prazo de 90 dias contados da publicação da própria Lei.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16 fixa 30 dias, contados da publicação do ato que define a nova Estrutura Regimental (art. 14).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-12"
   }
 ]
