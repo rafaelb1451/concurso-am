@@ -378,6 +378,11 @@ Contas:
 · `POST /api/solicitar-reset` · `POST /api/resetar-senha` · `POST /api/usuario/alterar-email`
 · `POST /api/usuario/confirmar-email` · `GET /api/usuario/dados` (LGPD) · `POST /api/usuario/excluir`
 
+## Treino de discursiva (aba Discursiva)
+
+Rotas autenticadas em `/api/discursiva/**`. Variáveis: `concurso.discursiva.free-por-semana` (padrão 2) e
+`concurso.discursiva.arquivo` (padrão `classpath:seed-discursiva.json`). Detalhes em `docs/discursiva.md`.
+
 ## Tutor (aba Fixação)
 
 `POST /api/chat` recebe `{mensagens, contexto}` e chama `https://api.deepseek.com/chat/completions`

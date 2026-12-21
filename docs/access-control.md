@@ -7,6 +7,7 @@
 - Tutoria de IA: **somente PLUS** (bloqueio 403 no backend).
 - Conteúdo (questões, materiais, simulados) filtrado **sempre** pelos certames contratados.
 - FREE não é escopado (serve de amostra), mas continua limitado por questões/dia.
+- Discursiva: FREE envia 2 textos por semana; planos pagos sem limite de envios, só nos certames contratados (`docs/discursiva.md`).
 
 ## Modelo de dados
 - `planos`: + `certames_maximos INT NOT NULL DEFAULT 0`, `tutor_ia BOOLEAN NOT NULL DEFAULT false`, `cota_tutor_diaria INT NOT NULL DEFAULT 0` (-1 = ilimitado).

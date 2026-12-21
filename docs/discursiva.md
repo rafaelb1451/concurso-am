@@ -62,6 +62,11 @@ da discursiva.
   autônoma", art. 34).
 - Corrida teórica no limite FREE (duas requisições simultâneas podem passar em 3 envios).
 
+## Validação
+V23 conferida em PostgreSQL 16 (perfil prod, `FLYWAY_ENABLED=true`, `DDL_AUTO=validate`, banco vazio): 23 migrations
+aplicadas, boot com validação do Hibernate e os 9 temas carregados. A correção por IA só foi testada com o provedor
+simulado. A suíte do frontend, com a máquina carregada, precisou de `--testTimeout=30000`.
+
 ## Testar
 `cd backend && JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 mvn -q test -Dtest='Discursiva*'` e
 `cd frontend && npx vitest run --pool=threads src/Discursiva.test.tsx src/discursiva.test.ts`.
