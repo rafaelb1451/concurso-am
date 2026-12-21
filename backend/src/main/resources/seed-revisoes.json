@@ -3349,7 +3349,7 @@
    "pode ser mantida se a empresa conceder outro benefício compensatório às trabalhadoras."
   ],
   "correta": 2,
-  "explicacao": "CF, art. 7º, XXX, veda diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo (v. também CLT, arts. 5º e 461). Essa proibição é direito constitucional indisponível: a norma coletiva não pode suprimi-la nem reduzi-la (CLT, art. 611-B, proteção do trabalho da mulher e direitos constitucionais)."
+  "explicacao": "CF, art. 7º, XXX, proíbe diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo. Por ser garantia constitucional, a norma coletiva não pode afastá-la; a CLT, art. 611-B, XXX, também veda suprimir a proteção do art. 373-A, que proíbe considerar o sexo como variável determinante de remuneração."
  },
  {
   "hash": "7d3db93fe408464d9eaf8ac0a72b3a63",
@@ -3362,18 +3362,6 @@
   ],
   "correta": 1,
   "explicacao": "CLT, art. 611-B, XXX: não pode ser suprimida ou reduzida por norma coletiva a proteção prevista nos arts. 373-A, 390, 392, 392-A, 394, 394-A, 395, 396 e 400 da CLT, entre elas os intervalos para amamentação do art. 396. O inciso XIII trata da licença-maternidade de 120 dias."
- },
- {
-  "hash": "784b9e1ddfa34682c139e9876281568c",
-  "alternativas": [
-   "alcança todos os nomeados pela diretoria, sem qualquer limite numérico legal aplicável, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
-   "limita-se aos dirigentes e suplentes dentro do número legal de sete diretores e três membros do conselho fiscal, não alcançando cargos criados além desse limite.",
-   "limita-se apenas ao presidente do sindicato, excluídos os demais diretores eleitos.",
-   "alcança diretores adjuntos se o estatuto sindical assim dispuser expressamente.",
-   "depende de reconhecimento da estabilidade pelo empregador em acordo coletivo prévio."
-  ],
-  "correta": 1,
-  "explicacao": "TST, Súmula 369, II: o art. 522 da CLT foi recepcionado pela CF/88 e limita a sete o número de dirigentes sindicais com estabilidade (três membros no conselho fiscal, segundo o mesmo artigo). Diretores adjuntos criados além desse limite não gozam da garantia."
  },
  {
   "hash": "3ff3dfb8dd1a1a78c8858bba98cf1e49",
@@ -3421,7 +3409,7 @@
    "a isenção de custas alcança apenas o Ministério Público, não as associações legitimadas"
   ],
   "correta": 2,
-  "explicacao": "Lei 7.347/1985, art. 18: na ação civil pública não há adiantamento de custas, emolumentos, honorários periciais e outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé (caso em que responde, com os diretores responsáveis, pelo décuplo das custas, sem prejuízo da responsabilidade por perdas e danos). A isenção não se limita ao Ministério Público: alcança também a associação autora."
+  "explicacao": "Lei 7.347/1985, art. 18: na ação civil pública não há adiantamento de custas, emolumentos, honorários periciais e outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé (e, na litigância de má-fé, o art. 17 impõe à associação e aos diretores responsáveis honorários e o décuplo das custas, sem prejuízo da responsabilidade por perdas e danos). A isenção não se limita ao Ministério Público: alcança também a associação autora."
  },
  {
   "hash": "94a6b3342cc7690022b8ba6fc7fd39c2",
