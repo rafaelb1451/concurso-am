@@ -1,6 +1,6 @@
 # Revisão jurídica — grupo "civil" (questões novas e ativas, índice ≥ 13399)
 
-Data: 21/12/2026. Arquivos: `backend/revisoes/rev-jur-civil-01.json` (32 correções) e
+Data: 21/12/2026. Arquivos: `backend/revisoes/rev-jur-civil-01.json` (31 correções) e
 `backend/revisoes/desativar-jur-civil.json` (13 desativações propostas). Gabarito e ordem das
 alternativas não mudaram. `seed-extra.json` e `desativar.json` não foram editados.
 
@@ -56,7 +56,7 @@ repetidas e correta contida em distrator. **Não é revisão.**
 | e17114 | Idem. |
 | e19360 | Idem (premissa das exceções antigas). |
 
-## Correções (32; * = muda também o texto de uma alternativa)
+## Correções (31; * = muda também o texto de uma alternativa)
 
 | id | Erro corrigido | Base |
 |---|---|---|
@@ -90,13 +90,13 @@ repetidas e correta contida em distrator. **Não é revisão.**
 | e23685 | Greve sem sindicato: art. 3º | Lei 7.783, art. 4º, § 2º |
 | e13741 | Citava a Súmula 472/STJ (comissão de permanência) | Lei 7.347, art. 18 |
 | e18357 | Inciso errado do art. 1º da LACP | Lei 7.347, art. 1º, IV |
-| e14842 | LGPD: artigo principal é o 22 | Lei 13.709, art. 22 |
 | e29404 | Fundamento em súmula cancelada (469) | Súmula 608/STJ |
 
 A revisão só troca `explicacao` e `alt`: o campo `fundamento` e o enunciado continuam como estavam.
 
 ## Sem conferência (dúvidas em aberto, mantidas no ar)
 
+- e14842: o fundamento cita o art. 42, § 3º, da LGPD; o dispositivo direto é o art. 22. Não corrigido porque o `montar` recusa revisar a questão (correta muito mais longa que os distratores).
 - e27416: leitura da Súmula 532/STJ como dano moral presumido.
 - e20376: quórum do art. 612 da CLT após a reforma.
 - e21467: marco final da preferência do devedor fiduciante (Lei 9.514, art. 27, § 2º-B, após a Lei 14.711/2023).

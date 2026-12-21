@@ -3436,18 +3436,6 @@
   "explicacao": "Lei 7.347/1985, art. 1º, IV: a ação civil pública também protege \"qualquer outro interesse difuso ou coletivo\"; por isso o rol do art. 1º é exemplificativo (meio ambiente, consumidor, bens de valor artístico, estético, histórico, turístico e paisagístico, ordem econômica, ordem urbanística, honra e dignidade de grupos raciais, étnicos ou religiosos, patrimônio público e social). Não se limita a danos ambientais e de consumo."
  },
  {
-  "hash": "7370512749417ab9f89b3ac998233c0d",
-  "alternativas": [
-   "apenas individualmente, vedada qualquer forma de tutela coletiva de dados.",
-   "individual ou coletivamente, na forma da legislação pertinente, inclusive por meio de ação coletiva proposta por legitimados do microssistema de tutela coletiva.",
-   "somente por processo administrativo perante a autoridade nacional de dados.",
-   "exclusivamente por ação penal pública incondicionada do Ministério Público.",
-   "apenas por reclamação individual perante o controlador dos dados pessoais."
-  ],
-  "correta": 1,
-  "explicacao": "LGPD, art. 22: a defesa dos interesses e dos direitos dos titulares de dados poderá ser exercida em juízo, individual ou coletivamente, na forma da legislação pertinente (microssistema de tutela coletiva); o art. 42, § 3º, reforça a ação coletiva de reparação por danos. Não se limita à via administrativa nem à ação penal."
- },
- {
   "hash": "c847584d7bebb71bd8677de2d23a7850",
   "alternativas": [
    "locação de imóvel urbano.",
