@@ -1,5 +1,5 @@
 {
- "motivo": "Questões que o tools/auditar-referencias.mjs aponta (citam texto, figura ou tabela), mas que foram conferidas à mão em 03/12/2026: o material está no próprio enunciado ou não é necessário para responder. Em 06/12/2026 entram as questões dos cadernos de PM, guarda e penitenciário (e4615 em diante) cujo texto-base, trecho citado ou dado está no próprio enunciado. Em 09/12/2026 entram as da OAB e dos cadernos de professor (e6454 em diante), cujo texto-base ou dado está no próprio enunciado. Em 15/12/2026 entra a e9042 (AES, lote autoral de TI): 'texto original' é o texto claro da criptografia, não um texto-base. Em 20/12/2026 entra a e14080 (Criminologia, Cebraspe PC/CE 2025): o texto de referência está integralmente no enunciado.",
+ "motivo": "Questões que o tools/auditar-referencias.mjs aponta (citam texto, figura ou tabela), mas que foram conferidas à mão em 03/12/2026: o material está no próprio enunciado ou não é necessário para responder. Em 06/12/2026 entram as questões dos cadernos de PM, guarda e penitenciário (e4615 em diante) cujo texto-base, trecho citado ou dado está no próprio enunciado. Em 09/12/2026 entram as da OAB e dos cadernos de professor (e6454 em diante), cujo texto-base ou dado está no próprio enunciado. Em 15/12/2026 entra a e9042 (AES, lote autoral de TI): 'texto original' é o texto claro da criptografia, não um texto-base. Em 20/12/2026 entra a e14080 (Criminologia, Cebraspe PC/CE 2025): o texto de referência está integralmente no enunciado. Em 21/12/2026 entram 20 dos lotes autorais da ampliação do banco (e19053 a e29569): óptica, Excel/Word, documentoscopia, títulos de crédito e tratados em que 'imagem' ou 'texto' é o próprio objeto da pergunta, com todos os dados no enunciado.",
  "ids": [
   "c69",
   "c249",
@@ -176,6 +176,26 @@
   "e9042",
   "e13137",
   "e13151",
-  "e14080"
+  "e14080",
+  "e19053",
+  "e20728",
+  "e20729",
+  "e22345",
+  "e22373",
+  "e22892",
+  "e23778",
+  "e24645",
+  "e24676",
+  "e24728",
+  "e24731",
+  "e24736",
+  "e25076",
+  "e25077",
+  "e25080",
+  "e25810",
+  "e28411",
+  "e28414",
+  "e29562",
+  "e29569"
  ]
 }
