@@ -2,6 +2,7 @@
 Uso: from anpd_ce import Lote ; L=Lote(materia); L.q(assunto,fundamento,enunciado,True|False,explicacao,dificuldade); L.salvar(caminho)
 """
 import json, sys
+from trocas import TROCAS
 HOJE = '2026-12-21'
 class Lote:
     def __init__(self, materia):
@@ -12,6 +13,11 @@ class Lote:
     def salvar(self, caminho):
         out = []
         for a, f, e, c, x, d in self.itens:
+            if c:
+                for velho, novo, expl in TROCAS:
+                    if velho in e:
+                        e, c, x = e.replace(velho, novo), False, expl
+                        break
             out.append({"materia": self.m, "assunto": a, "origem": "AUTORAL", "banca": "CEBRASPE", "ano": None,
                         "orgao": None, "cargo": None, "fundamento": f, "dificuldade": d, "enunciado": e,
                         "alternativas": ["Certo", "Errado"], "correta": 0 if c else 1,

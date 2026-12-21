@@ -1,0 +1,1428 @@
+[
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 2º, V",
+    "dificuldade": 1,
+    "enunciado": "Para o regulamento da ANPD, encarregado é a pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a ANPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 2º, V, do Regulamento.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 3º, §1º",
+    "dificuldade": 2,
+    "enunciado": "A indicação do encarregado deve ser feita por ato formal do agente de tratamento, entendido como documento escrito, datado e assinado, que demonstre de maneira clara e inequívoca a intenção de designar a pessoa natural ou jurídica como encarregado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 3º, caput e § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 3º, § 2º",
+    "dificuldade": 2,
+    "enunciado": "O documento formal de indicação do encarregado deve ser apresentado previamente à ANPD, em todos os casos, como condição de validade da indicação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 3º, § 2º, exige a apresentação do documento à ANPD apenas \"quando solicitado\".",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 4º",
+    "dificuldade": 2,
+    "enunciado": "Nas ausências, nos impedimentos e nas vacâncias do encarregado, a função ficará suspensa até o retorno do titular, sem substituto, sem que isso possa obstaculizar o exercício dos direitos dos titulares ou o atendimento às comunicações da ANPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 4º exige substituto formalmente designado.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 5º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A indicação do encarregado por pessoas jurídicas de direito público deve ser publicada no Diário Oficial da União, do Estado, do Distrito Federal ou do Município, conforme a esfera de atuação do agente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 5º, § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 5º, caput",
+    "dificuldade": 2,
+    "enunciado": "As pessoas jurídicas de direito público referidas no art. 1º, parágrafo único, da LAI devem indicar encarregado quando realizarem operações de tratamento de dados pessoais, obrigatoriamente entre servidores ocupantes de cargo em comissão.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 5º fala em preferência por servidores ou empregados públicos de reputação ilibada.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 6º",
+    "dificuldade": 2,
+    "enunciado": "A indicação de encarregado pelo operador é obrigatória, sob pena de multa.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 6º diz que a indicação por operadores é facultativa e será considerada boa prática de governança para fins do art. 52, § 1º, IX, da LGPD.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 7º",
+    "dificuldade": 2,
+    "enunciado": "Cabe ao agente de tratamento estabelecer as qualificações profissionais necessárias ao encarregado, considerando seu conhecimento da legislação de proteção de dados e o contexto, o volume e o risco das operações.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 7º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 9º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A divulgação da identidade do encarregado deve abranger, no mínimo, o nome completo, se pessoa natural, ou o nome empresarial e o nome completo da pessoa natural responsável, se pessoa jurídica.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 9º, § 1º, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 9º, § 3º",
+    "dificuldade": 2,
+    "enunciado": "O agente de tratamento que não possua sítio eletrônico fica dispensado de divulgar a identidade e o contato do encarregado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, § 3º, permite a divulgação por quaisquer outros meios de comunicação disponíveis, especialmente os usados para contato com os titulares; a dispensa não existe.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 15, IV",
+    "dificuldade": 2,
+    "enunciado": "As atribuições do encarregado são impostas por lei e, por isso, o agente de tratamento não pode lhe conferir outras atividades.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 15, IV, prevê a execução das demais atribuições determinadas pelo agente de tratamento ou estabelecidas em normas complementares.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 15, I e II",
+    "dificuldade": 1,
+    "enunciado": "Entre as atividades do encarregado estão aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências, bem como receber comunicações da ANPD e adotar providências.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 15, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 15, parágrafo único, III",
+    "dificuldade": 3,
+    "enunciado": "Ao receber comunicações da ANPD, o encarregado deve indicar expressamente o representante do agente de tratamento perante a ANPD para atuação em processos administrativos, quando essa função não for exercida por ele próprio.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 15, parágrafo único, III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 16",
+    "dificuldade": 2,
+    "enunciado": "Cabe ao encarregado prestar assistência e orientação ao agente de tratamento na elaboração e implementação do registro e comunicação de incidente de segurança, do registro das operações de tratamento e do relatório de impacto à proteção de dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16, I a III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 17",
+    "dificuldade": 2,
+    "enunciado": "O desempenho das atividades do encarregado confere a ele responsabilidade, perante a ANPD, pela conformidade do tratamento de dados realizado pelo controlador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 17 diz que o desempenho das atividades \"não confere ao encarregado a responsabilidade, perante a ANPD, pela conformidade do tratamento\".",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 19",
+    "dificuldade": 2,
+    "enunciado": "O encarregado poderá exercer suas atividades para mais de um agente de tratamento, desde que seja possível o pleno atendimento de suas atribuições relativas a cada um e inexista conflito de interesse.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 19, caput.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 19, § 1º, II",
+    "dificuldade": 2,
+    "enunciado": "O conflito de interesse pode se configurar com o acúmulo das atividades de encarregado com outras que envolvam a tomada de decisões estratégicas sobre o tratamento de dados pessoais pelo controlador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 19, § 1º, II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 19, § 2º",
+    "dificuldade": 2,
+    "enunciado": "A existência de conflito de interesse será verificada no caso concreto e poderá ensejar a aplicação de sanção ao agente de tratamento, nos termos do art. 52 da LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 19, § 2º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 20",
+    "dificuldade": 2,
+    "enunciado": "O encarregado deve declarar ao agente de tratamento qualquer situação que possa configurar conflito de interesse, sem responsabilidade pela veracidade das informações prestadas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 20 atribui ao encarregado a responsabilidade pela veracidade.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 21, parágrafo único",
+    "dificuldade": 3,
+    "enunciado": "Constatada a possibilidade de conflito de interesse, o agente de tratamento deve não indicar a pessoa, implementar medidas para afastar o risco ou substituir a pessoa designada, conforme o caso.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 21, parágrafo único, I a III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Encarregado (Resolução CD/ANPD 18/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 18/2024, art. 3º, § 3º",
+    "dificuldade": 3,
+    "enunciado": "Os agentes de tratamento de pequeno porte dispensados de indicar encarregado devem disponibilizar canal de comunicação com o titular dos dados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 3º, § 3º, com remissão ao art. 11 da Resolução CD/ANPD 2/2022.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 3º, XII",
+    "dificuldade": 1,
+    "enunciado": "Incidente de segurança é qualquer evento adverso confirmado relacionado à violação das propriedades de confidencialidade, integridade, disponibilidade e autenticidade da segurança de dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 3º, XII.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 4º",
+    "dificuldade": 1,
+    "enunciado": "O controlador deve comunicar à ANPD e ao titular a ocorrência de incidente de segurança que possa acarretar risco ou dano relevante aos titulares.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 4º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 5º",
+    "dificuldade": 2,
+    "enunciado": "Um incidente pode acarretar risco ou dano relevante quando puder afetar significativamente interesses e direitos fundamentais dos titulares e, cumulativamente, envolver ao menos um dos critérios do regulamento, como dados sensíveis, dados de crianças, adolescentes ou idosos, dados financeiros, dados de autenticação em sistemas, dados protegidos por sigilo ou dados em larga escala.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 5º, caput e I a VI.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 5º",
+    "dificuldade": 3,
+    "enunciado": "Para configurar risco ou dano relevante, basta que o incidente envolva dados pessoais sensíveis, ainda que não afete significativamente interesses e direitos fundamentais dos titulares.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 5º exige afetação significativa de interesses e direitos fundamentais e, cumulativamente, ao menos um dos critérios.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 6º, caput e § 1º",
+    "dificuldade": 2,
+    "enunciado": "A comunicação à ANPD deve ser feita pelo controlador em cinco dias úteis, contados do conhecimento de que o incidente afetou dados pessoais, ressalvada a existência de prazo previsto em legislação específica.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 6º fixa três dias úteis.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 6º, caput",
+    "dificuldade": 2,
+    "enunciado": "A comunicação à ANPD deve ser feita pelo controlador em até vinte dias úteis, contados do conhecimento do incidente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O prazo do art. 6º é de três dias úteis; os vinte dias úteis são o prazo para complementar as informações (§ 3º).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 6º, § 3º",
+    "dificuldade": 2,
+    "enunciado": "As informações da comunicação à ANPD poderão ser complementadas, de maneira fundamentada, no prazo de vinte dias úteis, a contar da data da comunicação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 6º, § 3º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 6º, § 4º",
+    "dificuldade": 1,
+    "enunciado": "A comunicação de incidente de segurança deve ocorrer por meio de formulário eletrônico disponibilizado pela ANPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 6º, § 4º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 6º, § 5º",
+    "dificuldade": 3,
+    "enunciado": "A comunicação à ANPD deve ser feita pelo controlador por meio do encarregado, com documento comprobatório de vínculo, ou por representante constituído, com instrumento de poderes de representação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 6º, § 5º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 6º, § 8º",
+    "dificuldade": 2,
+    "enunciado": "Para os agentes de tratamento de pequeno porte, os prazos de comunicação à ANPD são contados em dobro.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 6º, § 8º, e art. 9º, § 6º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 9º",
+    "dificuldade": 2,
+    "enunciado": "A comunicação do incidente ao titular deve ser feita pelo controlador em três dias úteis, contados do conhecimento de que o incidente afetou dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 9º, caput.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 9º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A comunicação ao titular deve usar linguagem simples e de fácil entendimento e ocorrer de forma direta e individualizada, caso seja possível identificar os titulares.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 9º, § 1º, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 9º, § 3º",
+    "dificuldade": 3,
+    "enunciado": "Quando a comunicação direta e individualizada for inviável, o controlador deve divulgar a ocorrência por seus meios disponíveis, como sítio eletrônico, aplicativos e mídias sociais, de modo a permitir conhecimento amplo, com visualização direta e fácil, pelo período mínimo de um mês.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, § 3º, exige pelo menos três meses.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 9º, § 3º",
+    "dificuldade": 3,
+    "enunciado": "Quando não for possível comunicar individualmente os titulares, o controlador pode se limitar a divulgar o incidente por uma única publicação no sítio eletrônico, sem prazo mínimo de permanência.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, § 3º, exige a divulgação de modo amplo e com visualização direta e fácil pelo período mínimo de três meses.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 10",
+    "dificuldade": 2,
+    "enunciado": "O controlador deve manter o registro do incidente de segurança, inclusive daquele não comunicado à ANPD e aos titulares, pelo prazo mínimo de dois anos, salvo obrigações adicionais que demandem prazo maior.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 10 fixa cinco anos.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 10",
+    "dificuldade": 2,
+    "enunciado": "O controlador deve manter o registro apenas dos incidentes que tenham sido comunicados à ANPD e aos titulares.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 10 exige o registro também do incidente não comunicado, com os motivos da ausência de comunicação (§ 1º, VIII).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 13",
+    "dificuldade": 3,
+    "enunciado": "O processo de comunicação de incidente de segurança inicia-se de ofício, no caso do procedimento de apuração, ou com o recebimento da comunicação devidamente formalizada, no caso do procedimento de comunicação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 13, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 15",
+    "dificuldade": 3,
+    "enunciado": "No curso do processo, a ANPD poderá determinar ao controlador, com ou sem prévia manifestação, a adoção imediata de medidas preventivas necessárias para salvaguardar direitos dos titulares e evitar dano grave e irreparável ou de difícil reparação, podendo fixar multa diária para assegurar o cumprimento.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 15, caput e parágrafo único.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 16",
+    "dificuldade": 2,
+    "enunciado": "A ANPD poderá apurar, por procedimento de apuração, incidentes que possam acarretar risco ou dano relevante aos titulares desde que tenham sido previamente comunicados pelo controlador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16 trata justamente de incidentes não comunicados.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 19, § 3º",
+    "dificuldade": 3,
+    "enunciado": "A ANPD poderá determinar ampla divulgação do incidente em meios de comunicação, às expensas da própria ANPD, quando a comunicação por ele realizada se mostrar insuficiente para alcançar parcela significativa dos titulares afetados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 19, § 3º, atribui os custos ao controlador.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 19, § 6º",
+    "dificuldade": 3,
+    "enunciado": "A ampla divulgação do incidente determinada pela ANPD equivale à sanção de publicização da infração prevista no art. 52, IV, da LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 19, § 6º, diz que a ampla divulgação \"não se confunde\" com a sanção de publicização; e o art. 22 afirma que as providências do art. 19 não são sanções.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 22",
+    "dificuldade": 3,
+    "enunciado": "As providências determinadas pela ANPD após avaliar a gravidade do incidente, como a ampla divulgação e as medidas de mitigação, constituem sanções ao agente regulado e se equiparam a medidas decorrentes da atividade preventiva.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 22 diz que essas providências não constituem sanções.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 21",
+    "dificuldade": 2,
+    "enunciado": "A ANPD poderá instaurar processo administrativo sancionador se o controlador não adotar as medidas para reverter ou mitigar os efeitos do incidente no prazo e nas condições determinadas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 21.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Comunicação de incidente de segurança (Resolução CD/ANPD 15/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 15/2024, art. 23, III",
+    "dificuldade": 3,
+    "enunciado": "O processo de comunicação de incidente de segurança será declarado extinto, entre outras hipóteses, caso o incidente não envolva dados pessoais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 23, III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 3º, IV",
+    "dificuldade": 1,
+    "enunciado": "Transferência internacional de dados é a transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Anexo I, art. 3º, IV.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 6º",
+    "dificuldade": 3,
+    "enunciado": "A coleta internacional de dados, efetuada diretamente pelo agente de tratamento localizado no exterior, caracteriza transferência internacional de dados.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 6º diz que a coleta internacional de dados \"não caracteriza\" transferência internacional de dados.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 7º",
+    "dificuldade": 3,
+    "enunciado": "A legislação nacional se aplica à transferência internacional somente quando a operação de tratamento for realizada no território nacional e a sede do controlador estiver no Brasil, quando a atividade tiver por objetivo a oferta de bens ou serviços a indivíduos no Brasil ou quando os dados forem coletados no território nacional.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. A aplicação independe do país de sede dos agentes (art. 7º, parágrafo único).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 8º, § 1º",
+    "dificuldade": 3,
+    "enunciado": "A LGPD não se aplica aos dados pessoais provenientes do exterior quando houver mero trânsito, sem comunicação ou uso compartilhado com agente de tratamento situado no território nacional.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 8º, § 1º, I.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 9º, parágrafo único",
+    "dificuldade": 2,
+    "enunciado": "A transferência internacional deve se limitar ao mínimo necessário para o alcance de suas finalidades, com dados pertinentes, proporcionais e não excessivos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 9º, parágrafo único.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 1º",
+    "dificuldade": 2,
+    "enunciado": "São mecanismos específicos regulados pelo regulamento: a decisão de adequação, as cláusulas contratuais específicas, as cláusulas-padrão contratuais e as normas corporativas globais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 1º, I e II, a a c.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 13, § 2º",
+    "dificuldade": 2,
+    "enunciado": "A decisão de adequação será proferida por Resolução do Conselho Diretor e publicada na página da ANPD na internet.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 13, § 2º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 16",
+    "dificuldade": 2,
+    "enunciado": "A validade da transferência amparada em cláusulas-padrão pressupõe a adoção integral e sem alteração do texto do Anexo II, por instrumento contratual firmado entre exportador e importador.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16, caput.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 16",
+    "dificuldade": 2,
+    "enunciado": "As partes podem adaptar livremente a redação das cláusulas-padrão contratuais aprovadas pela ANPD, desde que mantenham seu conteúdo essencial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16 exige a adoção integral e sem alteração do texto.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 17",
+    "dificuldade": 2,
+    "enunciado": "O controlador deve disponibilizar ao titular, em caso de solicitação, a íntegra das cláusulas utilizadas na transferência internacional, observados os segredos comercial e industrial, no prazo de trinta dias.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 17, § 1º, fixa 15 dias.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 17, § 2º",
+    "dificuldade": 2,
+    "enunciado": "O controlador deve publicar em sua página na internet, em língua portuguesa e em linguagem simples, documento com informações sobre a transferência internacional, incluindo forma, duração, finalidade, país de destino e direitos do titular.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 17, § 2º, I a VI.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 21, § 1º",
+    "dificuldade": 3,
+    "enunciado": "As cláusulas contratuais específicas somente serão aprovadas quando a transferência não puder ser realizada por meio das cláusulas-padrão contratuais, em razão de circunstâncias excepcionais de fato ou de direito devidamente comprovadas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 21, § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 25",
+    "dificuldade": 2,
+    "enunciado": "As normas corporativas globais destinam-se às transferências entre organizações do mesmo grupo ou conglomerado de empresas e têm caráter vinculante em relação aos membros do grupo que as subscreverem.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 25, caput.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 26",
+    "dificuldade": 3,
+    "enunciado": "As normas corporativas globais devem estar vinculadas à implementação de programa de governança em privacidade que atenda às condições mínimas do art. 50, § 2º, da LGPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 26.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 33",
+    "dificuldade": 2,
+    "enunciado": "As alterações nas cláusulas contratuais específicas e nas normas corporativas globais podem ser feitas livremente, bastando comunicação posterior à ANPD.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 33 exige aprovação prévia.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, Anexo I, art. 34",
+    "dificuldade": 3,
+    "enunciado": "Das decisões do Conselho Diretor nos procedimentos de decisão de adequação, de equivalência de cláusulas-padrão e de aprovação de cláusulas específicas e normas corporativas globais cabe pedido de reconsideração no prazo de cinco dias úteis, contados da ciência oficial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 34 fixa dez dias úteis.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Proteção de Dados Pessoais (LGPD)",
+    "assunto": "Transferência internacional de dados (Resolução CD/ANPD 19/2024)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Resolução CD/ANPD 19/2024, art. 2º, parágrafo único",
+    "dificuldade": 2,
+    "enunciado": "Os agentes de tratamento que utilizam cláusulas contratuais para transferências internacionais devem incorporar as cláusulas-padrão aprovadas pela ANPD aos seus instrumentos no prazo de até vinte e quatro meses, contados da publicação da resolução.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 2º, parágrafo único, fixa doze meses.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  }
+]

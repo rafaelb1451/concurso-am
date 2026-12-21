@@ -32,13 +32,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 3º, IV",
     "dificuldade": 1,
-    "enunciado": "A preservação e a garantia da neutralidade de rede são princípios da disciplina do uso da internet no Brasil.",
+    "enunciado": "A preservação e a garantia da neutralidade de rede são princípios da disciplina do uso da internet que podem ser afastados por contrato entre usuário e provedor.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 3º, IV.",
+    "correta": 1,
+    "explicacao": "Item errado. A neutralidade de rede é princípio legal (art. 3º, IV) e não pode ser afastada por contrato.",
     "concursos": [
       "ANPD"
     ],
@@ -101,13 +101,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 7º, II e III",
     "dificuldade": 2,
-    "enunciado": "É assegurada ao usuário a inviolabilidade e o sigilo do fluxo de suas comunicações pela internet e de suas comunicações privadas armazenadas, que podem ser afastados por ordem judicial, na forma da lei.",
+    "enunciado": "É assegurada ao usuário a inviolabilidade e o sigilo do fluxo de suas comunicações pela internet e de suas comunicações privadas armazenadas, que não podem ser afastados nem por ordem judicial.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 7º, II e III.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, II e III, ressalva a ordem judicial, na forma da lei.",
     "concursos": [
       "ANPD"
     ],
@@ -216,13 +216,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 9º, caput",
     "dificuldade": 1,
-    "enunciado": "O responsável pela transmissão, comutação ou roteamento tem o dever de tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
+    "enunciado": "O responsável pela transmissão, comutação ou roteamento tem a faculdade de tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 9º, caput.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, caput, impõe o dever de isonomia.",
     "concursos": [
       "ANPD"
     ],
@@ -285,13 +285,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 9º, § 3º",
     "dificuldade": 2,
-    "enunciado": "Na provisão de conexão à internet, onerosa ou gratuita, é vedado bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes de dados, respeitado o disposto no art. 9º.",
+    "enunciado": "Na provisão de conexão à internet, onerosa ou gratuita, é permitido monitorar e analisar o conteúdo dos pacotes, desde que sem bloqueá-los de dados, respeitado o disposto no art. 9º.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 9º, § 3º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, § 3º, veda bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes.",
     "concursos": [
       "ANPD"
     ],
@@ -308,13 +308,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 10, § 1º",
     "dificuldade": 2,
-    "enunciado": "O provedor responsável pela guarda somente será obrigado a disponibilizar os registros de conexão e de acesso a aplicações, associados ou não a dados pessoais, mediante ordem judicial.",
+    "enunciado": "O provedor responsável pela guarda somente será obrigado a disponibilizar os registros de conexão e de acesso a aplicações, associados ou não a dados pessoais, mediante simples requisição de qualquer interessado.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 10, § 1º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 10, § 1º, exige ordem judicial.",
     "concursos": [
       "ANPD"
     ],
@@ -423,13 +423,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 13, caput",
     "dificuldade": 1,
-    "enunciado": "O administrador de sistema autônomo tem o dever de manter os registros de conexão, sob sigilo, em ambiente controlado e de segurança, pelo prazo de um ano.",
+    "enunciado": "O administrador de sistema autônomo tem o dever de manter os registros de conexão, sob sigilo, em ambiente controlado e de segurança, pelo prazo de seis meses.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 13, caput.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 13 fixa um ano para os registros de conexão.",
     "concursos": [
       "ANPD"
     ],
@@ -469,13 +469,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 13, §§ 2º e 3º",
     "dificuldade": 3,
-    "enunciado": "A autoridade policial ou administrativa ou o Ministério Público pode requerer cautelarmente a guarda dos registros de conexão por prazo superior ao legal, tendo 60 dias, a partir do requerimento, para ingressar com o pedido de autorização judicial de acesso.",
+    "enunciado": "A autoridade policial ou administrativa ou o Ministério Público pode requerer cautelarmente a guarda dos registros de conexão por prazo superior ao legal, tendo 30 dias, a partir do requerimento, para ingressar com o pedido de autorização judicial de acesso.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 13, §§ 2º e 3º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 13, § 3º, fixa 60 dias.",
     "concursos": [
       "ANPD"
     ],
@@ -492,13 +492,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 14",
     "dificuldade": 2,
-    "enunciado": "Na provisão de conexão, onerosa ou gratuita, é vedado guardar os registros de acesso a aplicações de internet.",
+    "enunciado": "Na provisão de conexão, onerosa ou gratuita, é obrigatório guardar os registros de acesso a aplicações de internet.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 14.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 14 veda a guarda desses registros pelo provedor de conexão.",
     "concursos": [
       "ANPD"
     ],
@@ -584,13 +584,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 18",
     "dificuldade": 1,
-    "enunciado": "O provedor de conexão à internet não será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
+    "enunciado": "O provedor de conexão à internet será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 18, que não foi alterado pela decisão do STF nos Temas 987 e 533.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 18 afasta essa responsabilidade do provedor de conexão.",
     "concursos": [
       "ANPD"
     ],
@@ -653,13 +653,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 19, § 3º",
     "dificuldade": 2,
-    "enunciado": "As causas sobre ressarcimento por danos decorrentes de conteúdos na internet relacionados à honra, à reputação ou a direitos de personalidade podem ser apresentadas perante os juizados especiais.",
+    "enunciado": "As causas sobre ressarcimento por danos decorrentes de conteúdos na internet relacionados à honra, à reputação ou a direitos de personalidade não podem ser apresentadas perante os juizados especiais.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 19, § 3º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 19, § 3º, permite a apresentação aos juizados especiais.",
     "concursos": [
       "ANPD"
     ],
@@ -676,13 +676,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 20",
     "dificuldade": 3,
-    "enunciado": "Sempre que tiver informações de contato do usuário diretamente responsável pelo conteúdo, o provedor de aplicações deve comunicar-lhe os motivos e as informações relativos à indisponibilização, com dados que permitam o contraditório e a ampla defesa em juízo, salvo previsão legal ou determinação judicial fundamentada em contrário.",
+    "enunciado": "Sempre que tiver informações de contato do usuário diretamente responsável pelo conteúdo, o provedor de aplicações fica dispensado de comunicar-lhe os motivos e as informações relativos à indisponibilização, com dados que permitam o contraditório e a ampla defesa em juízo, salvo previsão legal ou determinação judicial fundamentada em contrário.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 20, caput.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 20 impõe essa comunicação, salvo previsão legal ou determinação judicial em contrário.",
     "concursos": [
       "ANPD"
     ],
@@ -699,13 +699,13 @@
     "cargo": null,
     "fundamento": "Lei 12.965/2014, art. 21",
     "dificuldade": 2,
-    "enunciado": "O provedor de aplicações de internet que disponibilize conteúdo de terceiros responde subsidiariamente pela violação da intimidade decorrente da divulgação não autorizada de imagens, vídeos ou outros materiais com cenas de nudez ou atos sexuais privados quando, após notificação do participante ou de seu representante legal, deixar de promover de forma diligente a indisponibilização do conteúdo.",
+    "enunciado": "O provedor de aplicações de internet que disponibilize conteúdo de terceiros responde solidariamente pela violação da intimidade decorrente da divulgação não autorizada de imagens, vídeos ou outros materiais com cenas de nudez ou atos sexuais privados quando, após notificação do participante ou de seu representante legal, deixar de promover de forma diligente a indisponibilização do conteúdo.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 21, caput: aqui a responsabilidade já dependia de notificação, e não de ordem judicial.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 21 prevê responsabilidade subsidiária.",
     "concursos": [
       "ANPD"
     ],
@@ -952,13 +952,13 @@
     "cargo": null,
     "fundamento": "STF, Tema 987 (RE 1037396)",
     "dificuldade": 3,
-    "enunciado": "Ao julgar os embargos de declaração, o STF concedeu às plataformas o prazo de 60 dias, contados do final do julgamento, para implementar as mudanças estruturais da tese relacionadas ao dever de cuidado.",
+    "enunciado": "Ao julgar os embargos de declaração, o STF concedeu às plataformas o prazo de 60 dias, contados da publicação do acórdão de mérito de 2025, para implementar as mudanças estruturais da tese relacionadas ao dever de cuidado.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Notícia do STF de 17/06/2026.",
+    "correta": 1,
+    "explicacao": "Item errado. Segundo a notícia do STF de 17/06/2026, o prazo conta do final do julgamento dos embargos.",
     "concursos": [
       "ANPD"
     ],
@@ -975,13 +975,13 @@
     "cargo": null,
     "fundamento": "STF, Tema 987 (RE 1037396)",
     "dificuldade": 3,
-    "enunciado": "O STF esclareceu que o entendimento fixado se aplica desde a publicação da ata do julgamento de mérito (5/8/2025), exceto para atos continuados ou permanentes, aos quais se aplica a tese fixada no julgamento dos embargos, respeitadas as decisões transitadas em julgado.",
+    "enunciado": "O STF esclareceu que o entendimento fixado se aplica retroativamente a todos os fatos anteriores à publicação da ata do julgamento, exceto para atos continuados ou permanentes, aos quais se aplica a tese fixada no julgamento dos embargos, respeitadas as decisões transitadas em julgado.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Modulação noticiada pelo STF em 17/06/2026.",
+    "correta": 1,
+    "explicacao": "Item errado. A aplicação é prospectiva, a partir de 5/8/2025, ressalvados os atos continuados ou permanentes.",
     "concursos": [
       "ANPD"
     ],
@@ -1021,13 +1021,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.975/2026, art. 1º (art. 15-A do Decreto 8.771/2016)",
     "dificuldade": 3,
-    "enunciado": "O dever de guarda de registros de endereço IP pelos provedores de conexão e de aplicações abrange a porta lógica de origem, sempre que necessário à identificação inequívoca do terminal de origem, independentemente de prévia requisição.",
+    "enunciado": "O dever de guarda de registros de endereço IP pelos provedores de conexão e de aplicações não abrange a porta lógica de origem, sempre que necessário à identificação inequívoca do terminal de origem, independentemente de prévia requisição.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 15-A, caput e § 1º, do Decreto 8.771/2016, na redação do Decreto 12.975/2026.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 15-A inclui a porta lógica de origem, sempre que necessário à identificação inequívoca.",
     "concursos": [
       "ANPD"
     ],
@@ -1274,13 +1274,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.975/2026 (art. 16-M)",
     "dificuldade": 3,
-    "enunciado": "Os provedores que disponibilizem, mediante pagamento, ferramentas de anúncio ou impulsionamento devem manter por um ano, contado do encerramento da veiculação, as informações de cada anúncio e de seus anunciantes.",
+    "enunciado": "Os provedores que disponibilizem, mediante pagamento, ferramentas de anúncio ou impulsionamento devem manter por seis meses, contados do encerramento da veiculação, as informações de cada anúncio e de seus anunciantes.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 16-M.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16-M fixa um ano.",
     "concursos": [
       "ANPD"
     ],
@@ -1297,13 +1297,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.975/2026 (art. 16-O)",
     "dificuldade": 3,
-    "enunciado": "Os deveres dos arts. 16-B a 16-J não se aplicam aos serviços de e-mail, aos serviços de mensageria instantânea quanto às comunicações interpessoais e aos serviços de comunicação audiovisual em grupo restrito.",
+    "enunciado": "Os deveres dos arts. 16-B a 16-J aplicam-se integralmente aos serviços de e-mail, aos serviços de mensageria instantânea quanto às comunicações interpessoais e aos serviços de comunicação audiovisual em grupo restrito.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 16-O, I a III.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16-O, I, exclui os serviços de e-mail.",
     "concursos": [
       "ANPD"
     ],
@@ -1435,13 +1435,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.976/2026, art. 8º, § 1º",
     "dificuldade": 3,
-    "enunciado": "O dever de reduzir o alcance e a visibilidade de ataques coordenados contra mulheres aplica-se independentemente de notificação prévia da vítima, devendo o provedor agir de ofício ao identificar os indicadores.",
+    "enunciado": "O dever de reduzir o alcance e a visibilidade de ataques coordenados contra mulheres depende de notificação prévia da vítima, devendo o provedor agir de ofício ao identificar os indicadores.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 8º, caput e § 1º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 8º, § 1º, do Decreto 12.976 dispensa a notificação prévia.",
     "concursos": [
       "ANPD"
     ],
@@ -1458,13 +1458,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.976/2026, art. 9º",
     "dificuldade": 2,
-    "enunciado": "Aos provedores de aplicações de internet são vedadas a geração e a modificação de conteúdo íntimo de terceiro mediante uso de inteligência artificial ou de qualquer outro recurso tecnológico que altere imagem ou som da vítima.",
+    "enunciado": "Aos provedores de aplicações de internet são permitidas a geração e a modificação de conteúdo íntimo de terceiro mediante uso de inteligência artificial ou de qualquer outro recurso tecnológico que altere imagem ou som da vítima.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 9º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º do Decreto 12.976 veda essas práticas.",
     "concursos": [
       "ANPD"
     ],

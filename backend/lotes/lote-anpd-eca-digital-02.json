@@ -78,13 +78,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 4º, IV",
     "dificuldade": 2,
-    "enunciado": "Entre os princípios da Política Nacional está a responsabilidade compartilhada entre Poder Público, famílias, sociedade civil e fornecedores de produtos ou serviços de tecnologia da informação.",
+    "enunciado": "Entre os princípios da Política Nacional está a responsabilidade exclusiva entre Poder Público, famílias, sociedade civil e fornecedores de produtos ou serviços de tecnologia da informação.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 4º, IV.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 4º, IV, fala em responsabilidade compartilhada entre Poder Público, famílias, sociedade civil e fornecedores, e não exclusiva.",
     "concursos": [
       "ANPD"
     ],
@@ -124,13 +124,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 7º",
     "dificuldade": 3,
-    "enunciado": "O comitê intersetorial da Política Nacional é instituído por ato da Ministra de Estado dos Direitos Humanos e da Cidadania, e a ANPD e o Conanda têm representação garantida em sua composição.",
+    "enunciado": "O comitê intersetorial da Política Nacional é instituído por ato da Ministra de Estado dos Direitos Humanos e da Cidadania, e o comitê não admite representação da ANPD nem do Conanda em sua composição.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 7º, caput e § 2º, VII e VIII.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, § 2º, VII e VIII, garante representação da ANPD e do Conanda.",
     "concursos": [
       "ANPD"
     ],
@@ -331,13 +331,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 14",
     "dificuldade": 3,
-    "enunciado": "A disponibilização de conteúdo, produto ou serviço impróprio ou inadequado a crianças e adolescentes fica condicionada, cumulativamente, à observância da política de classificação indicativa, à adoção de medidas de segurança por padrão e à disponibilização de ferramentas efetivas de supervisão parental.",
+    "enunciado": "A disponibilização de conteúdo, produto ou serviço impróprio ou inadequado a crianças e adolescentes fica condicionada, alternativamente, à observância da política de classificação indicativa, à adoção de medidas de segurança por padrão e à disponibilização de ferramentas efetivas de supervisão parental.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 14, I a III: as condições são cumulativas.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 14 exige o atendimento cumulativo das três condições.",
     "concursos": [
       "ANPD"
     ],
@@ -377,13 +377,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 15, § 2º",
     "dificuldade": 3,
-    "enunciado": "O fornecedor de conteúdo pornográfico, de jogos de azar, de serviços de acompanhantes ou de aplicações de encontros sexuais deve vedar a criação de contas por crianças e adolescentes e identificar e remover contas por eles operadas.",
+    "enunciado": "O fornecedor de conteúdo pornográfico, de jogos de azar, de serviços de acompanhantes ou de aplicações de encontros sexuais pode permitir a criação de contas por crianças e adolescentes e identificar e remover contas por eles operadas.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 15, § 2º, I e II, aplicável aos incisos VI a X do § 1º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 15, § 2º, I, manda vedar a criação de contas por crianças e adolescentes.",
     "concursos": [
       "ANPD"
     ],
@@ -446,13 +446,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 17",
     "dificuldade": 2,
-    "enunciado": "O fornecedor que permita a visualização de imagens ou vídeos pornográficos deve, quando o usuário não estiver cadastrado ou a idade não for verificada, ocultar, desfocar ou não exibir o conteúdo por padrão, ou exigir verificação de idade para desbloqueio, vedada a mera autodeclaração.",
+    "enunciado": "O fornecedor que permita a visualização de imagens ou vídeos pornográficos deve, quando o usuário não estiver cadastrado ou a idade não for verificada, exibir normalmente mediante autodeclaração, sem precisar ocultar, desfocar ou não exibir o conteúdo por padrão, ou exigir verificação de idade para desbloqueio, vedada a mera autodeclaração.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 17, I e II.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 17 exige ocultar, desfocar ou exigir verificação, vedada a autodeclaração.",
     "concursos": [
       "ANPD"
     ],
@@ -492,13 +492,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 24, VIII",
     "dificuldade": 3,
-    "enunciado": "A aferição de idade deve observar, entre outros princípios, a vedação à rastreabilidade da identidade e do histórico de acessos, solicitações e verificações realizadas pelos cidadãos.",
+    "enunciado": "A aferição de idade deve observar, entre outros princípios, a obrigatoriedade de rastreabilidade da identidade e do histórico de acessos, solicitações e verificações realizadas pelos cidadãos.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 24, VIII.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 24, VIII, veda a rastreabilidade da identidade e do histórico de acessos.",
     "concursos": [
       "ANPD"
     ],
@@ -538,13 +538,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 25, § 1º",
     "dificuldade": 3,
-    "enunciado": "Os sinais de idade fornecidos por lojas de aplicações e sistemas operacionais ficam limitados aos dados estritamente necessários à confirmação da idade mínima exigida, vedado o envio da data de nascimento exata, da identidade civil ou de dados de perfilamento.",
+    "enunciado": "Os sinais de idade fornecidos por lojas de aplicações e sistemas operacionais ficam limitados aos dados estritamente necessários à confirmação da idade mínima exigida, permitido o envio da data de nascimento exata, vedado apenas o da identidade civil ou de dados de perfilamento.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 25, § 1º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 25, § 1º, veda o envio da data de nascimento exata, da identidade civil e de dados de perfilamento.",
     "concursos": [
       "ANPD"
     ],
@@ -561,13 +561,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 25, caput",
     "dificuldade": 2,
-    "enunciado": "As lojas de aplicações de internet e os sistemas operacionais devem fornecer os sinais de idade aos fornecedores de forma gratuita.",
+    "enunciado": "As lojas de aplicações de internet e os sistemas operacionais podem cobrar dos fornecedores pelo fornecimento dos sinais de idade.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 25, caput.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 25, caput, determina o fornecimento gratuito.",
     "concursos": [
       "ANPD"
     ],
@@ -584,13 +584,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 25, § 4º",
     "dificuldade": 3,
-    "enunciado": "Se a aferição de idade realizada pelo fornecedor divergir do sinal de idade enviado pela loja de aplicativos ou pelo sistema operacional, o fornecedor deve adotar as medidas correspondentes à alternativa mais protetiva a crianças e adolescentes.",
+    "enunciado": "Se a aferição de idade realizada pelo fornecedor divergir do sinal de idade enviado pela loja de aplicativos ou pelo sistema operacional, o fornecedor deve adotar as medidas correspondentes à alternativa menos restritiva a crianças e adolescentes.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 25, § 4º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 25, § 4º, manda adotar a alternativa mais protetiva.",
     "concursos": [
       "ANPD"
     ],
@@ -837,13 +837,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 47",
     "dificuldade": 2,
-    "enunciado": "Os fornecedores devem realizar avaliação de impacto à segurança e à saúde de crianças, com identificação e análise de riscos, e dar publicidade a uma versão resumida do relatório em linguagem clara e acessível.",
+    "enunciado": "Os fornecedores devem realizar avaliação de impacto à segurança e à saúde de crianças, com identificação e análise de riscos, mantendo o relatório integralmente sigiloso, sem publicar versão resumida do relatório em linguagem clara e acessível.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 47, caput e § 1º.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 47, § 1º, manda dar publicidade à versão resumida.",
     "concursos": [
       "ANPD"
     ],
@@ -860,13 +860,13 @@
     "cargo": null,
     "fundamento": "Decreto 12.880/2026, art. 53",
     "dificuldade": 2,
-    "enunciado": "O Decreto 12.880/2026 revogou o Decreto 9.856/2019.",
+    "enunciado": "O Decreto 12.880/2026 manteve integralmente o Decreto 9.856/2019.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
-    "correta": 0,
-    "explicacao": "Item certo. Art. 53.",
+    "correta": 1,
+    "explicacao": "Item errado. O art. 53 revoga o Decreto 9.856/2019.",
     "concursos": [
       "ANPD"
     ],
