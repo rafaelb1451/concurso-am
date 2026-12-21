@@ -3078,6 +3078,498 @@
   "enunciado": "Em 01/12/X0, uma sociedade empresária adquiriu ações de emissão própria para mantê-las em tesouraria por R$100.000. Na aquisição, incorreu em custos de transação de R$15.000. Assinale a opção que indica a contabilização da aquisição pela sociedade empresária."
  },
  {
+  "hash": "fd752d3fd008bb23fbe47b30ee18f154",
+  "alternativas": [
+   "morte, reclusão, detenção, prisão e impedimento",
+   "apenas multa, prestação de serviços à comunidade e limitação de fim de semana, como no Código Penal comum",
+   "somente prisão simples e multa, sendo vedada qualquer pena privativa de liberdade superior a dois anos, segundo a interpretação que prevalece quando o dispositivo é lido de forma isolada do sistema",
+   "advertência, repreensão, detenção disciplinar e licenciamento, todas de natureza exclusivamente disciplinar",
+   "perda de bens, interdição temporária de direitos e prestação pecuniária, sem penas privativas de liberdade"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 55 do CPM, com a redação da Lei nº 14.688/2023, enumera como penas principais a morte (só em guerra declarada, CF, art. 5º, XLVII, a), a reclusão, a detenção, a prisão e o impedimento. As antigas alíneas f e g (suspensão do exercício do posto, graduação, cargo ou função, e reforma) foram revogadas, e demissão e exclusão nunca foram penas principais. As penas do Código Penal comum (multa, restritivas de direitos) não são penas principais do CPM, e advertência e repreensão são sanções disciplinares."
+ },
+ {
+  "hash": "fb52f7f8425693eb6551fc7cee40df7e",
+  "alternativas": [
+   "crimes militares praticados por civis contra instituições militares estaduais em qualquer hipótese",
+   "crimes dolosos contra a vida de civil praticados por policial militar, sempre sem júri",
+   "ações penais contra militares das Forças Armadas lotados no território do estado",
+   "infrações de trânsito cometidas por policiais militares durante o serviço de patrulhamento",
+   "crimes militares de policiais e bombeiros contra civis, e ações contra atos disciplinares"
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 125, §§ 4º e 5º: à Justiça Militar estadual compete julgar os policiais e bombeiros militares nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares. O juiz de direito do juízo militar julga, singularmente, os crimes militares cometidos contra civis e essas ações; os demais crimes militares são julgados pelo Conselho de Justiça, sob a presidência do juiz de direito. Civil não é julgado na Justiça Militar estadual, e os crimes dolosos contra a vida de civil cometidos por militar estadual vão ao Tribunal do Júri."
+ },
+ {
+  "hash": "c717c0fcf1b807beb20cc26ad53b0c6e",
+  "alternativas": [
+   "abuso de autoridade (Lei nº 13.869/2019), crime da lei penal comum aplicável como militar por extensão nas condições do art. 9º do CPM.",
+   "exercício regular de direito, pois militar em função pode empregar qualquer violência contra pessoa já detida.",
+   "legítima defesa presumida, ainda que não exista agressão injusta atual ou iminente por parte do preso.",
+   "desacato, porque a violência foi dirigida contra civil e não contra superior hierárquico do agente militar.",
+   "crime impossível, já que pessoa presa não pode ser vítima de violência juridicamente relevante no Brasil."
+  ],
+  "correta": 0,
+  "explicacao": "A violência arbitrária (CP, art. 322) foi revogada pela Lei nº 13.869/2019 (Lei de Abuso de Autoridade, art. 44), que passou a tipificar a conduta, por exemplo no art. 13 (constranger preso, mediante violência ou grave ameaça) e no art. 15-A, sem prejuízo da pena da lesão. Pode ser crime militar por extensão se presentes as condições do art. 9º, II, do CPM (Lei nº 13.491/2017). Não há exercício regular de direito nem legítima defesa sem agressão injusta, o desacato tem outro objeto e a pessoa presa pode ser vítima."
+ },
+ {
+  "hash": "ddeb8f91d7c9efdb0317da00cd4e8d12",
+  "alternativas": [
+   "apenas reclusão e detenção, idênticas ao Código Penal comum, sem qualquer pena especificamente militar prevista no diploma castrense",
+   "somente penas disciplinares administrativas, como advertência e detenção disciplinar, sem penas criminais próprias no CPM vigente atual",
+   "multa e prestação de serviços à comunidade, como únicas sanções aplicáveis a crimes militares de qualquer gravidade praticados localmente",
+   "morte, reclusão, detenção, prisão e impedimento, conforme hipóteses legais",
+   "exílio e trabalhos forçados, mantidos no CPM como penas principais para crimes contra segurança externa do país em tempo de guerra"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento; a suspensão do exercício do posto, graduação, cargo ou função e a reforma (antigas alíneas f e g) foram revogadas. Não se resume ao CP comum, a sanções disciplinares, multa/serviço comunitário ou exílio/trabalhos forçados."
+ },
+ {
+  "hash": "7b330d2ca525ef9135e8fa03d73c5124",
+  "alternativas": [
+   "será excluída das Forças Armadas, por força de pena acessória prevista no CPM para essa hipótese de condenação definitiva",
+   "manterá graduação e direitos integralmente, podendo retornar ao serviço ativo após cumprimento da pena sem qualquer restrição funcional local",
+   "será promovida à graduação imediatamente superior, como compensação pelo tempo de prisão cumprido em estabelecimento penal militar local",
+   "passará automaticamente à reserva remunerada com proventos integrais, independentemente de tempo de serviço e de decisão administrativa posterior",
+   "ficará apenas suspensa do exercício da graduação por trinta dias, retornando em seguida às funções anteriormente exercidas na unidade militar"
+  ],
+  "correta": 0,
+  "explicacao": "CPM, art. 102: a condenação da praça a pena privativa de liberdade superior a dois anos importa sua exclusão das Forças Armadas. A Constituição (art. 142, § 3º, VI e VII) trata do oficial, que só perde o posto e a patente se julgado indigno ou incompatível por tribunal militar; para a praça a exclusão decorre da lei penal militar. Não mantém direitos, não é promovida, não vai à reserva integral nem só suspende 30 dias."
+ },
+ {
+  "hash": "465ed7262db9c68621eeac1abfb8194c",
+  "alternativas": [
+   "seis meses contados da data do fato, ainda que o Ministério Público ainda estivesse dentro do prazo legal.",
+   "um ano contado do arquivamento do inquérito, mesmo que a denúncia pudesse ter sido oferecida antes disso.",
+   "trinta dias contados da intimação do ofendido, prazo próprio dos recursos em sentido estrito no CPPM vigente.",
+   "seis meses, contados do dia em que se esgotou o prazo para oferecimento da denúncia pelo Ministério Público.",
+   "não há prazo algum, podendo a queixa subsidiária ser proposta a qualquer tempo, mesmo após a prescrição."
+  ],
+  "correta": 3,
+  "explicacao": "A Lei nº 14.688/2023 acrescentou ao art. 121 do CPM o parágrafo único: será admitida ação privada se a ação pública não for intentada no prazo legal. O CPM e o CPPM não fixam o prazo da queixa subsidiária; aplica-se, por analogia (CPPM, art. 3º, a), o prazo de seis meses do CPP (art. 38), contado do dia em que se esgotou o prazo para o Ministério Público oferecer a denúncia. Não corre da data do fato enquanto o MP tem prazo, não é de um ano nem de trinta dias e está sujeita à decadência e à prescrição."
+ },
+ {
+  "hash": "69f17483c58a53957df69cae7db98b67",
+  "alternativas": [
+   "Depende da concordância do comandante da unidade do condenado, que fixa o prazo e as condições do período de prova.",
+   "Pode ser concedida por prazo fixo de um ano, sem outras condições, desde que o condenado seja primário e de bom comportamento.",
+   "Pode ser concedida a qualquer pena privativa de liberdade, inclusive superior a quatro anos, se o réu for primário e de bons antecedentes.",
+   "Cabe para pena privativa de liberdade até dois anos, por três a cinco anos (reclusão) ou dois a quatro (detenção), atendidos os requisitos.",
+   "É vedada em todos os crimes militares, em tempo de paz, por ser incompatível com a hierarquia e a disciplina militares."
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 84, com a redação da Lei nº 14.688/2023: a execução da pena privativa de liberdade não superior a 2 anos pode ser suspensa por 3 a 5 anos, se de reclusão, e por 2 a 4 anos, se de detenção, presentes os requisitos legais. (O prazo de 2 a 6 anos era o da redação anterior.) A concessão cabe ao juízo, não ao comandante, não é prazo fixo de um ano, não alcança pena superior a dois anos (salvo a hipótese etária ou de saúde do § 2º) e não é vedada em tempo de paz."
+ },
+ {
+  "hash": "fc9294d0c8579346d3cc2df6dca1c8fe",
+  "alternativas": [
+   "10 dias se preso e 30 dias se solto, exatamente como no inquérito policial comum do CPP",
+   "20 dias se preso e 40 se solto, este prorrogável por 20 dias pela autoridade militar superior",
+   "5 dias se preso e 15 dias se solto, prazos próprios da denúncia e não do inquérito militar",
+   "90 dias em qualquer caso, sem possibilidade de prorrogação pela autoridade judiciária militar",
+   "24 horas se preso e 8 dias se solto, por analogia ao prazo do flagrante e da deserção"
+  ],
+  "correta": 1,
+  "explicacao": "CPPM, art. 20: o inquérito deve terminar em 20 dias, se o indiciado estiver preso (contados da execução da ordem de prisão), ou em 40 dias, se solto (contados da instauração). O prazo de 40 dias pode ser prorrogado por mais 20 pela autoridade militar superior (art. 20, § 1º), se pendentes exames, perícias ou diligências indispensáveis. Não são os prazos do CPP (10/30) nem os da denúncia (5/15, art. 79)."
+ },
+ {
+  "hash": "9ca29c54fb7862104bfc73a868fdcc3d",
+  "alternativas": [
+   "todos os crimes militares, sem exceção alguma",
+   "apenas infrações disciplinares de oficiais",
+   "os crimes dolosos contra a vida de civis",
+   "recursos contra decisões do STM",
+   "os crimes militares cometidos por civis"
+  ],
+  "correta": 4,
+  "explicacao": "Correta: na Justiça Militar da União, o juiz federal da Justiça Militar julga singularmente os civis acusados de crimes militares (art. 30, I-B, da Lei nº 8.457/1992, na redação da Lei nº 13.774/2018 — e não da Lei nº 13.491/2017, que ampliou o conceito de crime militar do art. 9º, II, do CPM), além das ações contra atos disciplinares. Os militares são julgados pelos Conselhos de Justiça, presididos pelo juiz federal. Os crimes dolosos contra a vida de civis cometidos por militares estaduais vão ao Tribunal do Júri."
+ },
+ {
+  "hash": "9c2d512399e34c0e8b98836e5b48cdfc",
+  "alternativas": [
+   "dez dias",
+   "vinte dias",
+   "trinta dias",
+   "três dias",
+   "quarenta e oito horas"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 17 do CPPM permite ao encarregado do IPM manter incomunicável o indiciado preso por no máximo três dias; as demais alternativas trazem prazos que o código não prevê. Atenção: a incomunicabilidade do preso é de duvidosa recepção pela CF/88 (art. 5º, LXII e LXIII; art. 136, § 3º, IV, que a veda até no estado de defesa; Lei nº 8.906/1994, art. 7º, III), e a prática atual é não a aplicar; a questão cobra a letra do art. 17."
+ },
+ {
+  "hash": "71f587159d3fa3462fa79c5df3a6708b",
+  "alternativas": [
+   "da Justiça Federal, porque há interesse de autarquia federal, aplicando-se o art. 109, IV, da Constituição.",
+   "do Tribunal Regional Federal, por haver interesse da União ou de suas entidades na infração.",
+   "da Justiça Militar da União, por se tratar de serviço público federal prestado por autarquia.",
+   "da Justiça Estadual comum, pois a Justiça Federal não tem competência para julgar contravenções.",
+   "do Juizado Especial Federal, por se tratar de infração de menor potencial ofensivo contra a União."
+  ],
+  "correta": 3,
+  "explicacao": "Súmula 38 do STJ: compete à Justiça Estadual comum, na vigência da Constituição de 1988, o processo por contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da União ou de suas entidades (CF, art. 109, IV, que exclui as contravenções da competência federal). Os Juizados Especiais Federais também não processam contravenções."
+ },
+ {
+  "hash": "4cb81c9d1b2543ccc6b03c4d2ac7ff9e",
+  "alternativas": [
+   "quarenta por cento da pena.",
+   "sessenta por cento da pena.",
+   "oitenta e cinco por cento da pena.",
+   "vinte e cinco por cento da pena.",
+   "cinquenta por cento da pena."
+  ],
+  "correta": 2,
+  "explicacao": "LEP, art. 112, VIII, na redação da Lei nº 15.358/2026: o reincidente em crime hediondo ou equiparado com resultado morte deve cumprir 85% da pena para progredir de regime, vedado o livramento condicional (antes, 70%, pela Lei nº 13.964/2019). O reincidente em hediondo sem resultado morte cumpre 80% (inciso VII, antes 60%) e o primário em hediondo, 70% (inciso V, antes 40%). Os demais percentuais da alternativa não correspondem ao inciso VIII."
+ },
+ {
+  "hash": "fc6e6efd7d9e8fda2afa3ea8aab93e5f",
+  "alternativas": [
+   "infração leve quando o excedente for de apenas um passageiro adulto, tolerância prevista no CTB para situações familiares emergenciais em trajetos curtos dentro do perímetro urbano municipal.",
+   "conduta permitida em veículos de transporte coletivo nos horários de pico, quando a demanda de passageiros supera a oferta e a lotação excedente se justifica pelo interesse público do serviço.",
+   "irregularidade de responsabilidade exclusiva dos passageiros excedentes, que devem ser autuados individualmente, sem qualquer penalidade ao condutor ou ao proprietário do veículo fiscalizado na via.",
+   "crime de trânsito punido com detenção e suspensão da habilitação, ainda que o excedente seja mínimo e não haja acidente, perigo concreto ou transporte remunerado clandestino de passageiros.",
+   "infração de trânsito, com multa e retenção do veículo, por comprometer a segurança e a capacidade para a qual o veículo foi projetado."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 231, VII: transitar com lotação excedente é infração de trânsito, sujeita a multa e retenção do veículo. Não há tolerância de um passageiro, exceção para horários de pico nem responsabilização exclusiva dos passageiros, e a conduta não é, por si só, crime."
+ },
+ {
+  "hash": "d879f773cbad69f41504c7614445e454",
+  "alternativas": [
+   "for proprietário do veículo envolvido no acidente, circunstância que por si só demonstra maior grau de culpa na condução do automóvel.",
+   "tiver seguro vigente contra terceiros, pois a cobertura securitária agrava a reprovabilidade da conduta culposa do motorista envolvido.",
+   "não possuir habilitação ou deixar de prestar socorro à vítima, quando possível, entre outras hipóteses do art. 302, § 1º.",
+   "praticar o fato durante o dia em via urbana sinalizada, período e local em que qualquer lesão culposa é considerada mais grave.",
+   "permanecer no local e prestar socorro imediato à vítima, conduta que a legislação trata como agravante para desestimular fuga do acidente."
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 303, § 1º: a pena da lesão culposa aumenta de um terço à metade nas hipóteses do art. 302, § 1º (sem habilitação, em faixa de pedestres ou calçada, omissão de socorro, transporte de passageiros no exercício da profissão). A influência de álcool não é causa de aumento: com lesão grave ou gravíssima, qualifica o crime (art. 303, § 2º)."
+ },
+ {
+  "hash": "fc63c406b9f760b419e38ea92025b614",
+  "alternativas": [
+   "infração leve, punida apenas com advertência por escrito na primeira ocorrência, por se tratar de mera irregularidade documental sem risco direto à segurança do trânsito viário.",
+   "crime de trânsito punido com detenção, equiparado à embriaguez ao volante, ainda que o condutor não apresente qualquer sinal de alteração da capacidade psicomotora ao dirigir.",
+   "infração média, com retenção do veículo até a apresentação de condutor habilitado com exame toxicológico válido para a categoria do veículo abordado na fiscalização realizada.",
+   "infração gravíssima, com multa multiplicada por cinco, cabendo a suspensão do direito de dirigir na reincidência em até doze meses.",
+   "mera irregularidade administrativa sem penalidade de trânsito, cuja consequência se limita ao impedimento de renovação da habilitação no vencimento ordinário do documento do condutor."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 165-B (redação da Lei nº 14.599/2023): a infração é gravíssima, com multa (cinco vezes); na reincidência em até 12 meses, multa (dez vezes) e suspensão do direito de dirigir. Para quem exerce o dever do art. 148-A, § 2º, a infração se configura após o 30º dia do vencimento do prazo."
+ },
+ {
+  "hash": "0755cc28750391b8a800041ae74e209e",
+  "alternativas": [
+   "apenas advertência por escrito, sem registro de pontos algum",
+   "cassação definitiva e automática da habilitação do condutor",
+   "apreensão do veículo por prazo indeterminado em depósito público",
+   "obrigação de frequentar curso de direção defensiva apenas",
+   "suspensão do direito de dirigir do condutor infrator"
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 218, III (redação da Lei nº 14.071/2020): exceder a velocidade em mais de 50% é infração gravíssima, com multa (três vezes) e suspensão do direito de dirigir. Não há cassação nem advertência."
+ },
+ {
+  "hash": "ed0aaa938f8cf6d9204ecf778b5141b3",
+  "alternativas": [
+   "permitido durante o dia, sendo o farol obrigatório apenas à noite e em túneis, sem que o Código de Trânsito Brasileiro preveja qualquer exceção ou condição adicional para essa hipótese.",
+   "infração leve, punível apenas com advertência na primeira abordagem policial.",
+   "permitido em vias urbanas iluminadas, proibido somente em rodovias federais.",
+   "infração média, pois a luz baixa de dia é exigida das motocicletas para aumentar a sua visibilidade.",
+   "obrigação apenas para motocicletas de alta cilindrada utilizadas em viagens longas."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 250, I, d (redação da Lei nº 14.071/2020): deixar de manter acesa a luz baixa de dia em motocicletas, motonetas e ciclomotores é infração média, com multa. O antigo art. 244, IV, que tratava a conduta como gravíssima, foi revogado."
+ },
+ {
+  "hash": "61404483fc382331d5d30987df5b082b",
+  "alternativas": [
+   "cassação imediata do alvará de funcionamento da empresa proprietária, independentemente do número de infrações cometidas ou da existência de condutores empregados responsáveis pelas autuações registradas no período fiscalizado.",
+   "nova multa ao proprietário pessoa jurídica, no valor de duas vezes o da multa originária, mantida esta.",
+   "atribuição automática dos pontos ao sócio majoritário da empresa, ainda que não seja habilitado ou não tenha qualquer relação com a condução do veículo no momento da infração de trânsito constatada pela fiscalização eletrônica.",
+   "arquivamento obrigatório de todas as autuações, pois pessoa jurídica não possui habilitação para receber pontos e, por isso, não pode sofrer qualquer sanção pecuniária decorrente de infrações de trânsito cometidas com seus veículos.",
+   "prisão administrativa do representante legal da empresa até que indique o condutor infrator, medida coercitiva prevista para assegurar efetividade da fiscalização eletrônica de velocidade em vias urbanas e rodovias federais brasileiras."
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 257, § 8º (redação da Lei nº 14.229/2021): não identificado o infrator no prazo do § 7º e sendo o veículo de pessoa jurídica, lavra-se nova multa ao proprietário, mantida a originada pela infração, no valor de duas vezes o da multa originária. Não há prisão, cassação de alvará nem pontuação para sócios."
+ },
+ {
+  "hash": "175304a082757daa5710c7c90ed82179",
+  "alternativas": [
+   "grave, com remoção obrigatória do veículo e suspensão do direito de dirigir do condutor infrator por período mínimo de seis meses",
+   "leve, punida somente com advertência por escrito, sem aplicação de multa ou registro de pontos na habilitação do condutor autuado",
+   "gravíssima, equiparada a dirigir sob influência de álcool para fins de multa multiplicada e suspensão da habilitação do motorista",
+   "inexistente, pois a proibição legal alcança apenas estacionamento prolongado, nunca a simples parada sobre ciclovia ou ciclofaixa",
+   "grave, punida com multa, conforme a regra específica incluída no Código."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 182, XI (incluído pela Lei nº 14.071/2020): parar sobre ciclovia ou ciclofaixa é infração grave, com multa. Estacionar sobre ciclovia ou ciclofaixa também é grave (art. 181, VIII), com remoção do veículo."
+ },
+ {
+  "hash": "d8ab9f8b425d42be4826b88d25899e29",
+  "alternativas": [
+   "média, com remoção obrigatória do veículo, mesmo que a parada dure poucos segundos e não obstrua a circulação viária local",
+   "grave, equiparada a estacionar sobre calçada ou faixa de pedestres para fins de pontuação e penalidade aplicável ao condutor infrator",
+   "gravíssima, com suspensão do direito de dirigir, em razão do risco presumido de qualquer parada em local sinalizado como proibido",
+   "média, punida com multa, sem previsão de remoção do veículo.",
+   "inexistente, pois sinalização de proibição alcança apenas estacionamento, nunca parada, ainda que placa indique proibição expressa de parar"
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 182, X: parar em local e horário proibidos especificamente pela sinalização (Proibido Parar) é infração média, com multa. Não há medida de remoção nem suspensão do direito de dirigir."
+ },
+ {
+  "hash": "78477e6ed3bf988ab75ac96db9a1494f",
+  "alternativas": [
+   "leve, pois marcas de canalização têm apenas função estética de organização visual da via, sem proibição legal de circulação sobre elas",
+   "gravíssima, conforme a norma vigente que disciplina o tema",
+   "média, punida com multa simples e sem registro de pontos, ainda que a manobra coloque em risco veículos que circulam nas faixas adjacentes",
+   "grave apenas quando houver acidente, inexistindo infração pela simples circulação sobre a área zebrada sinalizada na pista de rolamento",
+   "inexistente para motocicletas, que podem utilizar livremente áreas zebradas para ultrapassagem em congestionamentos urbanos de grande intensidade"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 193: transitar sobre marcas de canalização (entre outros locais, como calçadas, ciclovias e acostamentos) é infração gravíssima, com multa (três vezes). O art. 188 trata de outra conduta: transitar ao lado de outro veículo, perturbando o trânsito (infração média)."
+ },
+ {
+  "hash": "765db500223a76b66fd89d97ac1e6985",
+  "alternativas": [
+   "leve, pois ultrapassagem pela direita é sempre permitida em vias urbanas, ainda que passageiros estejam embarcando ou desembarcando do veículo coletivo parado",
+   "média apenas se houver pedestres na pista, inexistindo infração quando o desembarque ocorre diretamente sobre a calçada ou em ponto sinalizado da via",
+   "gravíssima, com suspensão do direito de dirigir, equiparada a ultrapassar pela contramão em linha contínua amarela de proibição de ultrapassagem",
+   "permitida em qualquer hipótese, cabendo aos passageiros aguardar a passagem de todos os veículos antes de descer do transporte coletivo ou escolar parado",
+   "gravíssima, punida com multa, sem previsão de suspensão do direito de dirigir."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 200: ultrapassar pela direita veículo de transporte coletivo ou de escolares parado para embarque ou desembarque, salvo quando houver refúgio de segurança para o pedestre, é infração gravíssima, com multa."
+ },
+ {
+  "hash": "c730107c5a356bed1fae69627caa3ebd",
+  "alternativas": [
+   "leve, pois áreas lindeiras como garagens e estacionamentos não se submetem às regras de preferência de pedestres e veículos que circulam pela via pública",
+   "média apenas quando houver pedestre na calçada, inexistindo infração se o risco for apenas para veículos que trafegam pela pista de rolamento adjacente",
+   "gravíssima, com multa multiplicada por cinco, equiparada a ultrapassar pela contramão em local proibido pela sinalização horizontal da via pública",
+   "média",
+   "permitida desde que o condutor utilize buzina contínua, dispensada a observação da preferência de pedestres e veículos ao sair de garagem ou estacionamento"
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 216: entrar ou sair de área lindeira sem estar adequadamente posicionado e sem as precauções com a segurança de pedestres e de outros veículos é infração média, com multa."
+ },
+ {
+  "hash": "a1d08a1322834d5e418b57e336d80eca",
+  "alternativas": [
+   "leve, pois defeitos mecânicos são apenas questões de manutenção preventiva, sem infração específica prevista no Código de Trânsito Brasileiro vigente",
+   "média, sem retenção, ainda que o veículo não consiga frear ou manter trajetória segura em circulação por vias públicas movimentadas da cidade",
+   "gravíssima, com cassação imediata da habilitação, equiparada a dirigir sob influência de álcool ou substância psicoativa que determine dependência química",
+   "inexistente até que ocorra acidente, momento em que o defeito mecânico passa a ser considerado para fins de responsabilidade civil e penal do condutor",
+   "grave, com retenção do veículo, observados os requisitos e limites previstos em lei"
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 230, XVIII: conduzir veículo em mau estado de conservação, comprometendo a segurança (como freios, direção ou suspensão defeituosos), é infração grave, com retenção para regularização. Defeito no sistema de iluminação ou sinalização, ou lâmpadas queimadas, é o inciso XXII, infração média."
+ },
+ {
+  "hash": "4cf9902d07854eb8d870ec5087146bfb",
+  "alternativas": [
+   "leve, sem remoção, ainda que o veículo fique imobilizado em faixa de rolamento movimentada, obstruindo completamente a circulação de outros veículos na via",
+   "grave, com suspensão da habilitação, equiparada a bloquear a via com veículo de forma deliberada para impedir circulação de outros usuários da via pública",
+   "média, com remoção do veículo",
+   "gravíssima, com multa multiplicada por cinco, em razão do risco presumido de incêndio ou explosão causado pela falta de combustível no tanque do veículo",
+   "inexistente, pois pane seca é fato imprevisível e fortuito, ainda que o condutor tenha ignorado indicador de combustível vazio por longo período de circulação"
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 180: ter o veículo imobilizado na via por falta de combustível é infração média, com multa e remoção do veículo."
+ },
+ {
+  "hash": "45f53475b9291a87446c19b28b1212ac",
+  "alternativas": [
+   "gravíssima, com multa e apreensão do veículo, conforme o dispositivo que regula a hipótese",
+   "leve, pois retenção é medida administrativa branda, podendo o proprietário retirar o veículo quando julgar conveniente, sem necessidade de autorização formal",
+   "média apenas se o veículo ainda estiver irregular, inexistindo infração se o proprietário já tiver providenciado a regularização por conta própria no local",
+   "grave somente quando houver uso de força contra agente, sendo livre a retirada pacífica de veículo retido sem conhecimento da autoridade de trânsito competente",
+   "inexistente, cabendo apenas nova retenção do veículo quando localizado, sem multa específica prevista para descumprimento da medida administrativa aplicada"
+  ],
+  "correta": 0,
+  "explicacao": "CTB, art. 239: retirar do local veículo legalmente retido para regularização, sem permissão da autoridade ou de seus agentes, é infração gravíssima, com multa (sem fator multiplicador) e, no texto do artigo, apreensão e remoção do veículo."
+ },
+ {
+  "hash": "bdff2bdabdbd11f0d209b8af2507adfc",
+  "alternativas": [
+   "leve, pois obstrução temporária de via para carga e descarga é direito de comerciantes e moradores, independentemente de autorização do órgão de trânsito competente",
+   "média apenas se obstrução for total, inexistindo infração quando apenas uma faixa de rolamento for bloqueada por veículo ou objeto colocado deliberadamente na via",
+   "grave somente em rodovias federais, sendo tolerada obstrução de vias urbanas locais para festas, mudanças e obras particulares sem comunicação prévia à autoridade",
+   "gravíssima, com multa que pode ser agravada em até cinco vezes",
+   "inexistente quando houver sinalização improvisada com cones, ainda que sem autorização e com bloqueio completo da circulação de veículos e pedestres na via pública"
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 246: deixar de sinalizar obstáculo à livre circulação e à segurança, ou obstaculizar a via indevidamente, é infração gravíssima, com multa agravada em até cinco vezes, a critério da autoridade de trânsito, conforme o risco."
+ },
+ {
+  "hash": "bf699e6560705397694ddead1d66f59b",
+  "alternativas": [
+   "leve apenas em áreas rurais, inexistindo qualquer regra de circulação aplicável a veículos de tração animal que transitam por vias públicas urbanas ou rurais",
+   "média, na forma estabelecida pelo ordenamento jurídico brasileiro",
+   "grave, com apreensão do animal e do veículo, equiparada a conduzir veículo automotor sem habilitação em via pública de grande circulação de pedestres",
+   "gravíssima, com suspensão do direito de conduzir animais por doze meses, penalidade expressamente prevista no Código de Trânsito Brasileiro vigente",
+   "inexistente, pois CTB aplica-se exclusivamente a veículos automotores, não alcançando tração animal, bicicletas ou pedestres em nenhuma hipótese legal prevista"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 247: deixar de conduzir pelo bordo da pista, em fila única, os veículos de tração animal, quando não houver acostamento ou faixa própria, é infração média, com multa. O CTB se aplica também aos veículos não motorizados."
+ },
+ {
+  "hash": "f5db4035cb64fa08c38106428197891a",
+  "alternativas": [
+   "leve, pois a escolha do município de registro do veículo é livre, independentemente do domicílio do proprietário.",
+   "média, punida apenas com advertência, quando a declaração falsa não gerar prejuízo tributário ao ente federativo.",
+   "grave, sem suspensão da habilitação, equiparada ao atraso na transferência de propriedade do veículo vendido.",
+   "inexistente, uma vez que o licenciamento pode ser feito em qualquer município do País, à escolha do proprietário.",
+   "gravíssima, com multa, sem prejuízo de eventual responsabilização penal."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 242: fazer falsa declaração de domicílio para registro, licenciamento ou habilitação é infração gravíssima, punida com multa; o dispositivo não prevê suspensão do direito de dirigir. A conduta pode ainda configurar crime de falsidade."
+ },
+ {
+  "hash": "82958b40bb6f108e862dd70608feb802",
+  "alternativas": [
+   "somente nas rodovias de pista simples e em trechos de serra.",
+   "somente nos túneis, com ou sem iluminação pública.",
+   "somente em dias de chuva, neblina ou cerração.",
+   "à noite e, de dia, em pista simples rural, se o veículo não tiver DRL.",
+   "somente durante a noite, nos trechos sem iluminação pública."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 40, I e § 2º (redação da Lei nº 14.071/2020): a luz baixa é obrigatória à noite; de dia, nas rodovias de pista simples fora dos perímetros urbanos, os veículos sem luzes de rodagem diurna devem mantê-la acesa (há ainda a obrigação em túneis, chuva, neblina ou cerração). Não se exige mais luz baixa em qualquer rodovia a qualquer hora."
+ },
+ {
+  "hash": "79cc8ac194aa9b8c4a13a78f08d1934b",
+  "alternativas": [
+   "infração leve.",
+   "infração gravíssima.",
+   "infração média.",
+   "infração grave.",
+   "conduta permitida, desde que haja capacete infantil."
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 244, V (redação da Lei nº 14.071/2020): é infração gravíssima, com multa e suspensão do direito de dirigir, transportar em motocicleta criança menor de 10 anos ou que não tenha condições de cuidar da própria segurança. A criança menor de sete anos está abrangida (o limite anterior do Código era de sete anos)."
+ },
+ {
+  "hash": "af92c81d456e933cb82ab1284ac3f699",
+  "alternativas": [
+   "conduta permitida por até quinze minutos com pisca-alerta ligado, desde que o condutor permaneça no veículo e o retire imediatamente quando ônibus se aproximar do ponto de parada sinalizado na via pública urbana.",
+   "infração leve punida apenas com advertência escrita, pois ponto de ônibus é espaço público compartilhado que pode ser usado para estacionamento quando não houver coletivo aguardando embarque de passageiros no momento da fiscalização realizada.",
+   "crime de obstrução de serviço público punido com detenção, ainda que o estacionamento ocorra de madrugada, fora do horário de operação das linhas de transporte coletivo que utilizam o ponto sinalizado na via pública municipal fiscalizada.",
+   "infração média, com multa e remoção do veículo, por prejudicar a parada dos ônibus e o embarque seguro de passageiros no local sinalizado.",
+   "irregularidade de responsabilidade da empresa concessionária de transporte coletivo, que deve fiscalizar seus pontos de parada, vedada a autuação de condutores particulares que estacionam nesses locais delimitados por sinalização horizontal viária regulamentar."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 181, XIII: estacionar onde houver sinalização horizontal delimitadora de ponto de embarque ou desembarque de transporte coletivo (ou, na falta dela, a menos de dez metros antes e depois do marco do ponto) é infração média, com multa e remoção do veículo. Pisca-alerta e horário não autorizam a conduta."
+ },
+ {
+  "hash": "2d5e1e7661ce6db60b47fa3776916a99",
+  "alternativas": [
+   "conduta lícita quando realizada com habilidade pelo condutor experiente, pois o dever de não acelerar ao ser ultrapassado admite exceção tácita para motoristas profissionais habilitados.",
+   "crime de racha punido com detenção e suspensão da habilitação, ainda que não haja disputa, competição ou exibição de perícia entre os condutores envolvidos na manobra de ultrapassagem realizada na via pública.",
+   "conduta atípica, pois nenhum dispositivo do CTB disciplina o comportamento do condutor que está sendo ultrapassado por outro veículo mais rápido em via de pista simples e mão dupla de direção.",
+   "infração de responsabilidade exclusiva do condutor que ultrapassa, vedada a autuação de quem acelera deliberadamente para impedir a conclusão segura da manobra alheia iniciada em local permitido pela sinalização viária existente.",
+   "conduta vedada ao condutor que está sendo ultrapassado, conforme o dever imposto pelo art. 30, II, do CTB."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 30, I e II: o condutor que percebe o propósito de outro de ultrapassá-lo não deve acelerar a marcha, esteja na faixa da esquerda (caso em que deve deslocar-se para a direita) ou nas demais. O art. 199 trata de outra conduta: ultrapassar pela direita."
+ },
+ {
+  "hash": "f6d57a3df1873214b13f4a2cf803ef0c",
+  "alternativas": [
+   "qualquer pessoa abordada em via pública, independentemente de prisão, investigação ou condenação por crime de natureza grave.",
+   "condenados à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional.",
+   "testemunhas e vítimas de crimes violentos, cujos perfis devem ser incluídos permanentemente no banco nacional de perfis genéticos.",
+   "condenados por contravenções penais e crimes culposos de trânsito, sem distinção quanto à gravidade ou à natureza dolosa do fato.",
+   "servidores públicos em geral, como requisito de posse em cargo efetivo da administração pública federal, estadual ou municipal."
+  ],
+  "correta": 1,
+  "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: o condenado à pena de reclusão em regime inicial fechado será obrigatoriamente submetido à identificação do perfil genético, por ocasião do ingresso no estabelecimento prisional. A redação anterior limitava a coleta a condenados por crimes violentos graves e a certos crimes hediondos. Não alcança pessoas abordadas na rua, testemunhas, vítimas nem servidores."
+ },
+ {
+  "hash": "a37a2adc264b29ed033418bbcd127d19",
+  "alternativas": [
+   "qualquer pessoa abordada em blitz policial, ainda que sem indício de crime, para alimentação preventiva do banco nacional de perfis genéticos de identificação criminal.",
+   "testemunhas arroladas em processo penal, que devem fornecer material genético como condição para prestar depoimento perante a autoridade judiciária competente do caso.",
+   "vítimas de crimes patrimoniais sem violência, cujos perfis passam a integrar permanentemente o banco de dados destinado à identificação de autores de delitos futuros.",
+   "todos os recém-nascidos em hospitais públicos, com armazenamento compulsório do perfil genético para fins de identificação civil e criminal ao longo de toda a vida.",
+   "condenados à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional."
+  ],
+  "correta": 4,
+  "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: a identificação do perfil genético é obrigatória para o condenado à pena de reclusão em regime inicial fechado, no ingresso no estabelecimento prisional, com sigilo e finalidade restrita à identificação. A redação anterior limitava a coleta a condenados por crimes violentos graves e a certos crimes hediondos."
+ },
+ {
+  "hash": "7ae5a9401c5c2a0884df7c4fd66a7e5c",
+  "alternativas": [
+   "crimes punidos com reclusão, em regime inicial fechado, no ingresso no presídio",
+   "qualquer infração penal, inclusive contravenções e crimes culposos de menor potencial ofensivo",
+   "crimes punidos somente com detenção, ainda que cumprida em regime aberto",
+   "infrações administrativas de trânsito que resultem em suspensão do direito de dirigir do condutor",
+   "crimes tributários e financeiros, por envolverem movimentação de valores em contas bancárias"
+  ],
+  "correta": 0,
+  "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: a coleta é obrigatória para o condenado à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional. Não alcança contravenções nem infrações administrativas, que não geram pena de reclusão."
+ },
+ {
+  "hash": "d9e097261f22ac39b93e5b3ab74bb8d7",
+  "alternativas": [
+   "identificação do perfil genético, mediante extração de DNA por técnica adequada e indolor.",
+   "identificação por tatuagem, para marcar o condenado e facilitar a sua localização.",
+   "lobotomia, como medida terapêutica e de segurança de caráter obrigatório e permanente.",
+   "esterilização cirúrgica, como medida de prevenção da reincidência delitiva no futuro.",
+   "monitoração por radiofrequência, sempre aplicada ao regime fechado, em substituição ao DNA."
+  ],
+  "correta": 0,
+  "explicacao": "LEP, art. 9º-A: a identificação do perfil genético se faz por extração de DNA, por técnica adequada e indolor. Desde a Lei nº 15.295/2025 ela alcança todo condenado à pena de reclusão em regime inicial fechado (antes, apenas os condenados por crimes violentos graves e certos hediondos)."
+ },
+ {
+  "hash": "afe68370be70d164da45c995d9488eaa",
+  "alternativas": [
+   "apenas a morte da mulher ocorrida na residência da vítima, durante o período noturno.",
+   "violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher.",
+   "a morte de qualquer mulher, por motivo qualquer, ainda que não relacionado à condição feminina.",
+   "exclusivamente a morte da mulher em contexto de relação de trabalho ou de prestação de serviços.",
+   "somente a morte da mulher por seu cônjuge ou companheiro, com prévia prática de violência."
+  ],
+  "correta": 1,
+  "explicacao": "O feminicídio exige razões da condição do sexo feminino, que incluem violência doméstica e familiar e menosprezo ou discriminação à condição de mulher. Atenção: desde a Lei nº 14.994/2024 ele deixou de ser qualificadora do art. 121, § 2º, VI, e passou a ser crime autônomo (CP, art. 121-A)."
+ },
+ {
+  "hash": "9f5547c5ed721042ea5dc82ff6a4b2ac",
+  "alternativas": [
+   "declarou a política constitucional e admitiu a heteroidentificação complementar à autodeclaração.",
+   "estendeu a reserva automaticamente a todos os Estados, sem necessidade de lei estadual própria.",
+   "declarou a reserva inconstitucional, por violar o princípio da igualdade entre os candidatos ao cargo.",
+   "limitou a reserva às carreiras jurídicas, por serem as de maior desigualdade racial no país.",
+   "declarou a reserva constitucional, mas vedou qualquer verificação da autodeclaração pela administração."
+  ],
+  "correta": 0,
+  "explicacao": "Na ADC 41, o STF julgou constitucional a reserva de vagas da Lei nº 12.990/2014 e admitiu a heteroidentificação como complemento da autodeclaração, com respeito à dignidade e ao contraditório. Atenção: a Lei nº 12.990/2014 foi revogada pela Lei nº 15.142/2025, que passou a reservar 30% das vagas a pessoas pretas e pardas, indígenas e quilombolas."
+ },
+ {
+  "hash": "557d8d39fa18d91a48b5ec6f0d841a5e",
+  "alternativas": [
+   "apenas infração administrativa gravíssima, punida com multa e remoção do veículo, sem qualquer consequência penal para o autor.",
+   "contravenção de falsidade documental, ainda que o sinal identificador seja o principal meio de individualização do veículo automotor.",
+   "crime previsto no art. 311 do Código Penal, punido com reclusão e multa.",
+   "conduta atípica se o veículo for próprio, pois o proprietário pode alterar livremente sinais identificadores do seu bem móvel.",
+   "crime apenas quando praticado por servidor público do órgão de trânsito, sendo atípica a conduta de particulares e oficinas mecânicas."
+  ],
+  "correta": 2,
+  "explicacao": "Código Penal, art. 311 (redação da Lei nº 14.562/2023): adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização, é crime punido com reclusão, de três a seis anos, e multa. O art. 311 do CTB trata de outra conduta: trafegar em velocidade incompatível com a segurança."
+ },
+ {
+  "hash": "51d1cc13622f541d708bf2bf3aa80113",
+  "alternativas": [
+   "torna públicos os dados genéticos, que devem ser divulgados nos sistemas de consulta de antecedentes.",
+   "só pode ser realizada depois do cumprimento integral da pena, para fins de reabilitação.",
+   "é obrigatória, por extração de DNA com técnica indolor, e os dados ficam em banco sigiloso de perfis genéticos.",
+   "é aplicável apenas aos condenados por crimes contra o patrimônio, em razão do potencial de reincidência.",
+   "depende do consentimento expresso do condenado, que pode recusar sem consequência disciplinar."
+  ],
+  "correta": 2,
+  "explicacao": "A identificação do perfil genético é feita por extração de DNA, por técnica adequada e indolor, com armazenamento em banco sigiloso. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado (antes, o critério era a natureza do crime, como o doloso com violência grave contra a pessoa)."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
