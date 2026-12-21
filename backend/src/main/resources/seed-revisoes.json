@@ -3436,6 +3436,54 @@
   "explicacao": "STJ, Súmula 608: aplica-se o Código de Defesa do Consumidor aos contratos de plano de saúde, salvo os administrados por entidades de autogestão (a Súmula 469, que tinha redação mais ampla, foi cancelada em 2018)."
  },
  {
+  "hash": "b846398177192d8dd164dfb80f97c4b9",
+  "alternativas": [
+   "contrate mais de uma apólice para o mesmo bem junto a seguradoras diferentes",
+   "transfira à seguradora os direitos contra o terceiro causador do dano indenizado, segundo a regra geral prevista para operações e atos dessa espécie no ordenamento",
+   "seja indenizado quando o sinistro decorrer de caso fortuito ou força maior",
+   "receba a indenização em dinheiro, devendo sempre aceitar a reparação do bem",
+   "receba indenização superior ao prejuízo efetivamente sofrido e ao interesse segurado"
+  ],
+  "correta": 4,
+  "explicacao": "Princípio indenitário: nos seguros de dano, os valores da garantia e da indenização não podem superar o valor do interesse segurado, ressalvadas as exceções legais (Lei 15.040/2024, art. 89; o CC, arts. 757 a 802, foi revogado por essa lei)."
+ },
+ {
+  "hash": "dae378fa164b5276b4f375bac47c95df",
+  "alternativas": [
+   "na propriedade do bem segurado, que passa definitivamente ao patrimônio da seguradora",
+   "nos direitos do segurado contra o terceiro causador do dano, até o valor indenizado",
+   "no contrato de trabalho do segurado, assumindo suas obrigações perante o empregador",
+   "em todos os créditos do segurado, mesmo sem relação com o sinistro indenizado",
+   "no direito de cancelar apólices de terceiros envolvidos no mesmo sinistro ocorrido"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 15.040/2024, art. 94: a seguradora sub-roga-se nos direitos do segurado pelas indenizações pagas nos seguros de dano, sendo ineficaz ato do segurado que diminua ou extinga a sub-rogação. A lei revogou os dispositivos do Código Civil sobre seguro."
+ },
+ {
+  "hash": "b61e81188603b33ae83d428da657403b",
+  "alternativas": [
+   "integra o espólio e responde prioritariamente pelas dívidas deixadas pelo segurado falecido",
+   "não responde pelas dívidas do segurado nem é considerado herança para todos os efeitos legais",
+   "só pode ser pago aos herdeiros necessários, vedada a indicação de outros beneficiários",
+   "é limitado ao prejuízo econômico comprovado pelos beneficiários com a morte do segurado",
+   "pode ser penhorado por credores do segurado ainda em vida, por ser direito patrimonial seu"
+  ],
+  "correta": 1,
+  "explicacao": "O capital segurado devido em razão de morte não é considerado herança para nenhum efeito (Lei 15.040/2024, art. 116, que sucedeu o art. 794 do CC) e é impenhorável (CPC, art. 833, VI)."
+ },
+ {
+  "hash": "7ca1fda54e5d3e048954ba76ffbaa199",
+  "alternativas": [
+   "a absoluta paridade de informações, vedada a contratação com base em declarações unilaterais.",
+   "a máxima reserva sobre o objeto, sendo lícito ao segurado ocultar fatos relevantes ao risco coberto, ainda que isso influa na aceitação da proposta ou na taxa do prêmio.",
+   "a mera observância das cláusulas gerais, dispensados os deveres de informação entre as partes.",
+   "a boa-fé apenas na fase de execução, ficando livre a conduta das partes na fase de formação.",
+   "a mais estrita boa-fé e veracidade, tanto a respeito do objeto como das circunstâncias e declarações a ele concernentes."
+  ],
+  "correta": 4,
+  "explicacao": "No contrato de seguro, a boa-fé rege a formação e a execução: os intervenientes devem agir com lealdade e boa-fé e prestar informações completas e verídicas (Lei 15.040/2024, arts. 37 e 56). A lei revogou os arts. 757 a 802 do Código Civil, cuja redação do art. 765 falava na \"mais estrita boa-fé e veracidade\"."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
