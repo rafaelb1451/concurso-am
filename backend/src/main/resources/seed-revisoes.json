@@ -3412,6 +3412,54 @@
   "explicacao": "Lei 7.783/1989, art. 4º, § 2º: na falta de entidade sindical, a assembleia geral dos trabalhadores interessados deliberará sobre a paralisação, constituindo comissão de negociação (e o art. 5º atribui a essa comissão a representação nas negociações e perante a Justiça do Trabalho). O art. 3º, parágrafo único, trata do aviso de 48 horas ao empregador."
  },
  {
+  "hash": "a89f61dce7006917d10d332a9c445e35",
+  "alternativas": [
+   "a associação autora sempre antecipa custas e honorários periciais, como nas ações comuns",
+   "o Ministério Público, vencido, é condenado em honorários advocatícios em favor do réu, salvo má-fé, sem que caiba ao intérprete qualquer margem de ponderação ou flexibilização, por força de disposição expressa e cogente, insuscetível de afastamento pelas partes",
+   "não haverá adiantamento de custas, emolumentos, honorários periciais ou outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé",
+   "o réu vencido nunca paga honorários, por se tratar de ação de interesse público",
+   "a isenção de custas alcança apenas o Ministério Público, não as associações legitimadas"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 7.347/1985, art. 18: na ação civil pública não há adiantamento de custas, emolumentos, honorários periciais e outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé (caso em que responde, com os diretores responsáveis, pelo décuplo das custas, sem prejuízo da responsabilidade por perdas e danos). A isenção não se limita ao Ministério Público: alcança também a associação autora."
+ },
+ {
+  "hash": "94a6b3342cc7690022b8ba6fc7fd39c2",
+  "alternativas": [
+   "restrito a danos ambientais e consumeristas, excluídos patrimônio histórico",
+   "exemplificativo, admitindo proteção de outros interesses difusos ou coletivos lesados",
+   "aplicável apenas a interesses individuais homogêneos",
+   "aplicável apenas a interesses individuais homogêneos, sem alcance sobre direitos difusos ou coletivos em sentido estrito tutelados pelo ordenamento jurídico brasileiro contemporâneo em ações civis públicas propostas por legitimados concorrentes previstos em lei especial vigente",
+   "taxativo e fechado, vedada ACP para qualquer interesse não enumerado expressamente nos incisos do art. 1º da lei da ação"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 7.347/1985, art. 1º, IV: a ação civil pública também protege \"qualquer outro interesse difuso ou coletivo\"; por isso o rol do art. 1º é exemplificativo (meio ambiente, consumidor, bens de valor artístico, estético, histórico, turístico e paisagístico, ordem econômica, ordem urbanística, honra e dignidade de grupos raciais, étnicos ou religiosos, patrimônio público e social). Não se limita a danos ambientais e de consumo."
+ },
+ {
+  "hash": "7370512749417ab9f89b3ac998233c0d",
+  "alternativas": [
+   "apenas individualmente, vedada qualquer forma de tutela coletiva de dados.",
+   "individual ou coletivamente, na forma da legislação pertinente, inclusive por meio de ação coletiva proposta por legitimados do microssistema de tutela coletiva.",
+   "somente por processo administrativo perante a autoridade nacional de dados.",
+   "exclusivamente por ação penal pública incondicionada do Ministério Público.",
+   "apenas por reclamação individual perante o controlador dos dados pessoais."
+  ],
+  "correta": 1,
+  "explicacao": "LGPD, art. 22: a defesa dos interesses e dos direitos dos titulares de dados poderá ser exercida em juízo, individual ou coletivamente, na forma da legislação pertinente (microssistema de tutela coletiva); o art. 42, § 3º, reforça a ação coletiva de reparação por danos. Não se limita à via administrativa nem à ação penal."
+ },
+ {
+  "hash": "c847584d7bebb71bd8677de2d23a7850",
+  "alternativas": [
+   "locação de imóvel urbano.",
+   "plano de saúde.",
+   "concessão de benefício previdenciário público.",
+   "compra e venda entre empresários para revenda.",
+   "trabalho com carteira assinada."
+  ],
+  "correta": 1,
+  "explicacao": "STJ, Súmula 608: aplica-se o Código de Defesa do Consumidor aos contratos de plano de saúde, salvo os administrados por entidades de autogestão (a Súmula 469, que tinha redação mais ampla, foi cancelada em 2018)."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
