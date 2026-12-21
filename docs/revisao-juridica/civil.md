@@ -14,8 +14,8 @@ alternativas não mudaram. `seed-extra.json` e `desativar.json` não foram edita
 ## Como foi conferido (limites)
 
 A conferência foi feita **de memória jurídica do revisor**, sem cotejar o texto em fonte oficial
-(Planalto/STF/STJ/TST). A única consulta externa foi uma busca web sobre o percentual do PNAE
-(Lei 15.226/2025). "Sem erro encontrado" não é o mesmo que "conferido na fonte". Antes de tratar como
+(Planalto/STF/STJ/TST). As consultas externas foram duas: uma busca web sobre o percentual do PNAE
+(Lei 15.226/2025) e o texto da [EC 131/2023 no Planalto](https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm), que confirma as quatro desativações de nacionalidade. "Sem erro encontrado" não é o mesmo que "conferido na fonte". Antes de tratar como
 definitivo, vale checar em fonte oficial principalmente as desativações por norma que mudou.
 
 | Matéria | Novas ativas | Lidas com alternativas e explicação¹ | Lidas só enunciado + correta¹ | Só varredura automática² |
