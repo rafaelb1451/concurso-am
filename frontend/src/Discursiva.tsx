@@ -113,9 +113,8 @@ export default function Discursiva({ onConhecerPlus }: { onConhecerPlus?: () => 
               <button
                 key={c.certame}
                 type="button"
-                className="qb-chip"
+                className={`qb-chip px-3 py-1.5 ${c.certame === certame ? 'bg-brand-700 text-white' : 'bg-ink-100 text-ink-700'}`}
                 aria-pressed={c.certame === certame}
-                data-active={c.certame === certame}
                 onClick={() => setCertame(c.certame)}
               >
                 {c.certame} · {c.temas}
@@ -136,7 +135,7 @@ export default function Discursiva({ onConhecerPlus }: { onConhecerPlus?: () => 
                 <li key={t.id}>
                   <Card padded className="flex h-full flex-col gap-2">
                     <div className="flex flex-wrap items-center gap-2 text-xs text-ink-500">
-                      <span className="qb-chip">{rotuloTipoTema(t.tipo)}</span>
+                      <span className="qb-chip bg-brand-50 text-brand-800">{rotuloTipoTema(t.tipo)}</span>
                       {t.formacao ? <span>{ROTULO_FORMACAO[t.formacao] ?? t.formacao}</span> : null}
                       <span>
                         até {t.limiteLinhas} linhas · {t.pontuacaoMaxima} pontos
@@ -441,7 +440,7 @@ function Resultado({
             <ul className="space-y-3">
               {criterios.map((c) => (
                 <li key={c.id} className="rounded-lg border border-ink-200 p-3">
-                  <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
                     <div className="min-w-0 flex-1">
                       <p className="text-sm font-semibold text-ink-900">{c.nome}</p>
                       <p className="mt-1 text-sm text-ink-600">{c.descricao}</p>
