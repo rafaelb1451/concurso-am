@@ -3102,18 +3102,6 @@
   "explicacao": "CF, art. 125, §§ 4º e 5º: à Justiça Militar estadual compete julgar os policiais e bombeiros militares nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares. O juiz de direito do juízo militar julga, singularmente, os crimes militares cometidos contra civis e essas ações; os demais crimes militares são julgados pelo Conselho de Justiça, sob a presidência do juiz de direito. Civil não é julgado na Justiça Militar estadual, e os crimes dolosos contra a vida de civil cometidos por militar estadual vão ao Tribunal do Júri."
  },
  {
-  "hash": "c717c0fcf1b807beb20cc26ad53b0c6e",
-  "alternativas": [
-   "abuso de autoridade (Lei nº 13.869/2019), crime da lei penal comum aplicável como militar por extensão nas condições do art. 9º do CPM.",
-   "exercício regular de direito, pois militar em função pode empregar qualquer violência contra pessoa já detida.",
-   "legítima defesa presumida, ainda que não exista agressão injusta atual ou iminente por parte do preso.",
-   "desacato, porque a violência foi dirigida contra civil e não contra superior hierárquico do agente militar.",
-   "crime impossível, já que pessoa presa não pode ser vítima de violência juridicamente relevante no Brasil."
-  ],
-  "correta": 0,
-  "explicacao": "A violência arbitrária (CP, art. 322) foi revogada pela Lei nº 13.869/2019 (Lei de Abuso de Autoridade, art. 44), que passou a tipificar a conduta, por exemplo no art. 13 (constranger preso, mediante violência ou grave ameaça) e no art. 15-A, sem prejuízo da pena da lesão. Pode ser crime militar por extensão se presentes as condições do art. 9º, II, do CPM (Lei nº 13.491/2017). Não há exercício regular de direito nem legítima defesa sem agressão injusta, o desacato tem outro objeto e a pessoa presa pode ser vítima."
- },
- {
   "hash": "ddeb8f91d7c9efdb0317da00cd4e8d12",
   "alternativas": [
    "apenas reclusão e detenção, idênticas ao Código Penal comum, sem qualquer pena especificamente militar prevista no diploma castrense",
@@ -3568,6 +3556,150 @@
   ],
   "correta": 2,
   "explicacao": "A identificação do perfil genético é feita por extração de DNA, por técnica adequada e indolor, com armazenamento em banco sigiloso. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado (antes, o critério era a natureza do crime, como o doloso com violência grave contra a pessoa)."
+ },
+ {
+  "hash": "a3264767ee2a06d77829a035a3224c03",
+  "alternativas": [
+   "morte, reclusão, detenção, multa, prestação de serviços à comunidade e limitação de fim de semana, sem outras modalidades.",
+   "reclusão, detenção, advertência, repreensão, detenção disciplinar e licenciamento a bem da disciplina, todas como penas principais.",
+   "morte, reclusão, detenção, prisão e impedimento, sem outras modalidades.",
+   "prisão, impedimento, perda do posto e da patente, exclusão das Forças Armadas e suspensão dos direitos políticos, sem distinção.",
+   "reforma, multa, interdição temporária de direitos, perda de bens e valores e recolhimento domiciliar monitorado eletronicamente."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento. A suspensão do exercício do posto e a reforma (antigas alíneas f e g) foram revogadas. Perda do posto, exclusão das Forças Armadas e suspensão dos direitos políticos são penas acessórias (art. 98)."
+ },
+ {
+  "hash": "d2c5f3d8196392f2249ee4f9463de08f",
+  "alternativas": [
+   "a reclusão, que é pena principal e privativa de liberdade.",
+   "a perda de posto e patente, que é pena acessória.",
+   "o impedimento, que é pena principal aplicável à insubmissão.",
+   "a prisão, que também integra o rol das penas principais.",
+   "a detenção, que também é pena principal privativa de liberdade."
+  ],
+  "correta": 1,
+  "explicacao": "O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento (a suspensão do exercício do posto e a reforma foram revogadas). A perda de posto e patente é pena acessória (art. 98)."
+ },
+ {
+  "hash": "ae80268c534f5a4d5bb31db41957ebf0",
+  "alternativas": [
+   "o CPM não prevê, como penas principais autônomas, as penas restritivas de direitos do Código Penal comum.",
+   "prestação de serviços à comunidade é pena principal do CPM desde a sua redação original, em 1969.",
+   "a pena de multa é a pena principal mais aplicada aos crimes militares próprios previstos no CPM vigente.",
+   "a Lei 14.688/2023 introduziu todas as penas restritivas de direitos do CP como penas principais do CPM.",
+   "impedimento e reforma foram revogados, restando apenas reclusão e detenção como penas principais militares."
+  ],
+  "correta": 0,
+  "explicacao": "As penas principais do CPM são morte, reclusão, detenção, prisão e impedimento (art. 55, na redação da Lei nº 14.688/2023, que revogou a suspensão do exercício do posto e a reforma). Não há penas restritivas de direitos nem multa como pena principal autônoma, e o impedimento não foi revogado."
+ },
+ {
+  "hash": "4e178c87125d94f5e83e9cb6176fe878",
+  "alternativas": [
+   "prisão perpétua, aplicável a crimes militares de maior gravidade em tempo de paz",
+   "trabalho forçado em obras públicas sem remuneração ou limite de jornada diária",
+   "banimento do território nacional por prazo indeterminado após cumprimento da pena, usualmente",
+   "exclusão das Forças Armadas, aplicável à praça nas hipóteses previstas em lei",
+   "confisco geral de todos os bens do condenado e de seus familiares diretos"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 98 do CPM lista as penas acessórias, entre elas a exclusão das Forças Armadas, a perda de posto e patente, a indignidade para o oficialato e a suspensão dos direitos políticos. Não há prisão perpétua, trabalho forçado, banimento nem confisco geral."
+ },
+ {
+  "hash": "6655447c7aeed5469c759b9e593c1e1b",
+  "alternativas": [
+   "apenas transgressão disciplinar, pois preso militar não pode cometer crime em custódia, em regra",
+   "crime de evasão de preso, sem prejuízo da pena correspondente à violência",
+   "crime de deserção, ainda que não se ausente da unidade por mais de oito dias",
+   "crime de motim, por desobedecer coletivamente às ordens da autoridade custodiante, usualmente",
+   "nenhum crime, pois a fuga é sempre exercício regular de direito do preso militar"
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 180: evadir-se, ou tentar evadir-se, o preso ou internado usando violência contra a pessoa, com pena de detenção de um a dois anos, além da correspondente à violência. A fuga de preso do art. 178 é outra figura, a de quem promove ou facilita a fuga."
+ },
+ {
+  "hash": "7a9a42c66eefda94c3ff90cc76717682",
+  "alternativas": [
+   "reduzir automaticamente a pena à metade em todos os casos julgados",
+   "transformar o crime doloso em crime culposo de menor gravidade penal, usualmente",
+   "agravar a pena por demonstrar desconhecimento da disciplina militar",
+   "permitir a atenuação ou substituição da pena, salvo em crime contra o dever militar",
+   "extinguir apenas a responsabilidade civil, mantida integralmente a penal, em regra"
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 35: se o agente supõe lícito o fato por ignorância ou erro de interpretação da lei, escusáveis, a pena pode ser atenuada ou substituída por outra menos grave, salvo em crime que atente contra o dever militar. Diferente do art. 21 do Código Penal, não há isenção de pena."
+ },
+ {
+  "hash": "4d99d76ae203109626ae361b542eb81c",
+  "alternativas": [
+   "condenação integral, pois o desconhecimento da lei é sempre inescusável e nunca produz qualquer efeito penal.",
+   "absolvição por atipicidade, porque o erro sobre a ilicitude elimina o dolo em qualquer hipótese imaginável.",
+   "atenuação da pena ou substituição por outra menos grave, salvo em crime contra o dever militar.",
+   "diminuição obrigatória de metade da pena, seja o erro evitável ou inevitável nas circunstâncias do caso.",
+   "reconhecimento de crime impossível, já que quem erra sobre a proibição não pode consumar crime algum."
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 35: o erro de direito escusável permite atenuar a pena ou substituí-la por outra menos grave, salvo em crime que atente contra o dever militar. O CPM não isenta de pena, ao contrário do art. 21 do Código Penal comum."
+ },
+ {
+  "hash": "c474711627ed976412c7ad6896414278",
+  "alternativas": [
+   "furto simples, pois subtrai coisa alheia móvel sem consentimento do proprietário",
+   "peculato, por se apropriar de bem de que tem a posse em razão do cargo",
+   "roubo, por empregar violência ou grave ameaça contra a vítima do crime",
+   "estelionato, por induzir a vítima em erro mediante artifício ou ardil fraudulento",
+   "receptação, por adquirir coisa que sabe ser produto de crime anterior"
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 303: apropriar-se de dinheiro, valor ou bem móvel, público ou particular, de que tem a posse ou detenção em razão do cargo ou comissão é peculato, com pena de reclusão de três a quinze anos. Não há subtração, violência nem fraude."
+ },
+ {
+  "hash": "c31b84f433966acbdfeedddb81e8fee0",
+  "alternativas": [
+   "dois anos, como na redação anterior do Código Penal Militar",
+   "quatro anos, prazo reservado a crimes punidos com reforma do militar",
+   "três anos, quando o máximo da pena é inferior a um ano",
+   "um ano, correspondente exatamente ao máximo da pena cominada",
+   "oito anos, prazo geral aplicável a qualquer crime militar de tempo de paz"
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 125, VII, na redação da Lei nº 14.688/2023: a prescrição ocorre em três anos se o máximo da pena é inferior a um ano. Se o máximo for igual a um ano, o prazo é de quatro anos (inciso VI)."
+ },
+ {
+  "hash": "94fe2067a9a955b92fe060cf660ea71d",
+  "alternativas": [
+   "homicídio qualificado em concurso material com furto, pois não existe figura de roubo seguido de morte no Brasil.",
+   "lesão corporal seguida de morte, ainda que a morte tenha sido dolosamente causada para subtrair os valores.",
+   "roubo simples, sendo a morte mero resultado culposo irrelevante para a classificação do crime patrimonial.",
+   "crime militar próprio de homicídio apenas, afastada qualquer tipificação patrimonial do fato praticado.",
+   "latrocínio, previsto no art. 242, § 3º, do CPM, com pena de reclusão."
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 242, § 3º: se, para praticar o roubo ou assegurar a impunidade ou a detenção da coisa, o agente ocasiona dolosamente a morte de alguém, a pena é de reclusão de quinze a trinta anos, ainda que a lesão patrimonial não se consume. O próprio CPM prevê a figura."
+ },
+ {
+  "hash": "a873ac843c6f8a39383fc203465af246",
+  "alternativas": [
+   "nenhum crime, porque militar em serviço está imune às normas de trânsito em qualquer circunstância.",
+   "apenas embriaguez em serviço do CPM, sendo vedada qualquer outra tipificação penal do mesmo fato.",
+   "homicídio culposo consumado, ainda que não tenha ocorrido morte nem lesão de qualquer pessoa.",
+   "embriaguez ao volante do art. 279 do CPM (veículo sob administração militar).",
+   "deserção, pois conduzir viatura embriagado equivale juridicamente a ausentar-se da unidade militar."
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 279: dirigir veículo motorizado, sob administração militar, na via pública, em estado de embriaguez, com detenção de três meses a um ano. A norma militar especial alcança a viatura oficial, além da repercussão disciplinar."
+ },
+ {
+  "hash": "8e160792775d2a3be751bdf73dc64b05",
+  "alternativas": [
+   "prevaricação em qualquer hipótese, ainda que não haja interesse pessoal ou sentimento na omissão praticada.",
+   "omissão de notificação de doença, crime do médico militar previsto no CPM.",
+   "falsidade ideológica, porque não notificar equivale a inserir declaração falsa em documento público oficial.",
+   "crime impossível, já que doenças de notificação compulsória não interessam à saúde pública brasileira atual.",
+   "nenhum crime, pois o sigilo médico impede absolutamente qualquer notificação compulsória prevista em lei."
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 297: deixar o médico militar, no exercício da função, de denunciar à autoridade pública doença cuja notificação é compulsória, com detenção de seis meses a dois anos. O CPM tem tipo próprio, semelhante ao art. 269 do Código Penal."
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
