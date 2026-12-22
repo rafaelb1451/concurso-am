@@ -203,21 +203,32 @@ Foram olhados 717 suspeitos (enunciado, marcada e a concorrente, cortados) e 165
 incluída na desativação porque `rev-jur-penal-01.json` a revisa (mudou a alternativa 0 e a explicação, mas o gabarito
 continua na 1). Retirar essa revisão e desativar.
 
-**Desativações desta rodada (20):**
+**Desativações desta rodada (24):**
 - e31201, e31204, e31205, e31207, e31208, e31209, e31210, e31211, e31212, e31213, e31214, e31216, e31218, e31221, e31224, e31225: Bloco de conhecimentos pedagógicos com alternativas trocadas: a marcada responde a outra questão.
 - e31153: A alternativa marcada traz as finalidades da educação; a pergunta é a faixa etária da educação obrigatória (4 a 17), que não aparece certa em nenhuma.
 - e21943: A LDB, art. 47, § 3º, exige frequência na educação superior sem fixar percentual; o 75% atribuído ao dispositivo não existe.
 - e18405: Duas corretas: as alternativas 2 e 4 dizem que não há condenação automática da associação.
 - e18370: Gabarito errado: o regime protege contra coisa julgada material por falta de provas (alternativa 0, CDC, art. 103).
+- e18202: enunciado diz que a DRU alcança impostos; o art. 76 do ADCT (EC 135/2024) não os inclui
+- e20431: enunciado aplica o art. 167-A da CF à União; o dispositivo alcança só Estados, DF e Municípios
+- e20456: atribui à Lei 11.803/2008 a remuneração da Conta Única pela Selic, que essa lei não estabelece
+- e20475: gabarito sem base: o art. 218, §5º, da CF não fixa limite de 0,5%
 
-**Correções desta rodada (0, em `rev-jur-publico-02.json`):**
-nenhuma até aqui.
+**Correções desta rodada (8, em `rev-jur-publico-02.json`):**
+- e15885: a correta citava o limite de pessoal do art. 169, que não está entre as ressalvas do art. 160
+- e17052: a correta incluía o mínimo de educação, que o art. 160 não prevê
+- e19341: a correta afirmava que não houve prorrogação posterior
+- e19310: a correta citava os incisos I a III do art. 198, §2º
+- e18171: explicação atribuía à CF as vedações da LRF
+- e14602: faltava o adicional de setembro (EC 112/2021)
+- e15881: faltava o adicional de setembro (EC 112/2021)
+- e20441: a correta exigia audiência do Ministério Público, que o §6º não prevê
 
 **Leitura com todas as alternativas inteiras** (ativas do escopo, sem as desativadas):
 
 | Matéria | Ativas | Inteiras | Faltam |
 |---|---|---|---|
-| Direito Financeiro | 572 | 0 | 572 |
+| Direito Financeiro | 572 | 360 | 212 |
 | Administração Financeira e Orçamentária | 562 | 0 | 562 |
 | Legislação do SUS | 518 | 0 | 518 |
 | Direito Assistencial | 502 | 0 | 502 |
@@ -228,7 +239,7 @@ nenhuma até aqui.
 | Controle Interno e Auditoria | 239 | 0 | 239 |
 | Legislação Institucional | 146 | 146 | 0 |
 | Direito Eleitoral | 120 | 120 | 0 |
-| **Total** | **4314** | **544** | **3770** |
+| **Total** | **4314** | **904** | **3410** |
 
 As que faltam foram lidas só com distratores cortados (primeira rodada). Ids em
 [publico-nao-verificadas.json](publico-nao-verificadas.json).
