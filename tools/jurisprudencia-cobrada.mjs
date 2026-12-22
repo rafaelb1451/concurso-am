@@ -23,8 +23,15 @@ export function anoDe(registro) {
   return m ? Number(m[0]) : null
 }
 
+/**
+ * Vigentes no tribunal, mas com regra que a lei atual já mudou: fora da consulta e dos cards do aluno.
+ * STJ 39: prescrição de 20 anos, prazo do Código Civil de 1916.
+ */
+const DEFASADAS = new Set(['STJ|sumula|39'])
+
 export function maisCobrada(registro) {
   if (!vigente(registro)) return false
+  if (DEFASADAS.has(`${registro.tribunal}|${registro.tipo}|${registro.numeroTema}`)) return false
   if (registro.tipo === 'sumula' || registro.tipo === 'sumula_vinculante') return true
   return registro.tipo.startsWith('tese_re') && NUCLEO.test(registro.materia ?? '')
 }
