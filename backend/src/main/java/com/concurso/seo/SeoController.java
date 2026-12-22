@@ -505,6 +505,9 @@ public class SeoController {
                 .append(" costuma cobrar</h2><p>").append(h(t)).append("</p>"));
         corpo.append("<p>Os números de questões abaixo são as do banco do QB Concurso, e servem para mostrar o "
                 + "que a banca mais repete. As situações e datas do concurso mudam: confirme no edital oficial.</p>");
+        // uma contagem so': seo.materia(slug) refaz a do banco inteiro a cada chamada
+        java.util.Set<String> comPagina = new java.util.HashSet<>();
+        seo.materias().forEach(pagina -> comPagina.add(pagina.slug()));
         int secao = 0;
         for (var m : d.materias()) {
             if (secao++ == 3) {
@@ -512,7 +515,7 @@ public class SeoController {
             }
             corpo.append("<h2>");
             String slugMateria = Slug.de(m.materia());
-            if (seo.materia(slugMateria).isPresent()) {
+            if (comPagina.contains(slugMateria)) {
                 corpo.append("<a href=\"/materias/").append(h(slugMateria)).append("\">").append(h(m.materia())).append("</a>");
             } else {
                 corpo.append(h(m.materia()));

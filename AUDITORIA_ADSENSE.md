@@ -176,6 +176,9 @@ Produção: 234 endereços no sitemap e 243 com os links internos, todos com 200
 nenhum `noindex` no sitemap. Corrigido no código (vale depois do deploy): JSON-LD inválido nas páginas de material,
 404 em endereço com barra no fim e `/favicon.ico` ausente.
 
-**Pendente:** a home não traz a meta `google-adsense-account`, porque a variável `VITE_ADSENSE_PUBLISHER_ID` não existe
-no GitHub (Settings → Secrets and variables → Actions → Variables). O `401` de `/api/usuario` no console da home é
-esperado: é assim que o app descobre que o visitante não está logado.
+Conferido em produção depois do deploy: 249 endereços, todos 200; JSON-LD válido e meta `google-adsense-account` presente
+(a variável `VITE_ADSENSE_PUBLISHER_ID` foi criada no GitHub). O `401` de `/api/usuario` no console da home é esperado:
+é assim que o app descobre que o visitante não está logado.
+
+As páginas de edital levavam de 3 a 9 s com o banco ampliado (contagem do banco refeita por matéria e assuntos
+normalizados por material). Corrigido em `SeoController.edital`, `EditalService` e `MaterialPdfService`.

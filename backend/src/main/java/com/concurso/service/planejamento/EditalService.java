@@ -218,6 +218,10 @@ public class EditalService {
                 estudadosTotal, percentual(estudadosTotal, lista.size()), materias, planoAtivo);
     }
 
+    private record Contagem(String getMateria, String getAssunto, long getTotal)
+            implements QuestionRepository.TopicCount {
+    }
+
     /** Liga cada material do certame aos topicos que ele cobre (por assunto) ou a materia inteira. */
     private void ligarMateriais(String certame, Map<String, List<MaterialLink>> porChave,
                                 Map<String, List<MaterialLink>> porMateria) {
@@ -225,7 +229,10 @@ public class EditalService {
         if (doCertame.isEmpty()) {
             return;
         }
-        List<QuestionRepository.TopicCount> todos = questoes.findTopicCounts(null, null);
+        // copia simples: a projecao do Spring Data e' um proxy, lento para ler milhares de vezes por material
+        List<QuestionRepository.TopicCount> todos = questoes.findTopicCounts(null, null).stream()
+                .<QuestionRepository.TopicCount>map(t -> new Contagem(t.getMateria(), t.getAssunto(), t.getTotal()))
+                .toList();
         for (MaterialEstudo m : doCertame) {
             MaterialLink link = new MaterialLink(m.getSlug(), m.getTitulo());
             for (MaterialPdfService.Topico t : materialPdf.topicosCobertos(m, todos)) {
