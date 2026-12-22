@@ -5825,6 +5825,42 @@
   "explicacao": "O contribuinte individual e o facultativo recolhem até o dia 15 do mês seguinte ao da competência (art. 30, II). O dia 20 é o prazo da empresa e, desde a Lei nº 14.438/2022, também o do empregador doméstico."
  },
  {
+  "hash": "710866161577e5a3c4527c87cc55f448",
+  "alternativas": [
+   "divergência pontual do parlamentar com a decisão de um líder de bancada.",
+   "mudança substancial ou desvio reiterado do programa partidário.",
+   "vontade do Presidente da Casa Legislativa, em acordo político interno.",
+   "simples conveniência eleitoral do parlamentar, para melhorar suas chances.",
+   "aliança do partido, para a eleição seguinte, com o governo estadual."
+  ],
+  "correta": 1,
+  "explicacao": "Para o detentor de mandato proporcional, a Lei nº 9.096/1995, art. 22-A, considera justa causa somente a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido na janela de trinta dias anterior ao prazo de filiação. A Constituição admite ainda a anuência do partido (art. 17, § 6º)."
+ },
+ {
+  "hash": "a7e9d6cc2d18f40142e35dc676dc7bb3",
+  "alternativas": [
+   "a devolução dos valores irregulares, acrescida de multa de até 20%.",
+   "a proibição de participar de qualquer eleição futura, por prazo indeterminado.",
+   "a prisão dos dirigentes partidários pela autoridade policial competente da União.",
+   "a perda dos mandatos de todos os parlamentares eleitos pela legenda no pleito.",
+   "a extinção automática do partido político, de pleno direito, por decisão do TSE."
+  ],
+  "correta": 0,
+  "explicacao": "A desaprovação das contas do partido implica exclusivamente a devolução da importância irregular, acrescida de multa de até 20% (Lei nº 9.096/1995, art. 37). A suspensão de cotas do Fundo Partidário decorre da falta de prestação de contas (art. 37-A)."
+ },
+ {
+  "hash": "4adfbf1a98ddf64480977f025d4c2bae",
+  "alternativas": [
+   "dez por cento do quociente eleitoral.",
+   "cinquenta por cento dos votos válidos obtidos em toda a circunscrição eleitoral.",
+   "um por cento do eleitorado inscrito na seção eleitoral em que o candidato votou.",
+   "cem por cento do quociente eleitoral, sem exceção alguma prevista em lei.",
+   "dois terços do quociente partidário alcançado pela legenda na zona em que votou."
+  ],
+  "correta": 0,
+  "explicacao": "O candidato precisa ter votação nominal de pelo menos 10% do quociente eleitoral para ocupar as vagas obtidas pelo quociente partidário (Código Eleitoral, art. 108). Na distribuição das sobras há regras próprias, e o STF (ADI 7228) permitiu que todos os partidos participem da última fase."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

@@ -338,5 +338,23 @@
  {
   "id": "e29960",
   "explicacao": "O contribuinte individual e o facultativo recolhem até o dia 15 do mês seguinte ao da competência (art. 30, II). O dia 20 é o prazo da empresa e, desde a Lei nº 14.438/2022, também o do empregador doméstico."
+ },
+ {
+  "id": "e26758",
+  "explicacao": "Para o detentor de mandato proporcional, a Lei nº 9.096/1995, art. 22-A, considera justa causa somente a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido na janela de trinta dias anterior ao prazo de filiação. A Constituição admite ainda a anuência do partido (art. 17, § 6º)."
+ },
+ {
+  "id": "e26781",
+  "alt": {
+   "0": "a devolução dos valores irregulares, acrescida de multa de até 20%."
+  },
+  "explicacao": "A desaprovação das contas do partido implica exclusivamente a devolução da importância irregular, acrescida de multa de até 20% (Lei nº 9.096/1995, art. 37). A suspensão de cotas do Fundo Partidário decorre da falta de prestação de contas (art. 37-A)."
+ },
+ {
+  "id": "e26816",
+  "alt": {
+   "0": "dez por cento do quociente eleitoral."
+  },
+  "explicacao": "O candidato precisa ter votação nominal de pelo menos 10% do quociente eleitoral para ocupar as vagas obtidas pelo quociente partidário (Código Eleitoral, art. 108). Na distribuição das sobras há regras próprias, e o STF (ADI 7228) permitiu que todos os partidos participem da última fase."
  }
 ]
