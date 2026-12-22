@@ -3822,18 +3822,6 @@
   "explicacao": "Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º)."
  },
  {
-  "hash": "61a2280c6f9cf11138682a716449417f",
-  "alternativas": [
-   "danificar acidentalmente equipamento durante instrução regular devidamente autorizada, segundo o entendimento predominante",
-   "descumprir horário de expediente por atraso injustificado do militar de serviço",
-   "criticar publicamente decisão administrativa do comandante da organização militar",
-   "extraviar documento comum de expediente sem relevância para a defesa nacional",
-   "destruir ou inutilizar instalações, materiais ou serviços com fim de prejudicar a defesa ou a segurança nacional"
-  ],
-  "correta": 4,
-  "explicacao": "A alternativa descreve a sabotagem contra a defesa nacional. O Código Penal Militar não tem crime com esse nome. No CP, art. 359-R, a sabotagem exige o fim de abolir o Estado Democrático de Direito."
- },
- {
   "hash": "abca8047b38bec528ba6c0c2a8ade9e9",
   "alternativas": [
    "for transferido de unidade por interesse do serviço, ainda que cumpra todas as condições judiciais impostas.",
@@ -3891,6 +3879,30 @@
   ],
   "correta": 3,
   "explicacao": "O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda."
+ },
+ {
+  "hash": "82388ae66850ad21eb06ee175ab1f669",
+  "alternativas": [
+   "infrações administrativas, independentemente de processo judicial e de condenação.",
+   "qualquer contravenção, mesmo que de menor potencial ofensivo e sem pena de prisão, após o trânsito em julgado.",
+   "crimes dolosos praticados com violência grave contra a pessoa, ou por crimes hediondos.",
+   "apenas crimes contra o patrimônio, sem violência ou grave ameaça à pessoa.",
+   "crimes culposos de trânsito, ainda que sem lesão corporal à vítima ou a terceiro."
+  ],
+  "correta": 2,
+  "explicacao": "A Lei nº 12.654/2012 previu a coleta para condenados por crime doloso com violência grave contra a pessoa ou por crime hediondo. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado."
+ },
+ {
+  "hash": "de73a8e41981480aea8650728c8b5a10",
+  "alternativas": [
+   "fixa a pena definitiva do acusado, em substituição à sentença do juiz competente.",
+   "impede qualquer apuração do fato, pois o indígena é sempre imune à lei penal brasileira, sem exceção para qualquer delito.",
+   "substitui a necropsia, que fica dispensada quando a vítima também for indígena.",
+   "dispensa o contraditório, porque o laudo antropológico é verdade absoluta e vinculante.",
+   "subsidia a avaliação dos costumes e da cultura do acusado e de sua compreensão do caráter ilícito do fato."
+  ],
+  "correta": 4,
+  "explicacao": "A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição."
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",

@@ -394,10 +394,6 @@
   "explicacao": "Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º)."
  },
  {
-  "id": "e17155",
-  "explicacao": "A alternativa descreve a sabotagem contra a defesa nacional. O Código Penal Militar não tem crime com esse nome. No CP, art. 359-R, a sabotagem exige o fim de abolir o Estado Democrático de Direito."
- },
- {
   "id": "e14793",
   "alt": {
    "2": "descumprir a sentença, for condenado por crime doloso ou não reparar o dano sem motivo."
@@ -427,5 +423,16 @@
    "3": "relação entre medula e córtex, sendo a medula em regra larga no animal e fina, fragmentada ou ausente no homem."
   },
   "explicacao": "O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda."
+ },
+ {
+  "id": "e25521",
+  "explicacao": "A Lei nº 12.654/2012 previu a coleta para condenados por crime doloso com violência grave contra a pessoa ou por crime hediondo. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado."
+ },
+ {
+  "id": "e29276",
+  "alt": {
+   "4": "subsidia a avaliação dos costumes e da cultura do acusado e de sua compreensão do caráter ilícito do fato."
+  },
+  "explicacao": "A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição."
  }
 ]

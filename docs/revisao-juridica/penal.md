@@ -4,22 +4,22 @@ Data: 21/12/2026. Escopo: questões autorais novas do `seed-extra.json` (índice
 
 ## Ação pendente para quem for integrar
 
-`tools/revisoes.mjs` lê só `desativar.json`. As 13 questões de `backend/revisoes/desativar-jur-penal.json` **ainda estão no ar**: é preciso juntar os ids ao `desativar.json` e rodar `node tools/revisoes.mjs montar`. O total "desativadas" que o script imprime não as inclui.
+`tools/revisoes.mjs` lê só `desativar.json`. As 14 questões de `backend/revisoes/desativar-jur-penal.json` **ainda estão no ar**: é preciso juntar os ids ao `desativar.json` e rodar `node tools/revisoes.mjs montar`. O total "desativadas" que o script imprime não as inclui.
 
 ## Totais
 
-| Matéria | Novas ativas | Lidas | Não lidas | Corrigidas | A desativar |
+| Matéria | Novas ativas | Lidas (ao menos enunciado e correta) | Não lidas | Corrigidas | A desativar |
 |---|---|---|---|---|---|
 | Criminalística | 495 | 495 | 0 | 2 | 1 |
-| Direito Penal Militar | 541 | 541 | 0 | 23 | 5 |
+| Direito Penal Militar | 541 | 541 | 0 | 22 | 6 |
 | Direito Processual Penal Militar | 508 | 508 | 0 | 8 | 2 |
 | Legislação de Trânsito | 564 | 564 | 0 | 25 | 4 |
-| Medicina Legal | 776 | 776 | 0 | 5 | 1 |
+| Medicina Legal | 776 | 776 | 0 | 7 | 1 |
 | Direitos Humanos | 360 | 360 | 0 | 2 | 0 |
 | Legislação Penal Especial | 280 | 280 | 0 | 3 | 0 |
 | Direito da Criança e do Adolescente | 99 | 99 | 0 | 0 | 0 |
 | Direito Penal e Direito Processual Penal | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **3623** | **3623** | **0** | **68** | **13** |
+| **Total** | **3623** | **3623** | **0** | **69** | **14** |
 
 ## Como foi revisado, e o limite disso
 
@@ -115,12 +115,13 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e19420 | Direito Penal Militar | alternativa E e explicação | O Código Penal Militar não tem tipo próprio de fraude processual. A inovação artificiosa é prevista no CP, art. 347, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM. | CPM sem tipo próprio; CP art. 347 |
 | e17159 | Direito Penal Militar | só explicação | Exercício arbitrário das próprias razões é crime do CP, art. 345, contra a administração da justiça. O Código Penal Militar não tem tipo próprio: a conduta só é militar por extensão, nas hipóteses do art. 9º do CPM. | CP art. 345; CPM sem tipo próprio |
 | e17154 | Direito Penal Militar | só explicação | Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º). | CPM sem tipo próprio; Lei 10.826, art. 15 de memória |
-| e17155 | Direito Penal Militar | só explicação | A alternativa descreve a sabotagem contra a defesa nacional. O Código Penal Militar não tem crime com esse nome. No CP, art. 359-R, a sabotagem exige o fim de abolir o Estado Democrático de Direito. | CP art. 359-R |
 | e14793 | Direito Processual Penal Militar | alternativa C e explicação | CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave. | CPM art. 86 |
 | e15222 | Legislação de Trânsito | só explicação | CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas. | CTB art. 148-A, § 10 |
 | e21274 | Criminalística | alternativa D e explicação |  | só leitura (digitação) |
 | e19937 | Medicina Legal | alternativa D e explicação | Na distinção mais usada, eletroplessão é o conjunto dos efeitos da eletricidade artificial, fatais ou não, e eletrocussão designa a morte por ela causada (ou a execução em cadeira elétrica). Fulminação e fulguração referem-se à eletricidade natural (raio). | só leitura (doutrina, sem fonte aberta) |
 | e21033 | Medicina Legal | alternativa D e explicação | O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda. | só leitura (doutrina, sem fonte aberta) |
+| e25521 | Medicina Legal | só explicação | A Lei nº 12.654/2012 previu a coleta para condenados por crime doloso com violência grave contra a pessoa ou por crime hediondo. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado. | LEP art. 9º-A |
+| e29276 | Medicina Legal | alternativa E e explicação | A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição. | Res. CNJ 287/2019 e CF art. 231, de memória |
 
 ## A desativar (`backend/revisoes/desativar-jur-penal.json`)
 
@@ -139,13 +140,14 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e14104 | Direito Penal Militar | prova de 2022 superada: o art. 174 do CPM passou a cominar detenção de um a dois anos (e a pena de suspensão do posto foi revogada) pela Lei nº 14.688/2023 |
 | e27099 | Direito Penal Militar | o enunciado atribui ao CPM o crime genérico de omissão de socorro, que ele não tem: o art. 201 só trata do comandante que não socorre navio ou aeronave |
 | e20172 | Criminalística | o enunciado pergunta sobre pelo sem raiz e as alternativas são sobre tafonomia: nenhuma responde |
+| e17155 | Direito Penal Militar | pergunta a sabotagem como crime militar: o CPM não tem esse tipo, e o do CP art. 359-R exige o fim de abolir o Estado Democrático de Direito, que a alternativa marcada não traz |
 
 ## O que a revisão não consegue corrigir
 
 O arquivo de revisão não altera `fundamento` nem enunciado.
 
-- **Fundamento que continua citando artigo errado:** e16437 (CTB 311; é CP 311), e18705 (CTB 199), e19852 (244, IV, revogado), e22039 (182, VI; é XI), e22043 (188; é 193), e22059 (230, X; é XVIII), e22060 (230, XX; é 180), e22073 (251; é 247), e29719 (121, § 2º, VI; é 121-A), e21632 (CTB 306; é CPM 279), e21663 (CP 157; é CPM 242), e21675 (CP 269; é CPM 297), e19408, e19420, e17159, e17154 e e17155 (citam o CPM, que não tem o tipo).
-- **Enunciado com premissa desatualizada (gabarito segue identificável):** e29719 (feminicídio como qualificadora), e29711 (cita a Lei 12.990, revogada), e29215 e e30220 (perfil genético pelo critério antigo), e27218 (criança menor de sete anos). Vale reescrever ou desativar.
+- **Fundamento que continua citando artigo errado:** e16437 (CTB 311; é CP 311), e18705 (CTB 199), e19852 (244, IV, revogado), e22039 (182, VI; é XI), e22043 (188; é 193), e22059 (230, X; é XVIII), e22060 (230, XX; é 180), e22073 (251; é 247), e29719 (121, § 2º, VI; é 121-A), e21632 (CTB 306; é CPM 279), e21663 (CP 157; é CPM 242), e21675 (CP 269; é CPM 297), e19408, e19420, e17159, e17154 (citam o CPM, que não tem o tipo).
+- **Enunciado com premissa desatualizada (gabarito segue identificável):** e29719 (feminicídio como qualificadora), e29711 (cita a Lei 12.990, revogada), e29215 e e30220 (perfil genético pelo critério antigo), e27218 (criança menor de sete anos). A explicação de e29719, e29711, e29215, e30220 e e27218 já informa a regra vigente.
 - **Imprecisão mantida:** e14346 e e19954 dizem que o assistente técnico acompanha o exame; pelo CPP, art. 159, § 4º, ele atua após a admissão pelo juiz e a conclusão dos exames.
 - **Não verificado, mantido:** e20622 (efeito dos embargos de declaração sobre o prazo no STM), e14749 (enunciado amplia o tipo do art. 151 do CPM), e21669 (o CPM tem tipo próprio no art. 333, restrito a repartição ou estabelecimento militar), e23116 (placa azul é do modelo antigo).
 - **Relacionada, não alterada:** e25521 descreve o critério original da Lei 12.654/2012 para coleta de DNA, hoje substituído pelo art. 9º-A na redação da Lei 15.295/2025.
