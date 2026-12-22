@@ -20,11 +20,11 @@ nunca foram alterados.
 | Administração Financeira e Orçamentária | 565 | 227 | 338 |
 | Direito Assistencial | 506 | 506 | 0 |
 | Legislação Educacional | 458 | 192 | 266 |
-| Legislação do SUS | 518 | 197 | 321 |
+| Legislação do SUS | 518 | 518 | 0 |
 | Ética Profissional | 497 | 497 | 0 |
 | Controle Interno e Auditoria | 239 | 239 | 0 |
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **2.811** | **1.549** |
+| **Total** | **4.360** | **3.132** | **1.228** |
 
 "Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
 alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
