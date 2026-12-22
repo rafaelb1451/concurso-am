@@ -4341,18 +4341,6 @@
   "explicacao": "Código Penal, art. 311 (redação da Lei nº 14.562/2023): adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização, é crime punido com reclusão, de três a seis anos, e multa. O art. 311 do CTB trata de outra conduta: trafegar em velocidade incompatível com a segurança."
  },
  {
-  "hash": "51d1cc13622f541d708bf2bf3aa80113",
-  "alternativas": [
-   "torna públicos os dados genéticos, que devem ser divulgados nos sistemas de consulta de antecedentes.",
-   "só pode ser realizada depois do cumprimento integral da pena, para fins de reabilitação.",
-   "é obrigatória, por extração de DNA com técnica indolor, e os dados ficam em banco sigiloso de perfis genéticos.",
-   "é aplicável apenas aos condenados por crimes contra o patrimônio, em razão do potencial de reincidência.",
-   "depende do consentimento expresso do condenado, que pode recusar sem consequência disciplinar."
-  ],
-  "correta": 2,
-  "explicacao": "A identificação do perfil genético é feita por extração de DNA, por técnica adequada e indolor, com armazenamento em banco sigiloso. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado (antes, o critério era a natureza do crime, como o doloso com violência grave contra a pessoa)."
- },
- {
   "hash": "a3264767ee2a06d77829a035a3224c03",
   "alternativas": [
    "morte, reclusão, detenção, multa, prestação de serviços à comunidade e limitação de fim de semana, sem outras modalidades.",
@@ -6173,6 +6161,66 @@
   ],
   "correta": 2,
   "explicacao": "O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto."
+ },
+ {
+  "hash": "67f8851bd1237bb91b7a21abdcaf4acd",
+  "alternativas": [
+   "psicológica e moral, apenas, por não exigirem prova pericial.",
+   "patrimonial e política, praticadas somente por pessoa que não tenha vínculo familiar com a vítima.",
+   "física e psicológica, somente, por serem as que deixam vestígios materiais.",
+   "física, sexual e institucional, excluídas as de caráter patrimonial e moral.",
+   "física, psicológica, sexual, patrimonial e moral."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 7º da Lei Maria da Penha lista, entre outras, as violências física, psicológica, sexual, patrimonial e moral, e desde a Lei nº 15.384/2026 também a violência vicária (inciso VI), praticada contra filhos, parentes ou pessoas próximas para atingir a mulher. O rol não se restringe às formas que deixam vestígios nem às praticadas por estranhos."
+ },
+ {
+  "hash": "1775f8ca6f4e36053f0d71c8a40cb11f",
+  "alternativas": [
+   "física, psicológica, sexual, patrimonial e moral.",
+   "apenas a sexual, definida como o ato de ter conjunção carnal por violência.",
+   "física e econômica, ficando excluídas as formas sexual e psicológica.",
+   "física e urbana, a segunda cometida em ambiente público por pessoa desconhecida.",
+   "apenas a física, porque as demais formas não têm previsão legal."
+  ],
+  "correta": 0,
+  "explicacao": "O art. 7º da Lei Maria da Penha enumera, entre outras, as violências física, psicológica, sexual, patrimonial, moral e, desde a Lei nº 15.384/2026, vicária. O laudo médico-legal registra sobretudo a violência física e a sexual, mas as outras formas também geram medidas protetivas."
+ },
+ {
+  "hash": "7f3b34a3635022de781d86bc6a180494",
+  "alternativas": [
+   "personalidade, antecedentes, comportamento carcerário e prognóstico de reintegração, sem substituir decisão fundamentada do juiz da execução.",
+   "apenas crime cometido, suficiente para negar benefícios ainda que condenado apresente bom comportamento e mérito comprovado.",
+   "somente tempo de pena cumprido, critério objetivo que dispensa qualquer avaliação psicossocial do condenado examinado.",
+   "exclusivamente opinião de agentes penitenciários, vedada participação de psicólogo, psiquiatra e assistente social na equipe.",
+   "unicamente arrependimento verbal do condenado, prova absoluta de ausência de risco de reincidência futura após soltura."
+  ],
+  "correta": 0,
+  "explicacao": "O exame criminológico é avaliação multidisciplinar de prognóstico, e o juiz decide de forma fundamentada, sem ficar vinculado a ele. Atenção: desde a Lei nº 14.843/2024, o art. 112, § 1º, da LEP exige o exame para a progressão de regime."
+ },
+ {
+  "hash": "d6f81641a5be31cd43ef51990767d912",
+  "alternativas": [
+   "periculosidade do agente e finalidade terapêutica/preventiva, com prazo indeterminado até cessação da periculosidade verificada por perícia.",
+   "culpabilidade plena do agente, com prazo fixo proporcional à pena que seria aplicada a imputável pelo mesmo fato.",
+   "retribuição pelo mal causado, devendo ser cumprida em presídio comum sem tratamento psiquiátrico especializado algum.",
+   "punição disciplinar administrativa, aplicável por autoridade policial sem processo judicial e sem exame de periculosidade.",
+   "reparação civil à vítima, substituindo integralmente responsabilidade penal e tratamento de transtorno mental diagnosticado."
+  ],
+  "correta": 0,
+  "explicacao": "A medida de segurança (internação ou tratamento ambulatorial) se funda na periculosidade, verificada por perícia periódica. Pelo art. 97, § 1º, do CP, o prazo é indeterminado até cessar a periculosidade, mas a Súmula 527 do STJ limita a duração ao máximo da pena cominada ao delito."
+ },
+ {
+  "hash": "3e1e93033721a0d51463a3300d0a58c9",
+  "alternativas": [
+   "a multa reparatória, substituída por trabalho comunitário fixado pelo juiz nos termos do código, sem qualquer tratamento psiquiátrico do inimputável, até a extinção da pena.",
+   "a liberdade vigiada sem tratamento, por não se tratar de agente imputável perante a lei.",
+   "a prisão em regime fechado em penitenciária comum, com prazo fixo de cumprimento.",
+   "a internação em hospital de custódia e tratamento psiquiátrico, podendo o juiz determinar tratamento ambulatorial se o fato for punível com detenção.",
+   "o tratamento ambulatorial obrigatório em todo caso, qualquer que seja a pena cominada ao crime, vedada em qualquer hipótese a internação em hospital de custódia."
+  ],
+  "correta": 3,
+  "explicacao": "O art. 97 do CP prevê a internação se o fato é punível com reclusão e permite o tratamento ambulatorial se é punível com detenção. O prazo mínimo é de um a três anos e a medida dura até cessar a periculosidade, observado o teto da Súmula 527 do STJ (máximo da pena cominada)."
  },
  {
   "hash": "c9f883af9f47da7873831fc1f399988a",
