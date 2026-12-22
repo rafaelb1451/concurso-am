@@ -360,5 +360,33 @@
  {
   "id": "e24936",
   "explicacao": "Pela letra do art. 5º, § 2º, do Estatuto (Lei nº 1.154/1975), a carreira de Oficial da Polícia Militar é privativa de brasileiro nato. A regra é questionável: a Constituição Federal proíbe distinguir natos de naturalizados fora dos casos que ela mesma prevê (art. 12, § 2º), e a questão deve ser respondida pelo texto do Estatuto, citado no enunciado."
+ },
+ {
+  "id": "e29981",
+  "alt": {
+   "1": "juros fixos de um por cento ao mês, sem a incidência de qualquer multa de mora."
+  },
+  "explicacao": "A contribuição paga em atraso sofre multa de mora e juros (Lei nº 8.212/1991, art. 35, que remete à Lei nº 9.430/1996, art. 61): a multa é de 0,33% por dia de atraso, limitada a 20%, e os juros seguem a taxa Selic."
+ },
+ {
+  "id": "e26686",
+  "alt": {
+   "1": "salário-maternidade e pensão por morte do cônjuge."
+  },
+  "explicacao": "A lei veda a acumulação do auxílio por incapacidade temporária com aposentadoria, pois ambos substituem a renda do trabalho (Lei nº 8.213/1991, art. 124, I). Salário-maternidade e pensão por morte, por exemplo, podem ser recebidos ao mesmo tempo."
+ },
+ {
+  "id": "e26742",
+  "alt": {
+   "3": "ausência do eleitor à votação sem a devida justificativa."
+  },
+  "explicacao": "O cancelamento da naturalização por sentença transitada em julgado é a hipótese clássica de perda dos direitos políticos (CF, art. 15, I). Condenação criminal, improbidade e incapacidade civil absoluta levam à suspensão. A recusa de cumprir obrigação a todos imposta e a prestação alternativa (inciso IV) tem classificação controvertida."
+ },
+ {
+  "id": "e29896",
+  "alt": {
+   "1": "de baixa renda recolhido à prisão em regime fechado, conforme a legislação previdenciária."
+  },
+  "explicacao": "A Constituição restringe o auxílio-reclusão aos dependentes do segurado de baixa renda (art. 201, IV). A exigência de regime fechado vem da Lei nº 8.213/1991, art. 80, na redação da Lei nº 13.846/2019."
  }
 ]

@@ -6,7 +6,7 @@ no `seed-extra.json` (índice ≥ 13399); as de Atualidades também foram todas 
 
 Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (40 questões revisadas),
 `backend/revisoes/desativar-jur-publico.json` (90 ids, para o coordenador unir ao `desativar.json`),
-`backend/revisoes/rev-jur-publico-02.json` (65 revisões da segunda rodada) e este relatório.
+`backend/revisoes/rev-jur-publico-02.json` (69 revisões da segunda rodada) e este relatório.
 `seed-revisoes.json` foi regenerado por `node tools/revisoes.mjs montar` (0 erros). Gabarito e ordem das alternativas
 nunca foram alterados.
 
@@ -231,7 +231,7 @@ continua na 1). Retirar essa revisão e desativar.
 - e30002: enunciado reproduz o art. 103 da Lei 8.213 na parte declarada inconstitucional (decadência para indeferimento, cancelamento e cessação, ADI 6.096).
 - e26720: o enunciado limita a inelegibilidade reflexa ao mesmo cargo, mas o art. 14, § 7º, alcança qualquer cargo na circunscrição; a alternativa sobre o cargo de Vereador também está correta.
 
-**Correções desta rodada (65, em `rev-jur-publico-02.json`):**
+**Correções desta rodada (69, em `rev-jur-publico-02.json`):**
 - e15885: a correta citava o limite de pessoal do art. 169, que não está entre as ressalvas do art. 160
 - e17052: a correta incluía o mínimo de educação, que o art. 160 não prevê
 - e19341: a correta afirmava que não houve prorrogação posterior
@@ -297,6 +297,10 @@ continua na 1). Retirar essa revisão e desativar.
 - e26781: sanção mudou com a Lei 13.165/2015
 - e26816: partido sem quociente pode disputar sobras
 - e24936: ressalva constitucional
+- e29981: distrator Selic + multa também estava correto
+- e26686: distrator sobre BPC e emprego também estava correto
+- e26742: distrator era perda para parte da doutrina
+- e29896: regime fechado não está na Constituição
 
 **Leitura com todas as alternativas inteiras** (ativas do escopo, sem as desativadas):
 
@@ -315,7 +319,7 @@ continua na 1). Retirar essa revisão e desativar.
 | Direito Eleitoral | 120 | 120 | 0 |
 | **Total** | **4314** | **4314** | **0** |
 
-Todas as ativas do escopo foram lidas com as alternativas inteiras e a explicação.
+Todas as ativas do escopo foram lidas com enunciado e alternativas inteiros. A explicação foi lida em duas partes: os primeiros 170 caracteres junto com a questão e o restante numa lista à parte, sem a questão ao lado.
 
 **Sobre a primeira rodada:** este relatório dizia que Previdenciário, Eleitoral e Institucional tinham sido lidos com
 as alternativas inteiras. **Era falso**: a listagem usada cortava o texto. As três foram relidas por inteiro nesta rodada,
