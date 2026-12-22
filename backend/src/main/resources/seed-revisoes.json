@@ -6504,7 +6504,9 @@
    "reservado."
   ],
   "correta": 4,
-  "explicacao": "O procedimento de apuração é mantido com a chancela de \"reservado\" até a sua conclusão (art. 13 do Decreto 6.029/2007, que revogou o rito antes previsto no inciso XIX do Código de Ética). Concluída a investigação e após a deliberação da comissão, os autos deixam de ser reservados. Não há transmissão pública nem dispensa de registro."
+  "explicacao": "O procedimento de apuração é mantido com a chancela de \"reservado\" até a sua conclusão (art. 13 do Decreto 6.029/2007, que revogou o rito antes previsto no inciso XIX do Código de Ética). Concluída a investigação e após a deliberação da comissão, os autos deixam de ser reservados. Não há transmissão pública nem dispensa de registro.",
+  "enunciado": "Quanto ao procedimento instaurado por Comissão de Ética para apurar prática em desrespeito às normas éticas, o Decreto nº 6.029/2007 determina que, até a sua conclusão, ele terá caráter",
+  "fundamento": "Decreto nº 6.029/2007, art. 13"
  },
  {
   "hash": "963ed6121c1c01c65b0fa50cc57562e1",
@@ -6660,7 +6662,8 @@
    "isenção de todos os tributos federais incidentes sobre a exploração."
   ],
   "correta": 3,
-  "explicacao": "CF, art. 20, § 1º: participação no resultado ou compensação financeira pela exploração desses recursos. O enunciado usa a redação anterior à EC 102/2019, que passou a assegurar o direito à União, aos Estados, ao Distrito Federal e aos Municípios, no lugar de órgãos da administração direta da União."
+  "explicacao": "CF, art. 20, § 1º, na redação da EC nº 102/2019: é assegurada à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para geração de energia elétrica e de outros recursos minerais, ou a compensação financeira por essa exploração.",
+  "enunciado": "É assegurada aos Estados, ao Distrito Federal, aos Municípios e à União, nos termos da lei"
  },
  {
   "hash": "acc844e58f229c79129f63f4bebd546b",
@@ -6672,7 +6675,8 @@
    "transferência voluntária da União, concedida discricionariamente por convênio e suspensa sempre que o ente descumprir limites da LRF."
   ],
   "correta": 1,
-  "explicacao": "CF, art. 20, § 1º: royalties e compensação financeira são receita originária, pela exploração de bens públicos. O enunciado usa a redação anterior à EC 102/2019; o texto atual assegura o direito à União, aos Estados, ao Distrito Federal e aos Municípios."
+  "explicacao": "CF, art. 20, § 1º (redação da EC nº 102/2019): a participação no resultado e a compensação financeira pela exploração de recursos naturais são receita originária, decorrente da exploração de bens públicos, e não tributo repartido.",
+  "enunciado": "É assegurada a Estados, Distrito Federal, Municípios e à União participação no resultado da exploração de petróleo, gás natural, recursos hídricos para energia e outros recursos minerais no respectivo território, ou compensação financeira por essa exploração, nos termos da lei. Trata-se de receita:"
  },
  {
   "hash": "33e3c99e20ef216a6b0555d61c9bb2bf",
@@ -6745,7 +6749,8 @@
   ],
   "correta": 0,
   "explicacao": "A Lei 13.104/2015 incluiu o feminicídio como qualificadora do homicídio; desde a Lei 14.994/2024 ele é crime autônomo (CP, art. 121-A). A exigência continua: matar mulher por razões da condição do sexo feminino, como na violência doméstica e familiar ou no menosprezo ou discriminação à condição de mulher.",
-  "enunciado": "O feminicídio, hoje crime autônomo (CP, art. 121-A), ocorre quando o crime é praticado contra a mulher"
+  "enunciado": "O feminicídio, hoje crime autônomo (CP, art. 121-A), ocorre quando o crime é praticado contra a mulher",
+  "fundamento": "Código Penal, art. 121-A (Lei nº 14.994/2024)"
  },
  {
   "hash": "816fbcd372b8d1674e5253ad10013665",
@@ -7630,7 +7635,7 @@
   "alternativas": [
    "a dispensa de qualquer controle judicial sobre as imagens, já que a identificação automatizada teria precisão superior à do reconhecimento feito por testemunhas.",
    "a transferência integral da segurança pública a empresas privadas fornecedoras dos sistemas, que passariam a decidir sozinhas sobre abordagens e prisões em flagrante.",
-   "a inaplicabilidade da proteção de dados a imagens captadas em vias públicas, o que permitiria o compartilhamento livre de registros biométricos com terceiros.",
+   "a dispensa de qualquer prazo ou finalidade para a guarda dos registros biométricos, que poderiam ser vendidos pelo poder público a empresas interessadas.",
    "eficácia no combate ao crime, riscos de erros e vieses discriminatórios, proteção de dados pessoais e necessidade de regulação, transparência e controle do uso estatal dessas tecnologias.",
    "a proibição constitucional expressa de qualquer câmera em espaço público, que tornaria ilícitas as imagens já utilizadas em investigações criminais no país."
   ],
@@ -8593,6 +8598,72 @@
   "explicacao": "CPM, art. 151 (omissão de lealdade militar): é crime deixar o militar de levar ao conhecimento do superior o motim ou a revolta de cuja preparação teve notícia ou, presenciando o ato, não usar de todos os meios ao seu alcance para impedi-lo. Protegem-se a lealdade, a disciplina e o dever de comunicação; não há aqui sigilo profissional nem mera descortesia.",
   "enunciado": "Deixar o militar de levar ao conhecimento do superior o motim ou a revolta de cuja preparação teve notícia configura omissão de lealdade militar, porque o CPM tutela:",
   "fundamento": "CPM, art. 151"
+ },
+ {
+  "hash": "cf28497781f548e2adfcb8e564a5f07c",
+  "alternativas": [
+   "só configura abuso se o cliente efetivar o desbloqueio e realizar compras com o cartão.",
+   "configura prática comercial abusiva e ato ilícito indenizável, sujeito também a multa administrativa.",
+   "é lícita, pois o envio de cartão é prática usual do mercado e não gera efeito jurídico.",
+   "só pode ser punida na esfera penal, não dando causa a pretensão indenizatória.",
+   "gera apenas dever de devolução do cartão, sem direito a indenização de qualquer espécie, e sem efeito sobre eventuais cobranças futuras do fornecedor."
+  ],
+  "correta": 1,
+  "explicacao": "STJ, Súmula 532: constitui prática comercial abusiva o envio de cartão de crédito sem prévia e expressa solicitação do consumidor, configurando-se ato ilícito indenizável e sujeito à aplicação de multa administrativa. Não é preciso que o cartão seja desbloqueado ou usado.",
+  "fundamento": "Súmula 532 do STJ"
+ },
+ {
+  "hash": "56aa8b75bfce746e66cc49bd57752c32",
+  "alternativas": [
+   "de missão diplomática ou consular e de organismos internacionais acreditados no país",
+   "oficial da União, dos estados e dos municípios, usado em serviço público administrativo",
+   "de aluguel destinado ao transporte remunerado de passageiros, como táxis e ônibus fretados",
+   "de aprendizagem, empregado por centros de formação de condutores em aulas práticas de direção",
+   "de coleção, com mais de trinta anos de fabricação e características originais preservadas"
+  ],
+  "correta": 0,
+  "explicacao": "No modelo anterior ao padrão Mercosul (Resolução CONTRAN nº 231/2007, hoje revogada pela nº 969/2022), o fundo azul com caracteres brancos identificava a representação diplomática, o corpo consular e os organismos internacionais. A oficial tinha fundo branco e caracteres pretos; a de aluguel, fundo vermelho; a de aprendizagem, fundo branco e caracteres vermelhos; a de coleção, fundo preto e caracteres cinza.",
+  "enunciado": "No modelo de placas anterior ao padrão Mercosul, a placa de fundo azul com caracteres brancos identifica veículo:",
+  "fundamento": "Resolução CONTRAN nº 231/2007 (modelo anterior), revogada pela nº 969/2022"
+ },
+ {
+  "hash": "4dff2c4b3d0eb345c2874c978c3dc079",
+  "alternativas": [
+   "benefício previdenciário pago pelo INSS a aposentados que comprovem gasto elevado com energia elétrica residencial.",
+   "isenção total e ilimitada de conta de luz para qualquer família cadastrada, independentemente de consumo mensal verificado.",
+   "benefício de política pública articulada à assistência, com critérios de renda e consumo previstos em lei.",
+   "desconto concedido por indicação de vereador, sem cadastro, critério de renda ou limite de consumo residencial.",
+   "programa exclusivo de concessionárias privadas, sem base legal ou relação com Cadastro Único federal brasileiro."
+  ],
+  "correta": 2,
+  "explicacao": "A Tarifa Social (Lei nº 12.212/2010) é política pública para famílias de baixa renda do CadÚnico e beneficiários do BPC. Com a Lei nº 15.235/2025, o desconto é de 100% até 80 kWh/mês, sem desconto sobre o que exceder. Não é benefício previdenciário, isenção ilimitada nem favor político."
+ },
+ {
+  "hash": "1345d3ff086ff1f741a505cbfa0c6ab2",
+  "alternativas": [
+   "a mulher vítima de violência doméstica que esteja sob monitoramento de medidas protetivas de urgência previstas na Lei Maria da Penha.",
+   "famílias chefiadas por servidores públicos federais, em razão da necessidade de garantir a continuidade dos serviços essenciais prestados à população.",
+   "proprietários de imóveis residenciais que comprovem a instalação de equipamentos de energia renovável em suas residências habituais e permanentes.",
+   "estudantes universitários matriculados em cursos de graduação de instituições públicas de ensino superior, independentemente da renda familiar declarada.",
+   "trabalhadores formais com remuneração superior a cinco salários mínimos que residam em municípios com elevado custo de vida comprovado oficialmente."
+  ],
+  "correta": 0,
+  "explicacao": "Lei nº 14.237/2021, art. 7º-G, II (incluído pela Lei nº 15.348/2026): no Auxílio Gás do Povo, têm prioridade, entre outras, as famílias com mulheres vítimas de violência doméstica sob o monitoramento de medidas protetivas de urgência.",
+  "enunciado": "Na concessão do Auxílio Gás do Povo, a legislação estabelece prioridade de atendimento, entre outros critérios, para:",
+  "fundamento": "Lei nº 14.237/2021, art. 7º-G, II (Lei nº 15.348/2026)"
+ },
+ {
+  "hash": "02e4549812112da2c66601e54223b4ae",
+  "alternativas": [
+   "inalterado, correndo normalmente durante os embargos, conforme entendimento consolidado acerca do instituto",
+   "interrompido, recomeçando após a intimação da decisão dos embargos",
+   "extinto, sem possibilidade de outro recurso, nos limites definidos pela legislação de regência",
+   "prorrogado por tempo indeterminado, sem novo marco",
+   "reduzido à metade, por força dos embargos"
+  ],
+  "correta": 1,
+  "explicacao": "Regimento Interno do STM, art. 127: os embargos de declaração interrompem o prazo para a interposição de outro recurso. Se opostos com manifesto propósito protelatório, o prazo é apenas suspenso, restituindo-se a parcela que faltava.",
+  "fundamento": "Regimento Interno do STM, art. 127"
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
@@ -54042,6 +54113,10 @@
   "hash": "46b98685c1d56503b9560d6fc6052de4",
   "materia": "Administração Geral",
   "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "23092a5f4447843377ebd95480e2aa4b",
+  "enunciado": "Na União, até que datas devem ser encaminhados ao Congresso Nacional, de um lado, os projetos de PPA e de LOA e, de outro, o de LDO, nessa ordem?"
  },
  {
   "hash": "a5c0c5651cba92c6d30d386eecc347d1",

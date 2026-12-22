@@ -2,19 +2,22 @@
 
 ## O que mudou
 - **`fundamento`** passou a ser corrigível: `backend/revisoes/fundamentos.json` (`{ "e123": "texto" }`), aplicado por
-  `tools/revisoes.mjs montar` e pelo `RevisaoLoader`. 78 fundamentos corrigidos (os seis do Decreto 11.747, conferidos
-  no Decreto 11.016/2022, e os apontados nos relatórios ou que ficaram citando norma revogada depois da explicação).
+  `tools/revisoes.mjs montar` e pelo `RevisaoLoader`. 84 fundamentos corrigidos, entre eles os seis do Decreto 11.747.
 - **Distratores com enchimento** reescritos nas 83 ativas das faixas e14293–e14300, e15501–e15550 e e18981–e19005.
-- **Pontuais** (`rev-jur-z-pendencias-01.json`): e14346, e19954, e14504, e14749, e14842, e22651, e23718, e27996,
-  e29869 e e31164.
-- **Enunciados** (`enunciados-manuais.json`): e14749, e22059, e27218, e29711, e30801 e e31164. O enunciado *pode*
-  ser corrigido por aqui, ao contrário do que dizem os relatórios anteriores.
+- **Pontuais** (`rev-jur-z-pendencias-01.json`): e14346, e14504, e14651, e14749, e14842, e15735, e15897, e19954,
+  e20291, e20622, e22651, e23116, e23718, e27416, e27996, e29869 e e31164.
+- **Enunciados** (`enunciados-manuais.json`): e14651, e14749, e15409, e15897, e20291, e22059, e23116, e27218, e29711,
+  e30801, e30934 e e31164. O enunciado *pode* ser corrigido por aqui, ao contrário do que dizem os relatórios anteriores.
 - Nenhuma desativação nova: os ids dos três `desativar-jur-*.json` já estavam em `desativar.json`.
 - A varredura por normas superadas foi feita por expressões sobre enunciado, alternativas, explicação e fundamento
   das ativas novas. Ela não substitui releitura: regra descrita com outras palavras pode ter passado.
+
+## Fontes abertas nesta rodada
+Planalto: Decreto 11.016/2022; CF, arts. 100, § 5º, e 166-A; CPM, art. 151; CPPM, arts. 538 a 549; Leis 12.212/2010 e
+14.237/2021. Regimento Interno do STM, art. 127. Resoluções CONTRAN 241/2007 (quadro de cores) e 969/2022. Súmula 532
+do STJ: só pelo resultado de busca na web. Os demais fundamentos vieram dos relatórios anteriores.
 
 ## Ficou de fora
 - **Enchimento em outras matérias:** uma busca pelas mesmas frases ainda encontra cerca de 400 questões ativas
   (índice ≥ 13399), sobretudo Ética Profissional, Direitos Coletivos, Direito Coletivo, Assistencial, Processo Penal
   Militar, Medicina Legal e Agrário. É defeito de redação (entrega a resposta), não de gabarito.
-- e20622, e23116, e27416 e e15409: dúvidas de redação ou de doutrina, mantidas no ar.

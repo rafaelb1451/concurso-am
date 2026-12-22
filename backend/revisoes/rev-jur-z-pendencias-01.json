@@ -31,7 +31,7 @@
   "alt": {
    "0": "a dispensa de qualquer controle judicial sobre as imagens, já que a identificação automatizada teria precisão superior à do reconhecimento feito por testemunhas.",
    "1": "a transferência integral da segurança pública a empresas privadas fornecedoras dos sistemas, que passariam a decidir sozinhas sobre abordagens e prisões em flagrante.",
-   "2": "a inaplicabilidade da proteção de dados a imagens captadas em vias públicas, o que permitiria o compartilhamento livre de registros biométricos com terceiros.",
+   "2": "a dispensa de qualquer prazo ou finalidade para a guarda dos registros biométricos, que poderiam ser vendidos pelo poder público a empresas interessadas.",
    "4": "a proibição constitucional expressa de qualquer câmera em espaço público, que tornaria ilícitas as imagens já utilizadas em investigações criminais no país."
   }
  },
@@ -805,5 +805,45 @@
   "id": "e14749",
   "alt": {},
   "explicacao": "CPM, art. 151 (omissão de lealdade militar): é crime deixar o militar de levar ao conhecimento do superior o motim ou a revolta de cuja preparação teve notícia ou, presenciando o ato, não usar de todos os meios ao seu alcance para impedi-lo. Protegem-se a lealdade, a disciplina e o dever de comunicação; não há aqui sigilo profissional nem mera descortesia."
+ },
+ {
+  "id": "e27416",
+  "alt": {
+   "1": "configura prática comercial abusiva e ato ilícito indenizável, sujeito também a multa administrativa."
+  },
+  "explicacao": "STJ, Súmula 532: constitui prática comercial abusiva o envio de cartão de crédito sem prévia e expressa solicitação do consumidor, configurando-se ato ilícito indenizável e sujeito à aplicação de multa administrativa. Não é preciso que o cartão seja desbloqueado ou usado."
+ },
+ {
+  "id": "e23116",
+  "alt": {},
+  "explicacao": "No modelo anterior ao padrão Mercosul (Resolução CONTRAN nº 231/2007, hoje revogada pela nº 969/2022), o fundo azul com caracteres brancos identificava a representação diplomática, o corpo consular e os organismos internacionais. A oficial tinha fundo branco e caracteres pretos; a de aluguel, fundo vermelho; a de aprendizagem, fundo branco e caracteres vermelhos; a de coleção, fundo preto e caracteres cinza."
+ },
+ {
+  "id": "e14651",
+  "alt": {
+   "0": "a propriedade exclusiva de todas as jazidas minerais e dos potenciais de energia hidráulica situados em seus respectivos territórios.",
+   "3": "participação no resultado da exploração de petróleo, gás natural, recursos hídricos para energia e outros minerais, ou compensação financeira."
+  },
+  "explicacao": "CF, art. 20, § 1º, na redação da EC nº 102/2019: é assegurada à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para geração de energia elétrica e de outros recursos minerais, ou a compensação financeira por essa exploração."
+ },
+ {
+  "id": "e15897",
+  "alt": {},
+  "explicacao": "CF, art. 20, § 1º (redação da EC nº 102/2019): a participação no resultado e a compensação financeira pela exploração de recursos naturais são receita originária, decorrente da exploração de bens públicos, e não tributo repartido."
+ },
+ {
+  "id": "e15735",
+  "alt": {},
+  "explicacao": "A Tarifa Social (Lei nº 12.212/2010) é política pública para famílias de baixa renda do CadÚnico e beneficiários do BPC. Com a Lei nº 15.235/2025, o desconto é de 100% até 80 kWh/mês, sem desconto sobre o que exceder. Não é benefício previdenciário, isenção ilimitada nem favor político."
+ },
+ {
+  "id": "e20291",
+  "alt": {},
+  "explicacao": "Lei nº 14.237/2021, art. 7º-G, II (incluído pela Lei nº 15.348/2026): no Auxílio Gás do Povo, têm prioridade, entre outras, as famílias com mulheres vítimas de violência doméstica sob o monitoramento de medidas protetivas de urgência."
+ },
+ {
+  "id": "e20622",
+  "alt": {},
+  "explicacao": "Regimento Interno do STM, art. 127: os embargos de declaração interrompem o prazo para a interposição de outro recurso. Se opostos com manifesto propósito protelatório, o prazo é apenas suspenso, restituindo-se a parcela que faltava."
  }
 ]
