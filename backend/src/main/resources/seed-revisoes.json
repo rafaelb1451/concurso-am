@@ -3863,6 +3863,41 @@
   "explicacao": "O rol da ANS é a referência básica, e a lei admite cobertura fora dele (Lei nº 9.656/1998, art. 10, §§ 12 e 13). O STF, na ADI 7.265 (2025), exige cumulativamente prescrição do profissional assistente, ausência de negativa expressa ou de análise pendente na ANS, falta de alternativa adequada no rol, comprovação científica de eficácia e segurança e registro na Anvisa. Por isso não vale a negativa automática, sem exame desses requisitos."
  },
  {
+  "hash": "bcf30233467eb6622f1a6e6028c4b39b",
+  "alternativas": [
+   "empresa pública, que distribui água tratada aos consumidores finais em todos os Municípios.",
+   "secretaria do Ministério do Meio Ambiente, sem autonomia administrativa e sem poder normativo.",
+   "sociedade de economia mista, que explora economicamente os rios de domínio dos Estados.",
+   "fundação privada, que fiscaliza a atuação dos Comitês de Bacia e aplica penalidades criminais, e a exploração direta dos serviços públicos de abastecimento nos municípios.",
+   "autarquia sob regime especial, que implementa a política de recursos hídricos e outorga o uso das águas da União."
+  ],
+  "correta": 4,
+  "explicacao": "A ANA é autarquia sob regime especial, hoje vinculada ao Ministério da Integração e do Desenvolvimento Regional (Lei nº 9.984/2000, art. 3º, na redação da Lei nº 14.600/2023). Implementa a Política Nacional de Recursos Hídricos, outorga o uso das águas de domínio da União e institui normas de referência para o saneamento."
+ },
+ {
+  "hash": "8e38bc29c33de2af629e2f04c1932cae",
+  "alternativas": [
+   "autorização para pescar em outro local, sem restrição de espécies e quantidades.",
+   "indenização paga pelo órgão ambiental, correspondente ao valor dos peixes não pescados.",
+   "crédito agrícola a juros zero, sem necessidade de registro como pescador.",
+   "isenção do imposto de renda sobre toda a renda anual, sem exigência de comprovação.",
+   "seguro-desemprego do pescador artesanal, durante o período de proibição."
+  ],
+  "correta": 4,
+  "explicacao": "O defeso é a paralisação temporária da pesca para proteger a reprodução. O pescador artesanal que atende aos requisitos da Lei nº 10.779/2003 recebe o seguro-desemprego (seguro-defeso), pago à conta do FAT (art. 5º); o requerimento é processado pelo Ministério do Trabalho e Emprego (art. 2º)."
+ },
+ {
+  "hash": "a329d5e87cfb7f07321587fb2d73b6ed",
+  "alternativas": [
+   "não comete crime se a lavra for realizada em terras de domínio da União.",
+   "só comete crime se houver uso de mercúrio ou outra substância tóxica na lavra.",
+   "pratica o crime de usurpação de bem da União, que absorve o delito ambiental.",
+   "comete o crime de executar lavra de minérios sem a competente autorização.",
+   "pratica mera infração administrativa, apenas com multa e embargo da lavra."
+  ],
+  "correta": 3
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

@@ -21,5 +21,22 @@
  {
   "id": "e23854",
   "explicacao": "O rol da ANS é a referência básica, e a lei admite cobertura fora dele (Lei nº 9.656/1998, art. 10, §§ 12 e 13). O STF, na ADI 7.265 (2025), exige cumulativamente prescrição do profissional assistente, ausência de negativa expressa ou de análise pendente na ANS, falta de alternativa adequada no rol, comprovação científica de eficácia e segurança e registro na Anvisa. Por isso não vale a negativa automática, sem exame desses requisitos."
+ },
+ {
+  "id": "e27600",
+  "explicacao": "A ANA é autarquia sob regime especial, hoje vinculada ao Ministério da Integração e do Desenvolvimento Regional (Lei nº 9.984/2000, art. 3º, na redação da Lei nº 14.600/2023). Implementa a Política Nacional de Recursos Hídricos, outorga o uso das águas de domínio da União e institui normas de referência para o saneamento."
+ },
+ {
+  "id": "e30081",
+  "alt": {
+   "4": "seguro-desemprego do pescador artesanal, durante o período de proibição."
+  },
+  "explicacao": "O defeso é a paralisação temporária da pesca para proteger a reprodução. O pescador artesanal que atende aos requisitos da Lei nº 10.779/2003 recebe o seguro-desemprego (seguro-defeso), pago à conta do FAT (art. 5º); o requerimento é processado pelo Ministério do Trabalho e Emprego (art. 2º)."
+ },
+ {
+  "id": "e30120",
+  "alt": {
+   "3": "comete o crime de executar lavra de minérios sem a competente autorização."
+  }
  }
 ]
