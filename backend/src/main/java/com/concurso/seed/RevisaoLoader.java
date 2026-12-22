@@ -44,7 +44,12 @@ public class RevisaoLoader implements ApplicationRunner {
      * questão de circulação (sem apagar); nesse caso {@code alternativas} pode vir nulo.
      */
     public record Revisao(String hash, List<String> alternativas, Integer correta, String explicacao,
-                          Boolean ativa, String materia, String assunto, String enunciado) {
+                          Boolean ativa, String materia, String assunto, String enunciado, String fundamento) {
+        public Revisao(String hash, List<String> alternativas, Integer correta, String explicacao,
+                       Boolean ativa, String materia, String assunto, String enunciado) {
+            this(hash, alternativas, correta, explicacao, ativa, materia, assunto, enunciado, null);
+        }
+
         public Revisao(String hash, List<String> alternativas, Integer correta, String explicacao) {
             this(hash, alternativas, correta, explicacao, null, null, null, null);
         }
@@ -61,11 +66,11 @@ public class RevisaoLoader implements ApplicationRunner {
 
         /**
          * Só corrige metadados ou texto (matéria/assunto errados, lixo de cabeçalho do caderno no
-         * enunciado), sem mexer em alternativas, gabarito, comentário ou circulação.
+         * enunciado, fundamento citando a norma errada), sem mexer em alternativas, gabarito, comentário ou circulação.
          */
         boolean soClassificacao() {
             return alternativas == null && ativa == null && (explicacao == null || explicacao.isBlank())
-                    && (materia != null || assunto != null || enunciado != null);
+                    && (materia != null || assunto != null || enunciado != null || fundamento != null);
         }
     }
 
@@ -80,6 +85,16 @@ public class RevisaoLoader implements ApplicationRunner {
             return false;
         }
         q.setEnunciado(novo);
+        return true;
+    }
+
+    /** Corrige o fundamento (artigo ou norma citada errada). A coluna é TEXT; o teto só barra erro grosseiro. */
+    private static boolean corrigirFundamento(Revisao rev, Question q) {
+        String novo = rev.fundamento();
+        if (novo == null || novo.isBlank() || novo.length() > 2_000 || novo.equals(q.getFundamento())) {
+            return false;
+        }
+        q.setFundamento(novo);
         return true;
     }
 
@@ -166,7 +181,7 @@ public class RevisaoLoader implements ApplicationRunner {
                 recusadas++;
                 continue;
             }
-            boolean reclassificou = reclassificar(rev, q) | corrigirEnunciado(rev, q);
+            boolean reclassificou = reclassificar(rev, q) | corrigirEnunciado(rev, q) | corrigirFundamento(rev, q);
             if (rev.soClassificacao()) {
                 if (reclassificou) {
                     paraSalvar.add(q);

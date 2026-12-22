@@ -6,6 +6,7 @@
 //
 // Arquivo de trabalho (backend/revisoes/rev-NN.json): array de
 //   { "id": "c123", "alt": { "2": "novo texto da alternativa C", "4": "..." } }
+// Para corrigir só o "fundamento", use backend/revisoes/fundamentos.json ({ "id": "texto" }).
 // "id" = c<índice no seed-completo> ou e<índice no seed-extra>; "alt" traz SÓ as alternativas
 // alteradas (índice 0–4). O gabarito nunca muda: o loader recusa revisão que mexa na ordem.
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs'
@@ -211,6 +212,23 @@ if (comando === 'listar') {
     }
   }
   console.log(`enunciados limpos: ${limpos}`)
+  // fundamento que cita a norma errada: backend/revisoes/fundamentos.json ({ "e123": "texto" }).
+  // Fica fora dos rev-*.json: não mexe em alternativas e não passa pela trava do tamanho.
+  const arqFundamentos = join(dirRev, 'fundamentos.json')
+  let fundamentos = 0
+  if (existsSync(arqFundamentos)) {
+    const forasDeCirculacao = desativados()
+    for (const [id, texto] of Object.entries(JSON.parse(readFileSync(arqFundamentos, 'utf8')))) {
+      if (forasDeCirculacao.has(id)) continue
+      if (!texto?.trim()) { console.log(`✗ fundamentos.json ${id}: vazio`); erros++; continue }
+      const h = hashDe(questao(id).enunciado)
+      const existente = saida.find((x) => x.hash === h)
+      if (existente) existente.fundamento = texto.trim()
+      else saida.push({ hash: h, fundamento: texto.trim() })
+      fundamentos++
+    }
+  }
+  console.log(`fundamentos corrigidos: ${fundamentos}`)
   writeFileSync(join(res, 'seed-revisoes.json'), JSON.stringify(saida, null, 1) + '\n')
   console.log(`revisões: ${saida.filter((r) => r.alternativas).length} · desativadas: ${saida.filter((r) => r.ativa === false).length} · ainda com a correta levemente mais longa: ${aindaMaisLonga} · erros: ${erros}`)
   process.exit(erros ? 1 : 0)

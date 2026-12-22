@@ -151,6 +151,29 @@ class RevisaoLoaderTest {
     }
 
     @Test
+    void corrigeOFundamentoSozinhoOuJuntoDasAlternativas() {
+        Question q = questao();
+        q.setFundamento("Decreto errado");
+        q = questions.saveAndFlush(q);
+        RevisaoLoader.Revisao so = new RevisaoLoader.Revisao(
+                q.getHash(), null, null, null, null, null, null, null, "Decreto certo");
+
+        assertEquals(1, loader().aplicar(List.of(so)).aplicadas());
+        Question depois = questions.findById(q.getId()).orElseThrow();
+        assertEquals("Decreto certo", depois.getFundamento());
+        assertEquals(List.of("A", "B", "C"), new ArrayList<>(depois.getAlternativas()));
+        assertEquals(1, loader().aplicar(List.of(so)).jaAplicadas());
+
+        RevisaoLoader.Revisao junto = new RevisaoLoader.Revisao(q.getHash(), List.of("x", "y", "z"), 2,
+                "Comentário.", null, null, null, null, "Lei certa");
+        assertEquals(1, loader().aplicar(List.of(junto)).aplicadas());
+        depois = questions.findById(q.getId()).orElseThrow();
+        assertEquals("Lei certa", depois.getFundamento());
+        assertEquals(List.of("x", "y", "z"), new ArrayList<>(depois.getAlternativas()));
+        assertEquals(1, loader().aplicar(List.of(junto)).jaAplicadas());
+    }
+
+    @Test
     void arquivoReal_temGabaritoEQuantidadeValidos() throws Exception {
         // o arquivo publicado precisa ser lido sem erro (formato do record)
         RevisaoLoader.Revisao[] itens;
@@ -167,9 +190,10 @@ class RevisaoLoaderTest {
                 // comentário de prova oficial: precisa do gabarito (o loader confere com o banco)
                 assertTrue(rev.correta() != null && rev.explicacao().startsWith("Gabarito: "),
                         "comentário sem gabarito ou fora do padrão: " + rev.hash());
-            } else if (rev.materia() == null && rev.assunto() == null && rev.enunciado() == null) {
+            } else if (rev.materia() == null && rev.assunto() == null && rev.enunciado() == null
+                    && rev.fundamento() == null) {
                 assertEquals(Boolean.FALSE, rev.ativa(),
-                        "sem alternativas nem comentário, a revisão só pode desativar, reclassificar ou limpar o enunciado");
+                        "sem alternativas nem comentário, a revisão só pode desativar, reclassificar, limpar o enunciado ou corrigir o fundamento");
             }
         }
     }
