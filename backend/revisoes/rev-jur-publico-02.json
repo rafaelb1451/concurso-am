@@ -125,5 +125,152 @@
  {
   "id": "e23044",
   "explicacao": "LDB, art. 36-B, II: a forma subsequente destina-se a quem já concluiu o ensino médio. A integrada e a concomitante são formas articuladas, para quem ainda cursa o ensino médio."
+ },
+ {
+  "id": "e14211",
+  "explicacao": "CF, art. 166, §9º, com a EC 126/2022: as emendas individuais vão até 2% da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, metade para ações e serviços públicos de saúde.",
+  "alt": {
+   "3": "dois por cento da receita corrente líquida do exercício anterior, metade para a saúde."
+  }
+ },
+ {
+  "id": "e17772",
+  "alt": {
+   "1": "instituições do sistema financeiro nacional, para socorrê-las, salvo mediante lei específica."
+  },
+  "explicacao": "LRF, art. 28: salvo mediante lei específica, não podem ser usados recursos públicos, inclusive de operações de crédito, para socorrer instituições do Sistema Financeiro Nacional."
+ },
+ {
+  "id": "e17780",
+  "alt": {
+   "4": "doação de bens e valores, financiamento por instituições financeiras federais e repasse de recursos de operações externas."
+  },
+  "explicacao": "LRF, art. 64, § 2º: a cooperação financeira compreende a doação de bens e valores, o financiamento por intermédio das instituições financeiras federais e o repasse de recursos oriundos de operações externas."
+ },
+ {
+  "id": "e17782",
+  "explicacao": "LRF, art. 68, § 1º, III e VI: integram o Fundo do RGPS a receita das contribuições do art. 195, I, a, e II, da CF e recursos do orçamento da União, entre outros bens e receitas."
+ },
+ {
+  "id": "e21183",
+  "alt": {
+   "4": "órgãos e entidades do próprio ente que concede a garantia."
+  },
+  "explicacao": "LRF, art. 40, § 1º, I: a garantia exige contragarantia de valor igual ou superior, mas ela não é exigida de órgãos e entidades do próprio ente."
+ },
+ {
+  "id": "e21175",
+  "explicacao": "LRF, art. 20, I: na União, o limite de 50% da RCL reparte-se em 2,5% para o Legislativo (incluído o TCU), 6% para o Judiciário, 40,9% para o Executivo e 0,6% para o Ministério Público da União."
+ },
+ {
+  "id": "e22273",
+  "alt": {
+   "2": "com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência, na forma da lei."
+  },
+  "explicacao": "CF, art. 100, § 2º: têm preferência, até o limite ali fixado, os créditos alimentícios de titulares com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência. Antiguidade da ação, valor, cessão ou advogado não são critérios."
+ },
+ {
+  "id": "e15182",
+  "alt": {
+   "2": "são computadas até o limite das disponibilidades de caixa ao fim do exercício; canceladas, o valor volta à saúde."
+  },
+  "explicacao": "LC 141/2012, art. 24, II e §§ 1º e 2º: contam os restos a pagar até o limite das disponibilidades de caixa consolidadas no Fundo de Saúde; cancelados ou prescritos, o valor deve ser aplicado em saúde até o fim do exercício seguinte."
+ },
+ {
+  "id": "e15177",
+  "explicacao": "A Lei 9.782/1999 cria a Anvisa para o controle sanitário de produtos e serviços. Planos de saúde são regulados pela ANS (Lei 9.961/2000)."
+ },
+ {
+  "id": "e22005",
+  "alt": {
+   "0": "aos 2 meses, admitida a aplicação até 11 meses e 29 dias de idade."
+  },
+  "explicacao": "Calendário Nacional de Vacinação (ampliação de 2024/2025): a 1ª dose do rotavírus é indicada aos 2 meses e pode ser aplicada de 1 mês e 15 dias até 11 meses e 29 dias; a 2ª, aos 4 meses, até 23 meses e 29 dias."
+ },
+ {
+  "id": "e22014",
+  "alt": {
+   "1": "7 consultas, intercaladas entre profissionais de medicina e de enfermagem, com início precoce."
+  },
+  "explicacao": "Portaria GM/MS 5.350/2024 (Rede Alyne): o pré-natal de risco habitual tem no mínimo 7 consultas, intercaladas entre medicina e enfermagem, com início até a 12ª semana. O mínimo anterior era de 6."
+ },
+ {
+  "id": "e26843",
+  "explicacao": "Lei 8.080/1990, art. 6º, § 1º. Detectar mudanças nos fatores determinantes da saúde é vigilância epidemiológica (§ 2º); recuperar e reabilitar trabalhadores expostos a riscos é saúde do trabalhador (§ 3º)."
+ },
+ {
+  "id": "e25859",
+  "explicacao": "A não contradição é um dos princípios do pensamento, junto da identidade e do terceiro excluído. A frase de que toda proposição é verdadeira ou falsa descreve o terceiro excluído; a da razão suficiente é o princípio de Leibniz."
+ },
+ {
+  "id": "e26916",
+  "explicacao": "O COSO prevê cinco componentes: ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação e monitoramento. Planejamento, organização, direção, coordenação e controle são funções administrativas."
+ },
+ {
+  "id": "e28764",
+  "explicacao": "As corporações reuniam artesãos de um mesmo ofício e regulavam a atividade, dentro de uma hierarquia de mestres, oficiais e aprendizes. Elas restringiam a concorrência, em vez de garantir a livre concorrência."
+ },
+ {
+  "id": "e28783",
+  "explicacao": "O conflito envolveu a escravidão, a autonomia dos estados e a preservação da União. Os sulistas, agrários, eram favoráveis ao livre-comércio, e os nortistas, industriais, ao protecionismo, e não o contrário."
+ },
+ {
+  "id": "e14476",
+  "alt": {
+   "1": "cinquenta por cento do valor dos benefícios a que teria direito, pelo prazo e nas condições da regulamentação."
+  },
+  "explicacao": "Lei 14.601/2023, art. 6º: a regra de proteção mantém a família com 50% dos benefícios por período limitado. O prazo, de até 24 meses na redação original, foi reduzido por regulamento para novos casos (Portaria MDS 1.084/2025)."
+ },
+ {
+  "id": "e16887",
+  "explicacao": "O CadÚnico deve ser atualizado pelo menos a cada 24 meses e sempre que houver mudança na situação da família (Decreto 11.016/2022)."
+ },
+ {
+  "id": "e16904",
+  "explicacao": "A Política Nacional para a População em Situação de Rua foi instituída pelo Decreto 7.053/2009.",
+  "alt": {
+   "2": "Decreto nº 11.016, de 2022, que disciplina o Cadastro Único de programas sociais do governo federal atual"
+  }
+ },
+ {
+  "id": "e19162",
+  "explicacao": "A revisão e a averiguação cadastrais verificam se a família continua atendendo aos critérios e se as informações são fidedignas, com oportunidade de atualização (Decreto 11.016/2022).",
+  "alt": {
+   "3": "transferir ao município a definição dos valores dos benefícios pagos pelo programa"
+  }
+ },
+ {
+  "id": "e19163",
+  "explicacao": "No CadÚnico, o responsável familiar presta as informações da família, e cada pessoa cadastrada recebe o NIS (Decreto 11.016/2022)."
+ },
+ {
+  "id": "e19184",
+  "explicacao": "O CadÚnico prevê cadastramento diferenciado de grupos populacionais específicos e tradicionais, com busca ativa (Decreto 11.016/2022)."
+ },
+ {
+  "id": "e20279",
+  "explicacao": "A segurança de sobrevivência ou de renda, prevista na PNAS e na NOB/SUAS, opera por benefícios continuados e eventuais, como o BPC e os benefícios eventuais."
+ },
+ {
+  "id": "e18010",
+  "explicacao": "PNAS e NOB/SUAS: as seguranças incluem renda, acolhida e convívio. O acolhimento provisório concretiza a segurança de acolhida; a assistência não se reduz à renda.",
+  "alt": {
+   "3": "apenas cadastro em lista de espera para moradia definitiva em programa habitacional"
+  }
+ },
+ {
+  "id": "e20284",
+  "explicacao": "O BPC na Escola (Portaria Normativa Interministerial 18/2007) busca o acesso e a permanência escolar de crianças e adolescentes com deficiência beneficiários do BPC."
+ },
+ {
+  "id": "e16892",
+  "explicacao": "São objetivos da assistência social a proteção social, a vigilância socioassistencial e a defesa de direitos (LOAS, art. 2º, I a III)."
+ },
+ {
+  "id": "e29046",
+  "alt": {
+   "0": "identificação, análise e avaliação dos riscos, que precedem o tratamento e contam com comunicação e monitoramento."
+  },
+  "explicacao": "Na ISO 31000, o processo de avaliação de riscos reúne identificação, análise e avaliação. O tratamento vem depois, e a comunicação e o monitoramento acompanham todo o processo."
  }
 ]

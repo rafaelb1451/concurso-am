@@ -5888,6 +5888,330 @@
   "explicacao": "LDB, art. 36-B, II: a forma subsequente destina-se a quem já concluiu o ensino médio. A integrada e a concomitante são formas articuladas, para quem ainda cursa o ensino médio."
  },
  {
+  "hash": "74481ea1c8be0cb3e8b01e8ba796caba",
+  "alternativas": [
+   "cinco por cento da receita corrente líquida, sem destinação mínima para a saúde .",
+   "zero vírgula cinco por cento da receita tributária, todo para a saúde.",
+   "dez por cento do orçamento fiscal, conforme escolha do relator-geral.",
+   "dois por cento da receita corrente líquida do exercício anterior, metade para a saúde.",
+   "um por cento da despesa total fixada, sem qualquer vinculação temática."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 166, §9º, com a EC 126/2022: as emendas individuais vão até 2% da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, metade para ações e serviços públicos de saúde."
+ },
+ {
+  "hash": "19ffbd09f4e93ab048864e7fed39117b",
+  "alternativas": [
+   "empresas estatais dependentes, ainda que mediante lei específica e previsão orçamentária, por se tratar de despesa de custeio vedada.",
+   "instituições do sistema financeiro nacional, para socorrê-las, salvo mediante lei específica.",
+   "entidades privadas sem fins lucrativos, ainda que prestem serviços de interesse público reconhecido pela administração do ente.",
+   "pessoas físicas em situação de vulnerabilidade social, ainda que a destinação decorra de programa social instituído por lei específica.",
+   "organizações sociais qualificadas, ainda que o repasse decorra de contrato de gestão celebrado com o poder público do ente federativo."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 28: salvo mediante lei específica, não podem ser usados recursos públicos, inclusive de operações de crédito, para socorrer instituições do Sistema Financeiro Nacional."
+ },
+ {
+  "hash": "0459fce5a42560104e7454a250f8f4ce",
+  "alternativas": [
+   "a assunção definitiva das dívidas consolidadas dos municípios que ultrapassarem os limites fixados pelo Senado Federal em resolução.",
+   "a concessão de garantias ilimitadas às operações de crédito municipais destinadas ao pagamento de despesas correntes de custeio.",
+   "a dispensa do cumprimento dos limites de despesa com pessoal pelos municípios assistidos, durante o período de modernização administrativa.",
+   "a transferência de servidores federais para os quadros municipais, com ônus integral para a União, pelo prazo de quatro exercícios.",
+   "doação de bens e valores, financiamento por instituições financeiras federais e repasse de recursos de operações externas."
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 64, § 2º: a cooperação financeira compreende a doação de bens e valores, o financiamento por intermédio das instituições financeiras federais e o repasse de recursos oriundos de operações externas."
+ },
+ {
+  "hash": "f91101ac04f782eb7e10cc689d80791e",
+  "alternativas": [
+   "os recursos arrecadados com a alienação de bens do patrimônio público federal, destinados exclusivamente ao pagamento de benefícios previdenciários.",
+   "as contribuições sociais do art. 195, I, 'a', e II, da Constituição e as dotações para pagamento dos benefícios do regime geral.",
+   "as receitas de operações de crédito contratadas pela União para o financiamento do déficit do regime geral de previdência social.",
+   "os valores correspondentes às emendas parlamentares individuais destinadas a ações e serviços públicos de saúde e de assistência social.",
+   "as contribuições dos servidores públicos civis da União ao regime próprio de previdência, bem como a contrapartida do ente federativo."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 68, § 1º, III e VI: integram o Fundo do RGPS a receita das contribuições do art. 195, I, a, e II, da CF e recursos do orçamento da União, entre outros bens e receitas."
+ },
+ {
+  "hash": "8ab819c93fc7591160126fffa8ce4cef",
+  "alternativas": [
+   "qualquer estado ou município, independentemente de adimplência ou de valor da garantia concedida pela União em operação de crédito interno ou externo do ente beneficiário",
+   "empresas privadas nacionais, desde que apresentem balanço positivo e certidões fiscais regulares perante a Fazenda Pública do ente garantidor da operação de crédito",
+   "partidos políticos e entidades sindicais, dispensados de contragarantia em razão de sua natureza jurídica especial prevista na Lei de Responsabilidade Fiscal vigente no país",
+   "pessoas físicas de alta renda, cuja capacidade financeira presumida substitui contragarantia formal exigida para concessão de garantia pelo ente público garantidor",
+   "órgãos e entidades do próprio ente que concede a garantia."
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 40, § 1º, I: a garantia exige contragarantia de valor igual ou superior, mas ela não é exigida de órgãos e entidades do próprio ente."
+ },
+ {
+  "hash": "c82ed2fe070ad4817978e5b120ca346d",
+  "alternativas": [
+   "50%, correspondente à integralidade do limite global da União, sem repartição com Legislativo, Judiciário, Ministério Público e Defensoria Pública da União previstos",
+   "40,9%",
+   "37,9%, percentual atribuído ao Poder Executivo estadual na repartição do limite global de pessoal dos estados estabelecida pela Lei de Responsabilidade Fiscal vigente",
+   "54%, limite global de despesa com pessoal dos municípios, aplicado indistintamente à União por ausência de repartição específica entre Poderes federais na lei complementar",
+   "60%, limite global dos estados e municípios, utilizado também pela União para despesa total com pessoal de todos os Poderes e órgãos autônomos federais"
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 20, I: na União, o limite de 50% da RCL reparte-se em 2,5% para o Legislativo (incluído o TCU), 6% para o Judiciário, 40,9% para o Executivo e 0,6% para o Ministério Público da União."
+ },
+ {
+  "hash": "c16cb36feee0d3de2bcce2cf98a0ae3c",
+  "alternativas": [
+   "que primeiro ajuizaram a ação de conhecimento, independentemente da idade ou condição de saúde do credor",
+   "com créditos de maior valor, por representarem maior risco fiscal para o ente público devedor do precatório",
+   "com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência, na forma da lei.",
+   "que cederam seus créditos a terceiros, por terem antecipado o recebimento mediante deságio no mercado",
+   "representados por advogados com maior tempo de inscrição, critério de antiguidade profissional adotado em lei"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 100, § 2º: têm preferência, até o limite ali fixado, os créditos alimentícios de titulares com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência. Antiguidade da ação, valor, cessão ou advogado não são critérios."
+ },
+ {
+  "hash": "18f3b6c3bec3202fab2996a552816ea2",
+  "alternativas": [
+   "computam integralmente no exercício da inscrição, ainda que nunca venham a ser efetivamente pagas pelo ente.",
+   "são automaticamente canceladas, sem qualquer repercussão sobre o cálculo do percentual mínimo constitucional, ainda que haja orientação técnica ou jurisprudencial em sentido oposto.",
+   "são computadas até o limite das disponibilidades de caixa ao fim do exercício; canceladas, o valor volta à saúde.",
+   "podem ser computadas em duplicidade, no exercício da inscrição e novamente no exercício do pagamento efetivo.",
+   "dispensam registro no sistema de informações sobre orçamentos públicos em saúde mantido pelo Ministério."
+  ],
+  "correta": 2,
+  "explicacao": "LC 141/2012, art. 24, II e §§ 1º e 2º: contam os restos a pagar até o limite das disponibilidades de caixa consolidadas no Fundo de Saúde; cancelados ou prescritos, o valor deve ser aplicado em saúde até o fim do exercício seguinte."
+ },
+ {
+  "hash": "b836449e488546eeb7348929dcbf75c9",
+  "alternativas": [
+   "planos privados de assistência à saúde, cujos reajustes e coberturas são por ela diretamente regulados e fiscalizados, independentemente do regime jurídico especificamente aplicável à hipótese.",
+   "produção e comercialização de produtos e serviços submetidos à vigilância sanitária, inclusive medicamentos e alimentos.",
+   "hospitais públicos municipais, cuja gestão administrativa e orçamentária lhe é diretamente subordinada por lei.",
+   "conselhos profissionais de saúde, cujos códigos de ética são por ela elaborados e aplicados aos inscritos.",
+   "tributos incidentes sobre medicamentos, cuja arrecadação e fiscalização competem à agência reguladora sanitária."
+  ],
+  "correta": 1,
+  "explicacao": "A Lei 9.782/1999 cria a Anvisa para o controle sanitário de produtos e serviços. Planos de saúde são regulados pela ANS (Lei 9.961/2000)."
+ },
+ {
+  "hash": "9542751cf14ea634d31c8cfa666fbd90",
+  "alternativas": [
+   "aos 2 meses, admitida a aplicação até 11 meses e 29 dias de idade.",
+   "aos 6 meses, podendo ser iniciada até os 12 meses completos sem qualquer limite máximo de idade para a criança",
+   "ao nascer, junto com BCG e hepatite B, com segunda dose obrigatória aos 15 meses de idade da criança",
+   "apenas a partir dos 12 meses, em dose única anual aplicada durante as campanhas nacionais de multivacinação",
+   "aos 4 anos, como reforço escolar, sendo vedada sua aplicação em lactentes menores de um ano de idade"
+  ],
+  "correta": 0,
+  "explicacao": "Calendário Nacional de Vacinação (ampliação de 2024/2025): a 1ª dose do rotavírus é indicada aos 2 meses e pode ser aplicada de 1 mês e 15 dias até 11 meses e 29 dias; a 2ª, aos 4 meses, até 23 meses e 29 dias."
+ },
+ {
+  "hash": "7bde382bff8af713c262af6dbac7b317",
+  "alternativas": [
+   "2 consultas, uma no primeiro trimestre e outra próxima ao parto, suficientes para todos os exames e orientações",
+   "7 consultas, intercaladas entre profissionais de medicina e de enfermagem, com início precoce.",
+   "12 consultas mensais obrigatórias, sem qualquer possibilidade de adaptação ao risco e à idade gestacional da mulher",
+   "apenas 1 consulta para solicitação de exames, sendo as demais substituídas por ultrassonografias seriadas de rotina",
+   "consultas semanais desde a descoberta da gravidez, independentemente de risco, trimestre ou condições clínicas"
+  ],
+  "correta": 1,
+  "explicacao": "Portaria GM/MS 5.350/2024 (Rede Alyne): o pré-natal de risco habitual tem no mínimo 7 consultas, intercaladas entre medicina e enfermagem, com início até a 12ª semana. O mínimo anterior era de 6."
+ },
+ {
+  "hash": "f7249b257a3da6c46a1517569df80558",
+  "alternativas": [
+   "fixar os valores dos serviços contratados com as entidades privadas por meio de convênio.",
+   "coordenar as redes integradas de assistência de alta complexidade e de laboratórios públicos.",
+   "promover a recuperação e a reabilitação da saúde dos trabalhadores expostos a riscos.",
+   "conhecer, detectar ou prevenir mudanças nos fatores determinantes e condicionantes da saúde coletiva.",
+   "eliminar, diminuir ou prevenir riscos à saúde decorrentes do meio, da produção e dos serviços."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 8.080/1990, art. 6º, § 1º. Detectar mudanças nos fatores determinantes da saúde é vigilância epidemiológica (§ 2º); recuperar e reabilitar trabalhadores expostos a riscos é saúde do trabalhador (§ 3º)."
+ },
+ {
+  "hash": "60ba89f67a234d64f60c24bf72bda06d",
+  "alternativas": [
+   "toda proposição é verdadeira ou falsa, e não há terceira possibilidade, sendo vedada qualquer contradição entre elas.",
+   "todo efeito possui uma causa, que o antecede no tempo.",
+   "tudo o que existe tem uma razão suficiente para existir.",
+   "uma proposição não pode ser verdadeira e falsa ao mesmo tempo e sob o mesmo aspecto.",
+   "toda coisa é idêntica a si mesma, em qualquer circunstância."
+  ],
+  "correta": 3,
+  "explicacao": "A não contradição é um dos princípios do pensamento, junto da identidade e do terceiro excluído. A frase de que toda proposição é verdadeira ou falsa descreve o terceiro excluído; a da razão suficiente é o princípio de Leibniz."
+ },
+ {
+  "hash": "ecdc178da733f21874dd553cbbcbe825",
+  "alternativas": [
+   "ambiente jurídico, fiscal, político, cultural e social em que o órgão atua.",
+   "auditoria, correição, ouvidoria, transparência e integridade da gestão pública.",
+   "prevenção, detecção, correção, punição e reabilitação dos agentes responsáveis.",
+   "planejamento, organização, direção, coordenação e controle das atividades da organização.",
+   "ambiente de controle, avaliação de riscos, atividades de controle, informação e monitoramento."
+  ],
+  "correta": 4,
+  "explicacao": "O COSO prevê cinco componentes: ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação e monitoramento. Planejamento, organização, direção, coordenação e controle são funções administrativas."
+ },
+ {
+  "hash": "e7eb8869c775b844f715e3487781dd40",
+  "alternativas": [
+   "regular a produção artesanal, controlando qualidade, preços e a formação de mestres, oficiais e aprendizes.",
+   "organizar exércitos privados para defender os senhores feudais contra invasões, pois as invasões ameaçavam constantemente as cidades.",
+   "administrar as terras dos mosteiros e coletar o dízimo dos camponeses.",
+   "organizar as peregrinações religiosas até Jerusalém, durante as Cruzadas.",
+   "garantir a livre concorrência, sem qualquer controle de preços ou de qualidade."
+  ],
+  "correta": 0,
+  "explicacao": "As corporações reuniam artesãos de um mesmo ofício e regulavam a atividade, dentro de uma hierarquia de mestres, oficiais e aprendizes. Elas restringiam a concorrência, em vez de garantir a livre concorrência."
+ },
+ {
+  "hash": "2b5f2d0a1f67cdee4c06726ef4693cd1",
+  "alternativas": [
+   "a defesa do protecionismo industrial pelo Sul e do livre-comércio pelo Norte.",
+   "a independência das treze colônias, ainda sob o domínio britânico.",
+   "a escravidão, que sustentava a economia das plantations do Sul, e a defesa da União.",
+   "a questão do voto feminino, que dividia as regiões do país.",
+   "a disputa de territórios com o México, que se opunha aos norte-americanos, que ainda ocupava parte do território."
+  ],
+  "correta": 2,
+  "explicacao": "O conflito envolveu a escravidão, a autonomia dos estados e a preservação da União. Os sulistas, agrários, eram favoráveis ao livre-comércio, e os nortistas, industriais, ao protecionismo, e não o contrário."
+ },
+ {
+  "hash": "4118491b1bb457295795f0641610ff97",
+  "alternativas": [
+   "a totalidade dos benefícios, por prazo indeterminado e sem revisão , observadas as exceções expressamente previstas na disciplina aplicável ao caso concreto.",
+   "cinquenta por cento do valor dos benefícios a que teria direito, pelo prazo e nas condições da regulamentação.",
+   "apenas o benefício primeira infância, por até seis meses.",
+   "nenhum benefício, com desligamento imediato e definitivo.",
+   "o dobro dos benefícios, como incentivo à elevação da renda."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 14.601/2023, art. 6º: a regra de proteção mantém a família com 50% dos benefícios por período limitado. O prazo, de até 24 meses na redação original, foi reduzido por regulamento para novos casos (Portaria MDS 1.084/2025)."
+ },
+ {
+  "hash": "bf64bdae589316150013df3b2b77d2e9",
+  "alternativas": [
+   "apenas quando a família solicitar novo benefício federal, dispensada atualização periódica obrigatória alguma",
+   "pelo menos a cada vinte e quatro meses, e sempre que houver alteração na situação da família cadastrada",
+   "a cada dez anos, salvo determinação judicial específica em processo de revisão de benefício assistencial",
+   "mensalmente, sob pena de cancelamento imediato de todos os benefícios sociais da família de baixa renda",
+   "somente em anos de censo demográfico, quando o instituto de estatística visita todos os domicílios do país"
+  ],
+  "correta": 1,
+  "explicacao": "O CadÚnico deve ser atualizado pelo menos a cada 24 meses e sempre que houver mudança na situação da família (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "52b199e89a84fdab5db106847cff8abd",
+  "alternativas": [
+   "Decreto nº 6.214, de 2007, que regulamenta exclusivamente o benefício de prestação continuada assistencial",
+   "Lei nº 8.742, de 1993, em capítulo próprio sobre centros de referência especializados para população de rua, de acordo com o regime jurídico previsto para casos semelhantes ao narrado",
+   "Decreto nº 11.016, de 2022, que disciplina o Cadastro Único de programas sociais do governo federal atual",
+   "Decreto nº 7.053, de 2009, que criou também comitê intersetorial de acompanhamento e monitoramento nacional",
+   "Lei nº 10.741, de 2003, que instituiu o estatuto da pessoa idosa e suas medidas de proteção integral"
+  ],
+  "correta": 3,
+  "explicacao": "A Política Nacional para a População em Situação de Rua foi instituída pelo Decreto 7.053/2009."
+ },
+ {
+  "hash": "3d72ada8e82acae2252f63f3770615e7",
+  "alternativas": [
+   "punir famílias pobres com cancelamento automático",
+   "substituir o acompanhamento socioassistencial",
+   "selecionar famílias por sorteio",
+   "transferir ao município a definição dos valores dos benefícios pagos pelo programa",
+   "verificar a permanência dos critérios e a fidedignidade das informações declaradas"
+  ],
+  "correta": 4,
+  "explicacao": "A revisão e a averiguação cadastrais verificam se a família continua atendendo aos critérios e se as informações são fidedignas, com oportunidade de atualização (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "dc2f0587c6ff3bd7d35de45a251157b9",
+  "alternativas": [
+   "CPF assistencial, documento criado exclusivamente para beneficiários do Bolsa Família e válido apenas para saque do benefício mensal do programa federal",
+   "título de eleitor social, exigido para acesso a serviços do CRAS e do CREAS em todo o território nacional pelos usuários da assistência social",
+   "NIS (Número de Identificação Social)",
+   "registro previdenciário obrigatório",
+   "cartão do SUS assistencial, que substitui documentos civis e comprova"
+  ],
+  "correta": 2,
+  "explicacao": "No CadÚnico, o responsável familiar presta as informações da família, e cada pessoa cadastrada recebe o NIS (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "4e67ceb1927b8fac37fc65e99d442a70",
+  "alternativas": [
+   "apenas servidores públicos de alta renda",
+   "exclusivamente famílias com residência fixa e documentação completa",
+   "somente beneficiários já incluídos em programas",
+   "quilombolas, indígenas, população em situação de rua e catadores de materiais recicláveis",
+   "apenas moradores de capitais, pois o Cadastro Único não alcança comunidades rurais"
+  ],
+  "correta": 3,
+  "explicacao": "O CadÚnico prevê cadastramento diferenciado de grupos populacionais específicos e tradicionais, com busca ativa (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "8d503c7adf424356c32e200600396837",
+  "alternativas": [
+   "do acolhimento institucional prolongado de pessoas em situação de rua, com oferta de moradia, alimentação e acompanhamento psicossocial continuado, de acordo com as normas que regem a matéria e com a interpretação consolidada dos órgãos competentes para a fiscalização e o controle da atividade correspondente.",
+   "da concessão de benefícios continuados e eventuais que assegurem meios de subsistência a quem deles necessitar, como o BPC e os benefícios eventuais.",
+   "da reconstrução de vínculos familiares fragilizados por situações de violência, negligência ou abandono identificadas pela equipe do CREAS.",
+   "da oferta de espaços de convivência e fortalecimento de vínculos para crianças, adolescentes, jovens e idosos referenciados ao CRAS do território.",
+   "do desenvolvimento de potencialidades e da aquisição de autonomia por meio do trabalho social com famílias realizado no âmbito do PAIF."
+  ],
+  "correta": 1,
+  "explicacao": "A segurança de sobrevivência ou de renda, prevista na PNAS e na NOB/SUAS, opera por benefícios continuados e eventuais, como o BPC e os benefícios eventuais."
+ },
+ {
+  "hash": "a2615156ecefef05377f8b20d9f9ac9b",
+  "alternativas": [
+   "exclusivamente transferência monetária mensal",
+   "apenas orientação jurídica gratuita, sem provisão material",
+   "somente benefícios previdenciários contributivos",
+   "apenas cadastro em lista de espera para moradia definitiva em programa habitacional",
+   "serviços de acolhimento e provisão de necessidades básicas em situações de desabrigo"
+  ],
+  "correta": 4,
+  "explicacao": "PNAS e NOB/SUAS: as seguranças incluem renda, acolhida e convívio. O acolhimento provisório concretiza a segurança de acolhida; a assistência não se reduz à renda."
+ },
+ {
+  "hash": "320a052a47b7f749cab1e1b0f8246daa",
+  "alternativas": [
+   "substituir o pagamento do BPC por bolsas de estudo integrais em instituições privadas de ensino, para beneficiários em idade escolar obrigatória regularmente matriculados.",
+   "condicionar a manutenção do BPC de crianças e adolescentes à frequência escolar mínima de setenta e cinco por cento, com suspensão automática do benefício em caso de faltas, observadas as formalidades legais pertinentes e as orientações expedidas pelos órgãos responsáveis pela orientação, fiscalização e controle da matéria no âmbito correspondente.",
+   "financiar a construção de escolas especiais exclusivas para beneficiários do BPC, separando-os dos demais estudantes da rede pública regular de ensino do município.",
+   "conceder um benefício adicional mensal, equivalente a meio salário mínimo, às famílias de beneficiários do BPC matriculados na educação básica pública ou privada.",
+   "garantir o acesso e a permanência na escola de crianças e adolescentes com deficiência beneficiários do BPC, identificando e superando barreiras que impeçam sua escolarização."
+  ],
+  "correta": 4,
+  "explicacao": "O BPC na Escola (Portaria Normativa Interministerial 18/2007) busca o acesso e a permanência escolar de crianças e adolescentes com deficiência beneficiários do BPC."
+ },
+ {
+  "hash": "31b8743eefad527f5cbd718c88b20110",
+  "alternativas": [
+   "fiscalização tributária, arrecadação de contribuições e defesa do patrimônio público municipal e estadual, conforme entendimento consolidado sobre a matéria no ordenamento vigente",
+   "proteção social, vigilância socioassistencial e defesa de direitos, de forma articulada no âmbito do SUAS",
+   "policiamento comunitário, vigilância patrimonial e defesa civil em situações de calamidade pública local",
+   "concessão de aposentadorias, perícia médica previdenciária e defesa judicial da União em juízo federal",
+   "licenciamento ambiental, vigilância sanitária e defesa do consumidor em relações de consumo de massa"
+  ],
+  "correta": 1,
+  "explicacao": "São objetivos da assistência social a proteção social, a vigilância socioassistencial e a defesa de direitos (LOAS, art. 2º, I a III)."
+ },
+ {
+  "hash": "f50c6dc932ed0e44f94ec9fefd871c6b",
+  "alternativas": [
+   "identificação, análise e avaliação dos riscos, que precedem o tratamento e contam com comunicação e monitoramento.",
+   "contratação de seguradoras, pagamento de prêmios e recebimento de indenizações, após a materialização dos riscos cobertos.",
+   "planejamento, execução e avaliação dos orçamentos, segundo os ciclos estabelecidos na legislação orçamentária de cada ente.",
+   "auditoria, sanção e arquivamento dos achados, seguidos da responsabilização individual dos gestores pelos riscos materializados.",
+   "tratamento, reavaliação e encerramento dos riscos, sem etapas de identificação ou de análise prévia do contexto organizacional."
+  ],
+  "correta": 0,
+  "explicacao": "Na ISO 31000, o processo de avaliação de riscos reúne identificação, análise e avaliação. O tratamento vem depois, e a comunicação e o monitoramento acompanham todo o processo."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
