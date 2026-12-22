@@ -3378,6 +3378,102 @@
   "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único não impede a instituição de adquirir, no mercado, títulos da dívida pública para atender investimento de clientes, ou títulos da União para aplicar recursos próprios."
  },
  {
+  "hash": "f2e5323d11e1a370f7f8b66c3dc828c0",
+  "alternativas": [
+   "apenas os gastos com pessoal ativo e inativo do Poder Executivo, incluídos os encargos sociais e as contribuições recolhidas às entidades de previdência.",
+   "os valores transferidos a Estados e Municípios por determinação constitucional ou legal e as contribuições do art. 195, I, a, e II, e do art. 239 da Constituição.",
+   "o montante da dívida consolidada líquida do ente federado.",
+   "as receitas de capital oriundas de operações de crédito interno.",
+   "os restos a pagar processados inscritos no exercício anterior."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 2º, IV: a RCL soma as receitas correntes do mês e dos onze anteriores, excluídas as duplicidades. Na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Dívida e restos a pagar não são deduções."
+ },
+ {
+  "hash": "2761aafec81156f3b29785b7baa97cf4",
+  "alternativas": [
+   "pagamento de pessoal ativo e inativo da administração federal direta, autárquica e fundacional, como dedução principal da receita corrente líquida da União calculada",
+   "amortização da dívida pública mobiliária federal, deduzida integralmente da receita corrente para apuração de limites de pessoal e endividamento previstos na LRF",
+   "despesas com saúde e educação vinculadas constitucionalmente, excluídas da receita corrente líquida para cálculo de limites fiscais estabelecidos pela lei complementar",
+   "investimentos em infraestrutura de transportes e energia, deduzidos da receita corrente líquida em razão de sua natureza de despesa de capital do orçamento federal",
+   "financiamento da previdência (art. 195, I, a, e II, da Constituição) e para o PIS/PASEP (art. 239)"
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a (do empregador sobre a folha), e II (do trabalhador), além das do art. 239 (PIS/PASEP). COFINS e CSLL não são deduzidas."
+ },
+ {
+  "hash": "2889253135faf631df53d80f5b93f06d",
+  "alternativas": [
+   "todas as despesas de pessoal e custeio, de modo que a RCL corresponda ao superávit financeiro apurado no balanço patrimonial anual.",
+   "receitas de operações de crédito e alienação de bens, que são receitas de capital e não integram a base de cálculo da RCL.",
+   "apenas multas de trânsito e receitas patrimoniais, mantendo-se integralmente impostos e contribuições arrecadados pela União Federal.",
+   "transferências constitucionais a estados e municípios, contribuições previdenciárias do art. 195, I, a, e II, e PIS/PASEP.",
+   "transferências voluntárias recebidas de outros entes, ainda que destinadas ao custeio de programas de saúde e educação pública."
+  ],
+  "correta": 3,
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Operações de crédito e alienação de bens são receitas de capital e nem entram na base."
+ },
+ {
+  "hash": "b9a5ff366d65cc565445f16e25ba19b8",
+  "alternativas": [
+   "a concessão de empréstimos destinados ao pagamento de despesas correntes de custeio, desde que autorizada na lei orçamentária anual do ente controlador.",
+   "a realização de operações de antecipação de receita orçamentária, desde que liquidadas até o dia dez de dezembro do exercício de sua contratação.",
+   "a aquisição, no mercado, de títulos da dívida pública para investimento de clientes, ou de títulos da União para aplicação de recursos próprios.",
+   "a concessão de garantias a operações de crédito do ente controlador destinadas a investimentos em infraestrutura urbana e saneamento básico.",
+   "a aquisição de títulos da dívida pública de outros entes da Federação, para composição da carteira de investimentos da instituição financeira estatal."
+  ],
+  "correta": 2,
+  "explicacao": "LRF, art. 33: a operação irregular é nula, com devolução do principal sem juros. Art. 36: instituição financeira estatal não empresta ao ente que a controla; o parágrafo único permite adquirir, no mercado, títulos da dívida pública para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "db6953c3c13895ef965dfbd585f02fd1",
+  "alternativas": [
+   "a qualquer pessoa jurídica de direito privado nacional, ainda que sem nenhum vínculo societário ou contratual com o ente que controla a instituição financeira.",
+   "ao ente controlador, o que não a impede de adquirir títulos da dívida de emissão da União para aplicação de recursos próprios.",
+   "a outros entes da Federação, em qualquer hipótese e sem exceção, inclusive quando a operação não se destine a despesas correntes nem a refinanciar dívidas.",
+   "apenas a empresas estatais dependentes do mesmo ente.",
+   "somente a partidos políticos e organizações religiosas."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único permite adquirir, no mercado, títulos para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "1e87213a6bad3de500f6e3005996b058",
+  "alternativas": [
+   "30 de abril do exercício seguinte, em publicação no Diário Oficial da União e em meio eletrônico de acesso público.",
+   "31 de março do exercício seguinte, juntamente com a prestação de contas anual do Presidente da República ao Congresso Nacional.",
+   "30 de junho do exercício seguinte, por meio eletrônico de acesso público.",
+   "30 de setembro do exercício seguinte, após o julgamento das contas dos chefes do Poder Executivo pelos tribunais de contas.",
+   "31 de dezembro do exercício seguinte, como parte integrante do balanço geral da União publicado pelo Tesouro Nacional."
+  ],
+  "correta": 2,
+  "explicacao": "LRF, art. 51: a União promove a consolidação até 30 de junho, relativa ao exercício anterior. Pelo § 1º, na redação da LC 178/2021, Estados e Municípios encaminham suas contas à União até 30 de abril."
+ },
+ {
+  "hash": "0dd1408f2d923ee6f54c12978618665b",
+  "alternativas": [
+   "a propriedade exclusiva de todas as jazidas minerais e dos potenciais de energia hidráulica situados em seus respectivos territórios.",
+   "o direito de instituir imposto sobre a extração de petróleo e gás natural.",
+   "a totalidade dos royalties, sem qualquer parcela da União.",
+   "participação no resultado da exploração de petróleo, gás natural, recursos hídricos para energia e outros minerais, ou compensação financeira.",
+   "isenção de todos os tributos federais incidentes sobre a exploração."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 20, § 1º: participação no resultado ou compensação financeira pela exploração desses recursos. O enunciado usa a redação anterior à EC 102/2019, que passou a assegurar o direito à União, aos Estados, ao Distrito Federal e aos Municípios, no lugar de órgãos da administração direta da União."
+ },
+ {
+  "hash": "acc844e58f229c79129f63f4bebd546b",
+  "alternativas": [
+   "tributária vinculada ao imposto de renda, repartida pelos percentuais do Fundo de Participação dos Estados e do Distrito Federal.",
+   "originária/patrimonial decorrente da exploração de bens públicos, distinta de tributo repartido por fundos de participação.",
+   "de operação de crédito contratada com empresas exploradoras, sujeita a limites do Senado e registro como dívida consolidada do ente.",
+   "decorrente de multa administrativa aplicada a concessionárias, sempre classificada como receita de capital para fins orçamentários do ente.",
+   "transferência voluntária da União, concedida discricionariamente por convênio e suspensa sempre que o ente descumprir limites da LRF."
+  ],
+  "correta": 1,
+  "explicacao": "CF, art. 20, § 1º: royalties e compensação financeira são receita originária, pela exploração de bens públicos. O enunciado usa a redação anterior à EC 102/2019; o texto atual assegura o direito à União, aos Estados, ao Distrito Federal e aos Municípios."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

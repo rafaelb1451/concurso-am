@@ -158,5 +158,59 @@
    "4": "a aquisição de títulos da dívida de emissão da União para aplicação de recursos próprios da instituição financeira"
   },
   "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único não impede a instituição de adquirir, no mercado, títulos da dívida pública para atender investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "id": "e14620",
+  "alt": {
+   "0": "apenas os gastos com pessoal ativo e inativo do Poder Executivo, incluídos os encargos sociais e as contribuições recolhidas às entidades de previdência.",
+   "1": "os valores transferidos a Estados e Municípios por determinação constitucional ou legal e as contribuições do art. 195, I, a, e II, e do art. 239 da Constituição."
+  },
+  "explicacao": "LRF, art. 2º, IV: a RCL soma as receitas correntes do mês e dos onze anteriores, excluídas as duplicidades. Na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Dívida e restos a pagar não são deduções."
+ },
+ {
+  "id": "e21167",
+  "alt": {
+   "4": "financiamento da previdência (art. 195, I, a, e II, da Constituição) e para o PIS/PASEP (art. 239)"
+  },
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a (do empregador sobre a folha), e II (do trabalhador), além das do art. 239 (PIS/PASEP). COFINS e CSLL não são deduzidas."
+ },
+ {
+  "id": "e15427",
+  "alt": {
+   "3": "transferências constitucionais a estados e municípios, contribuições previdenciárias do art. 195, I, a, e II, e PIS/PASEP."
+  },
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Operações de crédito e alienação de bens são receitas de capital e nem entram na base."
+ },
+ {
+  "id": "e18178",
+  "alt": {
+   "2": "a aquisição, no mercado, de títulos da dívida pública para investimento de clientes, ou de títulos da União para aplicação de recursos próprios."
+  },
+  "explicacao": "LRF, art. 33: a operação irregular é nula, com devolução do principal sem juros. Art. 36: instituição financeira estatal não empresta ao ente que a controla; o parágrafo único permite adquirir, no mercado, títulos da dívida pública para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "id": "e14628",
+  "alt": {
+   "0": "a qualquer pessoa jurídica de direito privado nacional, ainda que sem nenhum vínculo societário ou contratual com o ente que controla a instituição financeira.",
+   "1": "ao ente controlador, o que não a impede de adquirir títulos da dívida de emissão da União para aplicação de recursos próprios.",
+   "2": "a outros entes da Federação, em qualquer hipótese e sem exceção, inclusive quando a operação não se destine a despesas correntes nem a refinanciar dívidas."
+  },
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único permite adquirir, no mercado, títulos para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "id": "e17778",
+  "explicacao": "LRF, art. 51: a União promove a consolidação até 30 de junho, relativa ao exercício anterior. Pelo § 1º, na redação da LC 178/2021, Estados e Municípios encaminham suas contas à União até 30 de abril."
+ },
+ {
+  "id": "e14651",
+  "explicacao": "CF, art. 20, § 1º: participação no resultado ou compensação financeira pela exploração desses recursos. O enunciado usa a redação anterior à EC 102/2019, que passou a assegurar o direito à União, aos Estados, ao Distrito Federal e aos Municípios, no lugar de órgãos da administração direta da União.",
+  "alt": {
+   "0": "a propriedade exclusiva de todas as jazidas minerais e dos potenciais de energia hidráulica situados em seus respectivos territórios.",
+   "3": "participação no resultado da exploração de petróleo, gás natural, recursos hídricos para energia e outros minerais, ou compensação financeira."
+  }
+ },
+ {
+  "id": "e15897",
+  "explicacao": "CF, art. 20, § 1º: royalties e compensação financeira são receita originária, pela exploração de bens públicos. O enunciado usa a redação anterior à EC 102/2019; o texto atual assegura o direito à União, aos Estados, ao Distrito Federal e aos Municípios."
  }
 ]

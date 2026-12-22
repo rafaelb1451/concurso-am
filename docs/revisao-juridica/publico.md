@@ -16,7 +16,7 @@ nunca foram alterados.
 | Direito Previdenciário | 279 | 279 (todas) | 0 |
 | Direito Eleitoral | 120 | 120 (todas) | 0 |
 | Legislação Institucional (PM-AM) | 146 | 146 (todas) | 0 |
-| Direito Financeiro | 575 | 313 | 262 |
+| Direito Financeiro | 575 | 575 | 0 |
 | Administração Financeira e Orçamentária | 565 | 565 | 0 |
 | Direito Assistencial | 506 | 506 | 0 |
 | Legislação Educacional | 458 | 192 | 266 |
@@ -24,7 +24,7 @@ nunca foram alterados.
 | Ética Profissional | 497 | 497 | 0 |
 | Controle Interno e Auditoria | 239 | 239 | 0 |
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **3.470** | **890** |
+| **Total** | **4.360** | **3.732** | **628** |
 
 "Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
 alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
@@ -94,6 +94,14 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e22499 | Limite de 50 kWh para indígenas e quilombolas passou a 80 kWh. | Lei 12.212, art. 2º, § 4º (Lei 15.235/2025) |
 | e22501 | Desconto progressivo por faixas (até 220 kWh) deixou de existir. | Lei 12.212, art. 1º (Lei 15.235/2025) |
 | e22280 | A exceção dizia "títulos da dívida pública para investimentos próprios"; para recursos próprios a lei só admite títulos da União. | LRF, art. 36, parágrafo único |
+| e14620 | Incluía a CIDE entre as deduções da RCL, que a lei não prevê. | LRF, art. 2º, IV, a |
+| e21167 | Falava em contribuições para a seguridade em geral; só as do art. 195, I, a, e II são deduzidas. | LRF, art. 2º, IV, a |
+| e15427 | Mesma generalização sobre as contribuições deduzidas. | LRF, art. 2º, IV, a |
+| e18178 | A correta incluía uma exceção inexistente (dívida estadual/municipal refinanciada pela União). | LRF, art. 36 |
+| e14628 | A exceção citada não dizia que, para recursos próprios, só títulos da União. | LRF, art. 36, parágrafo único |
+| e17778 | Explicação citava o prazo antigo de 31 de maio para os Estados. | LRF, art. 51, § 1º (LC 178/2021) |
+| e14651 | Enunciado com redação anterior à EC 102/2019; aviso na explicação. | CF, art. 20, § 1º |
+| e15897 | Enunciado com redação anterior à EC 102/2019; aviso na explicação. | CF, art. 20, § 1º |
 
 ## 4. Desativações propostas (`desativar-jur-publico.json`)
 
@@ -109,6 +117,8 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e20290 | Enunciado pressupõe um segundo critério de baixa renda (renda familiar de até três salários mínimos). O Decreto 11.016/2022, art. 5º, II, só prevê meio salário mínimo per capita. |
 | e23326 | Apresenta como vigente o teto de serviços de terceiros do art. 72 da LRF, que valeu só até o término do terceiro exercício seguinte à lei. |
 | e26149 | Enunciado distingue a provisão por quem responde pelo programa; o critério usual é ser ou não o mesmo órgão, que o enunciado não informa (provisão ou destaque). |
+| e14633 | Enunciado e correta pressupõem consolidação estadual das contas municipais até 31 de maio, revogada pela LC 178/2021 (art. 51, § 1º). |
+| e14634 | A correta reproduz o art. 56, caput, da LRF, declarado inconstitucional pelo STF (ADI 2324). |
 
 ## 5. Achados sem alteração (para o coordenador)
 
