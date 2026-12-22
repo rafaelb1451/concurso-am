@@ -3474,6 +3474,54 @@
   "explicacao": "CF, art. 20, § 1º: royalties e compensação financeira são receita originária, pela exploração de bens públicos. O enunciado usa a redação anterior à EC 102/2019; o texto atual assegura o direito à União, aos Estados, ao Distrito Federal e aos Municípios."
  },
  {
+  "hash": "33e3c99e20ef216a6b0555d61c9bb2bf",
+  "alternativas": [
+   "70% dos recursos à compra de produtos ultraprocessados de grandes distribuidores nacionais do setor alimentício.",
+   "10% dos recursos à agricultura familiar, percentual máximo permitido para compras diretas de pequenos produtores, sem necessidade de observância dos requisitos legais pertinentes.",
+   "100% dos recursos a importação de alimentos, vedada aquisição de produção local ou regional pelo programa.",
+   "nenhum percentual mínimo, cabendo ao gestor adquirir livremente sem critérios nutricionais ou de origem.",
+   "45% dos recursos à compra direta de produtos da agricultura familiar e do empreendedor familiar rural ou suas organizações."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: no mínimo 45% dos recursos do FNDE no PNAE vão para a agricultura familiar e o empreendedor familiar rural, desde 1º de janeiro de 2026."
+ },
+ {
+  "hash": "f69379582798f30b56943c30ddf79c45",
+  "alternativas": [
+   "10% dos recursos repassados, hipótese incompatível com a disciplina legal aplicável",
+   "50% dos recursos repassados",
+   "5% dos recursos repassados",
+   "90% dos recursos repassados",
+   "45% dos recursos repassados"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: mínimo de 45% para a agricultura familiar e o empreendedor familiar rural ou suas organizações, desde 1º de janeiro de 2026."
+ },
+ {
+  "hash": "6ec6a376319c00ea6e2db9fc25a29cbe",
+  "alternativas": [
+   "parcela dos recursos federais seja aplicada na compra direta de produtos da agricultura familiar, fortalecendo produtores locais e a qualidade das refeições",
+   "toda a merenda seja composta por produtos ultraprocessados importados — entendimento que se aplicaria de modo uniforme a todas as situações, sem admitir as exceções previstas em lei.",
+   "a alimentação escolar seja custeada exclusivamente pelas famílias",
+   "seja proibida a oferta de frutas e hortaliças nas escolas públicas",
+   "os cardápios dispensem acompanhamento de nutricionista responsável"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: o PNAE reserva ao menos 45% dos recursos do FNDE à agricultura familiar; a lei também exige cardápios elaborados por nutricionista."
+ },
+ {
+  "hash": "67f674d93ba18537a3e167a884ece1ed",
+  "alternativas": [
+   "por cada município, conforme sua arrecadação de impostos locais",
+   "por ato do MEC, pela soma do INPC e de parte do ganho real do Fundeb",
+   "pelo Congresso Nacional, mediante lei aprovada a cada ano letivo",
+   "pelos sindicatos da categoria, em convenção coletiva nacional",
+   "pelo STF, no julgamento de ações sobre remuneração de professores"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 11.738/2008, art. 5º, na redação da Lei 15.437/2026: o MEC edita o ato até o último dia útil de janeiro; o percentual soma o INPC do ano anterior a 50% da média, em cinco anos, da variação real da contribuição de Estados, DF e Municípios ao Fundeb, observados os limites do § 4º."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

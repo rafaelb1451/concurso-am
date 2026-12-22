@@ -19,12 +19,12 @@ nunca foram alterados.
 | Direito Financeiro | 575 | 575 | 0 |
 | Administração Financeira e Orçamentária | 565 | 565 | 0 |
 | Direito Assistencial | 506 | 506 | 0 |
-| Legislação Educacional | 458 | 192 | 266 |
+| Legislação Educacional | 458 | 458 | 0 |
 | Legislação do SUS | 518 | 518 | 0 |
 | Ética Profissional | 497 | 497 | 0 |
 | Controle Interno e Auditoria | 239 | 239 | 0 |
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **3.732** | **628** |
+| **Total** | **4.360** | **3.998** | **362** |
 
 "Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
 alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
@@ -102,6 +102,10 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e17778 | Explicação citava o prazo antigo de 31 de maio para os Estados. | LRF, art. 51, § 1º (LC 178/2021) |
 | e14651 | Enunciado com redação anterior à EC 102/2019; aviso na explicação. | CF, art. 20, § 1º |
 | e15897 | Enunciado com redação anterior à EC 102/2019; aviso na explicação. | CF, art. 20, § 1º |
+| e15124 | Correta com o percentual antigo (30%). | Lei 11.947, art. 14 (Lei 15.226/2025) |
+| e17485 | Correta com o percentual antigo (30%). | Lei 11.947, art. 14 (Lei 15.226/2025) |
+| e15549 | Explicação com o percentual antigo (30%). | Lei 11.947, art. 14 (Lei 15.226/2025) |
+| e19727 | Critério de atualização do piso revogado. | Lei 11.738, art. 5º (Lei 15.437/2026) |
 
 ## 4. Desativações propostas (`desativar-jur-publico.json`)
 
@@ -119,6 +123,12 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e26149 | Enunciado distingue a provisão por quem responde pelo programa; o critério usual é ser ou não o mesmo órgão, que o enunciado não informa (provisão ou destaque). |
 | e14633 | Enunciado e correta pressupõem consolidação estadual das contas municipais até 31 de maio, revogada pela LC 178/2021 (art. 51, § 1º). |
 | e14634 | A correta reproduz o art. 56, caput, da LRF, declarado inconstitucional pelo STF (ADI 2324). |
+| e17447 | **Gabarito errado**: marca "autarquias e fundações públicas federais"; o certo, pela própria explicação, é "comunitárias, confessionais e filantrópicas". |
+| e17461 | **Gabarito errado**: marca "solicitação verbal do aluno interessado"; o certo, pela própria explicação, é "existência de vagas, mediante processo seletivo". |
+| e17471 | **Gabarito errado**: marca "número de alunos por sala apenas"; o certo, pela própria explicação, é "custo aluno-qualidade e insumos indispensáveis". |
+| e17474 | **Gabarito errado**: marca "apenas regulamentos internos sem lei alguma"; o certo, pela própria explicação, é "lei específica, admitida a equivalência de estudos conforme normas dos sistemas". |
+| e17482 | **Gabarito errado**: marca "cursaram o ensino médio em escolas privadas com bolsa"; o certo, pela própria explicação, é "cursaram integralmente o ensino médio em escolas públicas". |
+| e17479 | **Gabarito errado**: diz que a LBI veda a matrícula em escola regular pública; a vedação é a cobrança de valores adicionais (art. 28, § 1º). |
 
 ## 5. Achados sem alteração (para o coordenador)
 

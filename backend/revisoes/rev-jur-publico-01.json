@@ -212,5 +212,30 @@
  {
   "id": "e15897",
   "explicacao": "CF, art. 20, § 1º: royalties e compensação financeira são receita originária, pela exploração de bens públicos. O enunciado usa a redação anterior à EC 102/2019; o texto atual assegura o direito à União, aos Estados, ao Distrito Federal e aos Municípios."
+ },
+ {
+  "id": "e15124",
+  "alt": {
+   "4": "45% dos recursos à compra direta de produtos da agricultura familiar e do empreendedor familiar rural ou suas organizações."
+  },
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: no mínimo 45% dos recursos do FNDE no PNAE vão para a agricultura familiar e o empreendedor familiar rural, desde 1º de janeiro de 2026."
+ },
+ {
+  "id": "e17485",
+  "alt": {
+   "4": "45% dos recursos repassados"
+  },
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: mínimo de 45% para a agricultura familiar e o empreendedor familiar rural ou suas organizações, desde 1º de janeiro de 2026."
+ },
+ {
+  "id": "e15549",
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: o PNAE reserva ao menos 45% dos recursos do FNDE à agricultura familiar; a lei também exige cardápios elaborados por nutricionista."
+ },
+ {
+  "id": "e19727",
+  "alt": {
+   "1": "por ato do MEC, pela soma do INPC e de parte do ganho real do Fundeb"
+  },
+  "explicacao": "Lei 11.738/2008, art. 5º, na redação da Lei 15.437/2026: o MEC edita o ato até o último dia útil de janeiro; o percentual soma o INPC do ano anterior a 50% da média, em cinco anos, da variação real da contribuição de Estados, DF e Municípios ao Fundeb, observados os limites do § 4º."
  }
 ]
