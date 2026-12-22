@@ -4,7 +4,7 @@ Datas: 21 e 22/12/2026. Escopo: questões autorais novas do `seed-extra.json` (�
 
 ## Ação pendente para quem for integrar
 
-`tools/revisoes.mjs` lê só `desativar.json`. Das 26 questões de `backend/revisoes/desativar-jur-penal.json`, 14 já estão em `desativar.json` e **12 ainda estão no ar**: e26472, e30308, e30309, e16448, e23995, e16425, e19453, e21684, e21728, e25521, e29215, e29719. É preciso juntar esses ids e rodar `node tools/revisoes.mjs montar`.
+`tools/revisoes.mjs` lê só `desativar.json`. Das 27 questões de `backend/revisoes/desativar-jur-penal.json`, 14 já estão em `desativar.json` e **13 ainda estão no ar**: e26472, e30308, e30309, e16448, e23995, e16425, e19453, e21684, e21728, e25521, e29215, e29719, e30220. É preciso juntar esses ids e rodar `node tools/revisoes.mjs montar`.
 
 ## Totais
 
@@ -14,12 +14,12 @@ Datas: 21 e 22/12/2026. Escopo: questões autorais novas do `seed-extra.json` (�
 | Direito Penal Militar | 541 | 0 | 541 | 22 | 6 |
 | Direito Processual Penal Militar | 508 | 399 | 109 | 51 | 5 |
 | Legislação de Trânsito | 564 | 438 | 126 | 46 | 7 |
-| Medicina Legal | 776 | 158 | 618 | 33 | 3 |
-| Direitos Humanos | 360 | 230 | 130 | 4 | 1 |
-| Legislação Penal Especial | 280 | 278 | 2 | 17 | 3 |
+| Medicina Legal | 776 | 158 | 618 | 37 | 3 |
+| Direitos Humanos | 360 | 230 | 130 | 5 | 1 |
+| Legislação Penal Especial | 280 | 278 | 2 | 16 | 4 |
 | Direito da Criança e do Adolescente | 99 | 99 | 0 | 3 | 0 |
 | Direito Penal e Direito Processual Penal | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **3623** | **1687** | **1936** | **198** | **26** |
+| **Total** | **3623** | **1687** | **1936** | **202** | **27** |
 
 ## O que foi e o que não foi lido
 
@@ -81,7 +81,6 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e23241 | Medicina Legal | alternativa A, C e explicação | LEP, art. 9º-A, na redação da Lei nº 15.295/2025: a coleta é obrigatória para o condenado à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional. Não alcança contravenções nem infrações administrativas, que não geram pena de reclusão. | LEP art. 9º-A (Planalto) |
 | e29711 | Direitos Humanos | só explicação | Na ADC 41, o STF julgou constitucional a reserva de vagas da Lei nº 12.990/2014 e admitiu a heteroidentificação como complemento da autodeclaração, com respeito à dignidade e ao contraditório. Atenção: a Lei nº 12.990/2014 foi revogada pela Lei nº 15.142/2025, que passou a reservar 30% das vagas a pessoas pretas e pardas, indígenas e quilombolas. | Lei 15.142/2025 (Planalto) |
 | e16437 | Legislação de Trânsito | alternativa C e explicação | Código Penal, art. 311 (redação da Lei nº 14.562/2023): adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização, é crime punido com reclusão, de três a seis anos, e multa. O art. 311 do CTB trata de outra conduta: trafegar em velocidade incompatível com a segurança. | CP art. 311 e CTB art. 311 (Planalto) |
-| e30220 | Legislação Penal Especial | só explicação | A identificação do perfil genético é feita por extração de DNA, por técnica adequada e indolor, com armazenamento em banco sigiloso. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado (antes, o critério era a natureza do crime, como o doloso com violência grave contra a pessoa). | LEP art. 9º-A (Planalto) |
 | e15957 | Direito Penal Militar | alternativa C e explicação | O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento. A suspensão do exercício do posto e a reforma (antigas alíneas f e g) foram revogadas. Perda do posto, exclusão das Forças Armadas e suspensão dos direitos políticos são penas acessórias (art. 98). | CPM art. 55 |
 | e27027 | Direito Penal Militar | alternativa D e explicação | O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento (a suspensão do exercício do posto e a reforma foram revogadas). A perda de posto e patente é pena acessória (art. 98). | CPM art. 55 |
 | e21649 | Direito Penal Militar | só explicação | As penas principais do CPM são morte, reclusão, detenção, prisão e impedimento (art. 55, na redação da Lei nº 14.688/2023, que revogou a suspensão do exercício do posto e a reforma). Não há penas restritivas de direitos nem multa como pena principal autônoma, e o impedimento não foi revogado. | CPM art. 55 |
@@ -242,6 +241,11 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e22383 | Criminalística | alternativa A e explicação |  | leitura |
 | e13498 | Criminalística | alternativa A e explicação |  | leitura |
 | e29273 | Medicina Legal | só explicação | O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto. | leitura |
+| e29712 | Direitos Humanos | só explicação | O art. 7º da Lei Maria da Penha lista, entre outras, as violências física, psicológica, sexual, patrimonial e moral, e desde a Lei nº 15.384/2026 também a violência vicária (inciso VI), praticada contra filhos, parentes ou pessoas próximas para atingir a mulher. O rol não se restringe às formas que deixam vestígios nem às praticadas por estranhos. | leitura |
+| e29211 | Medicina Legal | só explicação | O art. 7º da Lei Maria da Penha enumera, entre outras, as violências física, psicológica, sexual, patrimonial, moral e, desde a Lei nº 15.384/2026, vicária. O laudo médico-legal registra sobretudo a violência física e a sexual, mas as outras formas também geram medidas protetivas. | leitura |
+| e15331 | Medicina Legal | só explicação | O exame criminológico é avaliação multidisciplinar de prognóstico, e o juiz decide de forma fundamentada, sem ficar vinculado a ele. Atenção: desde a Lei nº 14.843/2024, o art. 112, § 1º, da LEP exige o exame para a progressão de regime. | leitura |
+| e15330 | Medicina Legal | só explicação | A medida de segurança (internação ou tratamento ambulatorial) se funda na periculosidade, verificada por perícia periódica. Pelo art. 97, § 1º, do CP, o prazo é indeterminado até cessar a periculosidade, mas a Súmula 527 do STJ limita a duração ao máximo da pena cominada ao delito. | leitura |
+| e29208 | Medicina Legal | só explicação | O art. 97 do CP prevê a internação se o fato é punível com reclusão e permite o tratamento ambulatorial se é punível com detenção. O prazo mínimo é de um a três anos e a medida dura até cessar a periculosidade, observado o teto da Súmula 527 do STJ (máximo da pena cominada). | leitura |
 
 ## A desativar (`backend/revisoes/desativar-jur-penal.json`)
 
@@ -273,6 +277,7 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e25521 | Medicina Legal | norma superada: LEP art. 9º-A (Lei 15.295/2025) exige coleta do condenado a reclusão em regime inicial fechado; a marcada traz o critério anterior |
 | e29215 | Medicina Legal | premissa superada: LEP art. 9º-A (Lei 15.295/2025) não alcança todo condenado por crime violento ou hediondo, e sim o de reclusão em regime inicial fechado |
 | e29719 | Direitos Humanos | premissa superada: feminicídio é crime autônomo (CP art. 121-A, Lei 14.994/2024), não qualificadora |
+| e30220 | Legislação Penal Especial | premissa superada: LEP art. 9º-A (Lei 15.295/2025) impõe a coleta ao condenado a reclusão em regime inicial fechado, não pela natureza do crime |
 
 ## O que a revisão não consegue corrigir
 
