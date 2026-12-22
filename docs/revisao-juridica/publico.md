@@ -185,3 +185,50 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
   novas dessa matéria não citam valores em reais que dependam do ano.
 - O ponto do Cebraspe (e14085–e14087) é de prova real; o gabarito oficial não foi reaberto.
 - A suíte completa (`mvn test`, front) não foi rodada depois das últimas correções; só `revisoes.mjs montar` (0 erros).
+
+## 7. Segunda rodada: filtro automático e leitura com o texto inteiro
+
+As seções 1 a 6 descrevem a primeira rodada. Onde divergirem, vale esta.
+
+**Erro da primeira rodada, corrigido:** a revisão da e30766 reescreveu um distrator e deixou duas alternativas corretas
+(chegou a entrar na `main`). Agora a revisão altera a alternativa certa.
+
+**Filtro automático** sobre as 18.436 questões do índice 13399 em diante (todas as matérias), comparando explicação,
+alternativa marcada, demais alternativas e vizinhas. Alternativas repetidas: nenhuma. Calibrado contra defeitos já
+conhecidos: apontou 25 das 27 do bloco e30723–e30750 e 5 das 6 da Educacional; **não é garantia de limpeza**.
+Foram olhados 717 suspeitos (enunciado, marcada e a concorrente, cortados) e 165 questões de enunciado "a completar"
+(alternativas cortadas em ~95 caracteres); os confirmados foram abertos por inteiro.
+
+**Para o coordenador:** a e23995 tem gabarito errado (marcada "gravíssima"; CTB art. 181, VIII: grave) e **não** foi
+incluída na desativação porque `rev-jur-penal-01.json` a revisa (mudou a alternativa 0 e a explicação, mas o gabarito
+continua na 1). Retirar essa revisão e desativar.
+
+**Desativações desta rodada (20):**
+- e31201, e31204, e31205, e31207, e31208, e31209, e31210, e31211, e31212, e31213, e31214, e31216, e31218, e31221, e31224, e31225: Bloco de conhecimentos pedagógicos com alternativas trocadas: a marcada responde a outra questão.
+- e31153: A alternativa marcada traz as finalidades da educação; a pergunta é a faixa etária da educação obrigatória (4 a 17), que não aparece certa em nenhuma.
+- e21943: A LDB, art. 47, § 3º, exige frequência na educação superior sem fixar percentual; o 75% atribuído ao dispositivo não existe.
+- e18405: Duas corretas: as alternativas 2 e 4 dizem que não há condenação automática da associação.
+- e18370: Gabarito errado: o regime protege contra coisa julgada material por falta de provas (alternativa 0, CDC, art. 103).
+
+**Correções desta rodada (0, em `rev-jur-publico-02.json`):**
+nenhuma até aqui.
+
+**Leitura com todas as alternativas inteiras** (ativas do escopo, sem as desativadas):
+
+| Matéria | Ativas | Inteiras | Faltam |
+|---|---|---|---|
+| Direito Financeiro | 572 | 0 | 572 |
+| Administração Financeira e Orçamentária | 562 | 0 | 562 |
+| Legislação do SUS | 518 | 0 | 518 |
+| Direito Assistencial | 502 | 0 | 502 |
+| Ética Profissional | 497 | 0 | 497 |
+| Legislação Educacional | 450 | 0 | 450 |
+| Atualidades | 430 | 0 | 430 |
+| Direito Previdenciário | 278 | 278 | 0 |
+| Controle Interno e Auditoria | 239 | 0 | 239 |
+| Legislação Institucional | 146 | 146 | 0 |
+| Direito Eleitoral | 120 | 120 | 0 |
+| **Total** | **4314** | **544** | **3770** |
+
+As que faltam foram lidas só com distratores cortados (primeira rodada). Ids em
+[publico-nao-verificadas.json](publico-nao-verificadas.json).
