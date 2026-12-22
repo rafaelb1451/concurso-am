@@ -407,5 +407,11 @@
  {
   "id": "e15222",
   "explicacao": "CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas."
+ },
+ {
+  "id": "e21274",
+  "alt": {
+   "3": "amplificam/retransmitem o sinal entre chave e veículo, fazendo o carro interpretar que a chave está próxima para abrir e ligar."
+  }
  }
 ]

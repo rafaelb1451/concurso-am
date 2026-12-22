@@ -3858,6 +3858,17 @@
   "explicacao": "CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas."
  },
  {
+  "hash": "ee0e138cbd8d4b640d2957a49e68c27c",
+  "alternativas": [
+   "copiam a impressão digital do proprietário do volante, usando-a para ligar o veículo sem a chave presencial original.",
+   "removem o motor do veículo e o substituem por outro, método característico do ataque relay a chaves presenciais.",
+   "usam luminol no receptor da chave, reagente que destrava portas e ignição de veículos com sistema keyless.",
+   "amplificam/retransmitem o sinal entre chave e veículo, fazendo o carro interpretar que a chave está próxima para abrir e ligar.",
+   "clonam a placa do veículo, o que por si só permite abrir e ligar o carro sem qualquer sinal da chave original."
+  ],
+  "correta": 3
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
