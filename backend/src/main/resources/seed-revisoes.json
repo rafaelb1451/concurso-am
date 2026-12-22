@@ -3425,12 +3425,11 @@
   "alternativas": [
    "restrito a danos ambientais e consumeristas, excluídos patrimônio histórico",
    "exemplificativo, admitindo proteção de outros interesses difusos ou coletivos lesados",
-   "aplicável apenas a interesses individuais homogêneos",
+   "restrito às hipóteses de dano ao erário",
    "aplicável apenas a interesses individuais homogêneos, sem alcance sobre direitos difusos ou coletivos em sentido estrito tutelados pelo ordenamento jurídico brasileiro contemporâneo em ações civis públicas propostas por legitimados concorrentes previstos em lei especial vigente",
    "taxativo e fechado, vedada ACP para qualquer interesse não enumerado expressamente nos incisos do art. 1º da lei da ação"
   ],
-  "correta": 1,
-  "explicacao": "Lei 7.347/1985, art. 1º, IV: a ação civil pública também protege \"qualquer outro interesse difuso ou coletivo\"; por isso o rol do art. 1º é exemplificativo (meio ambiente, consumidor, bens de valor artístico, estético, histórico, turístico e paisagístico, ordem econômica, ordem urbanística, honra e dignidade de grupos raciais, étnicos ou religiosos, patrimônio público e social). Não se limita a danos ambientais e de consumo."
+  "correta": 1
  },
  {
   "hash": "c847584d7bebb71bd8677de2d23a7850",
@@ -3491,6 +3490,326 @@
   ],
   "correta": 4,
   "explicacao": "No contrato de seguro, a boa-fé rege a formação e a execução: os intervenientes devem agir com lealdade e boa-fé e prestar informações completas e verídicas (Lei 15.040/2024, arts. 37 e 56). A lei revogou os arts. 757 a 802 do Código Civil, cuja redação do art. 765 falava na \"mais estrita boa-fé e veracidade\"."
+ },
+ {
+  "hash": "2997057221875bbdeb46b037bf27922d",
+  "alternativas": [
+   "a usucapião especial individual, pois cada família deve identificar exatamente seu lote ocupado.",
+   "a desapropriação por interesse social, com indenização prévia em dinheiro ao proprietário.",
+   "a usucapião coletiva, pois há posse sem oposição há mais de cinco anos e menos de 250 m² por possuidor.",
+   "a concessão de direito real de uso, vedada qualquer aquisição de propriedade pela comunidade.",
+   "nenhum, porque ocupação coletiva de área urbana jamais gera aquisição de propriedade."
+  ],
+  "correta": 2,
+  "explicacao": "Lei 10.257/2001, art. 10, com a redação da Lei 13.465/2017: os núcleos urbanos informais existentes sem oposição há mais de cinco anos, cuja área total dividida pelo número de possuidores seja inferior a 250 m² por possuidor, podem ser usucapidos coletivamente, desde que os possuidores não sejam proprietários de outro imóvel urbano ou rural. A redação anterior falava em área superior a 250 m² ocupada por população de baixa renda."
+ },
+ {
+  "hash": "84ee0c89bc7b9e22e651eeb0fe87f8b5",
+  "alternativas": [
+   "democracia interna e à liberdade de organização sindical dos trabalhadores filiados",
+   "intervenção do Ministério do Trabalho para prorrogar mandatos",
+   "nomeação de dirigentes pelo empregador majoritário, quando a assembleia não alcançar quórum para eleição de nova diretoria sindical da categoria",
+   "perpetuidade de dirigentes fundadores, direito adquirido reconhecido a quem constituiu originalmente entidade sindical da categoria profissional local ainda que sem realização",
+   "alternância obrigatória entre sindicatos da mesma base"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "5380917e245aba4f0c0e8f37b6f87d4c",
+  "alternativas": [
+   "perda automática do mandato, sem qualquer apuração",
+   "deliberação da assembleia geral, instância soberana da entidade sindical constituída",
+   "nomeação imediata de substituto pelo Ministério do Trabalho, afastada assembleia geral da escolha de novos dirigentes da entidade representativa da categoria profissional correspondente à base territorial onde atua o sindicato de trabalhadores constituído regularmente",
+   "decisão unilateral do empregador, competente para destituir dirigentes sindicais que lhe sejam contrários",
+   "intervenção judicial automática sem oitiva do dirigente"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "fbb5b240aad2188c2d9b4dcb41142377",
+  "alternativas": [
+   "devolução das rendas diretamente a cada dirigente",
+   "tolerância plena, pois contribuições sindicais pertencem pessoalmente aos dirigentes eleitos durante",
+   "responsabilização dos administradores e perda de mandato, conforme apuração regular",
+   "convalidação automática pela aprovação das contas em assembleia com quórum reduzido",
+   "imunidade absoluta da entidade, insuscetível de fiscalização por associados, Ministério Público do Trabalho ou Poder Judiciário competente para a matéria"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "91e2f87d05a1e48e813e8ada7ceba3c2",
+  "alternativas": [
+   "poder de celebrar convenção coletiva em substituição ao sindicato",
+   "imunidade absoluta contra dispensa por justa causa, ainda que comprovada falta grave durante o exercício do mandato representativo na empresa",
+   "garantia de emprego desde o registro da candidatura até um ano após o mandato",
+   "redução proporcional da jornada sem redução salarial",
+   "estabilidade definitiva no emprego, equiparada à do servidor público estável"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "1087484a450b8fa4e14b7867bb8ddc00",
+  "alternativas": [
+   "substituto mensal do salário devido ao empregado pela prestação de serviços",
+   "forma de premiar resultados coletivos apurados no exercício",
+   "benefício condicionado a metas e resultados, elemento essencial à sua caracterização como participação nos lucros ou resultados da empresa",
+   "verba de natureza salarial para todos os fins, integrando remuneração para cálculo de FGTS, férias e décimo terceiro salário de empregado beneficiado por participação nos lucros ou resultados negociada com comissão paritária ou sindicato da categoria",
+   "instrumento de negociação coletiva, pois PLR deve ser fixada unilateralmente pelo empregador"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d3783d0f0400d2afa88e0b606106d62b",
+  "alternativas": [
+   "nulidade da pauta de reivindicações, vedado aos trabalhadores pleitear reajuste salarial ou melhoria de condições de trabalho por meio de greve",
+   "abusividade do movimento grevista, conforme avaliação da Justiça do Trabalho",
+   "conversão automática da paralisação em férias coletivas",
+   "crime de greve punível com prisão dos trabalhadores",
+   "perda automática do emprego de todos os grevistas, dispensada apuração de falta grave ou decisão judicial sobre abusividade do movimento paredista deflagrado"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "192a84db2abe98b42625d73cb5f995a1",
+  "alternativas": [
+   "violação ou constrangimento de direitos e garantias fundamentais de terceiros",
+   "distribuição de boletins sobre as reivindicações",
+   "realização de assembleias fora do local de trabalho, vedadas reuniões de grevistas em espaços públicos próximos à empresa durante paralisação coletiva deflagrada por trabalhadores integrantes da categoria profissional representada pelo sindicato que lidera o movimento paredista",
+   "divulgação pacífica de panfletos e faixas, considerada conduta ilícita por influenciar trabalhadores não",
+   "presença de dirigentes sindicais no local, proibida durante greve para evitar contato entre representantes da categoria"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "04a64c03ffcd634493195cc2e43e6d09",
+  "alternativas": [
+   "negociação e mediação das reivindicações da categoria de segurança pública",
+   "arbitragem compulsória pela Justiça do Trabalho",
+   "repressão penal automática de qualquer reunião de policiais, ainda que pacífica e fora do horário de serviço",
+   "dispensa sumária de todos os policiais grevistas, sem processo administrativo",
+   "proibição de sindicalização de policiais civis, equiparando-os integralmente a militares quanto à organização coletiva e à representação de interesses profissionais"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "0509fd7a1774693b60df45950308a74f",
+  "alternativas": [
+   "autorização do Ministério do Trabalho, requisito prévio para qualquer dissídio coletivo ajuizado perante",
+   "comum acordo das partes para instauração, nos termos da Constituição Federal",
+   "anuência individual de cada trabalhador da categoria",
+   "autorização prévia do Ministério Público do Trabalho",
+   "pagamento de custas proporcionais ao reajuste pleiteado, condição de admissibilidade de dissídio coletivo de natureza econômica perante Justiça do Trabalho brasileira contemporânea competente para julgamento de conflitos coletivos entre sindicatos e empregadores da categoria representada"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c4a269d2d6773e75566285f80b6d0205",
+  "alternativas": [
+   "vigência a partir da data da assembleia da categoria",
+   "vigência apenas após trânsito em julgado e publicação no diário oficial da União, vedada fixação de termo inicial anterior por sentença normativa proferida em dissídio coletivo regularmente instaurado perante tribunal do trabalho competente para julgamento da pauta reivindicatória",
+   "ultratividade ilimitada de normas coletivas expiradas",
+   "preservação da data-base da categoria profissional abrangida pela sentença normativa",
+   "retroatividade automática a cinco anos anteriores ao ajuizamento"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "f9a9e6df0a8ae02254c3b154d913c06c",
+  "alternativas": [
+   "fixação de remuneração de servidores por convenção coletiva sem lei específica aplicável",
+   "greve de servidores civis nos termos de lei específica",
+   "consulta prévia aos sindicatos sobre condições de saúde no trabalho",
+   "participação de entidades representativas em discussões sobre condições de trabalho, mecanismo de diálogo social incentivado por convenção internacional ratificada pelo Brasil para relações de trabalho na administração pública brasileira contemporânea aplicável a servidores públicos civis organizados coletivamente",
+   "organização sindical de servidores públicos civis"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "4979df41e1c68e2b1b4bb5ebed712fb6",
+  "alternativas": [
+   "celebração de convenção coletiva em juízo sem assembleia",
+   "fixação de salários futuros por decisão judicial em ação individual",
+   "liquidação e execução dos créditos reconhecidos em favor dos trabalhadores substituídos",
+   "renúncia a direitos indisponíveis dos trabalhadores sem assembleia",
+   "cobrança de contribuição sindical obrigatória de não filiados, restaurada pela legitimidade processual ampla reconhecida ao sindicato pelo Supremo Tribunal Federal brasileiro"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "3c85586fb3cf53af6f3a4f5cc280610d",
+  "alternativas": [
+   "greve em atividade essencial sem atendimento mínimo",
+   "exercício do direito de petição pelos empregados",
+   "negociação de novas condições de trabalho, vedada reabertura de diálogo coletivo enquanto não transcorrerem dez anos da celebração de convenção coletiva anterior firmada entre sindicato representativo dos trabalhadores e empregadores integrantes da base territorial correspondente",
+   "qualquer reivindicação futura da categoria, ainda após expirada",
+   "descumprimento grave das cláusulas pactuadas pelo empregador durante a vigência coletiva"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1820626ae8414257d31ea4664094f060",
+  "alternativas": [
+   "representação adequada dos interesses coletivos deduzidos em juízo pela entidade autora",
+   "legitimidade ordinária individual, pois cada associado deveria figurar pessoalmente como autor da ação coletiva proposta",
+   "dispensa de qualquer controle judicial sobre representatividade",
+   "substituição do interesse coletivo pelo interesse da diretoria",
+   "necessidade de autorização individual de todos os titulares, requisito indispensável a qualquer ação coletiva ajuizada por associação civil regularmente constituída para defesa de interesses difusos"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "da4cc8757023ccd6899ca182428f11fe",
+  "alternativas": [
+   "extinção de qualquer fiscalização futura sobre a atividade",
+   "impossibilidade de execução judicial em caso de descumprimento",
+   "quitação integral do dano, ainda que não reparado",
+   "dispensa de cumprimento de normas ambientais posteriores mais protetivas, congelando padrão de conduta de empresa no momento da assinatura de compromisso de ajustamento de conduta celebrado com órgão público legitimado para defesa de interesses difusos lesados",
+   "confissão de culpa penal ou renúncia ao direito de defesa em outras esferas de responsabilização"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "624170c6667755706d4500c6a734e7fc",
+  "alternativas": [
+   "ação civil pública, se persistir a lesão a interesses coletivos tutelados pelo órgão ministerial",
+   "anulação imediata de atos administrativos municipais",
+   "inscrição automática do município em dívida ativa",
+   "multa diária automática executável sem processo judicial, decorrente de simples expedição de recomendação por membro do Ministério Público competente para caso concreto de lesão a interesses coletivos tutelados pelo órgão ministerial brasileiro contemporâneo vigente",
+   "prisão administrativa do gestor que não acatar a recomendação"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d61f38f0b58b29055ebbd7537c4574b2",
+  "alternativas": [
+   "concorrente e disjuntiva, podendo cada legitimado agir independentemente dos demais",
+   "subsidiária, só cabível na omissão do Ministério Público",
+   "restrita a associações com mais de dez mil associados, critério quantitativo expressamente previsto no Código de Defesa do Consumidor brasileiro para legitimidade coletiva ativa em defesa de consumidores lesados por prática comercial abusiva reiterada de fornecedor de produtos ou serviços",
+   "exclusiva do Ministério Público, vedada atuação de associações de consumidores ainda que constituídas há mais de um ano",
+   "dependente de autorização individual de cada consumidor lesado"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "7ec3ffc75ccc17aa1625179cc2645cc9",
+  "alternativas": [
+   "extinção automática de todas as ações individuais pela simples propositura de ação coletiva",
+   "dupla vantagem e decisões contraditórias sem prejuízo ao direito individual de ação",
+   "benefício automático da sentença coletiva a quem prosseguiu individualmente até o fim",
+   "necessidade de o autor individual recolher custas da ação coletiva",
+   "proibição de ações individuais sobre matéria coletiva, concentrando toda tutela jurisdicional em único processo coletivo ajuizado por legitimado previsto no Código de Defesa do Consumidor brasileiro para defesa de direitos individuais homogêneos de consumidores lesados por fornecedor demandado"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "02f3c70b0c980663f91bbc1a93f11655",
+  "alternativas": [
+   "constituição há pelo menos dez anos, prazo mínimo previsto constitucionalmente para associações impetrarem mandado de segurança coletivo",
+   "pertinência entre objeto do mandado e finalidades institucionais da entidade impetrante coletiva",
+   "aprovação prévia do Ministério Público para a impetração",
+   "representação no Congresso Nacional também para sindicatos e associações, equiparados a partidos políticos para fins de legitimidade em mandado de segurança coletivo perante tribunais superiores brasileiros competentes para julgamento de direito líquido e certo de membros substituídos pela entidade impetrante",
+   "autorização individual escrita de cada membro"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "9686fbe6810adfd2bcc51ead05dd415b",
+  "alternativas": [
+   "prevalência automática da sentença individual sobre a coletiva",
+   "benefício automático a quem manteve mandado individual até julgamento desfavorável, podendo depois aproveitar decisão coletiva contrária sobre mesmo direito líquido e certo deduzido em juízo por impetrante individual integrante de grupo substituído por entidade coletiva legitimada",
+   "autonomia individual sem permitir dupla vantagem processual ao mesmo titular de direito",
+   "extensão automática da coisa julgada a toda a sociedade",
+   "extinção imediata de mandados individuais pela simples impetração coletiva"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "6c5d9fbaff28c180574c05239225c677",
+  "alternativas": [
+   "punição de enriquecimento ilícito comprovado",
+   "criminalização da gestão pública e punição de erro administrativo sem má-fé comprovada",
+   "apuração de fraude e má-fé em contratações públicas, condutas que permanecem puníveis como improbidade quando demonstrada intenção deliberada de produzir resultado ilícito contra administração pública brasileira contemporânea em processo judicial regularmente instaurado perante juízo competente para exame da causa",
+   "responsabilização por enriquecimento ilícito doloso",
+   "sanção a agente que age com dolo específico de lesar o erário ou violar princípios administrativos"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ad33e701c69eab22d750bac1fb0a298b",
+  "alternativas": [
+   "destinação vinculada à reparação e promoção dos direitos difusos lesados que originaram o recolhimento",
+   "livre aplicação pelo chefe do Poder Executivo",
+   "finalidade exclusiva de pagamento de honorários advocatícios de associações autoras, ainda que sem relação com reparação de bens coletivos lesados por conduta ilícita apurada em juízo em ação civil pública proposta por legitimado concorrente previsto em lei especial vigente",
+   "natureza de tributo federal arrecadado de empresas condenadas",
+   "titularidade dos autores da ação civil pública"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "b7f7608933039263f326f511da77c48d",
+  "alternativas": [
+   "licença ambiental válida como excludente absoluta de responsabilidade",
+   "violação de norma administrativa como requisito indispensável",
+   "dano ambiental e nexo de causalidade entre atividade e lesão ao bem jurídico protegido",
+   "prescrição quinquenal comum, aplicável a qualquer pretensão reparatória ambiental independentemente de gravidade, extensão ou persistência de efeitos danosos sobre meio ambiente ecologicamente equilibrado constitucionalmente protegido para presentes e futuras gerações de brasileiros residentes no território nacional contemporâneo",
+   "culpa ou dolo do poluidor, elemento subjetivo indispensável à responsabilidade civil ambiental ainda em atividades"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "bdf1c16e5c7e0ba3df00f9d0947bdf68",
+  "alternativas": [
+   "eficácia condicionada à edição de lei municipal",
+   "natureza meramente programática sem qualquer exigibilidade judicial",
+   "aplicação apenas a crianças cujos pais comprovem emprego formal",
+   "subordinação a sorteio anual sem critérios de prioridade, vedada determinação judicial de matrícula ainda que haja vaga disponível em unidade pública do município onde reside a criança interessada no atendimento educacional infantil",
+   "eficácia plena quanto ao direito de acesso, ainda que implementação demande organização administrativa"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "461c949fcc952fb41f3956e6de426a82",
+  "alternativas": [
+   "fundamento para restringir a visita de familiares",
+   "fundamento para cobrança integral de benefício previdenciário por instituição de acolhimento, sem limite legal de participação de idoso em custeio de sua permanência em entidade de longa duração devidamente fiscalizada por poder público competente para proteção integral da pessoa idosa brasileira",
+   "direito personalíssimo e sua proteção é direito social assegurado constitucionalmente ao cidadão idoso",
+   "doença incapacitante automática, autorizando interdição coletiva de todos os residentes de instituição de longa",
+   "causa de exclusão de acesso a serviços públicos, podendo administração priorizar exclusivamente jovens em políticas de saúde"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "bae0c3ac5d5ca5d1e3b84ac229e8b0cd",
+  "alternativas": [
+   "medida dispensável quando houver atendimento por terceiros",
+   "favor administrativo discricionário, concedido apenas quando houver sobra orçamentária e interesse político do gestor",
+   "exigência aplicável apenas a prédios novos de iniciativa privada",
+   "direito fundamental instrumental à igualdade e à vida independente da pessoa com deficiência",
+   "substituição completa de atendimento presencial por canal digital, ainda que pessoas com deficiência não possuam acesso à internet ou necessitem de atendimento presencial acessível e humanizado na repartição pública competente para o serviço pleiteado"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "584bf35f17e06123521f7a4741925cfe",
+  "alternativas": [
+   "equilíbrio contratual e boa-fé objetiva nas relações de consumo massificadas contemporâneas",
+   "validade de cláusula que transfira ao consumidor todos os riscos do contrato",
+   "irrevisibilidade das cláusulas assinadas pelo consumidor",
+   "exclusão de controle judicial sobre contratos bancários, matéria reservada exclusivamente a autorregulação de sistema financeiro nacional sem intervenção de órgãos de defesa do consumidor ou de Poder Judiciário competente para exame de cláusulas abusivas em contratos de adesão massificados contemporâneos",
+   "liberdade contratual absoluta do fornecedor, ainda que cláusula coloque consumidor em desvantagem exagerada e seja"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "5996ba7e140c82a26109727f70a89f83",
+  "alternativas": [
+   "relacionado a fato notório que dispensa qualquer prova",
+   "impossível de provar ou estranho à relação de consumo deduzida na ação coletiva proposta",
+   "pertinente a alegação verossímil de prática abusiva reiterada contra consumidores indeterminados, hipótese em que inversão probatória pode ser deferida por magistrado conforme circunstâncias de caso concreto examinado nos autos de ação coletiva consumerista proposta por legitimado concorrente previsto em lei",
+   "relacionado a defeito de produto fabricado pela empresa ré",
+   "concernente a informações de produção e controle de qualidade detidas pelo fabricante"
+  ],
+  "correta": 1
  },
  {
   "hash": "fd752d3fd008bb23fbe47b30ee18f154",

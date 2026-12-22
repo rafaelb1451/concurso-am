@@ -1,23 +1,27 @@
 # Revisão jurídica — grupo "civil" (questões novas e ativas, índice ≥ 13399)
 
-Data: 21/12/2026. Arquivos: `backend/revisoes/rev-jur-civil-01.json` (34 correções) e
-`backend/revisoes/desativar-jur-civil.json` (21 desativações propostas). Gabarito e ordem das
+Data: 21/12/2026. Arquivos: `backend/revisoes/rev-jur-civil-01.json` (34 correções), `rev-jur-civil-02.json` (30) e
+`backend/revisoes/desativar-jur-civil.json` (36 desativações propostas). Gabarito e ordem das
 alternativas não mudaram. `seed-extra.json` e `desativar.json` não foram editados.
 
 ## Atenção, coordenador
 
-- **`desativar-jur-civil.json` não é lido pelo `tools/revisoes.mjs`.** Os 21 ids precisam ser fundidos em
-  `backend/revisoes/desativar.json`; até lá continuam no ar.
+- **`desativar-jur-civil.json` não é lido pelo `tools/revisoes.mjs`.** A primeira leva (21 ids e as 34 correções) já
+  entrou na `main`. Falta fundir os **15 ids novos** (ver "Segunda passada") e o `rev-jur-civil-02.json`.
 - Rodar `node tools/revisoes.mjs montar` de novo depois de fundir os grupos (`seed-revisoes.json` é
   gerado e deve dar conflito).
 
 ## Como foi conferido
 
-**Leitura:** as 3408 questões foram lidas ao menos no enunciado e na alternativa correta (textos longos
-truncados). Dessas, 1470 (selecionadas por citarem número, artigo, súmula ou lei) foram lidas também com
-alternativas e explicação. Nas demais 1938 não houve checagem dos distratores ("duas corretas").
+Duas passadas sobre as 3408 questões novas e ativas:
 
-| Matéria | Novas ativas | Com alternativas e explicação | Só enunciado + correta |
+1. **1470** (as que citam número, artigo, súmula ou lei): enunciado, alternativas e explicação.
+2. **As outras 1938:** enunciado e correta na primeira passada; na segunda, as alternativas erradas, para achar
+   segunda correta, distrator sem sentido e dispositivo errado. A leitura foi **abreviada** (fim do enunciado,
+   começo da correta e cerca de 55 caracteres de cada distrator) e **sem as explicações**. Erro no meio ou no fim de
+   um texto longo pode ter passado.
+
+| Matéria | Novas ativas | Com explicação | Alternativas em leitura abreviada |
 |---|---|---|---|
 | Agrário | 504 | 271 | 233 |
 | Bancário | 462 | 155 | 307 |
@@ -45,7 +49,7 @@ citados nas questões que não apresentaram suspeita, tratados internacionais, r
 Código Florestal, SNUC, Lei 9.605, Lei das S.A. e os demais temas e súmulas. "Sem erro encontrado" não é
 o mesmo que "conferido na fonte".
 
-## Desativações propostas (21)
+## Desativações da primeira passada (21)
 
 | id | Motivo |
 |---|---|
@@ -112,14 +116,27 @@ o mesmo que "conferido na fonte".
 
 A revisão só troca `explicacao` e `alt`: o campo `fundamento` e o enunciado continuam como estavam.
 
+## Segunda passada
+
+**15 desativações novas:**
+
+| ids | Motivo |
+|---|---|
+| e22550 | Lei 9.514, art. 27, § 5º-A (Lei 14.711/2023): o devedor segue obrigado pelo saldo; a correta dizia o contrário. |
+| e18109, e18117, e18126, e18129, e18360, e18362, e18365, e18389, e19278, e18115, e18146, e18152, e18384, e19502 | Enunciado invertido ("sem que isso autorize", "não sendo requisito" etc.) em que duas ou mais alternativas completam a frase corretamente. |
+
+**`rev-jur-civil-02.json` (30):** e23884 (usucapião coletiva pela redação da Lei 13.465/2017, Lei 10.257, art. 10,
+conferido no Planalto); as demais trocam um distrator que repetia outro (versão curta e longa do mesmo texto) em
+questões de Coletivo e Direitos Coletivos das ondas 18xxx. O texto novo é deliberadamente falso; não foi
+conferido em fonte.
+
 ## Sem conferência (dúvidas em aberto, mantidas no ar)
 
 - e14504: a correta fala em "viés" da Selic, instrumento em desuso.
 - e14842: o fundamento cita o art. 42, § 3º, da LGPD; o dispositivo direto é o art. 22. Não corrigido porque o `montar` recusa revisar a questão (correta muito mais longa que os distratores).
 - e27416: leitura da Súmula 532/STJ como dano moral presumido.
 - e29404: a correta ("plano de saúde") é verdadeira com a ressalva das autogestões.
-- Qualidade: várias questões das ondas 18xxx–19xxx têm distratores repetidos ou quase iguais e enunciados
-  em frase inacabada (ex.: e18109, e18111, e18112, e18146, e18370, e19274, e19278). Não quebram o gabarito
-  de forma evidente, mas merecem revisão editorial.
+- Qualidade: nas ondas 18xxx–19xxx vários distratores são fracos ou absurdos. Os repetidos foram trocados; os
+  demais não quebram o gabarito.
 - Agrário: alguns distratores têm o enchimento "observada a regra geral aplicável…" (e13524, e13527, e13528,
   e13533, e13535–e13539, e13575, e13577). Não foram alterados.
