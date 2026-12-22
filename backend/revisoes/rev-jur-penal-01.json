@@ -413,5 +413,19 @@
   "alt": {
    "3": "amplificam/retransmitem o sinal entre chave e veículo, fazendo o carro interpretar que a chave está próxima para abrir e ligar."
   }
+ },
+ {
+  "id": "e19937",
+  "alt": {
+   "3": "a morte produzida pela corrente elétrica artificial; eletroplessão abrange os seus efeitos, fatais ou não."
+  },
+  "explicacao": "Na distinção mais usada, eletroplessão é o conjunto dos efeitos da eletricidade artificial, fatais ou não, e eletrocussão designa a morte por ela causada (ou a execução em cadeira elétrica). Fulminação e fulguração referem-se à eletricidade natural (raio)."
+ },
+ {
+  "id": "e21033",
+  "alt": {
+   "3": "relação entre medula e córtex, sendo a medula em regra larga no animal e fina, fragmentada ou ausente no homem."
+  },
+  "explicacao": "O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda."
  }
 ]
