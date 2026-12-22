@@ -4470,19 +4470,22 @@
    "receptação, por adquirir coisa que sabe ser produto de crime anterior"
   ],
   "correta": 1,
-  "explicacao": "CPM, art. 303: apropriar-se de dinheiro, valor ou bem móvel, público ou particular, de que tem a posse ou detenção em razão do cargo ou comissão é peculato, com pena de reclusão de três a quinze anos. Não há subtração, violência nem fraude."
+  "explicacao": "CPM, art. 303: apropriar-se de dinheiro, valor ou bem móvel, público ou particular, de que tem a posse ou detenção em razão do cargo ou comissão é peculato, com pena de reclusão de três a quinze anos. Não há subtração, violência nem fraude.",
+  "fundamento": "Código Penal Militar (Decreto-Lei nº 1.001/1969), art. 303, crimes contra a administração militar."
  },
  {
   "hash": "c31b84f433966acbdfeedddb81e8fee0",
   "alternativas": [
    "dois anos, como na redação anterior do Código Penal Militar",
    "quatro anos, prazo reservado a crimes punidos com reforma do militar",
-   "três anos, quando o máximo da pena é inferior a um ano",
+   "três anos, conforme a redação atual do art. 125 do CPM",
    "um ano, correspondente exatamente ao máximo da pena cominada",
    "oito anos, prazo geral aplicável a qualquer crime militar de tempo de paz"
   ],
   "correta": 2,
-  "explicacao": "CPM, art. 125, VII, na redação da Lei nº 14.688/2023: a prescrição ocorre em três anos se o máximo da pena é inferior a um ano. Se o máximo for igual a um ano, o prazo é de quatro anos (inciso VI)."
+  "explicacao": "CPM, art. 125, VII, na redação da Lei nº 14.688/2023: a prescrição ocorre em três anos se o máximo da pena é inferior a um ano. Se o máximo for igual a um ano, o prazo é de quatro anos (inciso VI).",
+  "enunciado": "Após a Lei nº 14.688/2023, a prescrição da pretensão punitiva de crime militar com pena máxima inferior a um ano verifica-se em:",
+  "fundamento": "CPM, art. 125, VII, com redação da Lei nº 14.688/2023"
  },
  {
   "hash": "94fe2067a9a955b92fe060cf660ea71d",
@@ -8664,6 +8667,1380 @@
   "correta": 1,
   "explicacao": "Regimento Interno do STM, art. 127: os embargos de declaração interrompem o prazo para a interposição de outro recurso. Se opostos com manifesto propósito protelatório, o prazo é apenas suspenso, restituindo-se a parcela que faltava.",
   "fundamento": "Regimento Interno do STM, art. 127"
+ },
+ {
+  "hash": "b17354dd35ff01aefe46215768f98931",
+  "alternativas": [
+   "o furto simples de bem particular, praticado por civil fora de área militar",
+   "a lesão corporal culposa no trânsito, cometida por civil em via pública comum",
+   "o estelionato contra particular, sem qualquer vínculo com a administração militar",
+   "a difamação entre civis em rede social, sem relação com função ou serviço militar",
+   "a deserção, prevista no art. 187 do CPM"
+  ],
+  "correta": 4,
+  "explicacao": "Crimes propriamente militares são os que só o militar pode cometer, por violarem deveres inerentes à condição castrense, como a deserção (art. 187) e o abandono de posto (art. 195). As demais alternativas descrevem crimes comuns praticados por civil ou sem vínculo com a administração militar.",
+  "fundamento": "CPM, arts. 187 e 195; doutrina"
+ },
+ {
+  "hash": "ae6dba21342ad88a060d32783f77acd3",
+  "alternativas": [
+   "quem é incorporado a instituições militares ou nelas matriculado para servir em posto, graduação ou sob disciplina",
+   "apenas o oficial general em exercício de comando de grande unidade operacional das Forças Armadas",
+   "somente quem já concluiu vinte anos de serviço e foi transferido para a reserva remunerada",
+   "exclusivamente o servidor civil que trabalha em repartição administrativa de órgão militar",
+   "apenas o militar da ativa fardado, excluído quem estiver de licença ou em trânsito autorizado"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 22 do CPM, na redação da Lei nº 14.688/2023, considera militar qualquer pessoa que, em tempo de paz ou de guerra, seja incorporada a instituições militares ou nelas matriculada, para servir em posto ou em graduação ou em regime de sujeição à disciplina militar. A redação anterior falava só em Forças Armadas. Licença não afasta, por si, a condição.",
+  "fundamento": "CPM, art. 22, com redação da Lei nº 14.688/2023"
+ },
+ {
+  "hash": "541a902ba447c3d858581b00a86ec6b6",
+  "alternativas": [
+   "vingar ofensa anterior sofrida em serviço, ainda que o perigo já tenha cessado completamente, sem necessidade de fundamentação específica nem de análise das particularidades do fato",
+   "cumprir qualquer ordem verbal de superior, mesmo quando manifestamente contrária à lei penal",
+   "evitar punição disciplinar futura, destruindo documento público sob sua guarda funcional",
+   "proteger apenas patrimônio próprio, sendo vedada a defesa de direito pertencente a terceiro",
+   "preservar direito seu ou alheio de perigo certo e atual, que não provocou nem podia de outro modo evitar, se o mal causado é consideravelmente inferior ao evitado"
+  ],
+  "correta": 4,
+  "explicacao": "O art. 43 do CPM trata do estado de necessidade que exclui o crime: perigo certo e atual, não provocado pelo agente e inevitável de outro modo, mal causado consideravelmente inferior ao evitado e ausência de dever legal de arrostar o perigo. O art. 39 traz outra figura, que exclui a culpabilidade: protege direito próprio ou de pessoa ligada por estreitas relações de parentesco ou afeição, ainda que o direito sacrificado seja superior, se não era exigível conduta diversa.",
+  "fundamento": "CPM, arts. 39 e 43"
+ },
+ {
+  "hash": "80ae4c9ef3149c8cea9793a3e79da98e",
+  "alternativas": [
+   "pode ser aplicada em tempo de paz a crimes militares hediondos praticados por oficiais",
+   "foi abolida também para tempo de guerra, não existindo qualquer previsão constitucional",
+   "depende apenas de decisão do comandante da unidade, sem necessidade de processo judicial, ainda que presentes circunstâncias excepcionais expressamente previstas na legislação aplicável",
+   "só é admitida em caso de guerra declarada, nos termos da Constituição, para crimes militares previstos em lei",
+   "aplica-se automaticamente ao crime de deserção em tempo de paz, sem julgamento pelo Conselho"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "22a9cbff35f8672fabb43b2c2e3925a1",
+  "alternativas": [
+   "é mera transgressão disciplinar, sem relevância penal, quando não houver lesão corporal grave, conforme a regra que se aplicaria se não existissem exceções legais à hipótese descrita",
+   "só é crime se o superior estiver fardado e o autor também estiver em serviço de guarda",
+   "é crime militar específico, com pena aumentada se praticado com arma ou se o fato ocorre em serviço",
+   "confunde-se com desrespeito a superior, que exige violência física contra a autoridade militar",
+   "só pode ser cometido por oficial contra oficial general, nunca por praça contra superior"
+  ],
+  "correta": 2,
+  "explicacao": "O art. 157 do CPM tipifica a violência contra superior. A pena aumenta de um terço se há emprego de arma (§ 2º) e da sexta parte se o crime ocorre em serviço (§ 5º). O desrespeito a superior (art. 160) é desrespeitá-lo diante de outro militar, sem exigir violência; ofender-lhe a dignidade ou o decoro é desacato a superior (art. 298)."
+ },
+ {
+  "hash": "94a0a029d1ee18d3f34202cec37f83b6",
+  "alternativas": [
+   "a lei posterior que de qualquer modo favorecer o agente aplica-se aos fatos anteriores, ainda que decididos por sentença condenatória transitada em julgado.",
+   "a lei penal militar mais severa retroage para alcançar fatos praticados antes de sua vigência, por interesse da disciplina.",
+   "a abolitio criminis militar não extingue a punibilidade, apenas reduz a pena aplicada ao condenado em execução.",
+   "a lei excepcional ou temporária, decorrido seu período, não se aplica ao fato praticado durante sua vigência, por ter perdido a eficácia.",
+   "a retroatividade benéfica depende de autorização do comando da Força a que pertence o militar condenado."
+  ],
+  "correta": 0,
+  "explicacao": "O CPM adota a retroatividade da lei mais benéfica, ainda que já haja sentença condenatória irrecorrível (art. 2º, § 1º), e a ultratividade da lei excepcional ou temporária (art. 4º), em consonância com a CF, art. 5º, XL.",
+  "fundamento": "CPM, arts. 2º e 4º"
+ },
+ {
+  "hash": "bb17ac0415859ea4da55755f21950b2c",
+  "alternativas": [
+   "extingue sempre a punibilidade, impondo arquivamento obrigatório do inquérito policial militar instaurado.",
+   "é irrelevante para a dosimetria, vedada sua consideração pelo juiz na fixação da pena privativa de liberdade.",
+   "transforma o crime consumado em tentado, com redução obrigatória de dois terços da pena cominada ao delito.",
+   "impede o oferecimento de denúncia pelo Ministério Público Militar, que fica vinculado à reparação do dano.",
+   "constitui circunstância atenuante genérica, sem extinguir automaticamente a punibilidade do fato praticado."
+  ],
+  "correta": 4,
+  "explicacao": "O CPM não prevê, na parte geral, causa de diminuição por arrependimento posterior como a do art. 16 do Código Penal. A reparação do dano antes do julgamento é atenuante genérica (art. 72, III, b) e não extingue a punibilidade. Em certos crimes patrimoniais, como o furto, a reparação pelo agente primário antes de instaurada a ação penal também permite a atenuação especial do art. 240, § 2º.",
+  "fundamento": "CPM, arts. 72, III, b, e 240, § 2º"
+ },
+ {
+  "hash": "f44015e9eef0f3a27cfdb9eaf7fa6554",
+  "alternativas": [
+   "confissão obrigatória e renúncia ao direito de recorrer da sentença condenatória proferida pelo conselho.",
+   "cumprimento prévio de metade da pena em regime fechado, como condição indispensável à concessão do benefício.",
+   "autorização do comandante da unidade, que pode vetar o benefício por razões de conveniência disciplinar.",
+   "pagamento de fiança em valor fixado pelo Ministério Público Militar, sem apreciação judicial do pedido.",
+   "pena de até dois anos, ausência de condenação anterior a pena privativa de liberdade e circunstâncias favoráveis."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 84 do CPM exige, em regra, a pena não superior a dois anos, não ter o sentenciado condenação irrecorrível anterior, no País ou no estrangeiro, a pena privativa de liberdade por outro crime (salvo se já passados os cinco anos do art. 71, § 1º), e circunstâncias pessoais e do fato favoráveis. Há período de prova com condições fixadas na sentença. O benefício não depende de veto do comando."
+ },
+ {
+  "hash": "3917d0f1c57b44fad93c4fff509ee80c",
+  "alternativas": [
+   "condenação a pena de morte em tempo de guerra, convertida automaticamente em liberdade vigiada pelo comandante da unidade.",
+   "reincidência específica em crime militar grave, requisito indispensável para demonstrar a necessidade de vigilância sobre o condenado, mesmo que a decisão comprometa continuidade do serviço, qualidade do atendimento e direitos assegurados aos usuários envolvidos.",
+   "autorização prévia do ofendido e de seus familiares, sem a qual o juiz não pode suspender a execução da pena privativa.",
+   "pena não superior a dois anos, ausência de condenação anterior a pena privativa de liberdade e circunstâncias favoráveis, com período de prova.",
+   "cumprimento integral da pena em regime fechado, após o qual o condenado permanece em período de prova por igual tempo."
+  ],
+  "correta": 3,
+  "explicacao": "O art. 84 do CPM exige, em regra, a pena não superior a dois anos, não ter o sentenciado condenação irrecorrível anterior, no País ou no estrangeiro, a pena privativa de liberdade por outro crime (salvo se já passados os cinco anos do art. 71, § 1º), e circunstâncias pessoais e do fato favoráveis. A execução fica suspensa sob condições e período de prova. O sursis não cabe para pena de morte e não exige reincidência nem cumprimento prévio da pena.",
+  "fundamento": "CPM, art. 84"
+ },
+ {
+  "hash": "8f441c8c4afc93dc567eda633a8ff05e",
+  "alternativas": [
+   "furto, pois quem recebe coisa subtraída responde automaticamente como coautor da subtração anteriormente praticada.",
+   "peculato, sempre que o bem receptado pertencer à administração militar, independentemente da conduta do agente.",
+   "favorecimento pessoal, conduta restrita a auxiliar autor de crime a subtrair-se à ação da autoridade pública.",
+   "crime impossível, porque a coisa já saiu da esfera de disponibilidade da vítima no crime antecedente praticado.",
+   "receptação, punível ainda que desconhecido ou isento de pena o autor do crime antecedente."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 254 do CPM tipifica a receptação dolosa e o art. 255, a culposa. Pelo art. 256, a receptação é punível ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa.",
+  "enunciado": "Adquirir, receber ou ocultar, em proveito próprio ou alheio, coisa proveniente de crime, em hipótese militar, configura:",
+  "fundamento": "CPM, arts. 254 a 256"
+ },
+ {
+  "hash": "4528278a1d5adc6cd398b8bac91e4790",
+  "alternativas": [
+   "mediante subtração da coisa para proveito próprio, elementar que caracteriza furto e não simples dano patrimonial.",
+   "com violência ou grave ameaça à pessoa, emprego de substância inflamável ou explosiva, ou por motivo egoístico.",
+   "por apropriação de bem detido em razão do cargo, conduta típica de peculato-apropriação previsto no código.",
+   "com fraude que induz a vítima em erro, obtendo vantagem ilícita em prejuízo alheio devidamente comprovado.",
+   "por exigência de vantagem indevida em razão da função, hipótese própria do crime de concussão militar."
+  ],
+  "correta": 1,
+  "explicacao": "O art. 259 do CPM tipifica o dano simples, com pena maior se o bem é público (parágrafo único). O art. 261 traz o dano qualificado: violência à pessoa ou grave ameaça, emprego de substância inflamável ou explosiva, motivo egoístico ou prejuízo considerável. Se há subtração ou apropriação, o fato é furto ou peculato, conforme a posse.",
+  "fundamento": "CPM, arts. 259 e 261"
+ },
+ {
+  "hash": "c1daa86441e61c236cd2df892c7c075e",
+  "alternativas": [
+   "estelionato consumado, ainda que nenhum prejuízo patrimonial tenha sido causado a qualquer pessoa determinada.",
+   "falsificação de documento público, sendo o uso do documento falso crime autônomo previsto no CPM.",
+   "peculato mediante erro de outrem, por apropriar-se de dinheiro recebido por erro da administração militar.",
+   "falso testemunho, conduta de afirmar falsidade ou negar verdade em processo judicial ou administrativo.",
+   "prevaricação, por praticar ato de ofício contra disposição expressa de lei para satisfazer interesse pessoal."
+  ],
+  "correta": 1,
+  "explicacao": "O CPM pune a falsificação de documento (art. 311) e o uso de documento falsificado por outrem (art. 315) como crimes distintos, no título dos crimes contra a administração militar. O art. 311 exige que o fato atente contra a administração ou o serviço militar, mas não exige prejuízo patrimonial efetivo.",
+  "fundamento": "CPM, arts. 311 e 315"
+ },
+ {
+  "hash": "e11c4c4998269675f813a48c12c35659",
+  "alternativas": [
+   "constitui mera infração administrativa em qualquer hipótese, vedada previsão penal para uso indevido de uniforme.",
+   "só é punível se o agente for oficial general reformado, excluídos civis e praças da incidência da norma penal.",
+   "exige subtração de bem da instituição, sem a qual o uso de insígnia é sempre penalmente irrelevante.",
+   "é praticada por militar ou por qualquer pessoa sem direito ao uso, em ofensa à autoridade ou à disciplina militar.",
+   "configura automaticamente deserção, por afastamento do agente de sua unidade de lotação originária."
+  ],
+  "correta": 3,
+  "explicacao": "O art. 171 do CPM pune o militar que usa indevidamente uniforme, distintivo ou insígnia de posto ou graduação superior. O art. 172 pune qualquer pessoa que use uniforme, distintivo ou insígnia militar a que não tenha direito. São crimes contra a autoridade ou disciplina militar, não exigem subtração patrimonial e não se confundem com deserção.",
+  "enunciado": "Usar indevidamente uniforme, distintivo ou insígnia militar pode configurar crime militar quando a conduta:",
+  "fundamento": "CPM, arts. 171 e 172"
+ },
+ {
+  "hash": "2b895f39493334db9df549c47cadb836",
+  "alternativas": [
+   "não há apropriação ou desvio em proveito próprio ou alheio, mas perda, ocultação ou inutilização do material sob sua guarda.",
+   "há sempre apropriação em proveito próprio, elementar indispensável também ao extravio de material militar.",
+   "a conduta é atípica se o material for de pequeno valor, vedada punição penal por prejuízo à administração.",
+   "só responde o comandante da unidade, ainda que o material estivesse sob guarda direta de subordinado seu.",
+   "configura deserção, por afastamento do material de sua unidade de origem sem autorização do comando."
+  ],
+  "correta": 0,
+  "explicacao": "O art. 265 do CPM pune fazer desaparecer, consumir ou extraviar combustível, armamento, munição ou peças de equipamento militar, e o art. 321, extraviar, sonegar ou inutilizar livro oficial ou documento sob guarda em razão do cargo. Nenhum dos dois exige proveito. Havendo apropriação ou desvio em proveito próprio ou alheio, o fato pode configurar peculato (art. 303).",
+  "fundamento": "CPM, arts. 265, 303 e 321"
+ },
+ {
+  "hash": "fa997823feca08dc3688965d43ce162e",
+  "alternativas": [
+   "jamais será crime militar, porque civil não pode ser sujeito ativo de crime dessa natureza em nenhuma hipótese prevista no ordenamento, independentemente de previsão legal expressa, de pactuação entre os órgãos competentes ou de necessidade demonstrada no caso concreto.",
+   "só será crime militar se a vítima estiver fardada e dentro de quartel, sendo irrelevante estar em serviço ou em atividade assemelhada.",
+   "será sempre transgressão disciplinar, e não crime, quando o autor não tiver vínculo funcional com as Forças Armadas brasileiras.",
+   "depende de autorização do comandante da organização militar para que a Justiça Militar possa conhecer do fato e processar o civil.",
+   "pode constituir crime militar, pois a lei alcança crimes da legislação penal comum praticados por civil contra militar em função de natureza militar, nas hipóteses legais."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 9º, III, do CPM considera militares os crimes praticados por civil contra as instituições militares, incluídos os do inciso II, que desde a Lei nº 13.491/2017 abrange a legislação penal comum. A alínea d alcança o fato contra militar em função de natureza militar, ainda que fora de lugar sujeito à administração militar. Farda, quartel e autorização do comando não são requisitos gerais.",
+  "fundamento": "CPM, art. 9º, II e III, d, com redação da Lei nº 13.491/2017"
+ },
+ {
+  "hash": "68289bfca5952d7d21ec845135860fe6",
+  "alternativas": [
+   "É o previsto no CPM e que, por sua natureza, só pode ser cometido por militar, como a deserção e o abandono de posto.",
+   "é qualquer crime cometido por militar, ainda que previsto apenas no Código Penal comum e sem relação com a função militar exercida.",
+   "é o crime cometido exclusivamente em tempo de guerra declarada, não existindo essa categoria durante o período de paz no país.",
+   "é o crime cuja pena seja exclusivamente disciplinar, aplicado pelo comandante sem intervenção do Poder Judiciário militar.",
+   "é o crime praticado por civil contra a administração militar, desde que o fato ocorra dentro de instalação das Forças Armadas."
+  ],
+  "correta": 0,
+  "fundamento": "CPM, arts. 9º, I, 187 e 195; doutrina"
+ },
+ {
+  "hash": "b107b6ab5914b49e5bb58701cc481f52",
+  "alternativas": [
+   "é mera circunstância atenuante genérica, mantida integralmente a culpabilidade do militar coagido em qualquer situação.",
+   "configura estado de necessidade justificante do coator, que fica isento por ter agido para obter documento de interesse pessoal.",
+   "só produz efeitos se exercida por superior hierárquico, sendo irrelevante a coação praticada por civil ou por inferior militar.",
+   "transforma o fato em transgressão disciplinar, afastando a competência da Justiça Militar para julgar o autor da coação.",
+   "exclui a culpabilidade do coagido, respondendo pelo fato o autor da coação, nos termos da lei penal militar."
+  ],
+  "correta": 4,
+  "explicacao": "A coação irresistível exclui a culpabilidade do coagido, e responde pelo crime o autor da coação (art. 38, a e § 1º, do CPM). Não é simples atenuante, não justifica o coator e não depende de ser exercida por superior. Atenção: nos crimes em que há violação do dever militar, só se pode invocar a coação física ou material (art. 40).",
+  "enunciado": "Militar é forçado, sob ameaça grave e irresistível contra sua família, a entregar a terceiro documento particular sigiloso de um colega, em fato que não envolve violação do dever militar. A coação irresistível:",
+  "fundamento": "CPM, arts. 38 e 40"
+ },
+ {
+  "hash": "b9e0596f17440f831ad7e56b3d7d4cbd",
+  "alternativas": [
+   "ter o agente reparado espontaneamente o dano antes do julgamento, demonstrando arrependimento pela conduta praticada.",
+   "ser o agente menor de vinte e um anos ao tempo do fato ou maior de setenta anos na data da sentença condenatória.",
+   "ter confessado espontaneamente a autoria perante a autoridade, contribuindo para o esclarecimento completo do fato criminoso.",
+   "agir sob influência de multidão em tumulto, sem ter provocado a situação nem assumido posição de liderança no episódio.",
+   "cometer o crime por motivo fútil ou torpe, à traição, de emboscada ou com abuso de poder, conforme o caso concreto."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 70, II, do CPM agrava a pena do crime cometido por motivo fútil ou torpe, à traição, de emboscada ou com abuso de poder. Reparação do dano, idade (menor de vinte e um ou maior de setenta anos) e confissão espontânea são atenuantes do art. 72. A influência de multidão em tumulto é atenuante do Código Penal comum, sem previsão no CPM, e também não é agravante.",
+  "fundamento": "CPM, arts. 70 e 72"
+ },
+ {
+  "hash": "d122292d774e34b55a0231cd2800b21a",
+  "alternativas": [
+   "é atenuada, por ser de somenos importância a contribuição do agente",
+   "é automaticamente extinta, com absolvição obrigatória do partícipe menor",
+   "é aumentada para compensar a menor gravidade da conduta dos demais agentes",
+   "é substituída sempre por simples transgressão disciplinar de natureza leve",
+   "torna-se idêntica à do autor principal, sem qualquer diferenciação possível"
+  ],
+  "correta": 0,
+  "explicacao": "CPM, art. 53, § 3º: a pena é atenuada com relação ao agente cuja participação no crime é de somenos importância. Como a lei não fixa o quanto, o juiz atenua entre um quinto e um terço, nos limites da pena cominada (art. 73). Não há absolvição automática, aumento, conversão em transgressão nem igualdade obrigatória de penas.",
+  "fundamento": "CPM, arts. 53, § 3º, e 73"
+ },
+ {
+  "hash": "17b1e2a7ac61bed13437a360d2d053b6",
+  "alternativas": [
+   "causa automática de extinção da punibilidade e arquivamento do processo penal",
+   "agravante obrigatória, por demonstrar conhecimento prévio da ilicitude praticada, usualmente",
+   "impedimento absoluto à concessão de suspensão condicional da pena ao condenado",
+   "substituto da prova, dispensando qualquer outra demonstração da autoria do crime",
+   "circunstância atenuante, se a autoria do crime era ignorada ou imputada a outrem"
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 72, III, d: atenua a pena ter o agente confessado espontaneamente, perante a autoridade, a autoria do crime, ignorada ou imputada a outrem. A confissão não extingue a punibilidade, não agrava a pena, não impede por si o sursis nem dispensa as demais provas.",
+  "fundamento": "CPM, art. 72, III, d"
+ },
+ {
+  "hash": "ac3fa0af9ce62cb1a55b8a2556eafc18",
+  "alternativas": [
+   "omissão de socorro apenas, ainda que haja dever especial de guarda e cuidado",
+   "maus-tratos necessariamente, mesmo sem exposição a perigo concreto algum",
+   "crime de homicídio consumado, independentemente de a vítima sobreviver ao abandono",
+   "conduta atípica, pois incapazes devem ser cuidados exclusivamente pela família",
+   "abandono de pessoa, crime de periclitação da vida ou da saúde"
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 212: abandonar o militar pessoa que está sob seu cuidado, guarda, vigilância ou autoridade e, por qualquer motivo, incapaz de defender-se dos riscos resultantes do abandono. É o abandono de pessoa, equivalente ao abandono de incapaz do Código Penal comum. Lesão grave ou morte qualificam o crime (§§ 1º e 2º).",
+  "enunciado": "Abandonar o militar pessoa que está sob seu cuidado ou guarda e é incapaz de defender-se dos riscos do abandono configura, no CPM:",
+  "fundamento": "CPM, art. 212"
+ },
+ {
+  "hash": "1303467797a65b803e0153fbb9e3cd93",
+  "alternativas": [
+   "conduta lícita sempre que a vítima não for militar da ativa ou da reserva",
+   "omissão de socorro, crime previsto na legislação penal aplicável ao caso",
+   "crime de abandono de posto, ainda que o agente não esteja de serviço algum",
+   "transgressão disciplinar apenas, sem possibilidade de responsabilização penal",
+   "crime de homicídio doloso, mesmo sem dever especial de garantia do agente"
+  ],
+  "correta": 1,
+  "explicacao": "A omissão de socorro a pessoa ferida ou em grave e iminente perigo é crime do art. 135 do Código Penal, que pode ser militar por extensão nas hipóteses do art. 9º do CPM. A omissão de socorro do art. 201 do CPM é outra figura: a do comandante que deixa de socorrer navio, aeronave ou náufragos em perigo.",
+  "fundamento": "Código Penal, art. 135; CPM, arts. 9º e 201"
+ },
+ {
+  "hash": "308c3d932f5e425e64ca61635aa09c87",
+  "alternativas": [
+   "em razão da função, exerce autoridade sobre outro de igual posto ou graduação",
+   "possui maior tempo de serviço, ainda que sem qualquer autoridade sobre o outro",
+   "é mais antigo na reserva remunerada, mesmo fora de qualquer função militar",
+   "detém título acadêmico superior ao dos demais militares de sua unidade",
+   "foi condecorado mais vezes que os colegas do mesmo posto ou graduação"
+  ],
+  "correta": 0,
+  "explicacao": "CPM, art. 24, II: também é superior o militar que, em virtude da função, exerce autoridade sobre outro de igual posto ou graduação. O inciso I trata do nível hierárquico, posto ou graduação superiores, conforme a antiguidade, que não se confunde com o simples tempo de serviço. Título acadêmico, condecorações e situação na reserva não criam superioridade."
+ },
+ {
+  "hash": "1eaf5193c85b5c5ff54deefb11b7abc0",
+  "alternativas": [
+   "comunica de boa-fé fato que presenciou, ainda que depois não se confirme a autoria",
+   "apresenta defesa técnica em processo disciplinar de subordinado acusado de transgressão",
+   "relata ao superior irregularidade administrativa pedindo apuração dos fatos ocorridos",
+   "dá causa a inquérito policial ou processo judicial militar contra ele, imputando-lhe crime militar",
+   "testemunha em juízo relatando com sinceridade o que viu, ouviu ou percebeu diretamente"
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 343: dar causa à instauração de inquérito policial ou processo judicial militar contra alguém, imputando-lhe crime sujeito à jurisdição militar, de que o sabe inocente. Comunicação de boa-fé, defesa técnica, relato regular e testemunho sincero não configuram o crime.",
+  "fundamento": "CPM, art. 343"
+ },
+ {
+  "hash": "30b125899c66d66c7dbc96e3e923186f",
+  "alternativas": [
+   "crime contra a administração militar previsto no CPM, além de possíveis infrações disciplinares",
+   "conduta lícita, desde que não haja prejuízo econômico direto à administração militar",
+   "apenas transgressão disciplinar leve, sem qualquer repercussão penal militar possível",
+   "exercício regular de direito de quem já serviu às Forças Armadas em algum momento",
+   "crime apenas se praticado em tempo de guerra declarada contra país estrangeiro"
+  ],
+  "correta": 0,
+  "explicacao": "O CPM pune atribuir-se falsa identidade perante a administração militar para obter vantagem (art. 318) e usar como próprio documento de identidade alheia (art. 317). Os dois crimes estão no capítulo da falsidade, no título dos crimes contra a administração militar, e valem em tempo de paz.",
+  "fundamento": "CPM, arts. 317 e 318"
+ },
+ {
+  "hash": "df24b945c8cd1ef99e830745969e5f5c",
+  "alternativas": [
+   "conduta atípica, pois atestados oficiais não possuem fé pública no ordenamento brasileiro",
+   "apenas erro administrativo escusável, ainda que tenha agido com dolo comprovado",
+   "crime somente se receber pagamento em dinheiro pela emissão do documento falso",
+   "infração apenas ética, punível exclusivamente com advertência verbal do comandante",
+   "crime de certidão ou atestado ideologicamente falso, previsto no CPM"
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 314: atestar ou certificar falsamente, em razão de função ou profissão, fato ou circunstância que habilite alguém a obter cargo, posto, função, isenção ou qualquer outra vantagem, desde que o fato atente contra a administração ou o serviço militar. O fim de lucro não é exigido: apenas agrava a pena (parágrafo único).",
+  "enunciado": "O militar que, em razão da função, atesta falsamente fato que habilita alguém a obter vantagem, em atentado contra a administração militar, pratica:",
+  "fundamento": "CPM, art. 314"
+ },
+ {
+  "hash": "e20f1b50fedd0c3137c0bfd4ca6a190f",
+  "alternativas": [
+   "crime contra a administração militar previsto no CPM",
+   "conduta permitida ao detentor do documento, por ser ele seu proprietário particular",
+   "apenas falta administrativa, se o documento já tiver sido digitalizado em sistema",
+   "crime apenas quando praticado por civil sem qualquer vínculo com a administração militar",
+   "exercício regular do direito de sigilo profissional do militar responsável pelo arquivo"
+  ],
+  "correta": 0,
+  "explicacao": "CPM, art. 316: destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, documento verdadeiro de que não podia dispor, desde que o fato atente contra a administração ou o serviço militar. Digitalização, posse do documento ou sigilo profissional não autorizam a conduta.",
+  "fundamento": "CPM, art. 316"
+ },
+ {
+  "hash": "0eaed9ac862f8542ff6c348f0c18f2e8",
+  "alternativas": [
+   "nenhuma infração, pois qualquer militar pode exercer medicina em ambiente de quartel",
+   "apenas elogio por espírito de colaboração, ainda que coloque pacientes em risco grave",
+   "crime apenas se cobrar honorários particulares dos pacientes atendidos na unidade",
+   "infração apenas perante o conselho de medicina, vedada apuração penal do fato",
+   "exercício ilegal da medicina, como crime militar por extensão conforme o nexo com a função"
+  ],
+  "correta": 4,
+  "explicacao": "O Código Penal Militar não tem tipo próprio de exercício ilegal da medicina. A conduta é a do art. 282 do Código Penal, punida ainda que a título gratuito, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM.",
+  "fundamento": "Código Penal, art. 282; CPM, art. 9º"
+ },
+ {
+  "hash": "0729817e3a3e8466d8f17c62dee6b944",
+  "alternativas": [
+   "inserir declaração falsa em documento verdadeiro é sempre falsificação material, ainda que o documento seja autêntico em sua forma.",
+   "usar documento falso é sempre atípico no CPM, que só pune a conduta de quem falsifica, seja quem for o autor da falsidade.",
+   "a falsidade ideológica e o uso de documento falso são crimes distintos, e o uso, no CPM, recai sobre documento falsificado por outrem.",
+   "declaração falsa em documento público é mera irregularidade administrativa, nunca crime contra a fé pública militar ou comum.",
+   "o fato configura estelionato necessariamente, ainda que não haja obtenção de vantagem ilícita nem prejuízo patrimonial de terceiro."
+  ],
+  "correta": 2,
+  "explicacao": "A falsidade ideológica (art. 312 do CPM) está em inserir declaração falsa em documento, com o fim de alterar a verdade sobre fato juridicamente relevante, em atentado contra a administração ou o serviço militar. O uso (art. 315) recai sobre documento falsificado ou alterado por outrem; por isso, quem usa o documento que ele mesmo falsificou responde, em regra, pela falsidade. Não se trata de falsificação material nem, necessariamente, de estelionato.",
+  "fundamento": "CPM, arts. 312 e 315"
+ },
+ {
+  "hash": "08ab5fcce9f8492011311a1acd7a720e",
+  "alternativas": [
+   "cumprimento integral da pena, momento em que o condenado é posto em liberdade definitiva sem condições.",
+   "boa conduta durante a execução, adaptação ao trabalho e reparação do dano, salvo impossibilidade de fazê-lo.",
+   "confissão de todos os crimes praticados, ainda que não tenham sido objeto de investigação ou denúncia formal.",
+   "autorização do ofendido, cuja concordância é condição indispensável à concessão do benefício ao condenado.",
+   "renúncia a qualquer recurso e aceitação de exclusão automática das Forças Armadas após a soltura condicional."
+  ],
+  "correta": 1,
+  "explicacao": "O art. 89 do CPM admite o livramento do condenado a pena igual ou superior a dois anos que tenha cumprido metade da pena, se primário, ou dois terços, se reincidente, tenha reparado o dano, salvo impossibilidade, e cuja boa conduta, adaptação ao trabalho e circunstâncias pessoais permitam supor que não voltará a delinquir. Não exige confissão geral nem anuência da vítima.",
+  "fundamento": "CPM, art. 89"
+ },
+ {
+  "hash": "7a7cb33f73a92ab55581098fd7cc2cf7",
+  "alternativas": [
+   "comenta reservadamente, com familiares, assuntos pessoais sem relação com o serviço militar",
+   "publica ato ou documento oficial, ou critica publicamente ato de superior ou assunto atinente à disciplina militar",
+   "apresenta representação formal pelos canais hierárquicos contra ato que reputa ilegal",
+   "publica obra literária de ficção sem referência a atos oficiais ou a superiores hierárquicos",
+   "critica, em sala de aula de curso civil, teorias gerais de administração pública moderna"
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 166: publicar o militar, sem licença, ato ou documento oficial, ou criticar publicamente ato de seu superior ou assunto atinente à disciplina militar, ou a qualquer resolução do Governo. Conversa privada, representação pelos canais hierárquicos, obra de ficção e crítica acadêmica genérica não configuram o crime.",
+  "fundamento": "CPM, art. 166"
+ },
+ {
+  "hash": "004318a1f66163d5e75276331a942c68",
+  "alternativas": [
+   "deserção, porque todo convocado que não se apresenta já é considerado militar incorporado que abandonou a unidade militar.",
+   "abandono de posto, ainda que ainda não tenha sido incorporado nem designado para posto de serviço determinado na unidade.",
+   "recusa de obediência, figura que pressupõe militar já incorporado recusando ordem legal de superior em assunto de serviço.",
+   "insubmissão, crime militar relacionado ao dever de apresentação do convocado para incorporação.",
+   "crime comum de desobediência civil, sem qualquer previsão específica no Código Penal Militar para o convocado faltoso."
+  ],
+  "correta": 3,
+  "fundamento": "CPM, art. 183"
+ },
+ {
+  "hash": "d204fdca4d0a0b4b2546bd277be1f565",
+  "alternativas": [
+   "deserção, pois o convocado já é considerado militar da ativa antes da incorporação",
+   "abandono de posto, porque o convocado já ocupa posto de serviço na unidade militar",
+   "insubmissão, crime contra o serviço militar previsto no art. 183 do CPM",
+   "recusa de obediência, por descumprimento de ordem direta de superior hierárquico",
+   "motim, por reunião de convocados contra ordem recebida de autoridade militar"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "6f735b6a7df445f398349409cdb94d14",
+  "alternativas": [
+   "nenhum crime, pois militares são isentos de tributos aduaneiros em qualquer importação",
+   "apenas transgressão disciplinar, vedada a aplicação da legislação penal comum ao militar",
+   "contrabando ou descaminho como crime militar por extensão, conforme o caso e o nexo com a função",
+   "crime apenas se a mercadoria for arma de guerra destinada a país inimigo estrangeiro",
+   "infração tributária sem qualquer possibilidade de repercussão penal ou disciplinar"
+  ],
+  "correta": 2,
+  "explicacao": "O Código Penal Militar não tem tipo próprio de contrabando nem de descaminho. Importar mercadoria proibida é contrabando (CP, art. 334-A) e iludir o pagamento de imposto devido pela entrada da mercadoria é descaminho (CP, art. 334). Só são crimes militares por extensão, nas hipóteses do art. 9º do CPM.",
+  "fundamento": "Código Penal, arts. 334 e 334-A; CPM, art. 9º"
+ },
+ {
+  "hash": "2fd64336cd78f4e784c269ad31f38d9d",
+  "alternativas": [
+   "legítima defesa, pois todo dano a bem da administração militar para salvar pessoa configura reação contra agressão injusta de terceiro.",
+   "obediência hierárquica, ainda que nenhuma ordem tenha sido dada por superior antes ou durante o incêndio no depósito militar.",
+   "estado de necessidade, se o perigo não foi provocado pelo agente e o mal causado é consideravelmente inferior ao mal evitado.",
+   "erro de direito, porque o desconhecimento da proibição de danificar bem público exclui sempre a culpabilidade do militar.",
+   "exercício regular de direito de propriedade, pois o militar em serviço pode dispor livremente dos bens da unidade em emergência."
+  ],
+  "correta": 2,
+  "fundamento": "CPM, arts. 42, I, e 43"
+ },
+ {
+  "hash": "4689a6b05178309f6045cb83f95bc6d3",
+  "alternativas": [
+   "extinguir a pena ainda não cumprida, liberando o condenado antes do término da execução penal imposta.",
+   "apagar a existência do crime para fins de nova persecução pelo mesmo fato já julgado definitivamente.",
+   "conceder promoção automática ao militar reabilitado, com ressarcimento integral de vencimentos atrasados.",
+   "cancelar, mediante averbação, os antecedentes criminais e restringir a comunicação do registro da condenação.",
+   "impedir qualquer investigação futura, ainda que por fatos novos e distintos da condenação anterior sofrida."
+  ],
+  "correta": 3,
+  "explicacao": "Declarada a reabilitação, são cancelados, mediante averbação, os antecedentes criminais, e o registro só pode ser comunicado à autoridade policial ou judiciária ou ao Ministério Público, para instruir processo penal contra o reabilitado (art. 135 do CPM). Exige cinco anos da extinção da pena, bom comportamento e ressarcimento do dano, salvo impossibilidade (art. 134). Não extingue pena em curso nem gera promoção."
+ },
+ {
+  "hash": "f6f0b3384e2aa92d363f6aeca56d4252",
+  "alternativas": [
+   "apenas o patrimônio privado dos militares residentes, sem relação com segurança de instalações da instituição, sem necessidade de observância dos requisitos legais pertinentes.",
+   "a segurança e a administração militar, punindo acesso indevido a locais sujeitos a controle e restrição de circulação.",
+   "exclusivamente a honra de superiores hierárquicos, ofendida pela simples presença de estranho no quartel.",
+   "somente a disciplina interna de praças, vedada a punição de civis que ingressem clandestinamente em unidade.",
+   "unicamente a ordem tributária, por impedir fiscalização de mercadorias armazenadas em depósito militar."
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 302 (ingresso clandestino): penetrar em fortaleza, quartel, estabelecimento militar, navio, aeronave, hangar ou outro lugar sujeito à administração militar, por onde seja defeso ou não haja passagem regular, ou iludindo a vigilância da sentinela ou de vigia. É crime contra a administração militar, e o civil também pode praticá-lo.",
+  "enunciado": "Penetrar em quartel ou em outro lugar sujeito à administração militar, por onde seja defeso ou não haja passagem regular, ou iludindo a vigilância da sentinela, configura crime militar porque a lei tutela:",
+  "fundamento": "CPM, art. 302"
+ },
+ {
+  "hash": "f6ba34d968e1e9b77e46a642082e666d",
+  "alternativas": [
+   "o bem é vendido a terceiro e o preço é integralmente recebido pelo agente do crime.",
+   "a administração militar descobre a falta do material em inventário anual da unidade.",
+   "o agente obtém a posse de fato da coisa subtraída, ainda que por breve período e sem sair da unidade.",
+   "o agente é condenado definitivamente pela Justiça Militar pelo fato praticado no quartel no contexto descrito.",
+   "o bem subtraído é destruído pelo agente para ocultar a prática do crime cometido."
+  ],
+  "correta": 2,
+  "explicacao": "Adota-se a teoria da amotio: basta a inversão da posse, ainda que por breve tempo, sendo dispensável a posse mansa, pacífica ou desvigiada. Não se exige venda do bem, descoberta em inventário, condenação ou destruição da coisa."
+ },
+ {
+  "hash": "f61db7c476b1fa5ff11a471f7ef94f7c",
+  "alternativas": [
+   "atenua a pena, pois demonstra coragem e espírito de corpo do agente perante os companheiros.",
+   "exclui a culpabilidade, por presumir autorização tácita do comandante da unidade em que serve.",
+   "transforma o fato em simples transgressão disciplinar, afastada a competência da Justiça Militar.",
+   "impede a prisão em flagrante, que só pode ocorrer após o encerramento do turno de serviço.",
+   "agrava a pena, por estar prevista entre as circunstâncias agravantes do Código Penal Militar."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 70, II, l, do CPM inclui entre as agravantes ter o agente cometido o crime estando de serviço, e o parágrafo único a restringe ao crime praticado por militar. A circunstância não atenua a pena, não exclui a culpabilidade, não transforma o crime em transgressão nem impede a prisão em flagrante.",
+  "materia": "Direito Penal Militar",
+  "assunto": "Circunstâncias agravantes",
+  "enunciado": "Cometer o militar o crime estando de serviço, quando isso não integra nem qualifica o tipo, é circunstância que:",
+  "fundamento": "CPM, art. 70, II, l, e parágrafo único"
+ },
+ {
+  "hash": "833b3d35efe3d141570aa60079bfad5d",
+  "alternativas": [
+   "apenas transgressão disciplinar, pois a lei de drogas não alcança o interior de quartéis.",
+   "crime de contrabando, por introduzir mercadoria proibida em repartição pública federal.",
+   "nenhum crime se os compradores forem apenas militares da mesma unidade onde serve.",
+   "crime de peculato, por desviar bem público em proveito próprio ou de terceiros interessados no contexto descrito, em regra geral na situação analisada.",
+   "crime do art. 290 do CPM, com a pena própria do tráfico prevista no § 5º, por se tratar de venda de entorpecente em lugar sujeito à administração militar."
+  ],
+  "correta": 4,
+  "explicacao": "O art. 290 do CPM alcança vender, fornecer, trazer consigo e guardar entorpecente em lugar sujeito à administração militar. O § 5º, incluído pela Lei nº 14.688/2023, prevê reclusão de cinco a quinze anos quando se trata de tráfico de drogas. Não é mera transgressão, contrabando nem peculato, e a condição militar dos compradores não afasta o crime.",
+  "fundamento": "CPM, art. 290, caput e § 5º (Lei nº 14.688/2023)"
+ },
+ {
+  "hash": "dcbea8f1e8edf7a6800665f10890a809",
+  "alternativas": [
+   "nenhuma proteção especial, podendo ser tratado como espião em qualquer circunstância no contexto descrito.",
+   "inviolabilidade enquanto desempenha sua missão, sendo vedado atacá-lo ou detê-lo indevidamente.",
+   "imunidade apenas se portar passaporte diplomático emitido por país neutro mediador.",
+   "proteção restrita a conflitos navais, inexistente em operações terrestres ou aéreas.",
+   "direito de comandar tropas inimigas durante as negociações de cessar-fogo local."
+  ],
+  "correta": 1,
+  "explicacao": "O direito internacional humanitário assegura inviolabilidade ao parlamentário que se apresenta com bandeira branca para negociar. A proteção não depende de passaporte diplomático, não se limita a conflitos navais e não lhe dá comando sobre tropas. O abuso da bandeira branca é proibido.",
+  "fundamento": "Regulamento anexo à Convenção IV da Haia de 1907, art. 32"
+ },
+ {
+  "hash": "29cbaf7efc8d3e63ee8af8419e723a3e",
+  "alternativas": [
+   "apenas infração administrativa, pois a nova lei de licitações não prevê crimes para condutas dessa natureza.",
+   "peculato, automaticamente, ainda que nenhum bem público tenha sido apropriado ou desviado pelo agente.",
+   "crime licitatório do art. 337-F do CP, podendo ser militar por extensão se presentes as condições do art. 9º do CPM.",
+   "prevaricação, como única tipificação possível, mesmo havendo tipo licitatório específico para o ajuste.",
+   "corrupção passiva, ainda que o agente não tenha solicitado, recebido nem aceitado promessa de vantagem alguma."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 337-F do CP, incluído pela Lei nº 14.133/2021, pune frustrar ou fraudar o caráter competitivo da licitação para obter vantagem decorrente da adjudicação. Presentes as condições do art. 9º, II, do CPM, o crime pode ser militar por extensão. O CPM também tem figuras próprias sobre concorrência (arts. 328 e 339). Não é só infração administrativa, peculato exige apropriação ou desvio, prevaricação não é a única tipificação possível e corrupção passiva exige solicitar, receber ou aceitar promessa de vantagem.",
+  "enunciado": "Militar, com o intuito de obter para outrem vantagem decorrente da adjudicação, frustra o caráter competitivo de processo licitatório regido pela Lei nº 14.133/2021, ajustando previamente o vencedor. Ele pratica, em tese:",
+  "fundamento": "CP, art. 337-F (Lei nº 14.133/2021); CPM, art. 9º, II"
+ },
+ {
+  "hash": "a4c1e12201e7a9f7fa262ccb4c429573",
+  "alternativas": [
+   "perdimento automático de todo o patrimônio do condenado, inclusive bens sem qualquer relação com o crime.",
+   "perda, em favor da Fazenda Pública, do produto do crime e dos instrumentos de uso ou detenção ilícitos.",
+   "confisco apenas se o condenado for oficial, sendo vedado em relação a praças das Forças Armadas brasileiras.",
+   "nenhum perdimento, porque a Constituição veda qualquer forma de perda de bens como efeito de condenação.",
+   "perdimento somente do soldo futuro, nunca de instrumentos ou proveitos obtidos com a prática do crime."
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 109, II, na redação da Lei nº 14.688/2023: é efeito da condenação a perda, em favor da Fazenda Pública, ressalvado o direito do lesado ou de terceiro de boa-fé, do produto ou proveito do crime e dos instrumentos cujo fabrico, alienação, uso, porte ou detenção constitua fato ilícito. O veículo particular lícito não se perde só por ter servido de transporte. A perda não alcança todo o patrimônio, não depende de o condenado ser oficial, não é vedada pela Constituição e não recai sobre o soldo futuro.",
+  "fundamento": "CPM, art. 109, II (Lei nº 14.688/2023); CF, art. 5º, XLV e XLVI, b"
+ },
+ {
+  "hash": "aa942dda263ca0b8e397cc88c4b154f3",
+  "alternativas": [
+   "militar em situação equiparada à ativa quanto ao crime relacionado à função na administração militar.",
+   "civil comum para todos os fins, ainda que exerça função na administração militar e contra ela pratique o fato.",
+   "militar da ativa para fins de promoção e antiguidade, com todos os direitos de carreira restabelecidos.",
+   "inimputável, porque a passagem para a reserva afasta a responsabilidade penal por crimes militares.",
+   "autor apenas de transgressão disciplinar, sem possibilidade de processo perante a Justiça Militar da União."
+  ],
+  "correta": 0,
+  "explicacao": "CPM, art. 12: o militar da reserva ou reformado, quando empregado na administração militar, equipara-se ao militar da ativa para o efeito da aplicação da lei penal militar. Por isso não é tratado como civil comum. A equiparação é só penal: não restabelece direitos de carreira, não gera inimputabilidade e não reduz o fato a transgressão disciplinar.",
+  "fundamento": "CPM, art. 12"
+ },
+ {
+  "hash": "4ad03812e861a999bdca4d5c17756964",
+  "alternativas": [
+   "é automática, pois todo dano a material militar é crime doloso e culposo ao mesmo tempo, sem distinção legal.",
+   "depende de previsão expressa da modalidade culposa no tipo penal correspondente.",
+   "configura furto qualificado, ainda que não tenha havido subtração nem intenção de assenhoramento do bem.",
+   "configura peculato culposo em qualquer caso, mesmo sem concurso de terceiro para crime doloso contra a Administração.",
+   "é impossível em qualquer hipótese, ainda que a lei preveja expressamente modalidade culposa para o fato concreto."
+  ],
+  "correta": 1,
+  "explicacao": "Crime culposo exige previsão expressa (CPM, art. 33, parágrafo único). No dano, o art. 266 do CPM prevê a modalidade culposa para os arts. 262 a 265, entre eles o dano em material ou aparelhamento de guerra ou de utilidade militar; o dano simples do art. 259 não tem forma culposa. O fato não vira furto, pois não houve subtração, nem peculato culposo, que supõe contribuir culposamente para crime de outrem.",
+  "fundamento": "CPM, arts. 33, parágrafo único, 262 e 266"
+ },
+ {
+  "hash": "e86d0e2dfa98fd42dc265378ce223526",
+  "alternativas": [
+   "furto simples do CPM em qualquer hipótese, ignorando-se a posse legítima e a comunhão do bem subtraído.",
+   "apropriação indébita, ainda que ele não tivesse a posse do bem, que estava legitimamente com o colega coproprietário.",
+   "furto de coisa comum, crime da lei penal comum que pode ser militar por extensão nas condições legais.",
+   "peculato, porque todo bem pertencente a militar é automaticamente considerado bem público para fins penais.",
+   "exercício arbitrário das próprias razões, mesmo havendo tipo patrimonial específico para a subtração de coisa comum."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 156 do CP pune o condômino, coerdeiro ou sócio que subtrai a coisa comum de quem legitimamente a detém, e pode ser crime militar por extensão nas condições do art. 9º, II, do CPM. Não é furto simples, porque a coisa é comum; não é apropriação indébita, porque o agente não tinha a posse; não é peculato, porque o bem é particular; e o tipo específico prevalece sobre o exercício arbitrário.",
+  "enunciado": "Militar subtrai, para si, bem de que é coproprietário em sociedade com colega e que estava legitimamente em poder deste, nas condições do art. 9º do CPM. O tipo específico aplicável é:"
+ },
+ {
+  "hash": "3f72c26fa575ffd6612706a05e21163a",
+  "alternativas": [
+   "foi praticada no exercício de atividade comercial, com conhecimento da origem criminosa do bem adquirido.",
+   "o bem tinha valor econômico elevado, circunstância que, sozinha, sempre qualifica a receptação no Código Penal.",
+   "a quantidade era grande, ainda que o agente ignorasse completamente a origem criminosa do material.",
+   "o agente era militar da reserva, qualidade pessoal que automaticamente qualifica o crime de receptação.",
+   "houve transporte do material, conduta que por si só transforma receptação simples em qualificada no CP."
+  ],
+  "correta": 0,
+  "explicacao": "A receptação qualificada do art. 180, § 1º, do CP exige que a conduta ocorra no exercício de atividade comercial ou industrial. O valor do bem, a quantidade, a condição de militar da reserva ou o transporte, isoladamente, não a configuram; a origem pública do bem pode aumentar a pena da receptação simples (§ 6º), mas não é essa qualificadora. O CPM tem qualificadora própria no art. 254, § 2º (Lei nº 14.688/2023), para arma, munição, explosivo ou outro material militar de uso restrito ou com sinal indicativo de pertencer a instituição militar, o que não é o caso.",
+  "enunciado": "Comerciante, militar da reserva, adquire, no exercício de atividade comercial, grande quantidade de material de expediente, sem sinal indicativo de origem militar, que sabe ter sido furtado de unidade. À luz do art. 180, § 1º, do Código Penal, a receptação é qualificada porque:",
+  "fundamento": "CP, art. 180, § 1º; CPM, art. 254, § 2º"
+ },
+ {
+  "hash": "b8b454be246b3621a3145dc4880aed98",
+  "alternativas": [
+   "prevaricação, pois todo ato falso de servidor em processo é automaticamente classificado dessa maneira.",
+   "desobediência, já que a única violação foi não cumprir ordem do juiz de dizer a verdade em juízo.",
+   "falso testemunho ou falsa perícia, conforme sua atuação como perito no processo judicial militar.",
+   "falsidade ideológica de documento público, ainda que a afirmação tenha sido oral e prestada como perito.",
+   "nenhum crime, porque perito militar goza de imunidade absoluta quanto ao conteúdo de suas afirmações."
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 346: fazer afirmação falsa, ou negar ou calar a verdade, como testemunha, perito, tradutor ou intérprete, em inquérito policial, processo administrativo ou judicial, militar, com reclusão de dois a seis anos. Não é prevaricação, desobediência nem falsidade ideológica, porque há tipo próprio, e o perito não goza de imunidade.",
+  "fundamento": "CPM, art. 346"
+ },
+ {
+  "hash": "0146a5da94cca5a1a0a6aede05915ef6",
+  "alternativas": [
+   "tráfico de influência apenas quando o destinatário da influência é parlamentar, nunca quando é magistrado.",
+   "corrupção passiva, ainda que o solicitante não seja funcionário público nem exerça função pública alguma.",
+   "concussão, porque houve exigência de vantagem, mesmo sem o agente ser funcionário público no exercício da função.",
+   "estelionato simples como única tipificação possível, ignorando-se o tipo específico de exploração de prestígio.",
+   "exploração de prestígio, por solicitar dinheiro a pretexto de influir em juiz da Justiça Militar."
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 353: solicitar ou receber dinheiro ou outra utilidade a pretexto de influir em juiz, órgão do Ministério Público, servidor da Justiça, perito, tradutor, intérprete ou testemunha, na Justiça Militar. O tráfico de influência (art. 336) refere-se a ato de militar ou servidor público de local sujeito à administração militar. Corrupção passiva e concussão exigem vantagem em razão da função, e o tipo específico prevalece sobre o estelionato.",
+  "fundamento": "CPM, art. 353"
+ },
+ {
+  "hash": "c717c0fcf1b807beb20cc26ad53b0c6e",
+  "alternativas": [
+   "violência arbitrária, crime previsto no próprio Código Penal Militar, com pena somada à da violência.",
+   "exercício regular de direito, pois militar em função pode empregar qualquer violência contra pessoa já detida.",
+   "legítima defesa presumida, ainda que não exista agressão injusta atual ou iminente por parte do preso.",
+   "desacato, porque a violência foi dirigida contra civil e não contra superior hierárquico do agente militar.",
+   "crime impossível, já que pessoa presa não pode ser vítima de violência juridicamente relevante no Brasil."
+  ],
+  "correta": 0,
+  "explicacao": "CPM, art. 333: praticar violência, em repartição ou estabelecimento militar, no exercício de função ou a pretexto de exercê-la, com detenção de seis meses a dois anos, além da pena correspondente à violência. Não é exercício regular de direito nem legítima defesa, pois não houve agressão; desacato é outra figura; e a pessoa presa pode ser vítima.",
+  "enunciado": "Militar, em estabelecimento militar e no exercício da função, pratica violência contra civil preso, sem necessidade e fora das hipóteses legais de uso da força. Além de eventual lesão, pode responder por:",
+  "fundamento": "CPM, art. 333"
+ },
+ {
+  "hash": "243512629a1d04c7624376907f26fa81",
+  "alternativas": [
+   "incêndio doloso qualificado, ainda que não tenha havido intenção de incendiar nem de expor bens a perigo.",
+   "dano culposo simples apenas, sendo juridicamente irrelevante a exposição a perigo de pessoas e do paiol.",
+   "incêndio culposo, se comprovadas a negligência e a exposição a perigo da vida.",
+   "crime impossível, porque incêndio em instalação militar sempre é considerado acidente de serviço sem culpa.",
+   "sabotagem, que exige intenção de prejudicar a defesa nacional e não se configura por mera negligência."
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 268, § 2º: é punido o incêndio culposo causado em lugar sujeito à administração militar, com perigo para a vida, a integridade física ou o patrimônio de outrem, com detenção de seis meses a dois anos. Sem dolo não há incêndio doloso nem sabotagem, o perigo a pessoas e bens afasta a redução a mero dano e o acidente de serviço não exclui a culpa comprovada.",
+  "fundamento": "CPM, art. 268, § 2º"
+ },
+ {
+  "hash": "761498c56d468c8eb93ac3865b31c0c3",
+  "alternativas": [
+   "exercício regular de direito, pois militar reformado conserva todos os poderes de comando da ativa para sempre.",
+   "desacato a superior, porque ele se apresentou como superior hierárquico de civis que não lhe deviam obediência.",
+   "crime impossível, já que civis não podem ser enganados por quem usa uniforme e insígnias militares.",
+   "usurpação de função pública, além de eventual infração pela falsa condição alegada ou pelo uso indevido de uniforme.",
+   "prevaricação militar, ainda que ele não exerça função pública alguma nem esteja empregado na administração."
+  ],
+  "correta": 3,
+  "explicacao": "Quem exerce indevidamente função pública responde por usurpação: art. 328 do CP ou, se a função é exercida em repartição ou estabelecimento militar, art. 335 do CPM. O uso indevido de uniforme ou insígnia é punido no art. 172 do CPM. O reformado não conserva poderes de comando da ativa, não há desacato, a fraude pode enganar e a prevaricação pressupõe ato de ofício próprio.",
+  "fundamento": "CP, art. 328; CPM, arts. 172 e 335"
+ },
+ {
+  "hash": "6ec3fa00e923ee895f8540e1d669e18c",
+  "alternativas": [
+   "fato lícito sempre que o interesse patrocinado for legítimo, sem qualquer relevância penal da qualidade funcional.",
+   "corrupção ativa, porque patrocinar interesse privado equivale a oferecer vantagem a funcionário público.",
+   "tráfico de influência apenas, sendo impossível a configuração de advocacia administrativa por militar brasileiro.",
+   "prevaricação, que consiste exatamente em patrocinar interesse privado perante a administração pública federal.",
+   "patrocínio indébito, figura do CPM equivalente à advocacia administrativa, ainda que o interesse seja legítimo."
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 334: patrocinar, direta ou indiretamente, interesse privado perante a administração militar, valendo-se da qualidade de servidor público ou de militar. É o patrocínio indébito, equivalente à advocacia administrativa do CP. O crime existe mesmo se o interesse for legítimo; se ilegítimo, a pena é maior (parágrafo único). Não se confunde com corrupção ativa, tráfico de influência ou prevaricação.",
+  "fundamento": "CPM, art. 334"
+ },
+ {
+  "hash": "ba8477f1cbf5ee8a6738c46577c17387",
+  "alternativas": [
+   "é considerado civil para todos os efeitos penais militares, jamais podendo praticar crime militar após passagem à reserva remunerada",
+   "conserva as responsabilidades do posto ou graduação e pode responder por crime militar, nas hipóteses do art. 9º, III, do CPM",
+   "só responde disciplinarmente, pois inatividade afasta qualquer responsabilidade penal por fatos ligados à condição militar anterior dele",
+   "responde apenas perante tribunal de honra, sem processo penal militar nem possibilidade de aplicação de pena privativa de liberdade local",
+   "é julgado pela Justiça do Trabalho, por se tratar de relação funcional extinta com a administração militar federal ou estadual local"
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 13: o militar da reserva ou reformado conserva as responsabilidades e prerrogativas do posto ou graduação, para efeito da lei penal militar, quando pratica crime militar ou é vítima dele. O art. 9º, III, prevê os casos em que o inativo comete crime militar, como o praticado contra militar em função de natureza militar. A equiparação ao militar da ativa (art. 12) só ocorre se ele estiver empregado na administração militar; usar farda não basta. Não responde só disciplinarmente, nem perante tribunal de honra ou Justiça do Trabalho.",
+  "fundamento": "CPM, arts. 9º, III, 12 e 13"
+ },
+ {
+  "hash": "d28a72e3958fe461db18f2c3b7ac144d",
+  "alternativas": [
+   "qualquer operação de garantia da lei e da ordem, ainda que em tempo de paz e sem declaração formal de guerra pelo Estado brasileiro",
+   "período de calamidade pública decretada por município, independentemente de conflito armado internacional ou interno de grande escala",
+   "período entre declaração ou reconhecimento de estado de guerra e sua cessação, além de situações equiparadas previstas em lei",
+   "momento de treinamento com munição real, durante exercícios militares programados em campos de instrução das Forças Armadas brasileiras",
+   "situação de greve de servidores públicos civis, quando militares são empregados temporariamente em serviços essenciais à população local"
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 15: o tempo de guerra começa com a declaração ou o reconhecimento do estado de guerra, ou com o decreto de mobilização se nele estiver compreendido aquele reconhecimento, e termina quando ordenada a cessação das hostilidades. GLO, calamidade, exercício militar e greve não se equiparam a tempo de guerra.",
+  "fundamento": "CPM, art. 15"
+ },
+ {
+  "hash": "f8c3987655cfac2b2164dd694136478b",
+  "alternativas": [
+   "ausenta-se da unidade por mais de oito dias sem licença, caracterizando ruptura prolongada do vínculo com a corporação militar",
+   "dorme durante serviço de guarda, deixando de vigiar área sob sua responsabilidade por período relevante do turno designado localmente",
+   "embriaga-se em serviço, apresentando-se incapaz de desempenhar funções que lhe foram atribuídas durante escala previamente publicada",
+   "recusa obedecer ordem direta de superior hierárquico relativa a serviço, manifestando discordância diante de outros militares presentes",
+   "abandona, sem ordem superior, o posto ou lugar de serviço designado, ou o serviço que lhe cumpria, antes de terminá-lo"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "51b68de9f2205ceaf1ce64db53de81a1",
+  "alternativas": [
+   "conduta individual de militar que dorme em serviço de guarda, comprometendo vigilância de instalação militar durante turno noturno local",
+   "ausência coletiva de militares em folga regulamentar, que viajam juntos para cidade vizinha sem qualquer intenção de desobediência funcional",
+   "manifestação pacífica de familiares de militares em via pública, reivindicando reajuste salarial sem participação de militares da ativa local",
+   "greve de servidores civis de órgão militar, sem adesão de militares e sem recusa de ordens por integrantes da tropa aquartelada local",
+   "reunião de militares que agem contra a ordem recebida de superior ou se negam a cumpri-la, ainda que sem violência"
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 149: há motim quando militares se reúnem agindo contra a ordem recebida de superior ou negando-se a cumpri-la (inciso I), entre outras hipóteses. A violência aparece em alguns incisos, mas não é requisito geral. Se os agentes estavam armados, o crime é revolta (parágrafo único). Dormir em serviço, folga coletiva, protesto de familiares e greve civil não configuram motim.",
+  "fundamento": "CPM, art. 149"
+ },
+ {
+  "hash": "985abc415e5c7270d81b7af9101ddc4f",
+  "alternativas": [
+   "aplica punição disciplinar prevista em regulamento, com devido processo e proporcionalidade, por transgressão comprovada de subordinado local",
+   "exige cumprimento rigoroso de normas de segurança em instrução com armamento, corrigindo procedimentos perigosos de militares subordinados locais",
+   "determina treinamento físico intenso dentro de parâmetros regulamentares e acompanhamento médico, visando preparo operacional da tropa subordinada",
+   "excede a faculdade de punir o subordinado, fazendo-o com rigor não permitido, ou ofendendo-o por palavra, ato ou escrito",
+   "repreende verbalmente subordinado por erro de serviço, em termos firmes mas sem humilhação, ameaça ou abuso de autoridade funcional local"
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 174: comete rigor excessivo quem excede a faculdade de punir o subordinado, fazendo-o com rigor não permitido, ou ofendendo-o por palavra, ato ou escrito. Punição regular e proporcional, exigência de segurança, treinamento regulamentar e repreensão firme sem ofensa não configuram o crime."
+ },
+ {
+  "hash": "6358dda5a619cb24fe411f35516a3aeb",
+  "alternativas": [
+   "simples destreza manual, sem contato com vítima, como furto de carteira em alojamento coletivo durante horário de descanso da tropa local",
+   "fraude documental que induz administração militar a entregar valores indevidos a militar que apresentou requerimento falso de indenização local",
+   "abuso de confiança decorrente de posse funcional de bem público, desviado em proveito próprio sem violência contra qualquer pessoa envolvida",
+   "violência ou grave ameaça contra pessoa, em circunstâncias que qualificam fato como crime militar nos termos do diploma castrense",
+   "ameaça de divulgação de segredo íntimo para obter vantagem econômica indevida, sem subtração imediata de bem móvel da vítima coagida local"
+  ],
+  "correta": 3,
+  "explicacao": "Roubo exige violência, ameaça de violência ou redução da vítima à impossibilidade de resistência. Destreza é furto qualificado, fraude documental é estelionato, desvio de bem com posse funcional é peculato e a ameaça de revelar fato lesivo à reputação para obter vantagem econômica é chantagem (CPM, art. 245)."
+ },
+ {
+  "hash": "41b0c3c293973daef7b5aa63d2ff92c4",
+  "alternativas": [
+   "exercer advocacia privada fora do horário de serviço, em causas cíveis sem qualquer relação com administração militar ou com função exercida local",
+   "patrocinar, direta ou indiretamente, interesse privado perante administração militar, valendo-se da qualidade de militar ou funcionário dela",
+   "defender subordinado em processo disciplinar, como defensor constituído, nos limites permitidos por regulamentos e por lei processual militar vigente",
+   "prestar consultoria jurídica gratuita a familiares de militares, sobre direitos previdenciários, sem usar cargo ou influência funcional indevida local",
+   "representar associação de militares em negociação coletiva autorizada, defendendo interesses corporativos perante autoridades administrativas competentes locais"
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 334: patrocinar, direta ou indiretamente, interesse privado perante a administração militar, valendo-se da qualidade de servidor público ou de militar. Advocacia privada sem relação com a administração militar, defesa permitida em processo disciplinar, consultoria sem uso do cargo e representação associativa autorizada não configuram o crime.",
+  "enunciado": "O patrocínio indébito, figura do Código Penal Militar equivalente à advocacia administrativa, consiste em:",
+  "fundamento": "CPM, art. 334"
+ },
+ {
+  "hash": "dc38dc1de729d29038e460488a6ab359",
+  "alternativas": [
+   "destruir ou inutilizar instalações ou serviços destinados à defesa nacional, com o fim de abolir o Estado Democrático de Direito",
+   "obter vantagem patrimonial pessoal mediante fraude contra administração militar, sem qualquer prejuízo a capacidade operacional da força envolvida local",
+   "ofender honra de superior hierárquico por palavras injuriosas, sem dano a instalações, equipamentos ou operações militares em curso no momento local",
+   "ausentar-se da unidade por mais de oito dias sem licença, rompendo vínculo de presença exigido de militar incorporado às Forças Armadas brasileiras",
+   "retardar ato administrativo burocrático por interesse pessoal, sem impacto sobre operações, instalações ou material militar essencial à defesa nacional"
+  ],
+  "correta": 0,
+  "explicacao": "CP, art. 359-R, incluído pela Lei nº 14.197/2021: destruir ou inutilizar meios de comunicação ao público, estabelecimentos, instalações ou serviços destinados à defesa nacional, com o fim de abolir o Estado Democrático de Direito. O CPM não tem crime com esse nome; nele, a destruição de material militar é tratada nos crimes de dano (arts. 259 a 266 e 383). Fraude patrimonial, ofensa verbal, deserção e prevaricação são outros tipos.",
+  "enunciado": "O crime de sabotagem, previsto no art. 359-R do Código Penal, caracteriza-se por conduta destinada a:",
+  "fundamento": "CP, art. 359-R (Lei nº 14.197/2021)"
+ },
+ {
+  "hash": "7c17f9504abdac238fa7268cb3e174bf",
+  "alternativas": [
+   "presta serviço voluntário eventual em organização civil de segurança, sob a supervisão de oficial da corporação.",
+   "é incorporada a instituição militar ou nela matriculada, para servir em posto, graduação ou sob disciplina militar.",
+   "participa de curso preparatório em instituição privada, sem incorporação, ainda que vise a ingressar na corporação.",
+   "exerce função civil de apoio administrativo em quartel, sem incorporação, ainda que submetido à disciplina do comandante.",
+   "mantém apenas vínculo remunerado com o Ministério da Defesa ou com a secretaria de segurança do Estado."
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 22, na redação da Lei nº 14.688/2023: é militar qualquer pessoa que, em tempo de paz ou de guerra, seja incorporada a instituições militares ou nelas matriculada, para servir em posto ou em graduação ou em regime de sujeição à disciplina militar. Quem apenas exerce função civil, presta serviço voluntário ou frequenta curso privado não é militar para o Código."
+ },
+ {
+  "hash": "319c83ac519ea245841195b2fabcec55",
+  "alternativas": [
+   "revolta, crime em que os agentes atuam armados.",
+   "conspiração, ajuste de militares para praticar motim.",
+   "publicação indevida, crítica a ato de superior.",
+   "motim, crime contra a ordem e a disciplina militar.",
+   "recusa de obediência, um dos crimes de insubordinação."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4dc238dedb40d5bf70be58d820336b11",
+  "alternativas": [
+   "erro de direito inescusável, que sempre atenua a pena, ainda que o agente tenha tido a possibilidade de conhecer a lei.",
+   "erro de fato, na forma de descriminante putativa, que isenta de pena o agente.",
+   "estado de necessidade exculpante, que exclui a culpabilidade pela inexigibilidade de conduta diversa.",
+   "arrependimento posterior, que reduz a pena em um terço quando o agente repara o dano antes do julgamento.",
+   "crime impossível, que isenta de pena o agente pela absoluta ineficácia do meio empregado ou do objeto."
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 36 (erro de fato): é isento de pena quem, por erro plenamente escusável, supõe a inexistência de circunstância de fato que constitui o crime ou a existência de situação de fato que tornaria a ação legítima. Difere do erro de direito (art. 35), que apenas permite atenuar ou substituir a pena."
+ },
+ {
+  "hash": "2fba96270f351b6f8b0c931cc02c4e1b",
+  "alternativas": [
+   "resistência mediante ameaça ou violência.",
+   "motim, por reunião de militares armados.",
+   "violência arbitrária.",
+   "desacato a militar em serviço de policiamento.",
+   "desobediência a ordem legal de autoridade."
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 333: a violência arbitrária consiste em praticar violência, em repartição ou estabelecimento militar, no exercício de função ou a pretexto de exercê-la. A pena é aplicada além da correspondente à violência. O crime está entre os praticados contra o dever funcional, no título dos crimes contra a administração militar.",
+  "enunciado": "Policial militar que, em repartição ou estabelecimento militar, no exercício de função ou a pretexto de exercê-la, pratica violência contra pessoa comete o crime de"
+ },
+ {
+  "hash": "aee60d26258d3e8ddc2d26d1b6def808",
+  "alternativas": [
+   "ter o agente cometido o crime em estado de embriaguez preordenada.",
+   "ter o agente confessado espontaneamente a autoria, até então ignorada.",
+   "ser o agente reincidente.",
+   "ter o crime sido praticado contra criança.",
+   "ter o agente agido com abuso de poder."
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 72, III, d: atenua a pena ter o agente confessado espontaneamente, perante a autoridade, a autoria do crime, ignorada ou imputada a outrem. A embriaguez preordenada, a reincidência, o crime contra criança e o abuso de poder são agravantes (art. 70)."
+ },
+ {
+  "hash": "b4a662b89270d3735a887ec9341f1c7a",
+  "alternativas": [
+   "fica automaticamente impedida de depor em qualquer outro processo militar futuro",
+   "faz com que a denúncia seja rejeitada, por ausência de prova testemunhal mínima",
+   "só pode ser ouvida se o acusado concordar expressamente com seu depoimento tardio",
+   "é substituída pela leitura de depoimento prestado no IPM, com igual valor probatório pleno",
+   "pode ser conduzida por oficial de justiça e multada, sem prejuízo das demais sanções previstas em lei"
+  ],
+  "correta": 4,
+  "explicacao": "O CPPM manda conduzir por oficial de justiça e multar a testemunha que, notificada regularmente, falta sem justo motivo. Se ela recusar a condução ou resistir, o juiz pode impor prisão de até quinze dias, sem prejuízo do processo por desobediência.",
+  "fundamento": "CPPM, art. 347, § 2º"
+ },
+ {
+  "hash": "f91bcd2b67f8ab515ae264b2f11eab7b",
+  "alternativas": [
+   "apenas por ordem escrita do Presidente da República, vedada iniciativa de comandantes de unidades militares.",
+   "somente após sentença condenatória, como procedimento destinado a apurar fatos já julgados definitivamente.",
+   "exclusivamente a pedido da vítima civil, proibida instauração de ofício em crimes militares de ação pública.",
+   "apenas por deliberação de conselho de justiça, que exerce função investigativa antes do oferecimento da denúncia.",
+   "de ofício pela autoridade militar competente, por determinação da autoridade militar superior ou por requisição do Ministério Público."
+  ],
+  "correta": 4,
+  "explicacao": "O IPM é iniciado por portaria, de ofício pela autoridade militar, por determinação ou delegação da autoridade militar superior ou por requisição do Ministério Público, entre outras hipóteses do art. 10 do CPPM. É procedimento pré-processual e inquisitivo, com garantias do investigado.",
+  "fundamento": "CPPM, art. 10"
+ },
+ {
+  "hash": "5fcf6d960644716a8d7a398f6dd37b10",
+  "alternativas": [
+   "a decisão for unânime e favorável ao acusado, para que acusação obtenha reexame integral do mérito julgado.",
+   "a decisão final do tribunal não for unânime, podendo opô-los tanto o réu quanto o Ministério Público, nos termos do CPPM.",
+   "sentença de primeiro grau for absolutória, substituindo apelação do Ministério Público Militar não interposta.",
+   "houver simples obscuridade em acórdão, hipótese própria de embargos de declaração perante o tribunal julgador.",
+   "o acusado pretender produzir prova nova após trânsito em julgado, função típica da revisão criminal prevista."
+  ],
+  "correta": 1,
+  "explicacao": "No CPPM, os embargos infringentes e de nulidade cabem contra as decisões finais do STM que não sejam unânimes, e podem ser opostos pelo réu e pelo Ministério Público, diferentemente do CPP comum. Se a divergência for só sobre a classificação do crime ou a pena, os embargos se limitam a essa parte. Obscuridade é caso de embargos de declaração, e prova nova após o trânsito em julgado, de revisão criminal.",
+  "fundamento": "CPPM, arts. 538 e 539"
+ },
+ {
+  "hash": "0365a28066985d6755a3f3a3d9cfac65",
+  "alternativas": [
+   "é automaticamente absolvido, pois incorporação posterior extingue punibilidade em qualquer hipótese prevista em lei.",
+   "cumpre pena disciplinar de prisão perpétua, vedada instauração de processo perante a Justiça Militar competente.",
+   "é dispensado definitivamente do serviço, ainda que apto, como sanção pela falta de apresentação no prazo marcado.",
+   "responde ao processo pelo crime de insubmissão, com pena diminuída se tiver se apresentado voluntariamente dentro de um ano.",
+   "responde apenas civilmente por danos à administração, excluída responsabilidade penal pelo fato praticado."
+  ],
+  "correta": 3,
+  "explicacao": "O insubmisso apto é incluído e responde ao processo especial. A apresentação voluntária dentro de um ano do último dia marcado diminui a pena de um terço, mas não gera absolvição automática. Só o incapaz na inspeção de saúde fica isento do processo e da inclusão.",
+  "fundamento": "CPPM, art. 464; CPM, art. 183, § 2º"
+ },
+ {
+  "hash": "919ce037cb64c8432ea80d8c8215c1a2",
+  "alternativas": [
+   "assegurar a reparação do dano, atingindo bens adquiridos com os proventos da infração penal, nas hipóteses legais.",
+   "punir antecipadamente o acusado com perda definitiva de todo o patrimônio, antes de sentença condenatória transitada em julgado.",
+   "garantir o pagamento de dívidas civis particulares do acusado, sem relação com o crime militar investigado ou processado.",
+   "impedir o acusado de exercer defesa técnica, bloqueando recursos para contratação de advogado em qualquer hipótese.",
+   "transferir bens do acusado ao comandante da unidade, como compensação administrativa pelo prejuízo à disciplina militar."
+  ],
+  "correta": 0,
+  "explicacao": "O sequestro recai sobre bens adquiridos com os proventos da infração penal que tenha lesado patrimônio sob administração militar, ainda que transferidos a terceiros. Não é pena antecipada, garantia de dívida comum nem transferência de bens ao comando.",
+  "fundamento": "CPPM, arts. 199 e 200"
+ },
+ {
+  "hash": "04bdbd437ae8d6269e59f6f19885c0ce",
+  "alternativas": [
+   "acrescente fato novo não narrado na denúncia, observadas as regras legais incidentes sobre a situação",
+   "surpreenda a defesa sem oportunidade de manifestação",
+   "altere a autoria imputada ao acusado",
+   "ela tenha sido formulada pelo Ministério Público em alegações escritas e a defesa tenha podido respondê-la",
+   "dispense a fundamentação da nova definição"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 437, a, do CPPM admite definição jurídica diversa da denúncia, mesmo com pena mais grave, se ela foi formulada pelo Ministério Público em alegações escritas e a outra parte teve oportunidade de respondê-la. Acrescentar fato novo, surpreender a defesa, trocar a autoria ou dispensar fundamentação viola a correlação e o contraditório.",
+  "enunciado": "Segundo o CPPM, na sentença, o Conselho de Justiça pode dar ao fato definição jurídica diversa da que consta na denúncia, ainda que tenha de aplicar pena mais grave, desde que:",
+  "fundamento": "CPPM, art. 437, a"
+ },
+ {
+  "hash": "8c51894f95f0a19e1a9351ac80456f92",
+  "alternativas": [
+   "leve, desde que o condutor conheça o número da placa de memória",
+   "média, sem qualquer medida sobre o veículo conduzido na via",
+   "inexistente em veículos antigos de coleção devidamente registrados",
+   "grave, permitida em dias de chuva intensa que suje as placas",
+   "gravíssima, punida com multa, além da remoção do veículo infrator"
+  ],
+  "correta": 4,
+  "explicacao": "Conduzir veículo com placa sem condições de legibilidade e visibilidade é infração gravíssima, com multa e remoção do veículo. O art. 230 ainda menciona a apreensão, mas essa penalidade foi revogada do art. 256 do CTB pela Lei 13.281/2016.",
+  "fundamento": "CTB, art. 230, VI, e art. 256"
+ },
+ {
+  "hash": "602b5505866ce90e87268ed21916786b",
+  "alternativas": [
+   "via segregada fisicamente da pista, com meio-fio ou barreira, destinada exclusivamente à circulação de bicicletas e similares.",
+   "faixa da pista de rolamento destinada a bicicletas, separada por sinalização, sem segregação física total.",
+   "calçada compartilhada obrigatoriamente com pedestres, na qual bicicletas têm preferência absoluta sobre quem caminha a pé.",
+   "faixa exclusiva de ônibus em corredor segregado, na qual bicicletas só podem circular fora do horário de pico do transporte coletivo.",
+   "trilha em área rural sem pavimentação, destinada apenas a bicicletas de montanha e vedada a bicicletas urbanas de passeio."
+  ],
+  "correta": 1,
+  "explicacao": "Ciclovia é pista própria para ciclos, separada fisicamente do tráfego comum; ciclofaixa é parte da pista de rolamento destinada aos ciclos, delimitada por sinalização específica. As duas definições estão no Anexo I do CTB. Ciclorrota, termo que o Anexo I não define, é o percurso sinalizado em que a bicicleta compartilha a via."
+ },
+ {
+  "hash": "66859d5617a4212701d379d16f46951d",
+  "alternativas": [
+   "é livre acessório de segurança que qualquer oficina pode instalar sem comunicação a órgãos públicos, dispensando alteração de registro, vistoria ou anotação no certificado de registro do veículo blindado.",
+   "transforma o veículo em viatura oficial, conferindo-lhe prioridade de passagem, isenção de multas e livre estacionamento em qualquer local, ainda que utilizado para fins exclusivamente particulares e familiares.",
+   "só é permitida a autoridades públicas em exercício, vedada a particulares ainda que comprovem risco e obtenham autorização dos órgãos competentes para proteção balística de veículo de uso pessoal e familiar.",
+   "dispensa o condutor de habilitação na categoria correspondente ao veículo, pois a proteção balística reduz riscos e substitui aptidão técnica exigida para condução segura em vias públicas brasileiras.",
+   "exige certificado de segurança para o registro e o licenciamento do veículo, observadas as normas aplicáveis à blindagem."
+  ],
+  "correta": 4,
+  "explicacao": "A blindagem é modificação do veículo e exige certificado de segurança para registro e licenciamento, sem outro documento ou autorização para esse fim. Não é acessório livre de controle, não confere privilégios de viatura, não é restrita a autoridades e não dispensa habilitação.",
+  "fundamento": "CTB, art. 106, caput e parágrafo único"
+ },
+ {
+  "hash": "265f14db185a025f6ad12c2df71f38b4",
+  "alternativas": [
+   "presença de semáforos sincronizados e de faixas exclusivas para o transporte coletivo urbano de passageiros.",
+   "ausência de interseções em nível, de acessibilidade direta aos lotes lindeiros e de travessia de pedestres em nível.",
+   "ligação entre bairros próximos, com cruzamentos sinalizados e travessias de pedestres.",
+   "acesso direto a imóveis lindeiros e circulação de pedestres nas calçadas laterais.",
+   "destinação exclusiva ao acesso local, com velocidade máxima regulamentada reduzida."
+  ],
+  "correta": 1,
+  "explicacao": "Via de trânsito rápido tem acessos especiais com trânsito livre, sem interseções em nível, sem acesso direto aos lotes lindeiros e sem travessia de pedestres em nível. É espécie de via urbana, como as vias expressas das cidades; rodovia é via rural.",
+  "fundamento": "CTB, art. 60 e Anexo I"
+ },
+ {
+  "hash": "c5fd493af827e6cffa4795033319b87f",
+  "alternativas": [
+   "no colo do ciclista, segurada com um dos braços, enquanto a outra mão conduz o guidão da bicicleta em movimento",
+   "sentada sobre o quadro da bicicleta, à frente do ciclista, dispensado o uso de capacete em vias de baixo movimento",
+   "em cadeirinha apropriada e firmemente fixada, com a criança usando capacete de segurança adequado ao seu tamanho",
+   "em pé sobre os pedais, atrás do ciclista, segurando-se em seus ombros durante todo o deslocamento pela via pública",
+   "apenas em ciclovias, sendo vedado o transporte de criança em bicicleta em qualquer outra via de circulação urbana"
+  ],
+  "correta": 2,
+  "explicacao": "O CTB pune levar passageiro de bicicleta fora da garupa ou do assento especial e transportar criança sem condições de cuidar da própria segurança. O capacete não é exigido pelo CTB para bicicletas, mas é recomendação de segurança. Colo, quadro e pedais são inseguros, e o transporte não se limita às ciclovias.",
+  "enunciado": "Segundo as recomendações de segurança, o transporte de criança pequena como passageira em bicicleta deve ser feito:",
+  "fundamento": "CTB, art. 244, § 1º, a e c; recomendações de segurança"
+ },
+ {
+  "hash": "c0666b51a834dcce89b4636b647dc3bf",
+  "alternativas": [
+   "o acusado residir em endereço conhecido, mas o oficial de justiça preferir meio mais rápido de comunicação processual, independentemente das circunstâncias concretas verificadas no caso.",
+   "houver simples dificuldade de acesso à unidade militar, ainda que o acusado esteja em serviço no local conhecido.",
+   "o Ministério Público Militar requerer, independentemente de tentativas de localização pessoal do denunciado.",
+   "o crime for propriamente militar, hipótese em que citação pessoal é sempre dispensada pela legislação vigente.",
+   "estiver em lugar incerto e não sabido, observados prazos e formalidades legais, com nomeação de defensor se não comparecer."
+  ],
+  "correta": 4,
+  "explicacao": "O edital é exceção: só cabe nas hipóteses legais, como a do acusado em lugar incerto e não sabido, depois de o oficial de justiça procurá-lo e certificar a impossibilidade da citação pessoal. Se o citado não comparece, o processo segue à revelia, com defensor nomeado.",
+  "fundamento": "CPPM, arts. 71, 277, V, 286 e 292"
+ },
+ {
+  "hash": "ea708c63b27bdf94244e3bd5652cdfc6",
+  "alternativas": [
+   "apelação ao Superior Tribunal Militar ou, na Justiça Militar estadual, ao Tribunal de Justiça ou ao de Justiça Militar, onde houver.",
+   "agravo de instrumento ao comandante da unidade, para revisão disciplinar da pena imposta ao militar condenado.",
+   "recurso em sentido estrito em todos os casos, ainda que se trate de sentença definitiva de mérito proferida no processo.",
+   "mandado de segurança contra o Conselho de Justiça, único meio de rever condenação penal militar em segunda instância.",
+   "correição parcial, destinada a reexaminar amplamente provas e pena de sentença condenatória definitiva de mérito."
+  ],
+  "correta": 0,
+  "explicacao": "A sentença de mérito é apelável: na Justiça Militar da União, ao Superior Tribunal Militar; na estadual, ao Tribunal de Justiça ou ao Tribunal de Justiça Militar, nos estados que o tenham. Agravo ao comandante não existe; recurso em sentido estrito, mandado de segurança e correição parcial têm hipóteses próprias.",
+  "fundamento": "CPPM, art. 526; CF, art. 125, § 3º"
+ },
+ {
+  "hash": "e877e1c0759fd78507febc62b9c04a90",
+  "alternativas": [
+   "o fabricante do veículo, responsável solidário por qualquer infração",
+   "o órgão de trânsito, que deve arcar com o valor da multa lavrada",
+   "ninguém, extinguindo-se automaticamente a infração cometida na via",
+   "o passageiro mais velho que ocupava o veículo no momento do fato",
+   "o principal condutor cadastrado ou, em sua ausência, o proprietário do veículo"
+  ],
+  "correta": 4,
+  "explicacao": "Se o infrator não for identificado no prazo de 30 dias contado da notificação da autuação, considera-se responsável pela infração o principal condutor ou, em sua ausência, o proprietário do veículo. A infração não se extingue nem passa a terceiros.",
+  "fundamento": "CTB, art. 257, § 7º"
+ },
+ {
+  "hash": "0799f48881624301af723a209c230d18",
+  "alternativas": [
+   "conduta permitida a qualquer condutor, desde que o veículo esteja com o pisca-alerta acionado",
+   "atividade livre em vias locais, vedada apenas em rodovias e vias de trânsito rápido urbanas",
+   "infração apenas se o reparo durar mais de uma hora, contada da chegada do agente fiscalizador",
+   "medida administrativa de remoção imediata, sem autuação do proprietário ou condutor do veículo",
+   "infração de trânsito, por obstruir a circulação e expor pessoas ao risco no leito da via"
+  ],
+  "correta": 4,
+  "explicacao": "O reparo na via pública só é admitido quando há impedimento absoluto de remover o veículo e ele está devidamente sinalizado. Fora disso é infração: grave em pista de rolamento de rodovia ou via de trânsito rápido, e leve nas demais vias. Pisca-alerta, via local ou duração do reparo não afastam a regra.",
+  "enunciado": "Fazer ou deixar que se faça reparo em veículo na via pública, salvo no caso de impedimento absoluto de sua remoção e com o veículo devidamente sinalizado, constitui:",
+  "fundamento": "CTB, art. 179"
+ },
+ {
+  "hash": "39f35d3dac8a0f31812d66b8fac1a4db",
+  "alternativas": [
+   "apenas do comprimento do veículo, sendo sempre exigida categoria E para qualquer motor-home de recreação",
+   "da existência de banheiro e cozinha internos, que transformam o veículo em unidade habitacional móvel",
+   "do número de eixos do veículo, independentemente de seu peso bruto total e de sua lotação máxima",
+   "do peso bruto total e da lotação do veículo, podendo ser B, C ou D conforme suas características",
+   "de autorização especial de turismo, dispensada habilitação específica para condução em vias públicas"
+  ],
+  "correta": 3,
+  "explicacao": "O CTB tem regra própria para o motor-casa: a categoria B autoriza conduzir o de peso até 6.000 kg ou lotação até 8 lugares, excluído o do motorista. Fora dessa regra, a categoria depende do peso e da lotação. Comprimento, equipamentos internos, número de eixos ou autorização turística não definem a categoria.",
+  "fundamento": "CTB, art. 143, § 2º"
+ },
+ {
+  "hash": "bae826d6f3bd100d78d3fe466dad4bce",
+  "alternativas": [
+   "acessar conta de suspeito com senha obtida informalmente, sem registro ou autorização, para evitar perda de dados relevantes.",
+   "considerar captura de tela como prova suficiente, dispensada obtenção de registros originais e metadados do provedor de serviço.",
+   "aguardar sempre a conclusão da cooperação internacional para só então pedir a preservação, ainda que o provedor ofereça serviço no Brasil.",
+   "divulgar conteúdo privado obtido a terceiros, sem relação com investigação, para pressionar suspeito a confessar crime.",
+   "preservar rapidamente registros por requisição legal ao provedor, documentar acessos e obter autorização judicial quando exigida para conteúdo privado."
+  ],
+  "correta": 4,
+  "explicacao": "Dados em nuvem podem ser apagados ou alterados: pede-se cautelarmente ao provedor a guarda dos registros (Marco Civil da Internet, arts. 13, § 2º, e 15, § 2º), documentam-se os acessos e obtém-se ordem judicial quando exigida para o conteúdo privado. A lei brasileira alcança empresa sediada no exterior que oferte serviço ao público brasileiro (art. 11, § 2º), e o STF admitiu a requisição direta nesses casos (ADC 51), sem esperar a cooperação internacional.",
+  "fundamento": "Criminalística — computação forense; Lei 12.965/2014, arts. 11, § 2º, 13, § 2º, e 15, § 2º"
+ },
+ {
+  "hash": "c7f33b25ce890ee588a2e004096909d8",
+  "alternativas": [
+   "círculo, quadrado, triângulo e losango, conforme o desenho geométrico predominante.",
+   "arco, presilha interna, presilha externa e verticilo.",
+   "presilha simples, presilha dupla, arco e cruz, definidos pela cor da tinta utilizada.",
+   "verticilo, espiral, onda e grade, classificados pelo tamanho do dedo examinado.",
+   "arco, presilha e verticilo apenas, sem distinção de direção nas presilhas encontradas."
+  ],
+  "correta": 1,
+  "explicacao": "O sistema de Vucetich reconhece quatro tipos fundamentais: arco, presilha interna, presilha externa e verticilo. As demais listas inventam tipos ou omitem a direção das presilhas.",
+  "enunciado": "No sistema datiloscópico de Vucetich, são tipos fundamentais de impressão digital"
+ },
+ {
+  "hash": "5c3a6f54dfc5973ac7f0038d296c9791",
+  "alternativas": [
+   "o fulminato de mercúrio, ainda predominante nas munições militares atuais de fuzil, no caso examinado",
+   "a nitrocelulose gelatinizada, que se inflama por compressão dentro da cápsula",
+   "o estifnato de chumbo, sensível ao impacto do percussor e gerador de partículas características",
+   "o clorato de potássio puro, estável ao impacto e ao atrito durante o manuseio",
+   "a azida de sódio, empregada como iniciador primário em cartuchos de espingarda"
+  ],
+  "correta": 2,
+  "explicacao": "O estifnato de chumbo substituiu o fulminato de mercúrio como iniciador e é a principal fonte do chumbo nas partículas de GSR. O bário vem do nitrato de bário (oxidante) e o antimônio, do sulfeto de antimônio (combustível), também presentes na mistura da espoleta."
+ },
+ {
+  "hash": "7cdb70479ff10b2bce3c74e065b2bcb2",
+  "alternativas": [
+   "atingiu o alvo já instável, em tombamento, após ricochete ou travessia de corpo intermediário",
+   "foi disparado a curta distância, com a boca do cano quase encostada no alvo",
+   "era de ponta oca e expandiu integralmente antes de alcançar o alvo de papel",
+   "possuía calibre muito superior ao nominal, deformando o papel ao atravessá-lo",
+   "girava em rotação plenamente estável, que alarga o furo no sentido das raias do cano"
+  ],
+  "correta": 0,
+  "explicacao": "O keyhole resulta de projétil instável, que atinge o alvo de lado, situação típica após ricochete ou alvo intermediário. Projétil com rotação estável chega de ponta e tende a deixar furo circular em incidência perpendicular. O formato não indica, por si, distância curta, ponta oca nem calibre maior."
+ },
+ {
+  "hash": "160a3933135212cd0498f3b71d283b93",
+  "alternativas": [
+   "partículas de chumbo metálico depositadas na superfície do tecido examinado",
+   "sangue latente invisível a olho nu, por reação de quimioluminescência intensa, no caso examinado",
+   "fibras do projétil encamisado retidas nas bordas do orifício de entrada",
+   "resíduos de lubrificante da arma transferidos para a roupa da vítima",
+   "nitritos oriundos da pólvora queimada, formando coloração rosada no papel reagente"
+  ],
+  "correta": 4,
+  "explicacao": "O teste de Griess detecta nitritos da combustão da pólvora, por formação de corante azoico, e ajuda a estimar a distância de disparo em tecido. A cor varia de rosada a alaranjada conforme a formulação do reagente. Chumbo é pesquisado por rodizonato; sangue, por outros reagentes."
+ },
+ {
+  "hash": "dd062886c9b7626c0d309c5a3976fbfc",
+  "alternativas": [
+   "cristais romboidais marrons de cloridrato de hematina, obtidos com ácido acético glacial e cloreto de sódio",
+   "coloração azul intensa pela oxidação de reagente incolor na presença de peroxidase do sangue",
+   "fluorescência azulada sob luz ultravioleta, decorrente da reação do luminol com o ferro da hemoglobina",
+   "cristais de hemocromogênio de cor salmão, observados ao microscópio após tratamento da amostra",
+   "precipitado branco de proteínas plasmáticas, que confirma a origem humana da mancha examinada"
+  ],
+  "correta": 3,
+  "explicacao": "Takayama forma cristais de hemocromogênio, de cor salmão. Cristais marrons de hematina são do teste de Teichmann. Azul por atividade de peroxidase é da benzidina (Adler) ou da tetrametilbenzidina, enquanto o Kastle-Meyer, com fenolftaleína, dá rosa. O luminol é presuntivo e quimioluminescente."
+ },
+ {
+  "hash": "55b8118cfb75627a22d37ee0f8cee2b8",
+  "alternativas": [
+   "entra em combustão espontânea sem qualquer fonte externa de ignição aplicada aos seus vapores",
+   "ferve e se decompõe quimicamente, liberando gases que sustentam a chama por tempo indeterminado",
+   "mantém chama contínua após a retirada da fonte de ignição, caracterizando combustão autossustentada",
+   "libera vapores que inflamam momentaneamente com fonte de ignição, sem manter combustão sustentada",
+   "solidifica-se e perde a capacidade de liberar vapores inflamáveis para o ambiente ao seu redor"
+  ],
+  "correta": 3,
+  "explicacao": "No ponto de fulgor, os vapores inflamam brevemente com fonte externa, sem sustentar a chama. No ponto de combustão, a chama se mantém após retirada a fonte. No ponto de ignição (autoignição), os vapores inflamam sem fonte externa; parte da literatura, porém, usa 'ponto de ignição' para o ponto de combustão."
+ },
+ {
+  "hash": "f2383a461a209145864314d02732f83b",
+  "alternativas": [
+   "orifício pequeno e regular sem qualquer resíduo de pólvora, típico de disparo a longa distância sem contato.",
+   "apenas orifício de saída, pois projétil encostado não produz lesão de entrada identificável ao exame pericial.",
+   "lesão incisa linear com cauda de escoriação, produzida por deslizamento de instrumento cortante sobre a pele.",
+   "orifício de entrada amplo e irregular, com bordas evertidas e enegrecidas, e impressão da boca do cano na pele.",
+   "queimadura elétrica com marca metalizada, sinal característico de contato com corrente elétrica de alta tensão, independentemente de controle ou autorização do órgão competente."
+  ],
+  "correta": 3,
+  "explicacao": "Tiro encostado injeta gases sob a pele, produzindo lesão explosiva em estrela sobre osso (câmara de mina de Hoffmann), com fuligem no interior da ferida e possível desenho da boca do cano (Werkgaertner). A zona de tatuagem externa é, em regra, sinal de tiro a curta distância, não encostado."
+ },
+ {
+  "hash": "e0320a57f44d85b5126175eff6b69ead",
+  "alternativas": [
+   "halo de contusão ao redor do orifício de saída e tatuagem de pólvora no alvo distante, sinais típicos de disparo efetuado a vários metros de distância da vítima atingida.",
+   "impressão da boca do cano e da massa de mira na pele e descolamento cutâneo por gases sob a pele sobre plano ósseo resistente.",
+   "orifício de entrada com bordas evertidas e projétil deformado em cogumelo, achados característicos de tiro de raspão sem penetração do projétil no corpo da vítima examinada.",
+   "resíduo de chumbo nas mãos do atirador e presença de bucha no interior da ferida, sinais exclusivos de espingardas de caça com cartuchos de projéteis múltiplos pequenos.",
+   "fratura cominutiva do crânio e herniação de massa encefálica, consequências obrigatórias de qualquer disparo encostado, independentemente do calibre e da região corporal atingida."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "13534a5cffee64bdce2bc895466f0cd0",
+  "alternativas": [
+   "depressão respiratória profunda por ação opioide, revertida especificamente pela administração de naloxona em ambiente de emergência médica hospitalar.",
+   "hemorragia digestiva alta por erosões gástricas, semelhante às manchas de Vishnevsky descritas nas mortes por exposição prolongada ao frio intenso ambiental.",
+   "hipertermia grave com rabdomiólise, coagulação intravascular disseminada e falência de múltiplos órgãos, potencialmente letal.",
+   "carboxi-hemoglobinemia com coloração cereja da pele, por ligação estável do monóxido de carbono à hemoglobina circulante do usuário intoxicado pela droga.",
+   "paralisia flácida ascendente por bloqueio da acetilcolinesterase, com miose, sialorreia e broncorreia típicas da síndrome colinérgica aguda grave instalada."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "13cb37405e0421269ed121097283b4d1",
+  "alternativas": [
+   "regeneração esplênica descontrolada após o trauma, com crescimento rápido do órgão até ultrapassar a capacidade da cavidade abdominal e romper espontaneamente sua cápsula fibrosa.",
+   "infecção bacteriana obrigatória do baço traumatizado, que produz abscesso e perfuração do órgão sempre no mesmo prazo após qualquer contusão abdominal sofrida pela vítima.",
+   "transformação do baço em tecido ósseo por metaplasia pós-traumática, com fratura espontânea do órgão mineralizado e hemorragia maciça para a cavidade peritoneal livre.",
+   "migração do baço para a cavidade torácica através de hérnia diafragmática traumática, onde o órgão é comprimido pelos pulmões até romper-se durante esforço respiratório intenso.",
+   "hematoma subcapsular que se expande e rompe a cápsula dias depois, causando hemorragia interna súbita após período aparentemente estável."
+  ],
+  "correta": 4,
+  "explicacao": "Hematoma subcapsular esplênico pode romper tardiamente, com choque hemorrágico após período de latência aparentemente estável; exige vigilância em trauma abdominal contuso."
+ },
+ {
+  "hash": "141d115c747bae60bec1765d64ca5439",
+  "alternativas": [
+   "permitir que familiares realizem novo velório, independentemente de ordem judicial fundamentada.",
+   "transferir o corpo para jazigo perpétuo, ato administrativo que dispensa qualquer formalidade.",
+   "confirmar a causa da morte já atestada, como procedimento de rotina em todos os óbitos violentos.",
+   "esclarecer a causa da morte, colher material para DNA ou verificar identidade, por ordem da autoridade competente.",
+   "colher órgãos para transplante, ainda que decorrido longo período do sepultamento do corpo."
+  ],
+  "correta": 3,
+  "explicacao": "A exumação tem finalidade pericial (causa da morte, identificação, DNA). Pelo art. 163 do CPP, a autoridade providencia para que a diligência se realize em dia e hora previamente marcados, lavrando-se auto circunstanciado; exige cautelas sanitárias e de preservação de vestígios.",
+  "fundamento": "CPP, art. 163; Medicina legal — exumação"
+ },
+ {
+  "hash": "30ee10d1e9ae594f74b2123057ca1010",
+  "alternativas": [
+   "constrição cervical por laço acionado pelo peso do corpo, mecanismo típico do enforcamento completo ou incompleto, mesmo que a norma de regência estabeleça critério diverso para a situação.",
+   "imersão em meio líquido com aspiração de água, mecanismo próprio do afogamento em rios, lagos ou piscinas.",
+   "compressão do tórax ou abdome que impede movimentos respiratórios, como em esmagamento por multidão ou sob objeto pesado.",
+   "inalação de monóxido de carbono em ambiente fechado, intoxicação que impede transporte de oxigênio pelo sangue.",
+   "compressão digital do pescoço pelas mãos do agressor, mecanismo característico da esganadura homicida clássica."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "5d632f0cf9160519fa1cfb0f7818ee40",
+  "alternativas": [
+   "há introdução de corpo estranho nas vias aéreas superiores, como alimento ou prótese dentária, obstruindo mecanicamente a passagem do ar inspirado.",
+   "o agressor comprime o pescoço da vítima com as mãos, produzindo escoriações ungueais e fraturas do osso hioide e das cartilagens laríngeas cervicais.",
+   "a vítima inala gases tóxicos em ambiente confinado, como monóxido de carbono, que se liga à hemoglobina e impede o transporte de oxigênio aos tecidos.",
+   "a ventilação é impedida pela compressão do tórax e do abdome, e não pela obstrução dos orifícios respiratórios externos.",
+   "o corpo é submerso em meio líquido, com aspiração de água e formação de espuma fina e persistente nas vias aéreas superiores e inferiores examinadas."
+  ],
+  "correta": 3,
+  "explicacao": "Sufocação direta: obstrução de nariz/boca ou vias aéreas. Indireta: compressão toracoabdominal (esmagamento por multidão ou sob objeto pesado) que impede os movimentos respiratórios. O soterramento costuma ser classificado à parte, pela penetração de material sólido ou pulverulento nas vias aéreas, embora também possa haver compressão do tórax."
+ },
+ {
+  "hash": "a8e9b9ab67e396d94627cbd9fc135be9",
+  "alternativas": [
+   "permanece detectável no cabelo por anos, permitindo reconstruir todo o histórico de uso.",
+   "causa hipertermia maligna e rabdomiólise, como os estimulantes do tipo anfetamínico.",
+   "é estimulante de ação prolongada, que mantém a vítima alerta e permanece detectável no sangue por várias semanas.",
+   "produz sedação e amnésia, é eliminado rapidamente do organismo e pode ser usado para facilitar crimes sexuais.",
+   "provoca lesões hepáticas características que permitem o diagnóstico apenas pela necropsia."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "9e2bd7be2a0dc5e60739f23588645b48",
+  "alternativas": [
+   "sífilis óssea, congênita tardia ou terciária, devendo-se diferenciar de tuberculose.",
+   "osteogênese imperfeita em qualquer caso, caracterizada por tíbia em lâmina de sabre em ossadas de adultos antigos.",
+   "raquitismo ativo obrigatório, ainda que as lesões sejam líticas e proliferativas em adulto com tíbia deformada.",
+   "fratura consolidada simples, capaz de explicar sozinha lesões líticas e proliferativas difusas em osso longo.",
+   "hiperparatireoidismo como única hipótese, sendo impossível sífilis ou tuberculose afetarem o tecido ósseo humano."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "731b17f1431bcb5edb97055e711db4cc",
+  "alternativas": [
+   "os livores permanecem definitivamente nas áreas originais, sem qualquer alteração de distribuição",
+   "os livores podem migrar para as novas áreas de declive, passando a refletir a nova posição do corpo",
+   "surgem equimoses verdadeiras nas áreas de contato com a nova superfície de apoio do cadáver",
+   "a rigidez cadavérica se desfaz por completo, reiniciando sua marcha a partir da nova posição",
+   "a temperatura corporal volta a se elevar, retardando o resfriamento cadavérico já iniciado no corpo"
+  ],
+  "correta": 1,
+  "explicacao": "Antes da fixação, os livores são móveis: com a mudança de posição, o sangue se redistribui para as novas áreas de declive. Só os livores já fixados permanecem na área original e denunciam que o corpo foi movido depois. A mudança de posição não cria equimoses verdadeiras, não reinicia a rigidez nem reaquece o corpo."
+ },
+ {
+  "hash": "7c7da988ad5709bfa3f380f152d2a200",
+  "alternativas": [
+   "acidental, por definição, sempre produzido sem a intenção da vítima.",
+   "típico, em que o peso do corpo atua como força de constrição do pescoço.",
+   "atípico, em que o corpo permanece apoiado e a constrição é parcial.",
+   "homicida, por definição, sempre atribuído a uma terceira pessoa.",
+   "incompleto, em que apenas uma parte do peso do corpo atua sobre o laço, com apoio dos pés."
+  ],
+  "correta": 1,
+  "explicacao": "São duas classificações. Pela posição do nó, o enforcamento é típico quando o nó fica na nuca e atípico quando fica em outra posição (lateral ou anterior). Pela suspensão, é completo quando o corpo não toca o solo e incompleto quando há algum apoio. O caso é de enforcamento típico e completo. A causa jurídica (suicídio, homicídio, acidente) não depende do tipo, e sim da análise das circunstâncias."
+ },
+ {
+  "hash": "e0a2ba3bee172f8449e2beee3c1a172c",
+  "alternativas": [
+   "o próprio acusado, que declara em termo próprio a natureza da substância.",
+   "a vítima ou a testemunha que presenciou a apreensão da droga pelos policiais.",
+   "perito oficial ou, na falta deste, por pessoa idônea.",
+   "o juiz, que a examina pessoalmente na audiência de custódia, sem auxílio técnico.",
+   "qualquer policial presente à prisão, desde que tenha completado o curso básico."
+  ],
+  "correta": 2,
+  "enunciado": "Na Lei de Drogas, para a lavratura do auto de prisão em flagrante e o estabelecimento da materialidade do delito, é suficiente o laudo de constatação da natureza e da quantidade da droga, firmado por",
+  "fundamento": "Lei 11.343/2006, art. 50, § 1º"
+ },
+ {
+  "hash": "a3068291d70412dc3402795db339b916",
+  "alternativas": [
+   "uma transformação destrutiva asséptica, que ocorre sem contato com o ar, por ação do líquido amniótico.",
+   "uma consequência do uso de substâncias químicas conservantes introduzidas pela via vaginal.",
+   "um sinal de que a criança nasceu viva, pois só ocorre quando houve respiração e circulação pós-natal.",
+   "um fenômeno que só ocorre em caso de aborto criminoso, de modo que prova a prática do crime.",
+   "um fenômeno putrefativo comum, igual ao do adulto exposto ao ar livre em ambiente úmido e quente."
+  ],
+  "correta": 0,
+  "explicacao": "A maceração é fenômeno transformativo destrutivo, como a autólise e a putrefação. No feto retido, em meio líquido e estéril, há amolecimento e descolamento da pele sem ação bacteriana. Não prova crime nem nascimento com vida: indica morte dentro do útero, e a prova de vida extrauterina é feita por outros meios, como a docimasia."
+ },
+ {
+  "hash": "d9af6f37090b67a763df46fc492ea621",
+  "alternativas": [
+   "esganadura, por compressão das mãos do colega de trabalho em tentativa de resgate.",
+   "asfixia por deslocamento de oxigênio em ambiente confinado, sem odor nem sinal de alerta perceptível.",
+   "soterramento, que exige a presença de terra ou de areia sobre o tórax da vítima.",
+   "hidrocussão, por contato da pele com água de temperatura inferior à do corpo humano, sobretudo em dias de forte calor.",
+   "intoxicação por mercúrio, que causa tremor e gengivite após semanas de exposição."
+  ],
+  "correta": 1,
+  "explicacao": "Os asfixiantes simples ocupam o espaço do ar em ambientes confinados e reduzem o oxigênio disponível. A pessoa pode perder a consciência sem perceber o risco e morrer em minutos. É causa de acidentes múltiplos, pois socorristas sem proteção também sucumbem.",
+  "enunciado": "Trabalhadores que descem em poço ou silo com acúmulo de gás asfixiante simples, como o nitrogênio ou o metano, podem morrer por"
+ },
+ {
+  "hash": "e4efc5c8b72d61134c01bdcbfb13b694",
+  "alternativas": [
+   "a limites fixados em lei para proteger a reputação alheia, por ser direito de caráter absoluto.",
+   "a responsabilidades ulteriores, cabendo apenas o controle prévio do conteúdo por órgão administrativo.",
+   "a censura prévia, mas sim a responsabilidades ulteriores expressamente fixadas em lei.",
+   "a nenhum tipo de responsabilização posterior, ainda que haja ofensa à honra ou à reputação de terceiros.",
+   "a censura prévia, que é permitida sempre que a manifestação envolva crítica a autoridades públicas."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "08fecdd03aa090ce624198cdd6d2af6a",
+  "alternativas": [
+   "aguardem ordem judicial para qualquer intervenção, mesmo que haja ameaça iminente à vida de terceiros ou aos próprios agentes envolvidos.",
+   "usem armas de fogo apenas contra os líderes, de modo a desestimular a participação dos demais presentes e a restabelecer a ordem pública.",
+   "dispersem a reunião imediatamente com armas de fogo, pois sua ilegalidade já autoriza o uso de força letal contra os participantes presentes.",
+   "evitem o uso da força ou, se isso não for praticável, limitem-no ao mínimo necessário para a dispersão.",
+   "tratem a reunião como violenta por presunção, bastando que haja descumprimento de horário ou de local, e usem a força necessária para encerrá-la."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "23e7b1f6cbe6c08a00b38beb0ad3c4b0",
+  "alternativas": [
+   "são o procedimento padrão de ingresso, devendo ser feitas diante dos demais presos para efeito dissuasório, sendo dispensada a presença de profissional treinado ou a preservação da privacidade.",
+   "são proibidas em qualquer circunstância, sendo substituídas somente por declaração escrita do preso.",
+   "dependem de autorização judicial prévia em todos os casos, ainda que haja risco imediato à segurança.",
+   "só podem ser realizadas se absolutamente necessárias, de forma reservada e por pessoal treinado do mesmo sexo da pessoa revistada.",
+   "podem ser conduzidas por qualquer agente disponível, sem distinção de sexo ou de treinamento específico."
+  ],
+  "correta": 3,
+  "explicacao": "As revistas invasivas são exceção: só quando absolutamente necessárias, de forma reservada e por pessoal treinado do mesmo sexo da pessoa revistada (Regra 52). A inspeção de cavidades corporais cabe a profissional de saúde que não seja o responsável pelo cuidado do preso ou, no mínimo, a pessoal treinado por médico. Não são rotina, nem totalmente proibidas, nem exigem autorização judicial em todo caso.",
+  "fundamento": "Regras de Mandela — Regra 52 (revistas pessoais)"
+ },
+ {
+  "hash": "2481552cb4e41fc49f717681ce6eab49",
+  "alternativas": [
+   "sugerir aspiração de água em vida, quando encontradas em órgãos fechados e compatíveis com a água do local.",
+   "provar sozinha, sem outros achados, que a morte foi homicídio praticado por afogamento intencional da vítima.",
+   "determinar a identidade do cadáver, pois cada corpo de água possui diatomáceas exclusivas de uma única pessoa.",
+   "medir o teor alcoólico no sangue no momento da submersão, a partir de algas presentes nos pulmões do cadáver.",
+   "estabelecer o horário exato da morte, pela quantidade de diatomáceas acumuladas no estômago da vítima afogada."
+  ],
+  "correta": 0,
+  "explicacao": "Diatomáceas são apoio diagnóstico, com riscos de contaminação e necessidade de amostras comparativas da água.",
+  "materia": "Criminalística",
+  "assunto": "Diatomáceas e afogamento",
+  "enunciado": "A pesquisa de diatomáceas em tecidos de cadáver retirado da água é usada como elemento auxiliar para"
+ },
+ {
+  "hash": "123cb7531c0758c334b1f594c42a042d",
+  "alternativas": [
+   "determinar a composição química completa do polímero, substituindo a espectroscopia no infravermelho",
+   "medir seu espectro de absorção de cor de forma objetiva, comparando-o ao de fibras padrão",
+   "identificar a pessoa que vestia a peça de roupa de onde a fibra se desprendeu originalmente",
+   "datar a fabricação da fibra a partir da intensidade da cor medida pelo equipamento utilizado",
+   "revelar impressões digitais latentes depositadas sobre a superfície da fibra examinada"
+  ],
+  "correta": 1
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
@@ -13443,6 +14820,10 @@
  },
  {
   "hash": "9a4ac25366d36421cb17a162502523ae",
+  "ativa": false
+ },
+ {
+  "hash": "82bdd0242725f1590bc33b06a631ef7c",
   "ativa": false
  },
  {
@@ -54119,6 +55500,55 @@
   "enunciado": "Na União, até que datas devem ser encaminhados ao Congresso Nacional, de um lado, os projetos de PPA e de LOA e, de outro, o de LDO, nessa ordem?"
  },
  {
+  "hash": "ebed4e35d5c27d3f1d53235289a6ffd9",
+  "enunciado": "Reunirem-se militares, agindo contra a ordem recebida de superior ou negando-se a cumpri-la, configura, em tese:",
+  "fundamento": "CPM, art. 149, com redação da Lei nº 14.688/2023"
+ },
+ {
+  "hash": "e0835779d2a921cf9ca34af0d3478871",
+  "enunciado": "Fazer afirmação falsa, ou negar ou calar a verdade, como testemunha, perito, tradutor ou intérprete, em inquérito policial, processo administrativo ou judicial militar, configura:"
+ },
+ {
+  "hash": "e534932e5b203ebb7cfb7586c3a67ec0",
+  "enunciado": "Militar mata outro militar de mesmo posto e função, por motivo torpe e mediante emboscada, dentro da unidade. Além do homicídio, as circunstâncias podem:",
+  "fundamento": "CPM, art. 205, § 2º, II e IV"
+ },
+ {
+  "hash": "047fea670e41f23a4b256f1dfe83dbe7",
+  "enunciado": "Causar ou tentar causar explosão em lugar sujeito à administração militar, expondo a perigo a vida, a integridade ou o patrimônio de outrem, configura:",
+  "fundamento": "CPM, art. 269"
+ },
+ {
+  "hash": "cadbea2fdd3cc6f05e3e5291d80fb7d9",
+  "enunciado": "O patrocínio indébito, previsto no CPM e equivalente à advocacia administrativa do Código Penal comum, consiste em:",
+  "fundamento": "CPM, art. 334, com redação da Lei nº 14.688/2023"
+ },
+ {
+  "hash": "df4f156d92611ae2ca90a16c4ded718f",
+  "enunciado": "Deixar de observar as cautelas necessárias para impedir que menor de 18 anos se apodere de arma de fogo que esteja sob sua posse configura:",
+  "fundamento": "Lei nº 10.826/2003, art. 13"
+ },
+ {
+  "hash": "51209b49a9df9d6e75b5f9ada4f16e39",
+  "enunciado": "Na intoxicação por monóxido de carbono, a pressão parcial de oxigênio no ar inspirado pode ser normal, mas parte da hemoglobina fica ocupada pelo gás e deixa de levar oxigênio aos tecidos. Esse tipo de hipóxia é classificado como"
+ },
+ {
+  "hash": "51aea6d73eebaa65afff56e9195610d0",
+  "enunciado": "O cronógrafo balístico calcula a velocidade do projétil a partir:"
+ },
+ {
+  "hash": "e76189d839abf2c00704f35cefad1c7f",
+  "fundamento": "CPM, art. 9º, III; CF, art. 124"
+ },
+ {
+  "hash": "4c0bb0bc6fa91e9af226642ec8a04553",
+  "fundamento": "CPM, arts. 98 a 108"
+ },
+ {
+  "hash": "800ac83dbc3e3a7c9b96cf6968650f02",
+  "fundamento": "CPPM, art. 3º, a (casos omissos); CPP, art. 798, §§ 1º e 3º"
+ },
+ {
   "hash": "a5c0c5651cba92c6d30d386eecc347d1",
   "fundamento": "Decreto nº 11.016/2022, arts. 2º e 12"
  },
@@ -54127,11 +55557,19 @@
   "fundamento": "Decreto nº 11.016/2022, art. 5º, VI e VII; Lei nº 14.601/2023"
  },
  {
+  "hash": "44c2123ae0bd57e0433a5381720f81e9",
+  "fundamento": "Lei nº 8.112/1990, art. 117, III e IV"
+ },
+ {
   "hash": "b169a15faa1b8cbb2527c05760c40ee5",
   "fundamento": "Lei nº 8.112/1990, art. 117, IV"
  },
  {
-  "hash": "44c2123ae0bd57e0433a5381720f81e9",
-  "fundamento": "Lei nº 8.112/1990, art. 117, III e IV"
+  "hash": "54e876714f3574bdb60f424a36ef5fdd",
+  "fundamento": "Conjunto de Princípios da ONU para a Proteção de Todas as Pessoas Sujeitas a Qualquer Forma de Detenção ou Prisão — Princípios 17 e 18"
+ },
+ {
+  "hash": "6a6cbf6c291e1171aafe68b381b0198b",
+  "fundamento": "Conjunto de Princípios da ONU para a Proteção de Todas as Pessoas Sujeitas a Qualquer Forma de Detenção ou Prisão — Princípios 11, 32 e 37"
  }
 ]

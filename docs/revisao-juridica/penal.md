@@ -25,7 +25,7 @@ Datas: 21 e 22/12/2026. Escopo: questões autorais novas do `seed-extra.json` (�
 
 **Texto inteiro (alternativas e explicação):** fora de Direito Penal Militar, todas as questões ainda ativas cujo fundamento, enunciado ou alternativa correta cita número ou artigo (1687 no total). Procurou-se segunda alternativa correta, explicação contra o gabarito, norma ou súmula superada e pena desatualizada. A fonte oficial foi aberta só onde houve suspeita; o resto foi julgado pela leitura.
 
-**Só com texto cortado, sem releitura:**
+**Só com texto cortado** (relidas depois por inteiro: ver `leitura-completa-penal.md`):
 
 - Direito Penal Militar: enunciado e as cinco alternativas cortados em cerca de 70 a 200 caracteres; explicação só nas suspeitas.
 - Conceituais (sem número nem artigo) das demais matérias: enunciado e alternativas erradas cortados. Pode haver distrator também certo.
