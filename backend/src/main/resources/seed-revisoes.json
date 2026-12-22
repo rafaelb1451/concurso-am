@@ -3839,6 +3839,30 @@
   "explicacao": "No CDC com alienação fiduciária, o veículo é registrado em nome do comprador, com anotação do gravame; o credor detém a propriedade fiduciária (resolúvel) até a quitação e o devedor, a posse direta (CC, art. 1.361). No leasing, a arrendadora é dona do bem até a opção de compra."
  },
  {
+  "hash": "3a390e813f44c052fdfff5dfe0e93dad",
+  "alternativas": [
+   "é vedado, pois é proibida a variação das contraprestações pecuniárias em razão da idade para consumidores com mais de sessenta anos.",
+   "é válido, porque a cláusula de faixa etária foi livremente pactuada na contratação do plano, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
+   "é válido se o percentual estiver previsto em tabela registrada na agência reguladora.",
+   "é vedado apenas para planos contratados depois de o beneficiário completar sessenta anos.",
+   "depende de autorização do conselho de idosos do município de residência do beneficiário."
+  ],
+  "correta": 0,
+  "explicacao": "A Lei nº 10.741/2003, art. 15, § 3º, veda a discriminação do idoso nos planos de saúde pela cobrança de valores diferenciados em razão da idade; a Lei nº 9.656/1998 também limita a variação por faixa etária (art. 15). Cláusula contratual, tabela registrada ou data da contratação não afastam a proteção do Estatuto."
+ },
+ {
+  "hash": "fe1b413ea9e331a14a016b0ca6a2ccc7",
+  "alternativas": [
+   "é devida, porque o rol da ANS é taxativo e esgota todas as coberturas obrigatórias do plano, ainda que presentes os demais requisitos formais previstos na legislação pertinente.",
+   "é indevida, pois o rol é referência básica e a cobertura fora dele é devida quando preenchidos os requisitos legais, como eficácia comprovada.",
+   "é indevida apenas se o tratamento for de urgência ou emergência hospitalar imediata.",
+   "depende de inclusão prévia do procedimento no rol por resolução da agência reguladora.",
+   "é devida se o contrato foi celebrado antes da lei que tratou da cobertura fora do rol."
+  ],
+  "correta": 1,
+  "explicacao": "O rol da ANS é a referência básica, e a lei admite cobertura fora dele (Lei nº 9.656/1998, art. 10, §§ 12 e 13). O STF, na ADI 7.265 (2025), exige cumulativamente prescrição do profissional assistente, ausência de negativa expressa ou de análise pendente na ANS, falta de alternativa adequada no rol, comprovação científica de eficácia e segurança e registro na Anvisa. Por isso não vale a negativa automática, sem exame desses requisitos."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
