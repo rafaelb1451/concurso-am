@@ -244,8 +244,9 @@ public class SeoController {
                 .toList();
     }
 
+    /** Artigo + trilha num so' array: dois objetos soltos no mesmo bloco nao sao JSON valido e o Google descarta. */
     private String artigo(String titulo, String descricao, String caminho, String data, String assunto) {
-        return json(mapa(
+        return json(List.of(mapa(
                 "@context", "https://schema.org",
                 "@type", "Article",
                 "headline", titulo,
@@ -257,14 +258,14 @@ public class SeoController {
                 "keywords", assunto,
                 "mainEntityOfPage", baseUrl + caminho,
                 "author", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/sobre"),
-                "publisher", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/")))
-                + json(mapa(
+                "publisher", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/")),
+                mapa(
                 "@context", "https://schema.org",
                 "@type", "BreadcrumbList",
                 "itemListElement", List.of(
                         mapa("@type", "ListItem", "position", 1, "name", "Início", "item", baseUrl + "/"),
                         mapa("@type", "ListItem", "position", 2, "name", "Materiais", "item", baseUrl + "/materiais"),
-                        mapa("@type", "ListItem", "position", 3, "name", titulo, "item", baseUrl + caminho))));
+                        mapa("@type", "ListItem", "position", 3, "name", titulo, "item", baseUrl + caminho)))));
     }
 
     // ------------------------------------------------------------------ materias
