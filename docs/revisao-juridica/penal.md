@@ -4,22 +4,22 @@ Data: 21/12/2026. Escopo: questões autorais novas do `seed-extra.json` (índice
 
 ## Ação pendente para quem for integrar
 
-`tools/revisoes.mjs` lê só `desativar.json`. As 11 questões de `backend/revisoes/desativar-jur-penal.json` **ainda estão no ar**: é preciso juntar os ids ao `desativar.json` e rodar `node tools/revisoes.mjs montar`. O total "desativadas" que o script imprime não as inclui.
+`tools/revisoes.mjs` lê só `desativar.json`. As 13 questões de `backend/revisoes/desativar-jur-penal.json` **ainda estão no ar**: é preciso juntar os ids ao `desativar.json` e rodar `node tools/revisoes.mjs montar`. O total "desativadas" que o script imprime não as inclui.
 
 ## Totais
 
 | Matéria | Novas ativas | Lidas | Não lidas | Corrigidas | A desativar |
 |---|---|---|---|---|---|
-| Criminalística | 495 | 62 | 433 | 1 | 0 |
-| Direito Penal Militar | 541 | 541 | 0 | 18 | 4 |
-| Direito Processual Penal Militar | 508 | 508 | 0 | 7 | 2 |
-| Legislação de Trânsito | 564 | 564 | 0 | 24 | 4 |
-| Medicina Legal | 776 | 134 | 642 | 3 | 1 |
+| Criminalística | 495 | 495 | 0 | 2 | 1 |
+| Direito Penal Militar | 541 | 541 | 0 | 23 | 5 |
+| Direito Processual Penal Militar | 508 | 508 | 0 | 8 | 2 |
+| Legislação de Trânsito | 564 | 564 | 0 | 25 | 4 |
+| Medicina Legal | 776 | 776 | 0 | 5 | 1 |
 | Direitos Humanos | 360 | 360 | 0 | 2 | 0 |
 | Legislação Penal Especial | 280 | 280 | 0 | 3 | 0 |
 | Direito da Criança e do Adolescente | 99 | 99 | 0 | 0 | 0 |
 | Direito Penal e Direito Processual Penal | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **3623** | **2548** | **1075** | **58** | **11** |
+| **Total** | **3623** | **3623** | **0** | **68** | **13** |
 
 ## Como foi revisado, e o limite disso
 
@@ -28,17 +28,18 @@ Data: 21/12/2026. Escopo: questões autorais novas do `seed-extra.json` (índice
 **Só lido** (avaliado pela leitura, com o texto legal aberto só onde houve dúvida):
 
 - Direito Penal Militar: as 541, com enunciado e as cinco alternativas, **cortados em cerca de 70 a 200 caracteres**; explicação só nas suspeitas.
-- Conceituais de DPPM, Trânsito, Direitos Humanos e Legislação Penal Especial (394): enunciado cortado, alternativa correta inteira ou quase e o começo das erradas.
+- Conceituais (as que não citam número nem artigo) de todas as matérias, inclusive as 642 de Medicina Legal e as 433 de Criminalística: enunciado cortado em cerca de 140 a 170 caracteres, alternativa correta quase inteira e só o começo das erradas. O conteúdo técnico foi avaliado sem fonte.
 - Filtradas (as que citam número ou artigo) de DPPM, Trânsito, Direitos Humanos, Legislação Penal Especial, ECA, Medicina Legal e Criminalística: fundamento em parte dos lotes, começo do enunciado e a alternativa correta. **As erradas não foram lidas**, salvo suspeita: pode haver distrator também certo. É o principal ponto em aberto.
-
-**Não lidas (1.075):** as conceituais de Medicina Legal (642) e Criminalística (433). O pedido inicial limitava essas duas matérias à parte que cita lei; ninguém as leu nesta revisão.
+- Tipos penais que o enunciado atribui ao CPM só foram conferidos nos casos que chamaram atenção; pode haver outros.
 
 **Conferido na fonte:** os dispositivos da coluna "fonte" das correções (salvo onde há ressalva) e os pontos abaixo.
 
 - CPM: arts. citados nas correções e, por amostragem, as penas de vários tipos após a Lei 14.688/2023.
 - Alterações de 2025 e 2026 no Planalto: Leis 11.343, 10.826, 12.850, 9.455, 9.099, 9.296, 11.340, 8.072 e LEP. As buscas por questões afetadas não acharam desatualização além das já corrigidas. 9.099 e 9.296 não mudaram nesses anos.
 - CP art. 322: **continua em vigor** (a Lei 13.869/2019 não o revogou). A correção anterior do e21669 estava errada e foi retirada.
-- **Súmulas do STJ (38, 536, 542, 588, 589): não conferidas.** O site do STJ exige verificação anti-robô; ficaram de memória.
+- Súmulas do STJ 38, 536, 542, 588 e 589: o teor bate com o citado, **por fonte secundária** (resumo de busca que aponta páginas do TJSP, TJSC e TJBA). O site do STJ exige verificação anti-robô.
+- CTB art. 148-A, § 10 (Lei 15.153/2025), e Res. CONTRAN 798/2020 (texto em normasbrasil.com.br, não no site oficial).
+- CP arts. 345 e 359-R; CPM art. 86.
 - ECA: os prazos (arts. 108, 121, 122 e 183) passaram pela varredura das alterações de 2025 e 2026, sem releitura artigo a artigo.
 - Questões de prova (Cebraspe e outras) foram tratadas como tendo gabarito oficial, salvo o e14104, superado por lei.
 
@@ -109,7 +110,17 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e14771 | Direito Processual Penal Militar | alternativa A e explicação | CPPM, art. 65: o assistente pode propor meios de prova, requerer perguntas às testemunhas, apresentar quesitos, juntar documentos, arrazoar os recursos do Ministério Público e participar do debate oral. O § 1º veda que ele interponha recursos, salvo contra o despacho que indeferir a assistência. | CPPM art. 65 |
 | e14786 | Direito Processual Penal Militar | alternativa D e explicação | CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação. | CPPM art. 516 |
 | e23995 | Legislação de Trânsito | alternativa A e explicação | CTB, art. 181, VIII: estacionar ao lado ou sobre canteiro central é infração grave, punida com multa, com a medida administrativa de remoção do veículo. Não é infração gravíssima nem leve, e não há exceção para fins de semana. | CTB art. 181, VIII |
-| e15241 | Legislação de Trânsito | alternativa A e explicação | A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e não admite equipamento escondido. Não é preciso placa avisando que há radar. O medidor passa por aferição metrológica. | Res. CONTRAN 798/2020 (só resumo de busca; texto oficial não aberto) |
+| e15241 | Legislação de Trânsito | alternativa A e explicação | A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e veda instalá-lo de modo velado ou não ostensivo. Ela não exige placa informando que há radar. O medidor passa por verificação metrológica. | Res. CONTRAN 798/2020, arts. 6º e 10 (texto em normasbrasil.com.br) |
+| e19408 | Direito Penal Militar | alternativa E e explicação | O Código Penal Militar não tem tipo próprio de fraude à execução. A figura é da lei penal comum (CP, art. 179) e só é crime militar por extensão, nas hipóteses do art. 9º do CPM. | CPM sem tipo próprio; CP art. 179 |
+| e19420 | Direito Penal Militar | alternativa E e explicação | O Código Penal Militar não tem tipo próprio de fraude processual. A inovação artificiosa é prevista no CP, art. 347, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM. | CPM sem tipo próprio; CP art. 347 |
+| e17159 | Direito Penal Militar | só explicação | Exercício arbitrário das próprias razões é crime do CP, art. 345, contra a administração da justiça. O Código Penal Militar não tem tipo próprio: a conduta só é militar por extensão, nas hipóteses do art. 9º do CPM. | CP art. 345; CPM sem tipo próprio |
+| e17154 | Direito Penal Militar | só explicação | Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º). | CPM sem tipo próprio; Lei 10.826, art. 15 de memória |
+| e17155 | Direito Penal Militar | só explicação | A alternativa descreve a sabotagem contra a defesa nacional. O Código Penal Militar não tem crime com esse nome. No CP, art. 359-R, a sabotagem exige o fim de abolir o Estado Democrático de Direito. | CP art. 359-R |
+| e14793 | Direito Processual Penal Militar | alternativa C e explicação | CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave. | CPM art. 86 |
+| e15222 | Legislação de Trânsito | só explicação | CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas. | CTB art. 148-A, § 10 |
+| e21274 | Criminalística | alternativa D e explicação |  | só leitura (digitação) |
+| e19937 | Medicina Legal | alternativa D e explicação | Na distinção mais usada, eletroplessão é o conjunto dos efeitos da eletricidade artificial, fatais ou não, e eletrocussão designa a morte por ela causada (ou a execução em cadeira elétrica). Fulminação e fulguração referem-se à eletricidade natural (raio). | só leitura (doutrina, sem fonte aberta) |
+| e21033 | Medicina Legal | alternativa D e explicação | O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda. | só leitura (doutrina, sem fonte aberta) |
 
 ## A desativar (`backend/revisoes/desativar-jur-penal.json`)
 
@@ -126,12 +137,14 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e22720 | Direito Penal Militar | a pergunta trata da pena de suspensão do exercício do posto, revogada pela Lei nº 14.688/2023 (art. 55, f) |
 | e22721 | Direito Penal Militar | a pergunta trata da reforma como pena principal do CPM, revogada pela Lei nº 14.688/2023 (art. 55, g) |
 | e14104 | Direito Penal Militar | prova de 2022 superada: o art. 174 do CPM passou a cominar detenção de um a dois anos (e a pena de suspensão do posto foi revogada) pela Lei nº 14.688/2023 |
+| e27099 | Direito Penal Militar | o enunciado atribui ao CPM o crime genérico de omissão de socorro, que ele não tem: o art. 201 só trata do comandante que não socorre navio ou aeronave |
+| e20172 | Criminalística | o enunciado pergunta sobre pelo sem raiz e as alternativas são sobre tafonomia: nenhuma responde |
 
 ## O que a revisão não consegue corrigir
 
 O arquivo de revisão não altera `fundamento` nem enunciado.
 
-- **Fundamento que continua citando artigo errado:** e16437 (CTB 311; é CP 311), e18705 (CTB 199), e19852 (244, IV, revogado), e22039 (182, VI; é XI), e22043 (188; é 193), e22059 (230, X; é XVIII), e22060 (230, XX; é 180), e22073 (251; é 247), e29719 (121, § 2º, VI; é 121-A), e21632 (CTB 306; é CPM 279), e21663 (CP 157; é CPM 242), e21675 (CP 269; é CPM 297).
+- **Fundamento que continua citando artigo errado:** e16437 (CTB 311; é CP 311), e18705 (CTB 199), e19852 (244, IV, revogado), e22039 (182, VI; é XI), e22043 (188; é 193), e22059 (230, X; é XVIII), e22060 (230, XX; é 180), e22073 (251; é 247), e29719 (121, § 2º, VI; é 121-A), e21632 (CTB 306; é CPM 279), e21663 (CP 157; é CPM 242), e21675 (CP 269; é CPM 297), e19408, e19420, e17159, e17154 e e17155 (citam o CPM, que não tem o tipo).
 - **Enunciado com premissa desatualizada (gabarito segue identificável):** e29719 (feminicídio como qualificadora), e29711 (cita a Lei 12.990, revogada), e29215 e e30220 (perfil genético pelo critério antigo), e27218 (criança menor de sete anos). Vale reescrever ou desativar.
 - **Imprecisão mantida:** e14346 e e19954 dizem que o assistente técnico acompanha o exame; pelo CPP, art. 159, § 4º, ele atua após a admissão pelo juiz e a conclusão dos exames.
 - **Não verificado, mantido:** e20622 (efeito dos embargos de declaração sobre o prazo no STM), e14749 (enunciado amplia o tipo do art. 151 do CPM), e21669 (o CPM tem tipo próprio no art. 333, restrito a repartição ou estabelecimento militar), e23116 (placa azul é do modelo antigo).
