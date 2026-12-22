@@ -5789,6 +5789,42 @@
   "correta": 4
  },
  {
+  "hash": "1368122a05116780c836279763c8b114",
+  "alternativas": [
+   "contravenção penal praticada contra o segurado, em qualquer circunstância.",
+   "crime culposo de que tenha resultado a morte do segurado.",
+   "homicídio doloso, ou tentativa, contra o segurado, ressalvados incapazes e inimputáveis.",
+   "crime de lesão corporal praticado contra o segurado, ainda que sem resultado morte.",
+   "qualquer crime doloso, ainda que sem relação com a morte do segurado."
+  ],
+  "correta": 2,
+  "explicacao": "Perde o direito à pensão o condenado por sentença transitada em julgado como autor, coautor ou partícipe de homicídio doloso, ou de tentativa desse crime, contra o segurado, ressalvados os absolutamente incapazes e os inimputáveis (art. 74, § 1º, na redação da Lei nº 13.846/2019)."
+ },
+ {
+  "hash": "0fd8d06eda24d0b8adc08314c121def7",
+  "alternativas": [
+   "as horas extras habituais e os adicionais noturno, de periculosidade e de insalubridade.",
+   "o décimo terceiro salário e o pagamento por produtividade, ainda que habituais.",
+   "o salário-maternidade pago pela empresa e as comissões habitualmente pagas ao empregado.",
+   "as ajudas de custo, as diárias para viagens e as férias indenizadas.",
+   "as gorjetas e os valores recebidos pelo empregado a título de gratificação habitual."
+  ],
+  "correta": 3,
+  "explicacao": "Não integram o salário de contribuição, entre outras, a ajuda de custo, as diárias para viagens (sem o antigo limite de 50%, retirado pela Lei nº 13.467/2017) e as férias indenizadas (art. 28, § 9º). Horas extras, adicionais e comissões habituais integram."
+ },
+ {
+  "hash": "ce5f94c5383aa3151bbf67d88435c2ac",
+  "alternativas": [
+   "quinze do mês seguinte ao da competência.",
+   "dez do segundo mês seguinte ao da competência.",
+   "trinta do mês da competência.",
+   "vinte do mês seguinte ao da competência.",
+   "sete do mês seguinte ao da competência."
+  ],
+  "correta": 0,
+  "explicacao": "O contribuinte individual e o facultativo recolhem até o dia 15 do mês seguinte ao da competência (art. 30, II). O dia 20 é o prazo da empresa e, desde a Lei nº 14.438/2022, também o do empregador doméstico."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
