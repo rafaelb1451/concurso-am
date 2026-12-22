@@ -203,7 +203,7 @@ Foram olhados 717 suspeitos (enunciado, marcada e a concorrente, cortados) e 165
 incluída na desativação porque `rev-jur-penal-01.json` a revisa (mudou a alternativa 0 e a explicação, mas o gabarito
 continua na 1). Retirar essa revisão e desativar.
 
-**Desativações desta rodada (31):**
+**Desativações desta rodada (33):**
 - e31201, e31204, e31205, e31207, e31208, e31209, e31210, e31211, e31212, e31213, e31214, e31216, e31218, e31221, e31224, e31225: Bloco de conhecimentos pedagógicos com alternativas trocadas: a marcada responde a outra questão.
 - e31153: A alternativa marcada traz as finalidades da educação; a pergunta é a faixa etária da educação obrigatória (4 a 17), que não aparece certa em nenhuma.
 - e21943: A LDB, art. 47, § 3º, exige frequência na educação superior sem fixar percentual; o 75% atribuído ao dispositivo não existe.
@@ -220,8 +220,10 @@ continua na 1). Retirar essa revisão e desativar.
 - e23934: o enunciado afirma carga de oitocentas horas também no ensino médio, superada pela Lei 14.945/2024 (mil horas)
 - e21987: cobra a Meta 6 do PNE 2014-2024, encerrado em 31/12/2025 (PNE atual: Lei 15.388/2026)
 - e21961: atribui à Lei 14.837/2024 uma lista de conteúdo do acervo que o texto da lei não traz
+- e18925: cobra a data de apresentação de precatórios até 2 de abril, superada pela EC 136/2025 (1º de fevereiro)
+- e21152: o enunciado diz que a LOA pode autorizar créditos especiais até determinada importância; a Lei 4.320/1964 (art. 7º) e a CF (art. 165, § 8º) só admitem suplementares
 
-**Correções desta rodada (22, em `rev-jur-publico-02.json`):**
+**Correções desta rodada (29, em `rev-jur-publico-02.json`):**
 - e15885: a correta citava o limite de pessoal do art. 169, que não está entre as ressalvas do art. 160
 - e17052: a correta incluía o mínimo de educação, que o art. 160 não prevê
 - e19341: a correta afirmava que não houve prorrogação posterior
@@ -244,13 +246,20 @@ continua na 1). Retirar essa revisão e desativar.
 - e20861: explicação dizia que o novo PNE ainda tramitava
 - e23952: explicação citava o art. 35-C
 - e23044: explicação citava o art. 36-C, II
+- e14211: explicação repetia a destinação à saúde
+- e17772: a correta exigia compensação ao Tesouro, que a LRF não prevê
+- e17780: a correta falava em repasses a fundo perdido
+- e17782: explicação citava a consignação na LOA como se fosse texto do art. 68
+- e21183: a correta criava dispensa para organismos internacionais, que não existe no art. 40
+- e21175: explicação falava em inclusão posterior da Defensoria, que não consta do art. 20
+- e22273: a correta falava em ordem de prioridade entre os três grupos, que o § 2º não estabelece
 
 **Leitura com todas as alternativas inteiras** (ativas do escopo, sem as desativadas):
 
 | Matéria | Ativas | Inteiras | Faltam |
 |---|---|---|---|
 | Direito Financeiro | 572 | 572 | 0 |
-| Administração Financeira e Orçamentária | 562 | 0 | 562 |
+| Administração Financeira e Orçamentária | 562 | 562 | 0 |
 | Legislação do SUS | 518 | 0 | 518 |
 | Direito Assistencial | 502 | 0 | 502 |
 | Ética Profissional | 497 | 0 | 497 |
@@ -260,7 +269,7 @@ continua na 1). Retirar essa revisão e desativar.
 | Controle Interno e Auditoria | 239 | 0 | 239 |
 | Legislação Institucional | 146 | 146 | 0 |
 | Direito Eleitoral | 120 | 120 | 0 |
-| **Total** | **4314** | **1566** | **2748** |
+| **Total** | **4314** | **2128** | **2186** |
 
 As que faltam foram lidas só com distratores cortados (primeira rodada). Ids em
 [publico-nao-verificadas.json](publico-nao-verificadas.json).

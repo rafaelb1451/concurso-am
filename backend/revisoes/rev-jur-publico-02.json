@@ -125,5 +125,48 @@
  {
   "id": "e23044",
   "explicacao": "LDB, art. 36-B, II: a forma subsequente destina-se a quem já concluiu o ensino médio. A integrada e a concomitante são formas articuladas, para quem ainda cursa o ensino médio."
+ },
+ {
+  "id": "e14211",
+  "explicacao": "CF, art. 166, §9º, com a EC 126/2022: as emendas individuais vão até 2% da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, metade para ações e serviços públicos de saúde.",
+  "alt": {
+   "3": "dois por cento da receita corrente líquida do exercício anterior, metade para a saúde."
+  }
+ },
+ {
+  "id": "e17772",
+  "alt": {
+   "1": "instituições do sistema financeiro nacional, para socorrê-las, salvo mediante lei específica."
+  },
+  "explicacao": "LRF, art. 28: salvo mediante lei específica, não podem ser usados recursos públicos, inclusive de operações de crédito, para socorrer instituições do Sistema Financeiro Nacional."
+ },
+ {
+  "id": "e17780",
+  "alt": {
+   "4": "doação de bens e valores, financiamento por instituições financeiras federais e repasse de recursos de operações externas."
+  },
+  "explicacao": "LRF, art. 64, § 2º: a cooperação financeira compreende a doação de bens e valores, o financiamento por intermédio das instituições financeiras federais e o repasse de recursos oriundos de operações externas."
+ },
+ {
+  "id": "e17782",
+  "explicacao": "LRF, art. 68, § 1º, III e VI: integram o Fundo do RGPS a receita das contribuições do art. 195, I, a, e II, da CF e recursos do orçamento da União, entre outros bens e receitas."
+ },
+ {
+  "id": "e21183",
+  "alt": {
+   "4": "órgãos e entidades do próprio ente que concede a garantia."
+  },
+  "explicacao": "LRF, art. 40, § 1º, I: a garantia exige contragarantia de valor igual ou superior, mas ela não é exigida de órgãos e entidades do próprio ente."
+ },
+ {
+  "id": "e21175",
+  "explicacao": "LRF, art. 20, I: na União, o limite de 50% da RCL reparte-se em 2,5% para o Legislativo (incluído o TCU), 6% para o Judiciário, 40,9% para o Executivo e 0,6% para o Ministério Público da União."
+ },
+ {
+  "id": "e22273",
+  "alt": {
+   "2": "com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência, na forma da lei."
+  },
+  "explicacao": "CF, art. 100, § 2º: têm preferência, até o limite ali fixado, os créditos alimentícios de titulares com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência. Antiguidade da ação, valor, cessão ou advogado não são critérios."
  }
 ]

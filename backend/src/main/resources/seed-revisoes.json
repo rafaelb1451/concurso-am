@@ -5360,6 +5360,90 @@
   "explicacao": "LDB, art. 36-B, II: a forma subsequente destina-se a quem já concluiu o ensino médio. A integrada e a concomitante são formas articuladas, para quem ainda cursa o ensino médio."
  },
  {
+  "hash": "74481ea1c8be0cb3e8b01e8ba796caba",
+  "alternativas": [
+   "cinco por cento da receita corrente líquida, sem destinação mínima para a saúde .",
+   "zero vírgula cinco por cento da receita tributária, todo para a saúde.",
+   "dez por cento do orçamento fiscal, conforme escolha do relator-geral.",
+   "dois por cento da receita corrente líquida do exercício anterior, metade para a saúde.",
+   "um por cento da despesa total fixada, sem qualquer vinculação temática."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 166, §9º, com a EC 126/2022: as emendas individuais vão até 2% da receita corrente líquida do exercício anterior ao do encaminhamento do projeto, metade para ações e serviços públicos de saúde."
+ },
+ {
+  "hash": "19ffbd09f4e93ab048864e7fed39117b",
+  "alternativas": [
+   "empresas estatais dependentes, ainda que mediante lei específica e previsão orçamentária, por se tratar de despesa de custeio vedada.",
+   "instituições do sistema financeiro nacional, para socorrê-las, salvo mediante lei específica.",
+   "entidades privadas sem fins lucrativos, ainda que prestem serviços de interesse público reconhecido pela administração do ente.",
+   "pessoas físicas em situação de vulnerabilidade social, ainda que a destinação decorra de programa social instituído por lei específica.",
+   "organizações sociais qualificadas, ainda que o repasse decorra de contrato de gestão celebrado com o poder público do ente federativo."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 28: salvo mediante lei específica, não podem ser usados recursos públicos, inclusive de operações de crédito, para socorrer instituições do Sistema Financeiro Nacional."
+ },
+ {
+  "hash": "0459fce5a42560104e7454a250f8f4ce",
+  "alternativas": [
+   "a assunção definitiva das dívidas consolidadas dos municípios que ultrapassarem os limites fixados pelo Senado Federal em resolução.",
+   "a concessão de garantias ilimitadas às operações de crédito municipais destinadas ao pagamento de despesas correntes de custeio.",
+   "a dispensa do cumprimento dos limites de despesa com pessoal pelos municípios assistidos, durante o período de modernização administrativa.",
+   "a transferência de servidores federais para os quadros municipais, com ônus integral para a União, pelo prazo de quatro exercícios.",
+   "doação de bens e valores, financiamento por instituições financeiras federais e repasse de recursos de operações externas."
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 64, § 2º: a cooperação financeira compreende a doação de bens e valores, o financiamento por intermédio das instituições financeiras federais e o repasse de recursos oriundos de operações externas."
+ },
+ {
+  "hash": "f91101ac04f782eb7e10cc689d80791e",
+  "alternativas": [
+   "os recursos arrecadados com a alienação de bens do patrimônio público federal, destinados exclusivamente ao pagamento de benefícios previdenciários.",
+   "as contribuições sociais do art. 195, I, 'a', e II, da Constituição e as dotações para pagamento dos benefícios do regime geral.",
+   "as receitas de operações de crédito contratadas pela União para o financiamento do déficit do regime geral de previdência social.",
+   "os valores correspondentes às emendas parlamentares individuais destinadas a ações e serviços públicos de saúde e de assistência social.",
+   "as contribuições dos servidores públicos civis da União ao regime próprio de previdência, bem como a contrapartida do ente federativo."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 68, § 1º, III e VI: integram o Fundo do RGPS a receita das contribuições do art. 195, I, a, e II, da CF e recursos do orçamento da União, entre outros bens e receitas."
+ },
+ {
+  "hash": "8ab819c93fc7591160126fffa8ce4cef",
+  "alternativas": [
+   "qualquer estado ou município, independentemente de adimplência ou de valor da garantia concedida pela União em operação de crédito interno ou externo do ente beneficiário",
+   "empresas privadas nacionais, desde que apresentem balanço positivo e certidões fiscais regulares perante a Fazenda Pública do ente garantidor da operação de crédito",
+   "partidos políticos e entidades sindicais, dispensados de contragarantia em razão de sua natureza jurídica especial prevista na Lei de Responsabilidade Fiscal vigente no país",
+   "pessoas físicas de alta renda, cuja capacidade financeira presumida substitui contragarantia formal exigida para concessão de garantia pelo ente público garantidor",
+   "órgãos e entidades do próprio ente que concede a garantia."
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 40, § 1º, I: a garantia exige contragarantia de valor igual ou superior, mas ela não é exigida de órgãos e entidades do próprio ente."
+ },
+ {
+  "hash": "c82ed2fe070ad4817978e5b120ca346d",
+  "alternativas": [
+   "50%, correspondente à integralidade do limite global da União, sem repartição com Legislativo, Judiciário, Ministério Público e Defensoria Pública da União previstos",
+   "40,9%",
+   "37,9%, percentual atribuído ao Poder Executivo estadual na repartição do limite global de pessoal dos estados estabelecida pela Lei de Responsabilidade Fiscal vigente",
+   "54%, limite global de despesa com pessoal dos municípios, aplicado indistintamente à União por ausência de repartição específica entre Poderes federais na lei complementar",
+   "60%, limite global dos estados e municípios, utilizado também pela União para despesa total com pessoal de todos os Poderes e órgãos autônomos federais"
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 20, I: na União, o limite de 50% da RCL reparte-se em 2,5% para o Legislativo (incluído o TCU), 6% para o Judiciário, 40,9% para o Executivo e 0,6% para o Ministério Público da União."
+ },
+ {
+  "hash": "c16cb36feee0d3de2bcce2cf98a0ae3c",
+  "alternativas": [
+   "que primeiro ajuizaram a ação de conhecimento, independentemente da idade ou condição de saúde do credor",
+   "com créditos de maior valor, por representarem maior risco fiscal para o ente público devedor do precatório",
+   "com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência, na forma da lei.",
+   "que cederam seus créditos a terceiros, por terem antecipado o recebimento mediante deságio no mercado",
+   "representados por advogados com maior tempo de inscrição, critério de antiguidade profissional adotado em lei"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 100, § 2º: têm preferência, até o limite ali fixado, os créditos alimentícios de titulares com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência. Antiguidade da ação, valor, cessão ou advogado não são critérios."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
