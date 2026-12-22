@@ -5,13 +5,13 @@ Total no escopo: **4.360** questões. Não existem questões novas de Direito Tr
 no `seed-extra.json` (índice ≥ 13399); as de Atualidades foram olhadas só quando trazem norma.
 
 Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (16 questões revisadas),
-`backend/revisoes/desativar-jur-publico.json` (3 ids, para o coordenador unir ao `desativar.json`) e este relatório.
+`backend/revisoes/desativar-jur-publico.json` (5 ids, para o coordenador unir ao `desativar.json`) e este relatório.
 `seed-revisoes.json` foi regenerado por `node tools/revisoes.mjs montar` (0 erros). Gabarito e ordem das alternativas
 nunca foram alterados.
 
 ## 1. Cobertura por matéria
 
-| Matéria | Ativas novas | Lidas uma a uma | Não lidas |
+| Matéria | Ativas novas | Lidas | Não lidas |
 |---|---|---|---|
 | Direito Previdenciário | 279 | 279 (todas) | 0 |
 | Direito Eleitoral | 120 | 120 (todas) | 0 |
@@ -26,7 +26,10 @@ nunca foram alterados.
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
 | **Total** | **4.360** | **1.883** | **2.477** |
 
-"Lidas" = enunciado, alternativa correta e fundamento conferidos. Nas matérias parciais, a seleção foi por heurística:
+"Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
+alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
+isso deixa passar erro). Nas demais, **só o enunciado e a alternativa correta, ambos truncados na listagem**, foram
+vistos; os distratores não foram conferidos, salvo nas questões corrigidas. Nas matérias parciais, a seleção foi por heurística:
 questões cujo enunciado ou alternativa correta traz número, prazo, percentual, valor, artigo, súmula, tema ou
 número de lei/EC/decreto/resolução. Também foram checados à parte os pontos de maior risco de desatualização
 (EC 103/2019, EC 108/2020, EC 112/2021, EC 126/2022, EC 132/2023, LC 200/2023, Lei 14.230/2021, Lei 14.945/2024,
@@ -37,10 +40,11 @@ LC 187/2021, Lei 15.230/2025).
 Fonte oficial consultada (Planalto, texto compilado, em dezembro de 2026):
 
 - Constituição Federal: art. 35, 100, 158, 159, 163, 166 (§§ 9º, 11, 12, 16), 166-A, ADCT art. 42 e 87.
-- Lei 9.504/1997: art. 8º, 9º, 10, 11 (§ 1º e § 2º, este alterado pela Lei 15.230/2025), 36 e 47.
+- Lei 9.504/1997: art. 8º, 9º, 10, 11 (§ 1º e § 2º, este alterado pela Lei 15.230/2025), 36 e 47, § 2º.
+- Lei 7.827/1989, art. 6º; Lei 10.259/2001, art. 17, § 1º; Lei 14.113/2020, art. 25; Lei 6.360/1976, art. 12.
 - Lei 8.213/1991: art. 24 (parágrafo único) e art. 27-A.
 - Lei Complementar 187/2021: art. 36 e 37 (validade da certificação).
-- Lei 9.394/1996 (LDB): art. 12, VIII (Lei 15.231/2025), art. 24, I (Lei 14.945/2024), art. 26, § 5º, art. 35-A.
+- Lei 9.394/1996 (LDB): art. 12, VIII (Lei 15.231/2025), art. 24, I (Lei 14.945/2024), art. 26, § 5º, art. 35-D.
 - Lei 14.237/2021: texto vigente (Auxílio Gás do Povo, MP 1.313/2025 e Lei 15.348/2026).
 - Legislação Institucional (PM-AM): conferida **somente** contra `docs/legislacao/` (Lei 3.514/2010, Lei 1.154/1975,
   Lei 4.044/2014 e Constituição do Estado do Amazonas, art. 113). Todas corretas.
@@ -54,7 +58,6 @@ fonte primária. Isso vale também para jurisprudência (SV 13, Tema 6, 500 e 79
 
 | id | Problema | Fonte |
 |---|---|---|
-| e29873 | Enunciado genérico: 1/3 é a regra do art. 24, p. único, mas o art. 27-A dá metade para incapacidade e salário-maternidade. Alternativas reescritas para deixar clara a regra geral; explicação cita o art. 27-A. | Lei 8.213, art. 24 e 27-A |
 | e26716 | Explicação omitia que a Lei 15.230/2025 mudou o art. 11, § 2º (vereador: data-limite do registro; demais Casas: posse presumida). Gabarito segue válido. | Lei 9.504, art. 11 § 2º |
 | e26788 | Alternativa dizia "desempenho nas eleições"; o critério legal é a representação na Câmara (90%) e a igualdade (10%). | Lei 9.504, art. 47 § 2º |
 | e13639 | Citava CF art. 167, VIII; fundos são o inciso **IX** (VIII é déficit de empresas). | CF art. 167 |
@@ -66,7 +69,8 @@ fonte primária. Isso vale também para jurisprudência (SV 13, Tema 6, 500 e 79
 | e22613 | "Dívida pública mobiliária federal" não é a redação do art. 163 (dívida pública externa e interna). | CF art. 163 |
 | e23726 | Limite das emendas individuais (§ 11) é 2% da RCL após a EC 126/2022, não 1,2%. | CF art. 166 §§ 9º, 11 |
 | e14603 | Os 1,8% do Nordeste vêm da Lei 7.827/1989, art. 2º, não do texto constitucional. | Lei 7.827/1989 |
-| e22243 | Consórcio público é modalidade **71** (contrato de rateio); a 70 é instituição multigovernamental. | Portaria Interm. 163/2001 |
+| e21949 | Sobra do FUNDEB pode ser usada no primeiro **quadrimestre** seguinte, não trimestre. | Lei 14.113/2020, art. 25, § 3º |
+| e22002 | Registro sanitário: prazo definido pela Anvisa, até 10 anos, não 5 fixos. | Lei 6.360, art. 12, § 1º (Lei 13.097/2015) |
 | e18589 | Faltas a notificar ao Conselho Tutelar: **30%**, não 50% (Lei 15.231/2025; antes Lei 13.803/2019). | LDB art. 12, VIII |
 | e21940 | Carga horária mínima: 800 h (fundamental) e **1.000 h** (médio), por causa da Lei 14.945/2024. | LDB art. 24, I |
 
@@ -75,8 +79,10 @@ fonte primária. Isso vale também para jurisprudência (SV 13, Tema 6, 500 e 79
 | id | Motivo |
 |---|---|
 | e20469 | Enunciado diz "durante quinze anos" (ADCT, art. 42). Desde a EC 89/2015 são 40 anos. Enunciado não é editável. |
+| e29873 | Gabarito "um terço" segue o art. 24, p. único, da Lei 8.213, **revogado** pela Lei 13.457/2017. Hoje o art. 27-A manda cumprir metade, que aparece como alternativa errada. |
+| e22243 | Gabarito "modalidade 70" é de instituições multigovernamentais; o enunciado não permite decidir entre 71 (contrato de rateio) e 72 (execução delegada), conferidas só de memória. |
 | e22502 | Trata do "Auxílio Gás dos Brasileiros" (Lei 14.237/2021), hoje "Auxílio Gás do Povo", com modalidade de gratuidade (MP 1.313/2025, Lei 15.348/2026). A alternativa tida como errada (botijão gratuito) passou a existir. |
-| e23058 | Atribui ao art. 26, § 5º, da LDB a "preferência pelo espanhol"; esse parágrafo só prevê a língua inglesa a partir do 6º ano. A preferência pelo espanhol é do ensino médio (art. 35-A § 3º, outra premissa). |
+| e23058 | Atribui ao art. 26, § 5º, da LDB a "preferência pelo espanhol"; esse parágrafo só prevê a língua inglesa a partir do 6º ano. A preferência pelo espanhol é do ensino médio (art. 35-D, § 3º, outra premissa). |
 
 ## 5. Achados sem alteração (para o coordenador)
 
@@ -93,6 +99,7 @@ fonte primária. Isso vale também para jurisprudência (SV 13, Tema 6, 500 e 79
 - **2.477 questões** não foram lidas (sem número ou norma nos critérios de seleção): 262 de Direito Financeiro, 338 de
   AFO, 372 de Assistencial, 266 de Educacional, 321 de SUS, 376 de Ética, 180 de Controle Interno e 362 de Atualidades.
   Entre elas há questões conceituais que podem ter erro; não houve checagem de "uma única alternativa correta".
+- A lista completa dos ids não lidos, por matéria, está em [publico-nao-verificadas.json](publico-nao-verificadas.json).
 - Em Atualidades, as questões sobre fatos (eventos, acordos, geopolítica) não foram checadas.
 - Normas infralegais e manuais (Portaria 163/2001 além da modalidade 71, MCASP, PNAB, Calendário de Vacinação,
   Protocolos do MS, NOB/SUAS, Tipificação Nacional, ISO 31000, COSO) foram conferidos só de memória.
