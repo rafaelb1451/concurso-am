@@ -151,5 +151,12 @@
    "3": "sobre a parcela inicial do consumo mensal, até o limite fixado em lei, sem desconto sobre o que o excede"
   },
   "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para o consumo até 80 kWh/mês e de 0% para a parcela superior. Não há percentual único sobre toda a fatura, sazonalidade nem reembolso."
+ },
+ {
+  "id": "e22280",
+  "alt": {
+   "4": "a aquisição de títulos da dívida de emissão da União para aplicação de recursos próprios da instituição financeira"
+  },
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único não impede a instituição de adquirir, no mercado, títulos da dívida pública para atender investimento de clientes, ou títulos da União para aplicar recursos próprios."
  }
 ]

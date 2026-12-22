@@ -3366,6 +3366,18 @@
   "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para o consumo até 80 kWh/mês e de 0% para a parcela superior. Não há percentual único sobre toda a fatura, sazonalidade nem reembolso."
  },
  {
+  "hash": "ab578345eda5c52406d539ca4688fcbd",
+  "alternativas": [
+   "a concessão de empréstimos para custeio da folha de pessoal do ente controlador em situação de dificuldade fiscal",
+   "a abertura de crédito para pagamento de precatórios vencidos do ente controlador da instituição financeira estatal",
+   "a antecipação de receita orçamentária do ente controlador, por se tratar de operação de curto prazo no exercício",
+   "a concessão de garantias pela instituição estatal a operações de crédito contratadas pelo ente que a controla",
+   "a aquisição de títulos da dívida de emissão da União para aplicação de recursos próprios da instituição financeira"
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único não impede a instituição de adquirir, no mercado, títulos da dívida pública para atender investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

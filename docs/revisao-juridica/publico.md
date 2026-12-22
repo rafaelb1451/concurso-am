@@ -17,14 +17,14 @@ nunca foram alterados.
 | Direito Eleitoral | 120 | 120 (todas) | 0 |
 | Legislação Institucional (PM-AM) | 146 | 146 (todas) | 0 |
 | Direito Financeiro | 575 | 313 | 262 |
-| Administração Financeira e Orçamentária | 565 | 227 | 338 |
+| Administração Financeira e Orçamentária | 565 | 565 | 0 |
 | Direito Assistencial | 506 | 506 | 0 |
 | Legislação Educacional | 458 | 192 | 266 |
 | Legislação do SUS | 518 | 518 | 0 |
 | Ética Profissional | 497 | 497 | 0 |
 | Controle Interno e Auditoria | 239 | 239 | 0 |
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **3.132** | **1.228** |
+| **Total** | **4.360** | **3.470** | **890** |
 
 "Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
 alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
@@ -93,6 +93,7 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e18042 | Afirmava pagamento bimestral, periodicidade que a lei não traz mais. | Lei 14.237 (Lei 15.348/2026) |
 | e22499 | Limite de 50 kWh para indígenas e quilombolas passou a 80 kWh. | Lei 12.212, art. 2º, § 4º (Lei 15.235/2025) |
 | e22501 | Desconto progressivo por faixas (até 220 kWh) deixou de existir. | Lei 12.212, art. 1º (Lei 15.235/2025) |
+| e22280 | A exceção dizia "títulos da dívida pública para investimentos próprios"; para recursos próprios a lei só admite títulos da União. | LRF, art. 36, parágrafo único |
 
 ## 4. Desativações propostas (`desativar-jur-publico.json`)
 
@@ -106,6 +107,8 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e18043 | Enunciado afirma descontos progressivos por faixa de consumo na Tarifa Social. Desde a Lei 15.235/2025 são 100% até 80 kWh e 0% acima. |
 | e19186 | Pede a periodicidade do Auxílio Gás prevista em lei (gabarito bimestral). Após a Lei 15.348/2026 a Lei 14.237 não fixa periodicidade bimestral. |
 | e20290 | Enunciado pressupõe um segundo critério de baixa renda (renda familiar de até três salários mínimos). O Decreto 11.016/2022, art. 5º, II, só prevê meio salário mínimo per capita. |
+| e23326 | Apresenta como vigente o teto de serviços de terceiros do art. 72 da LRF, que valeu só até o término do terceiro exercício seguinte à lei. |
+| e26149 | Enunciado distingue a provisão por quem responde pelo programa; o critério usual é ser ou não o mesmo órgão, que o enunciado não informa (provisão ou destaque). |
 
 ## 5. Achados sem alteração (para o coordenador)
 
