@@ -3789,6 +3789,101 @@
   "correta": 1
  },
  {
+  "hash": "80af7d1071df1ff580f8c227b5a33c35",
+  "alternativas": [
+   "considera-se que recusou o consentimento, devendo o Estado pesquisador aguardar manifestação expressa e fundamentada do costeiro",
+   "perde o direito de impor condições ao projeto, mas o início da pesquisa continua dependente de autorização formal posterior",
+   "deve indenizar o Estado pesquisador pelos prejuízos da demora, ainda que o projeto jamais venha a ser executado",
+   "considera-se que consentiu tacitamente, podendo o projeto iniciar-se após o decurso dos prazos convencionais",
+   "transfere a decisão à Autoridade Internacional dos Fundos Marinhos, que autorizará ou negará a pesquisa em seu lugar"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 252 da UNCLOS prevê consentimento tácito: o Estado pesquisador pode iniciar o projeto seis meses após ter prestado as informações, salvo se, dentro de quatro meses do seu recebimento, o Estado costeiro tiver recusado o consentimento, apontado inexatidões ou pedido informação complementar, ou houver obrigações pendentes de projeto anterior."
+ },
+ {
+  "hash": "03c37a23fdd00f539177a811d3870798",
+  "alternativas": [
+   "confissão irrevogável de crime e renúncia ao direito de defesa em qualquer processo judicial futuro",
+   "autorização prévia do Congresso Nacional para cada acordo celebrado com instituição financeira",
+   "pagamento de multa em valor sempre superior ao máximo aplicável ao processo sancionador instaurado",
+   "confissão da infração e cooperação efetiva, plena e permanente na apuração, cessando o envolvimento no ilícito",
+   "extinção automática de processos penais relacionados aos mesmos fatos investigados pelo Banco Central"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 13.506/2017, art. 30: o acordo administrativo exige que o proponente confesse a infração, coopere plena e permanentemente com a apuração e cesse o envolvimento no ilícito. Não se trata de confissão de crime com renúncia à defesa, nem depende do Congresso ou extingue processos penais."
+ },
+ {
+  "hash": "189f89a1c175f57e96953078555f7d41",
+  "alternativas": [
+   "o bem permanece em nome da instituição financeira arrendadora durante todo o contrato, sendo transferido ao cliente apenas após o exercício da opção de compra.",
+   "o bem é registrado em nome do comprador desde o início, gravado com alienação fiduciária em favor do credor até a quitação.",
+   "não há qualquer garantia sobre o veículo, respondendo o devedor apenas com seu patrimônio geral em caso de inadimplemento das parcelas do financiamento.",
+   "o comprador fica proibido de utilizar o veículo até a quitação integral, devendo mantê-lo depositado em pátio credenciado pela instituição financeira credora.",
+   "a propriedade é compartilhada entre comprador e banco em condomínio, cabendo a cada um fração ideal proporcional ao valor já pago e ao saldo devedor restante."
+  ],
+  "correta": 1,
+  "explicacao": "No CDC com alienação fiduciária, o veículo é registrado em nome do comprador, com anotação do gravame; o credor detém a propriedade fiduciária (resolúvel) até a quitação e o devedor, a posse direta (CC, art. 1.361). No leasing, a arrendadora é dona do bem até a opção de compra."
+ },
+ {
+  "hash": "3a390e813f44c052fdfff5dfe0e93dad",
+  "alternativas": [
+   "é vedado, pois é proibida a variação das contraprestações pecuniárias em razão da idade para consumidores com mais de sessenta anos.",
+   "é válido, porque a cláusula de faixa etária foi livremente pactuada na contratação do plano, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
+   "é válido se o percentual estiver previsto em tabela registrada na agência reguladora.",
+   "é vedado apenas para planos contratados depois de o beneficiário completar sessenta anos.",
+   "depende de autorização do conselho de idosos do município de residência do beneficiário."
+  ],
+  "correta": 0,
+  "explicacao": "A Lei nº 10.741/2003, art. 15, § 3º, veda a discriminação do idoso nos planos de saúde pela cobrança de valores diferenciados em razão da idade; a Lei nº 9.656/1998 também limita a variação por faixa etária (art. 15). Cláusula contratual, tabela registrada ou data da contratação não afastam a proteção do Estatuto."
+ },
+ {
+  "hash": "fe1b413ea9e331a14a016b0ca6a2ccc7",
+  "alternativas": [
+   "é devida, porque o rol da ANS é taxativo e esgota todas as coberturas obrigatórias do plano, ainda que presentes os demais requisitos formais previstos na legislação pertinente.",
+   "é indevida, pois o rol é referência básica e a cobertura fora dele é devida quando preenchidos os requisitos legais, como eficácia comprovada.",
+   "é indevida apenas se o tratamento for de urgência ou emergência hospitalar imediata.",
+   "depende de inclusão prévia do procedimento no rol por resolução da agência reguladora.",
+   "é devida se o contrato foi celebrado antes da lei que tratou da cobertura fora do rol."
+  ],
+  "correta": 1,
+  "explicacao": "O rol da ANS é a referência básica, e a lei admite cobertura fora dele (Lei nº 9.656/1998, art. 10, §§ 12 e 13). O STF, na ADI 7.265 (2025), exige cumulativamente prescrição do profissional assistente, ausência de negativa expressa ou de análise pendente na ANS, falta de alternativa adequada no rol, comprovação científica de eficácia e segurança e registro na Anvisa. Por isso não vale a negativa automática, sem exame desses requisitos."
+ },
+ {
+  "hash": "bcf30233467eb6622f1a6e6028c4b39b",
+  "alternativas": [
+   "empresa pública, que distribui água tratada aos consumidores finais em todos os Municípios.",
+   "secretaria do Ministério do Meio Ambiente, sem autonomia administrativa e sem poder normativo.",
+   "sociedade de economia mista, que explora economicamente os rios de domínio dos Estados.",
+   "fundação privada, que fiscaliza a atuação dos Comitês de Bacia e aplica penalidades criminais, e a exploração direta dos serviços públicos de abastecimento nos municípios.",
+   "autarquia sob regime especial, que implementa a política de recursos hídricos e outorga o uso das águas da União."
+  ],
+  "correta": 4,
+  "explicacao": "A ANA é autarquia sob regime especial, hoje vinculada ao Ministério da Integração e do Desenvolvimento Regional (Lei nº 9.984/2000, art. 3º, na redação da Lei nº 14.600/2023). Implementa a Política Nacional de Recursos Hídricos, outorga o uso das águas de domínio da União e institui normas de referência para o saneamento."
+ },
+ {
+  "hash": "8e38bc29c33de2af629e2f04c1932cae",
+  "alternativas": [
+   "autorização para pescar em outro local, sem restrição de espécies e quantidades.",
+   "indenização paga pelo órgão ambiental, correspondente ao valor dos peixes não pescados.",
+   "crédito agrícola a juros zero, sem necessidade de registro como pescador.",
+   "isenção do imposto de renda sobre toda a renda anual, sem exigência de comprovação.",
+   "seguro-desemprego do pescador artesanal, durante o período de proibição."
+  ],
+  "correta": 4,
+  "explicacao": "O defeso é a paralisação temporária da pesca para proteger a reprodução. O pescador artesanal que atende aos requisitos da Lei nº 10.779/2003 recebe o seguro-desemprego (seguro-defeso), pago à conta do FAT (art. 5º); o requerimento é processado pelo Ministério do Trabalho e Emprego (art. 2º)."
+ },
+ {
+  "hash": "a329d5e87cfb7f07321587fb2d73b6ed",
+  "alternativas": [
+   "não comete crime se a lavra for realizada em terras de domínio da União.",
+   "só comete crime se houver uso de mercúrio ou outra substância tóxica na lavra.",
+   "pratica o crime de usurpação de bem da União, que absorve o delito ambiental.",
+   "comete o crime de executar lavra de minérios sem a competente autorização.",
+   "pratica mera infração administrativa, apenas com multa e embargo da lavra."
+  ],
+  "correta": 3
+ },
+ {
   "hash": "fd752d3fd008bb23fbe47b30ee18f154",
   "alternativas": [
    "morte, reclusão, detenção, prisão e impedimento",
@@ -9814,6 +9909,106 @@
  },
  {
   "hash": "0451ced6f8531e837b895587217a8e62",
+  "ativa": false
+ },
+ {
+  "hash": "9774f628aaf00a858e301b2aa926be90",
+  "ativa": false
+ },
+ {
+  "hash": "fc5f195b543daf2505df495912dd7c9a",
+  "ativa": false
+ },
+ {
+  "hash": "2f0d7af7ab16abaa69744bd4814ece00",
+  "ativa": false
+ },
+ {
+  "hash": "84dc872a771f1b9333b585a0e268f959",
+  "ativa": false
+ },
+ {
+  "hash": "976efd6dbce51e8f78326ddb586315ea",
+  "ativa": false
+ },
+ {
+  "hash": "17362f8fa612877d991c5bd3da0723ac",
+  "ativa": false
+ },
+ {
+  "hash": "365cf9d273ad6567d6aef1c70273432e",
+  "ativa": false
+ },
+ {
+  "hash": "308301bd238c65aef2b5fc3953f453ef",
+  "ativa": false
+ },
+ {
+  "hash": "8aacfffa5a5794a7be2b8d3087f2704d",
+  "ativa": false
+ },
+ {
+  "hash": "b02b2ec36989cc61701271132c7064d1",
+  "ativa": false
+ },
+ {
+  "hash": "44170b90457186c1b6e42b6b6e7cc5b9",
+  "ativa": false
+ },
+ {
+  "hash": "46741e8b3111351a587ffdc5f35c00c4",
+  "ativa": false
+ },
+ {
+  "hash": "861e56bea7bbaac8b113b03ed946c506",
+  "ativa": false
+ },
+ {
+  "hash": "0a12ff4ff394093371275d7dbcd5b3de",
+  "ativa": false
+ },
+ {
+  "hash": "b694d43052b4da397dd91e4ec723e326",
+  "ativa": false
+ },
+ {
+  "hash": "a199ababb216c7ada66b06112c954d32",
+  "ativa": false
+ },
+ {
+  "hash": "9d8fdb7de03cbfd89895848cfcead99f",
+  "ativa": false
+ },
+ {
+  "hash": "0c49a278c507bdcb18e3b89c7b5816a1",
+  "ativa": false
+ },
+ {
+  "hash": "dbcf95309209d0f18648336c4dba640f",
+  "ativa": false
+ },
+ {
+  "hash": "d2de80d8b575da861d56d4b97779bfa2",
+  "ativa": false
+ },
+ {
+  "hash": "95b5f176e6288cd600831e32e28df519",
+  "ativa": false
+ },
+ {
+  "hash": "8d95a73271a8bf5c2a680317a47eea4f",
+  "ativa": false
+ },
+ {
+  "hash": "432e65ee180d4dd4d8b3b44380c6e426",
+  "ativa": false
+ },
+ {
+  "hash": "61c709dc8882b2dcfa61279ef1df28dd",
+  "ativa": false
+ },
+ {
+  "hash": "a2768b115bdf8d4facdfdfd140d4c5c4",
   "ativa": false
  },
  {
