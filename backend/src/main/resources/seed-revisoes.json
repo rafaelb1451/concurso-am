@@ -3078,6 +3078,1988 @@
   "enunciado": "Em 01/12/X0, uma sociedade empresária adquiriu ações de emissão própria para mantê-las em tesouraria por R$100.000. Na aquisição, incorreu em custos de transação de R$15.000. Assinale a opção que indica a contabilização da aquisição pela sociedade empresária."
  },
  {
+  "hash": "36e1d779f64200e35a5c721696993827",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": 0,
+  "explicacao": "Item certo. Art. 14, parágrafo único, da Lei 15.352/2026: a estrutura do Decreto 10.474/2020 foi mantida até a edição do novo ato. O item retrata a regra da lei; o ato já foi editado (Decreto 12.881, de 18/03/2026), que aprovou a nova Estrutura Regimental da ANPD e revogou o Decreto 10.474/2020."
+ },
+ {
+  "hash": "ff8ff3bb36647a199866e17a26bad7dd",
+  "alternativas": [
+   "prisão imediata de dirigentes sindicais, como sanção penal automática prevista na lei de greve para ausência de aviso prévio a usuários de serviço essencial paralisado",
+   "é irrelevante, pois direito de greve dispensa qualquer comunicação prévia ao empregador",
+   "compromete a regularidade do movimento e pode fundamentar abusividade da greve",
+   "gera prisão imediata dos dirigentes sindicais",
+   "autoriza dispensa por justa causa de todos os grevistas"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 7.783/1989: o aviso prévio ao empregador é de 48 horas (art. 3º, parágrafo único); nas atividades essenciais, a comunicação ao empregador e aos usuários deve ocorrer com antecedência mínima de 72 horas (art. 13). A falta do aviso compromete a regularidade do movimento e pode fundamentar a abusividade (arts. 3º, 4º e 14); não há prisão automática nem justa causa de todos os grevistas."
+ },
+ {
+  "hash": "b2dedb48f8792c674377bd9807436d2f",
+  "alternativas": [
+   "No prazo de dois anos.",
+   "No prazo de dez anos.",
+   "Sem prazo definido.",
+   "Em até 30 dias.",
+   "Apenas após aprovação do Congresso Nacional."
+  ],
+  "correta": 0,
+  "explicacao": "O prazo de dois anos não está na CF: o art. 184, § 2º, só diz que o decreto declaratório autoriza a União a propor a ação. O prazo decadencial de dois anos, contado da publicação do decreto, está na LC 76/1993, art. 3º. Passado esse prazo sem ajuizamento, o decreto caduca e só pode ser renovado após um ano."
+ },
+ {
+  "hash": "7e5a0b70dd4b02c899ab51649ffb5d47",
+  "alternativas": [
+   "Indisponíveis.",
+   "Livremente alienáveis a particulares.",
+   "Usucapíveis em cinco anos.",
+   "Destinadas obrigatoriamente à mineração.",
+   "Transferíveis sem lei aos municípios."
+  ],
+  "correta": 0,
+  "explicacao": "Terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º; o art. 188 trata das terras públicas e da reforma agrária). Indisponíveis, não podem ser alienadas, nem usucapidas (art. 191, parágrafo único)."
+ },
+ {
+  "hash": "70fb2580f793fcb7405208c89333aa48",
+  "alternativas": [
+   "bem dos Estados fronteiriços, de livre disposição por eles.",
+   "área de propriedade privada sem qualquer restrição legal.",
+   "área fundamental à defesa do território nacional, regulada em lei.",
+   "território sob administração das Forças Armadas, sem lei específica.",
+   "zona de livre comércio isenta de fiscalização fundiária."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 20, § 2º: a faixa de fronteira, de até 150 km de largura ao longo das fronteiras terrestres, é fundamental para a defesa do território nacional, e sua ocupação e utilização são reguladas em lei (Lei 6.634/1979). A faixa não é, como um todo, bem da União: o art. 20, II, só atribui à União as terras devolutas indispensáveis à defesa das fronteiras. Há propriedade privada na faixa, sujeita a restrições legais."
+ },
+ {
+  "hash": "ad1a7704340153c9b95f80cc2bba053d",
+  "alternativas": [
+   "novas enfiteuses podem ser constituídas livremente por escritura pública .",
+   "todas as enfiteuses existentes foram extintas sem indenização.",
+   "a enfiteuse é o regime padrão dos assentamentos de reforma agrária.",
+   "o laudêmio é devido em dobro nas transmissões de bens aforados.",
+   "novas enfiteuses são vedadas; as existentes subsistem, sem laudêmio sobre construções"
+  ],
+  "correta": 4,
+  "explicacao": "CC, art. 2.038: ficam proibidas a constituição de enfiteuses e subenfiteuses; as existentes subsistem, regendo-se pelo CC/1916, até sua extinção. Nos aforamentos existentes é vedado cobrar laudêmio ou prestação análoga nas transmissões de bem aforado sobre o valor das construções ou plantações (§ 1º, I). Os terrenos de marinha seguem lei especial (§ 2º). Assentamentos de reforma agrária usam título de domínio ou concessão de uso, não enfiteuse."
+ },
+ {
+  "hash": "b0073719867d7fb89e29cfd214105162",
+  "alternativas": [
+   "desapropriadas com indenização prévia e justa em dinheiro.",
+   "apenas multadas, mantida a propriedade com o infrator.",
+   "expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização ao proprietário e sem prejuízo de outras sanções legais.",
+   "arrendadas compulsoriamente a cooperativas de produtores.",
+   "revertidas ao Município para construção de equipamentos públicos , ressalvadas as hipóteses excepcionais previstas na legislação vigente sobre a matéria , sem prejuízo das regras especiais aplicáveis às situações excepcionais previstas em lei."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 243, com a redação da EC 81/2014: as propriedades rurais e urbanas onde forem localizadas culturas ilegais de plantas psicotrópicas ou a exploração de trabalho escravo são expropriadas e destinadas à reforma agrária e a programas de habitação popular, sem qualquer indenização e sem prejuízo de outras sanções. A destinação a \"assentamento de colonos para cultivo de produtos alimentícios e medicamentosos\" era a redação anterior à EC 81/2014."
+ },
+ {
+  "hash": "ed542cd6191bdac63e5b08ade90a587b",
+  "alternativas": [
+   "2 anos contados da publicação do decreto declaratório.",
+   "5 anos contados da vistoria prévia, prazo idêntico ao da desapropriação por utilidade pública em geral.",
+   "6 meses contados da notificação do proprietário, vedada qualquer prorrogação administrativa do decreto.",
+   "10 anos contados do registro imobiliário, período equivalente ao da inegociabilidade do título do assentado.",
+   "prazo indeterminado, pois decreto de interesse social para reforma agrária nunca perde eficácia pelo decurso do tempo."
+  ],
+  "correta": 0,
+  "explicacao": "A ação de desapropriação para reforma agrária deve ser proposta em até 2 anos contados da publicação do decreto declaratório (LC 76/1993, art. 3º); passado o prazo, o decreto caduca. Não se confunde com os prazos da desapropriação por utilidade pública nem com a inegociabilidade do título (10 anos, CF, art. 189)."
+ },
+ {
+  "hash": "ed39561b194951dd2eafd3e6a552fe0d",
+  "alternativas": [
+   "autorização exclusiva do município fronteiriço, sem qualquer participação de órgão federal de defesa ou segurança.",
+   "aprovação da assembleia legislativa estadual, competente para dispor sobre segurança nacional em área de fronteira.",
+   "licença ambiental simplificada apenas, dispensado exame de questões de defesa e de ocupação estrangeira.",
+   "registro em cartório de imóveis somente, formalidade suficiente para qualquer atividade na faixa de fronteira.",
+   "assentimento prévio do Conselho de Defesa Nacional, por serem consideradas de segurança nacional."
+  ],
+  "correta": 4,
+  "explicacao": "Na faixa de fronteira (CF, art. 20, § 2º), de até 150 km, a Lei 6.634/1979 submete certos atos e atividades ao assentimento prévio do Conselho de Defesa Nacional (antigo Conselho de Segurança Nacional; cf. CF, art. 91, § 1º, III)."
+ },
+ {
+  "hash": "68b330dcbbc9fd6bdf70e602847d21b9",
+  "alternativas": [
+   "título de domínio pleno e imediato, livremente negociável no mercado desde a assinatura do termo de assentamento pelo beneficiário.",
+   "escritura pública de compra e venda lavrada em cartório, com financiamento bancário comum e garantia hipotecária do lote recebido.",
+   "contrato de concessão de uso (CCU), podendo depois obter título de domínio ou concessão de direito real de uso, cumpridas as condições legais.",
+   "autorização precária verbal do INCRA, sem instrumento formal, até que o assentamento seja emancipado pela administração pública federal.",
+   "contrato de arrendamento rural com o INCRA, regido pelo Estatuto da Terra e com preço anual equivalente a percentual do valor do lote."
+  ],
+  "correta": 2,
+  "explicacao": "O assentado recebe inicialmente o contrato de concessão de uso (CCU) e, cumpridas as condições, o título de domínio ou a CDRU, inegociáveis por dez anos (Lei 8.629/1993, art. 18, § 1º; CF, art. 189)."
+ },
+ {
+  "hash": "476e34c7d5dbe3203e59c8466579cdb2",
+  "alternativas": [
+   "50% do valor de mercado do imóvel, percentual mínimo exigido para garantir remuneração adequada ao proprietário arrendador.",
+   "30% da produção obtida pelo arrendatário, forma obrigatória de pagamento prevista para todos os contratos de arrendamento rural.",
+   "15% do valor cadastral do imóvel, incluídas as benfeitorias que integrem o contrato.",
+   "100% do valor cadastral do imóvel por ano de contrato, limite destinado a estimular a oferta de terras para arrendamento.",
+   "qualquer valor livremente pactuado, pois o Estatuto da Terra não impõe teto ao preço do arrendamento rural entre particulares."
+  ],
+  "correta": 2,
+  "explicacao": "A retribuição do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), salvo exceção legal para glebas de exploração intensiva de alto rendimento."
+ },
+ {
+  "hash": "ab23b5f1e95226def8d8924f3ef205c0",
+  "alternativas": [
+   "propriedade dos Estados fronteiriços, sem restrições",
+   "área de livre ocupação por estrangeiros residentes",
+   "zona franca isenta de fiscalização federal permanente",
+   "propriedade dos Municípios limítrofes com outros países",
+   "área essencial à defesa nacional, com restrições legais de uso"
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 20, § 2º: a faixa de fronteira, de até 150 km, é fundamental para a defesa do território nacional e sua ocupação e utilização são reguladas em lei (Lei 6.634/1979), com restrições como o assentimento prévio do Conselho de Defesa Nacional para concessões e alienações de terras. A faixa não é, como um todo, bem da União: só o são as terras devolutas indispensáveis à defesa das fronteiras (art. 20, II)."
+ },
+ {
+  "hash": "18afb1b8160534ebc19bcae873e9ecc9",
+  "alternativas": [
+   "dois anos para exploração de lavoura permanente",
+   "dez anos para qualquer tipo de exploração rural",
+   "cinco anos para exploração de lavoura permanente ou de pecuária de grande porte.",
+   "um ano para pecuária de pequeno e médio porte",
+   "quatro anos para atividades florestais comerciais, ainda que presentes os demais requisitos exigidos para a hipótese"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b9724fea0d0d03ac7e3c0608bd6c029a",
+  "alternativas": [
+   "livre, podendo ser vendidas a particulares sem restrições, de acordo com o entendimento consolidado sobre a matéria em exame",
+   "compatível com essa finalidade, vedada sua alienação para outros fins",
+   "exclusivamente urbana, para expansão das cidades",
+   "reservada à instalação de indústrias de grande porte",
+   "destinada a loteamentos privados de alto padrão"
+  ],
+  "correta": 1,
+  "explicacao": "As terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º), e a destinação das terras públicas e devolutas é compatibilizada com a política agrícola e o plano nacional de reforma agrária (art. 188, caput). Alienações acima de 2.500 ha dependem de aprovação do Congresso (art. 188, § 1º)."
+ },
+ {
+  "hash": "8625243b045bb5c0a021475634feda9d",
+  "alternativas": [
+   "no prazo de cinco anos, contado da vistoria prévia realizada no imóvel a ser desapropriado, segundo a orientação predominante adotada para hipóteses dessa natureza",
+   "a qualquer tempo, pois o decreto expropriatório não está sujeito a prazo de caducidade",
+   "no prazo de dois anos, contado da publicação do decreto expropriatório, sob pena de caducidade",
+   "no prazo de cento e oitenta dias, contado da notificação pessoal do proprietário do imóvel",
+   "somente após o pagamento integral da indenização, em dinheiro, ao proprietário expropriado"
+  ],
+  "correta": 2,
+  "explicacao": "LC 76/1993, art. 3º: a ação de desapropriação deve ser proposta no prazo de dois anos contados da publicação do decreto declaratório, sob pena de caducidade. A CF (art. 184, § 2º) apenas diz que o decreto autoriza a União a propor a ação; a indenização é prévia, por depósito e títulos da dívida agrária."
+ },
+ {
+  "hash": "9cf7ffbeaf7cb914342bf786a8e139da",
+  "alternativas": [
+   "cinquenta por cento do valor de mercado do imóvel, apurado por avaliação judicial prévia à celebração",
+   "trinta por cento da produção obtida pelo arrendatário, qualquer que seja a cultura explorada no imóvel, de acordo com a regulamentação vigente sobre o tema aqui tratado",
+   "valor livremente ajustado pelas partes, sem qualquer limite legal, por força da autonomia da vontade",
+   "quinze por cento do valor cadastral do imóvel, incluídas as benfeitorias, ressalvadas hipóteses legais específicas",
+   "dez por cento do valor da terra nua, vedada a inclusão de benfeitorias no cálculo do preço máximo"
+  ],
+  "correta": 3,
+  "explicacao": "O preço do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), com regras próprias para glebas selecionadas de exploração intensiva de alto rendimento."
+ },
+ {
+  "hash": "b11931db71ad6649df3e83de8bd7ac5b",
+  "alternativas": [
+   "um ano, correspondente a uma safra.",
+   "dez anos, prazo mínimo de qualquer arrendamento rural.",
+   "três anos, por se tratar de lavoura temporária.",
+   "sete anos, prazo mínimo de toda exploração agrícola.",
+   "cinco anos, por se tratar de cultura de grande porte."
+  ],
+  "correta": 2,
+  "explicacao": "Pelo regulamento dos contratos agrários (Decreto 59.566/1966, art. 13), o arrendamento de lavoura temporária ou de pecuária de pequeno e médio porte tem prazo mínimo de três anos (cinco anos para lavoura permanente e pecuária de grande porte; sete para exploração florestal). Sem prazo ajustado, presume-se o prazo mínimo legal."
+ },
+ {
+  "hash": "2554f7ca1217b6e4d7ff33b7f8de7535",
+  "alternativas": [
+   "um ano, contado da data de emissão do cheque devolvido por insuficiência de fundos na conta do emitente",
+   "cinco anos, prazo geral de prescrição das pretensões de cobrança de dívidas líquidas constantes de instrumento público",
+   "três anos, contados da data do protesto do cheque por falta de pagamento lavrado perante o tabelião competente",
+   "dois anos, contados do dia em que se consumar a prescrição da ação de execução do cheque",
+   "dez anos, prazo correspondente à prescrição geral prevista no Código Civil para pretensões sem prazo específico"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 7.357/1985: a ação de execução do cheque prescreve em seis meses, contados da expiração do prazo de apresentação (art. 59); a ação de enriquecimento sem causa (locupletamento) prescreve em dois anos, contados do dia em que se consumar a prescrição da execução (art. 61). Os demais prazos não são os da Lei do Cheque."
+ },
+ {
+  "hash": "ba733471f384376b4b804d2d58229e2d",
+  "alternativas": [
+   "dois anos, como a convenção coletiva de trabalho.",
+   "um ano, renovável automaticamente por igual período.",
+   "quatro anos.",
+   "seis meses, contados da data-base da categoria profissional.",
+   "dez anos, para garantir estabilidade às relações coletivas."
+  ],
+  "correta": 2,
+  "explicacao": "CLT, art. 868, parágrafo único: o tribunal fixa o prazo de vigência da sentença normativa, que não pode ser superior a quatro anos. O limite de dois anos é o da convenção e do acordo coletivo (art. 614, § 3º)."
+ },
+ {
+  "hash": "c336636a7ea27d397cbbb1d2bd7002d4",
+  "alternativas": [
+   "a aposentadoria, transformando mandato temporário em estabilidade definitiva e vitalícia no emprego ocupado pelo trabalhador eleito",
+   "dois anos após o final do mandato, período de garantia de emprego previsto para cipeiro eleito em comissão interna de prevenção de acidentes constituída no estabelecimento empresarial empregador",
+   "o final do mandato, sem projeção, ainda que dispensado no dia seguinte ao encerramento por represália",
+   "um ano após o final do mandato exercido na comissão interna de prevenção",
+   "cinco anos após o mandato, como compensação pelos riscos assumidos na fiscalização das condições de segurança e saúde"
+  ],
+  "correta": 3,
+  "explicacao": "CF, ADCT, art. 10, II, a, e CLT, art. 165 (Súmula 339 do TST): o empregado eleito para cargo de direção da CIPA tem garantia contra dispensa arbitrária ou sem justa causa desde o registro da candidatura até um ano após o final do mandato. A finalidade da comissão é a prevenção de acidentes e doenças do trabalho."
+ },
+ {
+  "hash": "101a4af2dc1fdbb79f010a5ad44d5aaf",
+  "alternativas": [
+   "diretamente pelos empregados interessados, reunidos em comissão eleita no local de trabalho, sem qualquer participação de entidade sindical de grau superior da categoria profissional.",
+   "pelas federações correspondentes e, na falta destas, pelas confederações respectivas, no âmbito de sua representação, observadas as formalidades legais para a negociação coletiva.",
+   "pelo Ministério Público do Trabalho, na qualidade de substituto processual da categoria inorganizada, com poderes para pactuar condições de trabalho em nome dos trabalhadores abrangidos.",
+   "pela Justiça do Trabalho, mediante sentença normativa proferida de ofício, sempre que constatar a inexistência de sindicato representativo em determinada base territorial municipal.",
+   "pelas centrais sindicais de trabalhadores, que assumem, nessa hipótese, a representação legal da categoria para todos os fins de negociação coletiva e de celebração de normas coletivas."
+  ],
+  "correta": 1,
+  "explicacao": "CLT, art. 611, § 2º: as federações e, na falta delas, as confederações representativas de categorias econômicas ou profissionais podem celebrar convenções coletivas para as categorias a elas vinculadas e inorganizadas em sindicatos. O art. 617 trata do procedimento do acordo coletivo quando o sindicato se recusa a negociar. Empregados reunidos, MPT, Justiça do Trabalho e centrais não celebram convenção nesse caso."
+ },
+ {
+  "hash": "81344a0afc50ddd288fa01a639c5c401",
+  "alternativas": [
+   "imediatamente após a assinatura pelas partes, independentemente de depósito ou registro, ainda que o instrumento preveja expressamente data posterior para o início de sua vigência.",
+   "somente após a homologação do instrumento pela Justiça do Trabalho, em procedimento de jurisdição voluntária destinado a verificar a legalidade de todas as cláusulas econômicas pactuadas.",
+   "trinta dias após a publicação do extrato do instrumento em jornal de grande circulação da base territorial do sindicato, requisito indispensável para a eficácia perante terceiros interessados.",
+   "apenas no exercício financeiro seguinte ao da assinatura, para permitir o planejamento orçamentário das empresas abrangidas e a adequação de suas folhas de pagamento às novas condições.",
+   "três dias após a data da entrega do instrumento para depósito e registro."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "6e1a241f91d30521e441f292242379ac",
+  "alternativas": [
+   "é válida se aprovada em assembleia com participação majoritária de trabalhadoras da categoria.",
+   "é válida enquanto durar a convenção, por prevalecer o negociado sobre o legislado.",
+   "é nula, pois norma coletiva não pode suprimir a proibição de discriminação salarial por sexo.",
+   "só é nula se houver reclamação individual de empregada prejudicada pela cláusula coletiva.",
+   "pode ser mantida se a empresa conceder outro benefício compensatório às trabalhadoras."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 7º, XXX, proíbe diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo. Por ser garantia constitucional, a norma coletiva não pode afastá-la; a CLT, art. 611-B, XXX, também veda suprimir a proteção do art. 373-A, que proíbe considerar o sexo como variável determinante de remuneração."
+ },
+ {
+  "hash": "7d3db93fe408464d9eaf8ac0a72b3a63",
+  "alternativas": [
+   "pode ser mantida mediante compensação financeira mensal paga às empregadas lactantes.",
+   "é nula, pois a proteção à maternidade está entre os direitos indisponíveis do art. 611-B.",
+   "depende apenas de aprovação em assembleia das trabalhadoras da categoria profissional.",
+   "é válida se a empresa mantiver creche no local de trabalho para os filhos das empregadas.",
+   "só é válida após o sexto mês de vida da criança, quando cessa a proteção legal expressa."
+  ],
+  "correta": 1,
+  "explicacao": "CLT, art. 611-B, XXX: não pode ser suprimida ou reduzida por norma coletiva a proteção prevista nos arts. 373-A, 390, 392, 392-A, 394, 394-A, 395, 396 e 400 da CLT, entre elas os intervalos para amamentação do art. 396. O inciso XIII trata da licença-maternidade de 120 dias."
+ },
+ {
+  "hash": "3ff3dfb8dd1a1a78c8858bba98cf1e49",
+  "alternativas": [
+   "é nula, pois disposição de contrato individual que contrarie normas de convenção ou acordo coletivo de trabalho é considerada nula de pleno direito.",
+   "é válida, porque a vontade individual do empregado prevalece sobre a norma coletiva.",
+   "é válida se o empregado receber outros benefícios que compensem o piso salarial menor, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
+   "depende de impugnação pelo sindicato em até trinta dias da assinatura do contrato.",
+   "só é nula se o salário ficar abaixo do salário mínimo nacional vigente no país."
+  ],
+  "correta": 0,
+  "explicacao": "CLT, art. 619: nenhuma disposição de contrato individual de trabalho que contrarie normas de convenção ou acordo coletivo pode prevalecer na execução do contrato, sendo nula de pleno direito (o art. 622 trata da multa pelas condições contrárias). A concordância do empregado não convalida a cláusula."
+ },
+ {
+  "hash": "7a5514afaede67536f7eb122e54742bd",
+  "alternativas": [
+   "recurso ordinário para o Tribunal Superior do Trabalho, no prazo de oito dias, contra decisão definitiva em dissídio coletivo.",
+   "recurso de revista, por se tratar de decisão de tribunal regional em matéria trabalhista, de acordo com as regras próprias do instituto jurídico em exame no caso concreto.",
+   "agravo de instrumento, dirigido ao próprio tribunal regional que proferiu a decisão.",
+   "recurso extraordinário direto ao Supremo Tribunal Federal, sem passagem pelo TST.",
+   "embargos de declaração apenas, vedado qualquer recurso contra sentença normativa."
+  ],
+  "correta": 0,
+  "explicacao": "CLT, art. 895, II: cabe recurso ordinário ao TST, em oito dias, das decisões definitivas ou terminativas dos Tribunais Regionais em processos de sua competência originária, inclusive nos dissídios coletivos. Recurso de revista é para dissídios individuais; não há recurso extraordinário direto."
+ },
+ {
+  "hash": "02a088145976591c094ed991f96833fc",
+  "alternativas": [
+   "a greve é juridicamente impossível, pois só sindicato pode deflagrar movimento paredista, ainda que presentes os demais requisitos formais previstos na legislação pertinente.",
+   "a assembleia geral dos trabalhadores interessados deliberará sobre a paralisação e constituirá comissão de negociação para representar a categoria.",
+   "os trabalhadores devem pedir autorização ao Ministério do Trabalho para entrar em greve.",
+   "a decisão cabe apenas aos empregados mais antigos da empresa, sem assembleia geral.",
+   "a comissão de negociação é nomeada pelo empregador entre os empregados da empresa."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 7.783/1989, art. 4º, § 2º: na falta de entidade sindical, a assembleia geral dos trabalhadores interessados deliberará sobre a paralisação, constituindo comissão de negociação (e o art. 5º atribui a essa comissão a representação nas negociações e perante a Justiça do Trabalho). O art. 3º, parágrafo único, trata do aviso de 48 horas ao empregador."
+ },
+ {
+  "hash": "a89f61dce7006917d10d332a9c445e35",
+  "alternativas": [
+   "a associação autora sempre antecipa custas e honorários periciais, como nas ações comuns",
+   "o Ministério Público, vencido, é condenado em honorários advocatícios em favor do réu, salvo má-fé, sem que caiba ao intérprete qualquer margem de ponderação ou flexibilização, por força de disposição expressa e cogente, insuscetível de afastamento pelas partes",
+   "não haverá adiantamento de custas, emolumentos, honorários periciais ou outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé",
+   "o réu vencido nunca paga honorários, por se tratar de ação de interesse público",
+   "a isenção de custas alcança apenas o Ministério Público, não as associações legitimadas"
+  ],
+  "correta": 2,
+  "explicacao": "Lei 7.347/1985, art. 18: na ação civil pública não há adiantamento de custas, emolumentos, honorários periciais e outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé (e, na litigância de má-fé, o art. 17 impõe à associação e aos diretores responsáveis honorários e o décuplo das custas, sem prejuízo da responsabilidade por perdas e danos). A isenção não se limita ao Ministério Público: alcança também a associação autora."
+ },
+ {
+  "hash": "94a6b3342cc7690022b8ba6fc7fd39c2",
+  "alternativas": [
+   "restrito a danos ambientais e consumeristas, excluídos patrimônio histórico",
+   "exemplificativo, admitindo proteção de outros interesses difusos ou coletivos lesados",
+   "restrito às hipóteses de dano ao erário",
+   "aplicável apenas a interesses individuais homogêneos, sem alcance sobre direitos difusos ou coletivos em sentido estrito tutelados pelo ordenamento jurídico brasileiro contemporâneo em ações civis públicas propostas por legitimados concorrentes previstos em lei especial vigente",
+   "taxativo e fechado, vedada ACP para qualquer interesse não enumerado expressamente nos incisos do art. 1º da lei da ação"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c847584d7bebb71bd8677de2d23a7850",
+  "alternativas": [
+   "locação de imóvel urbano.",
+   "plano de saúde.",
+   "concessão de benefício previdenciário público.",
+   "compra e venda entre empresários para revenda.",
+   "trabalho com carteira assinada."
+  ],
+  "correta": 1,
+  "explicacao": "STJ, Súmula 608: aplica-se o Código de Defesa do Consumidor aos contratos de plano de saúde, salvo os administrados por entidades de autogestão (a Súmula 469, que tinha redação mais ampla, foi cancelada em 2018)."
+ },
+ {
+  "hash": "b846398177192d8dd164dfb80f97c4b9",
+  "alternativas": [
+   "contrate mais de uma apólice para o mesmo bem junto a seguradoras diferentes",
+   "transfira à seguradora os direitos contra o terceiro causador do dano indenizado, segundo a regra geral prevista para operações e atos dessa espécie no ordenamento",
+   "seja indenizado quando o sinistro decorrer de caso fortuito ou força maior",
+   "receba a indenização em dinheiro, devendo sempre aceitar a reparação do bem",
+   "receba indenização superior ao prejuízo efetivamente sofrido e ao interesse segurado"
+  ],
+  "correta": 4,
+  "explicacao": "Princípio indenitário: nos seguros de dano, os valores da garantia e da indenização não podem superar o valor do interesse segurado, ressalvadas as exceções legais (Lei 15.040/2024, art. 89; o CC, arts. 757 a 802, foi revogado por essa lei)."
+ },
+ {
+  "hash": "dae378fa164b5276b4f375bac47c95df",
+  "alternativas": [
+   "na propriedade do bem segurado, que passa definitivamente ao patrimônio da seguradora",
+   "nos direitos do segurado contra o terceiro causador do dano, até o valor indenizado",
+   "no contrato de trabalho do segurado, assumindo suas obrigações perante o empregador",
+   "em todos os créditos do segurado, mesmo sem relação com o sinistro indenizado",
+   "no direito de cancelar apólices de terceiros envolvidos no mesmo sinistro ocorrido"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 15.040/2024, art. 94: a seguradora sub-roga-se nos direitos do segurado pelas indenizações pagas nos seguros de dano, sendo ineficaz ato do segurado que diminua ou extinga a sub-rogação. A lei revogou os dispositivos do Código Civil sobre seguro."
+ },
+ {
+  "hash": "b61e81188603b33ae83d428da657403b",
+  "alternativas": [
+   "integra o espólio e responde prioritariamente pelas dívidas deixadas pelo segurado falecido",
+   "não responde pelas dívidas do segurado nem é considerado herança para todos os efeitos legais",
+   "só pode ser pago aos herdeiros necessários, vedada a indicação de outros beneficiários",
+   "é limitado ao prejuízo econômico comprovado pelos beneficiários com a morte do segurado",
+   "pode ser penhorado por credores do segurado ainda em vida, por ser direito patrimonial seu"
+  ],
+  "correta": 1,
+  "explicacao": "O capital segurado devido em razão de morte não é considerado herança para nenhum efeito (Lei 15.040/2024, art. 116, que sucedeu o art. 794 do CC) e é impenhorável (CPC, art. 833, VI)."
+ },
+ {
+  "hash": "7ca1fda54e5d3e048954ba76ffbaa199",
+  "alternativas": [
+   "a absoluta paridade de informações, vedada a contratação com base em declarações unilaterais.",
+   "a máxima reserva sobre o objeto, sendo lícito ao segurado ocultar fatos relevantes ao risco coberto, ainda que isso influa na aceitação da proposta ou na taxa do prêmio.",
+   "a mera observância das cláusulas gerais, dispensados os deveres de informação entre as partes.",
+   "a boa-fé apenas na fase de execução, ficando livre a conduta das partes na fase de formação.",
+   "a mais estrita boa-fé e veracidade, tanto a respeito do objeto como das circunstâncias e declarações a ele concernentes."
+  ],
+  "correta": 4,
+  "explicacao": "No contrato de seguro, a boa-fé rege a formação e a execução: os intervenientes devem agir com lealdade e boa-fé e prestar informações completas e verídicas (Lei 15.040/2024, arts. 37 e 56). A lei revogou os arts. 757 a 802 do Código Civil, cuja redação do art. 765 falava na \"mais estrita boa-fé e veracidade\"."
+ },
+ {
+  "hash": "2997057221875bbdeb46b037bf27922d",
+  "alternativas": [
+   "a usucapião especial individual, pois cada família deve identificar exatamente seu lote ocupado.",
+   "a desapropriação por interesse social, com indenização prévia em dinheiro ao proprietário.",
+   "a usucapião coletiva, pois há posse sem oposição há mais de cinco anos e menos de 250 m² por possuidor.",
+   "a concessão de direito real de uso, vedada qualquer aquisição de propriedade pela comunidade.",
+   "nenhum, porque ocupação coletiva de área urbana jamais gera aquisição de propriedade."
+  ],
+  "correta": 2,
+  "explicacao": "Lei 10.257/2001, art. 10, com a redação da Lei 13.465/2017: os núcleos urbanos informais existentes sem oposição há mais de cinco anos, cuja área total dividida pelo número de possuidores seja inferior a 250 m² por possuidor, podem ser usucapidos coletivamente, desde que os possuidores não sejam proprietários de outro imóvel urbano ou rural. A redação anterior falava em área superior a 250 m² ocupada por população de baixa renda."
+ },
+ {
+  "hash": "84ee0c89bc7b9e22e651eeb0fe87f8b5",
+  "alternativas": [
+   "democracia interna e à liberdade de organização sindical dos trabalhadores filiados",
+   "intervenção do Ministério do Trabalho para prorrogar mandatos",
+   "nomeação de dirigentes pelo empregador majoritário, quando a assembleia não alcançar quórum para eleição de nova diretoria sindical da categoria",
+   "perpetuidade de dirigentes fundadores, direito adquirido reconhecido a quem constituiu originalmente entidade sindical da categoria profissional local ainda que sem realização",
+   "alternância obrigatória entre sindicatos da mesma base"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "5380917e245aba4f0c0e8f37b6f87d4c",
+  "alternativas": [
+   "perda automática do mandato, sem qualquer apuração",
+   "deliberação da assembleia geral, instância soberana da entidade sindical constituída",
+   "nomeação imediata de substituto pelo Ministério do Trabalho, afastada assembleia geral da escolha de novos dirigentes da entidade representativa da categoria profissional correspondente à base territorial onde atua o sindicato de trabalhadores constituído regularmente",
+   "decisão unilateral do empregador, competente para destituir dirigentes sindicais que lhe sejam contrários",
+   "intervenção judicial automática sem oitiva do dirigente"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "fbb5b240aad2188c2d9b4dcb41142377",
+  "alternativas": [
+   "devolução das rendas diretamente a cada dirigente",
+   "tolerância plena, pois contribuições sindicais pertencem pessoalmente aos dirigentes eleitos durante",
+   "responsabilização dos administradores e perda de mandato, conforme apuração regular",
+   "convalidação automática pela aprovação das contas em assembleia com quórum reduzido",
+   "imunidade absoluta da entidade, insuscetível de fiscalização por associados, Ministério Público do Trabalho ou Poder Judiciário competente para a matéria"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "91e2f87d05a1e48e813e8ada7ceba3c2",
+  "alternativas": [
+   "poder de celebrar convenção coletiva em substituição ao sindicato",
+   "imunidade absoluta contra dispensa por justa causa, ainda que comprovada falta grave durante o exercício do mandato representativo na empresa",
+   "garantia de emprego desde o registro da candidatura até um ano após o mandato",
+   "redução proporcional da jornada sem redução salarial",
+   "estabilidade definitiva no emprego, equiparada à do servidor público estável"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "1087484a450b8fa4e14b7867bb8ddc00",
+  "alternativas": [
+   "substituto mensal do salário devido ao empregado pela prestação de serviços",
+   "forma de premiar resultados coletivos apurados no exercício",
+   "benefício condicionado a metas e resultados, elemento essencial à sua caracterização como participação nos lucros ou resultados da empresa",
+   "verba de natureza salarial para todos os fins, integrando remuneração para cálculo de FGTS, férias e décimo terceiro salário de empregado beneficiado por participação nos lucros ou resultados negociada com comissão paritária ou sindicato da categoria",
+   "instrumento de negociação coletiva, pois PLR deve ser fixada unilateralmente pelo empregador"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d3783d0f0400d2afa88e0b606106d62b",
+  "alternativas": [
+   "nulidade da pauta de reivindicações, vedado aos trabalhadores pleitear reajuste salarial ou melhoria de condições de trabalho por meio de greve",
+   "abusividade do movimento grevista, conforme avaliação da Justiça do Trabalho",
+   "conversão automática da paralisação em férias coletivas",
+   "crime de greve punível com prisão dos trabalhadores",
+   "perda automática do emprego de todos os grevistas, dispensada apuração de falta grave ou decisão judicial sobre abusividade do movimento paredista deflagrado"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "192a84db2abe98b42625d73cb5f995a1",
+  "alternativas": [
+   "violação ou constrangimento de direitos e garantias fundamentais de terceiros",
+   "distribuição de boletins sobre as reivindicações",
+   "realização de assembleias fora do local de trabalho, vedadas reuniões de grevistas em espaços públicos próximos à empresa durante paralisação coletiva deflagrada por trabalhadores integrantes da categoria profissional representada pelo sindicato que lidera o movimento paredista",
+   "divulgação pacífica de panfletos e faixas, considerada conduta ilícita por influenciar trabalhadores não",
+   "presença de dirigentes sindicais no local, proibida durante greve para evitar contato entre representantes da categoria"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "04a64c03ffcd634493195cc2e43e6d09",
+  "alternativas": [
+   "negociação e mediação das reivindicações da categoria de segurança pública",
+   "arbitragem compulsória pela Justiça do Trabalho",
+   "repressão penal automática de qualquer reunião de policiais, ainda que pacífica e fora do horário de serviço",
+   "dispensa sumária de todos os policiais grevistas, sem processo administrativo",
+   "proibição de sindicalização de policiais civis, equiparando-os integralmente a militares quanto à organização coletiva e à representação de interesses profissionais"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "0509fd7a1774693b60df45950308a74f",
+  "alternativas": [
+   "autorização do Ministério do Trabalho, requisito prévio para qualquer dissídio coletivo ajuizado perante",
+   "comum acordo das partes para instauração, nos termos da Constituição Federal",
+   "anuência individual de cada trabalhador da categoria",
+   "autorização prévia do Ministério Público do Trabalho",
+   "pagamento de custas proporcionais ao reajuste pleiteado, condição de admissibilidade de dissídio coletivo de natureza econômica perante Justiça do Trabalho brasileira contemporânea competente para julgamento de conflitos coletivos entre sindicatos e empregadores da categoria representada"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c4a269d2d6773e75566285f80b6d0205",
+  "alternativas": [
+   "vigência a partir da data da assembleia da categoria",
+   "vigência apenas após trânsito em julgado e publicação no diário oficial da União, vedada fixação de termo inicial anterior por sentença normativa proferida em dissídio coletivo regularmente instaurado perante tribunal do trabalho competente para julgamento da pauta reivindicatória",
+   "ultratividade ilimitada de normas coletivas expiradas",
+   "preservação da data-base da categoria profissional abrangida pela sentença normativa",
+   "retroatividade automática a cinco anos anteriores ao ajuizamento"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "f9a9e6df0a8ae02254c3b154d913c06c",
+  "alternativas": [
+   "fixação de remuneração de servidores por convenção coletiva sem lei específica aplicável",
+   "greve de servidores civis nos termos de lei específica",
+   "consulta prévia aos sindicatos sobre condições de saúde no trabalho",
+   "participação de entidades representativas em discussões sobre condições de trabalho, mecanismo de diálogo social incentivado por convenção internacional ratificada pelo Brasil para relações de trabalho na administração pública brasileira contemporânea aplicável a servidores públicos civis organizados coletivamente",
+   "organização sindical de servidores públicos civis"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "4979df41e1c68e2b1b4bb5ebed712fb6",
+  "alternativas": [
+   "celebração de convenção coletiva em juízo sem assembleia",
+   "fixação de salários futuros por decisão judicial em ação individual",
+   "liquidação e execução dos créditos reconhecidos em favor dos trabalhadores substituídos",
+   "renúncia a direitos indisponíveis dos trabalhadores sem assembleia",
+   "cobrança de contribuição sindical obrigatória de não filiados, restaurada pela legitimidade processual ampla reconhecida ao sindicato pelo Supremo Tribunal Federal brasileiro"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "3c85586fb3cf53af6f3a4f5cc280610d",
+  "alternativas": [
+   "greve em atividade essencial sem atendimento mínimo",
+   "exercício do direito de petição pelos empregados",
+   "negociação de novas condições de trabalho, vedada reabertura de diálogo coletivo enquanto não transcorrerem dez anos da celebração de convenção coletiva anterior firmada entre sindicato representativo dos trabalhadores e empregadores integrantes da base territorial correspondente",
+   "qualquer reivindicação futura da categoria, ainda após expirada",
+   "descumprimento grave das cláusulas pactuadas pelo empregador durante a vigência coletiva"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1820626ae8414257d31ea4664094f060",
+  "alternativas": [
+   "representação adequada dos interesses coletivos deduzidos em juízo pela entidade autora",
+   "legitimidade ordinária individual, pois cada associado deveria figurar pessoalmente como autor da ação coletiva proposta",
+   "dispensa de qualquer controle judicial sobre representatividade",
+   "substituição do interesse coletivo pelo interesse da diretoria",
+   "necessidade de autorização individual de todos os titulares, requisito indispensável a qualquer ação coletiva ajuizada por associação civil regularmente constituída para defesa de interesses difusos"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "624170c6667755706d4500c6a734e7fc",
+  "alternativas": [
+   "ação civil pública, se persistir a lesão a interesses coletivos tutelados pelo órgão ministerial",
+   "anulação imediata de atos administrativos municipais",
+   "inscrição automática do município em dívida ativa",
+   "multa diária automática executável sem processo judicial, decorrente de simples expedição de recomendação por membro do Ministério Público competente para caso concreto de lesão a interesses coletivos tutelados pelo órgão ministerial brasileiro contemporâneo vigente",
+   "prisão administrativa do gestor que não acatar a recomendação"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d61f38f0b58b29055ebbd7537c4574b2",
+  "alternativas": [
+   "concorrente e disjuntiva, podendo cada legitimado agir independentemente dos demais",
+   "subsidiária, só cabível na omissão do Ministério Público",
+   "restrita a associações com mais de dez mil associados, critério quantitativo expressamente previsto no Código de Defesa do Consumidor brasileiro para legitimidade coletiva ativa em defesa de consumidores lesados por prática comercial abusiva reiterada de fornecedor de produtos ou serviços",
+   "exclusiva do Ministério Público, vedada atuação de associações de consumidores ainda que constituídas há mais de um ano",
+   "dependente de autorização individual de cada consumidor lesado"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "7ec3ffc75ccc17aa1625179cc2645cc9",
+  "alternativas": [
+   "extinção automática de todas as ações individuais pela simples propositura de ação coletiva",
+   "dupla vantagem e decisões contraditórias sem prejuízo ao direito individual de ação",
+   "benefício automático da sentença coletiva a quem prosseguiu individualmente até o fim",
+   "necessidade de o autor individual recolher custas da ação coletiva",
+   "proibição de ações individuais sobre matéria coletiva, concentrando toda tutela jurisdicional em único processo coletivo ajuizado por legitimado previsto no Código de Defesa do Consumidor brasileiro para defesa de direitos individuais homogêneos de consumidores lesados por fornecedor demandado"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "02f3c70b0c980663f91bbc1a93f11655",
+  "alternativas": [
+   "constituição há pelo menos dez anos, prazo mínimo previsto constitucionalmente para associações impetrarem mandado de segurança coletivo",
+   "pertinência entre objeto do mandado e finalidades institucionais da entidade impetrante coletiva",
+   "aprovação prévia do Ministério Público para a impetração",
+   "representação no Congresso Nacional também para sindicatos e associações, equiparados a partidos políticos para fins de legitimidade em mandado de segurança coletivo perante tribunais superiores brasileiros competentes para julgamento de direito líquido e certo de membros substituídos pela entidade impetrante",
+   "autorização individual escrita de cada membro"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "9686fbe6810adfd2bcc51ead05dd415b",
+  "alternativas": [
+   "prevalência automática da sentença individual sobre a coletiva",
+   "benefício automático a quem manteve mandado individual até julgamento desfavorável, podendo depois aproveitar decisão coletiva contrária sobre mesmo direito líquido e certo deduzido em juízo por impetrante individual integrante de grupo substituído por entidade coletiva legitimada",
+   "autonomia individual sem permitir dupla vantagem processual ao mesmo titular de direito",
+   "extensão automática da coisa julgada a toda a sociedade",
+   "extinção imediata de mandados individuais pela simples impetração coletiva"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "6c5d9fbaff28c180574c05239225c677",
+  "alternativas": [
+   "punição de enriquecimento ilícito comprovado",
+   "criminalização da gestão pública e punição de erro administrativo sem má-fé comprovada",
+   "apuração de fraude e má-fé em contratações públicas, condutas que permanecem puníveis como improbidade quando demonstrada intenção deliberada de produzir resultado ilícito contra administração pública brasileira contemporânea em processo judicial regularmente instaurado perante juízo competente para exame da causa",
+   "responsabilização por enriquecimento ilícito doloso",
+   "sanção a agente que age com dolo específico de lesar o erário ou violar princípios administrativos"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ad33e701c69eab22d750bac1fb0a298b",
+  "alternativas": [
+   "destinação vinculada à reparação e promoção dos direitos difusos lesados que originaram o recolhimento",
+   "livre aplicação pelo chefe do Poder Executivo",
+   "finalidade exclusiva de pagamento de honorários advocatícios de associações autoras, ainda que sem relação com reparação de bens coletivos lesados por conduta ilícita apurada em juízo em ação civil pública proposta por legitimado concorrente previsto em lei especial vigente",
+   "natureza de tributo federal arrecadado de empresas condenadas",
+   "titularidade dos autores da ação civil pública"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "b7f7608933039263f326f511da77c48d",
+  "alternativas": [
+   "licença ambiental válida como excludente absoluta de responsabilidade",
+   "violação de norma administrativa como requisito indispensável",
+   "dano ambiental e nexo de causalidade entre atividade e lesão ao bem jurídico protegido",
+   "prescrição quinquenal comum, aplicável a qualquer pretensão reparatória ambiental independentemente de gravidade, extensão ou persistência de efeitos danosos sobre meio ambiente ecologicamente equilibrado constitucionalmente protegido para presentes e futuras gerações de brasileiros residentes no território nacional contemporâneo",
+   "culpa ou dolo do poluidor, elemento subjetivo indispensável à responsabilidade civil ambiental ainda em atividades"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "bdf1c16e5c7e0ba3df00f9d0947bdf68",
+  "alternativas": [
+   "eficácia condicionada à edição de lei municipal",
+   "natureza meramente programática sem qualquer exigibilidade judicial",
+   "aplicação apenas a crianças cujos pais comprovem emprego formal",
+   "subordinação a sorteio anual sem critérios de prioridade, vedada determinação judicial de matrícula ainda que haja vaga disponível em unidade pública do município onde reside a criança interessada no atendimento educacional infantil",
+   "eficácia plena quanto ao direito de acesso, ainda que implementação demande organização administrativa"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "461c949fcc952fb41f3956e6de426a82",
+  "alternativas": [
+   "fundamento para restringir a visita de familiares",
+   "fundamento para cobrança integral de benefício previdenciário por instituição de acolhimento, sem limite legal de participação de idoso em custeio de sua permanência em entidade de longa duração devidamente fiscalizada por poder público competente para proteção integral da pessoa idosa brasileira",
+   "direito personalíssimo e sua proteção é direito social assegurado constitucionalmente ao cidadão idoso",
+   "doença incapacitante automática, autorizando interdição coletiva de todos os residentes de instituição de longa",
+   "causa de exclusão de acesso a serviços públicos, podendo administração priorizar exclusivamente jovens em políticas de saúde"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "bae0c3ac5d5ca5d1e3b84ac229e8b0cd",
+  "alternativas": [
+   "medida dispensável quando houver atendimento por terceiros",
+   "favor administrativo discricionário, concedido apenas quando houver sobra orçamentária e interesse político do gestor",
+   "exigência aplicável apenas a prédios novos de iniciativa privada",
+   "direito fundamental instrumental à igualdade e à vida independente da pessoa com deficiência",
+   "substituição completa de atendimento presencial por canal digital, ainda que pessoas com deficiência não possuam acesso à internet ou necessitem de atendimento presencial acessível e humanizado na repartição pública competente para o serviço pleiteado"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "584bf35f17e06123521f7a4741925cfe",
+  "alternativas": [
+   "equilíbrio contratual e boa-fé objetiva nas relações de consumo massificadas contemporâneas",
+   "validade de cláusula que transfira ao consumidor todos os riscos do contrato",
+   "irrevisibilidade das cláusulas assinadas pelo consumidor",
+   "exclusão de controle judicial sobre contratos bancários, matéria reservada exclusivamente a autorregulação de sistema financeiro nacional sem intervenção de órgãos de defesa do consumidor ou de Poder Judiciário competente para exame de cláusulas abusivas em contratos de adesão massificados contemporâneos",
+   "liberdade contratual absoluta do fornecedor, ainda que cláusula coloque consumidor em desvantagem exagerada e seja"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "5996ba7e140c82a26109727f70a89f83",
+  "alternativas": [
+   "relacionado a fato notório que dispensa qualquer prova",
+   "impossível de provar ou estranho à relação de consumo deduzida na ação coletiva proposta",
+   "pertinente a alegação verossímil de prática abusiva reiterada contra consumidores indeterminados, hipótese em que inversão probatória pode ser deferida por magistrado conforme circunstâncias de caso concreto examinado nos autos de ação coletiva consumerista proposta por legitimado concorrente previsto em lei",
+   "relacionado a defeito de produto fabricado pela empresa ré",
+   "concernente a informações de produção e controle de qualidade detidas pelo fabricante"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "fd752d3fd008bb23fbe47b30ee18f154",
+  "alternativas": [
+   "morte, reclusão, detenção, prisão e impedimento",
+   "apenas multa, prestação de serviços à comunidade e limitação de fim de semana, como no Código Penal comum",
+   "somente prisão simples e multa, sendo vedada qualquer pena privativa de liberdade superior a dois anos, segundo a interpretação que prevalece quando o dispositivo é lido de forma isolada do sistema",
+   "advertência, repreensão, detenção disciplinar e licenciamento, todas de natureza exclusivamente disciplinar",
+   "perda de bens, interdição temporária de direitos e prestação pecuniária, sem penas privativas de liberdade"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 55 do CPM, com a redação da Lei nº 14.688/2023, enumera como penas principais a morte (só em guerra declarada, CF, art. 5º, XLVII, a), a reclusão, a detenção, a prisão e o impedimento. As antigas alíneas f e g (suspensão do exercício do posto, graduação, cargo ou função, e reforma) foram revogadas, e demissão e exclusão nunca foram penas principais. As penas do Código Penal comum (multa, restritivas de direitos) não são penas principais do CPM, e advertência e repreensão são sanções disciplinares."
+ },
+ {
+  "hash": "fb52f7f8425693eb6551fc7cee40df7e",
+  "alternativas": [
+   "crimes militares praticados por civis contra instituições militares estaduais em qualquer hipótese",
+   "crimes dolosos contra a vida de civil praticados por policial militar, sempre sem júri",
+   "ações penais contra militares das Forças Armadas lotados no território do estado",
+   "infrações de trânsito cometidas por policiais militares durante o serviço de patrulhamento",
+   "crimes militares de policiais e bombeiros contra civis, e ações contra atos disciplinares"
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 125, §§ 4º e 5º: à Justiça Militar estadual compete julgar os policiais e bombeiros militares nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares. O juiz de direito do juízo militar julga, singularmente, os crimes militares cometidos contra civis e essas ações; os demais crimes militares são julgados pelo Conselho de Justiça, sob a presidência do juiz de direito. Civil não é julgado na Justiça Militar estadual, e os crimes dolosos contra a vida de civil cometidos por militar estadual vão ao Tribunal do Júri."
+ },
+ {
+  "hash": "ddeb8f91d7c9efdb0317da00cd4e8d12",
+  "alternativas": [
+   "apenas reclusão e detenção, idênticas ao Código Penal comum, sem qualquer pena especificamente militar prevista no diploma castrense",
+   "somente penas disciplinares administrativas, como advertência e detenção disciplinar, sem penas criminais próprias no CPM vigente atual",
+   "multa e prestação de serviços à comunidade, como únicas sanções aplicáveis a crimes militares de qualquer gravidade praticados localmente",
+   "morte, reclusão, detenção, prisão e impedimento, conforme hipóteses legais",
+   "exílio e trabalhos forçados, mantidos no CPM como penas principais para crimes contra segurança externa do país em tempo de guerra"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento; a suspensão do exercício do posto, graduação, cargo ou função e a reforma (antigas alíneas f e g) foram revogadas. Não se resume ao CP comum, a sanções disciplinares, multa/serviço comunitário ou exílio/trabalhos forçados."
+ },
+ {
+  "hash": "7b330d2ca525ef9135e8fa03d73c5124",
+  "alternativas": [
+   "será excluída das Forças Armadas, por força de pena acessória prevista no CPM para essa hipótese de condenação definitiva",
+   "manterá graduação e direitos integralmente, podendo retornar ao serviço ativo após cumprimento da pena sem qualquer restrição funcional local",
+   "será promovida à graduação imediatamente superior, como compensação pelo tempo de prisão cumprido em estabelecimento penal militar local",
+   "passará automaticamente à reserva remunerada com proventos integrais, independentemente de tempo de serviço e de decisão administrativa posterior",
+   "ficará apenas suspensa do exercício da graduação por trinta dias, retornando em seguida às funções anteriormente exercidas na unidade militar"
+  ],
+  "correta": 0,
+  "explicacao": "CPM, art. 102: a condenação da praça a pena privativa de liberdade superior a dois anos importa sua exclusão das Forças Armadas. A Constituição (art. 142, § 3º, VI e VII) trata do oficial, que só perde o posto e a patente se julgado indigno ou incompatível por tribunal militar; para a praça a exclusão decorre da lei penal militar. Não mantém direitos, não é promovida, não vai à reserva integral nem só suspende 30 dias."
+ },
+ {
+  "hash": "465ed7262db9c68621eeac1abfb8194c",
+  "alternativas": [
+   "seis meses contados da data do fato, ainda que o Ministério Público ainda estivesse dentro do prazo legal.",
+   "um ano contado do arquivamento do inquérito, mesmo que a denúncia pudesse ter sido oferecida antes disso.",
+   "trinta dias contados da intimação do ofendido, prazo próprio dos recursos em sentido estrito no CPPM vigente.",
+   "seis meses, contados do dia em que se esgotou o prazo para oferecimento da denúncia pelo Ministério Público.",
+   "não há prazo algum, podendo a queixa subsidiária ser proposta a qualquer tempo, mesmo após a prescrição."
+  ],
+  "correta": 3,
+  "explicacao": "A Lei nº 14.688/2023 acrescentou ao art. 121 do CPM o parágrafo único: será admitida ação privada se a ação pública não for intentada no prazo legal. O CPM e o CPPM não fixam o prazo da queixa subsidiária; aplica-se, por analogia (CPPM, art. 3º, a), o prazo de seis meses do CPP (art. 38), contado do dia em que se esgotou o prazo para o Ministério Público oferecer a denúncia. Não corre da data do fato enquanto o MP tem prazo, não é de um ano nem de trinta dias e está sujeita à decadência e à prescrição."
+ },
+ {
+  "hash": "69f17483c58a53957df69cae7db98b67",
+  "alternativas": [
+   "Depende da concordância do comandante da unidade do condenado, que fixa o prazo e as condições do período de prova.",
+   "Pode ser concedida por prazo fixo de um ano, sem outras condições, desde que o condenado seja primário e de bom comportamento.",
+   "Pode ser concedida a qualquer pena privativa de liberdade, inclusive superior a quatro anos, se o réu for primário e de bons antecedentes.",
+   "Cabe para pena privativa de liberdade até dois anos, por três a cinco anos (reclusão) ou dois a quatro (detenção), atendidos os requisitos.",
+   "É vedada em todos os crimes militares, em tempo de paz, por ser incompatível com a hierarquia e a disciplina militares."
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 84, com a redação da Lei nº 14.688/2023: a execução da pena privativa de liberdade não superior a 2 anos pode ser suspensa por 3 a 5 anos, se de reclusão, e por 2 a 4 anos, se de detenção, presentes os requisitos legais. (O prazo de 2 a 6 anos era o da redação anterior.) A concessão cabe ao juízo, não ao comandante, não é prazo fixo de um ano, não alcança pena superior a dois anos (salvo a hipótese etária ou de saúde do § 2º) e não é vedada em tempo de paz."
+ },
+ {
+  "hash": "fc9294d0c8579346d3cc2df6dca1c8fe",
+  "alternativas": [
+   "10 dias se preso e 30 dias se solto, exatamente como no inquérito policial comum do CPP",
+   "20 dias se preso e 40 se solto, este prorrogável por 20 dias pela autoridade militar superior",
+   "5 dias se preso e 15 dias se solto, prazos próprios da denúncia e não do inquérito militar",
+   "90 dias em qualquer caso, sem possibilidade de prorrogação pela autoridade judiciária militar",
+   "24 horas se preso e 8 dias se solto, por analogia ao prazo do flagrante e da deserção"
+  ],
+  "correta": 1,
+  "explicacao": "CPPM, art. 20: o inquérito deve terminar em 20 dias, se o indiciado estiver preso (contados da execução da ordem de prisão), ou em 40 dias, se solto (contados da instauração). O prazo de 40 dias pode ser prorrogado por mais 20 pela autoridade militar superior (art. 20, § 1º), se pendentes exames, perícias ou diligências indispensáveis. Não são os prazos do CPP (10/30) nem os da denúncia (5/15, art. 79)."
+ },
+ {
+  "hash": "9ca29c54fb7862104bfc73a868fdcc3d",
+  "alternativas": [
+   "todos os crimes militares, sem exceção alguma",
+   "apenas infrações disciplinares de oficiais",
+   "os crimes dolosos contra a vida de civis",
+   "recursos contra decisões do STM",
+   "os crimes militares cometidos por civis"
+  ],
+  "correta": 4,
+  "explicacao": "Correta: na Justiça Militar da União, o juiz federal da Justiça Militar julga singularmente os civis acusados de crimes militares (art. 30, I-B, da Lei nº 8.457/1992, na redação da Lei nº 13.774/2018 — e não da Lei nº 13.491/2017, que ampliou o conceito de crime militar do art. 9º, II, do CPM), além das ações contra atos disciplinares. Os militares são julgados pelos Conselhos de Justiça, presididos pelo juiz federal. Os crimes dolosos contra a vida de civis cometidos por militares estaduais vão ao Tribunal do Júri."
+ },
+ {
+  "hash": "9c2d512399e34c0e8b98836e5b48cdfc",
+  "alternativas": [
+   "dez dias",
+   "vinte dias",
+   "trinta dias",
+   "três dias",
+   "quarenta e oito horas"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 17 do CPPM permite ao encarregado do IPM manter incomunicável o indiciado preso por no máximo três dias; as demais alternativas trazem prazos que o código não prevê. Atenção: a incomunicabilidade do preso é de duvidosa recepção pela CF/88 (art. 5º, LXII e LXIII; art. 136, § 3º, IV, que a veda até no estado de defesa; Lei nº 8.906/1994, art. 7º, III), e a prática atual é não a aplicar; a questão cobra a letra do art. 17."
+ },
+ {
+  "hash": "71f587159d3fa3462fa79c5df3a6708b",
+  "alternativas": [
+   "da Justiça Federal, porque há interesse de autarquia federal, aplicando-se o art. 109, IV, da Constituição.",
+   "do Tribunal Regional Federal, por haver interesse da União ou de suas entidades na infração.",
+   "da Justiça Militar da União, por se tratar de serviço público federal prestado por autarquia.",
+   "da Justiça Estadual comum, pois a Justiça Federal não tem competência para julgar contravenções.",
+   "do Juizado Especial Federal, por se tratar de infração de menor potencial ofensivo contra a União."
+  ],
+  "correta": 3,
+  "explicacao": "Súmula 38 do STJ: compete à Justiça Estadual comum, na vigência da Constituição de 1988, o processo por contravenção penal, ainda que praticada em detrimento de bens, serviços ou interesse da União ou de suas entidades (CF, art. 109, IV, que exclui as contravenções da competência federal). Os Juizados Especiais Federais também não processam contravenções."
+ },
+ {
+  "hash": "4cb81c9d1b2543ccc6b03c4d2ac7ff9e",
+  "alternativas": [
+   "quarenta por cento da pena.",
+   "sessenta por cento da pena.",
+   "oitenta e cinco por cento da pena.",
+   "vinte e cinco por cento da pena.",
+   "cinquenta por cento da pena."
+  ],
+  "correta": 2,
+  "explicacao": "LEP, art. 112, VIII, na redação da Lei nº 15.358/2026: o reincidente em crime hediondo ou equiparado com resultado morte deve cumprir 85% da pena para progredir de regime, vedado o livramento condicional (antes, 70%, pela Lei nº 13.964/2019). O reincidente em hediondo sem resultado morte cumpre 80% (inciso VII, antes 60%) e o primário em hediondo, 70% (inciso V, antes 40%). Os demais percentuais da alternativa não correspondem ao inciso VIII."
+ },
+ {
+  "hash": "fc6e6efd7d9e8fda2afa3ea8aab93e5f",
+  "alternativas": [
+   "infração leve quando o excedente for de apenas um passageiro adulto, tolerância prevista no CTB para situações familiares emergenciais em trajetos curtos dentro do perímetro urbano municipal.",
+   "conduta permitida em veículos de transporte coletivo nos horários de pico, quando a demanda de passageiros supera a oferta e a lotação excedente se justifica pelo interesse público do serviço.",
+   "irregularidade de responsabilidade exclusiva dos passageiros excedentes, que devem ser autuados individualmente, sem qualquer penalidade ao condutor ou ao proprietário do veículo fiscalizado na via.",
+   "crime de trânsito punido com detenção e suspensão da habilitação, ainda que o excedente seja mínimo e não haja acidente, perigo concreto ou transporte remunerado clandestino de passageiros.",
+   "infração de trânsito, com multa e retenção do veículo, por comprometer a segurança e a capacidade para a qual o veículo foi projetado."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 231, VII: transitar com lotação excedente é infração de trânsito, sujeita a multa e retenção do veículo. Não há tolerância de um passageiro, exceção para horários de pico nem responsabilização exclusiva dos passageiros, e a conduta não é, por si só, crime."
+ },
+ {
+  "hash": "d879f773cbad69f41504c7614445e454",
+  "alternativas": [
+   "for proprietário do veículo envolvido no acidente, circunstância que por si só demonstra maior grau de culpa na condução do automóvel.",
+   "tiver seguro vigente contra terceiros, pois a cobertura securitária agrava a reprovabilidade da conduta culposa do motorista envolvido.",
+   "não possuir habilitação ou deixar de prestar socorro à vítima, quando possível, entre outras hipóteses do art. 302, § 1º.",
+   "praticar o fato durante o dia em via urbana sinalizada, período e local em que qualquer lesão culposa é considerada mais grave.",
+   "permanecer no local e prestar socorro imediato à vítima, conduta que a legislação trata como agravante para desestimular fuga do acidente."
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 303, § 1º: a pena da lesão culposa aumenta de um terço à metade nas hipóteses do art. 302, § 1º (sem habilitação, em faixa de pedestres ou calçada, omissão de socorro, transporte de passageiros no exercício da profissão). A influência de álcool não é causa de aumento: com lesão grave ou gravíssima, qualifica o crime (art. 303, § 2º)."
+ },
+ {
+  "hash": "fc63c406b9f760b419e38ea92025b614",
+  "alternativas": [
+   "infração leve, punida apenas com advertência por escrito na primeira ocorrência, por se tratar de mera irregularidade documental sem risco direto à segurança do trânsito viário.",
+   "crime de trânsito punido com detenção, equiparado à embriaguez ao volante, ainda que o condutor não apresente qualquer sinal de alteração da capacidade psicomotora ao dirigir.",
+   "infração média, com retenção do veículo até a apresentação de condutor habilitado com exame toxicológico válido para a categoria do veículo abordado na fiscalização realizada.",
+   "infração gravíssima, com multa multiplicada por cinco, cabendo a suspensão do direito de dirigir na reincidência em até doze meses.",
+   "mera irregularidade administrativa sem penalidade de trânsito, cuja consequência se limita ao impedimento de renovação da habilitação no vencimento ordinário do documento do condutor."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 165-B (redação da Lei nº 14.599/2023): a infração é gravíssima, com multa (cinco vezes); na reincidência em até 12 meses, multa (dez vezes) e suspensão do direito de dirigir. Para quem exerce o dever do art. 148-A, § 2º, a infração se configura após o 30º dia do vencimento do prazo."
+ },
+ {
+  "hash": "0755cc28750391b8a800041ae74e209e",
+  "alternativas": [
+   "apenas advertência por escrito, sem registro de pontos algum",
+   "cassação definitiva e automática da habilitação do condutor",
+   "apreensão do veículo por prazo indeterminado em depósito público",
+   "obrigação de frequentar curso de direção defensiva apenas",
+   "suspensão do direito de dirigir do condutor infrator"
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 218, III (redação da Lei nº 14.071/2020): exceder a velocidade em mais de 50% é infração gravíssima, com multa (três vezes) e suspensão do direito de dirigir. Não há cassação nem advertência."
+ },
+ {
+  "hash": "ed0aaa938f8cf6d9204ecf778b5141b3",
+  "alternativas": [
+   "permitido durante o dia, sendo o farol obrigatório apenas à noite e em túneis, sem que o Código de Trânsito Brasileiro preveja qualquer exceção ou condição adicional para essa hipótese.",
+   "infração leve, punível apenas com advertência na primeira abordagem policial.",
+   "permitido em vias urbanas iluminadas, proibido somente em rodovias federais.",
+   "infração média, pois a luz baixa de dia é exigida das motocicletas para aumentar a sua visibilidade.",
+   "obrigação apenas para motocicletas de alta cilindrada utilizadas em viagens longas."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 250, I, d (redação da Lei nº 14.071/2020): deixar de manter acesa a luz baixa de dia em motocicletas, motonetas e ciclomotores é infração média, com multa. O antigo art. 244, IV, que tratava a conduta como gravíssima, foi revogado."
+ },
+ {
+  "hash": "61404483fc382331d5d30987df5b082b",
+  "alternativas": [
+   "cassação imediata do alvará de funcionamento da empresa proprietária, independentemente do número de infrações cometidas ou da existência de condutores empregados responsáveis pelas autuações registradas no período fiscalizado.",
+   "nova multa ao proprietário pessoa jurídica, no valor de duas vezes o da multa originária, mantida esta.",
+   "atribuição automática dos pontos ao sócio majoritário da empresa, ainda que não seja habilitado ou não tenha qualquer relação com a condução do veículo no momento da infração de trânsito constatada pela fiscalização eletrônica.",
+   "arquivamento obrigatório de todas as autuações, pois pessoa jurídica não possui habilitação para receber pontos e, por isso, não pode sofrer qualquer sanção pecuniária decorrente de infrações de trânsito cometidas com seus veículos.",
+   "prisão administrativa do representante legal da empresa até que indique o condutor infrator, medida coercitiva prevista para assegurar efetividade da fiscalização eletrônica de velocidade em vias urbanas e rodovias federais brasileiras."
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 257, § 8º (redação da Lei nº 14.229/2021): não identificado o infrator no prazo do § 7º e sendo o veículo de pessoa jurídica, lavra-se nova multa ao proprietário, mantida a originada pela infração, no valor de duas vezes o da multa originária. Não há prisão, cassação de alvará nem pontuação para sócios."
+ },
+ {
+  "hash": "175304a082757daa5710c7c90ed82179",
+  "alternativas": [
+   "grave, com remoção obrigatória do veículo e suspensão do direito de dirigir do condutor infrator por período mínimo de seis meses",
+   "leve, punida somente com advertência por escrito, sem aplicação de multa ou registro de pontos na habilitação do condutor autuado",
+   "gravíssima, equiparada a dirigir sob influência de álcool para fins de multa multiplicada e suspensão da habilitação do motorista",
+   "inexistente, pois a proibição legal alcança apenas estacionamento prolongado, nunca a simples parada sobre ciclovia ou ciclofaixa",
+   "grave, punida com multa, conforme a regra específica incluída no Código."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 182, XI (incluído pela Lei nº 14.071/2020): parar sobre ciclovia ou ciclofaixa é infração grave, com multa. Estacionar sobre ciclovia ou ciclofaixa também é grave (art. 181, VIII), com remoção do veículo."
+ },
+ {
+  "hash": "d8ab9f8b425d42be4826b88d25899e29",
+  "alternativas": [
+   "média, com remoção obrigatória do veículo, mesmo que a parada dure poucos segundos e não obstrua a circulação viária local",
+   "grave, equiparada a estacionar sobre calçada ou faixa de pedestres para fins de pontuação e penalidade aplicável ao condutor infrator",
+   "gravíssima, com suspensão do direito de dirigir, em razão do risco presumido de qualquer parada em local sinalizado como proibido",
+   "média, punida com multa, sem previsão de remoção do veículo.",
+   "inexistente, pois sinalização de proibição alcança apenas estacionamento, nunca parada, ainda que placa indique proibição expressa de parar"
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 182, X: parar em local e horário proibidos especificamente pela sinalização (Proibido Parar) é infração média, com multa. Não há medida de remoção nem suspensão do direito de dirigir."
+ },
+ {
+  "hash": "78477e6ed3bf988ab75ac96db9a1494f",
+  "alternativas": [
+   "leve, pois marcas de canalização têm apenas função estética de organização visual da via, sem proibição legal de circulação sobre elas",
+   "gravíssima, conforme a norma vigente que disciplina o tema",
+   "média, punida com multa simples e sem registro de pontos, ainda que a manobra coloque em risco veículos que circulam nas faixas adjacentes",
+   "grave apenas quando houver acidente, inexistindo infração pela simples circulação sobre a área zebrada sinalizada na pista de rolamento",
+   "inexistente para motocicletas, que podem utilizar livremente áreas zebradas para ultrapassagem em congestionamentos urbanos de grande intensidade"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 193: transitar sobre marcas de canalização (entre outros locais, como calçadas, ciclovias e acostamentos) é infração gravíssima, com multa (três vezes). O art. 188 trata de outra conduta: transitar ao lado de outro veículo, perturbando o trânsito (infração média)."
+ },
+ {
+  "hash": "765db500223a76b66fd89d97ac1e6985",
+  "alternativas": [
+   "leve, pois ultrapassagem pela direita é sempre permitida em vias urbanas, ainda que passageiros estejam embarcando ou desembarcando do veículo coletivo parado",
+   "média apenas se houver pedestres na pista, inexistindo infração quando o desembarque ocorre diretamente sobre a calçada ou em ponto sinalizado da via",
+   "gravíssima, com suspensão do direito de dirigir, equiparada a ultrapassar pela contramão em linha contínua amarela de proibição de ultrapassagem",
+   "permitida em qualquer hipótese, cabendo aos passageiros aguardar a passagem de todos os veículos antes de descer do transporte coletivo ou escolar parado",
+   "gravíssima, punida com multa, sem previsão de suspensão do direito de dirigir."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 200: ultrapassar pela direita veículo de transporte coletivo ou de escolares parado para embarque ou desembarque, salvo quando houver refúgio de segurança para o pedestre, é infração gravíssima, com multa."
+ },
+ {
+  "hash": "c730107c5a356bed1fae69627caa3ebd",
+  "alternativas": [
+   "leve, pois áreas lindeiras como garagens e estacionamentos não se submetem às regras de preferência de pedestres e veículos que circulam pela via pública",
+   "média apenas quando houver pedestre na calçada, inexistindo infração se o risco for apenas para veículos que trafegam pela pista de rolamento adjacente",
+   "gravíssima, com multa multiplicada por cinco, equiparada a ultrapassar pela contramão em local proibido pela sinalização horizontal da via pública",
+   "média",
+   "permitida desde que o condutor utilize buzina contínua, dispensada a observação da preferência de pedestres e veículos ao sair de garagem ou estacionamento"
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 216: entrar ou sair de área lindeira sem estar adequadamente posicionado e sem as precauções com a segurança de pedestres e de outros veículos é infração média, com multa."
+ },
+ {
+  "hash": "a1d08a1322834d5e418b57e336d80eca",
+  "alternativas": [
+   "leve, pois defeitos mecânicos são apenas questões de manutenção preventiva, sem infração específica prevista no Código de Trânsito Brasileiro vigente",
+   "média, sem retenção, ainda que o veículo não consiga frear ou manter trajetória segura em circulação por vias públicas movimentadas da cidade",
+   "gravíssima, com cassação imediata da habilitação, equiparada a dirigir sob influência de álcool ou substância psicoativa que determine dependência química",
+   "inexistente até que ocorra acidente, momento em que o defeito mecânico passa a ser considerado para fins de responsabilidade civil e penal do condutor",
+   "grave, com retenção do veículo, observados os requisitos e limites previstos em lei"
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 230, XVIII: conduzir veículo em mau estado de conservação, comprometendo a segurança (como freios, direção ou suspensão defeituosos), é infração grave, com retenção para regularização. Defeito no sistema de iluminação ou sinalização, ou lâmpadas queimadas, é o inciso XXII, infração média."
+ },
+ {
+  "hash": "4cf9902d07854eb8d870ec5087146bfb",
+  "alternativas": [
+   "leve, sem remoção, ainda que o veículo fique imobilizado em faixa de rolamento movimentada, obstruindo completamente a circulação de outros veículos na via",
+   "grave, com suspensão da habilitação, equiparada a bloquear a via com veículo de forma deliberada para impedir circulação de outros usuários da via pública",
+   "média, com remoção do veículo",
+   "gravíssima, com multa multiplicada por cinco, em razão do risco presumido de incêndio ou explosão causado pela falta de combustível no tanque do veículo",
+   "inexistente, pois pane seca é fato imprevisível e fortuito, ainda que o condutor tenha ignorado indicador de combustível vazio por longo período de circulação"
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 180: ter o veículo imobilizado na via por falta de combustível é infração média, com multa e remoção do veículo."
+ },
+ {
+  "hash": "45f53475b9291a87446c19b28b1212ac",
+  "alternativas": [
+   "gravíssima, com multa e apreensão do veículo, conforme o dispositivo que regula a hipótese",
+   "leve, pois retenção é medida administrativa branda, podendo o proprietário retirar o veículo quando julgar conveniente, sem necessidade de autorização formal",
+   "média apenas se o veículo ainda estiver irregular, inexistindo infração se o proprietário já tiver providenciado a regularização por conta própria no local",
+   "grave somente quando houver uso de força contra agente, sendo livre a retirada pacífica de veículo retido sem conhecimento da autoridade de trânsito competente",
+   "inexistente, cabendo apenas nova retenção do veículo quando localizado, sem multa específica prevista para descumprimento da medida administrativa aplicada"
+  ],
+  "correta": 0,
+  "explicacao": "CTB, art. 239: retirar do local veículo legalmente retido para regularização, sem permissão da autoridade ou de seus agentes, é infração gravíssima, com multa (sem fator multiplicador) e, no texto do artigo, apreensão e remoção do veículo."
+ },
+ {
+  "hash": "bdff2bdabdbd11f0d209b8af2507adfc",
+  "alternativas": [
+   "leve, pois obstrução temporária de via para carga e descarga é direito de comerciantes e moradores, independentemente de autorização do órgão de trânsito competente",
+   "média apenas se obstrução for total, inexistindo infração quando apenas uma faixa de rolamento for bloqueada por veículo ou objeto colocado deliberadamente na via",
+   "grave somente em rodovias federais, sendo tolerada obstrução de vias urbanas locais para festas, mudanças e obras particulares sem comunicação prévia à autoridade",
+   "gravíssima, com multa que pode ser agravada em até cinco vezes",
+   "inexistente quando houver sinalização improvisada com cones, ainda que sem autorização e com bloqueio completo da circulação de veículos e pedestres na via pública"
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 246: deixar de sinalizar obstáculo à livre circulação e à segurança, ou obstaculizar a via indevidamente, é infração gravíssima, com multa agravada em até cinco vezes, a critério da autoridade de trânsito, conforme o risco."
+ },
+ {
+  "hash": "bf699e6560705397694ddead1d66f59b",
+  "alternativas": [
+   "leve apenas em áreas rurais, inexistindo qualquer regra de circulação aplicável a veículos de tração animal que transitam por vias públicas urbanas ou rurais",
+   "média, na forma estabelecida pelo ordenamento jurídico brasileiro",
+   "grave, com apreensão do animal e do veículo, equiparada a conduzir veículo automotor sem habilitação em via pública de grande circulação de pedestres",
+   "gravíssima, com suspensão do direito de conduzir animais por doze meses, penalidade expressamente prevista no Código de Trânsito Brasileiro vigente",
+   "inexistente, pois CTB aplica-se exclusivamente a veículos automotores, não alcançando tração animal, bicicletas ou pedestres em nenhuma hipótese legal prevista"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 247: deixar de conduzir pelo bordo da pista, em fila única, os veículos de tração animal, quando não houver acostamento ou faixa própria, é infração média, com multa. O CTB se aplica também aos veículos não motorizados."
+ },
+ {
+  "hash": "f5db4035cb64fa08c38106428197891a",
+  "alternativas": [
+   "leve, pois a escolha do município de registro do veículo é livre, independentemente do domicílio do proprietário.",
+   "média, punida apenas com advertência, quando a declaração falsa não gerar prejuízo tributário ao ente federativo.",
+   "grave, sem suspensão da habilitação, equiparada ao atraso na transferência de propriedade do veículo vendido.",
+   "inexistente, uma vez que o licenciamento pode ser feito em qualquer município do País, à escolha do proprietário.",
+   "gravíssima, com multa, sem prejuízo de eventual responsabilização penal."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 242: fazer falsa declaração de domicílio para registro, licenciamento ou habilitação é infração gravíssima, punida com multa; o dispositivo não prevê suspensão do direito de dirigir. A conduta pode ainda configurar crime de falsidade."
+ },
+ {
+  "hash": "82958b40bb6f108e862dd70608feb802",
+  "alternativas": [
+   "somente nas rodovias de pista simples e em trechos de serra.",
+   "somente nos túneis, com ou sem iluminação pública.",
+   "somente em dias de chuva, neblina ou cerração.",
+   "à noite e, de dia, em pista simples rural, se o veículo não tiver DRL.",
+   "somente durante a noite, nos trechos sem iluminação pública."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 40, I e § 2º (redação da Lei nº 14.071/2020): a luz baixa é obrigatória à noite; de dia, nas rodovias de pista simples fora dos perímetros urbanos, os veículos sem luzes de rodagem diurna devem mantê-la acesa (há ainda a obrigação em túneis, chuva, neblina ou cerração). Não se exige mais luz baixa em qualquer rodovia a qualquer hora."
+ },
+ {
+  "hash": "79cc8ac194aa9b8c4a13a78f08d1934b",
+  "alternativas": [
+   "infração leve.",
+   "infração gravíssima.",
+   "infração média.",
+   "infração grave.",
+   "conduta permitida, desde que haja capacete infantil."
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 244, V (redação da Lei nº 14.071/2020): é infração gravíssima, com multa e suspensão do direito de dirigir, transportar em motocicleta criança menor de 10 anos ou que não tenha condições de cuidar da própria segurança. A criança menor de sete anos está abrangida (o limite anterior do Código era de sete anos)."
+ },
+ {
+  "hash": "af92c81d456e933cb82ab1284ac3f699",
+  "alternativas": [
+   "conduta permitida por até quinze minutos com pisca-alerta ligado, desde que o condutor permaneça no veículo e o retire imediatamente quando ônibus se aproximar do ponto de parada sinalizado na via pública urbana.",
+   "infração leve punida apenas com advertência escrita, pois ponto de ônibus é espaço público compartilhado que pode ser usado para estacionamento quando não houver coletivo aguardando embarque de passageiros no momento da fiscalização realizada.",
+   "crime de obstrução de serviço público punido com detenção, ainda que o estacionamento ocorra de madrugada, fora do horário de operação das linhas de transporte coletivo que utilizam o ponto sinalizado na via pública municipal fiscalizada.",
+   "infração média, com multa e remoção do veículo, por prejudicar a parada dos ônibus e o embarque seguro de passageiros no local sinalizado.",
+   "irregularidade de responsabilidade da empresa concessionária de transporte coletivo, que deve fiscalizar seus pontos de parada, vedada a autuação de condutores particulares que estacionam nesses locais delimitados por sinalização horizontal viária regulamentar."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 181, XIII: estacionar onde houver sinalização horizontal delimitadora de ponto de embarque ou desembarque de transporte coletivo (ou, na falta dela, a menos de dez metros antes e depois do marco do ponto) é infração média, com multa e remoção do veículo. Pisca-alerta e horário não autorizam a conduta."
+ },
+ {
+  "hash": "2d5e1e7661ce6db60b47fa3776916a99",
+  "alternativas": [
+   "conduta lícita quando realizada com habilidade pelo condutor experiente, pois o dever de não acelerar ao ser ultrapassado admite exceção tácita para motoristas profissionais habilitados.",
+   "crime de racha punido com detenção e suspensão da habilitação, ainda que não haja disputa, competição ou exibição de perícia entre os condutores envolvidos na manobra de ultrapassagem realizada na via pública.",
+   "conduta atípica, pois nenhum dispositivo do CTB disciplina o comportamento do condutor que está sendo ultrapassado por outro veículo mais rápido em via de pista simples e mão dupla de direção.",
+   "infração de responsabilidade exclusiva do condutor que ultrapassa, vedada a autuação de quem acelera deliberadamente para impedir a conclusão segura da manobra alheia iniciada em local permitido pela sinalização viária existente.",
+   "conduta vedada ao condutor que está sendo ultrapassado, conforme o dever imposto pelo art. 30, II, do CTB."
+  ],
+  "correta": 4,
+  "explicacao": "CTB, art. 30, I e II: o condutor que percebe o propósito de outro de ultrapassá-lo não deve acelerar a marcha, esteja na faixa da esquerda (caso em que deve deslocar-se para a direita) ou nas demais. O art. 199 trata de outra conduta: ultrapassar pela direita."
+ },
+ {
+  "hash": "f6d57a3df1873214b13f4a2cf803ef0c",
+  "alternativas": [
+   "qualquer pessoa abordada em via pública, independentemente de prisão, investigação ou condenação por crime de natureza grave.",
+   "condenados à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional.",
+   "testemunhas e vítimas de crimes violentos, cujos perfis devem ser incluídos permanentemente no banco nacional de perfis genéticos.",
+   "condenados por contravenções penais e crimes culposos de trânsito, sem distinção quanto à gravidade ou à natureza dolosa do fato.",
+   "servidores públicos em geral, como requisito de posse em cargo efetivo da administração pública federal, estadual ou municipal."
+  ],
+  "correta": 1,
+  "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: o condenado à pena de reclusão em regime inicial fechado será obrigatoriamente submetido à identificação do perfil genético, por ocasião do ingresso no estabelecimento prisional. A redação anterior limitava a coleta a condenados por crimes violentos graves e a certos crimes hediondos. Não alcança pessoas abordadas na rua, testemunhas, vítimas nem servidores."
+ },
+ {
+  "hash": "a37a2adc264b29ed033418bbcd127d19",
+  "alternativas": [
+   "qualquer pessoa abordada em blitz policial, ainda que sem indício de crime, para alimentação preventiva do banco nacional de perfis genéticos de identificação criminal.",
+   "testemunhas arroladas em processo penal, que devem fornecer material genético como condição para prestar depoimento perante a autoridade judiciária competente do caso.",
+   "vítimas de crimes patrimoniais sem violência, cujos perfis passam a integrar permanentemente o banco de dados destinado à identificação de autores de delitos futuros.",
+   "todos os recém-nascidos em hospitais públicos, com armazenamento compulsório do perfil genético para fins de identificação civil e criminal ao longo de toda a vida.",
+   "condenados à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional."
+  ],
+  "correta": 4,
+  "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: a identificação do perfil genético é obrigatória para o condenado à pena de reclusão em regime inicial fechado, no ingresso no estabelecimento prisional, com sigilo e finalidade restrita à identificação. A redação anterior limitava a coleta a condenados por crimes violentos graves e a certos crimes hediondos."
+ },
+ {
+  "hash": "7ae5a9401c5c2a0884df7c4fd66a7e5c",
+  "alternativas": [
+   "crimes punidos com reclusão, em regime inicial fechado, no ingresso no presídio",
+   "qualquer infração penal, inclusive contravenções e crimes culposos de menor potencial ofensivo",
+   "crimes punidos somente com detenção, ainda que cumprida em regime aberto",
+   "infrações administrativas de trânsito que resultem em suspensão do direito de dirigir do condutor",
+   "crimes tributários e financeiros, por envolverem movimentação de valores em contas bancárias"
+  ],
+  "correta": 0,
+  "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: a coleta é obrigatória para o condenado à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional. Não alcança contravenções nem infrações administrativas, que não geram pena de reclusão."
+ },
+ {
+  "hash": "d9e097261f22ac39b93e5b3ab74bb8d7",
+  "alternativas": [
+   "identificação do perfil genético, mediante extração de DNA por técnica adequada e indolor.",
+   "identificação por tatuagem, para marcar o condenado e facilitar a sua localização.",
+   "lobotomia, como medida terapêutica e de segurança de caráter obrigatório e permanente.",
+   "esterilização cirúrgica, como medida de prevenção da reincidência delitiva no futuro.",
+   "monitoração por radiofrequência, sempre aplicada ao regime fechado, em substituição ao DNA."
+  ],
+  "correta": 0,
+  "explicacao": "LEP, art. 9º-A: a identificação do perfil genético se faz por extração de DNA, por técnica adequada e indolor. Desde a Lei nº 15.295/2025 ela alcança todo condenado à pena de reclusão em regime inicial fechado (antes, apenas os condenados por crimes violentos graves e certos hediondos)."
+ },
+ {
+  "hash": "afe68370be70d164da45c995d9488eaa",
+  "alternativas": [
+   "apenas a morte da mulher ocorrida na residência da vítima, durante o período noturno.",
+   "violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher.",
+   "a morte de qualquer mulher, por motivo qualquer, ainda que não relacionado à condição feminina.",
+   "exclusivamente a morte da mulher em contexto de relação de trabalho ou de prestação de serviços.",
+   "somente a morte da mulher por seu cônjuge ou companheiro, com prévia prática de violência."
+  ],
+  "correta": 1,
+  "explicacao": "O feminicídio exige razões da condição do sexo feminino, que incluem violência doméstica e familiar e menosprezo ou discriminação à condição de mulher. Atenção: desde a Lei nº 14.994/2024 ele deixou de ser qualificadora do art. 121, § 2º, VI, e passou a ser crime autônomo (CP, art. 121-A)."
+ },
+ {
+  "hash": "9f5547c5ed721042ea5dc82ff6a4b2ac",
+  "alternativas": [
+   "declarou a política constitucional e admitiu a heteroidentificação complementar à autodeclaração.",
+   "estendeu a reserva automaticamente a todos os Estados, sem necessidade de lei estadual própria.",
+   "declarou a reserva inconstitucional, por violar o princípio da igualdade entre os candidatos ao cargo.",
+   "limitou a reserva às carreiras jurídicas, por serem as de maior desigualdade racial no país.",
+   "declarou a reserva constitucional, mas vedou qualquer verificação da autodeclaração pela administração."
+  ],
+  "correta": 0,
+  "explicacao": "Na ADC 41, o STF julgou constitucional a reserva de vagas da Lei nº 12.990/2014 e admitiu a heteroidentificação como complemento da autodeclaração, com respeito à dignidade e ao contraditório. Atenção: a Lei nº 12.990/2014 foi revogada pela Lei nº 15.142/2025, que passou a reservar 30% das vagas a pessoas pretas e pardas, indígenas e quilombolas."
+ },
+ {
+  "hash": "557d8d39fa18d91a48b5ec6f0d841a5e",
+  "alternativas": [
+   "apenas infração administrativa gravíssima, punida com multa e remoção do veículo, sem qualquer consequência penal para o autor.",
+   "contravenção de falsidade documental, ainda que o sinal identificador seja o principal meio de individualização do veículo automotor.",
+   "crime previsto no art. 311 do Código Penal, punido com reclusão e multa.",
+   "conduta atípica se o veículo for próprio, pois o proprietário pode alterar livremente sinais identificadores do seu bem móvel.",
+   "crime apenas quando praticado por servidor público do órgão de trânsito, sendo atípica a conduta de particulares e oficinas mecânicas."
+  ],
+  "correta": 2,
+  "explicacao": "Código Penal, art. 311 (redação da Lei nº 14.562/2023): adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização, é crime punido com reclusão, de três a seis anos, e multa. O art. 311 do CTB trata de outra conduta: trafegar em velocidade incompatível com a segurança."
+ },
+ {
+  "hash": "51d1cc13622f541d708bf2bf3aa80113",
+  "alternativas": [
+   "torna públicos os dados genéticos, que devem ser divulgados nos sistemas de consulta de antecedentes.",
+   "só pode ser realizada depois do cumprimento integral da pena, para fins de reabilitação.",
+   "é obrigatória, por extração de DNA com técnica indolor, e os dados ficam em banco sigiloso de perfis genéticos.",
+   "é aplicável apenas aos condenados por crimes contra o patrimônio, em razão do potencial de reincidência.",
+   "depende do consentimento expresso do condenado, que pode recusar sem consequência disciplinar."
+  ],
+  "correta": 2,
+  "explicacao": "A identificação do perfil genético é feita por extração de DNA, por técnica adequada e indolor, com armazenamento em banco sigiloso. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado (antes, o critério era a natureza do crime, como o doloso com violência grave contra a pessoa)."
+ },
+ {
+  "hash": "a3264767ee2a06d77829a035a3224c03",
+  "alternativas": [
+   "morte, reclusão, detenção, multa, prestação de serviços à comunidade e limitação de fim de semana, sem outras modalidades.",
+   "reclusão, detenção, advertência, repreensão, detenção disciplinar e licenciamento a bem da disciplina, todas como penas principais.",
+   "morte, reclusão, detenção, prisão e impedimento, sem outras modalidades.",
+   "prisão, impedimento, perda do posto e da patente, exclusão das Forças Armadas e suspensão dos direitos políticos, sem distinção.",
+   "reforma, multa, interdição temporária de direitos, perda de bens e valores e recolhimento domiciliar monitorado eletronicamente."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento. A suspensão do exercício do posto e a reforma (antigas alíneas f e g) foram revogadas. Perda do posto, exclusão das Forças Armadas e suspensão dos direitos políticos são penas acessórias (art. 98)."
+ },
+ {
+  "hash": "d2c5f3d8196392f2249ee4f9463de08f",
+  "alternativas": [
+   "a reclusão, que é pena principal e privativa de liberdade.",
+   "a perda de posto e patente, que é pena acessória.",
+   "o impedimento, que é pena principal aplicável à insubmissão.",
+   "a prisão, que também integra o rol das penas principais.",
+   "a detenção, que também é pena principal privativa de liberdade."
+  ],
+  "correta": 1,
+  "explicacao": "O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento (a suspensão do exercício do posto e a reforma foram revogadas). A perda de posto e patente é pena acessória (art. 98)."
+ },
+ {
+  "hash": "ae80268c534f5a4d5bb31db41957ebf0",
+  "alternativas": [
+   "o CPM não prevê, como penas principais autônomas, as penas restritivas de direitos do Código Penal comum.",
+   "prestação de serviços à comunidade é pena principal do CPM desde a sua redação original, em 1969.",
+   "a pena de multa é a pena principal mais aplicada aos crimes militares próprios previstos no CPM vigente.",
+   "a Lei 14.688/2023 introduziu todas as penas restritivas de direitos do CP como penas principais do CPM.",
+   "impedimento e reforma foram revogados, restando apenas reclusão e detenção como penas principais militares."
+  ],
+  "correta": 0,
+  "explicacao": "As penas principais do CPM são morte, reclusão, detenção, prisão e impedimento (art. 55, na redação da Lei nº 14.688/2023, que revogou a suspensão do exercício do posto e a reforma). Não há penas restritivas de direitos nem multa como pena principal autônoma, e o impedimento não foi revogado."
+ },
+ {
+  "hash": "4e178c87125d94f5e83e9cb6176fe878",
+  "alternativas": [
+   "prisão perpétua, aplicável a crimes militares de maior gravidade em tempo de paz",
+   "trabalho forçado em obras públicas sem remuneração ou limite de jornada diária",
+   "banimento do território nacional por prazo indeterminado após cumprimento da pena, usualmente",
+   "exclusão das Forças Armadas, aplicável à praça nas hipóteses previstas em lei",
+   "confisco geral de todos os bens do condenado e de seus familiares diretos"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 98 do CPM lista as penas acessórias, entre elas a exclusão das Forças Armadas, a perda de posto e patente, a indignidade para o oficialato e a suspensão dos direitos políticos. Não há prisão perpétua, trabalho forçado, banimento nem confisco geral."
+ },
+ {
+  "hash": "6655447c7aeed5469c759b9e593c1e1b",
+  "alternativas": [
+   "apenas transgressão disciplinar, pois preso militar não pode cometer crime em custódia, em regra",
+   "crime de evasão de preso, sem prejuízo da pena correspondente à violência",
+   "crime de deserção, ainda que não se ausente da unidade por mais de oito dias",
+   "crime de motim, por desobedecer coletivamente às ordens da autoridade custodiante, usualmente",
+   "nenhum crime, pois a fuga é sempre exercício regular de direito do preso militar"
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 180: evadir-se, ou tentar evadir-se, o preso ou internado usando violência contra a pessoa, com pena de detenção de um a dois anos, além da correspondente à violência. A fuga de preso do art. 178 é outra figura, a de quem promove ou facilita a fuga."
+ },
+ {
+  "hash": "7a9a42c66eefda94c3ff90cc76717682",
+  "alternativas": [
+   "reduzir automaticamente a pena à metade em todos os casos julgados",
+   "transformar o crime doloso em crime culposo de menor gravidade penal, usualmente",
+   "agravar a pena por demonstrar desconhecimento da disciplina militar",
+   "permitir a atenuação ou substituição da pena, salvo em crime contra o dever militar",
+   "extinguir apenas a responsabilidade civil, mantida integralmente a penal, em regra"
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 35: se o agente supõe lícito o fato por ignorância ou erro de interpretação da lei, escusáveis, a pena pode ser atenuada ou substituída por outra menos grave, salvo em crime que atente contra o dever militar. Diferente do art. 21 do Código Penal, não há isenção de pena."
+ },
+ {
+  "hash": "4d99d76ae203109626ae361b542eb81c",
+  "alternativas": [
+   "condenação integral, pois o desconhecimento da lei é sempre inescusável e nunca produz qualquer efeito penal.",
+   "absolvição por atipicidade, porque o erro sobre a ilicitude elimina o dolo em qualquer hipótese imaginável.",
+   "atenuação da pena ou substituição por outra menos grave, salvo em crime contra o dever militar.",
+   "diminuição obrigatória de metade da pena, seja o erro evitável ou inevitável nas circunstâncias do caso.",
+   "reconhecimento de crime impossível, já que quem erra sobre a proibição não pode consumar crime algum."
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 35: o erro de direito escusável permite atenuar a pena ou substituí-la por outra menos grave, salvo em crime que atente contra o dever militar. O CPM não isenta de pena, ao contrário do art. 21 do Código Penal comum."
+ },
+ {
+  "hash": "c474711627ed976412c7ad6896414278",
+  "alternativas": [
+   "furto simples, pois subtrai coisa alheia móvel sem consentimento do proprietário",
+   "peculato, por se apropriar de bem de que tem a posse em razão do cargo",
+   "roubo, por empregar violência ou grave ameaça contra a vítima do crime",
+   "estelionato, por induzir a vítima em erro mediante artifício ou ardil fraudulento",
+   "receptação, por adquirir coisa que sabe ser produto de crime anterior"
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 303: apropriar-se de dinheiro, valor ou bem móvel, público ou particular, de que tem a posse ou detenção em razão do cargo ou comissão é peculato, com pena de reclusão de três a quinze anos. Não há subtração, violência nem fraude."
+ },
+ {
+  "hash": "c31b84f433966acbdfeedddb81e8fee0",
+  "alternativas": [
+   "dois anos, como na redação anterior do Código Penal Militar",
+   "quatro anos, prazo reservado a crimes punidos com reforma do militar",
+   "três anos, quando o máximo da pena é inferior a um ano",
+   "um ano, correspondente exatamente ao máximo da pena cominada",
+   "oito anos, prazo geral aplicável a qualquer crime militar de tempo de paz"
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 125, VII, na redação da Lei nº 14.688/2023: a prescrição ocorre em três anos se o máximo da pena é inferior a um ano. Se o máximo for igual a um ano, o prazo é de quatro anos (inciso VI)."
+ },
+ {
+  "hash": "94fe2067a9a955b92fe060cf660ea71d",
+  "alternativas": [
+   "homicídio qualificado em concurso material com furto, pois não existe figura de roubo seguido de morte no Brasil.",
+   "lesão corporal seguida de morte, ainda que a morte tenha sido dolosamente causada para subtrair os valores.",
+   "roubo simples, sendo a morte mero resultado culposo irrelevante para a classificação do crime patrimonial.",
+   "crime militar próprio de homicídio apenas, afastada qualquer tipificação patrimonial do fato praticado.",
+   "latrocínio, previsto no art. 242, § 3º, do CPM, com pena de reclusão."
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 242, § 3º: se, para praticar o roubo ou assegurar a impunidade ou a detenção da coisa, o agente ocasiona dolosamente a morte de alguém, a pena é de reclusão de quinze a trinta anos, ainda que a lesão patrimonial não se consume. O próprio CPM prevê a figura."
+ },
+ {
+  "hash": "a873ac843c6f8a39383fc203465af246",
+  "alternativas": [
+   "nenhum crime, porque militar em serviço está imune às normas de trânsito em qualquer circunstância.",
+   "apenas embriaguez em serviço do CPM, sendo vedada qualquer outra tipificação penal do mesmo fato.",
+   "homicídio culposo consumado, ainda que não tenha ocorrido morte nem lesão de qualquer pessoa.",
+   "embriaguez ao volante do art. 279 do CPM (veículo sob administração militar).",
+   "deserção, pois conduzir viatura embriagado equivale juridicamente a ausentar-se da unidade militar."
+  ],
+  "correta": 3,
+  "explicacao": "CPM, art. 279: dirigir veículo motorizado, sob administração militar, na via pública, em estado de embriaguez, com detenção de três meses a um ano. A norma militar especial alcança a viatura oficial, além da repercussão disciplinar."
+ },
+ {
+  "hash": "8e160792775d2a3be751bdf73dc64b05",
+  "alternativas": [
+   "prevaricação em qualquer hipótese, ainda que não haja interesse pessoal ou sentimento na omissão praticada.",
+   "omissão de notificação de doença, crime do médico militar previsto no CPM.",
+   "falsidade ideológica, porque não notificar equivale a inserir declaração falsa em documento público oficial.",
+   "crime impossível, já que doenças de notificação compulsória não interessam à saúde pública brasileira atual.",
+   "nenhum crime, pois o sigilo médico impede absolutamente qualquer notificação compulsória prevista em lei."
+  ],
+  "correta": 1,
+  "explicacao": "CPM, art. 297: deixar o médico militar, no exercício da função, de denunciar à autoridade pública doença cuja notificação é compulsória, com detenção de seis meses a dois anos. O CPM tem tipo próprio, semelhante ao art. 269 do Código Penal."
+ },
+ {
+  "hash": "def90ec1f66480ca9c79ad62be1e99b3",
+  "alternativas": [
+   "agravo de instrumento, recurso típico do processo civil e cabível contra qualquer decisão interlocutória militar.",
+   "apelação, ainda que não exista sentença de mérito e o ato impugnado seja apenas o indeferimento do recurso.",
+   "novo recurso em sentido estrito, contra a decisão que não recebe apelação ou recurso.",
+   "mandado de segurança como única via, sendo a carta testemunhável instituto extinto do processo penal brasileiro.",
+   "embargos de declaração, que servem para suprir omissão e também para destrancar recurso denegado na origem."
+  ],
+  "correta": 2,
+  "explicacao": "CPPM, art. 516, q: cabe recurso em sentido estrito da decisão que não receber a apelação ou recurso. O CPPM não prevê carta testemunhável. A apelação ataca sentença, o agravo de instrumento é do processo civil e os embargos de declaração só esclarecem a decisão."
+ },
+ {
+  "hash": "abe820ed36e2dbb0327b1b9c39d17523",
+  "alternativas": [
+   "nunca é computado, pois menagem é benefício e não restrição à liberdade do acusado militar processado.",
+   "só é computado se o condenado for oficial, sendo vedada a detração para praças das Forças Armadas.",
+   "é computado em dobro, como compensação automática por ter permanecido fora do estabelecimento prisional.",
+   "depende do local: se concedida em residência ou cidade, não conta no cumprimento da pena.",
+   "extingue a pena por completo, independentemente da duração da menagem e do quantum da condenação imposta."
+  ],
+  "correta": 3,
+  "explicacao": "CPPM, art. 268: a menagem concedida em residência ou cidade não é levada em conta no cumprimento da pena. Não é verdade, portanto, que todo tempo de menagem se compute, nem que a regra dependa do posto do condenado."
+ },
+ {
+  "hash": "8d827a608bfb4df8b5ace1517b5658f4",
+  "alternativas": [
+   "auxiliar a acusação, propor meios de prova, juntar documentos e arrazoar recursos do Ministério Público.",
+   "substituir o Ministério Público Militar na titularidade da ação penal pública, oferecendo denúncia em seu lugar.",
+   "julgar o acusado juntamente com o conselho de justiça, votando sobre condenação e fixação da pena aplicável.",
+   "impedir arquivamento de inquérito determinado judicialmente a pedido do Ministério Público Militar competente.",
+   "aplicar pena disciplinar ao acusado durante o processo, independentemente de decisão do órgão jurisdicional."
+  ],
+  "correta": 0,
+  "explicacao": "CPPM, art. 65: o assistente pode propor meios de prova, requerer perguntas às testemunhas, apresentar quesitos, juntar documentos, arrazoar os recursos do Ministério Público e participar do debate oral. O § 1º veda que ele interponha recursos, salvo contra o despacho que indeferir a assistência."
+ },
+ {
+  "hash": "0499a5b2a75e6f08f0d7e22461115594",
+  "alternativas": [
+   "condena o acusado a pena privativa de liberdade, hipótese típica de apelação contra sentença de mérito proferida.",
+   "absolve o acusado por insuficiência de provas, decisão impugnável apenas por revisão criminal após trânsito em julgado, sem que caiba interpretação conforme a legislação vigente sobre o assunto.",
+   "determina simples juntada de documento aos autos, ato ordinatório sem conteúdo decisório relevante para as partes.",
+   "não recebe a denúncia, decide sobre prisão preventiva ou concede ou nega a menagem, nos casos legais.",
+   "homologa acordo disciplinar interno da unidade, matéria estranha à jurisdição da Justiça Militar competente."
+  ],
+  "correta": 3,
+  "explicacao": "CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação."
+ },
+ {
+  "hash": "a89557e7520a94c9e02f4bfebf42e02f",
+  "alternativas": [
+   "infração grave, sujeita a multa e remoção do veículo.",
+   "infração gravíssima, por ocupar área destinada à separação dos fluxos e à segurança viária",
+   "infração leve, punida apenas com advertência por escrito na primeira ocorrência registrada",
+   "parada regulamentar, equivalente ao estacionamento junto à guia da calçada da avenida",
+   "conduta permitida em fins de semana, quando o fluxo de veículos na avenida é menor"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 181, VIII: estacionar ao lado ou sobre canteiro central é infração grave, punida com multa, com a medida administrativa de remoção do veículo. Não é infração gravíssima nem leve, e não há exceção para fins de semana."
+ },
+ {
+  "hash": "1ea03c096f8143fa83476a06bda265d8",
+  "alternativas": [
+   "ter o limite de velocidade sinalizado na via e o medidor visível, sem ocultação.",
+   "ser totalmente oculta, para surpreender condutores em excesso de velocidade",
+   "ocorrer apenas em vias urbanas centrais de grande movimento comercial",
+   "dispensar qualquer aferição metrológica do equipamento utilizado na via",
+   "ser realizada somente por agentes uniformizados posicionados na pista"
+  ],
+  "correta": 0,
+  "explicacao": "A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e veda instalá-lo de modo velado ou não ostensivo. Ela não exige placa informando que há radar. O medidor passa por verificação metrológica."
+ },
+ {
+  "hash": "1eb9717eb747ee29329e9dad55d6ff2e",
+  "alternativas": [
+   "exercício regular do direito de propriedade sobre bem ainda não vendido em leilão",
+   "conduta atípica, pois bens penhorados permanecem livres para alienação pelo devedor",
+   "apenas inadimplemento civil, sem qualquer relevância penal em hipótese alguma",
+   "crime apenas se o bem pertencer à União e estiver em depósito de quartel militar",
+   "fraude à execução, da lei penal comum, que pode ser militar por extensão"
+  ],
+  "correta": 4,
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude à execução. A figura é da lei penal comum (CP, art. 179) e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "hash": "e15276a43ae6cf1cda0ad2ff254622df",
+  "alternativas": [
+   "estratégia legítima de defesa, protegida pelo contraditório e pela ampla defesa",
+   "apenas falta ética do advogado, sem repercussão penal para quem altera a cena",
+   "conduta atípica se a inovação ocorrer antes da chegada da perícia ao local do fato",
+   "crime apenas quando praticado pelo próprio juiz da causa em benefício de uma parte",
+   "fraude processual, da lei penal comum, que pode ser militar por extensão"
+  ],
+  "correta": 4,
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude processual. A inovação artificiosa é prevista no CP, art. 347, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "hash": "c930babf40bbe14d7216555478e9ec0d",
+  "alternativas": [
+   "exercício regular de direito sempre que a pretensão do agente for legítima",
+   "legítima defesa necessariamente, ainda que não haja agressão injusta atual",
+   "conduta atípica quando praticada por superior hierárquico contra subordinado",
+   "exercício arbitrário das próprias razões, crime contra a administração da justiça",
+   "crime de abuso de autoridade em qualquer hipótese, mesmo sem uso da função"
+  ],
+  "correta": 3,
+  "explicacao": "Exercício arbitrário das próprias razões é crime do CP, art. 345, contra a administração da justiça. O Código Penal Militar não tem tipo próprio: a conduta só é militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "hash": "00a8708c3965fd8c146e98a28227f886",
+  "alternativas": [
+   "conduta sempre lícita para militar armado, em qualquer local e circunstância",
+   "crime de homicídio tentado necessariamente, mesmo sem intenção de atingir alguém",
+   "simples transgressão disciplinar, ainda que haja risco concreto a terceiros",
+   "crime de disparo de arma de fogo, pelo perigo gerado à incolumidade pública",
+   "exercício regular de direito de treinamento, dispensada autorização superior"
+  ],
+  "correta": 3,
+  "explicacao": "Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º)."
+ },
+ {
+  "hash": "abca8047b38bec528ba6c0c2a8ade9e9",
+  "alternativas": [
+   "for transferido de unidade por interesse do serviço, ainda que cumpra todas as condições judiciais impostas.",
+   "apresentar recurso contra sentença, exercício de direito que automaticamente revoga benefício concedido ao réu.",
+   "descumprir a sentença, for condenado por crime doloso ou não reparar o dano sem motivo.",
+   "receber promoção por antiguidade, fato administrativo incompatível com manutenção da suspensão condicional.",
+   "solicitar assistência jurídica gratuita, conduta que demonstra descumprimento das condições do período de prova, ainda que haja disciplina normativa específica sobre a matéria."
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave."
+ },
+ {
+  "hash": "2fd66d0e0074579c5b57faefca97803d",
+  "alternativas": [
+   "A e B apenas, destinadas a motocicletas e automóveis de passeio",
+   "C, D e E, destinadas a veículos de carga e de transporte de passageiros",
+   "somente ACC, destinada à condução de ciclomotores de baixa potência",
+   "todas as categorias, sem qualquer exceção prevista na legislação vigente",
+   "nenhuma categoria, tendo sido abolido do processo de habilitação"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas."
+ },
+ {
+  "hash": "ee0e138cbd8d4b640d2957a49e68c27c",
+  "alternativas": [
+   "copiam a impressão digital do proprietário do volante, usando-a para ligar o veículo sem a chave presencial original.",
+   "removem o motor do veículo e o substituem por outro, método característico do ataque relay a chaves presenciais.",
+   "usam luminol no receptor da chave, reagente que destrava portas e ignição de veículos com sistema keyless.",
+   "amplificam/retransmitem o sinal entre chave e veículo, fazendo o carro interpretar que a chave está próxima para abrir e ligar.",
+   "clonam a placa do veículo, o que por si só permite abrir e ligar o carro sem qualquer sinal da chave original."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "6147c6359b7f8832b41717c0eb36459a",
+  "alternativas": [
+   "qualquer lesão por eletricidade atmosférica, como a produzida pela queda de um raio.",
+   "a lesão local produzida pela corrente, sem repercussão sistêmica sobre o organismo.",
+   "a morte por fulguração, quando a vítima é atingida indiretamente pela descarga elétrica, em qualquer circunstância, dispensada a correlação com a história do caso e com os exames complementares.",
+   "a morte produzida pela corrente elétrica artificial; eletroplessão abrange os seus efeitos, fatais ou não.",
+   "o conjunto de queimaduras térmicas produzidas pelo contato com superfícies aquecidas, em qualquer circunstância, dispensada a correlação com a história do caso e com os exames complementares."
+  ],
+  "correta": 3,
+  "explicacao": "Na distinção mais usada, eletroplessão é o conjunto dos efeitos da eletricidade artificial, fatais ou não, e eletrocussão designa a morte por ela causada (ou a execução em cadeira elétrica). Fulminação e fulguração referem-se à eletricidade natural (raio)."
+ },
+ {
+  "hash": "331b5b99f24d2eb66ea5de89c75506d8",
+  "alternativas": [
+   "coloração do pelo, pois apenas pelos humanos apresentam pigmentação natural visível ao microscópio óptico, como se observa habitualmente na prática pericial forense brasileira.",
+   "comprimento do fio, uma vez que pelos animais são sempre mais curtos que os pelos humanos examinados.",
+   "presença de raiz, existente somente nos pelos humanos arrancados, e ausente nos pelos de origem animal.",
+   "relação entre medula e córtex, sendo a medula em regra larga no animal e fina, fragmentada ou ausente no homem.",
+   "reação ao luminol, positiva apenas nos pelos humanos contaminados por sangue da própria vítima do crime."
+  ],
+  "correta": 3,
+  "explicacao": "O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda."
+ },
+ {
+  "hash": "82388ae66850ad21eb06ee175ab1f669",
+  "alternativas": [
+   "infrações administrativas, independentemente de processo judicial e de condenação.",
+   "qualquer contravenção, mesmo que de menor potencial ofensivo e sem pena de prisão, após o trânsito em julgado.",
+   "crimes dolosos praticados com violência grave contra a pessoa, ou por crimes hediondos.",
+   "apenas crimes contra o patrimônio, sem violência ou grave ameaça à pessoa.",
+   "crimes culposos de trânsito, ainda que sem lesão corporal à vítima ou a terceiro."
+  ],
+  "correta": 2,
+  "explicacao": "A Lei nº 12.654/2012 previu a coleta para condenados por crime doloso com violência grave contra a pessoa ou por crime hediondo. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado."
+ },
+ {
+  "hash": "de73a8e41981480aea8650728c8b5a10",
+  "alternativas": [
+   "fixa a pena definitiva do acusado, em substituição à sentença do juiz competente.",
+   "impede qualquer apuração do fato, pois o indígena é sempre imune à lei penal brasileira, sem exceção para qualquer delito.",
+   "substitui a necropsia, que fica dispensada quando a vítima também for indígena.",
+   "dispensa o contraditório, porque o laudo antropológico é verdade absoluta e vinculante.",
+   "subsidia a avaliação dos costumes e da cultura do acusado e de sua compreensão do caráter ilícito do fato."
+  ],
+  "correta": 4,
+  "explicacao": "A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição."
+ },
+ {
+  "hash": "c9f883af9f47da7873831fc1f399988a",
+  "alternativas": [
+   "data do pedido de registro de candidatura do interessado.",
+   "data do primeiro turno da eleição, em qualquer hipótese.",
+   "data da posse, salvo quando lei fixar data diversa.",
+   "data da realização da convenção partidária que o escolheu.",
+   "data da diplomação pela Justiça Eleitoral competente."
+  ],
+  "correta": 2,
+  "explicacao": "Lei 9.504/1997, art. 11, §2º: a idade mínima exigida como condição de elegibilidade é verificada tendo por referência a data da posse, salvo quando fixada data diversa na Constituição ou em lei. Atenção: a Lei 15.230/2025 alterou esse parágrafo, de modo que, para vereadores, a idade é aferida na data-limite para o pedido de registro, e, para os demais cargos legislativos, considera-se a posse presumida. O gabarito continua válido: a regra geral é a data da posse, salvo lei que fixe data diversa."
+ },
+ {
+  "hash": "a8567c27d584dd2c94b463cb7b5e2b36",
+  "alternativas": [
+   "o sorteio entre os partidos, realizado pela emissora de rádio.",
+   "a representação dos partidos na Câmara dos Deputados, na forma da lei.",
+   "a ordem alfabética do nome das legendas registradas no TSE.",
+   "a quantidade de recursos que cada partido arrecadou em doações.",
+   "o número de filiados de cada partido, apurado em cada Estado."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 9.504/1997, art. 47, §2º: o tempo do horário eleitoral gratuito é distribuído 90% proporcionalmente ao número de representantes na Câmara dos Deputados (para coligações, soma dos seis maiores partidos) e 10% igualitariamente. O critério é a representação na Câmara, e não o número de filiados, a arrecadação ou sorteio."
+ },
+ {
+  "hash": "4b6cf9338769a2a3c066187ea651a385",
+  "alternativas": [
+   "Depende de prévia autorização legislativa (CF, art. 167, IX).",
+   "Pode ser feita por decreto, sem lei, considerada a hipótese ordinária prevista para a situação",
+   "É livre para o Executivo em caso de urgência.",
+   "Depende apenas de registro no Tribunal de Contas.",
+   "Só é permitida para fundos de pensão privados."
+  ],
+  "correta": 0,
+  "explicacao": "CF, art. 167, IX: é vedada a instituição de fundos de qualquer natureza sem prévia autorização legislativa. O inciso VIII trata de utilização de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos. Os fundos especiais são regulados também pela Lei 4.320/1964, arts. 71 a 74."
+ },
+ {
+  "hash": "5b0afd83d644adc29eed51ed8ec81bbd",
+  "alternativas": [
+   "a totalidade é distribuída igualmente entre todos os municípios do estado, independentemente do valor adicionado gerado em seus respectivos territórios municipais.",
+   "pelo menos metade é distribuída na proporção da população municipal, e o restante conforme critérios livremente definidos pelo governador do estado interessado.",
+   "pelo menos três quartos são distribuídos conforme lei estadual, e até um quarto na proporção do valor adicionado das operações realizadas nos territórios municipais.",
+   "a totalidade é distribuída na proporção do valor adicionado, vedada qualquer parcela vinculada a critérios de desempenho educacional dos municípios beneficiários.",
+   "pelo menos 65% na proporção do valor adicionado das operações em seus territórios, e até 35% conforme lei estadual, com ao menos 10 pontos percentuais por indicadores de educação."
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 158, IV e parágrafo único, com redação da EC 108/2020: 25% do ICMS pertencem aos municípios. Desse total, I) pelo menos 65% na proporção do valor adicionado nas operações realizadas em seus territórios; II) até 35% conforme lei estadual, assegurado que pelo menos 10 pontos percentuais sejam distribuídos com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos. A divisão antiga em 3/4 e 1/4 foi superada pela EC 108/2020."
+ },
+ {
+  "hash": "fe24dcf3fbc23b9748be4d437f99dd8c",
+  "alternativas": [
+   "a despesa com pessoal ultrapassar o limite prudencial previsto na Lei de Responsabilidade Fiscal por um único quadrimestre de apuração.",
+   "o município deixar de realizar audiências públicas durante a elaboração do projeto de lei orçamentária anual do exercício financeiro seguinte.",
+   "não forem prestadas contas devidas na forma da lei, hipótese que, isoladamente, não autoriza intervenção estadual no município inadimplente.",
+   "não for paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada municipal devidamente reconhecida.",
+   "o município descumprir o limite de despesa com pessoal da LRF, hipótese prevista no art. 35 da Constituição."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 35, I: o estado intervém no município que deixar de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada. As demais hipóteses do art. 35 são: não prestação de contas devidas (II), não aplicação do mínimo exigido da receita municipal em ensino e em ações e serviços públicos de saúde (III), e necessidade de assegurar princípios constitucionais, observância de lei, ordem ou decisão judicial (IV). O descumprimento do limite de pessoal da LRF e a ausência de audiências públicas não estão entre elas."
+ },
+ {
+  "hash": "978d6c41a735a97d423d1fa1354c7dec",
+  "alternativas": [
+   "serão computadas integralmente na receita corrente líquida desses entes, elevando proporcionalmente seus limites de despesa com pessoal e de endividamento.",
+   "serão computadas apenas para o cálculo do limite de endividamento, mas não para o limite de despesa com pessoal dos entes federativos beneficiários.",
+   "serão computadas apenas para o cálculo do limite de despesa com pessoal, mas não para o limite de endividamento dos entes federativos beneficiários.",
+   "não serão computadas na receita corrente líquida desses entes para fins de cálculo dos limites de despesa com pessoal e de endividamento.",
+   "substituirão as transferências constitucionais devidas aos entes beneficiários, que deixarão de recebê-las no exercício da execução da emenda parlamentar."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 166, §16: as transferências obrigatórias da União para execução de emendas individuais destinadas a estados, DF e municípios não integram a receita corrente líquida do ente para fins de cálculo dos limites de despesa com pessoal (art. 166, §16) e de endividamento (art. 166-A, §1º, para as transferências especiais), e a execução não depende de convênio nas transferências especiais. As alternativas que as computam, em parte ou no todo, estão erradas."
+ },
+ {
+  "hash": "a51ce6354b9fa589686641509e76d83b",
+  "alternativas": [
+   "21,5% ao Fundo de Participação dos Municípios e 24,5% ao Fundo de Participação dos Estados e do Distrito Federal, invertidos os percentuais constitucionais.",
+   "20% ao Fundo de Participação dos Estados e 20% ao Fundo de Participação dos Municípios, reservado o restante aos fundos constitucionais regionais.",
+   "25% ao Fundo de Participação dos Estados e 25% ao Fundo de Participação dos Municípios, totalizando metade da arrecadação do imposto de renda e do IPI.",
+   "10% ao Fundo de Participação dos Estados e 10% ao Fundo de Participação dos Municípios, percentual idêntico ao do IPI sobre exportações de produtos industrializados.",
+   "21,5% ao FPE e 22,5% ao FPM, mais os acréscimos de 1% (dezembro), 1% (julho) e 1% (setembro) ao FPM."
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 159, I, a e b: do produto da arrecadação dos impostos sobre renda e IPI, a União entrega 50%, sendo 21,5% ao FPE e 22,5% ao FPM. O FPM recebe ainda 1% no primeiro decêndio de dezembro (EC 55/2007), 1% no primeiro decêndio de julho (EC 84/2014) e 1% no primeiro decêndio de setembro (EC 112/2021), chegando a 25,5% ao longo do ano. A base também inclui o imposto do art. 153, VIII (EC 132/2023)."
+ },
+ {
+  "hash": "6f2f0bc1b46648924a9442791029be9c",
+  "alternativas": [
+   "30 salários mínimos para a Fazenda federal, 40 para as Fazendas estaduais e distrital e 60 para as Fazendas municipais, invertidos os limites do ADCT.",
+   "60 salários mínimos para todas as Fazendas Públicas, independentemente da capacidade financeira do ente federativo devedor condenado judicialmente.",
+   "100 salários mínimos para a Fazenda federal, 60 para as Fazendas estaduais e 40 para as Fazendas municipais, conforme valores atualizados por lei ordinária.",
+   "60 salários mínimos para a Fazenda federal (Lei 10.259/2001), 40 para as Fazendas estaduais e distrital e 30 para as municipais (ADCT, art. 87).",
+   "20 salários mínimos para a Fazenda federal, 30 para as Fazendas estaduais e 40 para as Fazendas municipais, em ordem crescente de capacidade financeira."
+  ],
+  "correta": 3,
+  "explicacao": "ADCT, art. 87: até a edição de lei própria, consideram-se de pequeno valor os débitos de até 40 salários mínimos perante a Fazenda dos Estados e do DF e 30 salários mínimos perante a dos Municípios. O limite de 60 salários mínimos para a Fazenda federal vem da Lei 10.259/2001, art. 17, §1º, e não do ADCT."
+ },
+ {
+  "hash": "7bbf563574c1d88d1ed3b695a1ed7b0e",
+  "alternativas": [
+   "30 salários mínimos para todos os entes federativos, limite uniforme fixado pelo Ato das Disposições Constitucionais Transitórias da Constituição Federal.",
+   "60 salários mínimos para estados e municípios e 40 para a União, em razão da maior capacidade financeira dos entes subnacionais brasileiros atuais.",
+   "100 salários mínimos para a Fazenda federal e 60 para as fazendas estaduais e municipais, valores atualizados anualmente por resolução do Senado Federal.",
+   "60 salários mínimos para a Fazenda federal (Lei 10.259/2001), 40 para a estadual e do DF e 30 para a municipal (ADCT, art. 87).",
+   "o valor do maior benefício do regime geral de previdência social, critério adotado para todos os entes enquanto não editadas leis específicas próprias."
+  ],
+  "correta": 3,
+  "explicacao": "ADCT, art. 87: na ausência de lei própria, RPV de até 40 salários mínimos para Estados e DF (inciso I) e 30 para Municípios (inciso II). Para a União, o limite de 60 salários mínimos decorre da Lei 10.259/2001, art. 17, §1º."
+ },
+ {
+  "hash": "698dca6a9d1ac7f530da1251e7b5bb87",
+  "alternativas": [
+   "a fixação anual das alíquotas do imposto de renda",
+   "a organização interna de cada tribunal de contas estadual",
+   "finanças públicas e dívida pública externa e interna.",
+   "o valor nominal dos salários dos servidores municipais",
+   "a criação de cargos na administração direta federal"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 163: lei complementar disporá sobre finanças públicas; dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público; concessão de garantias pelas entidades públicas; emissão e resgate de títulos da dívida pública; fiscalização financeira da administração pública; operações de câmbio; e compatibilização das funções das instituições oficiais de crédito da União."
+ },
+ {
+  "hash": "1219adfd536833dc20b3fecf9c060219",
+  "alternativas": [
+   "2% da receita corrente líquida prevista para o exercício de execução da emenda parlamentar",
+   "1% da receita corrente líquida realizada no exercício anterior, incluídas as emendas de bancada",
+   "2% da receita corrente líquida realizada no exercício anterior.",
+   "0,5% do produto interno bruto apurado pelo Instituto Brasileiro de Geografia e Estatística",
+   "2,5% da receita tributária líquida arrecadada pela União no exercício financeiro anterior"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 166, §11, com redação da EC 126/2022: é obrigatória a execução das programações das emendas individuais em montante correspondente ao limite de que trata o §9º, ou seja, 2% da receita corrente líquida realizada no exercício anterior ao do encaminhamento do projeto (desse limite, 1,55% cabe às emendas de Deputados e 0,45% às de Senadores, §9º-A). A alternativa que fala em receita prevista para o exercício de execução está errada. As emendas de bancada têm limite próprio de 1% da RCL (§12)."
+ },
+ {
+  "hash": "0d6e9066035e5eda0c5500258cce7007",
+  "alternativas": [
+   "a totalidade dos três por cento, por ser a região mais populosa .",
+   "zero vírgula seis por cento, o mesmo que cabe ao Norte.",
+   "um vírgula oito por cento do total, metade ao semiárido.",
+   "apenas o que for definido em lei ordinária a cada exercício.",
+   "somente recursos de operações de crédito externas vinculadas."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 159, I, c: 3% do IR e do IPI são destinados a programas de financiamento do setor produtivo das regiões Norte, Nordeste e Centro-Oeste. A divisão entre as regiões é feita pela Lei 7.827/1989, art. 6º, parágrafo único: 0,6% ao Norte (FNO), 1,8% ao Nordeste (FNE) e 0,6% ao Centro-Oeste (FCO). A Constituição assegura ao semiárido nordestino a metade dos recursos destinados ao Nordeste."
+ },
+ {
+  "hash": "783515a1609bdf1be0d5e608560a0ea5",
+  "alternativas": [
+   "todas as notas abaixo da média obtidas pelos alunos da escola pública",
+   "a lista de professores faltosos no mês anterior ao da notificação feita",
+   "os nomes dos alunos aprovados com distinção ao final do ano letivo",
+   "a relação dos alunos com faltas acima de 30% do percentual legal.",
+   "a relação de alunos aprovados por média ao final do ano letivo"
+  ],
+  "correta": 3,
+  "explicacao": "LDB, art. 12, VIII, a, com redação da Lei 15.231/2025 (antes, Lei 13.803/2019): os estabelecimentos de ensino notificam ao Conselho Tutelar a relação dos alunos com quantidade de faltas acima de 30% do percentual permitido em lei, além (alínea b) das ocorrências e dados sobre casos de violência que envolvam os alunos, especialmente automutilação, tentativas de suicídio e suicídios consumados. O percentual antigo de 50% foi superado."
+ },
+ {
+  "hash": "4246f691837d33045c22852664ea5afb",
+  "alternativas": [
+   "600 horas, distribuídas por 180 dias letivos, excluído o tempo reservado aos exames finais do ano escolar regular",
+   "1.000 horas obrigatórias para todas as escolas, independentemente de oferta de educação em tempo integral no sistema",
+   "800 horas no ensino fundamental e 1.000 horas no ensino médio.",
+   "720 horas, com mínimo de 160 dias letivos, podendo a diferença ser compensada apenas com atividades a distância",
+   "1.400 horas anuais como regra geral, carga correspondente à progressiva ampliação do tempo integral no ensino médio"
+  ],
+  "correta": 2,
+  "explicacao": "LDB, art. 24, I, com redação da Lei 14.945/2024: carga horária mínima anual de 800 horas para o ensino fundamental e de 1.000 horas para o ensino médio, distribuídas por no mínimo 200 dias de efetivo trabalho escolar, excluído o tempo de exames finais. A ampliação para 1.400 horas é progressiva (art. 24, §1º) e não regra geral."
+ },
+ {
+  "hash": "d9d45a974ee3f5a4a16b310c6813c303",
+  "alternativas": [
+   "50% no exercício seguinte, sem necessidade de crédito adicional ou de qualquer controle sobre a aplicação dos recursos recebidos",
+   "10% no primeiro quadrimestre do exercício seguinte, mediante abertura de crédito adicional.",
+   "100% dos recursos em exercícios futuros, vedada a obrigação de aplicação no ano do crédito à conta específica do fundo",
+   "5% apenas, exclusivamente para pagamento de pessoal, proibida sua utilização em manutenção e desenvolvimento do ensino",
+   "nenhum percentual pode ser utilizado no exercício seguinte, devendo saldo não aplicado ser devolvido integralmente à União"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 14.113/2020, art. 25, §3º: até 10% dos recursos recebidos à conta dos Fundos, inclusive os da complementação da União, podem ser utilizados no primeiro quadrimestre do exercício imediatamente subsequente, mediante abertura de crédito adicional. A regra geral é a aplicação no próprio exercício em que os recursos são creditados."
+ },
+ {
+  "hash": "554032feac4b36d69bee4e1fe1388475",
+  "alternativas": [
+   "até 10 anos, conforme prazo definido pela Anvisa segundo a natureza e o risco do produto.",
+   "1 ano, improrrogável, devendo o produto ser retirado do mercado ao fim desse prazo sem nova análise completa",
+   "10 anos, renovável automaticamente sem qualquer avaliação sanitária, ainda que alteradas fórmula ou indicações",
+   "validade indeterminada desde a concessão inicial, dispensadas renovações, reavaliações ou comunicações à Anvisa",
+   "2 anos, renovável uma única vez, após o que o medicamento deve ser substituído por produto de outro fabricante"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 6.360/1976, art. 12, §1º, com a redação incluída pela Lei 13.097/2015: a Anvisa define por ato próprio o prazo para renovação do registro, não superior a 10 anos, considerando a natureza do produto e o risco sanitário. O prazo fixo de 5 anos da redação original foi superado. O registro não é indeterminado nem renovado automaticamente sem avaliação."
+ },
+ {
+  "hash": "1ffd840993c769a9b47849837fac4d4e",
+  "alternativas": [
+   "qualquer cargo efetivo com cargo em comissão de outra esfera de governo, desde que haja compatibilidade de horários.",
+   "um cargo policial com qualquer outro cargo público de nível superior, mediante autorização do comandante da unidade.",
+   "dois de professor, um de professor com outro de qualquer natureza, e dois privativos de profissionais de saúde.",
+   "dois cargos de direção, desde que em unidades da federação diferentes e com horários compatíveis entre si.",
+   "dois cargos técnicos de nível médio quaisquer, em órgãos de esferas diferentes, havendo compatibilidade de horários."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 37, XVI, da Constituição veda a acumulação remunerada de cargos públicos, salvo, havendo compatibilidade de horários: dois cargos de professor; um de professor com outro de qualquer natureza (alínea b, redação da EC 138/2025); e dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Aplica-se o teto do inciso XI."
+ },
+ {
+  "hash": "961a2be3fa70846c94bdd5ecc2c172be",
+  "alternativas": [
+   "três servidores ou empregados titulares de cargo efetivo ou emprego permanente.",
+   "dois representantes da chefia e dois do sindicato da categoria, em composição paritária e com mandato fixo.",
+   "cinco membros indicados pelo chefe do Poder Executivo, de livre escolha, sem exigência de vínculo efetivo.",
+   "um servidor titular de cargo em comissão e dois estagiários.",
+   "um único servidor designado pela autoridade máxima, com mandato de dois anos."
+  ],
+  "correta": 0,
+  "explicacao": "A Comissão de Ética é integrada por três servidores ou empregados titulares de cargo efetivo ou emprego permanente (art. 2º do Decreto 1.171/1994, que aprovou o Código). O art. 5º do Decreto 6.029/2007 mantém três titulares e três suplentes do quadro permanente. Não há composição paritária com sindicato, livre escolha sem vínculo nem participação de estagiários."
+ },
+ {
+  "hash": "e698e323cfb1423f36dda2a1e884743c",
+  "alternativas": [
+   "público, com transmissão obrigatória.",
+   "estritamente verbal, sem registro.",
+   "sigiloso até para a Comissão.",
+   "exclusivo dos superiores hierárquicos.",
+   "reservado."
+  ],
+  "correta": 4,
+  "explicacao": "O procedimento de apuração é mantido com a chancela de \"reservado\" até a sua conclusão (art. 13 do Decreto 6.029/2007, que revogou o rito antes previsto no inciso XIX do Código de Ética). Concluída a investigação e após a deliberação da comissão, os autos deixam de ser reservados. Não há transmissão pública nem dispensa de registro."
+ },
+ {
+  "hash": "963ed6121c1c01c65b0fa50cc57562e1",
+  "alternativas": [
+   "da proibição absoluta de qualquer demanda judicial por medicamentos contra entes públicos no contexto descrito, em regra geral na situação analisada.",
+   "do dever estatal de fornecer medicamento de alto custo não incorporado ao SUS, fixando critérios excepcionais para sua concessão judicial.",
+   "da obrigatoriedade de planos privados cobrirem tratamentos experimentais no exterior.",
+   "do piso salarial nacional de profissionais de enfermagem empregados em hospitais privados.",
+   "da competência exclusiva dos municípios para incorporar tecnologias ao sistema público."
+  ],
+  "correta": 1,
+  "explicacao": "No Tema 6 o STF fixou que a falta do medicamento nas listas do SUS impede, como regra, o fornecimento por decisão judicial. Excepcionalmente, admite-se a concessão de fármaco registrado na Anvisa e não incorporado, se o autor provar requisitos cumulativos, como a negativa administrativa, a impossibilidade de substituição por remédio do SUS, evidência científica de alto nível, a imprescindibilidade clínica e a incapacidade financeira."
+ },
+ {
+  "hash": "159ee83bf9c98d34a2326e91d7328e73",
+  "alternativas": [
+   "isenção total e ilimitada da conta de energia elétrica da família , ressalvadas as hipóteses excepcionais previstas na legislação vigente sobre a matéria.",
+   "desconto apenas sobre multas e juros de contas em atraso.",
+   "gratuidade de energia apenas para entidades de assistência social.",
+   "crédito em dinheiro equivalente ao valor da conta de luz mensal.",
+   "desconto sobre a tarifa de energia elétrica residencial para o consumo mensal dentro do limite fixado em lei."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para a parcela do consumo até 80 kWh/mês e sem desconto sobre o que a excede. Beneficia família do CadÚnico com renda per capita de até meio salário mínimo ou com beneficiário do BPC. Não é isenção ilimitada nem crédito em dinheiro."
+ },
+ {
+  "hash": "e55a0d79c62617feb9a42565208202da",
+  "alternativas": [
+   "mensal vitalício equivalente a um salário mínimo",
+   "em valor correspondente a percentual do preço médio do botijão de gás de cozinha, na modalidade monetária",
+   "anual em parcela única de cesta básica, substituindo integralmente o Bolsa Família das famílias contempladas pelo programa",
+   "exclusivo a famílias com idoso beneficiário do BPC, vedado o acesso de famílias apenas inscritas no Cadastro Único federal",
+   "mensal e vitalício no valor de um salário mínimo"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 14.237/2021, hoje Auxílio Gás do Povo (redação da Lei 15.348/2026): há pagamento em dinheiro, de no mínimo 50% do preço médio do botijão de 13 kg, e gratuidade da recarga, que passa a ter prioridade. A lei mantém prioridade para mulheres vítimas de violência doméstica sob medida protetiva."
+ },
+ {
+  "hash": "7a2fc582534afbe3c31d4145f510a14f",
+  "alternativas": [
+   "isenção integral da fatura de energia, sem limite de consumo, enquanto mantiverem o cadastro atualizado anualmente",
+   "desconto de cem por cento sobre o consumo mensal de até oitenta quilowatts-hora de energia elétrica",
+   "desconto de cinquenta por cento sobre o consumo total, idêntico ao das demais famílias de baixa renda do programa",
+   "crédito mensal em dinheiro equivalente ao consumo médio das famílias da comunidade indígena ou quilombola atendida",
+   "gratuidade apenas da taxa de iluminação pública, mantido o pagamento integral da energia consumida no domicílio"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 12.212/2010, art. 2º, § 4º, com a redação da Lei 15.235/2025: famílias indígenas e quilombolas inscritas no CadÚnico que atendam aos requisitos têm desconto de 100% até 80 kWh/mês. Não há isenção sem limite de consumo nem crédito em dinheiro."
+ },
+ {
+  "hash": "92610a7c9c037236dd99de2baeabe8ea",
+  "alternativas": [
+   "em percentual único de cinquenta por cento sobre o valor total da fatura, sem limite de consumo mensal da família, no caso examinado",
+   "apenas sobre a taxa de iluminação pública municipal, mantido integral o preço da energia consumida no domicílio",
+   "somente nos meses de verão, quando o consumo de energia das famílias de baixa renda tende a aumentar no país",
+   "sobre a parcela inicial do consumo mensal, até o limite fixado em lei, sem desconto sobre o que o excede",
+   "mediante reembolso anual em dinheiro, calculado sobre o consumo médio do ano anterior da unidade consumidora"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para o consumo até 80 kWh/mês e de 0% para a parcela superior. Não há percentual único sobre toda a fatura, sazonalidade nem reembolso."
+ },
+ {
+  "hash": "ab578345eda5c52406d539ca4688fcbd",
+  "alternativas": [
+   "a concessão de empréstimos para custeio da folha de pessoal do ente controlador em situação de dificuldade fiscal",
+   "a abertura de crédito para pagamento de precatórios vencidos do ente controlador da instituição financeira estatal",
+   "a antecipação de receita orçamentária do ente controlador, por se tratar de operação de curto prazo no exercício",
+   "a concessão de garantias pela instituição estatal a operações de crédito contratadas pelo ente que a controla",
+   "a aquisição de títulos da dívida de emissão da União para aplicação de recursos próprios da instituição financeira"
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único não impede a instituição de adquirir, no mercado, títulos da dívida pública para atender investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "f2e5323d11e1a370f7f8b66c3dc828c0",
+  "alternativas": [
+   "apenas os gastos com pessoal ativo e inativo do Poder Executivo, incluídos os encargos sociais e as contribuições recolhidas às entidades de previdência.",
+   "os valores transferidos a Estados e Municípios por determinação constitucional ou legal e as contribuições do art. 195, I, a, e II, e do art. 239 da Constituição.",
+   "o montante da dívida consolidada líquida do ente federado.",
+   "as receitas de capital oriundas de operações de crédito interno.",
+   "os restos a pagar processados inscritos no exercício anterior."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 2º, IV: a RCL soma as receitas correntes do mês e dos onze anteriores, excluídas as duplicidades. Na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Dívida e restos a pagar não são deduções."
+ },
+ {
+  "hash": "2761aafec81156f3b29785b7baa97cf4",
+  "alternativas": [
+   "pagamento de pessoal ativo e inativo da administração federal direta, autárquica e fundacional, como dedução principal da receita corrente líquida da União calculada",
+   "amortização da dívida pública mobiliária federal, deduzida integralmente da receita corrente para apuração de limites de pessoal e endividamento previstos na LRF",
+   "despesas com saúde e educação vinculadas constitucionalmente, excluídas da receita corrente líquida para cálculo de limites fiscais estabelecidos pela lei complementar",
+   "investimentos em infraestrutura de transportes e energia, deduzidos da receita corrente líquida em razão de sua natureza de despesa de capital do orçamento federal",
+   "financiamento da previdência (art. 195, I, a, e II, da Constituição) e para o PIS/PASEP (art. 239)"
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a (do empregador sobre a folha), e II (do trabalhador), além das do art. 239 (PIS/PASEP). COFINS e CSLL não são deduzidas."
+ },
+ {
+  "hash": "2889253135faf631df53d80f5b93f06d",
+  "alternativas": [
+   "todas as despesas de pessoal e custeio, de modo que a RCL corresponda ao superávit financeiro apurado no balanço patrimonial anual.",
+   "receitas de operações de crédito e alienação de bens, que são receitas de capital e não integram a base de cálculo da RCL.",
+   "apenas multas de trânsito e receitas patrimoniais, mantendo-se integralmente impostos e contribuições arrecadados pela União Federal.",
+   "transferências constitucionais a estados e municípios, contribuições previdenciárias do art. 195, I, a, e II, e PIS/PASEP.",
+   "transferências voluntárias recebidas de outros entes, ainda que destinadas ao custeio de programas de saúde e educação pública."
+  ],
+  "correta": 3,
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Operações de crédito e alienação de bens são receitas de capital e nem entram na base."
+ },
+ {
+  "hash": "b9a5ff366d65cc565445f16e25ba19b8",
+  "alternativas": [
+   "a concessão de empréstimos destinados ao pagamento de despesas correntes de custeio, desde que autorizada na lei orçamentária anual do ente controlador.",
+   "a realização de operações de antecipação de receita orçamentária, desde que liquidadas até o dia dez de dezembro do exercício de sua contratação.",
+   "a aquisição, no mercado, de títulos da dívida pública para investimento de clientes, ou de títulos da União para aplicação de recursos próprios.",
+   "a concessão de garantias a operações de crédito do ente controlador destinadas a investimentos em infraestrutura urbana e saneamento básico.",
+   "a aquisição de títulos da dívida pública de outros entes da Federação, para composição da carteira de investimentos da instituição financeira estatal."
+  ],
+  "correta": 2,
+  "explicacao": "LRF, art. 33: a operação irregular é nula, com devolução do principal sem juros. Art. 36: instituição financeira estatal não empresta ao ente que a controla; o parágrafo único permite adquirir, no mercado, títulos da dívida pública para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "db6953c3c13895ef965dfbd585f02fd1",
+  "alternativas": [
+   "a qualquer pessoa jurídica de direito privado nacional, ainda que sem nenhum vínculo societário ou contratual com o ente que controla a instituição financeira.",
+   "ao ente controlador, o que não a impede de adquirir títulos da dívida de emissão da União para aplicação de recursos próprios.",
+   "a outros entes da Federação, em qualquer hipótese e sem exceção, inclusive quando a operação não se destine a despesas correntes nem a refinanciar dívidas.",
+   "apenas a empresas estatais dependentes do mesmo ente.",
+   "somente a partidos políticos e organizações religiosas."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único permite adquirir, no mercado, títulos para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "1e87213a6bad3de500f6e3005996b058",
+  "alternativas": [
+   "30 de abril do exercício seguinte, em publicação no Diário Oficial da União e em meio eletrônico de acesso público.",
+   "31 de março do exercício seguinte, juntamente com a prestação de contas anual do Presidente da República ao Congresso Nacional.",
+   "30 de junho do exercício seguinte, por meio eletrônico de acesso público.",
+   "30 de setembro do exercício seguinte, após o julgamento das contas dos chefes do Poder Executivo pelos tribunais de contas.",
+   "31 de dezembro do exercício seguinte, como parte integrante do balanço geral da União publicado pelo Tesouro Nacional."
+  ],
+  "correta": 2,
+  "explicacao": "LRF, art. 51: a União promove a consolidação até 30 de junho, relativa ao exercício anterior. Pelo § 1º, na redação da LC 178/2021, Estados e Municípios encaminham suas contas à União até 30 de abril."
+ },
+ {
+  "hash": "0dd1408f2d923ee6f54c12978618665b",
+  "alternativas": [
+   "a propriedade exclusiva de todas as jazidas minerais e dos potenciais de energia hidráulica situados em seus respectivos territórios.",
+   "o direito de instituir imposto sobre a extração de petróleo e gás natural.",
+   "a totalidade dos royalties, sem qualquer parcela da União.",
+   "participação no resultado da exploração de petróleo, gás natural, recursos hídricos para energia e outros minerais, ou compensação financeira.",
+   "isenção de todos os tributos federais incidentes sobre a exploração."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 20, § 1º: participação no resultado ou compensação financeira pela exploração desses recursos. O enunciado usa a redação anterior à EC 102/2019, que passou a assegurar o direito à União, aos Estados, ao Distrito Federal e aos Municípios, no lugar de órgãos da administração direta da União."
+ },
+ {
+  "hash": "acc844e58f229c79129f63f4bebd546b",
+  "alternativas": [
+   "tributária vinculada ao imposto de renda, repartida pelos percentuais do Fundo de Participação dos Estados e do Distrito Federal.",
+   "originária/patrimonial decorrente da exploração de bens públicos, distinta de tributo repartido por fundos de participação.",
+   "de operação de crédito contratada com empresas exploradoras, sujeita a limites do Senado e registro como dívida consolidada do ente.",
+   "decorrente de multa administrativa aplicada a concessionárias, sempre classificada como receita de capital para fins orçamentários do ente.",
+   "transferência voluntária da União, concedida discricionariamente por convênio e suspensa sempre que o ente descumprir limites da LRF."
+  ],
+  "correta": 1,
+  "explicacao": "CF, art. 20, § 1º: royalties e compensação financeira são receita originária, pela exploração de bens públicos. O enunciado usa a redação anterior à EC 102/2019; o texto atual assegura o direito à União, aos Estados, ao Distrito Federal e aos Municípios."
+ },
+ {
+  "hash": "33e3c99e20ef216a6b0555d61c9bb2bf",
+  "alternativas": [
+   "70% dos recursos à compra de produtos ultraprocessados de grandes distribuidores nacionais do setor alimentício.",
+   "10% dos recursos à agricultura familiar, percentual máximo permitido para compras diretas de pequenos produtores, sem necessidade de observância dos requisitos legais pertinentes.",
+   "100% dos recursos a importação de alimentos, vedada aquisição de produção local ou regional pelo programa.",
+   "nenhum percentual mínimo, cabendo ao gestor adquirir livremente sem critérios nutricionais ou de origem.",
+   "45% dos recursos à compra direta de produtos da agricultura familiar e do empreendedor familiar rural ou suas organizações."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: no mínimo 45% dos recursos do FNDE no PNAE vão para a agricultura familiar e o empreendedor familiar rural, desde 1º de janeiro de 2026."
+ },
+ {
+  "hash": "f69379582798f30b56943c30ddf79c45",
+  "alternativas": [
+   "10% dos recursos repassados, hipótese incompatível com a disciplina legal aplicável",
+   "50% dos recursos repassados",
+   "5% dos recursos repassados",
+   "90% dos recursos repassados",
+   "45% dos recursos repassados"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: mínimo de 45% para a agricultura familiar e o empreendedor familiar rural ou suas organizações, desde 1º de janeiro de 2026."
+ },
+ {
+  "hash": "6ec6a376319c00ea6e2db9fc25a29cbe",
+  "alternativas": [
+   "parcela dos recursos federais seja aplicada na compra direta de produtos da agricultura familiar, fortalecendo produtores locais e a qualidade das refeições",
+   "toda a merenda seja composta por produtos ultraprocessados importados — entendimento que se aplicaria de modo uniforme a todas as situações, sem admitir as exceções previstas em lei.",
+   "a alimentação escolar seja custeada exclusivamente pelas famílias",
+   "seja proibida a oferta de frutas e hortaliças nas escolas públicas",
+   "os cardápios dispensem acompanhamento de nutricionista responsável"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: o PNAE reserva ao menos 45% dos recursos do FNDE à agricultura familiar; a lei também exige cardápios elaborados por nutricionista."
+ },
+ {
+  "hash": "67f674d93ba18537a3e167a884ece1ed",
+  "alternativas": [
+   "por cada município, conforme sua arrecadação de impostos locais",
+   "por ato do MEC, pela soma do INPC e de parte do ganho real do Fundeb",
+   "pelo Congresso Nacional, mediante lei aprovada a cada ano letivo",
+   "pelos sindicatos da categoria, em convenção coletiva nacional",
+   "pelo STF, no julgamento de ações sobre remuneração de professores"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 11.738/2008, art. 5º, na redação da Lei 15.437/2026: o MEC edita o ato até o último dia útil de janeiro; o percentual soma o INPC do ano anterior a 50% da média, em cinco anos, da variação real da contribuição de Estados, DF e Municípios ao Fundeb, observados os limites do § 4º."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
@@ -7219,6 +9201,278 @@
  },
  {
   "hash": "02834229ad383e4e5cf0f42c8d523a82",
+  "ativa": false
+ },
+ {
+  "hash": "26fbd6541c7cebaefc91a16acca70a05",
+  "ativa": false
+ },
+ {
+  "hash": "ca7f8eb3076c0bbfe38541720ada5e44",
+  "ativa": false
+ },
+ {
+  "hash": "41bac66d4b4b795842d72db0e2e7f768",
+  "ativa": false
+ },
+ {
+  "hash": "417f8793edc8c4ee1e7969539d4491c7",
+  "ativa": false
+ },
+ {
+  "hash": "d53d2d3511c1e3652d2c7579a89b8b3c",
+  "ativa": false
+ },
+ {
+  "hash": "5d72e5d1602b95be69d88e7ca1c54889",
+  "ativa": false
+ },
+ {
+  "hash": "677d5c942637a458b4103395c973973c",
+  "ativa": false
+ },
+ {
+  "hash": "b3a591cb40aee0b2521110cd3370c0d3",
+  "ativa": false
+ },
+ {
+  "hash": "4c2a2c30a2cb625814ee0f381ce6b0ff",
+  "ativa": false
+ },
+ {
+  "hash": "6b276ae298ffd8d1900d6e3893d0b5ae",
+  "ativa": false
+ },
+ {
+  "hash": "f02250cead808f924f879834237ca1a2",
+  "ativa": false
+ },
+ {
+  "hash": "d29c887f42a540562adc4cbf83ca3a86",
+  "ativa": false
+ },
+ {
+  "hash": "275da89a38be2aa99ffa3f37807c07ae",
+  "ativa": false
+ },
+ {
+  "hash": "784b9e1ddfa34682c139e9876281568c",
+  "ativa": false
+ },
+ {
+  "hash": "378a8668389a4074b625145ed4bfcdd8",
+  "ativa": false
+ },
+ {
+  "hash": "14a527249d314daa2a40105792e3d0dc",
+  "ativa": false
+ },
+ {
+  "hash": "4c8beb71abce9caa776800992f229811",
+  "ativa": false
+ },
+ {
+  "hash": "520d6fecee3b9d350d2a8283ba5cd572",
+  "ativa": false
+ },
+ {
+  "hash": "84058618bfd14a087f1383565a95dd00",
+  "ativa": false
+ },
+ {
+  "hash": "53093c4a7ecb87b562bb39dbbf8545a1",
+  "ativa": false
+ },
+ {
+  "hash": "a7b40e76ebe2a01ca52593f485c458c0",
+  "ativa": false
+ },
+ {
+  "hash": "4e4f059c753502e1a2b61c3860a3d006",
+  "ativa": false
+ },
+ {
+  "hash": "aac3f798a7f30d73509119c109a26490",
+  "ativa": false
+ },
+ {
+  "hash": "dc0ae5b1aa80ed3e43fb4424b8794cba",
+  "ativa": false
+ },
+ {
+  "hash": "7449e8f3f4761d57c7743da63412a898",
+  "ativa": false
+ },
+ {
+  "hash": "aff92df78925609e322968195a06434a",
+  "ativa": false
+ },
+ {
+  "hash": "da4cc8757023ccd6899ca182428f11fe",
+  "ativa": false
+ },
+ {
+  "hash": "c48d296cfc0d90691043fef07c9cec1c",
+  "ativa": false
+ },
+ {
+  "hash": "d5981a152813d3a64f50769f679a35c3",
+  "ativa": false
+ },
+ {
+  "hash": "f263273180e01b645fefa29db9124ead",
+  "ativa": false
+ },
+ {
+  "hash": "9610b79353a197ba9717177fb6d9b962",
+  "ativa": false
+ },
+ {
+  "hash": "7d3f46ef7f83794e583e7836c7d65af5",
+  "ativa": false
+ },
+ {
+  "hash": "615b2f05c846371b5427f33a4053fb38",
+  "ativa": false
+ },
+ {
+  "hash": "b72c58d9a8df991f0fec85d195533fed",
+  "ativa": false
+ },
+ {
+  "hash": "09faf8f0f0ea5f2b3f0bda387a825fff",
+  "ativa": false
+ },
+ {
+  "hash": "26dcade6657a105292d2001b3f87804f",
+  "ativa": false
+ },
+ {
+  "hash": "c010454da72e57a4a923a2755ac4066c",
+  "ativa": false
+ },
+ {
+  "hash": "2581f1067c6aa0a280258de40031644f",
+  "ativa": false
+ },
+ {
+  "hash": "c519f7e053eb5d43370eb98fb6dd8276",
+  "ativa": false
+ },
+ {
+  "hash": "afe1b061594be9797cf748a3235ae589",
+  "ativa": false
+ },
+ {
+  "hash": "472702a653c6cf9876bc848e438f1d0d",
+  "ativa": false
+ },
+ {
+  "hash": "1966394158e70a189e320d17f9b8d32e",
+  "ativa": false
+ },
+ {
+  "hash": "2bd20b0d3d0ab7693fd8bc854d462f46",
+  "ativa": false
+ },
+ {
+  "hash": "0fc047f61af661cb6c7ca04c073dc4bd",
+  "ativa": false
+ },
+ {
+  "hash": "252ee58ea6f053a004222aeff64b598a",
+  "ativa": false
+ },
+ {
+  "hash": "f4d0932a18b70c3865685b7ad9fa157c",
+  "ativa": false
+ },
+ {
+  "hash": "51b4c311f1e4e48128551d3e90046076",
+  "ativa": false
+ },
+ {
+  "hash": "73f4f1342826f32d115a15f87f36c680",
+  "ativa": false
+ },
+ {
+  "hash": "72a080241a1b0880045d3c4d15780ede",
+  "ativa": false
+ },
+ {
+  "hash": "61a2280c6f9cf11138682a716449417f",
+  "ativa": false
+ },
+ {
+  "hash": "e2f5158558077c6c354fe077859033aa",
+  "ativa": false
+ },
+ {
+  "hash": "bbe524187b3cf740fc870aed0ae72124",
+  "ativa": false
+ },
+ {
+  "hash": "2c7fff804995ca584b2927df43be3ca9",
+  "ativa": false
+ },
+ {
+  "hash": "2fb8ce0e04ae50409d6d5a29ad123979",
+  "ativa": false
+ },
+ {
+  "hash": "081b6405bd3da93b0428b266daeb8eae",
+  "ativa": false
+ },
+ {
+  "hash": "c42bf32148279681fd1a82368da75b89",
+  "ativa": false
+ },
+ {
+  "hash": "85ea116dbb6197a4feb13d36e315d75f",
+  "ativa": false
+ },
+ {
+  "hash": "8ead3d4d67ec72eea92549ab14039fd0",
+  "ativa": false
+ },
+ {
+  "hash": "7e0853537704f7d63cfe8aeb5b0e6850",
+  "ativa": false
+ },
+ {
+  "hash": "07c3787937a650c9f06db8046b7e67fe",
+  "ativa": false
+ },
+ {
+  "hash": "70034f481a68868aea463ec16e4c9654",
+  "ativa": false
+ },
+ {
+  "hash": "54d0beeabd2faf4613a73cd40952f94c",
+  "ativa": false
+ },
+ {
+  "hash": "5716c263a5eed926d430d9ffd49782e0",
+  "ativa": false
+ },
+ {
+  "hash": "bbcc7eb86cbe1cbb09650b1079d64cdd",
+  "ativa": false
+ },
+ {
+  "hash": "00936e4ad382246d3971b505f1152d89",
+  "ativa": false
+ },
+ {
+  "hash": "66607ff92111f29e509a0c6f10d4f62c",
+  "ativa": false
+ },
+ {
+  "hash": "e76c88d259e29eb04ec42708adf83a57",
+  "ativa": false
+ },
+ {
+  "hash": "ae42b96aa8992f03f9726f41de4372b9",
   "ativa": false
  },
  {
@@ -45914,6 +48168,456 @@
   "hash": "013d459694c53855d4f2e4618d2c7342",
   "materia": "Direito Penal",
   "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "4677e27d7007d3c08dee63f691fbe02c",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Capital e hidrografia"
+ },
+ {
+  "hash": "0c4e464b98f891ba6e731e968418285f",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Tratado de Petrópolis"
+ },
+ {
+  "hash": "95205d16e3276bacbbd52330d2bc5024",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Revolução Acreana"
+ },
+ {
+  "hash": "2c598e4ed767d6c7f7eaac2adeca3afd",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Estado Independente do Acre"
+ },
+ {
+  "hash": "9dd305748a0e988076626679c6b88415",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Emancipação estadual"
+ },
+ {
+  "hash": "bf7f3e3d2bf7002fd5f77a7e08f57703",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Chico Mendes"
+ },
+ {
+  "hash": "02f662160dff2ba83e7e73d81f5171a5",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Reservas extrativistas"
+ },
+ {
+  "hash": "2194cccad269213a39e45cd2a1985be6",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Fronteiras"
+ },
+ {
+  "hash": "1cf01c3cc7111d4dbdb0387c37063d08",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Ponto extremo ocidental"
+ },
+ {
+  "hash": "8ae5db2b8a416f8b718b0b359f303d37",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Serra do Divisor"
+ },
+ {
+  "hash": "f26e9f9a5d6c115c207bb2151bcd1645",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Hidrografia"
+ },
+ {
+  "hash": "f9a8123a1d3f6f2ebbc2e29ef4e877d1",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Transporte"
+ },
+ {
+  "hash": "5c13a4474e6a87a97a1a7e5965160863",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Economia extrativista"
+ },
+ {
+  "hash": "9360a30eb1dcc1b0718663622080e46f",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Municípios e regiões"
+ },
+ {
+  "hash": "257c4d627c82725285cc2ad4c7808940",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Geoglifos"
+ },
+ {
+  "hash": "a94a0173cf04022189aa0bcb541cde92",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Capital"
+ },
+ {
+  "hash": "c5dca1c3d57ec062e3d7e960ff9b97f3",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "História da capital"
+ },
+ {
+  "hash": "44bea59fb1ab7243a3e5513bf214a005",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Batalha do Jenipapo"
+ },
+ {
+  "hash": "d6338ccbd29f7c1e308ee3312b44669f",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Hidrografia"
+ },
+ {
+  "hash": "e918a2b4f2b5dfe7d9c6b84dae519798",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Delta do Parnaíba"
+ },
+ {
+  "hash": "2024410121c208368b938ee8a7733a8c",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Litoral"
+ },
+ {
+  "hash": "f8dd46907ec4a6234fddcfa3372732e5",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Serra da Capivara"
+ },
+ {
+  "hash": "c0a07eab346d0b4e32285bacdc37a57f",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Sete Cidades"
+ },
+ {
+  "hash": "50ebff00e44d5874dab3f24b5900e0b5",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Economia do cerrado"
+ },
+ {
+  "hash": "269aa4f4dca44486b3adaf45c2ae5905",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Extrativismo"
+ },
+ {
+  "hash": "1c5b1a669748f354872e984191dc5fd1",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Vegetação"
+ },
+ {
+  "hash": "2cdb40386ee3d80a4b006208b640525c",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Relevo"
+ },
+ {
+  "hash": "38b003794f3638541f981d1b7acd2034",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Energia"
+ },
+ {
+  "hash": "128c8a596670500373869144fd698878",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Cidades históricas"
+ },
+ {
+  "hash": "aecc8aab893d57e53115e15d506b5d2a",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Clima"
+ },
+ {
+  "hash": "9ae5c5877c456fa5c58b7a3f0279bcb9",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Capital"
+ },
+ {
+  "hash": "9f5d59d7e86c0c1ca47d2cd734e64453",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Criação do estado"
+ },
+ {
+  "hash": "c88bd6b44feca53a32653ebd990ea893",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Instalação e capital provisória"
+ },
+ {
+  "hash": "9313fcba05e8a15821991c6d16e7021d",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Primeiro governador"
+ },
+ {
+  "hash": "ebbdeebc1d4456bb497d5c43144aa0da",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Autonomismo histórico"
+ },
+ {
+  "hash": "a886c97e501205e5a06f631ed406fdfc",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Jalapão"
+ },
+ {
+  "hash": "d7a17487b5de2c7256fd094ffaa07e82",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Ilha do Bananal"
+ },
+ {
+  "hash": "3331d832a0c65bbac4850d50d2b164d0",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Hidrografia"
+ },
+ {
+  "hash": "6bc19617e301028102761afba523bf94",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Energia"
+ },
+ {
+  "hash": "cda67c08375b9551cc5239ac67764dd6",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Economia"
+ },
+ {
+  "hash": "6268d8e8f544ce2aa3951941482bddf9",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Vegetação"
+ },
+ {
+  "hash": "dc974e25bcf2f9e029c2a028022f0c1d",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Cidades históricas"
+ },
+ {
+  "hash": "d8f338778b6e13ba4edacdb62ef17c12",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Municípios"
+ },
+ {
+  "hash": "2972b13772fddb0337e4c5ccf7624428",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Transporte"
+ },
+ {
+  "hash": "3bee6e3cf7e4f109876800bf23092580",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Fronteiras estaduais"
+ },
+ {
+  "hash": "f6f5ceb9a4a4475e8b953a81cc9e889e",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Rio Branco – origem"
+ },
+ {
+  "hash": "45161959162ebde2c2c86ffa3bb685c3",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Lei de elevação a estado"
+ },
+ {
+  "hash": "f5634c19731ca74ef4903574fb28cd28",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Departamentos do território"
+ },
+ {
+  "hash": "1873b7a0365ce24eb11663aaec30d912",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Bolivian Syndicate"
+ },
+ {
+  "hash": "9a2b16538d84a5b56370109ba18999ce",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Compensações do Tratado de Petrópolis"
+ },
+ {
+  "hash": "7ea84f38f439b755f612c579f61cf002",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Assis Brasil e tríplice fronteira"
+ },
+ {
+  "hash": "6b8b12bae9ab4095af67cd9fb6d2a476",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Brasiléia e Cobija"
+ },
+ {
+  "hash": "b2147eab795fc47bcfa214a57ff00020",
+  "materia": "História e Geografia do Acre",
+  "assunto": "BR-317 e Estrada do Pacífico"
+ },
+ {
+  "hash": "9c44244ea3db6fb8ed10bc3d333a851b",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Parque Nacional do Chandless"
+ },
+ {
+  "hash": "aa8059c7053923ebbd7b97535979950b",
+  "materia": "História e Geografia do Acre",
+  "assunto": "RESEX Chico Mendes"
+ },
+ {
+  "hash": "a26e76b87c46f8041b35e6f41628145e",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Povos Huni Kuin e Ashaninka"
+ },
+ {
+  "hash": "aeb9a2925ef0ac8734c4b9328120a5e8",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Santo Daime e Mestre Irineu"
+ },
+ {
+  "hash": "528c828e8fb82d09b017637a4e4010d4",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Fuso horário acreano"
+ },
+ {
+  "hash": "4a2a4d82b88a294cc3b1cd2668f735c7",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Migração nordestina e seringais"
+ },
+ {
+  "hash": "1cd628b95efa0eb1ba0b53031dd5829c",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Castanha e açaí"
+ },
+ {
+  "hash": "a8ad3f34f24afc90d0554fe4cafed46d",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Municípios – quantidade"
+ },
+ {
+  "hash": "24ce682cfc2fdd6c3d269e37dee6ce98",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Capital não litorânea do Nordeste"
+ },
+ {
+  "hash": "0fc414dffec84511b6e5d017d8b8d718",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Encontro dos Rios"
+ },
+ {
+  "hash": "3f62295f6f691fb73829a087bace5da2",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Niède Guidon e Serra da Capivara"
+ },
+ {
+  "hash": "d2334b1645217944b6fbbd1ba7436956",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Parque Nacional Serra das Confusões"
+ },
+ {
+  "hash": "08d121d39023b8b5bf0b2ce52602d0f2",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Pedro II e opala"
+ },
+ {
+  "hash": "31f219f97448ba2f705a2988024c7d1d",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Luís Correia e litoral"
+ },
+ {
+  "hash": "0bf14551ef5a8b89de2f4f34268ac98d",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Rio Canindé e Gurguéia"
+ },
+ {
+  "hash": "e68b9f14381b8617fde11f97ffebf9cd",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Mel de Picos"
+ },
+ {
+  "hash": "1d18e53d50dfb8c0acd9b2ef4f17d911",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Caju e castanha"
+ },
+ {
+  "hash": "bb21a9f9ce56ffb3704d4814e67df41a",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Lenda da Cabeça de Cuia"
+ },
+ {
+  "hash": "9a42911310c734f55606baed634605a9",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Chapada das Mangabeiras"
+ },
+ {
+  "hash": "cf5505f785c5e97b76245d6cfa1b0a08",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Energia eólica no interior"
+ },
+ {
+  "hash": "f7298c047620d3424d6f45de01bfe29b",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Confederação do Equador"
+ },
+ {
+  "hash": "ced38a660f9096bb7308331a2a19e3e1",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Vaqueiro e pecuária histórica"
+ },
+ {
+  "hash": "737484943d934849714466553669d26f",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Fundação de Palmas"
+ },
+ {
+  "hash": "c828d7239570a905219bc368500a4528",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Praça dos Girassóis"
+ },
+ {
+  "hash": "b92ca644c2b0f9c2a75fc7deda21f875",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Girassol – símbolo estadual"
+ },
+ {
+  "hash": "5eb5cb82ea373b565c8277d2448f7724",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Bico do Papagaio"
+ },
+ {
+  "hash": "8c75d313ab490b5bedd9117b553f8391",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Parque Estadual do Cantão"
+ },
+ {
+  "hash": "11085d1e31647b1c506fe47e89a9d53e",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Capim dourado do Jalapão"
+ },
+ {
+  "hash": "ac1170597592d032bca6253856e1e90c",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Povos Xerente, Krahô e Karajá"
+ },
+ {
+  "hash": "7d4154bd8ef12ea07e2e90e5eef72343",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "BR-153 Belém-Brasília"
+ },
+ {
+  "hash": "a15958efb1bd9ab2f67aaf8aa974798a",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Usina de Estreito"
+ },
+ {
+  "hash": "fdc987b4a4b7e14103bd749244d9ef47",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Mineração histórica – Natividade"
+ },
+ {
+  "hash": "424328709bae8eba4f14069d219b8f1c",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Romaria do Bonfim de Natividade"
+ },
+ {
+  "hash": "cca298b800ecd5776a396e1f29083480",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Cristalândia e cristal de rocha"
+ },
+ {
+  "hash": "6eda01bec2fff1b6198699cf65e44fbe",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Araguaína – polo do norte"
+ },
+ {
+  "hash": "e2013015cda9e988720c97a00b0e07bc",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Estados limítrofes – quais são"
+ },
+ {
+  "hash": "0cdde437c3b422f17f0116aac51f4e32",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Movimento autonomista do século XX"
  },
  {
   "hash": "1b04482ff00825ce205ac642f4830571",

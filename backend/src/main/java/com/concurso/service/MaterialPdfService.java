@@ -430,14 +430,31 @@ public class MaterialPdfService {
         return limpo.substring(0, corte).strip() + "...";
     }
 
+    private static final Pattern ACENTOS = Pattern.compile("\\p{M}+");
+
+    /**
+     * Textos ja' normalizados. A pagina de um edital cruza cada material do certame com todos os
+     * assuntos do banco (mais de 11 mil): normalizar de novo a cada par levava segundos.
+     */
+    private static final int MAX_NORMALIZADOS = 50_000;
+    private static final java.util.Map<String, String> NORMALIZADOS =
+            new java.util.concurrent.ConcurrentHashMap<>();
+
     private static String normalizar(String valor) {
         if (valor == null) {
             return "";
         }
-        return Normalizer.normalize(valor, Normalizer.Form.NFD)
-                .replaceAll("\\p{M}", "")
+        String pronto = NORMALIZADOS.get(valor);
+        if (pronto != null) {
+            return pronto;
+        }
+        String limpo = ACENTOS.matcher(Normalizer.normalize(valor, Normalizer.Form.NFD)).replaceAll("")
                 .toLowerCase(Locale.ROOT)
                 .strip();
+        if (NORMALIZADOS.size() < MAX_NORMALIZADOS) {
+            NORMALIZADOS.put(valor, limpo);
+        }
+        return limpo;
     }
 
     // ------------------------------------------------------------------ capa

@@ -160,7 +160,9 @@ class RevisaoLoaderTest {
         for (RevisaoLoader.Revisao rev : itens) {
             assertEquals(32, rev.hash().length(), "hash com 32 hex");
             if (rev.alternativas() != null) {
-                assertEquals(5, rev.alternativas().size(), "revisões do banco principal têm 5 alternativas");
+                // item de certo ou errado (ANPD) tem duas; as demais autorais, cinco
+                assertTrue(rev.alternativas().size() == 5 || rev.alternativas().equals(List.of("Certo", "Errado")),
+                        "revisão com alternativas fora do padrão: " + rev.hash());
             } else if (rev.explicacao() != null) {
                 // comentário de prova oficial: precisa do gabarito (o loader confere com o banco)
                 assertTrue(rev.correta() != null && rev.explicacao().startsWith("Gabarito: "),

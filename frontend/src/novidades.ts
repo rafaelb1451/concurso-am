@@ -1,22 +1,22 @@
 import { CHAVE_CONSENTIMENTO } from './consentimento'
 
 /** Mude `id` a cada novidade que valha avisar: o popup volta a aparecer uma vez para cada aluno. */
-export type IconeNovidade = 'jurisprudencia' | 'questoes'
+export type IconeNovidade = 'jurisprudencia' | 'questoes' | 'discursiva'
 
 export const NOVIDADES = {
-  id: '2026-12-18',
+  id: '2026-12-21',
   itens: [
     {
-      icone: 'jurisprudencia',
-      titulo: 'Nova aba: Jurisprudência',
+      icone: 'discursiva',
+      titulo: 'Nova aba: Discursiva',
       texto:
-        'Mais de 2.500 súmulas e teses vigentes dos assuntos mais cobrados em concursos (STF, STJ, TST, TSE e STM), separadas por ano e com link para a fonte oficial.',
+        'Treine redação e situação-problema com limite de linhas, compare com o espelho e avalie seu texto por critério. Começa com 9 temas da ANPD.',
     },
     {
       icone: 'questoes',
-      titulo: 'Banco de questões ampliado',
+      titulo: 'ANPD e banco ampliado',
       texto:
-        'Mais de 3.800 questões novas, com foco em jurisprudência, cada uma com comentário e fundamento. Confira sempre a situação do enunciado antes de usar como base.',
+        'O concurso da ANPD entrou no app, com itens de certo ou errado sobre LGPD, ECA Digital e Marco Civil. O banco passou de 30 mil questões comentadas.',
     },
   ],
 }

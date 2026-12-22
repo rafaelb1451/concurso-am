@@ -257,6 +257,47 @@ class SeoIntegrationTest {
         }
     }
 
+    /** O Google descarta o bloco inteiro quando o JSON-LD nao e' valido (aconteceu nas paginas de material). */
+    @Test
+    void paginasDoSitemapRespondem200ComJsonLdValido() throws Exception {
+        java.util.regex.Matcher loc = java.util.regex.Pattern
+                .compile("<loc>https://qbconcurso.com.br([^<]*)</loc>").matcher(get("/sitemap.xml").body());
+        java.util.regex.Pattern bloco = java.util.regex.Pattern
+                .compile("<script type=\"application/ld\\+json\">(.*?)</script>", java.util.regex.Pattern.DOTALL);
+        ObjectMapper estrito = tools.jackson.databind.json.JsonMapper.builder()
+                .enable(tools.jackson.databind.DeserializationFeature.FAIL_ON_TRAILING_TOKENS).build();
+        int conferidos = 0;
+        while (loc.find()) {
+            String pagina = loc.group(1);
+            // a home e os .html vem do build do frontend, que nao existe no teste do backend
+            if (pagina.equals("/") || pagina.endsWith(".html")) {
+                continue;
+            }
+            HttpResponse<String> resposta = get(pagina);
+            assertEquals(200, resposta.statusCode(), pagina);
+            assertFalse(resposta.body().contains("noindex"), pagina);
+            java.util.regex.Matcher m = bloco.matcher(resposta.body());
+            assertTrue(m.find(), "sem JSON-LD: " + pagina);
+            do {
+                String json = m.group(1);
+                org.junit.jupiter.api.Assertions.assertDoesNotThrow(() -> estrito.readTree(json), pagina);
+                conferidos++;
+            } while (m.find());
+        }
+        assertTrue(conferidos > 10, "paginas conferidas: " + conferidos);
+    }
+
+    @Test
+    void barraNoFimLevaAoEnderecoCanonico() throws Exception {
+        for (String caminho : new String[]{"/materiais", "/materias", "/editais", "/editais/pc-am", "/faq", "/sobre"}) {
+            HttpResponse<String> resposta = get(caminho + "/");
+            assertEquals(301, resposta.statusCode(), caminho);
+            assertEquals(caminho, resposta.headers().firstValue("location").orElse(""), caminho);
+            assertEquals(200, get(caminho).statusCode(), caminho);
+        }
+        assertEquals(404, get("//exemplo.com/").statusCode(), "nao pode virar redirecionamento para fora");
+    }
+
     @Test
     void semConfiguracaoNaoHaNadaDeAnuncio() throws Exception {
         HttpResponse<String> edital = get("/editais/pc-am");

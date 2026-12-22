@@ -1,0 +1,1543 @@
+[
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 2º",
+    "dificuldade": 1,
+    "enunciado": "A disciplina do uso da internet no Brasil tem como fundamento o respeito à liberdade de expressão, bem como o reconhecimento da escala mundial da rede, os direitos humanos, a pluralidade, a abertura e a colaboração, a livre iniciativa e a finalidade social da rede.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 2º, caput e I a VI.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 3º, IV",
+    "dificuldade": 1,
+    "enunciado": "A preservação e a garantia da neutralidade de rede são princípios da disciplina do uso da internet que podem ser afastados por contrato entre usuário e provedor.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. A neutralidade de rede é princípio legal (art. 3º, IV) e não pode ser afastada por contrato.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 3º, III",
+    "dificuldade": 1,
+    "enunciado": "A proteção dos dados pessoais, na forma da lei, é princípio da disciplina do uso da internet no Brasil.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 3º, III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 7º, caput",
+    "dificuldade": 1,
+    "enunciado": "Segundo o Marco Civil, o acesso à internet é essencial ao exercício da cidadania.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 7º, caput.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 7º, II e III",
+    "dificuldade": 2,
+    "enunciado": "É assegurada ao usuário a inviolabilidade e o sigilo do fluxo de suas comunicações pela internet e de suas comunicações privadas armazenadas, que não podem ser afastados nem por ordem judicial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, II e III, ressalva a ordem judicial, na forma da lei.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 7º, IV",
+    "dificuldade": 2,
+    "enunciado": "O usuário tem direito à não suspensão da conexão à internet, salvo por débito diretamente decorrente de sua utilização.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 7º, IV.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 7º, IV",
+    "dificuldade": 2,
+    "enunciado": "A conexão à internet do usuário pode ser suspensa por qualquer débito contratual do usuário com o provedor.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, IV, só admite suspensão por débito \"diretamente decorrente de sua utilização\".",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 7º, IX",
+    "dificuldade": 2,
+    "enunciado": "O consentimento do usuário para a coleta, o uso, o armazenamento e o tratamento de dados pessoais deve ocorrer de forma destacada das demais cláusulas contratuais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 7º, IX.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Fundamentos, princípios e direitos",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 8º, parágrafo único",
+    "dificuldade": 3,
+    "enunciado": "São nulas de pleno direito as cláusulas contratuais que impliquem ofensa à inviolabilidade e ao sigilo das comunicações privadas ou que, em contrato de adesão, não ofereçam como alternativa a adoção do foro brasileiro para solução de controvérsias decorrentes de serviços prestados no Brasil.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 8º, parágrafo único, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Neutralidade de rede",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 9º, caput",
+    "dificuldade": 1,
+    "enunciado": "O responsável pela transmissão, comutação ou roteamento tem a faculdade de tratar de forma isonômica quaisquer pacotes de dados, sem distinção por conteúdo, origem e destino, serviço, terminal ou aplicação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, caput, impõe o dever de isonomia.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Neutralidade de rede",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 9º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A discriminação ou a degradação do tráfego somente poderá decorrer de requisitos técnicos indispensáveis à prestação adequada dos serviços e aplicações e da priorização de serviços de emergência.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 9º, § 1º, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Neutralidade de rede",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 9º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A discriminação ou a degradação do tráfego é permitida sempre que decorrer de interesse comercial do provedor, desde que informada previamente aos usuários.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, § 1º, restringe a hipóteses taxativas: requisitos técnicos indispensáveis e priorização de serviços de emergência.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Neutralidade de rede",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 9º, § 3º",
+    "dificuldade": 2,
+    "enunciado": "Na provisão de conexão à internet, onerosa ou gratuita, é permitido monitorar e analisar o conteúdo dos pacotes de dados, desde que não haja bloqueio, respeitado o disposto no art. 9º.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º, § 3º, veda bloquear, monitorar, filtrar ou analisar o conteúdo dos pacotes.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 10, § 1º",
+    "dificuldade": 2,
+    "enunciado": "O provedor responsável pela guarda somente será obrigado a disponibilizar os registros de conexão e de acesso a aplicações, associados ou não a dados pessoais, mediante simples requisição de qualquer interessado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 10, § 1º, exige ordem judicial.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 10, § 3º",
+    "dificuldade": 2,
+    "enunciado": "O dever de sigilo do art. 10 impede o acesso, pelas autoridades administrativas com competência legal para requisição, aos dados cadastrais que informem qualificação pessoal, filiação e endereço.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 10, § 3º, diz que o caput \"não impede\" o acesso a esses dados cadastrais, na forma da lei, pelas autoridades administrativas competentes.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 11, caput e § 2º",
+    "dificuldade": 2,
+    "enunciado": "Aplica-se a legislação brasileira a qualquer operação de coleta, armazenamento, guarda e tratamento de registros, dados pessoais ou comunicações por provedores em que pelo menos um desses atos ocorra em território nacional, ainda que a pessoa jurídica seja sediada no exterior, desde que ofereça serviço ao público brasileiro ou integrante do mesmo grupo econômico tenha estabelecimento no Brasil.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 11, caput e § 2º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 12, II",
+    "dificuldade": 2,
+    "enunciado": "As infrações aos arts. 10 e 11 sujeitam o infrator, entre outras sanções, a multa de até 10% do faturamento do grupo econômico no Brasil no seu último exercício, excluídos os tributos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 12, II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 12, II",
+    "dificuldade": 2,
+    "enunciado": "As infrações aos arts. 10 e 11 sujeitam o infrator a multa de até 2% do faturamento do grupo econômico no Brasil no seu último exercício.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 12, II, fixa o teto em 10% do faturamento do grupo econômico no Brasil.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 13, caput",
+    "dificuldade": 1,
+    "enunciado": "O administrador de sistema autônomo tem o dever de manter os registros de conexão, sob sigilo, em ambiente controlado e de segurança, pelo prazo de seis meses.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 13 fixa um ano para os registros de conexão.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 13, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A responsabilidade pela manutenção dos registros de conexão pode ser transferida a terceiros mediante contrato.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 13, § 1º, determina que a responsabilidade pela manutenção dos registros de conexão \"não poderá ser transferida a terceiros\".",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 13, §§ 2º e 3º",
+    "dificuldade": 3,
+    "enunciado": "A autoridade policial ou administrativa ou o Ministério Público pode requerer cautelarmente a guarda dos registros de conexão por prazo superior ao legal, tendo 30 dias, a partir do requerimento, para ingressar com o pedido de autorização judicial de acesso.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 13, § 3º, fixa 60 dias.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 14",
+    "dificuldade": 2,
+    "enunciado": "Na provisão de conexão, onerosa ou gratuita, é obrigatório guardar os registros de acesso a aplicações de internet.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 14 veda a guarda desses registros pelo provedor de conexão.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 15, caput",
+    "dificuldade": 2,
+    "enunciado": "O provedor de aplicações de internet constituído como pessoa jurídica que exerça a atividade de forma organizada, profissionalmente e com fins econômicos deve manter os registros de acesso a aplicações pelo prazo de seis meses.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 15, caput.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 15, caput",
+    "dificuldade": 2,
+    "enunciado": "O provedor de aplicações de internet constituído como pessoa jurídica com fins econômicos deve manter os registros de acesso a aplicações pelo prazo de um ano.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O prazo do art. 15 é de seis meses; o de um ano é o dos registros de conexão (art. 13).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Registros e guarda",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 16, I",
+    "dificuldade": 3,
+    "enunciado": "Na provisão de aplicações de internet é vedada a guarda dos registros de acesso a outras aplicações sem que o titular dos dados tenha consentido previamente.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16, I.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 18",
+    "dificuldade": 1,
+    "enunciado": "O provedor de conexão à internet será responsabilizado civilmente por danos decorrentes de conteúdo gerado por terceiros.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 18 afasta essa responsabilidade do provedor de conexão.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 19, caput",
+    "dificuldade": 2,
+    "enunciado": "Pelo texto do art. 19 do Marco Civil, o provedor de aplicações de internet somente pode ser responsabilizado civilmente por danos decorrentes de conteúdo de terceiros se, após ordem judicial específica, não tornar o conteúdo indisponível no prazo assinalado, ressalvadas as disposições legais em contrário.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. É a redação literal do art. 19, caput. A leitura vigente do dispositivo foi alterada pelo STF (Temas 987 e 533).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 19, § 1º",
+    "dificuldade": 2,
+    "enunciado": "A ordem judicial que determina a indisponibilização de conteúdo deve conter, sob pena de nulidade, identificação clara e específica do conteúdo apontado como infringente, que permita sua localização inequívoca.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 19, § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 19, § 3º",
+    "dificuldade": 2,
+    "enunciado": "As causas sobre ressarcimento por danos decorrentes de conteúdos na internet relacionados à honra, à reputação ou a direitos de personalidade não podem ser apresentadas perante os juizados especiais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 19, § 3º, permite a apresentação aos juizados especiais.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 20",
+    "dificuldade": 3,
+    "enunciado": "Sempre que tiver informações de contato do usuário diretamente responsável pelo conteúdo, o provedor de aplicações fica dispensado de comunicar-lhe os motivos e as informações relativos à indisponibilização, com dados que permitam o contraditório e a ampla defesa em juízo, salvo previsão legal ou determinação judicial fundamentada em contrário.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 20 impõe essa comunicação, salvo previsão legal ou determinação judicial em contrário.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 21",
+    "dificuldade": 2,
+    "enunciado": "O provedor de aplicações de internet que disponibilize conteúdo de terceiros responde solidariamente pela violação da intimidade decorrente da divulgação não autorizada de imagens, vídeos ou outros materiais com cenas de nudez ou atos sexuais privados quando, após notificação do participante ou de seu representante legal, deixar de promover de forma diligente a indisponibilização do conteúdo.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 21 prevê responsabilidade subsidiária.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 21, parágrafo único",
+    "dificuldade": 3,
+    "enunciado": "A notificação do art. 21 deve conter, sob pena de nulidade, elementos que permitam a identificação específica do material apontado como violador da intimidade e a verificação da legitimidade para apresentar o pedido.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 21, parágrafo único.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Responsabilidade por conteúdo de terceiros",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Lei 12.965/2014, art. 22",
+    "dificuldade": 3,
+    "enunciado": "A parte interessada pode requerer ao juiz, para formar conjunto probatório em processo cível ou penal, que ordene ao responsável pela guarda o fornecimento de registros de conexão ou de acesso a aplicações; o requerimento deve conter fundados indícios do ilícito, justificativa da utilidade dos registros e o período a que se referem.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 22 e parágrafo único, I a III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, RE 1037396 (Tema 987) e RE 1057258 (Tema 533)",
+    "dificuldade": 2,
+    "enunciado": "O STF declarou o art. 19 do Marco Civil parcialmente inconstitucional, por considerar que a exigência de ordem judicial específica como regra geral não protege suficientemente direitos fundamentais e a democracia.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Conforme a notícia oficial do STF de 26/06/2025: o Plenário definiu que o art. 19 é parcialmente inconstitucional e fixou parâmetros de responsabilização, aplicáveis até que o Congresso edite nova lei. O Tema 987 transitou em julgado em 17/06/2026.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, RE 1037396 (Tema 987) e RE 1057258 (Tema 533)",
+    "dificuldade": 2,
+    "enunciado": "O STF declarou o art. 19 do Marco Civil integralmente constitucional, mantendo a exigência de ordem judicial específica em todas as hipóteses.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O STF reconheceu a inconstitucionalidade parcial do art. 19. Ficaram vencidos os ministros que o consideravam constitucional em todas as hipóteses.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "Nas alegações de crimes contra a honra, os provedores só podem ser responsabilizados civilmente se descumprirem ordem judicial de remoção, o que não impede as plataformas de removerem publicações com base apenas em notificação extrajudicial.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Tese do STF segundo a notícia oficial de 26/06/2025.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "Quando um fato ofensivo reconhecido por decisão judicial é replicado repetidamente, todos os provedores devem remover as publicações com conteúdos idênticos a partir de notificação judicial ou extrajudicial, sem necessidade de novas decisões judiciais.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Parâmetro fixado pelo STF e reproduzido no art. 16-J, parágrafo único, do Decreto 8.771/2016 (redação do Decreto 12.975/2026).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "Segundo o STF, os provedores de aplicações de internet podem ser responsabilizados quando, em razão de falha sistêmica, deixarem de adotar medidas adequadas para prevenir ou remover imediatamente conteúdos que configurem crimes graves previstos em rol taxativo, como terrorismo, racismo, instigação ao suicídio e crimes contra mulheres e crianças.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Tese noticiada pelo STF em 26/06/2025 e 17/06/2026: a responsabilização nesses casos exige falha sistêmica.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "Para os crimes graves do rol taxativo fixado pelo STF, o provedor responde sempre que um único conteúdo ilícito permanecer disponível, ainda que tenha adotado medidas adequadas de prevenção.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. A responsabilização nesses casos depende de falha sistêmica, isto é, da omissão em adotar medidas adequadas de prevenção ou remoção imediata; a existência isolada de conteúdo não basta.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "Enquanto o Congresso Nacional não editar nova lei, nos casos de crimes em geral ou atos ilícitos o provedor responde civilmente pelos danos de conteúdo de terceiros se, após o pedido de retirada, deixar de remover o conteúdo; a regra também vale para contas denunciadas como falsas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Parâmetro do STF noticiado em 26/06/2025.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "O STF estabeleceu que os provedores devem editar autorregulação que abranja sistema de notificações, devido processo e relatórios anuais de transparência sobre notificações extrajudiciais, anúncios e impulsionamentos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Parâmetro de autorregulação fixado pelo STF e reproduzido no art. 20-A do Decreto 8.771/2016 (Decreto 12.975/2026).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "Ao julgar os embargos de declaração, o STF concedeu às plataformas o prazo de 60 dias, contados da publicação do acórdão de mérito de 2025, para implementar as mudanças estruturais da tese relacionadas ao dever de cuidado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. Segundo a notícia do STF de 17/06/2026, o prazo conta do final do julgamento dos embargos.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 987 (RE 1037396)",
+    "dificuldade": 3,
+    "enunciado": "O STF esclareceu que o entendimento fixado se aplica retroativamente a todos os fatos anteriores à publicação da ata do julgamento, exceto para atos continuados ou permanentes, aos quais se aplica a tese fixada no julgamento dos embargos, respeitadas as decisões transitadas em julgado.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. A aplicação é prospectiva, a partir de 5/8/2025, ressalvados os atos continuados ou permanentes.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "STF: Temas 987 e 533",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "STF, Tema 533 (RE 1057258)",
+    "dificuldade": 3,
+    "enunciado": "No RE 1037396, o STF manteve a decisão do TJSP que determinou a exclusão de perfil falso e o pagamento de indenização por danos morais; no RE 1057258, a decisão que condenava o Google por não excluir comunidade ofensiva no Orkut foi reformada.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Casos concretos descritos na notícia do STF de 26/06/2025.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026, art. 1º (art. 15-A do Decreto 8.771/2016)",
+    "dificuldade": 3,
+    "enunciado": "O dever de guarda de registros de endereço IP pelos provedores de conexão e de aplicações não abrange a porta lógica de origem, sempre que necessário à identificação inequívoca do terminal de origem, independentemente de prévia requisição.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 15-A inclui a porta lógica de origem, sempre que necessário à identificação inequívoca.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-A do Decreto 8.771/2016)",
+    "dificuldade": 2,
+    "enunciado": "Os provedores de aplicações de internet devem constituir e manter sede e representante legal no País, com poderes para responder perante as esferas administrativa e judicial e cumprir determinações judiciais, e esse representante deve ser constituído na forma de pessoa jurídica.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-A, I e parágrafo único.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-A do Decreto 8.771/2016)",
+    "dificuldade": 2,
+    "enunciado": "Os provedores de aplicações de internet devem disponibilizar canal de denúncia permanente e de fácil acesso, que inclua expressamente a possibilidade de notificação de conteúdos criminosos ou ilícitos.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-A, II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-B do Decreto 8.771/2016)",
+    "dificuldade": 3,
+    "enunciado": "Os provedores que intermedeiem conteúdo gerado por terceiro serão responsabilizados em caso de falha sistêmica na indisponibilização imediata de conteúdo que caracterize, entre outros, crimes de terrorismo, induzimento ao suicídio ou à automutilação e crimes sexuais contra vulneráveis.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-B, I, II e V.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-B, § 3º)",
+    "dificuldade": 3,
+    "enunciado": "A existência isolada de conteúdo ilícito do art. 16-B caracteriza, por si só, falha sistêmica do provedor.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16-B, § 3º, diz que a existência de conteúdos ilícitos de forma isolada não caracteriza, por si só, falha sistêmica.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-D)",
+    "dificuldade": 3,
+    "enunciado": "A notificação sobre conteúdo criminoso ou ilícito enviada pelo canal do provedor deve conter, sob pena de nulidade, elementos que permitam identificar a possível conduta, informações que identifiquem especificamente o conteúdo e a identificação do notificante.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-D, I a III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-E)",
+    "dificuldade": 3,
+    "enunciado": "Após receber a notificação, o provedor deve confirmar o recebimento ao notificante e, se não remover o conteúdo, comunicar ao notificante o fundamento específico da manutenção e os meios de contestá-la.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-E, I e II, b.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-G)",
+    "dificuldade": 3,
+    "enunciado": "O provedor deve indisponibilizar, em resposta às notificações, o conteúdo de terceiros que configure crime, inclusive os crimes contra a honra.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16-G exclui os crimes contra a honra; para estes, a responsabilização depende de ordem judicial específica (art. 16-J, I).",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-G, § 1º)",
+    "dificuldade": 3,
+    "enunciado": "O provedor poderá manter o conteúdo disponível quando, após análise diligente e fundamentada, concluir pela existência de dúvida razoável sobre seu caráter criminoso, considerada a proporcionalidade entre a dúvida e a gravidade do crime, hipótese em que comunicará ao notificante as razões.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-G, § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-J)",
+    "dificuldade": 3,
+    "enunciado": "A responsabilização do provedor por conteúdo de terceiro dependerá de ordem judicial específica, nos termos do art. 19 do Marco Civil, nas hipóteses de crimes e atos ilícitos contra a honra e dos serviços excluídos pelo art. 16-O.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-J, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-L)",
+    "dificuldade": 3,
+    "enunciado": "Presume-se a responsabilidade do provedor quando o conteúdo ilícito for veiculado em anúncios, impulsionamentos pagos ou redes artificiais de distribuição, independentemente de notificação, ficando o provedor excluído de responsabilidade se comprovar que atuou diligentemente e em tempo razoável.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 16-L, caput e parágrafo único.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-M)",
+    "dificuldade": 3,
+    "enunciado": "Os provedores que disponibilizem, mediante pagamento, ferramentas de anúncio ou impulsionamento devem manter por seis meses, contados do encerramento da veiculação, as informações de cada anúncio e de seus anunciantes.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16-M fixa um ano.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 16-O)",
+    "dificuldade": 3,
+    "enunciado": "Os deveres dos arts. 16-B a 16-J aplicam-se integralmente aos serviços de e-mail, aos serviços de mensageria instantânea quanto às comunicações interpessoais e aos serviços de comunicação audiovisual em grupo restrito.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 16-O, I, exclui os serviços de e-mail.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026 (art. 19-A)",
+    "dificuldade": 2,
+    "enunciado": "A ANPD atuará na regulação, na fiscalização e na apuração de infrações quanto à garantia dos direitos dos usuários e ao cumprimento dos deveres dos provedores de aplicações de internet, nos termos do Marco Civil (arts. 10 a 12), da LGPD e da Lei 15.211/2025.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 19-A, I a III.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Decreto 8.771/2016 (redação do Decreto 12.975/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.975/2026, art. 2º",
+    "dificuldade": 2,
+    "enunciado": "O Decreto 12.975/2026 entra em vigor na data de sua publicação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 2º fixa a vigência para sessenta dias após a data de publicação.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 7º, §§ 1º e 4º",
+    "dificuldade": 3,
+    "enunciado": "A indisponibilização de conteúdo íntimo gerado por terceiros, após notificação da vítima ou de seu representante, deve ocorrer em até duas horas, devendo o conteúdo ser indisponibilizado de toda a aplicação e marcado digitalmente para bloquear o reenvio.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 7º, § 1º e § 4º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 7º, § 1º",
+    "dificuldade": 3,
+    "enunciado": "A indisponibilização de conteúdo íntimo gerado por terceiros deve ocorrer em até vinte e quatro horas da notificação.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 7º, § 1º, fixa o prazo de até duas horas. As 24 horas aparecem no art. 12, II, para os demais casos de violência contra a mulher.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 7º, § 3º",
+    "dificuldade": 3,
+    "enunciado": "Podem notificar em representação da vítima a remoção de conteúdo íntimo os advogados constituídos, as autoridades policiais, o Ministério Público e as Defensorias Públicas.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 7º, § 3º, I a VII.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 8º, § 1º",
+    "dificuldade": 3,
+    "enunciado": "O dever de reduzir o alcance e a visibilidade de ataques coordenados contra mulheres depende de notificação prévia da vítima, não cabendo ao provedor agir de ofício.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 8º, § 1º, do Decreto 12.976 dispensa a notificação prévia.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 9º",
+    "dificuldade": 2,
+    "enunciado": "Aos provedores de aplicações de internet são permitidas a geração e a modificação de conteúdo íntimo de terceiro mediante uso de inteligência artificial ou de qualquer outro recurso tecnológico que altere imagem ou som da vítima.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 9º do Decreto 12.976 veda essas práticas.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 12",
+    "dificuldade": 3,
+    "enunciado": "Até que haja regulamentação pela autoridade competente, o provedor deve remover o conteúdo ou comunicar ao notificante o fundamento de sua manutenção em seis horas, nos casos de conteúdo manifestamente ilegal contra mulheres, e em vinte e quatro horas, nos demais casos de violência contra a mulher em ambiente digital.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 12, I e II.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 5º, § 1º",
+    "dificuldade": 2,
+    "enunciado": "No espaço oferecido pelo provedor para apresentação da notificação, deve ser exibido aviso com o número de telefone e os canais da Central de Atendimento à Mulher, o Ligue 180.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 0,
+    "explicacao": "Item certo. Art. 5º, § 1º.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  },
+  {
+    "materia": "Direito Digital e Marco Civil da Internet",
+    "assunto": "Proteção de mulheres no ambiente digital (Decreto 12.976/2026)",
+    "origem": "AUTORAL",
+    "banca": "CEBRASPE",
+    "ano": null,
+    "orgao": null,
+    "cargo": null,
+    "fundamento": "Decreto 12.976/2026, art. 14",
+    "dificuldade": 2,
+    "enunciado": "A regulação, a fiscalização e a apuração de infrações de que trata o Decreto 12.976/2026 competem ao Ministério das Mulheres.",
+    "alternativas": [
+      "Certo",
+      "Errado"
+    ],
+    "correta": 1,
+    "explicacao": "Item errado. O art. 14 atribui a regulação, a fiscalização e a apuração de infrações à ANPD, nos termos do art. 19-A do Decreto 8.771/2016.",
+    "concursos": [
+      "ANPD"
+    ],
+    "precedente": null,
+    "verificadoEm": "2026-12-21"
+  }
+]

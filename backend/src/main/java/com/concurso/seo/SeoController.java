@@ -244,8 +244,9 @@ public class SeoController {
                 .toList();
     }
 
+    /** Artigo + trilha num so' array: dois objetos soltos no mesmo bloco nao sao JSON valido e o Google descarta. */
     private String artigo(String titulo, String descricao, String caminho, String data, String assunto) {
-        return json(mapa(
+        return json(List.of(mapa(
                 "@context", "https://schema.org",
                 "@type", "Article",
                 "headline", titulo,
@@ -257,14 +258,14 @@ public class SeoController {
                 "keywords", assunto,
                 "mainEntityOfPage", baseUrl + caminho,
                 "author", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/sobre"),
-                "publisher", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/")))
-                + json(mapa(
+                "publisher", mapa("@type", "Organization", "name", "QB Concurso", "url", baseUrl + "/")),
+                mapa(
                 "@context", "https://schema.org",
                 "@type", "BreadcrumbList",
                 "itemListElement", List.of(
                         mapa("@type", "ListItem", "position", 1, "name", "Início", "item", baseUrl + "/"),
                         mapa("@type", "ListItem", "position", 2, "name", "Materiais", "item", baseUrl + "/materiais"),
-                        mapa("@type", "ListItem", "position", 3, "name", titulo, "item", baseUrl + caminho))));
+                        mapa("@type", "ListItem", "position", 3, "name", titulo, "item", baseUrl + caminho)))));
     }
 
     // ------------------------------------------------------------------ materias
@@ -504,6 +505,9 @@ public class SeoController {
                 .append(" costuma cobrar</h2><p>").append(h(t)).append("</p>"));
         corpo.append("<p>Os números de questões abaixo são as do banco do QB Concurso, e servem para mostrar o "
                 + "que a banca mais repete. As situações e datas do concurso mudam: confirme no edital oficial.</p>");
+        // uma contagem so': seo.materia(slug) refaz a do banco inteiro a cada chamada
+        java.util.Set<String> comPagina = new java.util.HashSet<>();
+        seo.materias().forEach(pagina -> comPagina.add(pagina.slug()));
         int secao = 0;
         for (var m : d.materias()) {
             if (secao++ == 3) {
@@ -511,7 +515,7 @@ public class SeoController {
             }
             corpo.append("<h2>");
             String slugMateria = Slug.de(m.materia());
-            if (seo.materia(slugMateria).isPresent()) {
+            if (comPagina.contains(slugMateria)) {
                 corpo.append("<a href=\"/materias/").append(h(slugMateria)).append("\">").append(h(m.materia())).append("</a>");
             } else {
                 corpo.append(h(m.materia()));
