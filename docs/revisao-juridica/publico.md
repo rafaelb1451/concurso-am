@@ -5,7 +5,8 @@ Total no escopo: **4.360** questões. Não existem questões novas de Direito Tr
 no `seed-extra.json` (índice ≥ 13399); as de Atualidades também foram todas lidas.
 
 Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (40 questões revisadas),
-`backend/revisoes/desativar-jur-publico.json` (45 ids, para o coordenador unir ao `desativar.json`) e este relatório.
+`backend/revisoes/desativar-jur-publico.json` (90 ids, para o coordenador unir ao `desativar.json`),
+`backend/revisoes/rev-jur-publico-02.json` (69 revisões da segunda rodada) e este relatório.
 `seed-revisoes.json` foi regenerado por `node tools/revisoes.mjs montar` (0 erros). Gabarito e ordem das alternativas
 nunca foram alterados.
 
@@ -26,11 +27,8 @@ nunca foram alterados.
 | Atualidades | 457 | 457 | 0 |
 | **Total** | **4.360** | **4.360** | **0** |
 
-"Lidas" tem profundidade diferente. **Só Previdenciário, Eleitoral e Institucional tiveram as alternativas lidas
-inteiras.** Nas demais, o enunciado e a alternativa correta foram lidos (cortados na listagem em parte delas) e os
-distratores só pelo começo (cerca de 35 a 55 caracteres), ou nem isso na primeira passada, que escolheu por heurística
-(número, prazo, artigo, lei) o que ler primeiro. Por isso **não há garantia de "uma única alternativa correta"** nessas
-matérias. A maior parte foi julgada com conhecimento próprio, sem fonte; a seção 2 diz o que foi conferido.
+Esta tabela e as seções 1 a 6 são o retrato da **primeira rodada**, em que as alternativas foram lidas cortadas em todas
+as matérias (inclusive Previdenciário, Eleitoral e Institucional). A leitura com o texto inteiro está na seção 7.
 
 ## 2. O que foi conferido contra fonte
 
@@ -205,7 +203,7 @@ achadas e corrigidas depois, numa busca específica por letras.
 incluída na desativação porque `rev-jur-penal-01.json` a revisa (mudou a alternativa 0 e a explicação, mas o gabarito
 continua na 1). Retirar essa revisão e desativar.
 
-**Desativações desta rodada (34):**
+**Desativações desta rodada (45):**
 - e31201, e31204, e31205, e31207, e31208, e31209, e31210, e31211, e31212, e31213, e31214, e31216, e31218, e31221, e31224, e31225: Bloco de conhecimentos pedagógicos com alternativas trocadas: a marcada responde a outra questão.
 - e31153: A alternativa marcada traz as finalidades da educação; a pergunta é a faixa etária da educação obrigatória (4 a 17), que não aparece certa em nenhuma.
 - e21943: A LDB, art. 47, § 3º, exige frequência na educação superior sem fixar percentual; o 75% atribuído ao dispositivo não existe.
@@ -225,8 +223,15 @@ continua na 1). Retirar essa revisão e desativar.
 - e18925: cobra a data de apresentação de precatórios até 2 de abril, superada pela EC 136/2025 (1º de fevereiro)
 - e21152: o enunciado diz que a LOA pode autorizar créditos especiais até determinada importância; a Lei 4.320/1964 (art. 7º) e a CF (art. 165, § 8º) só admitem suplementares
 - e20895: norma superada: a RDC 327/2019 da Anvisa foi substituída pela RDC 1.015/2026, em vigor desde maio de 2026
+- e20280: o enunciado atribui ao art. 6º-C da LOAS um rol de seguranças que a lei não traz (está na PNAS/NOB-SUAS)
+- e26640, e26693, e29866, e29871, e29872: carência do salário-maternidade superada: o STF (ADIs 2.110 e 2.111, 2024) declarou inconstitucional a exigência para contribuinte individual, facultativa e segurada especial; o INSS a dispensa para todas (IN 188/2025). Gabarito errado ou segunda alternativa correta.
+- e29946: contribuição de 15% sobre nota de cooperativa de trabalho (art. 22, IV) declarada inconstitucional (STF, RE 595.838) e suspensa pela Resolução 10/2016 do Senado.
+- e29961: prazo do empregador doméstico passou do dia 7 para o dia 20 (Lei 14.438/2022); o gabarito marca dia 7 e o dia 20 é alternativa.
+- e29999: EC 103/2019 mudou o art. 109, § 3º: agora a lei pode autorizar a competência delegada (e a Lei 13.876/2019 a limita pela distância); o enunciado atribui à Constituição a regra antiga.
+- e30002: enunciado reproduz o art. 103 da Lei 8.213 na parte declarada inconstitucional (decadência para indeferimento, cancelamento e cessação, ADI 6.096).
+- e26720: o enunciado limita a inelegibilidade reflexa ao mesmo cargo, mas o art. 14, § 7º, alcança qualquer cargo na circunscrição; a alternativa sobre o cargo de Vereador também está correta.
 
-**Correções desta rodada (38, em `rev-jur-publico-02.json`):**
+**Correções desta rodada (69, em `rev-jur-publico-02.json`):**
 - e15885: a correta citava o limite de pessoal do art. 169, que não está entre as ressalvas do art. 160
 - e17052: a correta incluía o mínimo de educação, que o art. 160 não prevê
 - e19341: a correta afirmava que não houve prorrogação posterior
@@ -265,6 +270,37 @@ continua na 1). Retirar essa revisão e desativar.
 - e26916: explicação citava a letra errada
 - e28764: explicação citava a letra errada
 - e28783: explicação citava a letra errada
+- e14476: prazo de 24 meses não vale mais para novos casos
+- e16887: decreto do CadÚnico citado com número errado
+- e16904: distrator atribuía ao Decreto 11.747/2023 (tratado tributário) o Cadastro Único
+- e19162: explicação citava o Decreto 11.747/2023, que é tratado tributário
+- e19163: explicação citava o Decreto 11.747/2023, que é tratado tributário
+- e19184: explicação citava o Decreto 11.747/2023, que é tratado tributário
+- e20279: explicação atribuía o rol de seguranças ao art. 6º-C da LOAS
+- e18010: explicação atribuía as seguranças à LOAS
+- e20284: explicação citava decreto que não criou o programa
+- e16892: explicação citava o parágrafo único do art. 2º
+- e29046: a correta incluía o tratamento dentro da avaliação de riscos
+- e31031: Citava a restituição da redação antiga do art. 133, hoje substituída (Lei 9.527/1997).
+- e16120: Citava também o inciso XVII, que trata de outra conduta.
+- e16121: Inciso errado (VIII em vez de VII).
+- e16129: A Súmula Vinculante 13 fala em servidor da mesma pessoa jurídica, não do mesmo órgão.
+- e30836: alternativa correta seguia o texto original; STF fixou oferecimento da denúncia
+- e30719: explicação dava a exigência de violação como vigente
+- e30842: explicação dava a redação antiga como vigente
+- e30690: correta omitia a parte do Maranhão (Nordeste)
+- e30667: distrator se denunciava no próprio texto
+- e29891: redação da Lei 13.846/2019
+- e29957: limite de 50% das diárias revogado
+- e29960: prazo do doméstico é dia 20
+- e26758: explicação citava hipóteses revogadas
+- e26781: sanção mudou com a Lei 13.165/2015
+- e26816: partido sem quociente pode disputar sobras
+- e24936: ressalva constitucional
+- e29981: distrator Selic + multa também estava correto
+- e26686: distrator sobre BPC e emprego também estava correto
+- e26742: distrator era perda para parte da doutrina
+- e29896: regime fechado não está na Constituição
 
 **Leitura com todas as alternativas inteiras** (ativas do escopo, sem as desativadas):
 
@@ -273,15 +309,25 @@ continua na 1). Retirar essa revisão e desativar.
 | Direito Financeiro | 572 | 572 | 0 |
 | Administração Financeira e Orçamentária | 562 | 562 | 0 |
 | Legislação do SUS | 518 | 518 | 0 |
-| Direito Assistencial | 502 | 0 | 502 |
-| Ética Profissional | 497 | 0 | 497 |
+| Direito Assistencial | 502 | 502 | 0 |
+| Ética Profissional | 497 | 497 | 0 |
 | Legislação Educacional | 450 | 450 | 0 |
-| Atualidades | 430 | 0 | 430 |
+| Atualidades | 430 | 430 | 0 |
 | Direito Previdenciário | 278 | 278 | 0 |
-| Controle Interno e Auditoria | 239 | 0 | 239 |
+| Controle Interno e Auditoria | 239 | 239 | 0 |
 | Legislação Institucional | 146 | 146 | 0 |
 | Direito Eleitoral | 120 | 120 | 0 |
-| **Total** | **4314** | **2646** | **1668** |
+| **Total** | **4314** | **4314** | **0** |
 
-As que faltam foram lidas só com distratores cortados (primeira rodada). Ids em
-[publico-nao-verificadas.json](publico-nao-verificadas.json).
+Todas as ativas do escopo foram lidas com enunciado e alternativas inteiros. A explicação foi lida em duas partes: os primeiros 170 caracteres junto com a questão e o restante numa lista à parte, sem a questão ao lado.
+
+**Sobre a primeira rodada:** este relatório dizia que Previdenciário, Eleitoral e Institucional tinham sido lidos com
+as alternativas inteiras. **Era falso**: a listagem usada cortava o texto. As três foram relidas por inteiro nesta rodada,
+e foi nessa releitura que apareceram várias normas superadas em Previdenciário.
+
+**Para decisão do coordenador:**
+- e30867 (Estatuto do Torcedor, revogado pela Lei 14.597/2023): revisada em `rev-jur-publico-01.json` com um aviso na
+  explicação. Para tirar do ar, retirar a revisão e desativar.
+- `fundamento` errado, que revisão não altera: e16887, e18041, e19162 a e19164 e e19184 citam o Decreto 11.747.
+- Distratores com frase de enchimento (e14293 a e14300, e15501 a e15550, e18981 a e19005): defeito de redação não
+  corrigido.

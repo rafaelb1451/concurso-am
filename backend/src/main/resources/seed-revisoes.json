@@ -7396,6 +7396,138 @@
   "correta": 4
  },
  {
+  "hash": "1368122a05116780c836279763c8b114",
+  "alternativas": [
+   "contravenção penal praticada contra o segurado, em qualquer circunstância.",
+   "crime culposo de que tenha resultado a morte do segurado.",
+   "homicídio doloso, ou tentativa, contra o segurado, ressalvados incapazes e inimputáveis.",
+   "crime de lesão corporal praticado contra o segurado, ainda que sem resultado morte.",
+   "qualquer crime doloso, ainda que sem relação com a morte do segurado."
+  ],
+  "correta": 2,
+  "explicacao": "Perde o direito à pensão o condenado por sentença transitada em julgado como autor, coautor ou partícipe de homicídio doloso, ou de tentativa desse crime, contra o segurado, ressalvados os absolutamente incapazes e os inimputáveis (art. 74, § 1º, na redação da Lei nº 13.846/2019)."
+ },
+ {
+  "hash": "0fd8d06eda24d0b8adc08314c121def7",
+  "alternativas": [
+   "as horas extras habituais e os adicionais noturno, de periculosidade e de insalubridade.",
+   "o décimo terceiro salário e o pagamento por produtividade, ainda que habituais.",
+   "o salário-maternidade pago pela empresa e as comissões habitualmente pagas ao empregado.",
+   "as ajudas de custo, as diárias para viagens e as férias indenizadas.",
+   "as gorjetas e os valores recebidos pelo empregado a título de gratificação habitual."
+  ],
+  "correta": 3,
+  "explicacao": "Não integram o salário de contribuição, entre outras, a ajuda de custo, as diárias para viagens (sem o antigo limite de 50%, retirado pela Lei nº 13.467/2017) e as férias indenizadas (art. 28, § 9º). Horas extras, adicionais e comissões habituais integram."
+ },
+ {
+  "hash": "ce5f94c5383aa3151bbf67d88435c2ac",
+  "alternativas": [
+   "quinze do mês seguinte ao da competência.",
+   "dez do segundo mês seguinte ao da competência.",
+   "trinta do mês da competência.",
+   "vinte do mês seguinte ao da competência.",
+   "sete do mês seguinte ao da competência."
+  ],
+  "correta": 0,
+  "explicacao": "O contribuinte individual e o facultativo recolhem até o dia 15 do mês seguinte ao da competência (art. 30, II). O dia 20 é o prazo da empresa e, desde a Lei nº 14.438/2022, também o do empregador doméstico."
+ },
+ {
+  "hash": "710866161577e5a3c4527c87cc55f448",
+  "alternativas": [
+   "divergência pontual do parlamentar com a decisão de um líder de bancada.",
+   "mudança substancial ou desvio reiterado do programa partidário.",
+   "vontade do Presidente da Casa Legislativa, em acordo político interno.",
+   "simples conveniência eleitoral do parlamentar, para melhorar suas chances.",
+   "aliança do partido, para a eleição seguinte, com o governo estadual."
+  ],
+  "correta": 1,
+  "explicacao": "Para o detentor de mandato proporcional, a Lei nº 9.096/1995, art. 22-A, considera justa causa somente a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido na janela de trinta dias anterior ao prazo de filiação. A Constituição admite ainda a anuência do partido (art. 17, § 6º)."
+ },
+ {
+  "hash": "a7e9d6cc2d18f40142e35dc676dc7bb3",
+  "alternativas": [
+   "a devolução dos valores irregulares, acrescida de multa de até 20%.",
+   "a proibição de participar de qualquer eleição futura, por prazo indeterminado.",
+   "a prisão dos dirigentes partidários pela autoridade policial competente da União.",
+   "a perda dos mandatos de todos os parlamentares eleitos pela legenda no pleito.",
+   "a extinção automática do partido político, de pleno direito, por decisão do TSE."
+  ],
+  "correta": 0,
+  "explicacao": "A desaprovação das contas do partido implica exclusivamente a devolução da importância irregular, acrescida de multa de até 20% (Lei nº 9.096/1995, art. 37). A suspensão de cotas do Fundo Partidário decorre da falta de prestação de contas (art. 37-A)."
+ },
+ {
+  "hash": "4adfbf1a98ddf64480977f025d4c2bae",
+  "alternativas": [
+   "dez por cento do quociente eleitoral.",
+   "cinquenta por cento dos votos válidos obtidos em toda a circunscrição eleitoral.",
+   "um por cento do eleitorado inscrito na seção eleitoral em que o candidato votou.",
+   "cem por cento do quociente eleitoral, sem exceção alguma prevista em lei.",
+   "dois terços do quociente partidário alcançado pela legenda na zona em que votou."
+  ],
+  "correta": 0,
+  "explicacao": "O candidato precisa ter votação nominal de pelo menos 10% do quociente eleitoral para ocupar as vagas obtidas pelo quociente partidário (Código Eleitoral, art. 108). Na distribuição das sobras há regras próprias, e o STF (ADI 7228) permitiu que todos os partidos participem da última fase."
+ },
+ {
+  "hash": "9694ec57dd159f9e6ae7e33279559d6e",
+  "alternativas": [
+   "privativa de brasileiro nato.",
+   "privativa de bacharéis em Direito, natos ou naturalizados.",
+   "privativa de brasileiro nato ou naturalizado há mais de dez anos.",
+   "aberta a estrangeiros residentes, mediante autorização do Governador.",
+   "aberta a brasileiros natos ou naturalizados, sem distinção."
+  ],
+  "correta": 0,
+  "explicacao": "Pela letra do art. 5º, § 2º, do Estatuto (Lei nº 1.154/1975), a carreira de Oficial da Polícia Militar é privativa de brasileiro nato. A regra é questionável: a Constituição Federal proíbe distinguir natos de naturalizados fora dos casos que ela mesma prevê (art. 12, § 2º), e a questão deve ser respondida pelo texto do Estatuto, citado no enunciado."
+ },
+ {
+  "hash": "29f1d86b3fd14b70474dcaab7ed4c022",
+  "alternativas": [
+   "correção monetária pelo INPC, apenas, sem juros ou multa, desde que o atraso seja inferior a trinta dias.",
+   "juros fixos de um por cento ao mês, sem a incidência de qualquer multa de mora.",
+   "multa de cem por cento sobre o valor devido, aplicada de imediato e sem qualquer atenuação por pagamento espontâneo.",
+   "correção pelo índice do salário mínimo, e proibição de qualquer outro acréscimo sobre o valor principal.",
+   "multa de mora e juros, com a multa limitada em percentual do valor devido, nos termos da lei."
+  ],
+  "correta": 4,
+  "explicacao": "A contribuição paga em atraso sofre multa de mora e juros (Lei nº 8.212/1991, art. 35, que remete à Lei nº 9.430/1996, art. 61): a multa é de 0,33% por dia de atraso, limitada a 20%, e os juros seguem a taxa Selic."
+ },
+ {
+  "hash": "c88fb5f76681ebb6477577a01ade410d",
+  "alternativas": [
+   "pensão por morte e auxílio-doença do mesmo segurado.",
+   "salário-maternidade e pensão por morte do cônjuge.",
+   "salário-maternidade e salário-família do mesmo filho.",
+   "aposentadoria por idade e salário-família do dependente.",
+   "auxílio por incapacidade temporária e aposentadoria."
+  ],
+  "correta": 4,
+  "explicacao": "A lei veda a acumulação do auxílio por incapacidade temporária com aposentadoria, pois ambos substituem a renda do trabalho (Lei nº 8.213/1991, art. 124, I). Salário-maternidade e pensão por morte, por exemplo, podem ser recebidos ao mesmo tempo."
+ },
+ {
+  "hash": "0d00dc0d876dc45cbdfc4af14f65fba4",
+  "alternativas": [
+   "condenação criminal transitada em julgado, enquanto durarem os efeitos.",
+   "improbidade administrativa reconhecida em condenação definitiva.",
+   "incapacidade civil absoluta do cidadão reconhecida em juízo.",
+   "ausência do eleitor à votação sem a devida justificativa.",
+   "cancelamento da naturalização por sentença transitada em julgado."
+  ],
+  "correta": 4,
+  "explicacao": "O cancelamento da naturalização por sentença transitada em julgado é a hipótese clássica de perda dos direitos políticos (CF, art. 15, I). Condenação criminal, improbidade e incapacidade civil absoluta levam à suspensão. A recusa de cumprir obrigação a todos imposta e a prestação alternativa (inciso IV) tem classificação controvertida."
+ },
+ {
+  "hash": "6edcba590e07314fb1c2540d0e92760a",
+  "alternativas": [
+   "de baixa renda que seja preso em flagrante, durante o prazo da prisão temporária.",
+   "de baixa renda recolhido à prisão em regime fechado, conforme a legislação previdenciária.",
+   "que esteja preso por qualquer motivo, inclusive prisão civil por dívida alimentar.",
+   "de qualquer renda que esteja preso em regime aberto ou semiaberto.",
+   "com mais de dez anos de contribuição que cumpra pena em regime fechado."
+  ],
+  "correta": 1,
+  "explicacao": "A Constituição restringe o auxílio-reclusão aos dependentes do segurado de baixa renda (art. 201, IV). A exigência de regime fechado vem da Lei nº 8.213/1991, art. 80, na redação da Lei nº 13.846/2019."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

@@ -320,5 +320,73 @@
   "alt": {
    "1": "duzentas milhas náuticas, contadas a partir da linha de base do Estado costeiro."
   }
+ },
+ {
+  "id": "e29891",
+  "alt": {
+   "2": "homicídio doloso, ou tentativa, contra o segurado, ressalvados incapazes e inimputáveis."
+  },
+  "explicacao": "Perde o direito à pensão o condenado por sentença transitada em julgado como autor, coautor ou partícipe de homicídio doloso, ou de tentativa desse crime, contra o segurado, ressalvados os absolutamente incapazes e os inimputáveis (art. 74, § 1º, na redação da Lei nº 13.846/2019)."
+ },
+ {
+  "id": "e29957",
+  "alt": {
+   "3": "as ajudas de custo, as diárias para viagens e as férias indenizadas."
+  },
+  "explicacao": "Não integram o salário de contribuição, entre outras, a ajuda de custo, as diárias para viagens (sem o antigo limite de 50%, retirado pela Lei nº 13.467/2017) e as férias indenizadas (art. 28, § 9º). Horas extras, adicionais e comissões habituais integram."
+ },
+ {
+  "id": "e29960",
+  "explicacao": "O contribuinte individual e o facultativo recolhem até o dia 15 do mês seguinte ao da competência (art. 30, II). O dia 20 é o prazo da empresa e, desde a Lei nº 14.438/2022, também o do empregador doméstico."
+ },
+ {
+  "id": "e26758",
+  "explicacao": "Para o detentor de mandato proporcional, a Lei nº 9.096/1995, art. 22-A, considera justa causa somente a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido na janela de trinta dias anterior ao prazo de filiação. A Constituição admite ainda a anuência do partido (art. 17, § 6º)."
+ },
+ {
+  "id": "e26781",
+  "alt": {
+   "0": "a devolução dos valores irregulares, acrescida de multa de até 20%."
+  },
+  "explicacao": "A desaprovação das contas do partido implica exclusivamente a devolução da importância irregular, acrescida de multa de até 20% (Lei nº 9.096/1995, art. 37). A suspensão de cotas do Fundo Partidário decorre da falta de prestação de contas (art. 37-A)."
+ },
+ {
+  "id": "e26816",
+  "alt": {
+   "0": "dez por cento do quociente eleitoral."
+  },
+  "explicacao": "O candidato precisa ter votação nominal de pelo menos 10% do quociente eleitoral para ocupar as vagas obtidas pelo quociente partidário (Código Eleitoral, art. 108). Na distribuição das sobras há regras próprias, e o STF (ADI 7228) permitiu que todos os partidos participem da última fase."
+ },
+ {
+  "id": "e24936",
+  "explicacao": "Pela letra do art. 5º, § 2º, do Estatuto (Lei nº 1.154/1975), a carreira de Oficial da Polícia Militar é privativa de brasileiro nato. A regra é questionável: a Constituição Federal proíbe distinguir natos de naturalizados fora dos casos que ela mesma prevê (art. 12, § 2º), e a questão deve ser respondida pelo texto do Estatuto, citado no enunciado."
+ },
+ {
+  "id": "e29981",
+  "alt": {
+   "1": "juros fixos de um por cento ao mês, sem a incidência de qualquer multa de mora."
+  },
+  "explicacao": "A contribuição paga em atraso sofre multa de mora e juros (Lei nº 8.212/1991, art. 35, que remete à Lei nº 9.430/1996, art. 61): a multa é de 0,33% por dia de atraso, limitada a 20%, e os juros seguem a taxa Selic."
+ },
+ {
+  "id": "e26686",
+  "alt": {
+   "1": "salário-maternidade e pensão por morte do cônjuge."
+  },
+  "explicacao": "A lei veda a acumulação do auxílio por incapacidade temporária com aposentadoria, pois ambos substituem a renda do trabalho (Lei nº 8.213/1991, art. 124, I). Salário-maternidade e pensão por morte, por exemplo, podem ser recebidos ao mesmo tempo."
+ },
+ {
+  "id": "e26742",
+  "alt": {
+   "3": "ausência do eleitor à votação sem a devida justificativa."
+  },
+  "explicacao": "O cancelamento da naturalização por sentença transitada em julgado é a hipótese clássica de perda dos direitos políticos (CF, art. 15, I). Condenação criminal, improbidade e incapacidade civil absoluta levam à suspensão. A recusa de cumprir obrigação a todos imposta e a prestação alternativa (inciso IV) tem classificação controvertida."
+ },
+ {
+  "id": "e29896",
+  "alt": {
+   "1": "de baixa renda recolhido à prisão em regime fechado, conforme a legislação previdenciária."
+  },
+  "explicacao": "A Constituição restringe o auxílio-reclusão aos dependentes do segurado de baixa renda (art. 201, IV). A exigência de regime fechado vem da Lei nº 8.213/1991, art. 80, na redação da Lei nº 13.846/2019."
  }
 ]
