@@ -3078,7 +3078,6 @@
   "enunciado": "Em 01/12/X0, uma sociedade empresária adquiriu ações de emissão própria para mantê-las em tesouraria por R$100.000. Na aquisição, incorreu em custos de transação de R$15.000. Assinale a opção que indica a contabilização da aquisição pela sociedade empresária."
  },
  {
-<<<<<<< HEAD
   "hash": "36e1d779f64200e35a5c721696993827",
   "alternativas": [
    "Certo",
@@ -3086,7 +3085,8 @@
   ],
   "correta": 0,
   "explicacao": "Item certo. Art. 14, parágrafo único, da Lei 15.352/2026: a estrutura do Decreto 10.474/2020 foi mantida até a edição do novo ato. O item retrata a regra da lei; o ato já foi editado (Decreto 12.881, de 18/03/2026), que aprovou a nova Estrutura Regimental da ANPD e revogou o Decreto 10.474/2020."
-=======
+ },
+ {
   "hash": "ff8ff3bb36647a199866e17a26bad7dd",
   "alternativas": [
    "prisão imediata de dirigentes sindicais, como sanção penal automática prevista na lei de greve para ausência de aviso prévio a usuários de serviço essencial paralisado",
@@ -3491,7 +3491,6 @@
   ],
   "correta": 4,
   "explicacao": "No contrato de seguro, a boa-fé rege a formação e a execução: os intervenientes devem agir com lealdade e boa-fé e prestar informações completas e verídicas (Lei 15.040/2024, arts. 37 e 56). A lei revogou os arts. 757 a 802 do Código Civil, cuja redação do art. 765 falava na \"mais estrita boa-fé e veracidade\"."
->>>>>>> claude/rev-juridica-civil-d09e94
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
@@ -7635,6 +7634,90 @@
  },
  {
   "hash": "02834229ad383e4e5cf0f42c8d523a82",
+  "ativa": false
+ },
+ {
+  "hash": "26fbd6541c7cebaefc91a16acca70a05",
+  "ativa": false
+ },
+ {
+  "hash": "ca7f8eb3076c0bbfe38541720ada5e44",
+  "ativa": false
+ },
+ {
+  "hash": "41bac66d4b4b795842d72db0e2e7f768",
+  "ativa": false
+ },
+ {
+  "hash": "417f8793edc8c4ee1e7969539d4491c7",
+  "ativa": false
+ },
+ {
+  "hash": "d53d2d3511c1e3652d2c7579a89b8b3c",
+  "ativa": false
+ },
+ {
+  "hash": "5d72e5d1602b95be69d88e7ca1c54889",
+  "ativa": false
+ },
+ {
+  "hash": "677d5c942637a458b4103395c973973c",
+  "ativa": false
+ },
+ {
+  "hash": "b3a591cb40aee0b2521110cd3370c0d3",
+  "ativa": false
+ },
+ {
+  "hash": "4c2a2c30a2cb625814ee0f381ce6b0ff",
+  "ativa": false
+ },
+ {
+  "hash": "6b276ae298ffd8d1900d6e3893d0b5ae",
+  "ativa": false
+ },
+ {
+  "hash": "f02250cead808f924f879834237ca1a2",
+  "ativa": false
+ },
+ {
+  "hash": "d29c887f42a540562adc4cbf83ca3a86",
+  "ativa": false
+ },
+ {
+  "hash": "275da89a38be2aa99ffa3f37807c07ae",
+  "ativa": false
+ },
+ {
+  "hash": "784b9e1ddfa34682c139e9876281568c",
+  "ativa": false
+ },
+ {
+  "hash": "378a8668389a4074b625145ed4bfcdd8",
+  "ativa": false
+ },
+ {
+  "hash": "14a527249d314daa2a40105792e3d0dc",
+  "ativa": false
+ },
+ {
+  "hash": "4c8beb71abce9caa776800992f229811",
+  "ativa": false
+ },
+ {
+  "hash": "520d6fecee3b9d350d2a8283ba5cd572",
+  "ativa": false
+ },
+ {
+  "hash": "84058618bfd14a087f1383565a95dd00",
+  "ativa": false
+ },
+ {
+  "hash": "53093c4a7ecb87b562bb39dbbf8545a1",
+  "ativa": false
+ },
+ {
+  "hash": "a7b40e76ebe2a01ca52593f485c458c0",
   "ativa": false
  },
  {
@@ -46330,6 +46413,456 @@
   "hash": "013d459694c53855d4f2e4618d2c7342",
   "materia": "Direito Penal",
   "assunto": "Crimes contra a Administração Pública"
+ },
+ {
+  "hash": "4677e27d7007d3c08dee63f691fbe02c",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Capital e hidrografia"
+ },
+ {
+  "hash": "0c4e464b98f891ba6e731e968418285f",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Tratado de Petrópolis"
+ },
+ {
+  "hash": "95205d16e3276bacbbd52330d2bc5024",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Revolução Acreana"
+ },
+ {
+  "hash": "2c598e4ed767d6c7f7eaac2adeca3afd",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Estado Independente do Acre"
+ },
+ {
+  "hash": "9dd305748a0e988076626679c6b88415",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Emancipação estadual"
+ },
+ {
+  "hash": "bf7f3e3d2bf7002fd5f77a7e08f57703",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Chico Mendes"
+ },
+ {
+  "hash": "02f662160dff2ba83e7e73d81f5171a5",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Reservas extrativistas"
+ },
+ {
+  "hash": "2194cccad269213a39e45cd2a1985be6",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Fronteiras"
+ },
+ {
+  "hash": "1cf01c3cc7111d4dbdb0387c37063d08",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Ponto extremo ocidental"
+ },
+ {
+  "hash": "8ae5db2b8a416f8b718b0b359f303d37",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Serra do Divisor"
+ },
+ {
+  "hash": "f26e9f9a5d6c115c207bb2151bcd1645",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Hidrografia"
+ },
+ {
+  "hash": "f9a8123a1d3f6f2ebbc2e29ef4e877d1",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Transporte"
+ },
+ {
+  "hash": "5c13a4474e6a87a97a1a7e5965160863",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Economia extrativista"
+ },
+ {
+  "hash": "9360a30eb1dcc1b0718663622080e46f",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Municípios e regiões"
+ },
+ {
+  "hash": "257c4d627c82725285cc2ad4c7808940",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Geoglifos"
+ },
+ {
+  "hash": "a94a0173cf04022189aa0bcb541cde92",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Capital"
+ },
+ {
+  "hash": "c5dca1c3d57ec062e3d7e960ff9b97f3",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "História da capital"
+ },
+ {
+  "hash": "44bea59fb1ab7243a3e5513bf214a005",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Batalha do Jenipapo"
+ },
+ {
+  "hash": "d6338ccbd29f7c1e308ee3312b44669f",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Hidrografia"
+ },
+ {
+  "hash": "e918a2b4f2b5dfe7d9c6b84dae519798",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Delta do Parnaíba"
+ },
+ {
+  "hash": "2024410121c208368b938ee8a7733a8c",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Litoral"
+ },
+ {
+  "hash": "f8dd46907ec4a6234fddcfa3372732e5",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Serra da Capivara"
+ },
+ {
+  "hash": "c0a07eab346d0b4e32285bacdc37a57f",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Sete Cidades"
+ },
+ {
+  "hash": "50ebff00e44d5874dab3f24b5900e0b5",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Economia do cerrado"
+ },
+ {
+  "hash": "269aa4f4dca44486b3adaf45c2ae5905",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Extrativismo"
+ },
+ {
+  "hash": "1c5b1a669748f354872e984191dc5fd1",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Vegetação"
+ },
+ {
+  "hash": "2cdb40386ee3d80a4b006208b640525c",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Relevo"
+ },
+ {
+  "hash": "38b003794f3638541f981d1b7acd2034",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Energia"
+ },
+ {
+  "hash": "128c8a596670500373869144fd698878",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Cidades históricas"
+ },
+ {
+  "hash": "aecc8aab893d57e53115e15d506b5d2a",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Clima"
+ },
+ {
+  "hash": "9ae5c5877c456fa5c58b7a3f0279bcb9",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Capital"
+ },
+ {
+  "hash": "9f5d59d7e86c0c1ca47d2cd734e64453",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Criação do estado"
+ },
+ {
+  "hash": "c88bd6b44feca53a32653ebd990ea893",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Instalação e capital provisória"
+ },
+ {
+  "hash": "9313fcba05e8a15821991c6d16e7021d",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Primeiro governador"
+ },
+ {
+  "hash": "ebbdeebc1d4456bb497d5c43144aa0da",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Autonomismo histórico"
+ },
+ {
+  "hash": "a886c97e501205e5a06f631ed406fdfc",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Jalapão"
+ },
+ {
+  "hash": "d7a17487b5de2c7256fd094ffaa07e82",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Ilha do Bananal"
+ },
+ {
+  "hash": "3331d832a0c65bbac4850d50d2b164d0",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Hidrografia"
+ },
+ {
+  "hash": "6bc19617e301028102761afba523bf94",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Energia"
+ },
+ {
+  "hash": "cda67c08375b9551cc5239ac67764dd6",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Economia"
+ },
+ {
+  "hash": "6268d8e8f544ce2aa3951941482bddf9",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Vegetação"
+ },
+ {
+  "hash": "dc974e25bcf2f9e029c2a028022f0c1d",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Cidades históricas"
+ },
+ {
+  "hash": "d8f338778b6e13ba4edacdb62ef17c12",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Municípios"
+ },
+ {
+  "hash": "2972b13772fddb0337e4c5ccf7624428",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Transporte"
+ },
+ {
+  "hash": "3bee6e3cf7e4f109876800bf23092580",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Fronteiras estaduais"
+ },
+ {
+  "hash": "f6f5ceb9a4a4475e8b953a81cc9e889e",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Rio Branco – origem"
+ },
+ {
+  "hash": "45161959162ebde2c2c86ffa3bb685c3",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Lei de elevação a estado"
+ },
+ {
+  "hash": "f5634c19731ca74ef4903574fb28cd28",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Departamentos do território"
+ },
+ {
+  "hash": "1873b7a0365ce24eb11663aaec30d912",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Bolivian Syndicate"
+ },
+ {
+  "hash": "9a2b16538d84a5b56370109ba18999ce",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Compensações do Tratado de Petrópolis"
+ },
+ {
+  "hash": "7ea84f38f439b755f612c579f61cf002",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Assis Brasil e tríplice fronteira"
+ },
+ {
+  "hash": "6b8b12bae9ab4095af67cd9fb6d2a476",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Brasiléia e Cobija"
+ },
+ {
+  "hash": "b2147eab795fc47bcfa214a57ff00020",
+  "materia": "História e Geografia do Acre",
+  "assunto": "BR-317 e Estrada do Pacífico"
+ },
+ {
+  "hash": "9c44244ea3db6fb8ed10bc3d333a851b",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Parque Nacional do Chandless"
+ },
+ {
+  "hash": "aa8059c7053923ebbd7b97535979950b",
+  "materia": "História e Geografia do Acre",
+  "assunto": "RESEX Chico Mendes"
+ },
+ {
+  "hash": "a26e76b87c46f8041b35e6f41628145e",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Povos Huni Kuin e Ashaninka"
+ },
+ {
+  "hash": "aeb9a2925ef0ac8734c4b9328120a5e8",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Santo Daime e Mestre Irineu"
+ },
+ {
+  "hash": "528c828e8fb82d09b017637a4e4010d4",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Fuso horário acreano"
+ },
+ {
+  "hash": "4a2a4d82b88a294cc3b1cd2668f735c7",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Migração nordestina e seringais"
+ },
+ {
+  "hash": "1cd628b95efa0eb1ba0b53031dd5829c",
+  "materia": "História e Geografia do Acre",
+  "assunto": "Castanha e açaí"
+ },
+ {
+  "hash": "a8ad3f34f24afc90d0554fe4cafed46d",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Municípios – quantidade"
+ },
+ {
+  "hash": "24ce682cfc2fdd6c3d269e37dee6ce98",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Capital não litorânea do Nordeste"
+ },
+ {
+  "hash": "0fc414dffec84511b6e5d017d8b8d718",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Encontro dos Rios"
+ },
+ {
+  "hash": "3f62295f6f691fb73829a087bace5da2",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Niède Guidon e Serra da Capivara"
+ },
+ {
+  "hash": "d2334b1645217944b6fbbd1ba7436956",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Parque Nacional Serra das Confusões"
+ },
+ {
+  "hash": "08d121d39023b8b5bf0b2ce52602d0f2",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Pedro II e opala"
+ },
+ {
+  "hash": "31f219f97448ba2f705a2988024c7d1d",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Luís Correia e litoral"
+ },
+ {
+  "hash": "0bf14551ef5a8b89de2f4f34268ac98d",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Rio Canindé e Gurguéia"
+ },
+ {
+  "hash": "e68b9f14381b8617fde11f97ffebf9cd",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Mel de Picos"
+ },
+ {
+  "hash": "1d18e53d50dfb8c0acd9b2ef4f17d911",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Caju e castanha"
+ },
+ {
+  "hash": "bb21a9f9ce56ffb3704d4814e67df41a",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Lenda da Cabeça de Cuia"
+ },
+ {
+  "hash": "9a42911310c734f55606baed634605a9",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Chapada das Mangabeiras"
+ },
+ {
+  "hash": "cf5505f785c5e97b76245d6cfa1b0a08",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Energia eólica no interior"
+ },
+ {
+  "hash": "f7298c047620d3424d6f45de01bfe29b",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Confederação do Equador"
+ },
+ {
+  "hash": "ced38a660f9096bb7308331a2a19e3e1",
+  "materia": "História e Geografia do Piauí",
+  "assunto": "Vaqueiro e pecuária histórica"
+ },
+ {
+  "hash": "737484943d934849714466553669d26f",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Fundação de Palmas"
+ },
+ {
+  "hash": "c828d7239570a905219bc368500a4528",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Praça dos Girassóis"
+ },
+ {
+  "hash": "b92ca644c2b0f9c2a75fc7deda21f875",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Girassol – símbolo estadual"
+ },
+ {
+  "hash": "5eb5cb82ea373b565c8277d2448f7724",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Bico do Papagaio"
+ },
+ {
+  "hash": "8c75d313ab490b5bedd9117b553f8391",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Parque Estadual do Cantão"
+ },
+ {
+  "hash": "11085d1e31647b1c506fe47e89a9d53e",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Capim dourado do Jalapão"
+ },
+ {
+  "hash": "ac1170597592d032bca6253856e1e90c",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Povos Xerente, Krahô e Karajá"
+ },
+ {
+  "hash": "7d4154bd8ef12ea07e2e90e5eef72343",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "BR-153 Belém-Brasília"
+ },
+ {
+  "hash": "a15958efb1bd9ab2f67aaf8aa974798a",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Usina de Estreito"
+ },
+ {
+  "hash": "fdc987b4a4b7e14103bd749244d9ef47",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Mineração histórica – Natividade"
+ },
+ {
+  "hash": "424328709bae8eba4f14069d219b8f1c",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Romaria do Bonfim de Natividade"
+ },
+ {
+  "hash": "cca298b800ecd5776a396e1f29083480",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Cristalândia e cristal de rocha"
+ },
+ {
+  "hash": "6eda01bec2fff1b6198699cf65e44fbe",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Araguaína – polo do norte"
+ },
+ {
+  "hash": "e2013015cda9e988720c97a00b0e07bc",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Estados limítrofes – quais são"
+ },
+ {
+  "hash": "0cdde437c3b422f17f0116aac51f4e32",
+  "materia": "História e Geografia do Tocantins",
+  "assunto": "Movimento autonomista do século XX"
  },
  {
   "hash": "1b04482ff00825ce205ac642f4830571",
