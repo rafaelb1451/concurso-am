@@ -195,8 +195,9 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   `C*)`), converter com `node tools/extrair/texto-para-lote.mjs fonte.txt lote.json --materia M --banca B
   --concursos A,B`, passar no `relatorio-dificuldade.mjs` e anexar com `anexar-lote.mjs`. Os JSON ficam
   em `lotes/fontes/` (fora do glob do `consolidar-seed.py`). SUS e LDB (01/12/2026) entraram assim.
-- **Catálogo de certames**: só aparece (seletor e venda) certame com material publicado ou com
-  ≥ 800 questões próprias (`QuestaoService.MINIMO_SEM_MATERIAL`). O `RevisaoLoaderTest` exige ≥ 800
+- **Catálogo de certames**: só aparece (seletor e venda) certame com material publicado. Etiqueta sem
+  material (BANCO-GERAL, SEEC-RN...) fica só no "Todos". Lote com `concursos` vazio recebe BANCO-GERAL no
+  `anexar-lote.mjs`: no importador, lista vazia vira PM-AM e PC-AM. O `RevisaoLoaderTest` exige ≥ 800
   questões ativas em todo certame que tem material.
 - **Reportes de erro**: o aluno reporta pela questão (`POST /api/questoes/{id}/reportar`); o admin trata
   em Admin → "Reportes de erro" (`GET|POST /api/admin/reportes`). Tabela `reportes_questao` (V7); ao
