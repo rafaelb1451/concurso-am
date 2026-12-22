@@ -4616,6 +4616,203 @@
   "explicacao": "A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição."
  },
  {
+  "hash": "221de73a686064b8ee29d7416cc025e3",
+  "alternativas": [
+   "pública incondicionada, independentemente de representação da vítima.",
+   "pública condicionada à representação do ofendido, no prazo de seis meses.",
+   "privada, promovida por queixa do ofendido ou de seu representante legal.",
+   "pública condicionada à requisição do Ministro da Justiça, como regra legal.",
+   "privada subsidiária, atuando o Ministério Público somente depois da queixa."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "8bee3c40a07903f77c9f203132f7c10d",
+  "alternativas": [
+   "o crime de lesão corporal leve, ainda que não haja qualquer lesão.",
+   "o crime de ameaça, por envolver agressão física contra a pessoa.",
+   "o crime de constrangimento ilegal, por ter havido violência.",
+   "fato atípico, por não ter havido lesão corporal na vítima.",
+   "a contravenção penal de vias de fato."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "abcb738e4737d1ff8e4e68503d2c2638",
+  "alternativas": [
+   "ainda que de forma discreta, sem perturbar nem expor ninguém a risco.",
+   "somente quando o agente estiver na direção de veículo automotor.",
+   "apenas se for reincidente e estiver dentro de estabelecimento comercial.",
+   "somente se houver agressão física ou dano ao patrimônio de terceiros.",
+   "de modo que cause escândalo ou ponha em perigo a segurança própria ou alheia."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "8a2c84b0f3daacf32e764216e493c390",
+  "alternativas": [
+   "um dia de pena a cada três dias de frequência escolar, sem remição alguma pelo trabalho do condenado.",
+   "um dia de pena a cada doze horas de frequência escolar, divididas em no mínimo três dias, e um dia de pena a cada três dias de trabalho.",
+   "um dia de pena a cada dia de trabalho, sendo vedada a remição pela frequência a curso ou estudo.",
+   "um dia de pena a cada seis horas de frequência escolar, em um único dia, e um dia de pena a cada dia de trabalho efetivamente prestado.",
+   "um dia de pena a cada dezoito horas de estudo e um dia de pena a cada cinco dias de trabalho."
+  ],
+  "correta": 1,
+  "explicacao": "LEP, art. 126, § 1º: um dia de pena a cada doze horas de frequência escolar, divididas em no mínimo três dias, e um dia de pena a cada três dias de trabalho."
+ },
+ {
+  "hash": "a630fd0d163e73efae2ecc20c3d01a38",
+  "alternativas": [
+   "com a finalidade de obter vantagem econômica para os autores ou para a organização de que fazem parte.",
+   "por organização formada por no mínimo quatro integrantes, com divisão de tarefas e com atuação internacional.",
+   "por organização criminosa, ainda que sem a finalidade de provocar terror social ou generalizado.",
+   "com o propósito de reivindicar direitos em manifestação promovida por movimento social ou sindical.",
+   "com a finalidade de provocar terror social ou generalizado, expondo a perigo pessoa, patrimônio, paz pública ou incolumidade pública."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "82ff199541ac8cf16d7e06f3b2b483de",
+  "alternativas": [
+   "configura terrorismo, pois a paralisação de via pública expõe a perigo a paz pública, ainda que sem violência.",
+   "configura o crime de integrar organização terrorista, pois há reunião estável de pessoas em protesto.",
+   "configura terrorismo, desde que haja prévio aviso à autoridade e a manifestação tenha sido proibida pelo órgão local.",
+   "não configura terrorismo, pois a lei não se aplica às manifestações políticas e de movimentos sociais com propósito reivindicatório.",
+   "configura ato preparatório de terrorismo, punível ainda que não haja início de execução de outro crime."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e0a20db4c6458f13038c605a9e2717fa",
+  "alternativas": [
+   "à Polícia Civil a investigação, e à Justiça Estadual o processo e o julgamento.",
+   "à Polícia Federal a investigação, em inquérito policial, e à Justiça Federal o processo e o julgamento.",
+   "à Polícia Federal a investigação, e à Justiça Militar o processo e o julgamento.",
+   "ao Ministério Público Federal a investigação exclusiva, e à Justiça Eleitoral o julgamento.",
+   "à Polícia Militar a investigação, e ao Tribunal do Júri o processo e o julgamento."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c8fc6e87f918ff1e47640e240ebe4635",
+  "alternativas": [
+   "responde pelas penas do tráfico, por consentir que outrem utilize local de que tem a propriedade para o tráfico.",
+   "não pratica crime se não obtiver lucro com o uso do estabelecimento pelos traficantes.",
+   "responde por contravenção penal, punida com prisão simples e multa, apenas se houver lucro.",
+   "responde apenas por favorecimento pessoal, por ajudar os traficantes a se ocultarem.",
+   "responde apenas por porte para consumo, se não tiver vendido pessoalmente a substância."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "f414f0860a335ef365e2cdd12b9b0882",
+  "alternativas": [
+   "reclusão de um a três anos, em regime aberto, e multa de cem a duzentos dias-multa para o infrator, cumulativamente com a medida educativa.",
+   "advertência sobre os efeitos das drogas, prestação de serviços à comunidade e medida educativa de comparecimento a programa ou curso.",
+   "detenção de seis meses a um ano, substituível por multa e por prestação pecuniária em favor da vítima, a critério do juiz competente.",
+   "internação compulsória em clínica especializada pelo prazo mínimo de seis meses, a critério do delegado.",
+   "prisão simples de quinze dias a três meses, aplicável também a quem fizer uso em lugar público."
+  ],
+  "correta": 1,
+  "explicacao": "A posse de droga para consumo pessoal não admite pena privativa de liberdade: as sanções do art. 28 são advertência, prestação de serviços à comunidade e medida educativa. Quanto à cannabis, o STF (Tema 506) afastou o caráter penal: cabem só a advertência e a medida educativa, em procedimento não penal."
+ },
+ {
+  "hash": "364425998b17ca38bb1a5d06babc4479",
+  "alternativas": [
+   "já tiver sido condenado antes por outro crime, desde que prestou efetiva colaboração.",
+   "pagar fiança arbitrada pelo juiz e se comprometer a comparecer a todos os atos.",
+   "não for o líder da organização e for o primeiro a prestar efetiva colaboração.",
+   "for funcionário público e devolver os valores desviados em favor da administração.",
+   "for o líder da organização e prestar colaboração, em qualquer ordem cronológica."
+  ],
+  "correta": 2,
+  "explicacao": "Pela Lei nº 12.850/2013, art. 4º, § 4º, o Ministério Público pode deixar de oferecer denúncia se o colaborador não for o líder da organização e for o primeiro a prestar efetiva colaboração. Desde a Lei nº 13.964/2019, exige-se ainda que o acordo trate de infração de cuja existência não se tinha prévio conhecimento."
+ },
+ {
+  "hash": "6145ca5c03bad23649313d314afd0316",
+  "alternativas": [
+   "aliciar ou instigar criança, por comunicação, para praticar ato libidinoso.",
+   "configura apenas a contravenção penal de importunação, aplicável a condutas por meio eletrônico.",
+   "configura estupro de vulnerável tentado, por haver idade inferior a catorze anos.",
+   "é atípica enquanto o adulto não receber conteúdo de natureza sexual enviado pela criança.",
+   "é mero ato preparatório impunível, já que não houve contato físico nem tentativa de ato libidinoso."
+  ],
+  "correta": 0,
+  "explicacao": "ECA, art. 241-D: é crime aliciar, assediar, convidar, instigar ou constranger, por qualquer meio, menor de 14 anos, com o fim de praticar ato libidinoso (redação da Lei nº 15.487/2026, que antes falava em criança e exigia meio de comunicação). Não depende de o encontro acontecer."
+ },
+ {
+  "hash": "4ddfee0ad5a49397133093d8f20a20c7",
+  "alternativas": [
+   "conduta atípica, se não houver encontro presencial, pois o tipo exige o contato físico com a criança.",
+   "crime previsto no Estatuto da Criança e do Adolescente.",
+   "mera infração administrativa, punida com multa, se a vítima ou o responsável legal assim consentir expressamente.",
+   "contravenção penal, punida com prisão simples, quando a conduta ocorrer em ambiente virtual ou por aplicativo de mensagens.",
+   "conduta lícita, se a criança consentir com o contato, ainda que haja o intuito de praticar ato libidinoso."
+  ],
+  "correta": 1,
+  "explicacao": "O aliciamento com o fim de praticar ato libidinoso é crime do ECA (art. 241-D), e o consentimento da vítima é irrelevante. Desde a Lei nº 15.487/2026 o tipo alcança o menor de 14 anos, por qualquer meio, e não só a criança."
+ },
+ {
+  "hash": "b0ed47cf85d9961c192d722ba4935e97",
+  "alternativas": [
+   "em qualquer atividade, desde que haja autorização dos pais.",
+   "na condição de aprendiz, a partir dos doze anos.",
+   "em atividades rurais, a partir dos catorze anos, sem exigências.",
+   "em atividades domésticas, a partir dos dez anos.",
+   "na condição de aprendiz, a partir dos quatorze anos."
+  ],
+  "correta": 4,
+  "explicacao": "A Constituição (art. 7º, XXXIII) proíbe qualquer trabalho a menores de 16 anos, salvo na condição de aprendiz, a partir dos 14. O texto do art. 60 do ECA, que fala em 14 anos, está superado por ela. A autorização dos pais não afasta a proibição."
+ },
+ {
+  "hash": "1ecdaf0cdccc73a4ff9bd1894e5f58a2",
+  "alternativas": [
+   "simular a participação de criança em cena de sexo explícito por meio de montagem.",
+   "divulgar, por qualquer meio, cena de sexo explícito envolvendo criança ou adolescente.",
+   "fato atípico, por ter sido realizado em grupo fechado e não em ambiente aberto ao público.",
+   "aliciar ou assediar criança por meio de comunicação, com o fim de praticar ato libidinoso.",
+   "apenas adquirir, possuir ou armazenar o material, já que ele não produziu o vídeo e apenas o recebeu."
+  ],
+  "correta": 1,
+  "explicacao": "O art. 241-A do ECA pune oferecer, trocar, disponibilizar, transmitir, distribuir, publicar ou divulgar, por qualquer meio, inclusive sistema de informática ou telemático, registro que contenha violência sexual contra criança ou adolescente, o que abrange a cena de sexo explícito (redação da Lei nº 15.487/2026)."
+ },
+ {
+  "hash": "bd0cee4500cd2264a4b232f63723d6e3",
+  "alternativas": [
+   "tem a pena reduzida pela metade, por não ser o autor material da exploração.",
+   "incorre nas mesmas penas, por ser responsável pelo local da exploração sexual.",
+   "responde apenas pela omissão de socorro, porque não praticou diretamente atos de natureza sexual.",
+   "responde somente se for sócio do estabelecimento e auferir lucro direto do fato.",
+   "não responde criminalmente, só podendo ser punido o proprietário do estabelecimento."
+  ],
+  "correta": 1,
+  "explicacao": "O art. 244-A do ECA pune submeter criança ou adolescente à exploração sexual, se o fato não constituir crime mais grave, e estende as mesmas penas ao proprietário, gerente ou responsável pelo local em que se verifique a submissão. A cassação da licença do estabelecimento é efeito obrigatório da condenação."
+ },
+ {
+  "hash": "54fe9ec616de2dd3f3386a36b75d4d5e",
+  "alternativas": [
+   "a conduta configura apenas calúnia, pois a imagem atribui à adolescente a prática de ato ilícito.",
+   "a conduta é atípica, pois a adolescente não participou do ato sexual retratado na imagem montada.",
+   "a conduta somente é crime se a montagem usar fotografia obtida sem autorização da adolescente.",
+   "a conduta é o crime de simular participação de adolescente em cena sexual, por montagem.",
+   "o crime é de ação penal privada, dependendo de queixa dos pais ou responsáveis da adolescente."
+  ],
+  "correta": 3,
+  "explicacao": "O art. 241-C do ECA pune simular a participação de criança ou adolescente em conteúdo de violência sexual por adulteração, montagem ou modificação de imagem, inclusive com inteligência artificial (redação da Lei nº 15.487/2026). Incorre nas mesmas penas quem vende, disponibiliza, divulga, adquire, possui ou armazena o material."
+ },
+ {
+  "hash": "e7dcdc35eed561f6ed7e2ad2a7840760",
+  "alternativas": [
+   "faltas isoladas dos alunos, após o primeiro dia de ausência não justificada à aula, ainda que o aluno retorne à escola.",
+   "notas baixas em uma única disciplina, sem outros indícios de risco ou de violação de direitos fundamentais do aluno.",
+   "maus-tratos envolvendo alunos, reiteração de faltas injustificadas, evasão escolar e repetência elevada.",
+   "pedidos de transferência de escola feitos regularmente pelos pais ou responsáveis.",
+   "participação do aluno em atividades extracurriculares, ainda que fora do horário escolar e com autorização dos pais."
+  ],
+  "correta": 2,
+  "explicacao": "ECA, art. 56: os dirigentes de estabelecimentos de educação básica comunicam ao Conselho Tutelar os maus-tratos envolvendo alunos, a reiteração de faltas injustificadas e a evasão escolar (esgotados os recursos escolares), os elevados níveis de repetência e, desde a Lei nº 15.240/2025, a negligência, o abuso ou o abandono."
+ },
+ {
   "hash": "c9f883af9f47da7873831fc1f399988a",
   "alternativas": [
    "data do pedido de registro de candidatura do interessado.",
