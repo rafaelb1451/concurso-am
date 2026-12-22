@@ -5387,6 +5387,28 @@
   "correta": 2
  },
  {
+  "hash": "79acdd9e4f5ae6ca5d5633be4359f192",
+  "alternativas": [
+   "transportar qualquer paciente, ainda que em deslocamento programado e sem urgência",
+   "estiver em efetiva prestação de serviço de urgência, com os dispositivos de alarme acionados",
+   "retornar vazia à base após o atendimento, para chegar mais rápido ao próximo plantão em qualquer hipótese",
+   "circular em horário de pico, independentemente da natureza do atendimento realizado",
+   "for conduzida por motorista uniformizado, mesmo em deslocamento administrativo comum"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "11b40ebc50ce58cb6478cd23ef955cf7",
+  "alternativas": [
+   "cinco metros, junto ao para-choque traseiro, para não ocupar a faixa de rolamento",
+   "cem metros, obrigatoriamente, em qualquer tipo de via, urbana ou rural do país",
+   "trinta metros, de forma visível aos condutores que se aproximam pelo mesmo sentido",
+   "dois metros, apenas para indicar que o veículo está parado naquele local da via",
+   "quinhentos metros, para alertar condutores ainda distantes do local da pane"
+  ],
+  "correta": 2
+ },
+ {
   "hash": "c9f883af9f47da7873831fc1f399988a",
   "alternativas": [
    "data do pedido de registro de candidatura do interessado.",
