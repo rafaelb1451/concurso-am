@@ -4729,6 +4729,42 @@
   "explicacao": "Pela Lei nº 12.850/2013, art. 4º, § 4º, o Ministério Público pode deixar de oferecer denúncia se o colaborador não for o líder da organização e for o primeiro a prestar efetiva colaboração. Desde a Lei nº 13.964/2019, exige-se ainda que o acordo trate de infração de cuja existência não se tinha prévio conhecimento."
  },
  {
+  "hash": "6145ca5c03bad23649313d314afd0316",
+  "alternativas": [
+   "aliciar ou instigar criança, por comunicação, para praticar ato libidinoso.",
+   "configura apenas a contravenção penal de importunação, aplicável a condutas por meio eletrônico.",
+   "configura estupro de vulnerável tentado, por haver idade inferior a catorze anos.",
+   "é atípica enquanto o adulto não receber conteúdo de natureza sexual enviado pela criança.",
+   "é mero ato preparatório impunível, já que não houve contato físico nem tentativa de ato libidinoso."
+  ],
+  "correta": 0,
+  "explicacao": "ECA, art. 241-D: é crime aliciar, assediar, convidar, instigar ou constranger, por qualquer meio, menor de 14 anos, com o fim de praticar ato libidinoso (redação da Lei nº 15.487/2026, que antes falava em criança e exigia meio de comunicação). Não depende de o encontro acontecer."
+ },
+ {
+  "hash": "4ddfee0ad5a49397133093d8f20a20c7",
+  "alternativas": [
+   "conduta atípica, se não houver encontro presencial, pois o tipo exige o contato físico com a criança.",
+   "crime previsto no Estatuto da Criança e do Adolescente.",
+   "mera infração administrativa, punida com multa, se a vítima ou o responsável legal assim consentir expressamente.",
+   "contravenção penal, punida com prisão simples, quando a conduta ocorrer em ambiente virtual ou por aplicativo de mensagens.",
+   "conduta lícita, se a criança consentir com o contato, ainda que haja o intuito de praticar ato libidinoso."
+  ],
+  "correta": 1,
+  "explicacao": "O aliciamento com o fim de praticar ato libidinoso é crime do ECA (art. 241-D), e o consentimento da vítima é irrelevante. Desde a Lei nº 15.487/2026 o tipo alcança o menor de 14 anos, por qualquer meio, e não só a criança."
+ },
+ {
+  "hash": "b0ed47cf85d9961c192d722ba4935e97",
+  "alternativas": [
+   "em qualquer atividade, desde que haja autorização dos pais.",
+   "na condição de aprendiz, a partir dos doze anos.",
+   "em atividades rurais, a partir dos catorze anos, sem exigências.",
+   "em atividades domésticas, a partir dos dez anos.",
+   "na condição de aprendiz, a partir dos quatorze anos."
+  ],
+  "correta": 4,
+  "explicacao": "A Constituição (art. 7º, XXXIII) proíbe qualquer trabalho a menores de 16 anos, salvo na condição de aprendiz, a partir dos 14. O texto do art. 60 do ECA, que fala em 14 anos, está superado por ela. A autorização dos pais não afasta a proibição."
+ },
+ {
   "hash": "c9f883af9f47da7873831fc1f399988a",
   "alternativas": [
    "data do pedido de registro de candidatura do interessado.",
