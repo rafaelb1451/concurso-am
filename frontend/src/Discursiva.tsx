@@ -115,7 +115,7 @@ export default function Discursiva({ onConhecerPlus }: { onConhecerPlus?: () => 
               <button
                 key={c.certame}
                 type="button"
-                className={`qb-chip px-3 py-1.5 ${c.certame === certame ? 'bg-brand-700 text-white' : 'bg-ink-100 text-ink-700'}`}
+                className={`qb-chip min-h-9 px-3 py-1.5 ${c.certame === certame ? 'bg-brand-700 text-white' : 'bg-ink-100 text-ink-700'}`}
                 aria-pressed={c.certame === certame}
                 onClick={() => setCertame(c.certame)}
               >

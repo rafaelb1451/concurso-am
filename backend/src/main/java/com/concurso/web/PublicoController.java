@@ -96,7 +96,7 @@ public class PublicoController {
             java.util.regex.Matcher b = BANCA_NO_GUIA.matcher(m.getTitulo() == null ? "" : m.getTitulo());
             if (m.getTitulo() != null && m.getTitulo().startsWith("Guia de estudo") && b.find()) {
                 String nome = b.group(1).strip();
-                banca.putIfAbsent(m.getConcurso(), "a definir".equalsIgnoreCase(nome) ? null : nome.toUpperCase(java.util.Locale.ROOT)
+                banca.putIfAbsent(m.getConcurso(), nome.toLowerCase(java.util.Locale.ROOT).matches("a (definir|confirmar)") ? null : nome.toUpperCase(java.util.Locale.ROOT)
                         .replace("INSTITUTO AOCP", "AOCP"));
             }
         }

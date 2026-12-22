@@ -165,7 +165,7 @@ class QuestaoServiceTest {
 
         List<String> ids = service.concursos().stream().map(Dtos.ConcursoView::id).toList();
 
-        // CREA-AM tem material; PC-RJ tem banco proprio (>= 800); PM-SP (57, sem material) sai
+        // so' CREA-AM tem material; PC-RJ sai mesmo com 900 questoes (nao e' certame vendido)
         assertEquals(List.of("CREA-AM", "TODOS"), ids);
     }
 
