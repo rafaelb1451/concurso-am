@@ -198,12 +198,14 @@ alternativa marcada, demais alternativas e vizinhas. Alternativas repetidas: nen
 conhecidos: apontou 25 das 27 do bloco e30723–e30750 e 5 das 6 da Educacional; **não é garantia de limpeza**.
 Foram olhados 717 suspeitos (enunciado, marcada e a concorrente, cortados) e 165 questões de enunciado "a completar"
 (alternativas cortadas em ~95 caracteres); os confirmados foram abertos por inteiro.
+O filtro deixou passar explicações que citavam alternativas pela letra errada (e26843, e25859, e26916, e28764 e e28783),
+achadas e corrigidas depois, numa busca específica por letras.
 
 **Para o coordenador:** a e23995 tem gabarito errado (marcada "gravíssima"; CTB art. 181, VIII: grave) e **não** foi
 incluída na desativação porque `rev-jur-penal-01.json` a revisa (mudou a alternativa 0 e a explicação, mas o gabarito
 continua na 1). Retirar essa revisão e desativar.
 
-**Desativações desta rodada (33):**
+**Desativações desta rodada (34):**
 - e31201, e31204, e31205, e31207, e31208, e31209, e31210, e31211, e31212, e31213, e31214, e31216, e31218, e31221, e31224, e31225: Bloco de conhecimentos pedagógicos com alternativas trocadas: a marcada responde a outra questão.
 - e31153: A alternativa marcada traz as finalidades da educação; a pergunta é a faixa etária da educação obrigatória (4 a 17), que não aparece certa em nenhuma.
 - e21943: A LDB, art. 47, § 3º, exige frequência na educação superior sem fixar percentual; o 75% atribuído ao dispositivo não existe.
@@ -222,8 +224,9 @@ continua na 1). Retirar essa revisão e desativar.
 - e21961: atribui à Lei 14.837/2024 uma lista de conteúdo do acervo que o texto da lei não traz
 - e18925: cobra a data de apresentação de precatórios até 2 de abril, superada pela EC 136/2025 (1º de fevereiro)
 - e21152: o enunciado diz que a LOA pode autorizar créditos especiais até determinada importância; a Lei 4.320/1964 (art. 7º) e a CF (art. 165, § 8º) só admitem suplementares
+- e20895: norma superada: a RDC 327/2019 da Anvisa foi substituída pela RDC 1.015/2026, em vigor desde maio de 2026
 
-**Correções desta rodada (29, em `rev-jur-publico-02.json`):**
+**Correções desta rodada (38, em `rev-jur-publico-02.json`):**
 - e15885: a correta citava o limite de pessoal do art. 169, que não está entre as ressalvas do art. 160
 - e17052: a correta incluía o mínimo de educação, que o art. 160 não prevê
 - e19341: a correta afirmava que não houve prorrogação posterior
@@ -253,6 +256,15 @@ continua na 1). Retirar essa revisão e desativar.
 - e21183: a correta criava dispensa para organismos internacionais, que não existe no art. 40
 - e21175: explicação falava em inclusão posterior da Defensoria, que não consta do art. 20
 - e22273: a correta falava em ordem de prioridade entre os três grupos, que o § 2º não estabelece
+- e15182: a correta exigia pagamento até o fim do exercício seguinte, requisito que o art. 24 não traz
+- e15177: ano da lei da ANS
+- e22005: limite antigo de 3 meses e 15 dias superado
+- e22014: mínimo de 6 consultas superado pela Rede Alyne
+- e26843: explicação citava as letras erradas
+- e25859: explicação citava as letras erradas
+- e26916: explicação citava a letra errada
+- e28764: explicação citava a letra errada
+- e28783: explicação citava a letra errada
 
 **Leitura com todas as alternativas inteiras** (ativas do escopo, sem as desativadas):
 
@@ -260,7 +272,7 @@ continua na 1). Retirar essa revisão e desativar.
 |---|---|---|---|
 | Direito Financeiro | 572 | 572 | 0 |
 | Administração Financeira e Orçamentária | 562 | 562 | 0 |
-| Legislação do SUS | 518 | 0 | 518 |
+| Legislação do SUS | 518 | 518 | 0 |
 | Direito Assistencial | 502 | 0 | 502 |
 | Ética Profissional | 497 | 0 | 497 |
 | Legislação Educacional | 450 | 450 | 0 |
@@ -269,7 +281,7 @@ continua na 1). Retirar essa revisão e desativar.
 | Controle Interno e Auditoria | 239 | 0 | 239 |
 | Legislação Institucional | 146 | 146 | 0 |
 | Direito Eleitoral | 120 | 120 | 0 |
-| **Total** | **4314** | **2128** | **2186** |
+| **Total** | **4314** | **2646** | **1668** |
 
 As que faltam foram lidas só com distratores cortados (primeira rodada). Ids em
 [publico-nao-verificadas.json](publico-nao-verificadas.json).

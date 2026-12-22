@@ -5444,6 +5444,114 @@
   "explicacao": "CF, art. 100, § 2º: têm preferência, até o limite ali fixado, os créditos alimentícios de titulares com 60 anos ou mais, portadores de doença grave ou pessoas com deficiência. Antiguidade da ação, valor, cessão ou advogado não são critérios."
  },
  {
+  "hash": "18f3b6c3bec3202fab2996a552816ea2",
+  "alternativas": [
+   "computam integralmente no exercício da inscrição, ainda que nunca venham a ser efetivamente pagas pelo ente.",
+   "são automaticamente canceladas, sem qualquer repercussão sobre o cálculo do percentual mínimo constitucional, ainda que haja orientação técnica ou jurisprudencial em sentido oposto.",
+   "são computadas até o limite das disponibilidades de caixa ao fim do exercício; canceladas, o valor volta à saúde.",
+   "podem ser computadas em duplicidade, no exercício da inscrição e novamente no exercício do pagamento efetivo.",
+   "dispensam registro no sistema de informações sobre orçamentos públicos em saúde mantido pelo Ministério."
+  ],
+  "correta": 2,
+  "explicacao": "LC 141/2012, art. 24, II e §§ 1º e 2º: contam os restos a pagar até o limite das disponibilidades de caixa consolidadas no Fundo de Saúde; cancelados ou prescritos, o valor deve ser aplicado em saúde até o fim do exercício seguinte."
+ },
+ {
+  "hash": "b836449e488546eeb7348929dcbf75c9",
+  "alternativas": [
+   "planos privados de assistência à saúde, cujos reajustes e coberturas são por ela diretamente regulados e fiscalizados, independentemente do regime jurídico especificamente aplicável à hipótese.",
+   "produção e comercialização de produtos e serviços submetidos à vigilância sanitária, inclusive medicamentos e alimentos.",
+   "hospitais públicos municipais, cuja gestão administrativa e orçamentária lhe é diretamente subordinada por lei.",
+   "conselhos profissionais de saúde, cujos códigos de ética são por ela elaborados e aplicados aos inscritos.",
+   "tributos incidentes sobre medicamentos, cuja arrecadação e fiscalização competem à agência reguladora sanitária."
+  ],
+  "correta": 1,
+  "explicacao": "A Lei 9.782/1999 cria a Anvisa para o controle sanitário de produtos e serviços. Planos de saúde são regulados pela ANS (Lei 9.961/2000)."
+ },
+ {
+  "hash": "9542751cf14ea634d31c8cfa666fbd90",
+  "alternativas": [
+   "aos 2 meses, admitida a aplicação até 11 meses e 29 dias de idade.",
+   "aos 6 meses, podendo ser iniciada até os 12 meses completos sem qualquer limite máximo de idade para a criança",
+   "ao nascer, junto com BCG e hepatite B, com segunda dose obrigatória aos 15 meses de idade da criança",
+   "apenas a partir dos 12 meses, em dose única anual aplicada durante as campanhas nacionais de multivacinação",
+   "aos 4 anos, como reforço escolar, sendo vedada sua aplicação em lactentes menores de um ano de idade"
+  ],
+  "correta": 0,
+  "explicacao": "Calendário Nacional de Vacinação (ampliação de 2024/2025): a 1ª dose do rotavírus é indicada aos 2 meses e pode ser aplicada de 1 mês e 15 dias até 11 meses e 29 dias; a 2ª, aos 4 meses, até 23 meses e 29 dias."
+ },
+ {
+  "hash": "7bde382bff8af713c262af6dbac7b317",
+  "alternativas": [
+   "2 consultas, uma no primeiro trimestre e outra próxima ao parto, suficientes para todos os exames e orientações",
+   "7 consultas, intercaladas entre profissionais de medicina e de enfermagem, com início precoce.",
+   "12 consultas mensais obrigatórias, sem qualquer possibilidade de adaptação ao risco e à idade gestacional da mulher",
+   "apenas 1 consulta para solicitação de exames, sendo as demais substituídas por ultrassonografias seriadas de rotina",
+   "consultas semanais desde a descoberta da gravidez, independentemente de risco, trimestre ou condições clínicas"
+  ],
+  "correta": 1,
+  "explicacao": "Portaria GM/MS 5.350/2024 (Rede Alyne): o pré-natal de risco habitual tem no mínimo 7 consultas, intercaladas entre medicina e enfermagem, com início até a 12ª semana. O mínimo anterior era de 6."
+ },
+ {
+  "hash": "f7249b257a3da6c46a1517569df80558",
+  "alternativas": [
+   "fixar os valores dos serviços contratados com as entidades privadas por meio de convênio.",
+   "coordenar as redes integradas de assistência de alta complexidade e de laboratórios públicos.",
+   "promover a recuperação e a reabilitação da saúde dos trabalhadores expostos a riscos.",
+   "conhecer, detectar ou prevenir mudanças nos fatores determinantes e condicionantes da saúde coletiva.",
+   "eliminar, diminuir ou prevenir riscos à saúde decorrentes do meio, da produção e dos serviços."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 8.080/1990, art. 6º, § 1º. Detectar mudanças nos fatores determinantes da saúde é vigilância epidemiológica (§ 2º); recuperar e reabilitar trabalhadores expostos a riscos é saúde do trabalhador (§ 3º)."
+ },
+ {
+  "hash": "60ba89f67a234d64f60c24bf72bda06d",
+  "alternativas": [
+   "toda proposição é verdadeira ou falsa, e não há terceira possibilidade, sendo vedada qualquer contradição entre elas.",
+   "todo efeito possui uma causa, que o antecede no tempo.",
+   "tudo o que existe tem uma razão suficiente para existir.",
+   "uma proposição não pode ser verdadeira e falsa ao mesmo tempo e sob o mesmo aspecto.",
+   "toda coisa é idêntica a si mesma, em qualquer circunstância."
+  ],
+  "correta": 3,
+  "explicacao": "A não contradição é um dos princípios do pensamento, junto da identidade e do terceiro excluído. A frase de que toda proposição é verdadeira ou falsa descreve o terceiro excluído; a da razão suficiente é o princípio de Leibniz."
+ },
+ {
+  "hash": "ecdc178da733f21874dd553cbbcbe825",
+  "alternativas": [
+   "ambiente jurídico, fiscal, político, cultural e social em que o órgão atua.",
+   "auditoria, correição, ouvidoria, transparência e integridade da gestão pública.",
+   "prevenção, detecção, correção, punição e reabilitação dos agentes responsáveis.",
+   "planejamento, organização, direção, coordenação e controle das atividades da organização.",
+   "ambiente de controle, avaliação de riscos, atividades de controle, informação e monitoramento."
+  ],
+  "correta": 4,
+  "explicacao": "O COSO prevê cinco componentes: ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação e monitoramento. Planejamento, organização, direção, coordenação e controle são funções administrativas."
+ },
+ {
+  "hash": "e7eb8869c775b844f715e3487781dd40",
+  "alternativas": [
+   "regular a produção artesanal, controlando qualidade, preços e a formação de mestres, oficiais e aprendizes.",
+   "organizar exércitos privados para defender os senhores feudais contra invasões, pois as invasões ameaçavam constantemente as cidades.",
+   "administrar as terras dos mosteiros e coletar o dízimo dos camponeses.",
+   "organizar as peregrinações religiosas até Jerusalém, durante as Cruzadas.",
+   "garantir a livre concorrência, sem qualquer controle de preços ou de qualidade."
+  ],
+  "correta": 0,
+  "explicacao": "As corporações reuniam artesãos de um mesmo ofício e regulavam a atividade, dentro de uma hierarquia de mestres, oficiais e aprendizes. Elas restringiam a concorrência, em vez de garantir a livre concorrência."
+ },
+ {
+  "hash": "2b5f2d0a1f67cdee4c06726ef4693cd1",
+  "alternativas": [
+   "a defesa do protecionismo industrial pelo Sul e do livre-comércio pelo Norte.",
+   "a independência das treze colônias, ainda sob o domínio britânico.",
+   "a escravidão, que sustentava a economia das plantations do Sul, e a defesa da União.",
+   "a questão do voto feminino, que dividia as regiões do país.",
+   "a disputa de territórios com o México, que se opunha aos norte-americanos, que ainda ocupava parte do território."
+  ],
+  "correta": 2,
+  "explicacao": "O conflito envolveu a escravidão, a autonomia dos estados e a preservação da União. Os sulistas, agrários, eram favoráveis ao livre-comércio, e os nortistas, industriais, ao protecionismo, e não o contrário."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
