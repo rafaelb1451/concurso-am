@@ -272,5 +272,26 @@
    "0": "identificação, análise e avaliação dos riscos, que precedem o tratamento e contam com comunicação e monitoramento."
   },
   "explicacao": "Na ISO 31000, o processo de avaliação de riscos reúne identificação, análise e avaliação. O tratamento vem depois, e a comunicação e o monitoramento acompanham todo o processo."
+ },
+ {
+  "id": "e31031",
+  "alt": {
+   "0": "demissão dos cargos ou empregos em acumulação ilegal, após o devido processo disciplinar."
+  },
+  "explicacao": "A Lei 8.112/1990, art. 133, § 6º, prevê que, caracterizada a acumulação ilegal e provada a má-fé, aplica-se a pena de demissão, destituição ou cassação de aposentadoria ou disponibilidade em relação aos cargos, empregos ou funções em acumulação ilegal. Já a opção feita até o último dia do prazo de defesa configura boa-fé (art. 133, § 5º)."
+ },
+ {
+  "id": "e16120",
+  "explicacao": "Lei 8.112/1990, art. 117, XVI: é proibido utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares."
+ },
+ {
+  "id": "e16121",
+  "explicacao": "Lei 8.112/1990, art. 117, VII: é proibido coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político."
+ },
+ {
+  "id": "e16129",
+  "alt": {
+   "1": "cônjuge, companheiro ou parente até o terceiro grau da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção"
+  }
  }
 ]

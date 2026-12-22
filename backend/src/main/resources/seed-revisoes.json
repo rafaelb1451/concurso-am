@@ -5684,6 +5684,53 @@
   "explicacao": "Na ISO 31000, o processo de avaliação de riscos reúne identificação, análise e avaliação. O tratamento vem depois, e a comunicação e o monitoramento acompanham todo o processo."
  },
  {
+  "hash": "99364a460930d088a5f4348e38701f0d",
+  "alternativas": [
+   "demissão dos cargos ou empregos em acumulação ilegal, após o devido processo disciplinar.",
+   "licença sem remuneração, até que o servidor decida a qual dos cargos prefere se dedicar.",
+   "advertência escrita e manutenção de um dos cargos, à escolha da chefia.",
+   "suspensão por noventa dias, sem prejuízo da percepção de ambas as remunerações.",
+   "transferência compulsória, para que um dos cargos fique em outro município."
+  ],
+  "correta": 0,
+  "explicacao": "A Lei 8.112/1990, art. 133, § 6º, prevê que, caracterizada a acumulação ilegal e provada a má-fé, aplica-se a pena de demissão, destituição ou cassação de aposentadoria ou disponibilidade em relação aos cargos, empregos ou funções em acumulação ilegal. Já a opção feita até o último dia do prazo de defesa configura boa-fé (art. 133, § 5º)."
+ },
+ {
+  "hash": "56d366b09839bee192a48d64dcf4c5dc",
+  "alternativas": [
+   "viola a moralidade e a finalidade pública dos meios colocados à disposição do cargo",
+   "é prática administrativa aceita quando fora do horário de expediente — solução que prevaleceria mesmo diante de norma expressa em sentido contrário e de entendimento consolidado dos órgãos competentes sobre a matéria.",
+   "pode ser autorizado verbalmente pela chefia imediata do setor",
+   "só é vedado quando envolver valores superiores a um salário mínimo",
+   "é compensável com trabalho extraordinário não remunerado posterior"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 8.112/1990, art. 117, XVI: é proibido utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares."
+ },
+ {
+  "hash": "d74efe90bc1dbc0c1aeaa08114432a48",
+  "alternativas": [
+   "participarem de cursos de capacitação oferecidos pelo órgão",
+   "cumprirem metas de desempenho estabelecidas para o setor",
+   "apresentarem sugestões de melhoria dos serviços prestados",
+   "filiá-los a associação profissional ou sindical, ou a partido político",
+   "aderirem a campanhas internas de vacinação e saúde ocupacional"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 8.112/1990, art. 117, VII: é proibido coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político."
+ },
+ {
+  "hash": "1d092c538d82edc03624835880985f51",
+  "alternativas": [
+   "qualquer pessoa que possua vínculo de amizade com a autoridade",
+   "cônjuge, companheiro ou parente até o terceiro grau da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção",
+   "servidores concursados do próprio órgão para funções de chefia",
+   "profissionais com formação técnica na área do cargo comissionado",
+   "parentes de qualquer grau, ainda que para cargo efetivo por concurso — entendimento que se aplicaria de modo uniforme a todas as situações, sem admitir as exceções previstas em lei."
+  ],
+  "correta": 1
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
