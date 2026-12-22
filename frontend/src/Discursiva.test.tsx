@@ -14,7 +14,7 @@ const acessoFree: DiscursivaAcesso = {
 
 const tema: DiscursivaTemaResumo = {
   id: 7, codigo: 'anpd-x', certame: 'ANPD', tipo: 'REDACAO', formacao: null, materia: 'Redação',
-  assunto: 'Dados', titulo: 'Tema de teste', limiteLinhas: 20, pontuacaoMaxima: 20,
+  assunto: 'Dados', titulo: 'Tema de teste', limiteLinhas: 20, linhasMinimas: null, pontuacaoMaxima: 20,
   tentativas: 0, melhorNota: null, temRascunho: false,
 }
 
@@ -26,6 +26,7 @@ const enviada: DiscursivaResposta = {
   },
   texto: 'Texto enviado pelo aluno em teste.',
   limiteLinhas: 20,
+  linhasMinimas: null,
   notas: [],
   correcaoIa: null,
   correcaoIaEm: null,

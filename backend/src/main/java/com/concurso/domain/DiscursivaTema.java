@@ -25,6 +25,7 @@ public class DiscursivaTema {
 
     public static final String REDACAO = "REDACAO";
     public static final String SITUACAO_PROBLEMA = "SITUACAO_PROBLEMA";
+    public static final String QUESTAO = "QUESTAO";
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -36,7 +37,7 @@ public class DiscursivaTema {
     @Column(nullable = false, length = 20)
     private String certame;
 
-    /** {@link #REDACAO} ou {@link #SITUACAO_PROBLEMA}. */
+    /** {@link #REDACAO}, {@link #SITUACAO_PROBLEMA} ou {@link #QUESTAO}. */
     @Column(nullable = false, length = 20)
     private String tipo;
 
@@ -58,6 +59,10 @@ public class DiscursivaTema {
 
     @Column(name = "limite_linhas", nullable = false)
     private int limiteLinhas;
+
+    /** Mínimo de linhas exigido pelo formato; nulo quando o edital não traz mínimo. */
+    @Column(name = "linhas_minimas")
+    private Integer linhasMinimas;
 
     @Column(name = "pontuacao_maxima", nullable = false)
     private int pontuacaoMaxima;
@@ -100,6 +105,8 @@ public class DiscursivaTema {
     public void setEnunciado(String enunciado) { this.enunciado = enunciado; }
     public int getLimiteLinhas() { return limiteLinhas; }
     public void setLimiteLinhas(int limiteLinhas) { this.limiteLinhas = limiteLinhas; }
+    public Integer getLinhasMinimas() { return linhasMinimas; }
+    public void setLinhasMinimas(Integer linhasMinimas) { this.linhasMinimas = linhasMinimas; }
     public int getPontuacaoMaxima() { return pontuacaoMaxima; }
     public void setPontuacaoMaxima(int pontuacaoMaxima) { this.pontuacaoMaxima = pontuacaoMaxima; }
     public String getRespostaModelo() { return respostaModelo; }

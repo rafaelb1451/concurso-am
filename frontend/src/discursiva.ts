@@ -37,5 +37,11 @@ export const ROTULO_FORMACAO: Record<string, string> = {
 }
 
 export function rotuloTipoTema(tipo: string): string {
-  return tipo === 'REDACAO' ? 'Redação' : 'Situação-problema'
+  if (tipo === 'REDACAO') return 'Redação'
+  return tipo === 'QUESTAO' ? 'Questão discursiva' : 'Situação-problema'
+}
+
+/** "até 30 linhas" ou "de 20 a 30 linhas", conforme o formato do tema. */
+export function faixaLinhas(limite: number, minimo: number | null): string {
+  return minimo ? `de ${minimo} a ${limite} linhas` : `até ${limite} linhas`
 }

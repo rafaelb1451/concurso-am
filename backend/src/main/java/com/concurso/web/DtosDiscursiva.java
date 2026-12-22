@@ -23,6 +23,7 @@ public final class DtosDiscursiva {
 
     public record TemaResumoView(Long id, String codigo, String certame, String tipo, String formacao,
                                  String materia, String assunto, String titulo, int limiteLinhas,
+                                 Integer linhasMinimas,
                                  int pontuacaoMaxima, long tentativas, Integer melhorNota,
                                  boolean temRascunho) {
     }
@@ -49,6 +50,7 @@ public final class DtosDiscursiva {
 
     /** Resposta completa. {@code espelho} só existe depois do envio. */
     public record RespostaView(RespostaResumoView resumo, String texto, int limiteLinhas,
+                               Integer linhasMinimas,
                                List<NotaView> notas, String correcaoIa, Instant correcaoIaEm,
                                EspelhoView espelho) {
     }

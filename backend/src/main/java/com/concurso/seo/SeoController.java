@@ -601,8 +601,8 @@ public class SeoController {
                                 + "filtro por tribunal, tipo e matéria e link para a fonte oficial de "
                                 + "cada enunciado."},
                 new String[]{"O QB Concurso tem treino de prova discursiva?",
-                        "Sim, para quem tem conta: a aba Discursiva traz temas de redação e de "
-                                + "situação-problema com limite de linhas, espelho de correção e "
+                        "Sim, para quem tem conta: a aba Discursiva traz temas de redação, questão "
+                                + "discursiva e situação-problema, por certame, com limite de linhas, espelho de correção e "
                                 + "autoavaliação por critério. O plano gratuito envia 2 textos por semana; "
                                 + "os planos pagos não têm limite de envios nos certames contratados, e a "
                                 + "correção assistida por IA é do plano Plus."},

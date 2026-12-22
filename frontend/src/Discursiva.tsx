@@ -9,7 +9,7 @@ import {
   type DiscursivaTema,
   type DiscursivaTemaResumo,
 } from './api'
-import { contarTexto, formatarTempo, ROTULO_FORMACAO, rotuloTipoTema } from './discursiva'
+import { contarTexto, faixaLinhas, formatarTempo, ROTULO_FORMACAO, rotuloTipoTema } from './discursiva'
 import { Card, EmptyState, ErrorBanner, InfoBanner, LoadingState, PageHeader, SuccessBanner } from './ui'
 
 type Tela =
@@ -39,6 +39,8 @@ export default function Discursiva({ onConhecerPlus }: { onConhecerPlus?: () => 
     try {
       const [a, c] = await Promise.all([api.discursivaAcesso(), api.discursivaCertames()])
       setAcesso(a)
+      // certames do plano primeiro, para o aluno pago não ter de procurar o seu
+      c.sort((x, y) => Number(y.liberado) - Number(x.liberado) || x.certame.localeCompare(y.certame))
       setCertames(c)
       setCertame((atual) => atual || (c.find((x) => x.liberado) ?? c[0])?.certame || '')
     } catch (e) {
@@ -105,7 +107,7 @@ export default function Discursiva({ onConhecerPlus }: { onConhecerPlus?: () => 
       {!certames ? (
         <LoadingState label="Carregando certames…" />
       ) : certames.length === 0 ? (
-        <EmptyState icon={FileText} title="Ainda não há temas de discursiva" description="Os primeiros temas chegam com o certame da ANPD." />
+        <EmptyState icon={FileText} title="Ainda não há temas de discursiva" description="Os temas aparecem aqui conforme são publicados." />
       ) : (
         <>
           <div className="flex flex-wrap gap-2" role="group" aria-label="Certame">
@@ -138,7 +140,7 @@ export default function Discursiva({ onConhecerPlus }: { onConhecerPlus?: () => 
                       <span className="qb-chip bg-brand-50 text-brand-800">{rotuloTipoTema(t.tipo)}</span>
                       {t.formacao ? <span>{ROTULO_FORMACAO[t.formacao] ?? t.formacao}</span> : null}
                       <span>
-                        até {t.limiteLinhas} linhas · {t.pontuacaoMaxima} pontos
+                        {faixaLinhas(t.limiteLinhas, t.linhasMinimas)} · {t.pontuacaoMaxima} pontos
                       </span>
                     </div>
                     <h2 className="text-base font-semibold text-ink-900">{t.titulo}</h2>
@@ -222,6 +224,8 @@ function Escrever({
   const contagem = useMemo(() => contarTexto(texto), [texto])
   const limite = dados?.tema.limiteLinhas ?? 0
   const acima = limite > 0 && contagem.linhas > limite
+  const minimo = dados?.tema.linhasMinimas ?? 0
+  const abaixo = contagem.linhas > 0 && contagem.linhas < minimo
 
   async function salvar() {
     setOcupado(true)
@@ -239,6 +243,7 @@ function Escrever({
 
   async function enviar() {
     if (acima && !window.confirm(`Seu texto passa do limite de ${limite} linhas. Na prova, o que passa não é corrigido. Enviar mesmo assim?`)) return
+    if (abaixo && !window.confirm(`Seu texto está abaixo do mínimo de ${minimo} linhas, o que na prova pode custar pontos ou zerar. Enviar mesmo assim?`)) return
     setOcupado(true)
     setErro(null)
     setAviso(null)
@@ -270,7 +275,7 @@ function Escrever({
       <PageHeader
         eyebrow={`${t.certame} · ${rotuloTipoTema(t.tipo)}${t.formacao ? ` · ${ROTULO_FORMACAO[t.formacao] ?? t.formacao}` : ''}`}
         title={t.titulo}
-        description={`Até ${t.limiteLinhas} linhas · ${t.pontuacaoMaxima} pontos`}
+        description={`${faixaLinhas(t.limiteLinhas, t.linhasMinimas)} · ${t.pontuacaoMaxima} pontos`}
       />
       <Card padded>
         <p className="whitespace-pre-line text-sm leading-relaxed text-ink-800">{dados.enunciado}</p>
@@ -292,6 +297,7 @@ function Escrever({
           <p aria-live="polite" className={acima ? 'font-semibold text-err-700' : 'text-ink-600'}>
             {contagem.linhas} de {limite} linhas (estimativa) · {contagem.palavras} palavras · {contagem.caracteres} caracteres
             {acima ? ' — acima do limite' : ''}
+            {abaixo ? ` — abaixo do mínimo de ${minimo}` : ''}
           </p>
           <div className="flex items-center gap-2">
             <span className="flex items-center gap-1 tabular-nums text-ink-600" aria-label="Tempo de escrita">

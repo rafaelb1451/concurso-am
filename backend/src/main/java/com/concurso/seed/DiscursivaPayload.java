@@ -13,6 +13,7 @@ public record DiscursivaPayload(
         String titulo,
         String enunciado,
         Integer limiteLinhas,
+        Integer linhasMinimas,
         Integer pontuacaoMaxima,
         String respostaModelo,
         List<String> errosComuns,

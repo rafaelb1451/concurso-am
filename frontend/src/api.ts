@@ -1064,6 +1064,7 @@ export interface DiscursivaTemaResumo {
   assunto: string
   titulo: string
   limiteLinhas: number
+  linhasMinimas: number | null
   pontuacaoMaxima: number
   tentativas: number
   melhorNota: number | null
@@ -1112,6 +1113,7 @@ export interface DiscursivaResposta {
   resumo: DiscursivaRespostaResumo
   texto: string
   limiteLinhas: number
+  linhasMinimas: number | null
   notas: { criterioId: number; nota: number }[]
   correcaoIa: string | null
   correcaoIaEm: string | null

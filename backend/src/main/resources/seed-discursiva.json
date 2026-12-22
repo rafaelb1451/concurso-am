@@ -466,5 +466,981 @@
    }
   ],
   "ordem": 9
+ },
+ {
+  "codigo": "pmam-questao-promocao-pracas",
+  "certame": "PM-AM",
+  "tipo": "QUESTAO",
+  "formacao": null,
+  "materia": "Legislação Institucional",
+  "assunto": "Promoção de praças (Lei 4.044/2014)",
+  "titulo": "Questão: critérios de promoção dos praças",
+  "enunciado": "Sobre a carreira de praças militares do Amazonas, responda: (1) quais são os critérios de promoção previstos na Lei 4.044/2014; (2) o que caracteriza a promoção por bravura; (3) em que datas ocorrem, em regra, as promoções por antiguidade.\n\nCargo de referência: Soldado PM-AM, formato do Edital 01/2021 (FGV), em que cada texto valia 5 pontos; aqui a autoavaliação usa escala de 10. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 15,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 10,
+  "respostaModelo": "A Lei Estadual 4.044/2014, que reestrutura a carreira de praças militares do Amazonas, prevê promoções por antiguidade, por bravura, especial à graduação ou ao posto imediato e post mortem (art. 5º).\nA promoção por antiguidade se dá pela inclusão do praça no Quadro Normal de Acesso ou no Quadro Especial de Acesso, atendidos os requisitos legais (art. 7º).\nA promoção por bravura é ato discricionário da Administração Militar e resulta de ações incomuns de coragem e audácia que ultrapassam os limites normais do cumprimento do dever (art. 9º).\nJá a promoção post mortem é garantida, excepcionalmente, ao militar que vier a falecer em serviço, nos termos da Constituição do Estado (art. 12).\nAs promoções são efetuadas anualmente por ato do Governador, e as por antiguidade ocorrem em 21 de abril, 25 de agosto e 31 de dezembro (art. 13).",
+  "errosComuns": [
+   "Confundir os quatro critérios do art. 5º ou incluir \"merecimento\", que não está na lista.",
+   "Tratar a bravura como direito automático: é ato discricionário.",
+   "Trocar as datas das promoções por antiguidade.",
+   "Misturar a carreira de praças com a de oficiais."
+  ],
+  "fundamento": "Conferido em docs/legislacao: Lei Estadual 4.044/2014, arts. 5º, 7º, 9º, 12 e 13.",
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 3,
+    "descricao": "Lista os quatro critérios do art. 5º e responde aos três itens."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 2,
+    "descricao": "Caracteriza corretamente a bravura (discricionariedade, coragem e audácia além do dever) e informa as três datas."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 2,
+    "descricao": "Organiza a resposta item a item, sem informação estranha à pergunta, e menciona os quadros de acesso ou a promoção post mortem com acerto."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 1,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 1,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 1,
+    "descricao": "Texto de no máximo 15 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "pmam-redacao-seguranca-cidadania",
+  "certame": "PM-AM",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Segurança pública e cidadania",
+  "titulo": "Redação: polícia próxima da comunidade",
+  "enunciado": "A segurança pública depende da atuação policial e também da confiança da população. Redija um texto dissertativo-argumentativo sobre o tema \"Segurança pública e cidadania: a importância da aproximação entre a polícia e a comunidade\".\n\nCargo de referência: Soldado PM-AM, formato do Edital 01/2021 (FGV), em que cada texto valia 5 pontos; aqui a autoavaliação usa escala de 10. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 10,
+  "respostaModelo": "A segurança pública é um dever do Estado, mas também envolve toda a sociedade. Sem a confiança da população, a polícia perde informação, legitimidade e capacidade de prevenir o crime, passando a agir apenas depois que o dano já ocorreu.\nA aproximação com a comunidade altera essa lógica. Quando o policial conhece o bairro, suas lideranças e seus problemas, consegue identificar riscos antes que se transformem em violência. O morador, por sua vez, sente-se seguro para denunciar, orientar e colaborar. No Amazonas, onde há comunidades distantes e de difícil acesso, essa presença próxima é ainda mais necessária.\nEssa relação, porém, não nasce de discursos. Exige respeito aos direitos fundamentais, uso proporcional da força, transparência diante de abusos e capacitação permanente. Exige também que outras políticas públicas, como educação, iluminação, esporte e assistência social, cheguem aos territórios vulneráveis, pois a polícia sozinha não resolve as causas da violência.\nPortanto, a segurança se fortalece quando a polícia é vista como parceira da cidadania. Para isso, o Estado deve investir em policiamento comunitário, formação ética, canais de escuta e integração entre serviços, enquanto a sociedade participa e fiscaliza.",
+  "errosComuns": [
+   "Defender violência policial ou, no extremo oposto, tratar toda ação policial como abuso.",
+   "Texto só descritivo, sem tese.",
+   "Conclusão sem proposta concreta.",
+   "Usar dados estatísticos inventados."
+  ],
+  "fundamento": null,
+  "ordem": 2,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 3,
+    "descricao": "Discute a relação entre polícia, confiança da população e cidadania, com exemplos pertinentes."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 2,
+    "descricao": "Defende tese clara sobre a aproximação e propõe medidas concretas e compatíveis com direitos fundamentais."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 1,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "pcam-questao-inquerito-policial",
+  "certame": "PC-AM",
+  "tipo": "QUESTAO",
+  "formacao": null,
+  "materia": "Direito Processual Penal",
+  "assunto": "Inquérito policial",
+  "titulo": "Questão: finalidade e características do inquérito policial",
+  "enunciado": "Explique a finalidade do inquérito policial e três de suas características, indicando se eventual irregularidade no inquérito contamina, em regra, a ação penal.\n\nCargo de referência: Investigador PC-AM, formato do Edital 02/2021 (FGV): uma questão de até 15 linhas, valendo 10 pontos. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 15,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 10,
+  "respostaModelo": "O inquérito policial é o procedimento administrativo, conduzido pela polícia judiciária sob a presidência do delegado, destinado a apurar a autoria e a materialidade de uma infração penal, fornecendo elementos para que o titular da ação penal decida se a propõe.\nEntre suas características, é inquisitivo, pois não há contraditório pleno nessa fase, embora o investigado conserve seus direitos fundamentais e a assistência de advogado. É escrito, já que os atos são documentados. É sigiloso na medida necessária à investigação, sem impedir o acesso do defensor às provas já documentadas. Também é dispensável, porque a ação penal pode ser proposta com base em outros elementos suficientes.\nComo peça informativa, eventuais irregularidades do inquérito não anulam, em regra, a ação penal. A prova obtida por meio ilícito, contudo, não pode ser usada.",
+  "errosComuns": [
+   "Dizer que o inquérito tem contraditório e ampla defesa plenos.",
+   "Afirmar que o delegado pode arquivar o inquérito por conta própria.",
+   "Confundir inquérito (investigação) com processo (julgamento).",
+   "Citar menos de três características ou apenas nomeá-las sem explicar."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 3,
+    "descricao": "Define finalidade (autoria e materialidade, subsídio à ação penal) e explica três características."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 2,
+    "descricao": "Usa os conceitos corretos (inquisitivo, escrito, sigiloso, dispensável) e não atribui ao delegado poderes que ele não tem."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 2,
+    "descricao": "Responde à pergunta sobre irregularidade: em regra não contamina a ação penal, com a ressalva da prova ilícita."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 1,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 1,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 1,
+    "descricao": "Texto de no máximo 15 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "ipam-questao-equilibrio-previdenciario",
+  "certame": "IPAM-PORTO-VELHO",
+  "tipo": "QUESTAO",
+  "formacao": null,
+  "materia": "Previdência do servidor",
+  "assunto": "Regime próprio de previdência",
+  "titulo": "Questão: equilíbrio financeiro e atuarial no regime próprio",
+  "enunciado": "Um instituto municipal de previdência constata que as despesas com aposentadorias crescem mais rápido do que as receitas. Explique o que são equilíbrio financeiro e equilíbrio atuarial e indique medidas de gestão para preservar o regime próprio.\n\nCargo de referência: nível superior do IPAM, Edital 001/2026 (IBADE): questões de 50 pontos; a extensão de 30 linhas é uma escolha de treino. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 50,
+  "respostaModelo": "O regime próprio de previdência protege os servidores titulares de cargo efetivo e precisa ser sustentável no presente e no futuro, pois os compromissos assumidos se estendem por décadas.\nO equilíbrio financeiro é a suficiência das receitas para pagar as despesas de cada exercício. O equilíbrio atuarial olha o longo prazo: compara o valor presente das contribuições e dos ativos com o valor presente dos benefícios futuros, considerando hipóteses como expectativa de vida, idade de ingresso, rotatividade, crescimento salarial e taxa de retorno dos investimentos. Um regime pode ter caixa hoje e, ainda assim, apresentar déficit atuarial.\nDiante do crescimento das despesas, o instituto deve realizar a avaliação atuarial periódica com base cadastral atualizada, revisar as hipóteses, cobrar o repasse integral e pontual das contribuições, diversificar os investimentos com segurança e liquidez, combater pagamentos indevidos por meio de recenseamento e controles e, se necessário, propor ao ente um plano de amortização do déficit ou a revisão de alíquotas, na forma da lei.\nA transparência perante segurados, conselhos e órgãos de controle completa a gestão, pois permite corrigir rumos antes que o desequilíbrio comprometa o pagamento dos benefícios.",
+  "errosComuns": [
+   "Tratar os dois equilíbrios como sinônimos.",
+   "Propor apenas aumentar contribuições, sem medidas de gestão e controle.",
+   "Afirmar percentuais de alíquota sem certeza.",
+   "Esquecer a avaliação atuarial."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 15,
+    "descricao": "Distingue equilíbrio financeiro (exercício) de atuarial (longo prazo) e reconhece o papel da avaliação atuarial."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 10,
+    "descricao": "Cita hipóteses atuariais pertinentes, sem inventar números ou dispositivos."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 10,
+    "descricao": "Propõe medidas de gestão viáveis (recadastramento, repasses, investimentos, amortização, transparência)."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 5,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 5,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 5,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "pf-redacao-crimes-digitais",
+  "certame": "PF",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Crimes cibernéticos",
+  "titulo": "Redação: criminalidade digital e cooperação",
+  "enunciado": "Golpes, invasões de sistemas e exploração de vítimas pela internet ultrapassam fronteiras. Trate do tema \"O enfrentamento dos crimes digitais exige cooperação e proteção de direitos\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nReferência: Edital 1/2025 (Cebraspe) da carreira policial federal: texto de até 30 linhas, 20 pontos, mínimo de 10 pontos. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "A internet aproximou pessoas e negócios, mas também deu escala a crimes antigos e criou outros. Golpes financeiros, sequestro de dados e exploração de crianças podem partir de um país e atingir vítimas em outro, o que desafia a investigação tradicional.\nNesse cenário, a cooperação é indispensável. Provas digitais são voláteis e costumam estar em servidores de empresas privadas ou fora do território nacional. Sem troca rápida de informações entre polícias, Ministério Público, Judiciário, provedores e organismos internacionais, os rastros desaparecem antes de serem preservados. Internamente, a especialização das equipes e a perícia são igualmente decisivas.\nA eficiência, entretanto, não autoriza vigilância sem limites. A investigação deve respeitar a privacidade, o sigilo das comunicações, a necessidade de ordem judicial quando exigida e a cadeia de custódia, sob pena de violar direitos e invalidar a prova.\nPortanto, enfrentar o crime digital exige unir capacidade técnica, cooperação e legalidade. A prevenção, por meio da educação da população para reconhecer golpes e proteger suas contas, completa essa estratégia.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Explica a transnacionalidade e a prova digital e trata de cooperação e direitos."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Sustenta que eficiência e direitos se complementam, com propostas concretas."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "prf-redacao-seguranca-viaria",
+  "certame": "PRF",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Trânsito e cidadania",
+  "titulo": "Redação: segurança viária como responsabilidade de todos",
+  "enunciado": "Mortes no trânsito não são fatalidades inevitáveis. Trate do tema \"Fiscalização, educação e infraestrutura na redução dos sinistros de trânsito\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nReferência: Edital 1/2021 (Cebraspe) da PRF: texto de até 30 linhas, 20 pontos, mínimo de 10 pontos. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "Chamar de acidente toda colisão nas estradas sugere que nada poderia ter sido feito. Excesso de velocidade, álcool, cansaço, ultrapassagens proibidas e má conservação das vias mostram que grande parte dos sinistros é previsível e, portanto, evitável.\nA fiscalização é o instrumento de efeito mais imediato. A presença policial e o uso de equipamentos tornam real a possibilidade de punição e desestimulam condutas de risco, além de permitir o socorro e o combate a outros crimes nas rodovias. Seu efeito, porém, diminui se o motorista só obedece à regra onde sabe que há controle.\nPor isso, a educação precisa ser permanente e começar antes da habilitação, formando cidadãos que entendam o trânsito como espaço coletivo. Ao mesmo tempo, sinalização, acostamento, pontos de descanso e manutenção reduzem a chance de que um erro humano se transforme em tragédia.\nAssim, a redução das mortes depende da soma de fiscalização inteligente, orientada por dados, educação contínua e infraestrutura segura. Cabe ao poder público coordenar essas frentes e a cada condutor assumir sua parte.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Relaciona as três frentes (fiscalização, educação, infraestrutura) à redução de sinistros."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Defende tese sobre responsabilidade compartilhada, sem números inventados."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "pcac-redacao-violencia-mulher",
+  "certame": "PC-AC",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Violência doméstica",
+  "titulo": "Redação: rede de proteção à mulher",
+  "enunciado": "A denúncia é só o começo do caminho de quem sofre violência. Trate do tema \"O papel da Polícia Civil e da rede de proteção no enfrentamento da violência contra a mulher\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nCargos de referência: Agente e Escrivão, Edital 001/2017 (IBADE): texto de 20 pontos, mínimo de 10; a extensão de 30 linhas é uma escolha de treino. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "A violência contra a mulher costuma acontecer dentro de casa, é praticada por quem mantém vínculo com a vítima e se repete antes de chegar à delegacia. Por isso, não pode ser tratada como conflito privado: é violação de direitos que exige resposta do Estado.\nA Polícia Civil ocupa posição central nessa resposta. Um atendimento acolhedor, sem julgamentos, permite registrar o fato, reunir provas, avaliar o risco e encaminhar rapidamente o pedido de proteção. Quando o servidor desacredita a vítima ou a obriga a repetir várias vezes o relato, produz nova violência e afasta outras mulheres.\nA investigação, contudo, não basta. Muitas permanecem com o agressor por dependência financeira, medo ou falta de abrigo. É preciso integrar polícia, saúde, assistência social, Defensoria, Ministério Público e Judiciário, com informação clara sobre cada serviço e acompanhamento das medidas concedidas.\nEnfrentar essa violência exige, portanto, atendimento especializado, atuação em rede e prevenção nas escolas e comunidades. Proteger a vítima é condição para que a punição do agressor seja efetiva.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Trata do atendimento policial e da rede de proteção com exemplos pertinentes."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Argumenta que a repressão precisa de acolhimento e integração."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "pmac-redacao-policiamento-comunitario",
+  "certame": "PM-AC",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Segurança pública",
+  "titulo": "Redação: prevenção e policiamento comunitário",
+  "enunciado": "Prevenir o crime é tão importante quanto reprimi-lo. Trate do tema \"Policiamento comunitário como estratégia de prevenção da violência\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nReferência: prova de Oficial de 2023 (Idecan): redação de 20 a 30 linhas, 20 pontos, mínimo de 10. O edital para Soldado ainda não saiu. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "Durante muito tempo, a eficiência policial foi medida pelo número de prisões e pela rapidez com que se atendia uma ocorrência. Essa resposta é necessária, mas chega quando a vítima já existe. O policiamento comunitário propõe agir antes, aproximando o policial dos problemas que alimentam a violência.\nNesse modelo, equipes permanecem na mesma área, conhecem moradores, comerciantes, escolas e lideranças e passam a identificar padrões: um ponto mal iluminado, um conflito entre vizinhos que se agrava, um horário em que os assaltos se concentram. Com essas informações, o emprego do efetivo deixa de ser aleatório e pode ser planejado.\nA proximidade também reconstrói confiança. A população que se sente respeitada denuncia mais e colabora com as investigações, enquanto o policial percebe que não atua sozinho. No Acre, com áreas de fronteira e comunidades afastadas, esse vínculo é um recurso valioso.\nHá, porém, limites. A estratégia fracassa quando vira apenas propaganda, quando as equipes são trocadas com frequência ou quando outros órgãos não respondem às demandas levantadas. Iluminação, esporte, saúde e assistência dependem de políticas que a polícia não controla.\nTambém importa avaliar resultados. Reuniões periódicas com a comunidade, registro das demandas e acompanhamento dos índices de cada área mostram o que funciona e permitem corrigir a rota, em vez de repetir ações apenas por hábito. A transparência desses dados fortalece o controle social e a credibilidade da instituição.\nConclui-se que o policiamento comunitário é eficaz quando conta com continuidade, formação específica, metas de prevenção e integração com o poder público. Mais do que um projeto isolado, deve orientar a forma de a instituição se relacionar com a sociedade, sem abandonar a repressão ao crime.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Explica o que é o policiamento comunitário e por que previne a violência."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Apresenta vantagens e limites e conclui com medidas concretas."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de 20 a 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "seducto-redacao-inclusao-digital",
+  "certame": "SEDUC-TO",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Educação e tecnologia",
+  "titulo": "Redação: tecnologia na escola com inclusão",
+  "enunciado": "A tecnologia pode ampliar ou aprofundar desigualdades na escola. Trate do tema \"Inclusão digital como condição para uma educação de qualidade\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nReferência: Edital 001/2023 (FGV): texto de 20 a 30 linhas, 30 pontos, mínimo de 15. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": 20,
+  "pontuacaoMaxima": 30,
+  "respostaModelo": "A tecnologia passou a fazer parte da forma como se estuda, trabalha e exerce a cidadania. A escola que a ignora prepara o aluno para um mundo que já não existe; a que a adota sem cuidado, porém, pode aumentar a distância entre quem tem acesso e quem não tem.\nInclusão digital vai além de distribuir equipamentos. Um estudante com celular, mas sem conexão estável, sem espaço para estudar ou sem orientação para pesquisar, continua excluído. Em estados com grandes distâncias e comunidades rurais, como o Tocantins, a infraestrutura é o primeiro obstáculo a superar.\nO segundo é a formação docente. O computador não ensina sozinho: cabe ao professor planejar atividades em que a ferramenta ajude a investigar, produzir textos, resolver problemas e checar informações. Sem formação continuada e tempo para planejar, a tela apenas substitui o quadro, sem melhorar a aprendizagem.\nHá ainda a educação para o uso crítico. Desinformação, exposição de dados e violência virtual atingem crianças e adolescentes, e a escola é o lugar adequado para discutir segurança, respeito e responsabilidade, em parceria com as famílias.\nA gestão escolar, por sua vez, precisa garantir manutenção, suporte técnico e acessibilidade, para que estudantes com deficiência também participem. Sem essas condições, laboratórios novos logo se tornam salas fechadas e o investimento se perde. Ouvir professores e alunos ajuda a escolher recursos que respondam a necessidades reais.\nPortanto, a inclusão digital é condição para a qualidade quando combina acesso, formação e orientação. Cabe ao poder público investir em conectividade e manutenção e às escolas integrar a tecnologia ao projeto pedagógico, para que ela reduza desigualdades em vez de reproduzi-las.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 11,
+    "descricao": "Relaciona acesso, formação docente e uso crítico à qualidade da educação."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 6,
+    "descricao": "Defende que equipamento sozinho não inclui e propõe medidas."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 6,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 4,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 3,
+    "descricao": "Texto de 20 a 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "sesacre-redacao-vacinacao",
+  "certame": "SESACRE",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Saúde pública",
+  "titulo": "Redação: vacinação e desinformação",
+  "enunciado": "A queda da adesão às vacinas ameaça conquistas coletivas. Trate do tema \"Desinformação e cobertura vacinal: desafios para a saúde pública\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nReferência: edital de 2022 (IBFC): texto de 20 a 30 linhas, 20 pontos, mínimo de 10; menos de 20 linhas zerava a prova. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "As vacinas estão entre as intervenções de saúde que mais salvaram vidas. Graças a elas, doenças que antes matavam ou deixavam sequelas tornaram-se raras. Esse sucesso, porém, criou uma armadilha: quem nunca viu essas doenças tende a subestimar o risco que elas representam.\nA desinformação explora essa percepção. Mensagens alarmistas, sem fonte e com aparência de notícia, circulam com rapidez e associam vacinas a danos inexistentes. Como a imunização protege não só quem a recebe, mas também quem não pode ser vacinado, cada recusa enfraquece a proteção de toda a comunidade.\nCombater o problema apenas com desmentidos é insuficiente. Muitas famílias deixam de vacinar por dificuldade de acesso, horários incompatíveis, falta de transporte ou insegurança não esclarecida. No Acre, onde há comunidades ribeirinhas, indígenas e rurais, a logística pesa tanto quanto a informação.\nO Sistema Único de Saúde tem papel decisivo ao levar a vacina até as pessoas, com equipes de atenção primária, busca ativa, ampliação de horários e ações nas escolas. O profissional de saúde, por sua vez, deve ouvir dúvidas com respeito e responder com linguagem simples.\nO acompanhamento das cadernetas e o registro correto das doses permitem localizar quem está com o calendário atrasado. Com esses dados, as equipes definem prioridades e planejam campanhas específicas para cada território.\nAssim, recuperar a cobertura exige informação confiável, acesso facilitado e vínculo entre serviço e população. Tratar a vacinação como responsabilidade coletiva é o caminho para preservar uma das maiores conquistas da saúde pública.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Trata da proteção coletiva, da desinformação e das barreiras de acesso."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Propõe ações do sistema de saúde coerentes com os argumentos."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de 20 a 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "sespapa-redacao-saude-amazonia",
+  "certame": "SESPA-PA",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Acesso à saúde",
+  "titulo": "Redação: saúde pública no território amazônico",
+  "enunciado": "Distâncias e desigualdades dificultam o atendimento na região Norte. Trate do tema \"Os desafios do acesso à saúde nas comunidades amazônicas\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nReferência: Edital C-220/2023 (Consulplan), todos os cargos: texto de 20 a 30 linhas, com mínimo de 60%; a escala de 20 pontos é de treino. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": 20,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "A saúde é direito de todos e dever do Estado, mas exercê-lo é muito diferente para quem mora ao lado de um hospital e para quem depende de horas ou dias de barco até a sede do município. Na Amazônia, a geografia transforma a distância em desigualdade.\nO primeiro desafio é levar a atenção primária ao território. Acompanhar gestantes, crianças e pessoas com doenças crônicas evita que problemas simples se agravem e exijam remoções caras e demoradas. Para isso, são necessárias equipes completas, unidades fluviais, agentes comunitários e abastecimento regular.\nA fixação de profissionais é outro obstáculo. Baixa estrutura, isolamento e vínculos precários provocam rotatividade, o que rompe o acompanhamento e a confiança da população. Carreira, formação e condições dignas de trabalho reduzem esse problema.\nA tecnologia pode ajudar, com telessaúde, prontuários integrados e apoio de especialistas à distância, desde que haja conexão e energia. Nenhuma ferramenta substitui o respeito às culturas indígenas, quilombolas e ribeirinhas, que precisam participar do planejamento das ações.\nA organização da rede também importa. Fluxos definidos de referência e transporte sanitário garantem que o paciente grave chegue a tempo ao serviço especializado e retorne com orientação para continuar o tratamento perto de casa. Sem essa articulação, o atendimento se interrompe no meio do caminho.\nPortanto, ampliar o acesso exige políticas adaptadas à realidade regional, financiamento adequado e gestão integrada entre União, Estado e municípios. Tratar igualmente territórios tão diferentes é manter a desigualdade; a equidade pede que se invista mais onde chegar é mais difícil.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Identifica barreiras específicas da região e respostas do sistema de saúde."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Defende a equidade territorial com propostas viáveis."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de 20 a 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "politecro-redacao-ciencia-forense",
+  "certame": "POLITEC-RO",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Atualidades",
+  "titulo": "Redação: ciência forense e justiça",
+  "enunciado": "Decisões justas dependem de provas confiáveis. Trate do tema \"A importância da ciência forense para a justiça criminal\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nCargo de referência: Agente de Criminalística, Edital 1/2022 (Cebraspe), redação sobre atualidades; extensão e escala são de treino. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "Durante séculos, a condenação dependeu quase sempre de confissões e testemunhos, sujeitos ao medo, à pressão e às falhas da memória. A ciência forense acrescenta a essa busca vestígios que podem ser examinados, medidos e conferidos.\nA análise de material genético, impressões digitais, armas, documentos e dispositivos eletrônicos permite confirmar hipóteses e também descartá-las. Esse segundo efeito é essencial: uma boa perícia não serve apenas para acusar, mas para impedir que um inocente seja punido.\nO valor do exame depende, contudo, do cuidado com o vestígio. Um local mal preservado ou uma amostra sem registro de quem a recebeu e guardou compromete o resultado, por mais moderno que seja o laboratório. Perícia exige método, autonomia técnica, profissionais capacitados e a documentação de cada etapa.\nTambém é preciso reconhecer limites. Laudos indicam o que os dados permitem afirmar, e não certezas absolutas. Assim, investir em estrutura pericial e em formação é fortalecer a investigação, a defesa e o próprio julgamento.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Explica a contribuição da perícia e a importância da preservação dos vestígios."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Mostra que a perícia protege tanto a acusação quanto o inocente e reconhece limites."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "creaam-redacao-responsabilidade-tecnica",
+  "certame": "CREA-AM",
+  "tipo": "REDACAO",
+  "formacao": null,
+  "materia": "Redação",
+  "assunto": "Ética profissional",
+  "titulo": "Redação: responsabilidade técnica e segurança",
+  "enunciado": "Obras sem acompanhamento profissional colocam vidas em risco. Trate do tema \"Responsabilidade técnica e fiscalização profissional a serviço da sociedade\". Redija um texto dissertativo-argumentativo, com tese e argumentos.\n\nReferência: contrato com o Instituto Access (2026), que cita redação para nível médio; o edital não saiu, então extensão e escala são de treino. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "Quando um prédio apresenta rachaduras ou uma instalação elétrica provoca incêndio, o prejuízo vai além do proprietário: moradores, vizinhos e trabalhadores são atingidos. Por isso, serviços de engenharia e agronomia não podem ser tratados como simples negócio privado.\nA responsabilidade técnica identifica quem projetou, executou ou acompanhou o serviço e responde por ele. Esse registro protege o contratante, valoriza o profissional habilitado e permite apurar falhas.\nA fiscalização profissional complementa essa garantia ao verificar se há pessoa habilitada onde a lei exige. Seu papel não é apenas punir: orientar obras irregulares a se ajustarem evita danos antes que ocorram. Para ser legítima, deve agir com critérios iguais para todos, registrar os fatos e assegurar o direito de defesa.\nPortanto, responsabilidade técnica e fiscalização formam uma proteção coletiva. Ampliar a informação da população sobre a importância de contratar profissionais habilitados é tão necessário quanto intensificar as visitas aos canteiros.",
+  "errosComuns": [
+   "Fugir do tema ou apenas repetir a proposta.",
+   "Não apresentar tese.",
+   "Inventar dados, leis ou citações.",
+   "Conclusão que só repete a introdução."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do tema e desenvolvimento do conteúdo",
+    "pontosMax": 7,
+    "descricao": "Relaciona responsabilidade técnica e fiscalização à segurança da sociedade."
+   },
+   {
+    "nome": "Argumentação e posicionamento",
+    "pontosMax": 4,
+    "descricao": "Defende a fiscalização orientadora, com direito de defesa."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 4,
+    "descricao": "Introdução que apresenta o tema, desenvolvimento em parágrafos encadeados e conclusão coerente, com bom uso de conectivos e sem repetições."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 3,
+    "descricao": "Registro formal, clareza, concordância, regência, pontuação e ortografia conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão e gênero",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "politecro-caso-local-de-crime",
+  "certame": "POLITEC-RO",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": null,
+  "materia": "Criminalística",
+  "assunto": "Local de crime e cadeia de custódia",
+  "titulo": "Perito: preservação e exame de um local de crime",
+  "enunciado": "Em uma residência, há uma vítima de morte violenta, marcas de sangue, um projétil no chão e familiares circulando pelo cômodo quando a equipe pericial chega. Explique, na ordem, o que deve ser preservado, coletado e registrado e por que isso importa para a prova.\n\nCargo de referência: Perito Criminal, Edital 1/2022 (Cebraspe): questões de até 30 linhas sobre Criminalística, 25 pontos cada. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 25,
+  "respostaModelo": "A primeira providência é isolar o cômodo e as vias de acesso, retirar familiares e curiosos e limitar a entrada às pessoas necessárias, registrando quem entrou e o que foi alterado antes da chegada da equipe. O socorro à vítima tem prioridade; constatada a morte, o corpo não deve ser movido antes do exame. A preservação evita a destruição, a contaminação ou o acréscimo de vestígios.\nEm seguida, o local deve ser observado e documentado antes de qualquer toque: fotografias do geral para o detalhe, com escala e numeração dos vestígios, croqui com distâncias e anotação das condições de iluminação, portas e janelas. As alterações provocadas pelos familiares precisam constar, pois influenciam a interpretação.\nDepois vem a coleta, do vestígio mais frágil para o mais resistente. As manchas de sangue devem ser fotografadas quanto à forma e à distribuição, que ajudam a reconstituir a dinâmica, e coletadas com material estéril. O projétil deve ser recolhido sem contato que altere suas marcas, permitindo eventual confronto balístico. Cada item é embalado individualmente, em recipiente adequado, lacrado e identificado.\nPor fim, registra-se a cadeia de custódia: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte, com o nome de quem teve a posse em cada momento. Esse histórico permite demonstrar que o material analisado é o mesmo encontrado no local. O laudo descreve os métodos usados e distingue o que foi constatado do que é apenas hipótese.",
+  "errosComuns": [
+   "Coletar antes de fotografar e documentar.",
+   "Esquecer o isolamento ou o registro das alterações feitas por familiares.",
+   "Embalar vestígios diferentes no mesmo recipiente.",
+   "Falar em cadeia de custódia sem explicar para que serve."
+  ],
+  "fundamento": null,
+  "ordem": 2,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 9,
+    "descricao": "Segue a sequência isolamento, documentação, coleta e registro."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 5,
+    "descricao": "Emprega corretamente os conceitos de vestígio, contaminação e cadeia de custódia, sem inventar dispositivos."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 5,
+    "descricao": "Trata especificamente do sangue, do projétil e da presença dos familiares."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "pcpa-caso-prisao-cautelar",
+  "certame": "PC-PA",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": null,
+  "materia": "Direito Processual Penal",
+  "assunto": "Prisões cautelares",
+  "titulo": "Prisão em flagrante e prisão preventiva",
+  "enunciado": "Policiais abordam um homem logo após ele subtrair, com violência, o celular de uma pessoa. Explique a espécie de prisão cabível no momento, como ela se diferencia da prisão preventiva e o que acontece depois da captura.\n\nReferência: último edital lido para Investigador e Escrivão (AOCP, 2020): resposta de 15 a 30 linhas, mínimo de 6 em 10. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": 15,
+  "pontuacaoMaxima": 10,
+  "respostaModelo": "Na situação narrada, o agente acaba de cometer a subtração com violência, de modo que cabe a prisão em flagrante. Flagrante é a prisão de quem está cometendo a infração, acaba de cometê-la, é perseguido logo após ou é encontrado logo depois com objetos que façam presumir a autoria. Dispensa ordem judicial prévia: a autoridade policial e seus agentes devem efetuá-la, e qualquer pessoa pode fazê-lo.\nA prisão preventiva é diferente. É decretada por juiz, a requerimento ou por representação, na investigação ou no processo, e exige prova da existência do crime, indício suficiente de autoria, perigo gerado pela liberdade do investigado e fundamento concreto, como a garantia da ordem pública, a conveniência da instrução ou a aplicação da lei penal. Não se baseia apenas na gravidade abstrata do delito e só cabe quando medidas cautelares diversas da prisão forem insuficientes.\nCapturado o suspeito, ele é apresentado à autoridade policial, que ouve o condutor, as testemunhas e o preso, lavra o auto e entrega a nota de culpa. A prisão é comunicada ao juiz, ao Ministério Público e à família ou pessoa indicada pelo preso, que tem direito ao silêncio e à assistência de advogado ou defensor.\nEm audiência de custódia, o juiz examina a legalidade: relaxa a prisão ilegal, concede liberdade provisória, com ou sem cautelares, ou converte o flagrante em preventiva, desde que presentes os requisitos e haja pedido.",
+  "errosComuns": [
+   "Dizer que o flagrante exige mandado.",
+   "Afirmar que o delegado decreta a preventiva.",
+   "Justificar a preventiva só pela gravidade do crime.",
+   "Esquecer a audiência de custódia."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 3,
+    "descricao": "Identifica o flagrante e o distingue da preventiva."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 2,
+    "descricao": "Usa corretamente requisitos, competência judicial e direitos do preso, sem citar artigos de memória."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 2,
+    "descricao": "Descreve as providências após a captura até a decisão do juiz."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 1,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 1,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 1,
+    "descricao": "Texto de 15 a 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "sefazac-questao-lancamento",
+  "certame": "SEFAZ-AC",
+  "tipo": "QUESTAO",
+  "formacao": null,
+  "materia": "Direito Tributário",
+  "assunto": "Crédito tributário: lançamento e decadência",
+  "titulo": "Auditor: lançamento de ofício e decadência",
+  "enunciado": "Em auditoria, constata-se que uma empresa deixou de declarar vendas tributáveis de um período. Explique o que é o lançamento, por que cabe o lançamento de ofício no caso e a diferença entre decadência e prescrição.\n\nCargo de referência: Auditor da Receita Estadual, seleção de 2023/2024 (Cebraspe), com uma questão discursiva; extensão e escala são de treino. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "O lançamento é o procedimento administrativo privativo da autoridade fiscal que verifica a ocorrência do fato gerador, determina a matéria tributável, calcula o tributo devido, identifica o sujeito passivo e, quando cabível, propõe a penalidade. Com ele se constitui o crédito tributário. A atividade é vinculada e obrigatória.\nQuando o contribuinte omite operações que deveria declarar, não há informação nem pagamento a homologar quanto a essa parte. Cabe, então, o lançamento de ofício, feito pela própria autoridade com base nas provas colhidas, como documentos, registros contábeis e informações de terceiros. O auto de infração deve descrever os fatos, indicar a base legal, demonstrar o cálculo e intimar o sujeito passivo para pagar ou impugnar, assegurados o contraditório e a ampla defesa.\nDecadência e prescrição extinguem o crédito, mas atuam em momentos distintos. A decadência é a perda do direito de o Fisco constituir o crédito pelo lançamento, por decurso do prazo legal. A prescrição é a perda do direito de cobrar judicialmente o crédito já definitivamente constituído. Por isso, antes de autuar, o auditor verifica se o período ainda pode ser alcançado e, depois de definitivo o lançamento, a Fazenda deve promover a cobrança dentro do prazo.",
+  "errosComuns": [
+   "Confundir decadência com prescrição.",
+   "Dizer que o lançamento é discricionário.",
+   "Esquecer o direito de impugnação.",
+   "Afirmar prazos ou marcos iniciais sem certeza."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 6,
+    "descricao": "Define o lançamento e justifica o lançamento de ofício no caso de omissão."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 4,
+    "descricao": "Distingue decadência de prescrição sem erro conceitual."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 4,
+    "descricao": "Indica o que o auto deve conter e as garantias do contribuinte."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "seducam-questao-niveis-de-leitura",
+  "certame": "SEDUC-AM",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": null,
+  "materia": "Conhecimentos pedagógicos",
+  "assunto": "Alfabetização e leitura",
+  "titulo": "Turma com níveis de leitura muito diferentes",
+  "enunciado": "Em uma turma do ensino fundamental, alguns estudantes leem com autonomia, outros decifram com dificuldade e alguns ainda não leem. Como professor, indique causas prováveis, ações em sala, o apoio da equipe escolar e a forma de acompanhar os resultados.\n\nReferência: Edital 01/2018 (Instituto Acesso), professor: texto de 20 a 30 linhas, nota mínima 50 (escala de 100). Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": 20,
+  "pontuacaoMaxima": 100,
+  "respostaModelo": "Diferenças de leitura em uma mesma turma são comuns e não devem ser entendidas como incapacidade. Podem resultar de alfabetização interrompida, faltas frequentes, pouco contato com livros em casa, mudanças de escola, dificuldades de visão ou audição ainda não identificadas ou necessidades educacionais específicas. O primeiro passo é um diagnóstico, com leitura individual, escrita espontânea e conversa sobre o que foi lido, registrando o que cada estudante já sabe.\nCom base nele, o planejamento deve manter um objetivo comum e variar o caminho. Em momentos coletivos, o professor lê em voz alta, discute o texto e valoriza a participação oral de todos. Em grupos flexíveis, propõe tarefas graduadas: relação entre sons e letras para quem ainda não lê; fluência, com releitura de textos curtos, para quem decifra; e interpretação e produção para quem lê com autonomia. A formação de duplas produtivas favorece a cooperação, desde que os grupos mudem e ninguém receba um rótulo permanente.\nO apoio da equipe é indispensável. A coordenação pode organizar tempos de reforço e planejamento conjunto; o atendimento especializado deve ser acionado quando houver sinais de necessidade específica; e a família precisa ser informada dos avanços e orientada sobre formas simples de incentivar a leitura, sem culpabilização. Faltas repetidas exigem busca ativa e articulação com a rede de proteção.\nO acompanhamento deve ser contínuo. Um registro por estudante, com metas de curto prazo, permite verificar a cada quinzena o reconhecimento de palavras, a fluência e a compreensão. Se a estratégia não produz avanço, o professor revê o material, o agrupamento ou o tempo dedicado. Assim, a avaliação orienta o ensino, em vez de apenas classificar os alunos.",
+  "errosComuns": [
+   "Culpar o aluno ou a família pelo problema.",
+   "Separar definitivamente a turma em \"fortes\" e \"fracos\".",
+   "Propor reforço genérico, sem diagnóstico nem acompanhamento.",
+   "Ignorar o apoio da coordenação e do atendimento especializado."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 30,
+    "descricao": "Parte de um diagnóstico e apresenta causas plausíveis."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 20,
+    "descricao": "Usa conceitos pedagógicos com propriedade (avaliação formativa, fluência, agrupamentos flexíveis)."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 20,
+    "descricao": "Cobre ações em sala, apoio da equipe e acompanhamento com indicadores."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 10,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 10,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 10,
+    "descricao": "Texto de 20 a 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "seducpa-caso-infrequencia",
+  "certame": "SEDUC-PA",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": null,
+  "materia": "Conhecimentos pedagógicos",
+  "assunto": "Infrequência e permanência escolar",
+  "titulo": "Estudante com faltas frequentes",
+  "enunciado": "Um estudante do ensino médio passou a faltar várias vezes por semana e deixou de entregar atividades. Indique como investigar as causas, o que o professor e a escola devem fazer e como acompanhar o caso.\n\nReferência: Edital 001/2026 (FGV): situações-problema de 15 a 30 linhas, nota mínima 5 em 10. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 30,
+  "linhasMinimas": 15,
+  "pontuacaoMaxima": 10,
+  "respostaModelo": "A infrequência repetida é sinal de alerta para o abandono e precisa de resposta antes que o vínculo se rompa. O professor deve registrar as faltas e conversar com o estudante de forma reservada e acolhedora, sem expô-lo, procurando entender o que mudou. Entre as causas possíveis estão trabalho, cuidado de familiares, transporte, gravidez, violência, adoecimento, dificuldades de aprendizagem e falta de sentido na escola.\nEm seguida, a situação deve ser levada à coordenação, que faz contato com a família e articula a busca ativa. Conforme a causa, podem ser acionados a assistência social, os serviços de saúde e o Conselho Tutelar, sobretudo quando houver violação de direitos ou faltas reiteradas sem solução. A escola não deve tratar o caso apenas com punição.\nEm sala, o professor pode propor um plano de retomada, com prioridades claras, atividades possíveis de realizar, tutoria de colegas e devolutivas frequentes. Relacionar os conteúdos à realidade e aos projetos do estudante ajuda a recuperar o interesse. A equipe pode ainda ajustar prazos e oferecer apoio para recompor as aprendizagens, sem rebaixar as expectativas.\nO acompanhamento precisa de responsáveis e prazos: verificar semanalmente a frequência e as entregas, registrar os contatos e rever o plano em reunião pedagógica. O sucesso se mede pela permanência e pela aprendizagem, e não apenas pela presença formal.",
+  "errosComuns": [
+   "Propor somente advertência ou reprovação.",
+   "Expor o estudante diante da turma.",
+   "Agir sozinho, sem coordenação, família e rede de proteção.",
+   "Não dizer como o caso será acompanhado."
+  ],
+  "fundamento": null,
+  "ordem": 1,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 3,
+    "descricao": "Levanta causas plausíveis e reconhece o risco de abandono."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 2,
+    "descricao": "Indica corretamente os atores (coordenação, família, rede de proteção, Conselho Tutelar) e seus papéis."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 2,
+    "descricao": "Apresenta plano de retomada e acompanhamento com prazos."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 1,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 1,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 1,
+    "descricao": "Texto de 15 a 30 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
+ },
+ {
+  "codigo": "creaam-caso-obra-irregular",
+  "certame": "CREA-AM",
+  "tipo": "SITUACAO_PROBLEMA",
+  "formacao": null,
+  "materia": "Sistema Confea/Crea",
+  "assunto": "Fiscalização profissional",
+  "titulo": "Estudo de caso: obra sem placa e sem ART",
+  "enunciado": "Em fiscalização, o agente encontra uma obra em andamento, sem placa, sem Anotação de Responsabilidade Técnica (ART) apresentada e conduzida por um mestre de obras que diz não haver engenheiro. Aponte os fatos relevantes, as providências do fiscal e o direito de defesa.\n\nReferência: contrato com o Instituto Access (2026), que cita estudo de caso para nível superior; o edital não saiu, então extensão e escala são de treino. Tema autoral de treino: o próximo edital pode mudar o formato.",
+  "limiteLinhas": 20,
+  "linhasMinimas": null,
+  "pontuacaoMaxima": 20,
+  "respostaModelo": "O caso reúne indícios de exercício irregular: obra em andamento, ausência de placa, falta de ART apresentada e declaração de que não há profissional habilitado. A ART é o registro que identifica o responsável técnico pelo serviço.\nAntes de concluir, o fiscal deve verificar os fatos: identificar o proprietário e o executor, consultar se há ART registrada para o endereço, descrever o estágio da obra, fotografar e colher declarações. A declaração do mestre de obras é indício, e não dispensa a conferência nos sistemas do conselho.\nConfirmada a irregularidade, lavra relatório e notificação ou auto de infração conforme o procedimento do Sistema Confea/Crea, com descrição clara do fato, da norma infringida, do responsável, do local e da data, indicando como regularizar e o prazo. Havendo risco aparente à segurança, comunica o órgão competente, como a Defesa Civil ou o município.\nAo autuado deve ser assegurado o contraditório e a ampla defesa, com ciência regular, prazo para se manifestar, decisão motivada e possibilidade de recurso. A regularização posterior deve ser registrada, sem presumir que apaga a infração.",
+  "errosComuns": [
+   "Aplicar sanção sem verificar se há ART registrada.",
+   "Embargar ou interditar a obra como se fosse competência automática do fiscal do conselho.",
+   "Esquecer o direito de defesa e a motivação.",
+   "Citar número de resolução ou artigo sem certeza."
+  ],
+  "fundamento": null,
+  "ordem": 2,
+  "criterios": [
+   {
+    "nome": "Domínio do conteúdo",
+    "pontosMax": 6,
+    "descricao": "Identifica os indícios de irregularidade e o papel da ART."
+   },
+   {
+    "nome": "Precisão dos conceitos e do fundamento",
+    "pontosMax": 4,
+    "descricao": "Trata corretamente de autuação, competência e defesa, sem inventar dispositivos."
+   },
+   {
+    "nome": "Aplicação ao caso e completude",
+    "pontosMax": 4,
+    "descricao": "Propõe verificação, registro, orientação para regularizar e comunicação do risco."
+   },
+   {
+    "nome": "Estrutura textual e coesão",
+    "pontosMax": 2,
+    "descricao": "Resposta direta, organizada na ordem das perguntas, com parágrafos encadeados."
+   },
+   {
+    "nome": "Expressão e gramática",
+    "pontosMax": 2,
+    "descricao": "Registro formal, clareza e correção gramatical conforme a norma-padrão."
+   },
+   {
+    "nome": "Extensão",
+    "pontosMax": 2,
+    "descricao": "Texto de no máximo 20 linhas, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero."
+   }
+  ]
  }
 ]

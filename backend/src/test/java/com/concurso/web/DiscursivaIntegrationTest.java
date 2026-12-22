@@ -117,7 +117,7 @@ class DiscursivaIntegrationTest {
     @Test
     void seedEIdempotenteECriaOsTemasDaAnpd() throws Exception {
         long antes = temas.count();
-        assertTrue(antes >= 9, "esperava ao menos 9 temas, achou " + antes);
+        assertEquals(28, antes, "tema do arquivo recusado pelo seeder?");
         seeder.run(new DefaultApplicationArguments());
         assertEquals(antes, temas.count());
         List<DiscursivaTema> anpd = temas.findByAtivoTrueOrderByCertameAscOrdemAscIdAsc().stream()
@@ -270,7 +270,9 @@ class DiscursivaIntegrationTest {
         assertEquals(403, chamar(basico, "POST", "/api/discursiva/temas/" + temaId + "/respostas",
                 corpo(TEXTO, 1)).statusCode());
         JsonNode certames = json(chamar(basico, "GET", "/api/discursiva/certames", null), 200);
-        assertFalse(certames.get(0).get("liberado").asBoolean());
+        for (JsonNode c : certames) {
+            assertEquals(c.get("certame").asString().equals("PM-AM"), c.get("liberado").asBoolean());
+        }
         assertTrue(json(chamar(basico, "GET", "/api/discursiva/acesso", null), 200)
                 .get("limiteSemanal").isNull());
 

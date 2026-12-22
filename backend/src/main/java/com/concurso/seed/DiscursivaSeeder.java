@@ -123,8 +123,9 @@ public class DiscursivaSeeder implements ApplicationRunner {
         if (vazio(p.certame()) || !Concursos.valido(Concursos.normalizar(p.certame()))) {
             return "certame invalido";
         }
-        if (!DiscursivaTema.REDACAO.equals(p.tipo()) && !DiscursivaTema.SITUACAO_PROBLEMA.equals(p.tipo())) {
-            return "tipo deve ser REDACAO ou SITUACAO_PROBLEMA";
+        if (!DiscursivaTema.REDACAO.equals(p.tipo()) && !DiscursivaTema.SITUACAO_PROBLEMA.equals(p.tipo())
+                && !DiscursivaTema.QUESTAO.equals(p.tipo())) {
+            return "tipo deve ser REDACAO, SITUACAO_PROBLEMA ou QUESTAO";
         }
         if (vazio(p.materia()) || p.materia().length() > 120 || vazio(p.assunto()) || p.assunto().length() > 160
                 || vazio(p.titulo()) || p.titulo().length() > 200) {
@@ -139,6 +140,9 @@ public class DiscursivaSeeder implements ApplicationRunner {
         if (p.limiteLinhas() == null || p.limiteLinhas() < 1 || p.pontuacaoMaxima() == null
                 || p.pontuacaoMaxima() < 1) {
             return "limiteLinhas e pontuacaoMaxima devem ser positivos";
+        }
+        if (p.linhasMinimas() != null && (p.linhasMinimas() < 1 || p.linhasMinimas() > p.limiteLinhas())) {
+            return "linhasMinimas deve ficar entre 1 e limiteLinhas";
         }
         if (p.criterios() == null || p.criterios().isEmpty()) {
             return "sem criterios";
@@ -166,6 +170,7 @@ public class DiscursivaSeeder implements ApplicationRunner {
         t.setTitulo(p.titulo().strip());
         t.setEnunciado(p.enunciado().strip());
         t.setLimiteLinhas(p.limiteLinhas());
+        t.setLinhasMinimas(p.linhasMinimas());
         t.setPontuacaoMaxima(p.pontuacaoMaxima());
         t.setRespostaModelo(p.respostaModelo().strip());
         t.setErrosComuns(p.errosComuns() == null ? null : String.join("\n", p.errosComuns()));

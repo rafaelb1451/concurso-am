@@ -405,7 +405,8 @@ public class DiscursivaService {
         Integer melhor = enviadas.stream().map(DiscursivaResposta::getNotaTotal)
                 .filter(n -> n != null).max(Integer::compare).orElse(null);
         return new TemaResumoView(t.getId(), t.getCodigo(), t.getCertame(), t.getTipo(), t.getFormacao(),
-                t.getMateria(), t.getAssunto(), t.getTitulo(), t.getLimiteLinhas(), t.getPontuacaoMaxima(),
+                t.getMateria(), t.getAssunto(), t.getTitulo(), t.getLimiteLinhas(), t.getLinhasMinimas(),
+                t.getPontuacaoMaxima(),
                 enviadas.size(), melhor, rascunho);
     }
 
@@ -419,7 +420,7 @@ public class DiscursivaService {
         List<NotaView> notasView = r.getId() == null ? List.of()
                 : notas.findByRespostaId(r.getId()).stream()
                         .map(n -> new NotaView(n.getCriterioId(), n.getNota())).toList();
-        return new RespostaView(resumoResposta(r, tema), r.getTexto(), tema.getLimiteLinhas(), notasView,
+        return new RespostaView(resumoResposta(r, tema), r.getTexto(), tema.getLimiteLinhas(), tema.getLinhasMinimas(), notasView,
                 r.getCorrecaoIa(), r.getCorrecaoIaEm(), comEspelho ? espelho(tema) : null);
     }
 
