@@ -2,5 +2,16 @@
  {
   "id": "e23804",
   "explicacao": "O art. 252 da UNCLOS prevê consentimento tácito: o Estado pesquisador pode iniciar o projeto seis meses após ter prestado as informações, salvo se, dentro de quatro meses do seu recebimento, o Estado costeiro tiver recusado o consentimento, apontado inexatidões ou pedido informação complementar, ou houver obrigações pendentes de projeto anterior."
+ },
+ {
+  "id": "e22557",
+  "alt": {
+   "3": "confissão da infração e cooperação efetiva, plena e permanente na apuração, cessando o envolvimento no ilícito"
+  },
+  "explicacao": "Lei 13.506/2017, art. 30: o acordo administrativo exige que o proponente confesse a infração, coopere plena e permanentemente com a apuração e cesse o envolvimento no ilícito. Não se trata de confissão de crime com renúncia à defesa, nem depende do Congresso ou extingue processos penais."
+ },
+ {
+  "id": "e16947",
+  "explicacao": "No CDC com alienação fiduciária, o veículo é registrado em nome do comprador, com anotação do gravame; o credor detém a propriedade fiduciária (resolúvel) até a quitação e o devedor, a posse direta (CC, art. 1.361). No leasing, a arrendadora é dona do bem até a opção de compra."
  }
 ]

@@ -3815,6 +3815,30 @@
   "explicacao": "O art. 252 da UNCLOS prevê consentimento tácito: o Estado pesquisador pode iniciar o projeto seis meses após ter prestado as informações, salvo se, dentro de quatro meses do seu recebimento, o Estado costeiro tiver recusado o consentimento, apontado inexatidões ou pedido informação complementar, ou houver obrigações pendentes de projeto anterior."
  },
  {
+  "hash": "03c37a23fdd00f539177a811d3870798",
+  "alternativas": [
+   "confissão irrevogável de crime e renúncia ao direito de defesa em qualquer processo judicial futuro",
+   "autorização prévia do Congresso Nacional para cada acordo celebrado com instituição financeira",
+   "pagamento de multa em valor sempre superior ao máximo aplicável ao processo sancionador instaurado",
+   "confissão da infração e cooperação efetiva, plena e permanente na apuração, cessando o envolvimento no ilícito",
+   "extinção automática de processos penais relacionados aos mesmos fatos investigados pelo Banco Central"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 13.506/2017, art. 30: o acordo administrativo exige que o proponente confesse a infração, coopere plena e permanentemente com a apuração e cesse o envolvimento no ilícito. Não se trata de confissão de crime com renúncia à defesa, nem depende do Congresso ou extingue processos penais."
+ },
+ {
+  "hash": "189f89a1c175f57e96953078555f7d41",
+  "alternativas": [
+   "o bem permanece em nome da instituição financeira arrendadora durante todo o contrato, sendo transferido ao cliente apenas após o exercício da opção de compra.",
+   "o bem é registrado em nome do comprador desde o início, gravado com alienação fiduciária em favor do credor até a quitação.",
+   "não há qualquer garantia sobre o veículo, respondendo o devedor apenas com seu patrimônio geral em caso de inadimplemento das parcelas do financiamento.",
+   "o comprador fica proibido de utilizar o veículo até a quitação integral, devendo mantê-lo depositado em pátio credenciado pela instituição financeira credora.",
+   "a propriedade é compartilhada entre comprador e banco em condomínio, cabendo a cada um fração ideal proporcional ao valor já pago e ao saldo devedor restante."
+  ],
+  "correta": 1,
+  "explicacao": "No CDC com alienação fiduciária, o veículo é registrado em nome do comprador, com anotação do gravame; o credor detém a propriedade fiduciária (resolúvel) até a quitação e o devedor, a posse direta (CC, art. 1.361). No leasing, a arrendadora é dona do bem até a opção de compra."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
