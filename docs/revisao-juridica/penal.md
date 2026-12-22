@@ -4,35 +4,47 @@ Data: 21/12/2026. Escopo: questões autorais novas do `seed-extra.json` (índice
 
 ## Ação pendente para quem for integrar
 
-`tools/revisoes.mjs` lê só `desativar.json`. As 7 questões de `backend/revisoes/desativar-jur-penal.json` **ainda estão no ar**: é preciso juntar os ids ao `desativar.json` e rodar `node tools/revisoes.mjs montar`. O total "desativadas" que o script imprime não as inclui.
+`tools/revisoes.mjs` lê só `desativar.json`. As 11 questões de `backend/revisoes/desativar-jur-penal.json` **ainda estão no ar**: é preciso juntar os ids ao `desativar.json` e rodar `node tools/revisoes.mjs montar`. O total "desativadas" que o script imprime não as inclui.
 
 ## Totais
 
-| Matéria | Novas ativas | Filtradas (citam número ou artigo) | Lidas | Corrigidas | A desativar |
+| Matéria | Novas ativas | Lidas | Não lidas | Corrigidas | A desativar |
 |---|---|---|---|---|---|
-| Criminalística | 495 | 62 | 62 | 1 | 0 |
-| Direito Penal Militar | 541 | 429 | cerca de 400 (contagem aproximada) | 7 | 0 |
-| Direito Processual Penal Militar | 508 | 395 | 395 | 3 | 2 |
-| Legislação de Trânsito | 564 | 430 | 430 | 22 | 4 |
-| Medicina Legal | 776 | 134 | 134 | 3 | 1 |
-| Direitos Humanos | 360 | 215 | 215 | 2 | 0 |
-| Legislação Penal Especial | 280 | 278 | 278 | 3 | 0 |
-| Direito da Criança e do Adolescente | 99 | 99 | 99 | 0 | 0 |
+| Criminalística | 495 | 62 | 433 | 1 | 0 |
+| Direito Penal Militar | 541 | 541 | 0 | 18 | 4 |
+| Direito Processual Penal Militar | 508 | 508 | 0 | 7 | 2 |
+| Legislação de Trânsito | 564 | 564 | 0 | 24 | 4 |
+| Medicina Legal | 776 | 134 | 642 | 3 | 1 |
+| Direitos Humanos | 360 | 360 | 0 | 2 | 0 |
+| Legislação Penal Especial | 280 | 280 | 0 | 3 | 0 |
+| Direito da Criança e do Adolescente | 99 | 99 | 0 | 0 | 0 |
 | Direito Penal e Direito Processual Penal | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **3623** | **2042** | aprox. 2013 | **41** | **7** |
+| **Total** | **3623** | **2548** | **1075** | **58** | **11** |
 
 ## Como foi revisado, e o limite disso
 
-- **Não é uma revisão integral.** Das 3623 questões, o filtro (número, artigo, súmula, inciso ou parágrafo no fundamento, no enunciado ou na alternativa correta) separou 2042. As outras 1581, conceituais, **não foram revisadas**.
-- Nas filtradas, a leitura foi resumida: fundamento (em parte dos lotes), começo do enunciado e a alternativa marcada como correta. **Alternativas erradas e explicação só foram lidas nas questões que levantaram suspeita.** Pode haver distrator que também esteja certo.
-- Nem tudo que foi lido foi conferido em fonte oficial. Boa parte foi avaliada pelo conhecimento do texto legal, sobretudo em Legislação Penal Especial (Leis 11.343, 10.826, 12.850, 9.455, 9.099, 9.296, 11.340), Direitos Humanos (tratados, leis e precedentes do STF/STJ), Medicina Legal e Criminalística. Várias dessas leis foram alteradas em 2025 e 2026 e **não foram varridas**.
-- Direito Penal Militar: cerca de 400 das filtradas foram lidas antes de uma interrupção da sessão; não dá para listar com segurança quais ficaram de fora.
-- ECA: os prazos (arts. 108, 121, 122 e 183) foram mantidos porque a varredura das alterações de 2025 e 2026 no Planalto não mostrou mudança neles, não porque os artigos foram relidos um a um.
-- Questões de prova (Cebraspe e outras) foram tratadas como tendo gabarito oficial.
+"Lida" não quer dizer "conferida na fonte".
+
+**Só lido** (avaliado pela leitura, com o texto legal aberto só onde houve dúvida):
+
+- Direito Penal Militar: as 541, com enunciado e as cinco alternativas, **cortados em cerca de 70 a 200 caracteres**; explicação só nas suspeitas.
+- Conceituais de DPPM, Trânsito, Direitos Humanos e Legislação Penal Especial (394): enunciado cortado, alternativa correta inteira ou quase e o começo das erradas.
+- Filtradas (as que citam número ou artigo) de DPPM, Trânsito, Direitos Humanos, Legislação Penal Especial, ECA, Medicina Legal e Criminalística: fundamento em parte dos lotes, começo do enunciado e a alternativa correta. **As erradas não foram lidas**, salvo suspeita: pode haver distrator também certo. É o principal ponto em aberto.
+
+**Não lidas (1.075):** as conceituais de Medicina Legal (642) e Criminalística (433). O pedido inicial limitava essas duas matérias à parte que cita lei; ninguém as leu nesta revisão.
+
+**Conferido na fonte:** os dispositivos da coluna "fonte" das correções (salvo onde há ressalva) e os pontos abaixo.
+
+- CPM: arts. citados nas correções e, por amostragem, as penas de vários tipos após a Lei 14.688/2023.
+- Alterações de 2025 e 2026 no Planalto: Leis 11.343, 10.826, 12.850, 9.455, 9.099, 9.296, 11.340, 8.072 e LEP. As buscas por questões afetadas não acharam desatualização além das já corrigidas. 9.099 e 9.296 não mudaram nesses anos.
+- CP art. 322: **continua em vigor** (a Lei 13.869/2019 não o revogou). A correção anterior do e21669 estava errada e foi retirada.
+- **Súmulas do STJ (38, 536, 542, 588, 589): não conferidas.** O site do STJ exige verificação anti-robô; ficaram de memória.
+- ECA: os prazos (arts. 108, 121, 122 e 183) passaram pela varredura das alterações de 2025 e 2026, sem releitura artigo a artigo.
+- Questões de prova (Cebraspe e outras) foram tratadas como tendo gabarito oficial, salvo o e14104, superado por lei.
 
 ## Fontes consultadas (texto compilado do Planalto)
 
-CPM (DL 1.001), CPPM (DL 1.002), Lei 8.457, Lei 8.072, LEP (arts. 9º-A e 112), Código Penal (arts. 83, 121-A, 311), CTB, ECA e Lei 15.142/2025. A nota sobre a Lei 14.994/2024 vem do próprio texto do CP. A revogação do art. 322 do CP pela Lei 13.869/2019 (e21669) e as súmulas do STJ citadas foram de memória.
+CPM (DL 1.001), CPPM (DL 1.002), Lei 8.457, Leis 8.072, 9.099, 9.296, 9.455, 10.826, 11.340, 11.343, 12.850 (alterações recentes), LEP, Código Penal, CTB, ECA e Lei 15.142/2025.
 
 ## Correções (`backend/revisoes/rev-jur-penal-01.json`)
 
@@ -42,7 +54,6 @@ Nenhum gabarito nem ordem de alternativas mudou.
 |---|---|---|---|---|
 | e13687 | Direito Penal Militar | alternativa A e explicação | O art. 55 do CPM, com a redação da Lei nº 14.688/2023, enumera como penas principais a morte (só em guerra declarada, CF, art. 5º, XLVII, a), a reclusão, a detenção, a prisão e o impedimento. As antigas alíneas f e g (suspensão do exercício do posto, graduação, cargo ou função, e reforma) foram revogadas, e demissão e exclusão nunca foram penas principais. As penas do Código Penal comum (multa, restritivas de direitos) não são penas principais do CPM, e advertência e repreensão são sanções disciplinares. | CPM art. 55 (Planalto, compilado) |
 | e19414 | Direito Penal Militar | alternativa E e explicação | CF, art. 125, §§ 4º e 5º: à Justiça Militar estadual compete julgar os policiais e bombeiros militares nos crimes militares definidos em lei e as ações judiciais contra atos disciplinares. O juiz de direito do juízo militar julga, singularmente, os crimes militares cometidos contra civis e essas ações; os demais crimes militares são julgados pelo Conselho de Justiça, sob a presidência do juiz de direito. Civil não é julgado na Justiça Militar estadual, e os crimes dolosos contra a vida de civil cometidos por militar estadual vão ao Tribunal do Júri. | CF art. 125 §§ 4º e 5º |
-| e21669 | Direito Penal Militar | alternativa A e explicação | A violência arbitrária (CP, art. 322) foi revogada pela Lei nº 13.869/2019 (Lei de Abuso de Autoridade, art. 44), que passou a tipificar a conduta, por exemplo no art. 13 (constranger preso, mediante violência ou grave ameaça) e no art. 15-A, sem prejuízo da pena da lesão. Pode ser crime militar por extensão se presentes as condições do art. 9º, II, do CPM (Lei nº 13.491/2017). Não há exercício regular de direito nem legítima defesa sem agressão injusta, o desacato tem outro objeto e a pessoa presa pode ser vítima. | Lei 13.869/2019 art. 44 revoga CP art. 322 |
 | e22716 | Direito Penal Militar | alternativa D e explicação | O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento; a suspensão do exercício do posto, graduação, cargo ou função e a reforma (antigas alíneas f e g) foram revogadas. Não se resume ao CP comum, a sanções disciplinares, multa/serviço comunitário ou exílio/trabalhos forçados. | CPM art. 55 |
 | e22723 | Direito Penal Militar | alternativa A e explicação | CPM, art. 102: a condenação da praça a pena privativa de liberdade superior a dois anos importa sua exclusão das Forças Armadas. A Constituição (art. 142, § 3º, VI e VII) trata do oficial, que só perde o posto e a patente se julgado indigno ou incompatível por tribunal militar; para a praça a exclusão decorre da lei penal militar. Não mantém direitos, não é promovida, não vai à reserva integral nem só suspende 30 dias. | CPM art. 102; CF art. 142 §3º VI-VII |
 | e21657 | Direito Penal Militar | só explicação | A Lei nº 14.688/2023 acrescentou ao art. 121 do CPM o parágrafo único: será admitida ação privada se a ação pública não for intentada no prazo legal. O CPM e o CPPM não fixam o prazo da queixa subsidiária; aplica-se, por analogia (CPPM, art. 3º, a), o prazo de seis meses do CPP (art. 38), contado do dia em que se esgotou o prazo para o Ministério Público oferecer a denúncia. Não corre da data do fato enquanto o MP tem prazo, não é de um ano nem de trinta dias e está sujeita à decadência e à prescrição. | CPM art. 121 p.u.; CPP art. 38 |
@@ -81,6 +92,24 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e29711 | Direitos Humanos | só explicação | Na ADC 41, o STF julgou constitucional a reserva de vagas da Lei nº 12.990/2014 e admitiu a heteroidentificação como complemento da autodeclaração, com respeito à dignidade e ao contraditório. Atenção: a Lei nº 12.990/2014 foi revogada pela Lei nº 15.142/2025, que passou a reservar 30% das vagas a pessoas pretas e pardas, indígenas e quilombolas. | Lei 15.142/2025 (Planalto) |
 | e16437 | Legislação de Trânsito | alternativa C e explicação | Código Penal, art. 311 (redação da Lei nº 14.562/2023): adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização, é crime punido com reclusão, de três a seis anos, e multa. O art. 311 do CTB trata de outra conduta: trafegar em velocidade incompatível com a segurança. | CP art. 311 e CTB art. 311 (Planalto) |
 | e30220 | Legislação Penal Especial | só explicação | A identificação do perfil genético é feita por extração de DNA, por técnica adequada e indolor, com armazenamento em banco sigiloso. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado (antes, o critério era a natureza do crime, como o doloso com violência grave contra a pessoa). | LEP art. 9º-A (Planalto) |
+| e15957 | Direito Penal Militar | alternativa C e explicação | O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento. A suspensão do exercício do posto e a reforma (antigas alíneas f e g) foram revogadas. Perda do posto, exclusão das Forças Armadas e suspensão dos direitos políticos são penas acessórias (art. 98). | CPM art. 55 |
+| e27027 | Direito Penal Militar | alternativa D e explicação | O art. 55 do CPM, na redação da Lei nº 14.688/2023, lista como penas principais a morte, a reclusão, a detenção, a prisão e o impedimento (a suspensão do exercício do posto e a reforma foram revogadas). A perda de posto e patente é pena acessória (art. 98). | CPM art. 55 |
+| e21649 | Direito Penal Militar | só explicação | As penas principais do CPM são morte, reclusão, detenção, prisão e impedimento (art. 55, na redação da Lei nº 14.688/2023, que revogou a suspensão do exercício do posto e a reforma). Não há penas restritivas de direitos nem multa como pena principal autônoma, e o impedimento não foi revogado. | CPM art. 55 |
+| e17139 | Direito Penal Militar | alternativa D e explicação | O art. 98 do CPM lista as penas acessórias, entre elas a exclusão das Forças Armadas, a perda de posto e patente, a indignidade para o oficialato e a suspensão dos direitos políticos. Não há prisão perpétua, trabalho forçado, banimento nem confisco geral. | CPM art. 98 |
+| e17142 | Direito Penal Militar | alternativa B e explicação | CPM, art. 180: evadir-se, ou tentar evadir-se, o preso ou internado usando violência contra a pessoa, com pena de detenção de um a dois anos, além da correspondente à violência. A fuga de preso do art. 178 é outra figura, a de quem promove ou facilita a fuga. | CPM arts. 178 e 180 |
+| e17124 | Direito Penal Militar | alternativa D e explicação | CPM, art. 35: se o agente supõe lícito o fato por ignorância ou erro de interpretação da lei, escusáveis, a pena pode ser atenuada ou substituída por outra menos grave, salvo em crime que atente contra o dever militar. Diferente do art. 21 do Código Penal, não há isenção de pena. | CPM art. 35 |
+| e21646 | Direito Penal Militar | alternativa C e explicação | CPM, art. 35: o erro de direito escusável permite atenuar a pena ou substituí-la por outra menos grave, salvo em crime que atente contra o dever militar. O CPM não isenta de pena, ao contrário do art. 21 do Código Penal comum. | CPM art. 35 |
+| e17147 | Direito Penal Militar | alternativa B e explicação | CPM, art. 303: apropriar-se de dinheiro, valor ou bem móvel, público ou particular, de que tem a posse ou detenção em razão do cargo ou comissão é peculato, com pena de reclusão de três a quinze anos. Não há subtração, violência nem fraude. | CPM art. 303 |
+| e18283 | Direito Penal Militar | alternativa C e explicação | CPM, art. 125, VII, na redação da Lei nº 14.688/2023: a prescrição ocorre em três anos se o máximo da pena é inferior a um ano. Se o máximo for igual a um ano, o prazo é de quatro anos (inciso VI). | CPM art. 125 |
+| e21663 | Direito Penal Militar | alternativa E e explicação | CPM, art. 242, § 3º: se, para praticar o roubo ou assegurar a impunidade ou a detenção da coisa, o agente ocasiona dolosamente a morte de alguém, a pena é de reclusão de quinze a trinta anos, ainda que a lesão patrimonial não se consume. O próprio CPM prevê a figura. | CPM art. 242, § 3º |
+| e21632 | Direito Penal Militar | alternativa D e explicação | CPM, art. 279: dirigir veículo motorizado, sob administração militar, na via pública, em estado de embriaguez, com detenção de três meses a um ano. A norma militar especial alcança a viatura oficial, além da repercussão disciplinar. | CPM art. 279 |
+| e21675 | Direito Penal Militar | alternativa B e explicação | CPM, art. 297: deixar o médico militar, no exercício da função, de denunciar à autoridade pública doença cuja notificação é compulsória, com detenção de seis meses a dois anos. O CPM tem tipo próprio, semelhante ao art. 269 do Código Penal. | CPM art. 297 |
+| e21686 | Direito Processual Penal Militar | alternativa C e explicação | CPPM, art. 516, q: cabe recurso em sentido estrito da decisão que não receber a apelação ou recurso. O CPPM não prevê carta testemunhável. A apelação ataca sentença, o agravo de instrumento é do processo civil e os embargos de declaração só esclarecem a decisão. | CPPM art. 516, q |
+| e21692 | Direito Processual Penal Militar | alternativa D e explicação | CPPM, art. 268: a menagem concedida em residência ou cidade não é levada em conta no cumprimento da pena. Não é verdade, portanto, que todo tempo de menagem se compute, nem que a regra dependa do posto do condenado. | CPPM art. 268 |
+| e14771 | Direito Processual Penal Militar | alternativa A e explicação | CPPM, art. 65: o assistente pode propor meios de prova, requerer perguntas às testemunhas, apresentar quesitos, juntar documentos, arrazoar os recursos do Ministério Público e participar do debate oral. O § 1º veda que ele interponha recursos, salvo contra o despacho que indeferir a assistência. | CPPM art. 65 |
+| e14786 | Direito Processual Penal Militar | alternativa D e explicação | CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação. | CPPM art. 516 |
+| e23995 | Legislação de Trânsito | alternativa A e explicação | CTB, art. 181, VIII: estacionar ao lado ou sobre canteiro central é infração grave, punida com multa, com a medida administrativa de remoção do veículo. Não é infração gravíssima nem leve, e não há exceção para fins de semana. | CTB art. 181, VIII |
+| e15241 | Legislação de Trânsito | alternativa A e explicação | A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e não admite equipamento escondido. Não é preciso placa avisando que há radar. O medidor passa por aferição metrológica. | Res. CONTRAN 798/2020 (só resumo de busca; texto oficial não aberto) |
 
 ## A desativar (`backend/revisoes/desativar-jur-penal.json`)
 
@@ -93,12 +122,17 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e22068 | Legislação de Trânsito | Gabarito errado: ciclomotor sem capacete é o art. 244, I (gravíssima, com suspensão), alternativa D; a marcada (B, grave, art. 248) está errada. |
 | e24109 | Medicina Legal | Gabarito errado: o art. 158-A do CPP define a cadeia de custódia como na alternativa B; a marcada (E, sigilo da identidade do perito) é falsa. |
 | e27217 | Legislação de Trânsito | Redação anterior à Lei 14.071/2020: capacete sem viseira ou óculos é hoje o art. 244, X (infração média), e sem capacete é o art. 244, I (gravíssima). O enunciado admite B e E. |
+| e15959 | Direito Penal Militar | a pergunta trata da reforma como pena principal do CPM, revogada pela Lei nº 14.688/2023 (art. 55, g) |
+| e22720 | Direito Penal Militar | a pergunta trata da pena de suspensão do exercício do posto, revogada pela Lei nº 14.688/2023 (art. 55, f) |
+| e22721 | Direito Penal Militar | a pergunta trata da reforma como pena principal do CPM, revogada pela Lei nº 14.688/2023 (art. 55, g) |
+| e14104 | Direito Penal Militar | prova de 2022 superada: o art. 174 do CPM passou a cominar detenção de um a dois anos (e a pena de suspensão do posto foi revogada) pela Lei nº 14.688/2023 |
 
 ## O que a revisão não consegue corrigir
 
 O arquivo de revisão não altera `fundamento` nem enunciado.
 
-- **Fundamento que continua citando artigo errado:** e16437 (CTB 311; é CP 311), e18705 (CTB 199), e19852 (244, IV, revogado), e22039 (182, VI; é XI), e22043 (188; é 193), e22059 (230, X; é XVIII), e22060 (230, XX; é 180), e22073 (251; é 247), e29719 (121, § 2º, VI; é 121-A).
+- **Fundamento que continua citando artigo errado:** e16437 (CTB 311; é CP 311), e18705 (CTB 199), e19852 (244, IV, revogado), e22039 (182, VI; é XI), e22043 (188; é 193), e22059 (230, X; é XVIII), e22060 (230, XX; é 180), e22073 (251; é 247), e29719 (121, § 2º, VI; é 121-A), e21632 (CTB 306; é CPM 279), e21663 (CP 157; é CPM 242), e21675 (CP 269; é CPM 297).
 - **Enunciado com premissa desatualizada (gabarito segue identificável):** e29719 (feminicídio como qualificadora), e29711 (cita a Lei 12.990, revogada), e29215 e e30220 (perfil genético pelo critério antigo), e27218 (criança menor de sete anos). Vale reescrever ou desativar.
 - **Imprecisão mantida:** e14346 e e19954 dizem que o assistente técnico acompanha o exame; pelo CPP, art. 159, § 4º, ele atua após a admissão pelo juiz e a conclusão dos exames.
+- **Não verificado, mantido:** e20622 (efeito dos embargos de declaração sobre o prazo no STM), e14749 (enunciado amplia o tipo do art. 151 do CPM), e21669 (o CPM tem tipo próprio no art. 333, restrito a repartição ou estabelecimento militar), e23116 (placa azul é do modelo antigo).
 - **Relacionada, não alterada:** e25521 descreve o critério original da Lei 12.654/2012 para coleta de DNA, hoje substituído pelo art. 9º-A na redação da Lei 15.295/2025.
