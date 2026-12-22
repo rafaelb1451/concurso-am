@@ -22,9 +22,9 @@ nunca foram alterados.
 | Legislação Educacional | 458 | 192 | 266 |
 | Legislação do SUS | 518 | 197 | 321 |
 | Ética Profissional | 497 | 121 | 376 |
-| Controle Interno e Auditoria | 239 | 59 | 180 |
+| Controle Interno e Auditoria | 239 | 239 | 0 |
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **1.883** | **2.477** |
+| **Total** | **4.360** | **2.063** | **2.297** |
 
 "Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
 alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
@@ -34,6 +34,9 @@ questões cujo enunciado ou alternativa correta traz número, prazo, percentual,
 número de lei/EC/decreto/resolução. Também foram checados à parte os pontos de maior risco de desatualização
 (EC 103/2019, EC 108/2020, EC 112/2021, EC 126/2022, EC 132/2023, LC 200/2023, Lei 14.230/2021, Lei 14.945/2024,
 LC 187/2021, Lei 15.230/2025).
+
+**Segunda passada ("só lido"):** Controle Interno e Auditoria foi completada com enunciado, alternativa correta e o começo
+de cada distrator (40–55 caracteres), contra conhecimento próprio, sem fonte: 180 questões, nenhum erro encontrado.
 
 ## 2. O que foi conferido contra fonte
 
