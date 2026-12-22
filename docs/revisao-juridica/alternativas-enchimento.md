@@ -33,3 +33,13 @@ quase sempre só para tirar a mesma frase.
 - Em cerca de metade das questões corrigidas a alternativa certa é a mais longa, quase sempre por até 15%. No banco autoral todo
   isso acontece em cerca de 22% das questões, perto do acaso (20%).
 - Muitas explicações terminam com frase genérica ("razão pela qual devem ser afastadas"); não foram alteradas.
+
+## Segunda rodada: 326 questões da outra reescrita (22/12/2026)
+
+A branch `claude/charming-noether-7990b7` alterou 326 questões que a primeira rodada não tocou. Todas foram lidas:
+
+- 322 mudaram (362 alternativas, nenhuma correta). A maior parte só perdeu "em qualquer hipótese" e variantes.
+- 48 textos daquela versão foram reescritos aqui: frase truncada ou repetida, vírgula faltando ou correta longa demais.
+- Oito alternativas ficaram como estavam, porque sem o "em qualquer caso" passariam a ser defensáveis
+  (e13985 A e C, e18308 E, e19543 E, e24106 E, e26109 E, e27944 C, e28312 A).
+- Fonte: `rev-jur-zzzz-enchimento-02.json`. O commit `8f18335` não deve ser juntado à `main`.

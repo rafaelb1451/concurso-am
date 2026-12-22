@@ -3938,7 +3938,7 @@
  {
   "hash": "fb52f7f8425693eb6551fc7cee40df7e",
   "alternativas": [
-   "crimes militares praticados por civis contra instituições militares estaduais em qualquer hipótese",
+   "crimes militares praticados por civis contra instituições militares estaduais",
    "crimes dolosos contra a vida de civil praticados por policial militar, sempre sem júri",
    "ações penais contra militares das Forças Armadas lotados no território do estado",
    "infrações de trânsito cometidas por policiais militares durante o serviço de patrulhamento",
@@ -4508,7 +4508,7 @@
  {
   "hash": "a873ac843c6f8a39383fc203465af246",
   "alternativas": [
-   "nenhum crime, porque militar em serviço está imune às normas de trânsito em qualquer circunstância.",
+   "nenhum crime, porque militar em serviço está imune às normas de trânsito.",
    "apenas embriaguez em serviço do CPM, sendo vedada qualquer outra tipificação penal do mesmo fato.",
    "homicídio culposo consumado, ainda que não tenha ocorrido morte nem lesão de qualquer pessoa.",
    "embriaguez ao volante do art. 279 do CPM (veículo sob administração militar).",
@@ -4693,7 +4693,7 @@
  {
   "hash": "331b5b99f24d2eb66ea5de89c75506d8",
   "alternativas": [
-   "coloração do pelo, pois apenas pelos humanos apresentam pigmentação natural visível ao microscópio óptico, como se observa habitualmente na prática pericial forense brasileira.",
+   "coloração do pelo, pois apenas pelos humanos apresentam pigmentação natural visível ao microscópio óptico.",
    "comprimento do fio, uma vez que pelos animais são sempre mais curtos que os pelos humanos examinados.",
    "presença de raiz, existente somente nos pelos humanos arrancados, e ausente nos pelos de origem animal.",
    "relação entre medula e córtex, sendo a medula em regra larga no animal e fina, fragmentada ou ausente no homem.",
@@ -5191,7 +5191,7 @@
  {
   "hash": "2a66b44882e25f3414e625a2c593b000",
   "alternativas": [
-   "recurso ordinário ao Supremo Tribunal Federal, no prazo de 15 dias, em qualquer caso",
+   "recurso ordinário ao Supremo Tribunal Federal, no prazo de 15 dias",
    "agravo de instrumento ao Tribunal Regional Federal da respectiva região militar",
    "correição parcial ao comandante da unidade, no prazo de 48 horas da sentença",
    "embargos de declaração apenas, sendo vedado reexame de matéria fática em grau recursal",
@@ -5509,7 +5509,7 @@
   "alternativas": [
    "transportar qualquer paciente, ainda que em deslocamento programado e sem urgência",
    "estiver em efetiva prestação de serviço de urgência, com os dispositivos de alarme acionados",
-   "retornar vazia à base após o atendimento, para chegar mais rápido ao próximo plantão em qualquer hipótese",
+   "retornar vazia à base após o atendimento, para chegar mais rápido ao próximo plantão",
    "circular em horário de pico, independentemente da natureza do atendimento realizado",
    "for conduzida por motorista uniformizado, mesmo em deslocamento administrativo comum"
   ],
@@ -5773,7 +5773,7 @@
   "hash": "1932e9710725caa14daff547be7269f6",
   "alternativas": [
    "risco concreto e efetivo de morte decorrente da lesão, e não mera possibilidade abstrata ou teórica.",
-   "que a vítima permaneceu internada em unidade de terapia intensiva por mais de trinta dias, em qualquer circunstância.",
+   "que a vítima permaneceu internada em unidade de terapia intensiva por mais de trinta dias, qualquer que fosse o motivo.",
    "que o instrumento utilizado era capaz, em tese, de produzir a morte de qualquer pessoa.",
    "que a vítima relatou ter temido pela própria vida durante a agressão sofrida.",
    "que houve necessidade de cirurgia de emergência, ainda que sem risco vital documentado."
@@ -5871,7 +5871,7 @@
  {
   "hash": "eafdfa1f59d23a813c3dc4c8b58102c6",
   "alternativas": [
-   "substitui o depoimento da vítima, dispensando sua oitiva em juízo em qualquer hipótese.",
+   "substitui o depoimento da vítima, dispensando sua oitiva em juízo.",
    "autoriza o perito a decretar medidas protetivas de urgência em favor da vítima examinada.",
    "registra objetivamente naturezas, localizações e idades prováveis das lesões, subsidiando medidas protetivas e a persecução penal.",
    "só tem valor probatório se a vítima apresentar boletim de ocorrência lavrado pela autoridade policial antes de se submeter ao exame pericial.",
@@ -5927,7 +5927,7 @@
   "hash": "87d9d8dd5e632a7cb8b00c624a442f68",
   "alternativas": [
    "só se firma após investigação completa — necropsia, exame do local e história clínica — sem causa explicada para a morte.",
-   "se confirma pela simples ausência de lesões externas no corpo do lactente encontrado morto, em qualquer circunstância.",
+   "se confirma pela simples ausência de lesões externas no corpo do lactente encontrado morto, dispensada a necropsia.",
    "dispensa necropsia, bastando o relato dos pais sobre o sono da criança na noite anterior.",
    "corresponde a qualquer morte de criança menor de cinco anos ocorrida durante o sono.",
    "é sinônimo de sufocação acidental por compartilhamento de cama com os pais ou cuidadores."
@@ -5940,7 +5940,7 @@
    "é achado banal e esperado em lactentes, que se machucam com frequência ao rolar no berço",
    "só tem relevância se houver fratura associada, devendo ser ignorado isoladamente pelo médico",
    "é sinal de alerta importante para maus-tratos, pois hematomas nessa idade e localização são incomuns acidentais",
-   "indica doença hematológica com certeza, dispensando qualquer comunicação aos órgãos de proteção em qualquer hipótese",
+   "indica doença hematológica com certeza, dispensando exames complementares e qualquer comunicação aos órgãos de proteção",
    "ocorre tipicamente por pressão do travesseiro durante o sono prolongado do lactente"
   ],
   "correta": 2
@@ -6286,7 +6286,7 @@
   "hash": "c9f883af9f47da7873831fc1f399988a",
   "alternativas": [
    "data do pedido de registro de candidatura do interessado.",
-   "data do primeiro turno da eleição, em qualquer hipótese.",
+   "data do primeiro turno da eleição.",
    "data da posse, salvo quando lei fixar data diversa.",
    "data da realização da convenção partidária que o escolheu.",
    "data da diplomação pela Justiça Eleitoral competente."
@@ -7183,7 +7183,7 @@
    "todo efeito possui uma causa, que o antecede no tempo.",
    "tudo o que existe tem uma razão suficiente para existir.",
    "uma proposição não pode ser verdadeira e falsa ao mesmo tempo e sob o mesmo aspecto.",
-   "toda coisa é idêntica a si mesma, em qualquer circunstância."
+   "toda coisa é idêntica a si mesma."
   ],
   "correta": 3,
   "explicacao": "A não contradição é um dos princípios do pensamento, junto da identidade e do terceiro excluído. A frase de que toda proposição é verdadeira ou falsa descreve o terceiro excluído; a da razão suficiente é o princípio de Leibniz."
@@ -7253,7 +7253,7 @@
   "hash": "52b199e89a84fdab5db106847cff8abd",
   "alternativas": [
    "Decreto nº 6.214, de 2007, que regulamenta exclusivamente o benefício de prestação continuada assistencial",
-   "Lei nº 8.742, de 1993, em capítulo próprio sobre centros de referência especializados para população de rua, de acordo com o regime jurídico previsto para casos semelhantes ao narrado",
+   "Lei nº 8.742, de 1993, em capítulo próprio sobre centros de referência especializados para população de rua",
    "Decreto nº 11.016, de 2022, que disciplina o Cadastro Único de programas sociais do governo federal atual",
    "Decreto nº 7.053, de 2009, que criou também comitê intersetorial de acompanhamento e monitoramento nacional",
    "Lei nº 10.741, de 2003, que instituiu o estatuto da pessoa idosa e suas medidas de proteção integral"
@@ -7474,7 +7474,7 @@
  {
   "hash": "1368122a05116780c836279763c8b114",
   "alternativas": [
-   "contravenção penal praticada contra o segurado, em qualquer circunstância.",
+   "contravenção penal praticada contra o segurado.",
    "crime culposo de que tenha resultado a morte do segurado.",
    "homicídio doloso, ou tentativa, contra o segurado, ressalvados incapazes e inimputáveis.",
    "crime de lesão corporal praticado contra o segurado, ainda que sem resultado morte.",
@@ -8005,7 +8005,7 @@
   "hash": "3b4f380644c2eb9ca1c5cec0aca18ee9",
   "alternativas": [
    "facilitar o afretamento de embarcações e ampliar a oferta de transporte marítimo entre portos brasileiros",
-   "reservar a navegação entre portos nacionais a embarcações construídas no país, vedando o afretamento de navios estrangeiros em qualquer hipótese.",
+   "reservar a navegação entre portos nacionais a embarcações construídas no país, vedando o afretamento de navios estrangeiros.",
    "criar uma companhia estatal de navegação com exclusividade sobre o transporte de contêineres entre os portos do litoral e os das vias fluviais.",
    "elevar as taxas portuárias da cabotagem para financiar a duplicação de rodovias litorâneas paralelas às principais rotas marítimas do país.",
    "liberar o transporte costeiro de qualquer autorização, registro ou fiscalização da agência reguladora, inclusive quanto às normas de segurança."
@@ -8598,7 +8598,7 @@
   "alternativas": [
    "apenas a cortesia entre colegas de farda, sem dever jurídico de comunicação de irregularidades ao comando.",
    "exclusivamente a liberdade de expressão do militar, que pode silenciar sobre crimes graves de que saiba.",
-   "somente o sigilo profissional absoluto, vedada comunicação de crimes a superiores em qualquer hipótese.",
+   "somente o sigilo profissional absoluto, vedada comunicação de crimes a superiores.",
    "unicamente a economia de recursos, por evitar instauração de procedimentos administrativos na unidade.",
    "a lealdade, a disciplina e o dever de comunicação hierárquica de fatos relevantes à instituição militar."
   ],
@@ -8881,7 +8881,7 @@
  {
   "hash": "b107b6ab5914b49e5bb58701cc481f52",
   "alternativas": [
-   "é mera circunstância atenuante genérica, mantida integralmente a culpabilidade do militar coagido em qualquer situação.",
+   "é mera circunstância atenuante genérica, mantida integralmente a culpabilidade do militar coagido.",
    "configura estado de necessidade justificante do coator, que fica isento por ter agido para obter documento de interesse pessoal.",
    "só produz efeitos se exercida por superior hierárquico, sendo irrelevante a coação praticada por civil ou por inferior militar.",
    "transforma o fato em transgressão disciplinar, afastando a competência da Justiça Militar para julgar o autor da coação.",
@@ -9582,7 +9582,7 @@
    "assegurar a reparação do dano, atingindo bens adquiridos com os proventos da infração penal, nas hipóteses legais.",
    "punir antecipadamente o acusado com perda definitiva de todo o patrimônio, antes de sentença condenatória transitada em julgado.",
    "garantir o pagamento de dívidas civis particulares do acusado, sem relação com o crime militar investigado ou processado.",
-   "impedir o acusado de exercer defesa técnica, bloqueando recursos para contratação de advogado em qualquer hipótese.",
+   "impedir o acusado de exercer defesa técnica, bloqueando recursos para contratação de advogado.",
    "transferir bens do acusado ao comandante da unidade, como compensação administrativa pelo prejuízo à disciplina militar."
   ],
   "correta": 0,
@@ -31510,6 +31510,3361 @@
    "como primeira resposta a qualquer desobediência, para estabelecer a autoridade do agente.",
    "quando estritamente necessária e na medida exigida para o cumprimento do dever.",
    "sempre que houver ordem de superior, mesmo que o suspeito já esteja sob controle."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "0a1d120e094844bab08b917aec1c9fed",
+  "alternativas": [
+   "Qualquer operação de crédito por ente federativo.",
+   "A emissão de títulos da dívida pública.",
+   "O pagamento de precatórios com recursos de operações de crédito, ainda que o débito conste da lei orçamentária anual, decorra de sentença judicial transitada em julgado e tenha natureza alimentícia, com preferência sobre os demais.",
+   "A contratação de empréstimos externos pela União.",
+   "Operações de crédito que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados por maioria absoluta do Legislativo."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "c5cf939cfb5da8e686ed9c18d08904e9",
+  "alternativas": [
+   "mediante autorização da instituição arquivística pública competente.",
+   "livremente pelo chefe do setor produtor, sem qualquer formalidade, automaticamente após dez anos da produção, independentemente de avaliação documental.",
+   "mediante autorização do Ministério Público.",
+   "automaticamente após dez anos da produção do documento.",
+   "apenas por decisão judicial em processo de inventário."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "f556b62d619d4d86435de56be1100ee9",
+  "alternativas": [
+   "praticados exclusivamente por servidores públicos fardados, no patrulhamento das ruas e em abordagens policiais",
+   "cometidos por pessoas de respeitabilidade e elevado status social no exercício de sua ocupação",
+   "de violência física cometidos em ambientes de trabalho",
+   "cometidos apenas por quem usa uniforme branco",
+   "de pequena monta, sem impacto econômico ou social"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ac40fa6e2c0c0cc3efed5e8895477b9b",
+  "alternativas": [
+   "aumentar penas privativas de liberdade para todos os delitos, construindo mais presídios e ampliando o poder punitivo do Estado",
+   "manter o cárcere, mas sem qualquer garantia processual",
+   "abolir apenas crimes contra a administração pública",
+   "transferir todo o poder punitivo a empresas privadas",
+   "superar o sistema penal e a lógica punitiva, substituindo-os por formas não punitivas de resolução de conflitos"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "a992231a705f1c5925f3abba3b5ab7ae",
+  "alternativas": [
+   "expressão de instintos biológicos inatos",
+   "resposta coletiva de jovens de classe trabalhadora à frustração de status diante de critérios de sucesso da classe média",
+   "resultado exclusivo de influência de gangues adultas mafiosas, que recrutam adolescentes sem qualquer relação com frustrações escolares ou de status",
+   "fenômeno restrito a jovens de elite econômica",
+   "negação de qualquer busca por reconhecimento social"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8f802489c8e19c51a6a48ab503f20004",
+  "alternativas": [
+   "crimes cometidos durante a noite",
+   "delitos praticados por organizações criminosas, cujos autores permanecem encobertos por códigos de silêncio e nomes falsos",
+   "estatísticas oficiais de homicídios",
+   "crimes já prescritos",
+   "a parcela de crimes não registrada oficialmente, por não chegar ao conhecimento das agências de controle"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "0c05f0b2f88638c95a1da925baafd22c",
+  "alternativas": [
+   "fiscalizar policialmente famílias beneficiárias para detectar fraudes em programas sociais",
+   "monitorar a frequência escolar de crianças beneficiárias como condição do BPC",
+   "inspecionar entidades beneficentes para fins de autuação tributária",
+   "produzir, sistematizar e analisar informações territorializadas sobre situações de vulnerabilidade e risco, para planejar e monitorar a política",
+   "acompanhar a execução orçamentária e financeira dos fundos de assistência social, com o julgamento das contas dos gestores pelo Tribunal de Contas"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "c31482e684b5e15b49df5efb38567666",
+  "alternativas": [
+   "os serviços socioassistenciais devem ser executados exclusivamente por voluntários das próprias comunidades atendidas, vedada a contratação de servidores de qualquer nível",
+   "apenas assistentes sociais podem compor as equipes dos CRAS e CREAS, excluídas outras profissões",
+   "as equipes de referência dos serviços são multiprofissionais, dimensionadas conforme o porte do município e a complexidade do serviço, com profissionais de nível superior e médio",
+   "a gestão do trabalho é atribuição exclusiva dos conselhos municipais de assistência social",
+   "não há parâmetros nacionais para composição das equipes, cabendo a cada entidade defini-los livremente"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b3a8be99e581154e624ed37acd53cdd4",
+  "alternativas": [
+   "empresa pública vinculada ao Ministério da Fazenda, sem autonomia decisória",
+   "órgão da Presidência da República subordinado ao CMN em suas decisões técnicas, com dirigentes demissíveis livremente",
+   "autarquia de natureza especial, com autonomia técnica, operacional, administrativa e financeira",
+   "fundação privada mantida pelas instituições financeiras supervisionadas",
+   "agência reguladora do mercado de valores mobiliários"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "4827dadde445da7d238bb233efa55e48",
+  "alternativas": [
+   "15 dias",
+   "90 dias, se emitido na mesma praça, e 180 dias nas demais, contados sempre da data da apresentação ao banco sacado",
+   "6 meses, prorrogáveis por igual período",
+   "1 ano, por ser título de crédito de longo prazo",
+   "30 dias, se emitido no lugar onde houver de ser pago, e 60 dias, se emitido em outro lugar do país ou no exterior"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "2d3c3d6dc25a3ebbc10fd513a01b4771",
+  "alternativas": [
+   "a garantia hipotecária obrigatória do imóvel do tomador",
+   "a proibição de desconto em folha, para proteger o salário, devendo o pagamento ser feito somente por boleto bancário",
+   "o desconto das parcelas diretamente na folha de pagamento ou no benefício, mediante autorização do tomador",
+   "a exigência de aval de instituição financeira pública",
+   "a dispensa de contrato escrito"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "30d6ca3ec7381bf92a43575b43377484",
+  "alternativas": [
+   "exigir autorização para a fundação de sindicato, ressalvado o registro no órgão competente, e interferir ou intervir na organização sindical",
+   "exigir qualquer forma de registro sindical em órgão público, ainda que meramente declaratório e destinado apenas a verificar a unicidade na base territorial",
+   "reconhecer mais de um sindicato por categoria em qualquer base territorial do país",
+   "permitir a filiação de aposentados ao sindicato da categoria profissional",
+   "admitir a cobrança de contribuição confederativa dos filiados ao sindicato"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "723facdfea45f5676538561d2231b42a",
+  "alternativas": [
+   "a oportunidade da greve, mas apenas com autorização prévia do sindicato patronal e do Ministério do Trabalho, sendo o resultado da assembleia submetido à homologação da autoridade administrativa antes de qualquer paralisação",
+   "os interesses defendidos pela greve, vedada a paralisação em serviços essenciais",
+   "a oportunidade de exercer o direito de greve e sobre os interesses que devam por meio dele defender, cabendo à lei definir os serviços ou atividades essenciais e o atendimento das necessidades inadiáveis da comunidade",
+   "a deflagração da greve somente após sentença do tribunal do trabalho declarando sua legalidade",
+   "a greve apenas por motivos salariais, excluídas reivindicações sobre condições de trabalho"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "d6d18a8c56892072bc8ad55f17753c11",
+  "alternativas": [
+   "comissão de representantes dos empregados, com número de membros proporcional ao quadro de pessoal, mandato de um ano e garantia contra dispensa arbitrária",
+   "sindicato interno da empresa, com poder de celebrar convenção coletiva própria",
+   "conselho de gestão paritário com poder de veto sobre decisões administrativas da empresa, incluídas a fixação de salários e a escolha dos diretores",
+   "representante indicado pelo sindicato da categoria, sem eleição pelos empregados",
+   "comissão com mandato de quatro anos e estabilidade vitalícia de seus membros"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "322822edb15728a93b71974d41443388",
+  "alternativas": [
+   "Da própria União.",
+   "Dos estados, do Distrito Federal e dos municípios (CF, art. 167, X).",
+   "De empresas privadas contratadas pela União para a execução de obras e serviços de interesse público.",
+   "De entidades filantrópicas.",
+   "Do Poder Judiciário federal."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "fa77524a912527a0c9b0de4ed2c7142e",
+  "alternativas": [
+   "sua jurisdição é complementar às jurisdições nacionais e alcança genocídio, crimes contra a humanidade, crimes de guerra e crime de agressão",
+   "sua jurisdição é primária e substitui os tribunais nacionais sempre que o crime for grave",
+   "julga Estados, e não indivíduos, impondo sanções econômicas aos países condenados",
+   "pode impor pena de morte aos condenados por crimes contra a humanidade",
+   "sua competência alcança qualquer crime comum transnacional, como tráfico de drogas e lavagem de dinheiro, ainda que sem relação com os crimes internacionais"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "7be51af84f371c56830b74f4e8d5cc21",
+  "alternativas": [
+   "a lei do país em que a pessoa é domiciliada determina as regras sobre começo e fim da personalidade, nome, capacidade e direitos de família",
+   "a lei da nacionalidade rege, em qualquer caso, a capacidade civil do estrangeiro domiciliado no Brasil",
+   "para qualificar e reger as obrigações, aplica-se sempre a lei brasileira, ainda que constituídas no exterior",
+   "a autoridade judiciária brasileira é incompetente quando o réu for estrangeiro, mesmo domiciliado no Brasil",
+   "leis, atos e sentenças de outro país, bem como declarações de vontade, têm eficácia no Brasil ainda que ofendam a soberania nacional e a ordem pública"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "cee4c0ad9b6e914c901ada84a83f7ecc",
+  "alternativas": [
+   "a dispensa definitiva do serviço militar, com extinção automática da punibilidade do fato",
+   "a condenação sumária pelo comandante da unidade, sem intervenção judicial ou do Ministério Público",
+   "a incorporação e o prosseguimento do processo pelo crime de insubmissão, conforme o rito especial do CPPM",
+   "a conversão do fato em deserção, com pena idêntica e sem necessidade de novo processo",
+   "o arquivamento do termo, pois a apresentação espontânea exclui o crime"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "f54158cd1c0e2206812019d5d6e7f0b6",
+  "alternativas": [
+   "o comandante da unidade pode alterar o regime de cumprimento por conveniência do serviço ou necessidade disciplinar, sem decisão judicial",
+   "observam-se as normas do CPPM e, subsidiariamente, da Lei de Execução Penal, com fiscalização da autoridade judiciária militar competente",
+   "não se admite progressão de regime, livramento condicional ou qualquer benefício ao condenado militar",
+   "a pena é cumprida exclusivamente em presídio comum, vedado estabelecimento penal militar",
+   "o Ministério Público Militar pode extinguir a pena por ato próprio, sem decisão do juiz da execução"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "e64ff8a49ef4c3ebd0f185a65824ff29",
+  "alternativas": [
+   "a condenação prescreve e o réu fica definitivamente liberado de qualquer pagamento",
+   "o valor reverte automaticamente ao patrimônio do Ministério Público autor da ação",
+   "cada consumidor perde o direito individual, que se extingue pela inércia coletiva",
+   "os legitimados do art. 82 do CDC poderão promover a liquidação e execução da indenização devida, cujo produto reverterá ao Fundo de Defesa de Direitos Difusos",
+   "o juiz deve converter a indenização ainda não reclamada em multa administrativa em favor do município onde ocorreu o dano, extinguindo-se o direito dos lesados"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "a05146e6d23a8f925cb0822ba5a81799",
+  "alternativas": [
+   "a extinção automática do processo sem resolução de mérito, vedada nova propositura",
+   "ao Ministério Público ou a outro legitimado assumir a titularidade ativa da ação",
+   "ao réu requerer a condenação da associação em litigância de má-fé",
+   "ao juiz prosseguir de ofício como autor da demanda coletiva",
+   "a conversão da ação em ação popular, com intimação de qualquer cidadão para prosseguir"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "1be2bf0f2498192ea92dae227ac2569e",
+  "alternativas": [
+   "é incabível, pois dano moral pressupõe sempre lesão a direito da personalidade de pessoa determinada, sendo por isso incompatível com a noção de transindividualidade e de interesses difusos",
+   "exige prova do abalo psicológico de, pelo menos, metade dos integrantes da coletividade atingida",
+   "só pode ser pleiteado em ação popular proposta por cidadão eleitor",
+   "confunde-se com a multa diária pelo descumprimento de obrigação de fazer imposta na ACP",
+   "é cabível quando a conduta lesiva atinge valores e interesses fundamentais da coletividade, sendo dispensável a demonstração de dor ou sofrimento individual de cada membro do grupo"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1bdb21dd15b53a656f498a95e80f846a",
+  "alternativas": [
+   "condicionada à condenação criminal prévia dos dirigentes.",
+   "subjetiva, exigindo prova de dolo da diretoria da empresa.",
+   "objetiva, considerada na dosimetria a existência de programa de integridade efetivo.",
+   "exclusivamente penal, com pena de prisão para os sócios.",
+   "aplicável apenas a empresas públicas e sociedades de economia mista federais."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "f58b62ef74039ed0e0b22712c551d413",
+  "alternativas": [
+   "obrigatório para todos os alunos, com conteúdo definido pela religião majoritária local, com conteúdo confessional definido pela religião predominante na localidade.",
+   "disciplina facultativa apenas para escolas privadas confessionais.",
+   "proibido nas escolas públicas.",
+   "disciplina de matrícula facultativa, com respeito à diversidade religiosa e vedação ao proselitismo.",
+   "ministrado exclusivamente por ministros religiosos, sem habilitação docente."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "262891c1108924593971a90871162a4e",
+  "alternativas": [
+   "o semáforo sobre a ordem do agente de trânsito",
+   "as marcas viárias sobre o semáforo",
+   "a sinalização vertical sobre a ordem do agente",
+   "a ordem do agente de trânsito sobre as normas de circulação e outros sinais",
+   "as normas de circulação e conduta sobre qualquer outra forma de sinalização"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "8a8875bb55f161e4e0923e9377df0f0e",
+  "alternativas": [
+   "no banco dianteiro, no colo de adulto com cinto",
+   "nos bancos traseiros, sem qualquer dispositivo, se acompanhadas",
+   "na caçamba de caminhonete, com cinto de segurança",
+   "no banco dianteiro do veículo, desde que com o airbag desligado, em qualquer idade",
+   "nos bancos traseiros, utilizando dispositivo de retenção adequado à idade, peso e altura"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "636dc9b73622214b43f945dc40bb50bb",
+  "alternativas": [
+   "20 pontos em qualquer hipótese",
+   "20 pontos com duas ou mais infrações gravíssimas; 30 pontos com uma gravíssima; ou 40 pontos sem nenhuma gravíssima",
+   "40 pontos em qualquer hipótese",
+   "12 pontos, independentemente da gravidade de cada uma das infrações registradas no prontuário do condutor no período",
+   "60 pontos, somadas apenas infrações leves"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "b8a5308f741d48c11f08001139901641",
+  "alternativas": [
+   "é sempre crime de trânsito, ainda que a conduta não gere qualquer perigo",
+   "é mera infração leve",
+   "só é infração se houver acidente",
+   "configura crime apenas em rodovia federal",
+   "é infração gravíssima e só configura crime se gerar perigo de dano"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "46e0cccfd05a382c16527e255126c04e",
+  "alternativas": [
+   "independentemente de multas vencidas",
+   "apenas a cada cinco anos",
+   "somente para veículos de transporte coletivo",
+   "vinculado ao Certificado de Registro, após quitação de débitos tributários, multas e encargos exigidos",
+   "pelo fabricante do veículo, no ato da primeira venda ao consumidor, sem necessidade de renovação"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e16a354184fadc636c2f5e333f3ded95",
+  "alternativas": [
+   "se não liquidados no prazo regulamentar, podem ser cancelados, sem prejuízo de posterior pagamento como despesa de exercícios anteriores se reconhecido o direito do credor.",
+   "são imprescritíveis e devem permanecer inscritos indefinidamente.",
+   "seu cancelamento extingue automaticamente o direito do credor.",
+   "convertem-se automaticamente em dívida fundada do ente.",
+   "devem ser pagos com prioridade sobre os processados no exercício seguinte, independentemente de qualquer liquidação, por terem preferência legal sobre as demais despesas."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "dc93ccec56413cbe73d27ea3a974bd3a",
+  "alternativas": [
+   "mede perfeitamente todos os crimes cometidos após soltura, pois todo delito é registrado, investigado e julgado pelo Estado.",
+   "depende apenas de traços individuais do egresso, sem influência de emprego, moradia, estigma ou supervisão policial recebida.",
+   "é conceito idêntico a reincidência jurídica, sem diferenças quanto a período de observação, tipo de registro ou nova condenação.",
+   "diminui sempre com aumento de penas, independentemente de condições prisionais, oportunidades e apoio após cumprimento da sanção.",
+   "subestima reiteração real por cifras ocultas e reflete também intensidade de fiscalização e seletividade do sistema de justiça criminal."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "991097dde77125d6b6c1e3eef7b72cb2",
+  "alternativas": [
+   "atendimento insensível, repetição desnecessária de depoimentos, descrédito, exposição pública e morosidade de instituições responsáveis por protegê-la.",
+   "apenas agressão inicial praticada pelo autor do crime, sem participação de polícia, justiça, mídia ou serviços de apoio à vítima.",
+   "exclusivamente consequências econômicas do delito, como perda de bens e gastos médicos decorrentes diretamente da infração sofrida.",
+   "somente medo de nova agressão pelo mesmo autor, ainda que instituições ofereçam atendimento acolhedor e proteção eficaz à vítima.",
+   "unicamente decisão de não denunciar crime, conduta que por si só configura revitimização institucional."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "e965258fce1b1854662a3b6de734ab8d",
+  "alternativas": [
+   "um ano após o final do mandato, vedada a dispensa arbitrária ou sem justa causa nesse período.",
+   "seis meses após a eleição, ainda que não tome posse no cargo nem exerça mandato.",
+   "o encerramento do mandato, sem período posterior de garantia.",
+   "dois anos após o final do mandato.",
+   "a aposentadoria por tempo de contribuição do trabalhador."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "0f78b548722f6da273dbc4341ba81289",
+  "alternativas": [
+   "quinze dias do recebimento, improrrogáveis.",
+   "um ano do encerramento do exercício financeiro correspondente, mediante votação em plenário da Câmara dos Vereadores ou da Assembleia Legislativa.",
+   "sessenta dias do recebimento, se outro não estiver estabelecido nas Constituições estaduais ou nas leis orgânicas municipais.",
+   "apenas após o julgamento das contas pelo Poder Legislativo.",
+   "noventa dias contados da posse do novo governante eleito."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "c5ca1e02d9fa06906cd92a8cd9a5ab4d",
+  "alternativas": [
+   "pode ser preso por qualquer infração civil ou penal cometida no Estado acreditado, inclusive de trânsito, ficando detido até que o Estado acreditante autorize a sua liberação.",
+   "está isento de cumprir as leis do Estado acreditado.",
+   "pode intervir nos assuntos internos do Estado acreditado sem restrições.",
+   "não pode ser detido ou preso, devendo o Estado acreditado tratá-lo com o devido respeito e adotar medidas para impedir atentados contra sua pessoa, liberdade ou dignidade.",
+   "perde a inviolabilidade ao sair da sede da missão diplomática."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "3b54cff379efce94b3c2c20de8b73ced",
+  "alternativas": [
+   "jus sanguinis puro, exigindo pai ou mãe brasileiros.",
+   "domicílio dos pais, independentemente do local de nascimento, de modo que o nascido no exterior de pais residentes no Brasil é sempre brasileiro nato.",
+   "registro em consulado brasileiro, como único critério válido.",
+   "tempo de residência dos pais no Brasil antes do nascimento.",
+   "jus soli, considerando brasileiros natos os nascidos no território brasileiro, ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "d624e3b25d64d33d0121bec0052703a3",
+  "alternativas": [
+   "Governador de Estado, Senador, Deputado Federal, Ministro de Estado da Fazenda, Presidente do Banco Central, Procurador-Geral da República e ocupante de cargo de chefia na administração federal.",
+   "Governador de Estado e Prefeito de capital estadual.",
+   "Presidente e Vice-Presidente da República, Presidente da Câmara dos Deputados, Presidente do Senado Federal, Ministro do Supremo Tribunal Federal, diplomata, oficial das Forças Armadas e Ministro de Estado da Defesa.",
+   "Deputado Federal e Senador da República.",
+   "Juiz Federal e membro do Ministério Público da União."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "cb0b04e5f43e85e3aed899d21d3ec4f6",
+  "alternativas": [
+   "ao Supremo Tribunal Federal.",
+   "ao Tribunal Regional Federal do domicílio do interessado.",
+   "ao Ministério das Relações Exteriores, por ato administrativo.",
+   "ao juízo de primeiro grau onde a sentença será cumprida.",
+   "ao Superior Tribunal de Justiça."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "f61a3d37366496f92f9c65c5bc5de509",
+  "alternativas": [
+   "furto qualificado, ainda que nada seja subtraído e o agente apenas ingresse no imóvel sem autorização do morador.",
+   "invasão de estabelecimento militar, crime restrito a ingresso em área sob administração militar sem permissão.",
+   "dano qualificado, sempre que houver ingresso em imóvel alheio, independentemente de destruição de coisa alguma.",
+   "abuso de autoridade, única tipificação possível, vedada a incidência de crime previsto no Código Penal Militar.",
+   "violação de domicílio, ressalvadas hipóteses legais de entrada autorizada, como flagrante delito ou ordem judicial."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "cae1975a42e21f06b917a3059daef800",
+  "alternativas": [
+   "mera irregularidade formal sem prejuízo às partes, sanável pela preclusão se não arguida no momento oportuno.",
+   "vício que só pode ser alegado pela acusação, vedado reconhecimento em favor do acusado militar processado.",
+   "defeito em ato administrativo interno da unidade, sem repercussão sobre a validade dos atos processuais praticados por ela.",
+   "ausência de assinatura em documento irrelevante, que impõe anulação integral do processo.",
+   "violação de norma de ordem pública e garantia fundamental, podendo ser reconhecida de ofício e sem exigência de demonstração de prejuízo."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4d68007ab8c3b5b05b59950911386685",
+  "alternativas": [
+   "apenas cursos livres sem certificação, vedada articulação com ensino médio ou educação superior.",
+   "exclusivamente treinamento interno de empresas, sem participação de instituições educacionais públicas ou privadas.",
+   "cursos de formação inicial e continuada, educação profissional técnica de nível médio e educação profissional tecnológica de graduação e pós-graduação.",
+   "somente formação de professores para a educação básica, excluídas as áreas técnicas, industriais, agrícolas, de serviços e de pós-graduação.",
+   "cursos preparatórios para concursos públicos, como única finalidade reconhecida pela legislação educacional vigente."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "e2de06fe8e7abaa719ac79cc050383a7",
+  "alternativas": [
+   "15 anos para ensino fundamental e 18 anos para ensino médio, observadas normas dos sistemas de ensino.",
+   "12 anos para ensino fundamental e 15 anos para ensino médio, independentemente de normas dos sistemas de ensino.",
+   "18 anos para ensino fundamental e 21 anos para ensino médio, vedada conclusão antecipada.",
+   "nenhuma idade mínima, podendo criança de qualquer idade concluir ensino médio por exame supletivo oficial.",
+   "25 anos para ambos os níveis, por se tratar de modalidade destinada exclusivamente a adultos trabalhadores."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "5209eab6f7821ee98946f088b51aaefd",
+  "alternativas": [
+   "empresas com maior lucro comprovado, dispensada licitação ou qualquer processo público de seleção prévia.",
+   "entidades filantrópicas e sem fins lucrativos, formalizada por contrato ou convênio, com normas de direito público.",
+   "operadoras de planos de saúde, que passam a gerir integralmente a rede pública do ente contratante.",
+   "instituições estrangeiras, vedada a contratação de prestadores nacionais para serviços complementares ao SUS.",
+   "pessoas físicas sem registro profissional, desde que apresentem menor preço para o serviço contratado."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c9779b4b45de3455b28fe3de01c504dd",
+  "alternativas": [
+   "atendimento apenas em instituições de longa permanência, vedado o acompanhamento na atenção primária municipal.",
+   "cobrança de taxa diferenciada por idade para consultas e exames realizados na rede pública de saúde.",
+   "acesso universal e igualitário, atendimento geriátrico e gerontológico e fornecimento gratuito de medicamentos de uso continuado.",
+   "prioridade absoluta sobre emergências com risco de morte de pacientes mais jovens.",
+   "exclusão de órteses e próteses da oferta pública, ainda que necessárias à mobilidade e à reabilitação do idoso."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "3bceba62ac0dcceeaf156d5f16598288",
+  "alternativas": [
+   "por familiar do falecido, que declara causa da morte conforme sintomas observados em domicílio sem assistência médica.",
+   "pelo oficial de registro civil, que determina causa mortis com base em relatos de testemunhas presentes ao óbito.",
+   "por autoridade policial, ainda que morte seja natural com assistência médica regular e causa conhecida clinicamente.",
+   "apenas por médico legista em todas as mortes, inclusive naturais hospitalares com causa bem estabelecida pela equipe.",
+   "pelo médico que assistia o paciente ou, em mortes violentas/suspeitas, pelo médico legista após exame necroscópico competente."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4060a95659947a6a0816e7307a2133d8",
+  "alternativas": [
+   "apenas temperatura retal isolada, suficiente para determinar hora exata da morte com precisão de minutos.",
+   "somente cor dos livores hipostáticos, sem influência de ambiente, posição do corpo ou doenças preexistentes da vítima.",
+   "exclusivamente rigidez cadavérica, que surge e desaparece em tempos fixos idênticos para todos os cadáveres examinados.",
+   "temperatura ambiente, massa corporal, vestes, causa da morte e local onde o corpo permaneceu após o óbito.",
+   "unicamente presença de insetos, ainda que corpo tenha permanecido em ambiente fechado e refrigerado após a morte."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "569ae8c5579bb7344b231deb307315b0",
+  "alternativas": [
+   "assinatura em formulário genérico sem explicação, suficiente ainda que paciente não compreenda riscos do procedimento proposto.",
+   "decisão exclusiva do médico, vedada participação do paciente capaz na escolha entre alternativas terapêuticas disponíveis.",
+   "autorização de familiares para paciente adulto capaz e consciente, substituindo sua vontade expressa em sentido contrário.",
+   "informação adequada sobre diagnóstico, riscos, benefícios e alternativas, com decisão autônoma do paciente capaz ou representante legal.",
+   "dispensa de informação sobre riscos graves, para não causar ansiedade e comprometer adesão ao tratamento indicado."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "83de5e5c31e7cbba3dc8eb419f37228a",
+  "alternativas": [
+   "sequência completa de proteínas do sangue, idêntica em todas as pessoas e incapaz de individualizar amostras biológicas.",
+   "regiões polimórficas do genoma, como STRs autossômicos, comparando perfil da amostra questionada com referência conhecida.",
+   "grupo sanguíneo ABO isolado, suficiente para individualizar pessoa entre milhões de indivíduos da população geral.",
+   "impressões digitais genéticas obtidas de ossos sem material celular, dispensada extração de DNA da amostra examinada.",
+   "cor de olhos e cabelos inferidas do DNA, características que por si sós identificam autor de crime com certeza absoluta."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "5ca372c7751e58a69e60abc26525478d",
+  "alternativas": [
+   "frieza absoluta e distanciamento formal em todas as relações sociais",
+   "predomínio de relações pessoais e afetivas sobre normas impessoais e formais",
+   "respeito rigoroso a regras burocráticas impessoais",
+   "ausência de hierarquias sociais na vida pública brasileira contemporânea",
+   "valorização exclusiva do mérito individual em detrimento de vínculos pessoais"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "47bfd965c1514cd0a8a163ffecf4c688",
+  "alternativas": [
+   "a eliminação do álcool é idêntica em todas as pessoas, permitindo cálculo exato universal.",
+   "o exame de sangue posterior sempre superestima o valor anterior.",
+   "basta multiplicar o resultado por dois para obter a concentração no momento do fato.",
+   "a fase de absorção não interfere, pois o álcool atinge pico instantâneo após a ingestão.",
+   "depende de variáveis como absorção, eliminação, alimentação e tempo decorrido."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1d01295c237d9edcfdd4cd839f6b57d9",
+  "alternativas": [
+   "avaliar, no caso concreto, a confiabilidade da prova e eventual prejuízo, sem nulidade automática presumida.",
+   "declarar nulo todo o processo, ainda que a falha seja meramente formal e sem impacto demonstrado.",
+   "ignorar a falha, pois cadeia de custódia é mera recomendação administrativa sem relevância probatória.",
+   "presumir adulteração dolosa pelo perito, invertendo o ônus da prova contra a acusação.",
+   "descartar automaticamente todas as demais provas lícitas produzidas na investigação criminal."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "4588b1a31e572860dfd8500f616518cf",
+  "alternativas": [
+   "podem abrir livremente conta em dólares em qualquer banco brasileiro, movimentável como conta corrente comum sem qualquer restrição.",
+   "são proibidos de possuir moeda estrangeira em espécie, devendo entregar ao Banco Central todo valor recebido de turistas estrangeiros.",
+   "podem manter conta em moeda estrangeira no país apenas nas hipóteses previstas em regulamentação do BCB.",
+   "podem emitir moeda estrangeira própria, desde que lastreada em reservas mantidas em banco autorizado a operar no mercado de câmbio.",
+   "devem converter imediatamente todo recebimento do exterior em reais, vedada a manutenção de recursos em conta no exterior."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "cd98aeb9abefece2803b0a3ee8674c4f",
+  "alternativas": [
+   "é isento de imposto de renda para qualquer investidor e possui liquidez diária garantida pelo Banco Central do Brasil.",
+   "conta com garantia especial do FGC em limite próprio e mais elevado, para captação de instituições de menor porte.",
+   "representa cota de fundo de investimento imobiliário, lastreada em imóveis comerciais e negociada em bolsa de valores mobiliários.",
+   "só pode ser emitido por cooperativas de crédito singulares, vedada sua captação por bancos comerciais, múltiplos e de investimento.",
+   "confere ao depositante participação societária na instituição emissora, com direito a voto nas assembleias gerais de acionistas."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "65c41decee8982717452d11bbeee6f8f",
+  "alternativas": [
+   "pela atividade preponderante do empregador e pela base territorial do estabelecimento ao qual está vinculado, ainda que trabalhe de outro local",
+   "pelo bairro de residência do empregado",
+   "pela escolha livre do empregado entre qualquer sindicato do país, mediante comunicação escrita ao empregador no momento da admissão ou da mudança para o teletrabalho",
+   "pela localização do servidor de dados utilizado pela empresa",
+   "pela categoria dos clientes atendidos remotamente pelo empregado"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d89b2e43bac80165d402c23f5df92a85",
+  "alternativas": [
+   "é automática no dia seguinte ao cumprimento da pena, dispensados prazo, bom comportamento e reparação do dano causado.",
+   "pode ser requerida após o decurso do prazo legal contado da extinção da pena, demonstrados bom comportamento e reparação do dano quando exigível.",
+   "só pode ser concedida pelo comandante da unidade, sem intervenção judicial, por se tratar de ato meramente administrativo.",
+   "apaga o fato histórico do crime para todos os fins, impedindo inclusive a prova de reincidência em qualquer processo futuro.",
+   "é vedada a militares, por ser instituto reservado aos servidores civis condenados pela Justiça comum estadual ou federal e que ainda ocupem o cargo público."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "872313f6650b7d5ec9a48f8c763b962c",
+  "alternativas": [
+   "é inimputável, podendo ser-lhe aplicada medida de segurança, e não pena, observados os requisitos legais.",
+   "é plenamente imputável, pois a condição de militar afasta qualquer exame de capacidade mental para fins penais militares.",
+   "recebe apenas punição disciplinar, vedada a imposição de medida de segurança pela Justiça Militar.",
+   "tem a pena reduzida de metade automaticamente, sem perícia e sem exame da capacidade ao tempo da prática do fato.",
+   "é considerado semi-imputável em todos os casos de doença mental, ainda que a incapacidade seja completa e comprovada."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d55f22f07604660506a594a0363be8a6",
+  "alternativas": [
+   "vinte e cinco por cento da receita resultante de impostos, e Estados, Distrito Federal e Municípios dezoito por cento, invertidos os percentuais constitucionais vigentes.",
+   "dezoito por cento da receita resultante de impostos, enquanto Estados, Distrito Federal e Municípios aplicarão no mínimo vinte e cinco por cento, conforme a Constituição.",
+   "cinco por cento do produto interno bruto para todos os entes, sem vinculação a receita resultante de impostos arrecadados.",
+   "percentual livre definido por lei municipal, dispensado mínimo constitucional para União, Estados, Distrito Federal e Municípios.",
+   "trinta por cento apenas para Municípios, sem obrigação mínima de aplicação para União e Estados na manutenção do ensino."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c0700837bc525af04073728e8dc9be38",
+  "alternativas": [
+   "ingresso por indicação política em cargos efetivos de magistério, dispensado concurso público para rede pública de ensino.",
+   "ingresso exclusivamente por concurso público de provas e títulos para rede pública, aperfeiçoamento profissional continuado e piso salarial profissional.",
+   "ausência de plano de carreira, como forma de garantir igualdade absoluta entre profissionais com formações distintas.",
+   "jornada sem tempo para estudo e planejamento, concentrando toda carga horária em regência de classe presencial.",
+   "remuneração abaixo do piso nacional quando houver crise fiscal no município, reconhecida por decreto do prefeito, sem necessidade de complementação ou ajuste orçamentário."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "bac78467be4202ba045de771550adc17",
+  "alternativas": [
+   "garantir lucro a prestadores privados contratados, como finalidade principal da organização pública de saúde no país.",
+   "identificar e divulgar fatores condicionantes e determinantes da saúde, formular políticas e assistir pessoas por ações de promoção, proteção e recuperação.",
+   "substituir integralmente a iniciativa privada na área da saúde, proibindo consultórios, clínicas e hospitais particulares, inclusive a sua participação complementar no sistema.",
+   "atender apenas doenças transmissíveis, excluídas ações de promoção da saúde e recuperação de agravos não infecciosos.",
+   "centralizar na União a execução direta de todos os serviços locais, sem participação de Estados e Municípios na gestão."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "30cc85e084a8c8dd0edd9c2d6cb4ee76",
+  "alternativas": [
+   "executar diretamente toda a atenção básica municipal, substituindo as secretarias municipais de saúde na contratação de equipes e na gestão das unidades básicas.",
+   "aprovar leis municipais de saúde e nomear secretários municipais, por hierarquia administrativa da União sobre Municípios.",
+   "formular, avaliar e apoiar políticas de alimentação e nutrição, bem como coordenar sistemas de vigilância e informações em saúde de âmbito nacional.",
+   "gerir fundos municipais de saúde, autorizando cada despesa local de custeio e investimento das unidades básicas.",
+   "fiscalizar exclusivamente hospitais privados não contratados, sem atuação em vigilância, informações ou políticas nacionais."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "13c9c6fcce67eb7272f234c49fc41baf",
+  "alternativas": [
+   "é o único osso que permite identificação positiva individual, dispensando DNA, odontologia e impressões digitais.",
+   "não sofre influência de idade, ancestralidade ou variação individual, permitindo acerto absoluto mesmo em fragmentos isolados.",
+   "permite determinar a estatura exata em centímetros, sem necessidade de fórmulas de regressão ou de ossos longos preservados.",
+   "apresenta dimorfismo sexual acentuado, com pelve feminina geralmente mais larga e baixa.",
+   "revela a causa da morte com certeza, pois fraturas pélvicas só ocorrem em homicídios e nunca em acidentes de trânsito."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "3abdda7ffc5610a798dbca412490ca1d",
+  "alternativas": [
+   "excesso de vagas ociosas e de atividades laborais para todos os presos, situação que torna desnecessária qualquer política de alternativas penais ou de audiências de custódia no processo penal brasileiro.",
+   "ausência de presos provisórios, pois todos os custodiados já possuem condenação definitiva transitada em julgado, característica que distingue o sistema prisional brasileiro dos demais países democráticos contemporâneos.",
+   "predominância de crimes violentos hediondos entre os presos, inexistindo encarceramento por delitos patrimoniais ou relacionados a drogas de menor gravidade no sistema penitenciário nacional brasileiro atual.",
+   "superlotação, grande número de presos provisórios, condições degradantes e baixa oferta de trabalho e estudo, que dificultam a ressocialização e favorecem a reincidência.",
+   "plena garantia de direitos à saúde, educação e trabalho a todas as pessoas privadas de liberdade."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e14b71e7c7af21d1aee24db56350742a",
+  "alternativas": [
+   "a confissão do acusado supre sempre o exame, ainda que vestígios estejam disponíveis para perícia oficial.",
+   "nenhuma outra prova pode ser produzida, impondo-se arquivamento automático do inquérito policial instaurado.",
+   "o juiz deve presumir materialidade do crime, dispensando qualquer elemento probatório sobre o fato investigado.",
+   "apenas exame indireto por fotografias de imprensa pode suprir falta, vedada prova testemunhal.",
+   "a prova testemunhal pode suprir-lhe a falta, conforme o art. 167 do CPP."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "b00bb7a8eb24d9ba169018997e55a0b2",
+  "alternativas": [
+   "manutenção temporária de parte do benefício por período legal, para não desestimular a elevação da renda familiar",
+   "pagamento integral e vitalício do benefício, ainda que a renda familiar supere amplamente o limite legal",
+   "cancelamento imediato no mês seguinte, vedada qualquer transição para famílias que melhoram de renda",
+   "conversão automática em aposentadoria rural para o responsável familiar cadastrado no programa federal",
+   "isenção permanente de condicionalidades de saúde e educação para os filhos da família beneficiária atual"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "619d40e78c88a0064bf572d7b1f2a3a6",
+  "alternativas": [
+   "órgãos que formulam regras e supervisionam, e instituições que executam a intermediação financeira.",
+   "instituições que captam depósitos do público em geral, e órgãos que apenas registram estatísticas monetárias para fins de divulgação oficial.",
+   "entidades estrangeiras autorizadas a operar no país, e entidades nacionais impedidas de realizar operações com moeda estrangeira.",
+   "bancos comerciais privados de grande porte, e cooperativas de crédito de pequeno porte voltadas exclusivamente ao atendimento de produtores rurais.",
+   "órgãos do Poder Judiciário especializados em matéria financeira, e instituições responsáveis pelo julgamento de crimes contra o sistema financeiro."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "60185465730e57c16a5f6c18f845f1dd",
+  "alternativas": [
+   "é livre e dispensa qualquer participação sindical, pois o poder diretivo do empregador alcança dispensas individuais e coletivas sem distinção",
+   "depende de autorização expressa do sindicato da categoria, que pode vetar a dispensa em massa ainda que haja crise econômica comprovada",
+   "exige intervenção sindical prévia, mediante negociação coletiva, sem que isso se confunda com autorização do sindicato ou celebração obrigatória de acordo",
+   "exige aprovação prévia da Justiça do Trabalho, que avaliará a conveniência econômica da redução do quadro de empregados da empresa local",
+   "só é válida se acompanhada de plano de demissão voluntária com quitação geral de direitos, homologado pelo sindicato da categoria profissional"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "5848276b7943a02bc14d06c891a30d99",
+  "alternativas": [
+   "sejam inferiores às dotações previstas na lei orçamentária anual, pois a execução integral do orçamento é obrigatória.",
+   "excedam os créditos orçamentários ou adicionais autorizados para o órgão ou entidade executora da despesa pública.",
+   "tenham sido previstas no plano plurianual, mas não constem da lei de diretrizes orçamentárias do exercício financeiro correspondente.",
+   "decorram de sentenças judiciais transitadas em julgado, cujo pagamento deve aguardar a inclusão em precatório do exercício seguinte.",
+   "sejam custeadas com recursos de operações de crédito, ainda que autorizadas por lei específica e dentro dos limites fixados pelo Senado."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ca2a73bc6a8bf0215e975bbf1e2e6956",
+  "alternativas": [
+   "ação penal privada exclusiva, dependente de queixa do ofendido",
+   "iniciativa do comandante da unidade, que pode arquivar o caso por conveniência",
+   "ação popular proposta por qualquer cidadão brasileiro maior de dezoito anos",
+   "representação obrigatória da vítima, sem a qual nenhum crime militar pode ser apurado",
+   "ação penal pública, promovida pelo Ministério Público Militar independentemente de queixa da vítima"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "602707f369fccae5829309e12bd77946",
+  "alternativas": [
+   "transgressão viola deveres e disciplina sem necessariamente configurar tipo penal; crime é fato tipificado em lei penal",
+   "transgressão é sempre mais grave que crime militar e punida com pena de reclusão",
+   "crime militar é punido apenas administrativamente pelo comandante da unidade",
+   "toda transgressão disciplinar é automaticamente também crime militar consumado",
+   "crime militar dispensa previsão em lei, bastando a previsão em regulamento disciplinar interno da organização militar"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "0a8d45388b663dab92a9d53987d9d278",
+  "alternativas": [
+   "dispensa automática de qualquer serviço a todos os jovens que assim desejarem",
+   "serviço alternativo a quem alegar imperativo de consciência por crença religiosa ou convicção filosófica/política",
+   "substituição do serviço militar por pagamento anual ao Tesouro Nacional de taxa equivalente a um salário mínimo por convocado",
+   "cumprimento do serviço apenas por voluntários, vedada convocação obrigatória alguma",
+   "isenção exclusiva para filhos de militares, independentemente de qualquer outra condição"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8f8a97e3727cf305cf6c0555a46a75c1",
+  "alternativas": [
+   "cumpre ordem legal de superior hierárquico dentro dos limites da legislação vigente",
+   "aplica punição disciplinar prevista em regulamento, após procedimento regular assegurado",
+   "efetua prisão em flagrante de pessoa que acaba de cometer crime na sua presença",
+   "pratica conduta tipificada com finalidade específica de prejudicar outrem, beneficiar a si/terceiro ou por mero capricho/satisfação pessoal",
+   "diverge de interpretação jurídica razoável adotada por autoridade judiciária competente, sem intenção de prejudicar ou de obter benefício"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "b984d452dd74537629c636899cafade7",
+  "alternativas": [
+   "oral, sem registro escrito nos autos",
+   "idêntica ao pedido do Ministério Público",
+   "proferida pelo comandante da unidade",
+   "fundamentada, com exame das provas e da pena",
+   "sigilosa, sem intimação das partes"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "d078bb6bc732e2feef0320e11c045e1e",
+  "alternativas": [
+   "3 dias, contados da intimação da sentença",
+   "15 dias, como no processo civil comum",
+   "10 dias, improrrogáveis",
+   "30 dias, contados da publicação no diário",
+   "5 dias"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "5c0461ceb2ee29fde99bfcf6872628e3",
+  "alternativas": [
+   "das decisões taxativamente previstas em lei",
+   "contra qualquer despacho de mero expediente",
+   "apenas contra sentença condenatória final",
+   "contra atos administrativos do comandante",
+   "somente a pedido do Ministério Público"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "c9a480dd455fe7f1f9148f7ff85d478d",
+  "alternativas": [
+   "é ignorado no cumprimento da pena final",
+   "é detraído (abatido) da pena privativa de liberdade",
+   "dobra a pena imposta na sentença final",
+   "só conta se o réu for oficial superior",
+   "substitui a pena de multa eventualmente aplicada"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "41dc2bf31dfbfed96b03ef132b0501e4",
+  "alternativas": [
+   "oficial que desobedece ordem direta de seu superior",
+   "praça que abandona o posto de serviço",
+   "militar que furta material do quartel",
+   "convocado que não se apresenta para incorporação",
+   "civil que invade área militar restrita"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "88444a5e34994f89e6f95705e7cc69a1",
+  "alternativas": [
+   "erro de mérito contido na sentença condenatória final",
+   "pena considerada excessiva pelo condenado",
+   "erro ou abuso que tumultue o processo, sem recurso próprio",
+   "falta disciplinar de testemunha faltosa",
+   "omissão do IPM na coleta de provas"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "c0ef059c747a2df01260e6c706304bc3",
+  "alternativas": [
+   "dez anos, prazo geral de prescrição das pretensões de reparação civil previstas no Código Civil brasileiro para danos patrimoniais em geral",
+   "três anos, prazo aplicável à pretensão de reparação civil por danos causados a terceiros em relações privadas reguladas pelo direito civil comum",
+   "cinco anos, contados da data da prática do ato lesivo impugnado pelo cidadão autor da demanda popular proposta perante o juízo competente",
+   "um ano, contado do conhecimento do ato pelo cidadão, por se tratar de ação de controle urgente da moralidade administrativa e do patrimônio público",
+   "nenhum prazo, pois ações em defesa do patrimônio público e da moralidade administrativa são imprescritíveis"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "13367d4cc4400972d377c54ebf6b05c1",
+  "alternativas": [
+   "por órgãos públicos das esferas federal, estadual, do Distrito Federal e municipal, no exercício de suas atividades.",
+   "exclusivamente por órgãos federais da administração direta, ficando de fora estados, Distrito Federal, municípios e entidades da administração indireta.",
+   "por qualquer pessoa física ou jurídica que declare interesse histórico, ainda que sem vínculo com o exercício de atividade pública ou delegada.",
+   "apenas pelos arquivos permanentes recolhidos ao Arquivo Nacional, pois documentos correntes de órgãos públicos ainda não integram arquivo público.",
+   "somente por empresas privadas concessionárias, desde que os documentos tenham sido produzidos antes da celebração do contrato de concessão."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "3bc79958580ae1a7d232d5f3cef1d94f",
+  "alternativas": [
+   "é bolsa de estudos integral e não reembolsável concedida pelo governo federal, sem obrigação de pagamento posterior pelo estudante beneficiado.",
+   "é operação de crédito consignado em folha de pagamento do estudante, exigindo vínculo empregatício formal como condição indispensável para a contratação do financiamento.",
+   "dispensa a instituição de ensino de qualquer contrapartida ou risco, pois todo o ônus financeiro e a inadimplência são assumidos exclusivamente pelo estudante financiado.",
+   "financia cursos superiores não gratuitos de estudantes, com regras próprias de seleção, juros, amortização e fundo garantidor.",
+   "pode ser contratado diretamente em qualquer banco comercial como crédito pessoal comum, sem processo seletivo público nem vinculação a curso e instituição credenciados."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "79240b5c00289d37ff601335582902c9",
+  "alternativas": [
+   "destruir, no todo ou em parte, grupo nacional, étnico, racial ou religioso, como tal.",
+   "eliminar qualquer grupo político opositor, categoria expressamente incluída entre os grupos protegidos pela Convenção sobre Genocídio de 1948.",
+   "causar grande número de mortes civis em conflito armado, independentemente de intenção de destruir grupo protegido como tal pelo agente.",
+   "discriminar grupo social por motivos econômicos, ainda que sem atos de matança, lesão grave ou imposição de condições destrutivas de vida.",
+   "expulsar população de determinado território, conduta que, por si só e sem intenção destrutiva, configura genocídio."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "8e483fc0b88123b6e5a33fc5d8ab2434",
+  "alternativas": [
+   "crime punido com detenção de um a dois anos, conforme a redação vigente do CPM",
+   "ato administrativo válido, insuscetível de controle penal",
+   "crime de peculato, ainda que sem apropriação de bem da administração militar",
+   "simples irregularidade formal sanável por ratificação posterior do comando",
+   "crime de prevaricação, ainda que sem interesse ou sentimento pessoal envolvido"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "2b51ea8a67b7c107d3c3f1ed3921a132",
+  "alternativas": [
+   "registrar previamente desejos sobre cuidados e tratamentos futuros, se incapaz de expressá-los",
+   "autorizar a eutanásia ativa por profissionais de saúde",
+   "transferir automaticamente todo o seu patrimônio aos herdeiros após o diagnóstico independentemente de qualquer manifestação prévia registrada pelo próprio paciente",
+   "impedir que familiares recebam qualquer informação sobre seu estado de saúde",
+   "obrigar o SUS a fornecer tratamentos experimentais sem registro sanitário válido"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "39c65e4f324937d68f2f6ff685a8f66a",
+  "alternativas": [
+   "são títulos públicos federais emitidos pelo Tesouro Nacional para financiar o déficit orçamentário da União.",
+   "representam participação societária em empresas do setor imobiliário e do agronegócio, com direito a voto.",
+   "são títulos de renda fixa lastreados em créditos imobiliários ou do agronegócio, com isenção de IR para pessoa física.",
+   "são garantidas integralmente pelo Tesouro Nacional, sem limite de valor, independentemente do emissor.",
+   "só podem ser adquiridas por investidores profissionais, vedada a oferta ao público em geral."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "575fcbcae4052b4a57b21e279ce3ead5",
+  "alternativas": [
+   "no aberto, o cotista pode resgatar suas cotas a qualquer tempo; no fechado, o resgate só ocorre ao fim do prazo ou em liquidação.",
+   "no aberto, as cotas são negociadas em bolsa, sem resgate direto com o administrador; no fechado, o cotista pode pedir o resgate a qualquer tempo.",
+   "no aberto, não há cobrança de taxa de administração; no fechado, cobra-se taxa de performance.",
+   "no aberto, o investimento é garantido pelo FGC; no fechado, o risco é integralmente do cotista.",
+   "no aberto, só investem pessoas físicas; no fechado, apenas investidores institucionais qualificados."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "af4aecf5b48c345655d1fe6a8c55fc37",
+  "alternativas": [
+   "ordem de pagamento dirigida a um banco sacado, que deve aceitá-la para se obrigar ao pagamento.",
+   "ordem de pagamento do vendedor ao comprador, decorrente de compra e venda mercantil a prazo.",
+   "promessa de entrega de mercadorias depositadas em armazém geral, endossável a terceiros.",
+   "reconhecimento de dívida bancária, com garantia hipotecária obrigatória registrada em cartório de imóveis pelo credor.",
+   "promessa de pagamento feita pelo emitente (subscritor) em favor do beneficiário, sem aceite de terceiro sacado."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4ee0111c94befddab1dc23c9de7d87b9",
+  "alternativas": [
+   "o vendedor emite a duplicata e a registra em cartório de protesto de títulos e documentos.",
+   "o banco desconta o título e credita o valor líquido na conta corrente do vendedor cedente.",
+   "o comprador recebe a mercadoria sem reclamar e não devolve o título no prazo legal, havendo prova da entrega.",
+   "o comprador paga antecipadamente o preço, antes do vencimento indicado no título, ainda que não tenha recebido a mercadoria.",
+   "a duplicata é endossada a terceiro, que passa a ser o novo credor do valor nela indicado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "1ae7fdcc773cb3ccdaa9497531f519f8",
+  "alternativas": [
+   "documento de controle interno do banco, sem valor de título executivo, que apenas registra a operação de crédito e depende de ação de conhecimento para cobrança.",
+   "título de crédito emitido pelo devedor em favor de instituição financeira, representativo de promessa de pagamento em dinheiro, com força executiva.",
+   "título público federal emitido pelo Tesouro para financiar operações de crédito subsidiado.",
+   "instrumento de captação de depósitos a prazo, semelhante ao certificado de depósito bancário.",
+   "garantia fidejussória prestada por terceiro em favor do tomador de empréstimo bancário."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "28d1b6c2e7074caa7ddcd9f008547c3d",
+  "alternativas": [
+   "apenas por instituições financeiras públicas, vedada a emissão pelo próprio produtor rural ou por suas cooperativas.",
+   "com promessa de entrega física do produto rural ou com liquidação financeira, conforme pactuado no título.",
+   "somente para produtos já colhidos e armazenados em armazém geral credenciado pelo governo.",
+   "exclusivamente com garantia hipotecária de imóvel rural registrado em cartório competente.",
+   "apenas em favor do Banco do Brasil, como agente financeiro oficial do crédito rural."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "37b3b4753fc2e73cc051a1c92482f43d",
+  "alternativas": [
+   "o segurado contrata nova apólice para cobrir o mesmo risco em outra seguradora concorrente.",
+   "a seguradora devolve ao segurado o prêmio pago quando não ocorre sinistro no período.",
+   "a seguradora transfere a um ressegurador parte dos riscos assumidos junto aos segurados, mediante prêmio.",
+   "o Estado assume integralmente os prejuízos das seguradoras em caso de catástrofes naturais, mediante crédito extraordinário.",
+   "o corretor de seguros garante pessoalmente o pagamento da indenização ao segurado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "56cf8469bedd580666212ca882c06821",
+  "alternativas": [
+   "as preferenciais conferem voto múltiplo; as ordinárias, apenas direito aos dividendos anuais.",
+   "as ordinárias são títulos de dívida da companhia, com juros fixos; as preferenciais representam participação no capital social, com direito a voto.",
+   "as preferenciais são emitidas apenas por bancos; as ordinárias, pelas demais companhias abertas.",
+   "as ordinárias têm remuneração prefixada garantida; as preferenciais dependem do lucro apurado.",
+   "as ordinárias conferem direito a voto nas assembleias; as preferenciais têm prioridade na distribuição de dividendos, podendo não votar."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "97d3925cc733369b922683d324aa181c",
+  "alternativas": [
+   "comprar ações de empresa concorrente após analisar seus balanços públicos trimestrais divulgados.",
+   "negociar valores mobiliários valendo-se de informação relevante ainda não divulgada ao mercado, da qual se tem conhecimento privilegiado.",
+   "vender ações próprias logo após a divulgação de fato relevante pela companhia emissora.",
+   "operar day trade com alta frequência, utilizando algoritmos de negociação automatizada.",
+   "adquirir participação relevante em companhia aberta e comunicar o fato à CVM e ao mercado no prazo previsto na regulamentação em vigor."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "630b9c044d4642ee0709aa3fb93ab05f",
+  "alternativas": [
+   "título público federal indexado à taxa Selic, emitido para financiar o governo e negociado no mercado aberto pelo Banco Central.",
+   "instrumento de câmbio para pagamento de importações, emitido pelo importador brasileiro.",
+   "quota de fundo de investimento em direitos creditórios administrado pela financeira emissora.",
+   "título de renda fixa representativo de captação de recursos para financiamento de bens e serviços ao consumidor.",
+   "cédula de crédito rural emitida pelo produtor para financiar o custeio da safra agrícola."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "bd29e46bf7f818d7e54458c486c3fa95",
+  "alternativas": [
+   "são sempre penhoráveis, por se tratar de dinheiro disponível em instituição financeira.",
+   "são impenhoráveis apenas até o valor de um salário mínimo, penhorável todo o excedente.",
+   "só podem ser penhorados por dívidas fiscais da União, dos estados e dos municípios.",
+   "são absolutamente impenhoráveis os vencimentos e salários, inclusive para pagamento de pensão alimentícia devida a filhos menores e qualquer que seja o valor.",
+   "são impenhoráveis os vencimentos e salários, ressalvadas exceções como o pagamento de prestação alimentícia e valores que excedam o limite legal."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "0ac23043c1481fbd81eb3ee69c1a05cd",
+  "alternativas": [
+   "são garantidas por hipoteca de imóveis da emissora, com preferência sobre os demais credores.",
+   "têm remuneração atrelada exclusivamente à variação cambial do dólar norte-americano.",
+   "só podem ser emitidas por instituições financeiras autorizadas pelo Banco Central do Brasil.",
+   "conferem ao debenturista direito a voto nas assembleias gerais da companhia emissora.",
+   "podem ser convertidas em ações da companhia emissora, nas condições previstas na escritura de emissão."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "029b3c547cbc7aea70bdaebca339e828",
+  "alternativas": [
+   "legítima, por substituição processual do sindicato",
+   "ilegítima",
+   "legítima apenas para filiados que outorguem procuração individual escrita",
+   "restrita a aposentados, únicos trabalhadores que podem ser substituídos processualmente por sindicato em demandas sobre direitos individuais homogêneos da categoria profissional",
+   "dependente de autorização do empregador demandado"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "24f638c849b3d9f82998f1bf3924ca94",
+  "alternativas": [
+   "qualquer civil detido em território ocupado, ainda que não tenha participado das hostilidades nem acompanhe as forças armadas em suas operações.",
+   "espiões e mercenários em todas as circunstâncias, com os mesmos direitos dos combatentes regulares capturados.",
+   "apenas oficiais de alta patente, ficando soldados rasos sujeitos a julgamento sumário pela potência detentora.",
+   "combatentes capturados que pertencem às forças armadas ou milícias que preencham condições como comando responsável e distintivo fixo.",
+   "terroristas capturados em qualquer país, ainda que não exista conflito armado internacional reconhecido no caso."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "256bd9eadba0ddba1b40c3855843eb19",
+  "alternativas": [
+   "anular compromisso sempre que empresa alegar arrependimento",
+   "converter TAC em sentença judicial automaticamente",
+   "reconhecer obrigação já assumida no compromisso firmado",
+   "impedir atuação de outros legitimados",
+   "dispensar cumprimento de obrigações ambientais assumidas"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8f9aaaf54e960ed0cc2d44a5abb8f033",
+  "alternativas": [
+   "decenal, prazo geral do Código Civil aplicável a toda ação popular ainda que lei específica preveja período diverso para anulação de ato lesivo ao patrimônio público",
+   "anual, extinguindo-se pretensão popular doze meses após ato lesivo ainda que cidadão só tome conhecimento posterior de fraude oculta praticada por gestores públicos",
+   "imprescritível",
+   "quinquenal",
+   "bienal trabalhista, prazo aplicável a créditos de empregados e"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "9e53c509f305c8f4fcf2ef6f51126677",
+  "alternativas": [
+   "oito anos",
+   "cinco anos contados do término do mandato",
+   "imprescritível para todas as sanções",
+   "dois anos trabalhistas, prazo aplicável a sanções de improbidade por analogia com prescrição de créditos decorrentes de relações de emprego no setor público brasileiro atual",
+   "vinte anos civis, prazo geral de prescrição aquisitiva extraordinária aplicado a ações sancionadoras de improbidade contra agentes públicos e particulares beneficiados pelo ato"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "5f6cc104279da9836a9882d8e6a0d3a3",
+  "alternativas": [
+   "legítima, se houver pertinência com defesa de necessitados",
+   "ilegítima",
+   "restrita a habeas corpus individuais",
+   "legítima, desde que autorizada previamente pelo Ministério Público",
+   "equivalente a advocacia privada de associações"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "af5bad9accb07c31af080859041f2b00",
+  "alternativas": [
+   "culpa subjetiva do fornecedor",
+   "verossimilhança ou hipossuficiência que justifique inversão",
+   "dano individual de cada consumidor na fase de conhecimento coletiva homogênea",
+   "autorização do fornecedor para inversão",
+   "esgotamento de reclamação administrativa prévia"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "e841e8a729015f18d2593250abb6aed5",
+  "alternativas": [
+   "menos vantajosa para o réu do que o pagamento em dinheiro",
+   "impossível ou insuficiente para reparar lesão coletiva",
+   "vedada quando houver multa diária",
+   "dependente de concordância do réu",
+   "restrita a danos individuais homogêneos"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "2947571c11a0db1b52a8e6f7b256c784",
+  "alternativas": [
+   "impor costumes majoritários em todas as esferas da vida privada",
+   "prevenir dano a outros, não para impor moralidade majoritária",
+   "proteger o indivíduo de si mesmo",
+   "garantir uniformidade de crenças",
+   "punir intenções não realizadas"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8be01f0af547eb64f82f98cc9f0cabfa",
+  "alternativas": [
+   "promover saúde mental e prevenir sofrimento psíquico de estudantes e profissionais",
+   "substituir professores por profissionais de saúde nas salas de aula",
+   "diagnosticar e medicar estudantes dentro das escolas públicas, sem consulta às famílias",
+   "afastar definitivamente alunos com transtornos mentais da escola",
+   "criar hospitais psiquiátricos dentro das unidades escolares públicas"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d27620a4ef1e6b65dd41cd1a49bf2fef",
+  "alternativas": [
+   "doença ocupacional restrita a trabalhadores da indústria pesada",
+   "condição temporária sem qualquer reconhecimento legal específico",
+   "deficiência apenas para fins de aposentadoria por invalidez ali",
+   "impedimento absoluto para matrícula em escola regular pública",
+   "deficiência sensorial do tipo visual, para todos os efeitos legais"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "502da73135f49db34d6dff50c9038b28",
+  "alternativas": [
+   "selecionar alunos para vagas em universidades federais do país todo",
+   "certificar conclusão do ensino fundamental ou médio para jovens e adultos",
+   "avaliar professores das redes públicas de educação básica do país",
+   "conceder bolsas de estudo integrais em escolas privadas do país",
+   "classificar escolas públicas segundo o desempenho de seus alunos"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "dc029e02bc139c34c5fca92d02f0c2fd",
+  "alternativas": [
+   "como disciplina autônoma obrigatória em todos os anos do ensino fundamental e do ensino médio",
+   "apenas em datas comemorativas ligadas ao meio ambiente e à natureza",
+   "somente nas escolas situadas em áreas de preservação ambiental do país",
+   "exclusivamente por organizações não governamentais credenciadas ali",
+   "de forma integrada e interdisciplinar, sem disciplina específica no fundamental e médio"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "8369a039a3088951c509471d496925d8",
+  "alternativas": [
+   "direitos humanos e prevenção de todas as formas de violência contra criança e adolescente",
+   "direito tributário e planejamento fiscal das famílias dos estudantes",
+   "formação militar obrigatória para alunos do ensino médio público ali",
+   "educação religiosa confessional de uma única tradição de fé no país",
+   "instrução preparatória para concursos públicos desde os anos iniciais do ensino fundamental"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "1fb17495a1e4de7768f83c9171ebf48f",
+  "alternativas": [
+   "seja ofertada apenas fora dos territórios quilombolas reconhecidos",
+   "substitua os conteúdos da BNCC por conteúdos exclusivamente locais",
+   "valorize a história, a cultura e os saberes das comunidades quilombolas",
+   "dependa de autorização de fazendeiros vizinhos às comunidades ali",
+   "seja ministrada somente por professores não quilombolas da rede"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "87e1f0f087de36c1f9b7ce5ea261677f",
+  "alternativas": [
+   "mudar de plano ou operadora sem cumprir novas carências, atendidos os requisitos da ANS",
+   "transferir seu plano para outra pessoa da família sem qualquer comunicação à operadora",
+   "utilizar hospitais fora da rede credenciada sem custo adicional",
+   "suspender o pagamento das mensalidades mantendo integralmente todas as coberturas",
+   "converter o plano de saúde em plano odontológico mantendo o mesmo preço contratado"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "41622e6df3f740e422606c6ed0762eba",
+  "alternativas": [
+   "já se instalaram os fenômenos cadavéricos transformativos, como a putrefação, a maceração, a mumificação e a esqueletização.",
+   "ocorreu a cessação irreversível das funções encefálicas, comprovada por exames complementares.",
+   "o corpo apresenta rigidez e livores fixos, sinais inequívocos de cessação da vida.",
+   "há apenas parada cardíaca reversível, sem qualquer comprometimento das funções respiratórias.",
+   "as funções vitais estão deprimidas a ponto de simular a morte, mas ainda há vida e possibilidade de recuperação."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "12d88236db7621a5b96d2b046b37404a",
+  "alternativas": [
+   "lesões de hesitação, típicas de tentativas de suicídio com instrumento cortante.",
+   "lesões de defesa, produzidas quando a vítima tenta se proteger ou segurar a lâmina do agressor.",
+   "lesões autoinfligidas para simular agressão e incriminar falsamente terceiro.",
+   "lesões produzidas após a morte, durante o transporte e a manipulação do cadáver.",
+   "lesões típicas de atropelamento, produzidas pelo arrastamento do corpo sobre o asfalto da via pública."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c479b39ef1d97f7afe1600ed07308bf8",
+  "alternativas": [
+   "provam, por si sós, que a vítima foi agredida antes da parada cardiorrespiratória.",
+   "podem ser artefato das compressões torácicas e devem ser diferenciadas de lesões traumáticas ante-mortem.",
+   "só ocorrem em crianças, por terem ossos mais frágeis, sendo impossíveis em adultos submetidos a compressões torácicas.",
+   "indicam necessariamente erro médico na execução das manobras de reanimação do paciente.",
+   "são incompatíveis com a sobrevida, ocorrendo apenas após a morte encefálica instalada."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "22052649e1c13e222799d86d86dfab32",
+  "alternativas": [
+   "escoriações nos joelhos e cotovelos, em mesma fase de evolução, de criança que brinca e cai com frequência no parque.",
+   "lesões em locais incomuns para quedas acidentais, em diferentes fases de evolução, e história incompatível com os achados.",
+   "equimose única na testa após queda presenciada por terceiros em ambiente escolar.",
+   "fratura de clavícula durante o parto, documentada no prontuário do recém-nascido.",
+   "manchas mongólicas na região sacral de lactente, sem outras lesões associadas."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "e92b8dc1002c247bbb41a9cc4a7dcca2",
+  "alternativas": [
+   "conversão direta em etanol no organismo, produzindo embriaguez prolongada sem outros efeitos orgânicos relevantes.",
+   "acúmulo de cristais de oxalato nos rins, mecanismo idêntico ao da intoxicação por etilenoglicol.",
+   "metabolização a formaldeído e ácido fórmico, com acidose metabólica e lesão do nervo óptico.",
+   "bloqueio irreversível da colinesterase, como ocorre na intoxicação por inseticidas organofosforados de uso agrícola.",
+   "depressão respiratória imediata por ação opioide, revertida prontamente pela administração de naloxona ao paciente."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "e7f04cbab5554ced70cc369016bd5e98",
+  "alternativas": [
+   "apenas a defesa escrita, sem produção de provas",
+   "a defesa somente após a sentença de primeira instância, por meio de recurso",
+   "o contraditório apenas quando o acusado for oficial",
+   "o contraditório e a ampla defesa, com os meios e recursos a ela inerentes",
+   "a ampla defesa sem acesso aos autos do processo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "8be9b52889fae41a4b707691988040b4",
+  "alternativas": [
+   "por comissão especial criada após o fato",
+   "pelo comandante da unidade",
+   "por tribunal de exceção instituído para o caso",
+   "pela autoridade que primeiro tomar conhecimento do fato",
+   "pela autoridade competente previamente definida em lei"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "c17d4c32947f736409faa1ddc5a5a063",
+  "alternativas": [
+   "a punição disciplinar impede sempre o processo penal",
+   "o processo penal impede qualquer apuração disciplinar",
+   "são independentes, podendo coexistir punição disciplinar e processo penal",
+   "a absolvição penal, por qualquer fundamento, anula a punição disciplinar já aplicada",
+   "a punição disciplinar equivale a sentença penal condenatória"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "e50a8565c186a394a2d7dba408b116dc",
+  "alternativas": [
+   "a revisão criminal",
+   "a apelação, ainda que fora do prazo",
+   "o habeas corpus substitutivo de revisão",
+   "a correição parcial",
+   "o mandado de segurança contra a sentença"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "2508a194524317bd8e56319771538ce0",
+  "alternativas": [
+   "substituir o perito oficial na elaboração do laudo e fixar a conclusão que vinculará o juiz",
+   "impedir a realização da perícia oficial determinada pelo juízo",
+   "acompanhar e questionar tecnicamente a perícia oficial, sem substituí-la",
+   "decidir, sozinho, a conclusão pericial",
+   "dispensar a intimação das partes sobre o laudo"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8de9cd51cd4d62961210b516e06de67e",
+  "alternativas": [
+   "a comunicação reservada entre acusado e defensor e o contraditório",
+   "a ausência do defensor, para maior celeridade",
+   "o sigilo do ato em relação à própria defesa técnica, até a sentença",
+   "a dispensa de registro do ato em ata",
+   "a impossibilidade de perguntas da defesa"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "59b21bfc6a051b6bcf4160c1b36af190",
+  "alternativas": [
+   "inicia-se imediatamente",
+   "é convertida em punição disciplinar",
+   "é suspensa em definitivo, com extinção da punibilidade pela simples interposição do recurso",
+   "aguarda o julgamento do recurso, pelo efeito suspensivo, ressalvadas hipóteses legais de prisão cautelar",
+   "fica a critério do comandante da unidade"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "6168710e250dfcac755f809aabdbff79",
+  "alternativas": [
+   "território do país costeiro mais próximo",
+   "área sem jurisdição de qualquer Estado, em alto-mar ou em porto",
+   "território da Organização das Nações Unidas",
+   "extensão do território nacional para fins de jurisdição",
+   "propriedade privada do comandante"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "f5bed0c3ac0553bb6d2b42f57b1166c4",
+  "alternativas": [
+   "exclusivamente pelos pais ou responsáveis legais da criança ou do adolescente lesado, vedada a atuação de órgãos públicos e de associações na defesa coletiva de direitos infantojuvenis perante o Poder Judiciário competente para o julgamento da causa proposta.",
+   "qualquer cidadão, por meio de ação popular.",
+   "apenas pela Defensoria Pública, com exclusividade, cabendo ao Ministério Público atuar somente como fiscal da lei nas ações propostas para defesa de direitos de crianças e adolescentes em situação de vulnerabilidade social comprovada nos autos.",
+   "Ministério Público, União, estados, Distrito Federal e municípios, conselho tutelar e associações legalmente constituídas há pelo menos um ano que incluam, entre seus fins institucionais, a defesa dos direitos da criança e do adolescente.",
+   "somente por partidos políticos com representação no Congresso Nacional, mediante mandado de segurança coletivo impetrado em defesa de direitos líquidos e certos de crianças e adolescentes integrantes de suas respectivas agremiações partidárias juvenis organizadas."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "7342742e9a2fbd943d518eae178f84e8",
+  "alternativas": [
+   "exclusivamente aos familiares da pessoa idosa lesada, vedada a atuação de órgãos públicos e de associações na defesa coletiva de direitos de idosos perante o Poder Judiciário competente para o julgamento da demanda proposta em benefício da coletividade interessada.",
+   "qualquer cidadão, por meio de ação popular.",
+   "apenas às instituições de longa permanência para idosos, que poderão demandar coletivamente em nome de seus residentes, dispensada a comprovação de pertinência temática ou de autorização expressa dos idosos representados na ação civil pública proposta.",
+   "somente a partidos políticos com representação no Congresso Nacional, mediante mandado de segurança coletivo impetrado em defesa de direitos líquidos e certos de idosos filiados às respectivas agremiações partidárias organizadas no território nacional brasileiro.",
+   "Ministério Público, União, estados, Distrito Federal e municípios, Ordem dos Advogados do Brasil e associações legalmente constituídas há pelo menos um ano que incluam, entre seus fins institucionais, a defesa dos interesses e direitos da pessoa idosa."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "3ed8a5a10780157edf9e1d2b85265cb8",
+  "alternativas": [
+   "exclusivamente a própria pessoa com deficiência lesada, vedada a substituição processual por órgãos públicos e associações na defesa coletiva de direitos de pessoas com deficiência perante o Poder Judiciário competente para o julgamento da causa proposta.",
+   "qualquer cidadão, por meio de ação popular.",
+   "Ministério Público, União, estados, Distrito Federal e municípios e associações legalmente constituídas há pelo menos um ano que incluam, entre suas finalidades institucionais, a defesa dos direitos da pessoa com deficiência.",
+   "apenas empresas privadas que empreguem pessoas com deficiência, que poderão demandar coletivamente em nome de seus empregados, dispensada a comprovação de pertinência temática ou de autorização expressa dos trabalhadores representados na ação proposta.",
+   "somente a partidos políticos com representação no Congresso Nacional, mediante mandado de segurança coletivo impetrado em defesa de direitos líquidos e certos de pessoas com deficiência filiadas às respectivas agremiações partidárias organizadas no país."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8d38459f178b8b504521f5efe18d7484",
+  "alternativas": [
+   "é impedido de frequentar qualquer aula",
+   "cursa o componente em regime de dependência, conforme normas do sistema",
+   "repete automaticamente todas as séries anteriores já cursadas com aproveitamento",
+   "fica dispensado do componente para sempre",
+   "só pode progredir após pagar taxa em escola pública"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "4ca75f956287183413e5e69acd37eb1f",
+  "alternativas": [
+   "apenas ensino fundamental municipal",
+   "somente cursos livres de curta duração, sem certificação nem vínculo com níveis de ensino",
+   "educação profissional e tecnológica em diferentes níveis, além de licenciaturas e pós-graduação",
+   "exclusivamente formação militar",
+   "apenas educação infantil"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "bea5a8c42830e63077da296d434bf9c4",
+  "alternativas": [
+   "em seu melhor interesse, com consentimento específico de pelo menos um dos pais ou responsável, nas hipóteses legais",
+   "livremente, sem qualquer base legal",
+   "apenas para fins de publicidade comercial dirigida, mediante autorização genérica assinada no ato da matrícula",
+   "sem informação aos responsáveis",
+   "somente após a maioridade do estudante"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "4a5c5f73c6dc79c1180c083c55cd1738",
+  "alternativas": [
+   "a nota de um único aluno no ENADE",
+   "o número de vagas ofertadas pela instituição a cada processo seletivo anual",
+   "a mensalidade média dos cursos privados",
+   "a qualidade média dos cursos de graduação e pós-graduação de uma instituição",
+   "a quantidade de livros da biblioteca"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "dc1ee361b35ce8ab24df9ae39271707a",
+  "alternativas": [
+   "fraturas de calcâneos, tíbia, fêmur e coluna lombar, por transmissão axial da força do impacto ao esqueleto.",
+   "fraturas isoladas dos ossos do antebraço, típicas da tentativa de amparar o corpo com as mãos estendidas.",
+   "lesões exclusivamente cutâneas, sem fraturas, pela dissipação da energia no tecido subcutâneo do corpo.",
+   "fratura do osso hioide e das cartilagens laríngeas, indicativas de compressão cervical durante a queda.",
+   "queimaduras extensas de segundo grau, decorrentes do atrito do corpo com o ar durante a precipitação."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "f7cce5ccd1f03d84673f074b74c97df3",
+  "alternativas": [
+   "vinte e cinco anos de idade e dois filhos vivos, exigido sempre o consentimento expresso do cônjuge.",
+   "trinta anos de idade, vedada a esterilização de pessoas sem filhos em qualquer hipótese prevista em lei.",
+   "dezoito anos de idade, sem qualquer prazo de reflexão entre a manifestação da vontade e o procedimento.",
+   "vinte e um anos de idade ou, pelo menos, dois filhos vivos, dispensado o consentimento do cônjuge.",
+   "quarenta anos de idade ou cinco filhos vivos, mediante autorização judicial prévia."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "d4a8b36ce33ecbc8655fb63177f4ed67",
+  "alternativas": [
+   "é título executivo extrajudicial, dispensando ação de conhecimento prévia para cobrança do saldo demonstrado.",
+   "é mero contrato particular sem força executiva, exigindo sempre ação monitória ou de conhecimento para constituir o crédito do banco credor.",
+   "só pode ser executada se registrada em cartório de títulos e documentos e protestada previamente pelo credor.",
+   "tem força executiva apenas quando emitida por pessoa jurídica, sendo vedada a sua emissão por pessoa física tomadora de crédito.",
+   "perde a executoriedade se previr garantia real ou fidejussória, pois a garantia substitui integralmente o título de crédito."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "da02555b106e2ec8f375dffb79b9b8aa",
+  "alternativas": [
+   "em tempo de paz, para crimes hediondos praticados por militares contra civis.",
+   "por decisão de comandante de unidade, sem processo judicial, em situação de grave crise disciplinar interna.",
+   "a civis condenados por crimes comuns, desde que o fato ocorra dentro de instalação militar federal.",
+   "em caso de guerra declarada, nos termos da Constituição.",
+   "automaticamente, sem possibilidade de comutação ou de qualquer controle jurisdicional sobre a execução."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "7120ec9a6fa9badf7175aa248780548f",
+  "alternativas": [
+   "20 dias, prazo aplicável indistintamente a indiciado preso ou solto no inquérito policial militar brasileiro.",
+   "40 dias, contados da instauração, admitida prorrogação na forma legal quando necessária às diligências.",
+   "15 dias, prazo da denúncia com réu solto e também do inquérito policial militar.",
+   "90 dias, prorrogáveis livremente pela autoridade militar sem qualquer comunicação ao juízo competente.",
+   "5 dias, contados da prisão em flagrante, ainda que o indiciado tenha sido posto em liberdade depois."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "7ff5a20333ba38080b62ecdb35103858",
+  "alternativas": [
+   "é o maior lago do mundo, de águas salobras, em bacia sem saída para o oceano",
+   "é um braço do oceano Índico entre a península Arábica e a África oriental",
+   "comunica-se livremente com o mar Negro por um estreito natural navegável",
+   "situa-se na América do Norte, entre os Estados Unidos e o Canadá",
+   "é um mar tropical de águas rasas cercado por recifes de coral no Pacífico"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "5158224a3095b7bd5a8113ef3a4c8e46",
+  "alternativas": [
+   "determinar exatamente o que cada pessoa deve pensar sobre cada tema",
+   "impedir que qualquer assunto novo entre no debate público nacional",
+   "definir quais temas o público considera importantes, pautando a agenda pública",
+   "substituir completamente as instituições políticas nas democracias atuais",
+   "eliminar divergências de opinião entre todos os grupos sociais existentes"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "946544d89c1bf3f5af7298b201fe0c06",
+  "alternativas": [
+   "julgar os recursos contra eliminação de documentos estaduais",
+   "autorizar a criação de arquivos privados e nomear os seus administradores",
+   "fiscalizar os cartórios de notas de todo o país",
+   "recolher e preservar os documentos permanentes do Poder Executivo federal",
+   "gerir os arquivos correntes de todos os ministérios"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "726421bde7c27f68ba8e1a3831969c52",
+  "alternativas": [
+   "os prazos de guarda dos documentos administrativos",
+   "as técnicas de restauração de suportes degradados",
+   "a forma, a estrutura e a autenticidade dos documentos",
+   "a classificação temática de fundos documentais",
+   "os métodos de amostragem para eliminação seletiva"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "d71153409ecf743cc006c903fb812592",
+  "alternativas": [
+   "um tipo documental, por acrescentar a atividade que o gerou",
+   "outra espécie, sem relação com a primeira e sem atividade comum",
+   "um fundo documental de pequeno porte",
+   "uma série documental permanente",
+   "um instrumento de pesquisa arquivística"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "f7c7bdc8fc5e203188220e376729fb12",
+  "alternativas": [
+   "técnicos em administração com experiência em protocolo",
+   "bacharéis em Arquivologia diplomados por curso superior reconhecido",
+   "bibliotecários registrados no conselho da categoria",
+   "historiadores com pós-graduação em patrimônio cultural",
+   "servidores públicos com dez anos de exercício em arquivo público"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "15b4156b2699402faf9917d02b208fbb",
+  "alternativas": [
+   "sua concentração tende a aumentar de forma relativamente regular após a morte",
+   "permanece absolutamente constante por semanas, servindo de referência interna",
+   "diminui linearmente até zero nas primeiras seis horas após o óbito ocorrido",
+   "reflete com precisão a glicemia do indivíduo no momento exato da morte",
+   "é imune à temperatura ambiente e à causa da morte"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "2bc51dc51115502202cd7803cc2227a2",
+  "alternativas": [
+   "a ventilação elimina qualquer padrão, tornando inútil o exame dos danos térmicos no local",
+   "fluxos de ar por portas e janelas direcionam chamas e calor, criando padrões que podem simular origem diversa",
+   "o padrão em V aponta sempre para o ponto mais ventilado, e não para a origem do fogo",
+   "janelas abertas resfriam uniformemente o ambiente, sem efeito sobre a propagação das chamas nem sobre as marcas nas paredes",
+   "a fumaça se deposita apenas junto à origem, independentemente das correntes de ar internas"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "7821f81e5a2998ba301e03fa4b7d43b2",
+  "alternativas": [
+   "rito ordinário, sem possibilidade de imissão provisória na posse antes da sentença final",
+   "julgamento por tribunal do júri da comarca da situação do imóvel",
+   "necessidade de concordância expressa do proprietário expropriado",
+   "rito sumário, com imissão provisória na posse após depósito da indenização ofertada",
+   "prazo mínimo de cinco anos entre a citação e a sentença"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "0a943be58aeba6a52fc562d7fd7f0aff",
+  "alternativas": [
+   "exerce atividade agrícola como principal fonte de renda da sua família",
+   "reside no município onde se localiza o assentamento",
+   "possui família numerosa em situação de vulnerabilidade",
+   "já foi contemplado anteriormente com parcela de reforma agrária",
+   "trabalha como assalariado rural na região do projeto"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "c382b0ceb6fc0008bd99d86865db3055",
+  "alternativas": [
+   "apenas a aquisição de imóveis rurais de grande extensão por empresas",
+   "exclusivamente operações de exportação de commodities",
+   "o consumo pessoal das famílias de produtores rurais",
+   "a especulação imobiliária em áreas de expansão urbana",
+   "o custeio, o investimento e a comercialização da produção agropecuária"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "e901ed4007aff46bc9a5ae893e9cf62a",
+  "alternativas": [
+   "o Município poderá reduzir livremente as alíquotas do imposto cobrado em seu território",
+   "a União perderá a competência tributária sobre o tributo",
+   "não implicará redução do imposto ou qualquer outra forma de renúncia fiscal",
+   "o produto da arrecadação será integralmente da União",
+   "ficará suspensa a progressividade das alíquotas aplicáveis"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "1c20ea6eb01b84c1bb0a020a4e6e9434",
+  "alternativas": [
+   "apenas o exercício a que se referirem as metas",
+   "o exercício a que se referirem e para os dois seguintes",
+   "o exercício corrente e os quatro exercícios seguintes",
+   "todo o período de vigência do plano plurianual",
+   "os dois exercícios anteriores e o exercício corrente"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "cb5dae532ca5406f86b896df31bc431a",
+  "alternativas": [
+   "é absolutamente imune a qualquer inspeção, ainda que haja fundada suspeita de contrabando grave",
+   "é isenta de inspeção, salvo motivos sérios de conter artigos não isentos ou proibidos, com inspeção em sua presença",
+   "pode ser inspecionada livremente pela alfândega, como a de qualquer viajante comum em trânsito",
+   "só é isenta de inspeção quando transportada na mala diplomática, devidamente lacrada, identificada e acompanhada por correio",
+   "é isenta de direitos aduaneiros, mas não de inspeção física rotineira pelas autoridades locais"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "88ee8dbaad8561e76957983b7b73b5c4",
+  "alternativas": [
+   "qualquer ato de sua vida privada, por gozarem de imunidade pessoal absoluta e ilimitada",
+   "crimes graves cometidos fora do serviço, desde que comunicados previamente ao consulado",
+   "infrações de trânsito, em nenhuma hipótese, ainda que envolvam veículo particular do funcionário e causem dano a terceiros no local",
+   "atos praticados no exercício das funções consulares, ressalvadas exceções como ações civis de contratos não oficiais",
+   "dívidas pessoais contraídas no comércio local antes do início de suas funções consulares"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "26a9a7a81a46a85fbd61deefe804e150",
+  "alternativas": [
+   "conflitos armados internacionais entre Estados, complementando as regras sobre métodos de guerra",
+   "conflitos armados não internacionais entre forças governamentais e grupos armados organizados sob comando responsável",
+   "operações de manutenção da paz autorizadas pelo Conselho de Segurança das Nações Unidas",
+   "situações de distúrbios internos e tensões que não alcançam o limiar de conflito armado",
+   "guerras de libertação nacional contra a dominação colonial e a ocupação estrangeira, equiparadas a conflitos não internacionais"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "70cba5759ca70980d337b9d0456b992f",
+  "alternativas": [
+   "é livre, por integrar as liberdades do alto-mar aplicáveis também à zona econômica exclusiva alheia",
+   "só pode ser feita por organizações internacionais, vedada a pesquisa por navios de Estado estrangeiro, ainda que o costeiro consinta",
+   "exige autorização do Tribunal Internacional do Direito do Mar, sediado em Hamburgo, na Alemanha",
+   "dispensa qualquer comunicação ao costeiro, bastando a publicação posterior dos resultados obtidos",
+   "depende, em regra, do consentimento do Estado costeiro, que deve ser concedido em circunstâncias normais para fins pacíficos"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "ffea580422370b9511e2f7aa1a5fab0e",
+  "alternativas": [
+   "a autenticidade diz respeito apenas ao suporte físico, como o papel e a tinta, enquanto a fidedignidade se refere exclusivamente à assinatura do autor do documento.",
+   "a fidedignidade é atributo jurídico conferido por cartório, e a autenticidade é atributo meramente estético da apresentação documental",
+   "ambos os termos são sinônimos perfeitos, empregados indistintamente para designar documentos antigos de guarda permanente",
+   "a autenticidade refere-se a o documento ser o que afirma ser, sem adulteração; a fidedignidade, à confiabilidade de seu conteúdo como representação dos fatos",
+   "a autenticidade só se aplica a documentos digitais, e a fidedignidade, somente a documentos em suporte papel tradicional"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "68a47d7250502c2133b218c287752f36",
+  "alternativas": [
+   "preservação, conservação e restauração são sinônimos, designando qualquer intervenção física realizada sobre o documento arquivístico, como a limpeza, o reparo e a encadernação.",
+   "restauração é a política geral da instituição, e preservação é apenas o reparo de documentos rasgados ou atacados por insetos",
+   "preservação é o conjunto amplo de políticas e ações; conservação, as medidas preventivas e de estabilização; restauração, a intervenção reparadora em documento danificado",
+   "conservação refere-se somente a documentos digitais, e restauração, exclusivamente a documentos em suporte papel tradicional",
+   "preservação dispensa planejamento e orçamento, pois se resume ao armazenamento dos documentos em caixas de papelão comum"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "6bf7d8863c8acf51bff0399be27e6011",
+  "alternativas": [
+   "compactar o arquivo, reduzindo seu tamanho para armazenamento e transmissão em redes de computadores corporativas",
+   "criptografar o conteúdo, impedindo o acesso de pessoas não autorizadas às informações contidas no documento digital",
+   "converter o arquivo para formato aberto e interoperável, garantindo sua leitura em sistemas futuros de preservação",
+   "verificar sua integridade, detectando alterações ou corrupções ao comparar o valor atual com o originalmente registrado",
+   "assinar digitalmente o documento, conferindo-lhe autoria e não repúdio perante terceiros e o Poder Judiciário"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "785ed37e6d7c76ec5f5118a42d670d69",
+  "alternativas": [
+   "moradia habitual e realização de obras produtivas, que reduzem o prazo para cinco anos",
+   "justo título e boa-fé do possuidor, requisitos que a distinguem da usucapião extraordinária",
+   "área máxima de cinquenta hectares e exploração familiar, nos moldes da usucapião especial rural",
+   "ausência de oposição do proprietário registral, dispensados justo título e boa-fé do possuidor",
+   "registro prévio da posse no cartório de imóveis, sem o qual o prazo aquisitivo não começa a fluir"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8c1f9e1edee1222b2dfa110a117bcec1",
+  "alternativas": [
+   "metade da superfície municipal, sem qualquer limite adicional por nacionalidade dos adquirentes estrangeiros",
+   "um décimo da superfície municipal, vedada a aquisição por pessoas jurídicas estrangeiras",
+   "a totalidade da área rural do Município, desde que autorizada pelo Congresso Nacional em cada aquisição",
+   "um quarto da área do Estado, critério que substitui o limite municipal previsto na legislação vigente",
+   "um quarto da superfície municipal, e pessoas da mesma nacionalidade não podem deter mais de 40% desse limite"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "2d56c8adc56da287d741dc79cbe80623",
+  "alternativas": [
+   "o exercício financeiro, a vigência, os prazos, a elaboração e a organização do PPA, da LDO e da LOA",
+   "a fixação anual das metas de inflação pelo Conselho Monetário Nacional em reunião ordinária",
+   "a estrutura remuneratória das carreiras típicas de Estado da administração pública federal direta",
+   "o calendário de feriados nacionais e os pontos facultativos dos órgãos da União em cada exercício",
+   "a composição e o funcionamento interno das comissões permanentes da Câmara dos Deputados"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "e8f3feb6b28928e52e1eba449e1738f9",
+  "alternativas": [
+   "decreto do chefe do Poder Executivo, ouvido previamente o órgão central de controle interno do ente federado",
+   "portaria do secretário de fazenda, publicada no diário oficial com antecedência mínima de trinta dias da liberação",
+   "lei específica, atender às condições estabelecidas na LDO e estar prevista no orçamento ou em seus créditos adicionais",
+   "resolução do tribunal de contas competente, aprovada em sessão plenária por maioria absoluta de seus conselheiros",
+   "convênio administrativo firmado entre o ente público e o beneficiário, dispensada qualquer autorização legislativa"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "631140e3ba92af6a59c470ccff7a2b92",
+  "alternativas": [
+   "ordem expressa do Comandante-Geral da Polícia Militar ou do Governador do Estado.",
+   "deliberação do Conselho Consultivo Superior, por maioria dos Coronéis.",
+   "requisição do diretor do estabelecimento prisional, sem outra formalidade.",
+   "autorização do Secretário de Estado de Segurança Pública.",
+   "decisão do Comandante do Policiamento Metropolitano, que dispensa autorização superior."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "f5f4c6e173a263691895f22628c5bf8e",
+  "alternativas": [
+   "exclusivamente pela aplicação de pena pecuniária, sem reflexo no cargo.",
+   "pela transferência obrigatória para a reserva remunerada.",
+   "pela incompatibilidade do policial-militar com o cargo ou pela incapacidade para as funções policiais-militares.",
+   "pela exclusão a bem da disciplina, sem direito a recurso.",
+   "pela perda automática do posto e da graduação, independentemente de processo, de defesa e de decisão de qualquer tribunal."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8461e099edb88c8eb6feac4b391b28a8",
+  "alternativas": [
+   "Diretor de Pessoal da Ativa, sendo vedada a participação do Subcomandante.",
+   "Diretor de Finanças, com paridade entre os representantes dos oficiais e os representantes das praças.",
+   "Comandante-Geral, sendo vedada a participação de associações de praças.",
+   "Chefe do Estado Maior-Geral, sendo garantida a maioria dos membros da Corporação.",
+   "Subcomandante-Geral, com paridade entre a Corporação e as Associações dos Círculos de Praças."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "800bb5a288fa8600e10983507181268d",
+  "alternativas": [
+   "certos indivíduos, tidos como perigosos, podem ter garantias reduzidas e tratamento distinto do cidadão.",
+   "a pena só se justifica quando visa à reparação do dano causado à vítima.",
+   "todas as pessoas devem receber o mesmo tratamento e as mesmas garantias.",
+   "o crime é fato social normal, que dispensa qualquer resposta do poder público.",
+   "o sistema penal deve ser abolido, por refletir apenas os interesses da classe social dominante."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "0039b54d0906e67477ee7ca84aa818bb",
+  "alternativas": [
+   "toda proposição é verdadeira ou falsa, não havendo terceira possibilidade.",
+   "toda proposição tem um valor intermediário, entre o verdadeiro e o falso, a ser medido por graus de certeza.",
+   "uma proposição pode ser verdadeira e falsa ao mesmo tempo.",
+   "nenhuma proposição pode ser demonstrada sem premissas.",
+   "uma coisa é igual a si mesma."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "0917ad380877544b93cd984c6a19364c",
+  "alternativas": [
+   "ação planejada e transparente.",
+   "ampliação contínua da despesa pública, financiada por operações de crédito sempre que necessário.",
+   "vedação absoluta de qualquer endividamento, em todas as esferas de governo.",
+   "dispensa de metas fiscais, para dar liberdade de gasto ao administrador no último ano de mandato.",
+   "concentração das receitas públicas na União, que as distribui livremente aos demais entes da Federação."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "85a9963b61b3398f52fdce6641203f21",
+  "alternativas": [
+   "instituição financeira privada que não tenha participação do ente em seu capital.",
+   "empresa pública prestadora de serviço público de caráter essencial à população.",
+   "instituição financeira por ele controlada.",
+   "organismo internacional do qual o Brasil seja membro.",
+   "agência reguladora vinculada ao órgão de planejamento do próprio ente federado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "d7e79eb6c425336387cd67cc2f5ac659",
+  "alternativas": [
+   "têm preferência sobre os demais débitos.",
+   "dispensam a inclusão em orçamento, por serem pagos diretamente.",
+   "prescrevem em seis meses contados da data do trânsito em julgado.",
+   "são pagos por meio de crédito extraordinário.",
+   "são pagos após todos os demais, por não terem preferência alguma."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "bd26ac39e7cdcaf6d6bbaee3e3fb7a61",
+  "alternativas": [
+   "somente no exercício seguinte, na ordem cronológica geral.",
+   "por crédito extraordinário, se o credor assim requerer ao juiz.",
+   "sem precatório, observados os limites e as regras legais.",
+   "apenas após a expedição de precatório.",
+   "por compensação, a ser feita pelo credor, contra tributos do ente."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "03d39011938dffdbc91d7bacae3fec76",
+  "alternativas": [
+   "autoriza o ente a ampliar suas despesas, em compensação.",
+   "impede o ente de receber transferências voluntárias, em relação aos impostos.",
+   "dispensa o cumprimento das metas fiscais da LDO para o exercício.",
+   "é irrelevante, pois a competência tributária é facultativa.",
+   "transfere a competência de tributar aos entes vizinhos, de forma automática."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "20a65928fa831924bba8d693a53a8195",
+  "alternativas": [
+   "impede o Executivo de abrir créditos adicionais.",
+   "obriga o Executivo a executar todas as dotações, sem qualquer exceção prevista.",
+   "vincula o Executivo apenas às receitas, e nunca às despesas fixadas na lei.",
+   "autoriza a despesa, sem obrigar o Executivo a executar tudo, salvo as obrigatórias.",
+   "transfere ao Legislativo a gestão da execução das despesas do exercício."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "7ae19b9d3dce89474db0df46689b1bec",
+  "alternativas": [
+   "substitui a migração e a emulação.",
+   "é insuficiente, pois não trata da obsolescência tecnológica.",
+   "é suficiente, pois garante o acesso futuro a qualquer formato.",
+   "elimina a necessidade de metadados de preservação.",
+   "é desnecessário, pois os documentos digitais não se deterioram."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "29688c8ee7364f6c307750d9913d0f0c",
+  "alternativas": [
+   "o Conselho de Segurança, que aplica sanções automáticas aos Estados que descumprem o Pacto.",
+   "o Tribunal Penal Internacional, que processa Estados-partes pelas violações aos direitos civis e políticos.",
+   "a Comissão Interamericana, que fiscaliza o Pacto em todos os continentes por delegação da Assembleia Geral.",
+   "a Corte Internacional de Justiça, que julga petições individuais apresentadas diretamente por vítimas contra Estados, em qualquer caso de violação.",
+   "o Comitê de Direitos Humanos, de peritos independentes, que analisa relatórios e, para quem aderiu ao Protocolo, comunicações individuais."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "3d729324a56ab07eb79d96435224f15f",
+  "alternativas": [
+   "funciona como instância recursal, após o esgotamento de todos os recursos perante o tribunal supremo do país.",
+   "só atua quando o Estado competente não quer ou não tem condições de investigar e julgar o caso de forma genuína.",
+   "pode rever decisões nacionais de absolvição sempre que discordar do mérito da sentença.",
+   "tem primazia sobre as cortes nacionais, que ficam impedidas de julgar os mesmos crimes.",
+   "julga somente Estados, ao passo que os tribunais nacionais julgam as pessoas naturais."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "206ff4bcb1fe8bff6d261ef20495eea9",
+  "alternativas": [
+   "só os Estados-partes podem apresentar petição à Comissão, cabendo aos indivíduos apenas o papel de testemunhas nos processos, sem direito de petição.",
+   "qualquer pessoa, grupo ou entidade não governamental pode peticionar à Comissão, mas só a Comissão e os Estados-partes podem submeter caso à Corte.",
+   "a Comissão julga e condena Estados com força de sentença executiva, o que torna dispensável a atuação da Corte.",
+   "qualquer indivíduo pode peticionar à Corte, mas não à Comissão, que só recebe comunicações entre Estados e relatórios dos governos.",
+   "a vítima pode submeter o caso diretamente à Corte, desde que tenha esgotado os recursos disponíveis na jurisdição interna e obtido autorização do Estado."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "85a607ecfebd836f9ab7c2c756359439",
+  "alternativas": [
+   "a perda do cargo é efeito automático de toda condenação, ainda que primário o agente e a pena seja pequena, independentemente de fundamentação.",
+   "a perda do cargo depende de decisão do tribunal de contas competente, e não do juiz criminal responsável pela sentença condenatória.",
+   "a inabilitação para cargo público tem prazo fixo de dez anos, contados do trânsito em julgado, e é aplicada de ofício.",
+   "a indenização civil só pode ser pleiteada em ação própria, sendo vedado ao juiz penal fixá-la.",
+   "a perda do cargo, do mandato ou da função pública depende de reincidência no crime e deve ser declarada motivadamente na sentença."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "bacc8e288d5b4b6c984a11e92589b8e2",
+  "alternativas": [
+   "três ou mais pessoas, com hierarquia formal escrita e com atuação restrita a um único Estado da Federação, durante certo período e com estatuto próprio.",
+   "quatro ou mais pessoas, estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com o objetivo de obter vantagem.",
+   "duas ou mais pessoas, com estabilidade e permanência, para a prática de crimes patrimoniais de maior gravidade.",
+   "cinco ou mais pessoas, sempre com ramificação internacional e com a participação obrigatória de agentes públicos em seus quadros.",
+   "quatro ou mais pessoas, desde que a associação seja formalizada em estatuto próprio e registrada em cartório de títulos e documentos."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "1752dcb45e5c3633b6e8ac2975cfb02c",
+  "alternativas": [
+   "detenção de um a três anos e multa, absorvidas as penas dos crimes praticados pela organização criminosa.",
+   "reclusão de três a oito anos e multa, sem prejuízo das penas correspondentes às demais infrações praticadas.",
+   "reclusão de dois a seis anos, sem multa, aplicada cumulativamente com a perda do cargo público.",
+   "reclusão de cinco a quinze anos e multa, sem prejuízo da pena do crime que for efetivamente praticado.",
+   "reclusão de quatro a doze anos e multa, que absorve as penas dos delitos praticados pela organização, sem soma de penas."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "686c59ad554fbcc03c01b2170c241048",
+  "alternativas": [
+   "um terço, ou a suspensão condicional do processo por cinco anos.",
+   "metade, ou a conversão em multa, sem incidência de outras penas.",
+   "três quartos, ou a absolvição sumária do colaborador.",
+   "dois terços, ou a substituição por pena restritiva de direitos.",
+   "dois terços, ou o reconhecimento automático da prescrição da pretensão punitiva."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e29c13b54a11e071fb7c0b3a761023f1",
+  "alternativas": [
+   "por crime ou contravenção, mas sendo exigido o cumprimento integral da pena anterior.",
+   "no Brasil ou no estrangeiro, por qualquer crime, ou no Brasil, por motivo de contravenção.",
+   "somente no Brasil, por motivo de crime doloso, excluída a condenação por contravenção anterior.",
+   "apenas por crime da mesma natureza da contravenção praticada depois, no Brasil ou no exterior.",
+   "no Brasil, por contravenção, ou no estrangeiro, por contravenção."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ed21767035569d2a7dbf7d6ec271d4e2",
+  "alternativas": [
+   "pelo lugar em que for lavrado o termo circunstanciado.",
+   "pelo lugar em que foi praticada a infração penal.",
+   "pelo domicílio da vítima.",
+   "pelo lugar da residência do conciliador responsável.",
+   "pelo domicílio do autor do fato."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "438e0a908460a6f5e1872ed0f3212b2e",
+  "alternativas": [
+   "ficará separado do condenado por sentença transitada em julgado.",
+   "ficará em estabelecimento militar.",
+   "ficará no mesmo local do condenado, desde que haja vaga disponível.",
+   "ficará com os condenados, caso confesse a prática do crime.",
+   "ficará separado apenas dos condenados por crimes hediondos."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "afa2b44b8a42c6e490875e93441236ca",
+  "alternativas": [
+   "inferior ao salário mínimo.",
+   "fixado por decreto, sem vinculação ao salário mínimo.",
+   "superior ao dobro do salário mínimo.",
+   "inferior ao último salário de contribuição.",
+   "inferior a um terço do salário mínimo."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "91e4a149616836be0db51b28e2d2d73b",
+  "alternativas": [
+   "contribuinte individual, em razão de qualquer dependente que possua.",
+   "facultativo, em razão do cônjuge sem renda própria que mantenha.",
+   "empregado, inclusive o doméstico, e ao avulso, por filho até quatorze anos.",
+   "autônomo que tenha contribuído por mais de dez anos ininterruptos.",
+   "empregado, por filho de até vinte e um anos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "10d8f8b145debcae4af25ed03e287be0",
+  "alternativas": [
+   "o cargo é de livre nomeação e exoneração pelo Presidente da República.",
+   "o mandato dos juízes é de oito anos, com permissão de uma recondução.",
+   "a investidura de seus membros é temporária, com limite de quatro anos consecutivos.",
+   "os juízes devem ser aposentados ao fim do biênio.",
+   "os juízes eleitorais são vitalícios e inamovíveis, como os demais magistrados."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8e470a3a2fe8b85d9604d340cf34c3e8",
+  "alternativas": [
+   "são de ação penal privada, salvo os de corrupção eleitoral.",
+   "são todos de ação penal pública condicionada à representação.",
+   "dependem de representação do Ministério Público Eleitoral.",
+   "são todos de ação penal pública incondicionada.",
+   "dependem de queixa-crime do ofendido."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e5a7e8ad68de98c35e0c9806ba4bb4eb",
+  "alternativas": [
+   "infrações disciplinares, a cargo do partido.",
+   "crimes eleitorais de ação penal pública incondicionada.",
+   "infrações civis, apuradas em ação indenizatória.",
+   "crimes comuns, julgados pela Justiça estadual.",
+   "crimes de ação penal privada."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "4df69792fe9816e42e8d102380706c18",
+  "alternativas": [
+   "as cooperativas de profissionais, sem exigência de contrato.",
+   "as empresas com maior número de leitos hospitalares.",
+   "as entidades de capital estrangeiro, em razão da tecnologia.",
+   "as instituições que ofereçam menor preço.",
+   "as entidades filantrópicas e as sem fins lucrativos."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "2486d5eb7d7e6096c8bd74021c6da96e",
+  "alternativas": [
+   "submetidas à aprovação do Poder Judiciário, para que possam produzir efeitos.",
+   "dependentes de aprovação do Conselho Nacional de Justiça.",
+   "vetadas pelo Ministério da Fazenda, sempre que o custo for considerado elevado.",
+   "revistas, anualmente, pelo Tribunal Superior Eleitoral, em sessão pública.",
+   "homologadas pelo chefe do poder legalmente constituído em cada esfera."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "7a906b0869bf89e905243e8eb5a7f85d",
+  "alternativas": [
+   "dispensar o julgamento profissional na definição do tamanho da amostra.",
+   "eliminar o risco de que a conclusão difira da obtida com o exame integral.",
+   "tirar conclusões sobre a população, a partir de parte dos itens selecionados.",
+   "concluir apenas sobre os itens efetivamente selecionados, sem poder generalizar.",
+   "examinar integralmente todos os itens da população."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "5cf533e722a741fe789d2cbf6cd752ce",
+  "alternativas": [
+   "delegue a terceiros qualquer decisão sobre a amostra e a extensão dos testes.",
+   "planeje e execute o trabalho com diligência e cuidado compatíveis com a complexidade do objeto.",
+   "restrinja o trabalho aos procedimentos previstos em lei, sem aplicar julgamento.",
+   "garanta a ausência de erros e fraudes na entidade auditada.",
+   "revele as informações obtidas no trabalho, a pedido de qualquer interessado."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "17a7c58fd75f2fcf913fc26fb1d1335a",
+  "alternativas": [
+   "com ressalva.",
+   "adversa.",
+   "sem ressalvas.",
+   "com ênfase.",
+   "por abstenção."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "4c4543a08adcc5bd9cd3cc8a786b7391",
+  "alternativas": [
+   "abrange todo crime praticado por militar, qualquer que seja o local ou a circunstância.",
+   "abrange crimes previstos no Código e, em certas hipóteses do inciso II, também crimes da legislação penal comum.",
+   "dispensa a análise da condição do agente e da vítima nas hipóteses do inciso II.",
+   "exige sempre que o agente seja militar e o fato ocorra dentro do quartel.",
+   "abrange apenas os crimes previstos no Código, vedada a inclusão de tipos da legislação penal comum, mesmo com militar em serviço."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "753fe83b69914bf21476e2adb359bd8c",
+  "alternativas": [
+   "se aplica sempre a metade da pena do crime consumado, sem qualquer ressalva quanto à gravidade do fato.",
+   "se aplica a pena do crime consumado diminuída de um a dois terços, podendo o juiz aplicar a do consumado em caso de excepcional gravidade.",
+   "é inaplicável, porque a tentativa em crime militar não é punida, salvo nos crimes contra o patrimônio.",
+   "se aplica sempre a pena integral do crime consumado, sem possibilidade de diminuição, ainda que a execução tenha sido interrompida.",
+   "se aplica a pena de detenção, quando o crime consumado for de reclusão, diminuída de um terço."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "f87a7dc8e85aaf79e8ab559403ba7d8d",
+  "alternativas": [
+   "o inquérito é público para as testemunhas e para a imprensa, mas permanece sigiloso para o Ministério Público Militar.",
+   "o inquérito é público e qualquer pessoa pode requerer cópia integral dos autos, independentemente de interesse jurídico.",
+   "o inquérito é sigiloso, mas o encarregado pode permitir que dele tome conhecimento o advogado do indiciado.",
+   "o inquérito é sigiloso e o acesso do advogado é sempre vedado.",
+   "o sigilo é dispensado quando o indiciado for oficial, pela natureza do posto."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "792a778061e5c4a7562de8b7a714ce3c",
+  "alternativas": [
+   "por denúncia do Ministério Público, que dela é titular.",
+   "por ordem do encarregado do inquérito, ao relatá-lo.",
+   "por queixa do ofendido.",
+   "por requisição do juiz, que também a julgará.",
+   "por portaria do comandante da unidade a que pertence o acusado."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "9810fe6f1572579c0e96b91f56430ac0",
+  "alternativas": [
+   "exige sempre ordem escrita e fundamentada de autoridade judiciária competente, vedada a prisão disciplinar aplicada por comandante.",
+   "pode ser aplicada sem ordem judicial, nos casos definidos em lei, mas é cabível habeas corpus quanto à sua legalidade.",
+   "é vedada pela Constituição, que proíbe qualquer sanção disciplinar de prisão, ainda que prevista em estatuto, para os militares dos Estados.",
+   "depende de prévia autorização do Ministério Público Militar.",
+   "só pode ser aplicada após condenação definitiva pela Justiça Militar."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "1ec2403c944f9577973b31b9379551c4",
+  "alternativas": [
+   "reclusão, de seis a vinte anos, e perda definitiva do direito de dirigir veículo automotor.",
+   "detenção, de um a quatro anos, apenas com multa substitutiva, sem qualquer suspensão ou proibição de habilitação.",
+   "reclusão, de um a três anos, e cassação automática da Carteira Nacional de Habilitação do condutor condenado.",
+   "detenção, de dois a quatro anos, e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir.",
+   "detenção, de seis meses a dois anos, e multa, sem suspensão da habilitação para dirigir."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "48f5be4764d15ec82059dbfa79538bfe",
+  "alternativas": [
+   "prestar pronto e integral socorro à vítima.",
+   "for primário e tiver bons antecedentes, ainda que não socorra a vítima.",
+   "se apresentar à autoridade policial no prazo de cinco dias após o fato.",
+   "for policial militar, em serviço ou de folga.",
+   "estiver acompanhado de advogado no local do acidente."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "074325cbfc77bf9d7ff112e6aee73836",
+  "alternativas": [
+   "de um dia a trinta dias.",
+   "de cinco anos a dez anos.",
+   "dois meses a cinco anos.",
+   "de seis meses a dez anos.",
+   "de um ano a vinte anos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "ebb1ecc1f4d73341878c69ee75d18ed7",
+  "alternativas": [
+   "ficar imobilizado na área do cruzamento, obstruindo a passagem das demais correntes de tráfego.",
+   "buzinar de forma contínua e prolongada, para avisar os demais usuários de sua aproximação ao cruzamento sem sinalização.",
+   "manter a velocidade da via, pois a preferência de passagem é sempre do veículo que circula na via principal.",
+   "desligar os faróis, para não ofuscar os condutores que venham em sentido oposto ou transversal ao fluxo do cruzamento.",
+   "acelerar para atravessar o cruzamento antes que o fluxo transversal seja liberado pelo semáforo, se a via estiver livre."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "7986c691d317f777f471b76a17d3e1fb",
+  "alternativas": [
+   "a inviolabilidade da residência dos pais, e não a dos objetos e espaços pessoais do filho.",
+   "a preservação da imagem, da identidade, da autonomia, dos valores e dos objetos pessoais.",
+   "a proibição de castigos físicos, mas não de outras formas de tratamento degradante.",
+   "apenas o direito de não ser fotografado, sendo permitida a exposição da identidade.",
+   "somente a integridade física, ficando a integridade moral sujeita à avaliação dos pais."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "49c0b65ec7fdf747521e32df5ef28aa2",
+  "alternativas": [
+   "pelo local indicado pelo Ministério Público, após requisição formal.",
+   "pelo local da sede da Prefeitura, independentemente de onde se encontre a criança, sem relação com o domicílio dos responsáveis da criança.",
+   "pelo local da escola em que a criança estiver matriculada, em qualquer hipótese, seguindo a regra do lugar da infração.",
+   "pelo local de residência dos conselheiros, que têm atribuição sobre sua região, em qualquer hipótese, a critério do conselheiro de plantão.",
+   "pelo domicílio dos pais ou responsável, ou, à falta destes, pelo lugar onde se encontre a criança ou o adolescente."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "8d4b5ee1b15ee9ddf16cb4f26553ef6e",
+  "alternativas": [
+   "dezoito meses, salvo necessidade comprovada e fundamentada pela autoridade judiciária.",
+   "doze meses, sem possibilidade de prorrogação.",
+   "seis meses, sem possibilidade de prorrogação.",
+   "trinta e seis meses.",
+   "sessenta dias, salvo requisição fundamentada do Conselho Tutelar para prorrogação."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "024024bec043abce8c3e7b5fd4c69653",
+  "alternativas": [
+   "julgar crimes comuns cometidos por adolescentes contra a Administração Pública.",
+   "conhecer das representações do Ministério Público por ato infracional e conceder a remissão.",
+   "decidir sobre a perda de cargo de conselheiro tutelar por ato do prefeito.",
+   "aplicar penas de reclusão a adolescentes que completarem dezoito anos durante a medida.",
+   "julgar crimes praticados por adultos contra crianças."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "aaacf8df27d2008f5d616fc1c2953bf5",
+  "alternativas": [
+   "ao consumidor que alegou o engano.",
+   "ao órgão de defesa do consumidor.",
+   "ao veículo de comunicação, sempre.",
+   "ao Ministério Público.",
+   "a quem as patrocina."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4a90741d605dd0109bef8e759605e2e0",
+  "alternativas": [
+   "acesso do consumidor às informações existentes a seu respeito em cadastros e bancos de dados.",
+   "sigilo absoluto dos dados cadastrais mantidos pelos fornecedores em arquivos internos.",
+   "obtenção de crédito sem consulta a qualquer cadastro, em qualquer operação.",
+   "desistência do contrato em até sete dias após a primeira consulta cadastral.",
+   "cobrança de taxa pela exclusão de dados do cadastro mantido pela entidade arquivista."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "f8fc97d0cb80dded511289a2c43351ae",
+  "alternativas": [
+   "sempre que o valor da obrigação superar o da indenização possível, por decisão de ofício do juiz.",
+   "se por elas optar o autor ou se impossível a tutela específica ou a obtenção do resultado prático correspondente.",
+   "por decisão discricionária do réu, que poderá escolher entre cumprir a obrigação ou pagar indenização equivalente.",
+   "quando o fornecedor declarar que o cumprimento da obrigação é excessivamente oneroso.",
+   "apenas após três tentativas frustradas de cumprimento forçado, independentemente da vontade do autor."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "492550e47082b4ca7d9513750882129c",
+  "alternativas": [
+   "a sanções penais, caso haja condenação por dano, que dispensam a reparação civil.",
+   "a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.",
+   "a sanções administrativas, que impedem a responsabilização penal pelo mesmo fato.",
+   "a uma única sanção, que absorve as demais, de acordo com a gravidade da conduta.",
+   "somente à obrigação de reparar o dano, sendo vedadas sanções penais às pessoas jurídicas."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ac3d177f9adc75025a75c536d152d36c",
+  "alternativas": [
+   "lei federal, sem a qual não poderão ser instaladas.",
+   "decreto do chefe do Poder Executivo estadual.",
+   "portaria do ministério responsável pela matéria.",
+   "resolução do órgão ambiental do município sede.",
+   "ato do Poder Judiciário, em ação própria."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "decf4f6bfa9233d2c397def1a7430fac",
+  "alternativas": [
+   "somente do consumidor em relações de natureza contratual escrita.",
+   "unicamente dos bens tombados pelo poder público federal.",
+   "apenas da propriedade privada rural, contra invasões de terras.",
+   "do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos.",
+   "exclusivamente do patrimônio público federal, vedada a tutela de interesses coletivos."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "c044f31af77067a64930128bdf189e1c",
+  "alternativas": [
+   "ser indenizado pelo Estado quando houver escassez, em razão da redução da oferta.",
+   "pagar pelo uso, ainda que a utilização seja lícita e não cause poluição, para racionalizar o consumo.",
+   "pagar somente quando a utilização for feita por pessoa jurídica de direito privado.",
+   "ser isentado de qualquer pagamento, por se tratar de bem de uso comum do povo.",
+   "pagar apenas se o uso resultar em dano ambiental, comprovado por laudo pericial oficial e reconhecido em juízo."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "7cbe161ef8982142dc4283e4fdb1d9af",
+  "alternativas": [
+   "deve ser aplicado o princípio da legalidade estrita, vedada qualquer interpretação ampliativa.",
+   "deve prevalecer a solução que melhor proteja o meio ambiente e as presentes e futuras gerações.",
+   "deve prevalecer o interesse do proprietário da área, independentemente do prejuízo ambiental.",
+   "deve prevalecer a decisão do órgão licenciador, ainda que contrária aos pareceres técnicos.",
+   "deve prevalecer a solução mais favorável ao desenvolvimento econômico da atividade analisada."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "a88610d28e368866e3a2b8a72122d62f",
+  "alternativas": [
+   "municipal de uso exclusivo da população local, vedado o acesso por pessoas de outras cidades.",
+   "particular de cada proprietário, de acordo com a localização de sua propriedade rural.",
+   "difuso, de uso comum do povo, que não é público nem privado e cuja titularidade é indeterminável.",
+   "público de uso especial, de titularidade exclusiva da União e de seus órgãos fiscalizadores.",
+   "dominical do Estado, sujeito à alienação por licitação, quando desafetado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "85c6a539c6ff757e1ba003c57bac2726",
+  "alternativas": [
+   "cinquenta metros, qualquer que seja a situação topográfica.",
+   "quinze metros, nas áreas de várzea.",
+   "duzentos metros.",
+   "trinta metros, apenas em áreas rurais, mesmo que o curso d'água seja perene e de pequena largura.",
+   "cem metros, apenas em áreas urbanas."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "49c02d00d196968b51650709df08298f",
+  "alternativas": [
+   "da participação final nos aquestos ou no da separação convencional.",
+   "da comunhão parcial de bens ou no da participação final nos aquestos.",
+   "de comunhão universal ou de comunhão parcial de bens.",
+   "da comunhão universal de bens ou no da separação obrigatória.",
+   "da separação convencional de bens, previsto em pacto antenupcial."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e0399471ddc01ebd8b9cfa56fd94548e",
+  "alternativas": [
+   "somente em caso de dolo comprovado.",
+   "solidária e ilimitadamente pelas obrigações sociais.",
+   "apenas se tiverem poderes de administração, ou quando o contrato social assim determinar.",
+   "apenas na proporção de suas participações.",
+   "de forma limitada ao valor de suas quotas."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "e08891d3ce9190cdcfa3fb77566c320a",
+  "alternativas": [
+   "pessoal e intransmissível nele contido, que não circula e só pode ser exigido pelo emitente.",
+   "aleatório e condicional nele contido, que depende da prova do negócio que lhe deu origem.",
+   "subjetivo e acessório nele contido, que independe do cumprimento de qualquer requisito legal.",
+   "literal e autônomo nele contido, e somente produz efeito quando preencha os requisitos da lei.",
+   "tácito e verbal nele contido, que se prova exclusivamente por meio de testemunhas e perícias."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "62f7e43bf46a1a426b1761ab1a31f3a5",
+  "alternativas": [
+   "é sempre oponível ao terceiro portador, ainda que de boa-fé, pois o ajuste vincula a todos.",
+   "acarreta a nulidade absoluta do título, que não pode mais ser executado por nenhum portador, ainda que o portador seja de boa-fé.",
+   "não é oponível ao terceiro portador, salvo se este, ao adquirir o título, tiver agido de má-fé.",
+   "dispensa a prova do ajuste, que se presume em favor do emitente.",
+   "só é oponível se o terceiro portador for pessoa jurídica de direito público interno."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "0df4977782c002b0bc07da1808dd1167",
+  "alternativas": [
+   "cinco anos, a contar do protesto.",
+   "seis meses, a contar do protesto.",
+   "dez anos, a contar da emissão.",
+   "três anos, a contar do vencimento.",
+   "um ano, a contar do vencimento."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "36da99d4f4484b721f3611e5b1c32cbc",
+  "alternativas": [
+   "trinta dias, para qualquer lugar de emissão.",
+   "quinze dias, quando emitido em outro lugar do País ou no exterior.",
+   "cento e oitenta dias, quando emitido em outro Estado da Federação.",
+   "sessenta dias, quando emitido em outro lugar do País ou no exterior.",
+   "noventa dias, quando emitido em outro lugar do País ou no exterior, contados da data do protesto."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e1fc0b5a83150df6336651fb83eb365a",
+  "alternativas": [
+   "é afastada sempre que houver culpa exclusiva de terceiro no acidente.",
+   "não é elidida por culpa de terceiro, contra o qual tem ação regressiva.",
+   "é inexistente nos casos de transporte gratuito, ainda que haja habitualidade.",
+   "é limitada ao valor da passagem, salvo expressa previsão em contrato.",
+   "depende da prova de culpa do transportador."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "1077e68f2c481c83170887f0094e2bda",
+  "alternativas": [
+   "houver pedido formal de pagamento do benefício, protocolado pela empresa no órgão concedente.",
+   "o dinheiro entrar no caixa.",
+   "a fábrica for vendida.",
+   "o contrato de subvenção for assinado.",
+   "houver segurança razoável de que as condições serão cumpridas e o benefício recebido."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "f437d5593f4e256aebb3b28749eaff98",
+  "alternativas": [
+   "a moeda do principal ambiente econômico em que a entidade opera.",
+   "a moeda escolhida livremente pelos sócios sem critério.",
+   "sempre a moeda do país em que a empresa controladora está sediada.",
+   "a moeda em que a empresa paga dividendos.",
+   "a moeda apenas dos contratos de exportação."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d1fb6ab3b005cc9567d212a8a79f1e88",
+  "alternativas": [
+   "permite que células com DNA danificado continuem se dividindo.",
+   "impede que as células realizem a mitose.",
+   "transforma as células somáticas em gametas defeituosos.",
+   "induz as células a realizarem meiose em tecidos somáticos.",
+   "aumenta a produção de anticorpos contra as células saudáveis."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "ffb2218130813b1fcb2ed4f4d9cfdfb6",
+  "alternativas": [
+   "a pessoa for dada como desaparecida por seus familiares, após seis meses.",
+   "o corpo não for encontrado, ainda que não haja perigo de vida.",
+   "o desaparecido for maior de oitenta anos.",
+   "for extremamente provável a morte de quem estava em perigo de vida.",
+   "a pessoa desaparecer de seu domicílio sem deixar notícia, por qualquer prazo."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "54b7476c9e79f0f9bb1de382da81c12e",
+  "alternativas": [
+   "forma prescrita ou não defesa em lei.",
+   "aprovação judicial prévia.",
+   "testemunhas instrumentárias.",
+   "registro em cartório de títulos e documentos.",
+   "pagamento de tributos sobre a transação."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "a8ff09e3c20a4b83a8ae4ecc82fb006b",
+  "alternativas": [
+   "substancial e possa ser percebido por pessoa de diligência normal.",
+   "qualquer equívoco do declarante, ainda que de pequena relevância.",
+   "provocado dolosamente pela outra parte.",
+   "conhecido apenas pelo declarante, que não pode ser descoberto por ninguém.",
+   "alegado em até um ano, sob pena de nulidade."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "17e9cbf45eed3040028e3c92dee0577b",
+  "alternativas": [
+   "o prazo se renova a cada ato do titular do direito.",
+   "não se aplicam a ela as normas que impedem, suspendem ou interrompem a prescrição.",
+   "ela corre somente contra pessoas maiores e capazes.",
+   "ela pode ser suspensa por acordo entre as partes.",
+   "ela se interrompe pela citação válida, do mesmo modo que ocorre com a prescrição."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "1487e0d41294213a756e29a6ea574182",
+  "alternativas": [
+   "depende da autorização do devedor.",
+   "só é válida se o cessionário pagar ao devedor uma compensação pela cessão.",
+   "tem eficácia plena contra o devedor, mesmo sem notificação.",
+   "não tem eficácia contra o devedor, enquanto este não for notificado.",
+   "é nula, se o devedor não tiver participado do negócio."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "9acbb6a1088953a9f4f2137254401305",
+  "alternativas": [
+   "mais favorável ao aderente.",
+   "mais restritiva.",
+   "que for escolhida pelo oficial do cartório.",
+   "que beneficie o contratante de maior poder econômico.",
+   "mais favorável ao estipulante, que redigiu o contrato."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "94e060b507b110225060cb3b92030144",
+  "alternativas": [
+   "provando que o devedor já tinha ciência do risco, o que é presumido.",
+   "pagando o dobro do valor da prestação ao devedor.",
+   "oferecendo-se a modificar equitativamente as condições do contrato.",
+   "recusando-se a comparecer a juízo.",
+   "renunciando ao crédito, o que extingue a obrigação."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "f5dc9eadf550f1c4cdf1db0f8a44a7fc",
+  "alternativas": [
+   "válida, se o preço for pago à vista.",
+   "anulável, apenas se o filho comprador for incapaz.",
+   "nula de pleno direito.",
+   "plenamente válida, pois o pai pode dispor livremente de seus bens, sem consultar os filhos.",
+   "anulável, salvo se os demais descendentes e o cônjuge consentirem expressamente."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1cae0a6c3670f98b305b8ad8b8e68d2e",
+  "alternativas": [
+   "envolver contratação de empregados.",
+   "implicar, por sua natureza, risco para os direitos de outrem.",
+   "for realizada sem autorização do poder público municipal ou estadual.",
+   "for exercida por pessoa jurídica de direito privado.",
+   "gerar lucro superior ao de seus concorrentes."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "fb61f736bcad1fcbfdd1e6d2d388876f",
+  "alternativas": [
+   "será fixada sempre pela metade do prejuízo, sem exame da culpa.",
+   "deixa de ser devida, pois a culpa da vítima, ainda que concorrente, exclui o dever de indenizar.",
+   "será fixada considerando a gravidade de sua culpa em confronto com a do autor do dano.",
+   "será integralmente devida, pois a culpa da vítima é irrelevante.",
+   "será paga integralmente pelo seguro, e não pelo motorista."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8cad65468c49e6385d660929087afd5c",
+  "alternativas": [
+   "autorização do juiz, em qualquer hipótese.",
+   "autorização apenas da mãe.",
+   "autorização de ambos os pais ou dos representantes legais.",
+   "registro prévio de pacto antenupcial em cartório competente.",
+   "manifestação do Ministério Público."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "5d2f35b3c5ba3db8e0165686a6c38df0",
+  "alternativas": [
+   "os maiores de quatorze anos, mediante autorização expressa dos pais.",
+   "os maiores de dezesseis anos, com pleno discernimento no ato.",
+   "apenas os maiores de dezoito anos.",
+   "os menores de dezesseis anos, se emancipados pelos pais.",
+   "somente os que tenham curso superior."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "a7c3300ed431566c9f9fefc0ebf07be5",
+  "alternativas": [
+   "a perda de mandato eletivo, de forma imediata, sem necessidade de decisão do Poder Legislativo.",
+   "a pena de reclusão, no regime fechado, após o trânsito em julgado da decisão da corte de contas.",
+   "as sanções previstas em lei, entre as quais multa proporcional ao dano causado ao erário.",
+   "a pena de prisão administrativa, por até noventa dias, mediante decisão do plenário do Tribunal.",
+   "a indisponibilidade de todos os bens pessoais do agente, por prazo indeterminado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "98a2e441559742e2a56a21dc16bceac4",
+  "alternativas": [
+   "cinquenta por cento para a União e sessenta por cento para os Estados e para os Municípios.",
+   "setenta por cento para a União e oitenta por cento para os Estados e Municípios.",
+   "sessenta por cento para a União e cinquenta por cento para os Estados e para os Municípios.",
+   "trinta por cento para qualquer ente da federação, sem distinção entre os níveis de governo.",
+   "quarenta por cento para a União e cinquenta por cento para os Estados e para os Municípios."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "690ac83b3c2bbab890bdbbe02bfe06d4",
+  "alternativas": [
+   "garantia absoluta de que não há nenhuma distorção, fraude ou erro nas demonstrações, em qualquer valor ou natureza, ainda que haja distorção relevante e generalizada.",
+   "opinião do auditor sobre se as demonstrações foram elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de relatório aplicável.",
+   "certificação de que a entidade cumpriu todas as leis e todos os regulamentos aplicáveis, inclusive os de natureza ambiental.",
+   "preparação das demonstrações contábeis pelo próprio auditor, que as assina em nome da administração da entidade.",
+   "avaliação da eficiência da gestão e da oportunidade das decisões de investimento, tomadas pelos gestores."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "2446233d05e62ce8f05953c280c751f0",
+  "alternativas": [
+   "esganadura, porque a presença de vômito na árvore brônquica é achado exclusivo de agressão manual.",
+   "aspiração de conteúdo gástrico, a qual deve ser distinguida da regurgitação pós-morte por exame histológico.",
+   "afogamento em líquido, pois toda aspiração de líquido corresponde a mergulho em água doce ou salgada.",
+   "eletroplessão, porque a corrente elétrica induz o vômito e a aspiração.",
+   "enforcamento, porque o conteúdo gástrico só atinge as vias aéreas pela compressão externa do pescoço pelo laço."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "b2df63b2c1aebd01561a58e394c4557b",
+  "alternativas": [
+   "somente roupas da vítima, porque o veneno é sempre absorvido pela pele e fica nos tecidos externos.",
+   "apenas a unha, que é o único material que conserva todas as substâncias ingeridas pela vítima.",
+   "apenas cabelo da vítima, que é suficiente para detectar qualquer substância.",
+   "apenas material do local de crime, sem coleta de material do cadáver, para evitar contaminação.",
+   "sangue, urina, conteúdo gástrico e fragmentos de órgãos como fígado e rim, acondicionados e identificados."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "21f31bf7d522068646787743ec022832",
+  "alternativas": [
+   "não comete ilícito, pois o sigilo profissional é absoluto.",
+   "pratica crime hediondo, desde que o fato comunicado envolva violência contra a pessoa.",
+   "pratica sempre crime de homicídio, por conivência com o autor do fato criminoso.",
+   "pratica contravenção penal, salvo se a comunicação expuser o paciente a procedimento criminal.",
+   "responde apenas perante o conselho de classe, sem qualquer repercussão penal."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "8033355ea764748e6f27453e4e1feb43",
+  "alternativas": [
+   "há sinais evidentes de asfixia por sufocação, pois essa é sempre a causa da morte súbita do lactente, ainda que a necropsia aponte outra causa.",
+   "o lactente morre durante o sono, com ou sem causa evidente encontrada na necropsia realizada.",
+   "há suspeita de crime, e a síndrome se torna sinônimo de homicídio por sufocação.",
+   "a morte permanece inexplicada após investigação completa, com necropsia, exame do local e revisão da história clínica.",
+   "a família não aceita a necropsia, o que torna dispensável o exame do local e da história clínica."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "395da55123e01e055cb5efa1feb581bb",
+  "alternativas": [
+   "a comunicação deve ser feita por oficial de justiça.",
+   "a comunicação pode ser feita por telefone, desde que gravada e arquivada por cinco anos.",
+   "é indispensável o aviso de recebimento assinado pelo próprio consumidor.",
+   "basta a publicação de edital em jornal de grande circulação na capital do Estado, afastada a necessidade de comunicação individual ao consumidor.",
+   "é dispensável o aviso de recebimento (AR) na carta de comunicação, bastando a comprovação do envio ao endereço fornecido pelo credor."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "38106ed589ef49846dc9f56df15b296f",
+  "alternativas": [
+   "o consumidor sempre paga tarifa específica pelo uso do espaço de estacionamento.",
+   "o estacionamento é serviço agregado à atividade principal, que atrai a clientela e gera dever de segurança.",
+   "o dano ao veículo se equipara a caso fortuito externo, que obriga o fornecedor a indenizar o cliente.",
+   "o fornecedor pode afastar essa responsabilidade por meio de aviso afixado na entrada.",
+   "a responsabilidade dependeria da prova de que um funcionário da empresa participou do furto."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "7b4ef88d07ab18c268d118877832487a",
+  "alternativas": [
+   "produtos cujo preço seja superior ao praticado por fornecedores concorrentes.",
+   "serviços prestados por fornecedor estrangeiro.",
+   "práticas no fornecimento de produtos e serviços considerados perigosos ou nocivos.",
+   "contratos de consumo celebrados à vista, quando o produto não for entregue de imediato.",
+   "campanhas publicitárias que prometam desconto em período limitado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "c232735043e88625b52edf6936cf74a8",
+  "alternativas": [
+   "na boa-fé e no equilíbrio nas relações entre consumidores e fornecedores.",
+   "na isenção de responsabilidade dos fornecedores que invistam em inovação tecnológica.",
+   "na preponderância da livre iniciativa sobre os direitos do consumidor.",
+   "na vedação de novas tecnologias que possam prejudicar a atividade dos fornecedores.",
+   "na prevalência absoluta da vontade do consumidor sobre a política econômica do Estado."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "9d0c53d53555de43ed7eb4127ba04a1b",
+  "alternativas": [
+   "seja limitada a um salário mínimo por evento.",
+   "possa ser limitada, em situações justificáveis.",
+   "seja sempre ilimitada, em igualdade com o consumidor pessoa natural.",
+   "seja fixada pelo fornecedor, de modo unilateral e irrecorrível.",
+   "seja sempre excluída, pois a pessoa jurídica deve suportar seus riscos."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "5f87f37ca1c762eabced7f68c005bb65",
+  "alternativas": [
+   "responde apenas se o consumidor comprovar que o comerciante conhecia o defeito do carvão.",
+   "responde pelo dano, pois o produto foi fornecido sem identificação clara do fabricante.",
+   "não responde, desde que informe ao consumidor que o produto é vendido sem garantia.",
+   "responde somente depois de esgotados todos os meios de localizar e demandar o fabricante.",
+   "não responde, pois a responsabilidade pelo fato do produto é exclusiva do fabricante."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "3c7c2948e9a8b4260d10ee627f80c495",
+  "alternativas": [
+   "exigir a rescisão do contrato apenas se o vício for comunicado ao fabricante em até sete dias.",
+   "exigir apenas o conserto do motor, vedada a substituição por outro refrigerador novo.",
+   "aguardar sempre o prazo de trinta dias para que o fornecedor tente consertar o produto.",
+   "pedir somente o abatimento do preço, pois a troca do produto depende do consentimento do fornecedor.",
+   "exigir de imediato a substituição, a restituição do preço ou o abatimento, sem aguardar os trinta dias."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "cfe4e64ed07c9265db473dd29f819379",
+  "alternativas": [
+   "o fornecedor imediato, exceto quando identificado claramente seu produtor.",
+   "o órgão de vigilância sanitária que fiscalizou a feira onde o produto foi vendido.",
+   "sempre e somente o produtor rural, ainda que não tenha sido identificado.",
+   "o consumidor, que deve inspecionar o produto antes de comprar, por se tratar de bem perecível.",
+   "o transportador do produto, que responde perante o consumidor."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "8427198859747cfe5557c08d64ceac28",
+  "alternativas": [
+   "apenas se o pedido for julgado improcedente por insuficiência de provas, o que impede nova ação.",
+   "apenas se procedente o pedido, para beneficiar todas as vítimas e seus sucessores.",
+   "tanto na procedência quanto na improcedência, vinculando todas as vítimas.",
+   "apenas no caso de improcedência do pedido, para que o fornecedor fique livre de novas ações.",
+   "somente em relação aos consumidores que tenham sido nominalmente citados no processo."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "3b3925fd3932344e873eaaba108a0689",
+  "alternativas": [
+   "a Defensoria Pública.",
+   "o cidadão, isoladamente.",
+   "o partido político.",
+   "o juiz da causa.",
+   "a Ordem dos Músicos do Brasil."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "edfcbd042bdc65d757e6b4e2e49f40b2",
+  "alternativas": [
+   "somente quanto aos sócios que sejam administradores.",
+   "conhecendo ou devendo conhecer-lhes a ilegitimidade.",
+   "somente se a sociedade estiver em liquidação judicial.",
+   "apenas se houver dolo comprovado em ação criminal.",
+   "independentemente de conhecimento."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "56ae54a699f8db3829a71cc2e62ed3fa",
+  "alternativas": [
+   "na proporção em que participem das perdas sociais, salvo cláusula de responsabilidade solidária.",
+   "apenas na proporção do capital que ainda não tenham integralizado, vedada a cobrança do restante.",
+   "em partes iguais, independentemente de sua participação nas perdas.",
+   "solidariamente, sem a possibilidade de cláusula que limite a responsabilidade de cada um.",
+   "apenas o sócio administrador, vedada a responsabilidade dos demais sócios pela diferença."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "3e9e7fe46ec55da5ea3841b4f1dfb783",
+  "alternativas": [
+   "torna-se administrador vitalício, sem possibilidade de destituição pelos demais sócios.",
+   "mantém sua responsabilidade limitada ao valor da quota.",
+   "é automaticamente excluído da sociedade, sem direito de receber o valor de suas quotas.",
+   "fica sujeito às responsabilidades de comanditado, salvo procuração para negócio determinado.",
+   "passa a responder apenas pelos atos que tenha praticado, e não pelas obrigações da sociedade."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "c51718871025f40c9b96d7faef2c27f0",
+  "alternativas": [
+   "o direito de cobrar do sacado o valor constante do título.",
+   "o direito de exigir juros de mora sobre o valor da dívida.",
+   "o direito de endossar a duplicata a terceiros.",
+   "o direito de regresso contra endossantes e avalistas.",
+   "o direito de extrair a triplicata, que passa a ser exclusiva do sacado."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "0dbbab94bf68834585921a9d327152ac",
+  "alternativas": [
+   "o recebeu por simples tradição, ainda que de quem não era o legítimo possuidor.",
+   "o tenha recebido sem apresentá-lo ao devedor, no prazo de trinta dias.",
+   "o adquiriu por preço inferior ao valor nominal.",
+   "é parente do emitente, independentemente da forma de aquisição do título.",
+   "o adquiriu de boa-fé e conforme as normas de circulação."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "51ef01ef7fe990e183bd5ff682bd339a",
+  "alternativas": [
+   "o Ministério Público.",
+   "apenas o credor com garantia real.",
+   "o juiz de ofício.",
+   "o Banco Central.",
+   "qualquer credor."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "15c3eb9a2b2414fddfc070e7b03ae3dd",
+  "alternativas": [
+   "dois anos, em regra, podendo ser prorrogada em circunstâncias excepcionais, persistindo os motivos que a ensejaram.",
+   "tempo indeterminado, enquanto o processo penal estiver em curso.",
+   "seis meses, sem possibilidade de prorrogação, em razão do alto custo do programa para os cofres públicos.",
+   "cinco anos, prorrogáveis automaticamente até o fim do processo.",
+   "dez anos, prorrogáveis por igual período."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "0f99876865fb3c327a753a777e8efa27",
+  "alternativas": [
+   "proibiu a exploração econômica dos recursos naturais em todos os países signatários.",
+   "restringiu o direito ao meio ambiente aos Estados desenvolvidos, que arcarão com o custo da proteção.",
+   "transferiu para a Corte Internacional de Justiça o controle da emissão de poluentes de todos os Estados.",
+   "criou o Tribunal Penal Internacional, encarregado de julgar os crimes ambientais cometidos por empresas.",
+   "reconheceu o direito a condições de vida adequadas em meio ambiente de qualidade e o dever de protegê-lo."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "36780f4cdd7c564ed193953d59ed8703",
+  "alternativas": [
+   "a ausência de legitimidade processual dos índios, que dependem exclusivamente da tutela estatal para ir a juízo.",
+   "a possibilidade de remoção de grupos indígenas de suas terras por decreto presidencial.",
+   "sua organização social, costumes, línguas, crenças e tradições, e os direitos originários sobre as terras que tradicionalmente ocupam, competindo à União demarcá-las.",
+   "a propriedade plena das terras indígenas, que podem ser livremente vendidas ou arrendadas pelas comunidades.",
+   "a competência dos Estados para demarcar, por delegação do Presidente da República, as terras indígenas situadas em seu território e definir os direitos sobre elas."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "c4c401869744a4fc3ac682dbe6d6e595",
+  "alternativas": [
+   "constitui crime, e a fiança pode ser concedida pelo delegado de polícia.",
+   "não constitui crime autônomo, apenas agrava a pena do delito anterior praticado pelo agressor.",
+   "constitui crime, e a fiança, quando cabível, só pode ser concedida pela autoridade judicial.",
+   "constitui mera infração administrativa, punida com multa fixada pelo juiz do caso.",
+   "só constitui crime se a medida tiver sido decretada pelo juiz criminal, e não pelo juiz cível."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "34a888ab383dcc30aa7363cf2754339b",
+  "alternativas": [
+   "da proteção do trabalho infantil, fixando a idade mínima de dezesseis anos para qualquer atividade, sem exceção para a condição de aprendiz.",
+   "da jornada máxima de oito horas diárias para todos os trabalhadores, em qualquer setor.",
+   "da liberdade sindical, proibindo a contratação de empregados não filiados a sindicato.",
+   "da proteção contra o desemprego, com seguro a ser pago pelo Estado.",
+   "da discriminação em matéria de emprego e profissão, exigindo política de igualdade de oportunidade e de tratamento."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "2a579e2fc56b01bab272221d3d4d575d",
+  "alternativas": [
+   "oferecimento da denúncia pelo Ministério Público.",
+   "julgamento de primeira instância.",
+   "recebimento da denúncia pelo juiz competente.",
+   "interrogatório do acusado na fase policial.",
+   "trânsito em julgado de sentença penal condenatória."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "83338daacaf1f8d4fb09a8f8036a09f2",
+  "alternativas": [
+   "contra o patrimônio privado, em locais de grande circulação de pessoas, mediante violência.",
+   "contra servidores públicos no exercício de suas funções.",
+   "contra agentes de segurança pública, em operações de repressão ao tráfico de drogas.",
+   "contra a propriedade rural produtiva, para fins de reivindicação fundiária e reforma agrária.",
+   "contra a ordem constitucional e o Estado democrático, sendo crime também imprescritível."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "8aa40c451260d7d5d9efbf8333829beb",
+  "alternativas": [
+   "a restrição do direito de greve às categorias de trabalhadores do setor público, ficando vedado ao setor privado.",
+   "a proibição de formação de sindicatos, para preservar a unidade nacional e a ordem pública.",
+   "o direito de greve ilimitado, inclusive para forças armadas e para a polícia.",
+   "o direito de fundar sindicatos e de filiar-se ao de sua escolha, e o direito de greve, nos termos das leis do país.",
+   "a filiação sindical obrigatória a todos os trabalhadores, sem possibilidade de recusa individual."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "009651f933a3adf030bd6595a6db55c4",
+  "alternativas": [
+   "prevenir, investigar e punir as violações de direitos humanos, em situação de desaparecimento forçado de pessoas.",
+   "conceder anistia geral aos agentes envolvidos, como forma de garantir a pacificação nacional após o conflito.",
+   "abster-se de investigar fatos ocorridos em período de exceção, para preservar a estabilidade das instituições.",
+   "indenizar apenas as vítimas diretas, sem alcance sobre os familiares dos desaparecidos.",
+   "julgar, por tribunais militares, os autores de violações de direitos humanos cometidas em tempo de guerra."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "88a7a2bab401dcda7c6377ad16c89cba",
+  "alternativas": [
+   "cem por cento da média dos salários de contribuição.",
+   "dois salários mínimos.",
+   "um salário mínimo.",
+   "noventa e um por cento do salário de benefício.",
+   "cinquenta por cento do salário de benefício."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "0fac535f5eeccb70c62a2c57b546f7b9",
+  "alternativas": [
+   "sessenta e dois anos, se homem, e cinquenta e sete anos, se mulher, com tempo mínimo fixado por regulamento.",
+   "sessenta anos, se homem, e cinquenta e cinco anos, se mulher, observado o tempo mínimo de contribuição.",
+   "setenta anos, se homem, e sessenta e cinco anos, se mulher, observados trinta anos de contribuição.",
+   "sessenta e cinco anos, se homem, e sessenta e dois anos, se mulher, observado o tempo mínimo de contribuição.",
+   "sessenta e cinco anos, se homem, e sessenta anos, se mulher, dispensado o tempo mínimo de contribuição."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "c6ece1cc8729b85cccaa81697a011131",
+  "alternativas": [
+   "a contagem de tempo de serviço público federal, estadual ou municipal.",
+   "a contagem de tempo de atividade rural, ainda que mediante indenização das contribuições.",
+   "a contagem de tempo em dobro ou em outras condições especiais, salvo se prevista em lei.",
+   "a contagem de tempo anterior à obrigatoriedade de filiação, mesmo que haja indenização.",
+   "a emissão de certidão de tempo de contribuição por regime previdenciário diverso do geral."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "aecae7585fea8cec80df068808c25c4c",
+  "alternativas": [
+   "ao salário-família e à reabilitação profissional, quando empregado.",
+   "ao auxílio-acidente e ao auxílio-reclusão.",
+   "ao abono anual e à nova aposentadoria, com recálculo do valor do benefício.",
+   "ao auxílio por incapacidade temporária e à aposentadoria especial, nos termos do regulamento.",
+   "à pensão por morte e ao salário-maternidade, quando contribuinte individual."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "ffbd899ecb91f4beaa7707ceb47c5d7e",
+  "alternativas": [
+   "a contagem de tempo de serviço público federal, estadual e municipal exercido sob regime próprio de previdência.",
+   "a averbação de tempo de serviço militar obrigatório prestado nas Forças Armadas, mesmo que não aproveitado.",
+   "a contagem de tempo de atividade rural exercida em regime de economia familiar, ainda que com indenização.",
+   "o cômputo do tempo de contribuição vertido na qualidade de segurado facultativo.",
+   "a contagem de tempo de contribuição fictício."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "9a908a8cc3b0139eeb05f64150249a4f",
+  "alternativas": [
+   "o dono da obra é sempre isento de responsabilidade, quando a obra for contratada com empreiteira regular.",
+   "o benefício de ordem é aplicável, devendo a Previdência cobrar primeiro do construtor, e só depois do dono, ficando o dono da obra livre de responsabilidade.",
+   "a responsabilidade se limita ao período em que a obra permaneceu sob a posse direta do proprietário.",
+   "a responsabilidade é subsidiária e limitada ao valor do contrato celebrado com o construtor.",
+   "não se aplica o benefício de ordem, ressalvado o direito de regresso contra o executor da obra."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "5064f8bcbe9cb4b523e51724a5d6cf8d",
+  "alternativas": [
+   "para hospitais com mais de duzentos leitos.",
+   "nos casos previstos em lei.",
+   "por decisão do Conselho Nacional de Saúde, mediante resolução.",
+   "quando houver convênio com a Organização Mundial da Saúde, em tratado ratificado pelo Congresso Nacional.",
+   "por autorização do Presidente da República, em ato discricionário."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "47b4dc15794b03c4a28e771dea540eee",
+  "alternativas": [
+   "res nullius, passíveis de apropriação por quem os capture primeiro, em qualquer época do ano.",
+   "propriedade do Estado, sendo proibida sua utilização, perseguição, destruição, caça ou apanha.",
+   "propriedade da União, vedada a gestão por Estados ou Municípios.",
+   "bens de uso comum do povo, que podem ser caçados para consumo próprio sem autorização.",
+   "propriedade do dono da terra em que se encontrem, que pode dispor deles como bens particulares."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "53e3fc4695cb1f7dae7f312160fc76d5",
+  "alternativas": [
+   "dispensa o cumprimento de qualquer obrigação de fazer, sendo cabível apenas a indenização.",
+   "impede o Ministério Público de propor ação civil pública pelo mesmo fato.",
+   "tem eficácia de título executivo extrajudicial, mediante cominações em caso de descumprimento.",
+   "só vale após homologação judicial, sem a qual não produz qualquer efeito jurídico.",
+   "extingue a responsabilidade administrativa e penal do infrator, pela reparação do dano."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "c7b832ecac19cf83538ee3546e5982d5",
+  "alternativas": [
+   "inconstitucional, por usurpar a competência privativa do Congresso para legislar sobre genética.",
+   "constitucional apenas se o embrião tiver sido congelado há mais de dez anos.",
+   "inconstitucional, pois o direito à vida começa com a fecundação.",
+   "constitucional, e não viola o direito à vida nem a dignidade da pessoa humana.",
+   "constitucional, desde que cada pesquisa seja autorizada pelo Supremo Tribunal Federal."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "3fd286dd593db02283110cb9d6a18bbd",
+  "alternativas": [
+   "apenas a suspensão condicional do processo se aplica, vedadas a transação penal e a exigência de representação.",
+   "são cabíveis, se a pena for aplicada em dobro, em razão da disputa, o que elimina a restrição legal da lei geral.",
+   "todos esses institutos são cabíveis, porque a lesão corporal culposa é infração de menor potencial ofensivo.",
+   "esses institutos são cabíveis, exceto se a vítima tiver sofrido lesão de natureza leve, que gera ação penal pública incondicionada.",
+   "a transação, a representação e a suspensão não se aplicam à lesão culposa de quem participa de corrida não autorizada."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "17e4752e7991019dd896322d6d965977",
+  "alternativas": [
+   "pune apenas a mãe, sendo o casal beneficiário considerado terceiro de boa-fé.",
+   "pune quem entrega filho mediante paga e quem oferece ou efetiva a paga ou recompensa.",
+   "só tipifica o crime se a entrega ocorrer para pessoas residentes no exterior, hipótese de tráfico internacional.",
+   "pune apenas o casal que pagou, vez que a mãe estaria em estado de necessidade em razão da situação financeira.",
+   "trata o fato como mera irregularidade no processo de adoção, resolvida na esfera da Vara da Infância."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "a927e834119961936d3037b06e7d9391",
+  "alternativas": [
+   "metade do salário mínimo.",
+   "dois salários mínimos.",
+   "três salários mínimos.",
+   "um quarto do salário mínimo.",
+   "um salário mínimo."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "75880f715ba593a6218b0a0270c937b2",
+  "alternativas": [
+   "funcional para processar e julgar a causa.",
+   "relativa, passível de prorrogação por vontade das partes.",
+   "subsidiária, apenas em caso de omissão do Ministério Público.",
+   "concorrente com a de qualquer juízo da capital do Estado.",
+   "exclusiva da Justiça Federal."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "a0fe69734f864fb6c67bfb17a8375507",
+  "alternativas": [
+   "não poderá ser inferior a dez dias úteis.",
+   "é fixado pelo órgão requisitado, de acordo com a sua conveniência.",
+   "é de trinta dias.",
+   "não poderá ser superior a cinco dias corridos.",
+   "é de quarenta e oito horas, em razão da urgência de toda investigação."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "be2d16a05ef3b307324ddfb16ce11d6f",
+  "alternativas": [
+   "pode ser instaurado por qualquer legitimado à ação civil pública.",
+   "é procedimento administrativo investigatório, inquisitorial, que não é condição para a propositura da ação civil pública.",
+   "tem eficácia de coisa julgada quanto aos fatos que apurar.",
+   "é pré-requisito indispensável para o ajuizamento da ação civil pública.",
+   "é procedimento judicial, presidido por juiz de direito, com contraditório e ampla defesa obrigatórios desde a sua instauração."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8b2d3eb813a974183f4d0af3938a54f4",
+  "alternativas": [
+   "poderá propor a nova ação apenas se for o autor da primeira.",
+   "poderá rediscutir a mesma prova, apenas por meio de ação rescisória.",
+   "só poderá propor a nova ação após o prazo de cinco anos.",
+   "fica impedido de ajuizar nova ação, pois a coisa julgada alcança todos os legitimados.",
+   "poderá intentar nova ação com idêntico fundamento, valendo-se de nova prova."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "849cbe5392934009a42719b30e28b291",
+  "alternativas": [
+   "de qualquer comarca do país onde haja ao menos um consumidor atingido, à livre escolha da operadora ré no momento da contestação.",
+   "do Superior Tribunal de Justiça, em instância originária.",
+   "exclusivo do local do domicílio do primeiro consumidor lesado.",
+   "da sede da associação autora.",
+   "da capital do Estado ou do Distrito Federal, aplicando-se as regras do Código de Processo Civil sobre a concorrência de competências."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "9ed87461649a52148a942fed095f03f5",
+  "alternativas": [
+   "de residência do último adquirente do bem, ainda que ele não seja o proprietário nem o possuidor.",
+   "de nacionalidade do proprietário.",
+   "em que estiverem situados, salvo os bens móveis que o proprietário traga consigo, regidos pela lei de seu domicílio.",
+   "em que for celebrado o contrato de aquisição do bem.",
+   "em que se encontre a sede da seguradora do bem."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "729abaf133a88694b40e8f25e5863f0a",
+  "alternativas": [
+   "do país em que ocorreu a primeira união estável.",
+   "do país de nacionalidade do marido.",
+   "brasileira, por ter sido o casamento celebrado no Brasil.",
+   "do último domicílio, após a dissolução do casamento.",
+   "do primeiro domicílio conjugal."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "11e05adcad8926fee40069564945bd5f",
+  "alternativas": [
+   "respondem pelos atos de ofício perante a justiça local.",
+   "não gozam de qualquer imunidade, nem pelos atos de ofício.",
+   "gozam de inviolabilidade pessoal absoluta, idêntica à dos agentes diplomáticos, inclusive por crimes graves.",
+   "têm imunidade penal ilimitada, inclusive para os crimes comuns.",
+   "não podem ser detidos ou presos preventivamente, salvo em caso de crime grave e por decisão da autoridade judiciária competente."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "13f8a8fdd787d30ef3282b2a45a6346e",
+  "alternativas": [
+   "julga indivíduos acusados de genocídio e crimes contra a humanidade.",
+   "é órgão da Organização dos Estados Americanos, com sede em Washington.",
+   "indivíduos e empresas podem ajuizar ação contra Estados, sem consentimento prévio, perante a Corte em Haia.",
+   "só Estados podem ser partes em casos contenciosos, e sua jurisdição depende do consentimento dos Estados.",
+   "suas decisões são recorríveis ao Conselho de Segurança."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "b3e79026483347c3ecd02ec84247bd81",
+  "alternativas": [
+   "violência, negligência e discriminação, com sistema educacional inclusivo em todos os níveis.",
+   "acesso a escolas comuns, sendo a matrícula em escolas especiais obrigatória.",
+   "adaptações razoáveis, que são dispensáveis quando houver custo para a escola.",
+   "acompanhamento por profissionais de apoio, sempre restrito às escolas particulares.",
+   "participação nas atividades extracurriculares, reservadas aos estudantes sem deficiência."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "545a32bb876a56836f4f513398afad2f",
+  "alternativas": [
+   "a coleta ilimitada de dados pelas empresas, mediante consentimento tácito do titular, sem necessidade de informação clara e específica.",
+   "o respeito à privacidade e a autodeterminação informativa, com o titular exercendo controle sobre seus dados.",
+   "a proibição de qualquer tratamento de dados pelo poder público, que deve utilizar apenas registros em papel e arquivos físicos.",
+   "a livre divulgação de dados pessoais sensíveis, desde que já constem em bases públicas de consulta e em redes sociais abertas.",
+   "a atuação exclusiva de empresas nacionais no tratamento de dados, vedado o envio ao exterior."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8775c57bc0c3a84198dc162148640f1e",
+  "alternativas": [
+   "a vedação de que a Justiça Desportiva se submeta à ordem do Poder Judiciário.",
+   "a subordinação das entidades desportivas ao Ministério do Esporte, que aprova seus estatutos e nomeia seus dirigentes eleitos.",
+   "a obrigatoriedade de que todo esporte profissional seja custeado pelo Estado, em nome do interesse público e da formação de atletas.",
+   "a destinação de recursos públicos prioritariamente ao esporte educacional e, em casos específicos, ao de alto rendimento.",
+   "a proibição de patrocínios privados a clubes e atletas, por risco de conflito com a moralidade administrativa e a impessoalidade."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "234a1bd594e70b0cffee193660a2f3f5",
+  "alternativas": [
+   "a satisfação da chefia imediata.",
+   "o reconhecimento pessoal do servidor.",
+   "a ampliação do número de normas internas.",
+   "o bem comum.",
+   "a economia de recursos."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "b3754272938db9ba08cfe380a5410cf5",
+  "alternativas": [
+   "revista pessoal nos casos previstos em lei.",
+   "detenção para averiguação.",
+   "tortura nem a tratamento desumano ou degradante.",
+   "prisão em flagrante, em qualquer hipótese, inclusive quando houver indícios veementes de autoria.",
+   "interrogatório policial."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b3eba73cc7d162cba6239a0fe893ee98",
+  "alternativas": [
+   "manter o atendimento integral, como se a greve não existisse.",
+   "ocultar do usuário os motivos da paralisação para evitar desgaste.",
+   "impedir a entrada de colegas que decidirem trabalhar durante o movimento.",
+   "deixar o serviço sem qualquer garantia à população.",
+   "zelar pelas exigências específicas da defesa da vida e da segurança coletiva."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "bc17ee03d664708563f21d7bd35805c0",
+  "alternativas": [
+   "o pronunciamento prévio do tribunal de contas, como condição de procedibilidade da ação.",
+   "o mero descumprimento de formalidade legal por parte do agente.",
+   "a prova de culpa leve, suficiente para a condenação.",
+   "apenas a existência de dano ao erário, independentemente da intenção do agente e das circunstâncias do caso.",
+   "a comprovação de dolo do agente, não bastando a mera culpa ou o simples erro de gestão."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "681992d42f52c1e2b88bd0c666c8c695",
+  "alternativas": [
+   "igual prazo, quando as circunstâncias o exigirem.",
+   "prazo indeterminado, a critério do presidente.",
+   "trinta dias, sem possibilidade de nova prorrogação.",
+   "cento e oitenta dias.",
+   "até um ano, para os casos de maior complexidade."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "deefbf005706f11289ef8f7afa191fd6",
+  "alternativas": [
+   "escolher a empresa do amigo, pois a proposta mais vantajosa deve prevalecer.",
+   "comunicar o vínculo à chefia e, havendo risco à imparcialidade, afastar-se da decisão.",
+   "pedir ao amigo que apresente a proposta em nome de terceiro, para evitar suspeitas.",
+   "escolher outra empresa, mesmo que mais cara, para demonstrar que não favorece amigos nem aparenta favorecê-los.",
+   "omitir o vínculo, pois amizade não é motivo legal de impedimento nas compras públicas."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c72d71c813ef7831a0cf2df6810515bc",
+  "alternativas": [
+   "onerosidade, segundo o qual o titular deve pagar ao controlador pelo uso e pelo armazenamento de seus dados.",
+   "opacidade, que dispensa o tratamento transparente dos dados quando o controlador for órgão da Administração.",
+   "generalidade, que autoriza coletar o máximo de dados possível, para eventuais usos futuros ainda não definidos.",
+   "supremacia do órgão, que dispensa o consentimento do titular e qualquer base legal.",
+   "finalidade, com propósitos legítimos e informados ao titular, sem tratamento posterior incompatível."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "7bfa49c8342d93ba5e1eadf37529b629",
+  "alternativas": [
+   "transfere ao servidor a culpa por quaisquer erros no atendimento e nas ocorrências em que ele atuar.",
+   "justifica a punição de quem busca ajuda, por demonstrar fragilidade.",
+   "dispensa o servidor das normas de conduta, quando em tratamento.",
+   "cuida da integridade do servidor e reduz riscos de condutas inadequadas com o público.",
+   "substitui a apuração disciplinar por tratamento psicológico."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "f956baa6f73f64b5391fafd816d56444",
+  "alternativas": [
+   "é irrelevante, pois a gratuidade não impede que o servidor sugira doações.",
+   "é regular, pois contribuições voluntárias para o setor são sempre admitidas pela chefia.",
+   "constitui exigência indevida de vantagem e pode configurar crime e infração funcional.",
+   "é admitida, quando o cidadão tiver condição financeira para pagar um valor simbólico ao setor.",
+   "é regular, se o dinheiro for entregue ao servidor mais antigo da unidade e não ao próprio atendente."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "0ce4428443afde97e0d269743a0042fe",
+  "alternativas": [
+   "o tratamento privilegiado em processos penais.",
+   "a substituição obrigatória por curador em todos os atos da vida civil.",
+   "a isenção de qualquer obrigação legal, em razão da condição pessoal e da necessidade de proteção estatal.",
+   "o direito de decidir sozinha sobre questões que envolvam a coletividade, sem consulta a outras pessoas.",
+   "o exercício dos direitos e das liberdades fundamentais, visando à sua inclusão social."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4964eea129f64db47caffebdcb16be41",
+  "alternativas": [
+   "aplicar uma prova de nivelamento aos alunos com deficiência, para fixar o rendimento mínimo exigido em cada ano.",
+   "estabelecer metas iguais às do grupo, com a verificação do cumprimento ao final do bimestre.",
+   "definir o diagnóstico clínico, que determina a série e a turma em que o estudante será matriculado.",
+   "realizar o estudo de caso, identificando as necessidades específicas e as barreiras à participação do aluno.",
+   "selecionar os recursos mais caros disponíveis, que garantem o melhor resultado a todos os alunos."
   ],
   "correta": 3
  },
