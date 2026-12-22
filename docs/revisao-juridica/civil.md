@@ -1,19 +1,20 @@
 # Revisão jurídica — grupo "civil" (questões novas e ativas, índice ≥ 13399)
 
 Data: 21 e 22/12/2026. Arquivos: `backend/revisoes/rev-jur-civil-01.json` (34 correções), `rev-jur-civil-02.json` (30),
-`rev-jur-civil-03.json` (11) e `backend/revisoes/desativar-jur-civil.json` (40 desativações propostas). Gabarito e ordem das
+`rev-jur-civil-03.json` (11) e `backend/revisoes/desativar-jur-civil.json` (41 desativações propostas). Gabarito e ordem das
 alternativas não mudaram. `seed-extra.json` e `desativar.json` não foram editados.
 
 ## Atenção, coordenador
 
 - **`desativar-jur-civil.json` não é lido pelo `tools/revisoes.mjs`.** Na `main` local de 22/12 faltam só os ids
-  **e18131 e e19290** em `desativar.json`.
+  **e18131, e19290 e e27669** em `desativar.json`.
 - Falta juntar também o que veio depois do commit 1735515: correções de e23705, e30512 e e28320.
 - Rodar `node tools/revisoes.mjs montar` depois de juntar (`seed-revisoes.json` é gerado e pode dar conflito).
 
 ## Como foi conferido
 
-Duas passadas sobre as 3408 questões novas e ativas:
+Duas passadas sobre as 3408 questões novas e ativas (depois, a terceira, no fim deste relatório, leu por inteiro
+as que aqui tiveram leitura abreviada e continuavam ativas):
 
 1. **1470** (as que citam número, artigo, súmula ou lei): enunciado, alternativas e explicação.
 2. **As outras 1938:** enunciado e correta na primeira passada; na segunda, as alternativas erradas, para achar
@@ -134,14 +135,15 @@ conferido em fonte.
 
 As questões ativas que só tinham leitura abreviada foram lidas com enunciado, alternativas e explicação inteiros,
 matéria por matéria (Internacional, Bancário, Direitos Coletivos, Agrário, Consumidor, Ambiental, Empresarial,
-Direito Coletivo e Civil). Agrário, Consumidor e Empresarial não tiveram achado novo.
+Direito Coletivo e Civil). Agrário e Consumidor não tiveram achado novo.
 
-**4 desativações novas** (no total, 40):
+**5 desativações novas** (no total, 41):
 
 | id | Motivo |
 |---|---|
 | e14681 | Duas corretas: a sucessão de imóveis situados no Brasil também segue a lei do domicílio do falecido (LINDB, art. 10). |
 | e20372 | O enunciado se baseia na Lei 7.102/1983, revogada pela Lei 14.967/2024 (art. 70). |
+| e27669 | O enunciado diz "Segundo o Código Civil" sobre seguro; os arts. 757 a 802 foram revogados pela Lei 15.040/2024. A correção de explicação da primeira passada não bastava. |
 | e18131, e19290 | O enunciado diz que a PLR não pode ser paga em periodicidade inferior a um semestre; a Lei 10.101, art. 3º, § 2º (Lei 12.832/2013), fala em trimestre civil. |
 
 **`rev-jur-civil-03.json` (11):**
@@ -160,7 +162,7 @@ Direito Coletivo e Civil). Agrário, Consumidor e Empresarial não tiveram achad
 | e30512 | Explicação negava a compensação dos dias de greve; o Tema 531 a permite havendo acordo. |
 | e28320 | Acrescentado o CC, art. 1.815-A (Lei 14.661/2023). |
 
-Conferido no Planalto nesta passada: Leis 5.584 (arts. 14 a 18), 9.984 (art. 3º), 10.101 (art. 3º, § 2º),
+Conferido no Planalto nesta passada: CLT (art. 791-A, § 1º) e Leis 5.584 (arts. 14 a 18), 9.984 (art. 3º), 10.101 (art. 3º, § 2º),
 10.779 (arts. 2º e 5º), 13.506 (art. 30), 14.661 e 14.967 (art. 70). Só por busca na web: ADI 7.265 e Tema 531.
 
 ## Sem conferência (dúvidas em aberto, mantidas no ar)
