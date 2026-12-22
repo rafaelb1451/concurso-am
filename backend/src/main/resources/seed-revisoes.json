@@ -3803,6 +3803,18 @@
   "correta": 1
  },
  {
+  "hash": "80af7d1071df1ff580f8c227b5a33c35",
+  "alternativas": [
+   "considera-se que recusou o consentimento, devendo o Estado pesquisador aguardar manifestação expressa e fundamentada do costeiro",
+   "perde o direito de impor condições ao projeto, mas o início da pesquisa continua dependente de autorização formal posterior",
+   "deve indenizar o Estado pesquisador pelos prejuízos da demora, ainda que o projeto jamais venha a ser executado",
+   "considera-se que consentiu tacitamente, podendo o projeto iniciar-se após o decurso dos prazos convencionais",
+   "transfere a decisão à Autoridade Internacional dos Fundos Marinhos, que autorizará ou negará a pesquisa em seu lugar"
+  ],
+  "correta": 3,
+  "explicacao": "O art. 252 da UNCLOS prevê consentimento tácito: o Estado pesquisador pode iniciar o projeto seis meses após ter prestado as informações, salvo se, dentro de quatro meses do seu recebimento, o Estado costeiro tiver recusado o consentimento, apontado inexatidões ou pedido informação complementar, ou houver obrigações pendentes de projeto anterior."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
