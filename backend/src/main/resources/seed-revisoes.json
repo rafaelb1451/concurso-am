@@ -4317,30 +4317,6 @@
   "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: a coleta é obrigatória para o condenado à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional. Não alcança contravenções nem infrações administrativas, que não geram pena de reclusão."
  },
  {
-  "hash": "d9e097261f22ac39b93e5b3ab74bb8d7",
-  "alternativas": [
-   "identificação do perfil genético, mediante extração de DNA por técnica adequada e indolor.",
-   "identificação por tatuagem, para marcar o condenado e facilitar a sua localização.",
-   "lobotomia, como medida terapêutica e de segurança de caráter obrigatório e permanente.",
-   "esterilização cirúrgica, como medida de prevenção da reincidência delitiva no futuro.",
-   "monitoração por radiofrequência, sempre aplicada ao regime fechado, em substituição ao DNA."
-  ],
-  "correta": 0,
-  "explicacao": "LEP, art. 9º-A: a identificação do perfil genético se faz por extração de DNA, por técnica adequada e indolor. Desde a Lei nº 15.295/2025 ela alcança todo condenado à pena de reclusão em regime inicial fechado (antes, apenas os condenados por crimes violentos graves e certos hediondos)."
- },
- {
-  "hash": "afe68370be70d164da45c995d9488eaa",
-  "alternativas": [
-   "apenas a morte da mulher ocorrida na residência da vítima, durante o período noturno.",
-   "violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher.",
-   "a morte de qualquer mulher, por motivo qualquer, ainda que não relacionado à condição feminina.",
-   "exclusivamente a morte da mulher em contexto de relação de trabalho ou de prestação de serviços.",
-   "somente a morte da mulher por seu cônjuge ou companheiro, com prévia prática de violência."
-  ],
-  "correta": 1,
-  "explicacao": "O feminicídio exige razões da condição do sexo feminino, que incluem violência doméstica e familiar e menosprezo ou discriminação à condição de mulher. Atenção: desde a Lei nº 14.994/2024 ele deixou de ser qualificadora do art. 121, § 2º, VI, e passou a ser crime autônomo (CP, art. 121-A)."
- },
- {
   "hash": "9f5547c5ed721042ea5dc82ff6a4b2ac",
   "alternativas": [
    "declarou a política constitucional e admitiu a heteroidentificação complementar à autodeclaração.",
@@ -4560,7 +4536,7 @@
   "hash": "0499a5b2a75e6f08f0d7e22461115594",
   "alternativas": [
    "condena o acusado a pena privativa de liberdade, hipótese típica de apelação contra sentença de mérito proferida.",
-   "absolve o acusado por insuficiência de provas, decisão impugnável apenas por revisão criminal após trânsito em julgado, sem que caiba interpretação conforme a legislação vigente sobre o assunto.",
+   "absolve o acusado por insuficiência de provas, decisão impugnável apenas por revisão criminal após trânsito em julgado.",
    "determina simples juntada de documento aos autos, ato ordinatório sem conteúdo decisório relevante para as partes.",
    "não recebe a denúncia, decide sobre prisão preventiva ou concede ou nega a menagem, nos casos legais.",
    "homologa acordo disciplinar interno da unidade, matéria estranha à jurisdição da Justiça Militar competente."
@@ -4635,7 +4611,7 @@
    "apresentar recurso contra sentença, exercício de direito que automaticamente revoga benefício concedido ao réu.",
    "descumprir a sentença, for condenado por crime doloso ou não reparar o dano sem motivo.",
    "receber promoção por antiguidade, fato administrativo incompatível com manutenção da suspensão condicional.",
-   "solicitar assistência jurídica gratuita, conduta que demonstra descumprimento das condições do período de prova, ainda que haja disciplina normativa específica sobre a matéria."
+   "solicitar assistência jurídica gratuita, conduta que demonstra descumprimento das condições do período de prova."
   ],
   "correta": 2,
   "explicacao": "CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave."
@@ -4686,18 +4662,6 @@
   ],
   "correta": 3,
   "explicacao": "O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda."
- },
- {
-  "hash": "82388ae66850ad21eb06ee175ab1f669",
-  "alternativas": [
-   "infrações administrativas, independentemente de processo judicial e de condenação.",
-   "qualquer contravenção, mesmo que de menor potencial ofensivo e sem pena de prisão, após o trânsito em julgado.",
-   "crimes dolosos praticados com violência grave contra a pessoa, ou por crimes hediondos.",
-   "apenas crimes contra o patrimônio, sem violência ou grave ameaça à pessoa.",
-   "crimes culposos de trânsito, ainda que sem lesão corporal à vítima ou a terceiro."
-  ],
-  "correta": 2,
-  "explicacao": "A Lei nº 12.654/2012 previu a coleta para condenados por crime doloso com violência grave contra a pessoa ou por crime hediondo. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado."
  },
  {
   "hash": "de73a8e41981480aea8650728c8b5a10",
@@ -5142,6 +5106,1073 @@
   ],
   "correta": 4,
   "explicacao": "Resolução CONTRAN nº 996/2023: a bicicleta elétrica tem motor auxiliar que só funciona com o pedalamento, sem acelerador, com velocidade máxima de assistência de 32 km/h."
+ },
+ {
+  "hash": "5a653ec93d5d709dbfc5246cfcea460c",
+  "alternativas": [
+   "civis que pratiquem crime militar contra a administração militar estadual, em qualquer hipótese prevista em lei",
+   "militares das Forças Armadas por crimes militares praticados no território do respectivo Estado",
+   "apenas ações disciplinares, sem competência para julgar crimes militares de policiais militares",
+   "todos os crimes dolosos contra a vida praticados por policiais militares, inclusive quando a vítima for civil, afastada em qualquer caso a competência do Tribunal do Júri, e as respectivas ações disciplinares",
+   "os militares dos Estados nos crimes militares definidos em lei e nas ações judiciais contra atos disciplinares militares, ressalvada a competência do júri nos crimes dolosos contra a vida de civil"
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 125, § 4º: a Justiça Militar estadual julga os militares dos Estados nos crimes militares e as ações contra atos disciplinares, ressalvada a competência do júri quando a vítima for civil. Civil não é julgado pela Justiça Militar estadual."
+ },
+ {
+  "hash": "b1852810617fdb4dbc21ce61dca1c9da",
+  "alternativas": [
+   "pelo domicílio do acusado, sempre",
+   "pelo lugar da infração penal",
+   "pela sede do Ministério Público Militar",
+   "pelo local de residência da vítima",
+   "pela unidade de origem do acusado"
+  ],
+  "correta": 1,
+  "explicacao": "CPPM, art. 88: a competência é, de regra, determinada pelo lugar da infração, com regras subsidiárias. Domicílio do acusado e residência da vítima não são o critério geral."
+ },
+ {
+  "hash": "5de7f535b1f48b81485c4dd1b612ecba",
+  "alternativas": [
+   "5 dias se o acusado estiver preso e 15 dias se estiver solto",
+   "10 dias se preso e 30 dias se solto, como no inquérito policial comum",
+   "40 dias se preso e 20 dias se solto, prazos de conclusão do IPM",
+   "8 dias em qualquer caso, por analogia ao prazo da deserção do CPM",
+   "24 horas se preso e 5 dias se solto, como na comunicação do flagrante"
+  ],
+  "correta": 0,
+  "explicacao": "O art. 79 do CPPM fixa a denúncia em 5 dias (acusado preso) e 15 dias (solto), contados do recebimento dos autos pelo Ministério Público Militar para esse fim."
+ },
+ {
+  "hash": "2a66b44882e25f3414e625a2c593b000",
+  "alternativas": [
+   "recurso ordinário ao Supremo Tribunal Federal, no prazo de 15 dias, em qualquer caso",
+   "agravo de instrumento ao Tribunal Regional Federal da respectiva região militar",
+   "correição parcial ao comandante da unidade, no prazo de 48 horas da sentença",
+   "embargos de declaração apenas, sendo vedado reexame de matéria fática em grau recursal",
+   "apelação ao Superior Tribunal Militar, no prazo de 5 dias, conforme o CPPM"
+  ],
+  "correta": 4,
+  "explicacao": "O CPPM prevê apelação das sentenças definitivas de condenação ou absolvição (art. 526), no prazo de cinco dias (art. 529), dirigida ao STM no âmbito da Justiça Militar da União."
+ },
+ {
+  "hash": "837e92135e16a17434e77b785373f0bc",
+  "alternativas": [
+   "Nos casos de crimes cuja pena máxima privativa de liberdade não exceda quatro anos, o juiz poderá conceder menagem, devendo o parquet se manifestar, no prazo de cinco dias, sobre a concessão de tal medida.",
+   "Segundo entendimento do Superior Tribunal Militar, a menagem é espécie de prisão cautelar e, salvo quando concedida em residência ou cidade, deve ser computada na pena definitiva.",
+   "No caso do crime de ingresso clandestino, aplicar-se-á a liberdade provisória ao acusado caso a pena cominada não seja superior a dois anos.",
+   "A menagem só será cabível ao insubmisso por força de decisão judicial, podendo ser cassada pela autoridade militar por conveniência de disciplina.",
+   "A periculosidade do acusado não é fundamento para decretação de prisão preventiva."
+  ],
+  "correta": 1,
+  "explicacao": "Segundo o STM, a menagem é espécie de prisão cautelar e, salvo quando concedida em residência ou cidade, computa-se na pena. Distratores: a menagem cabe em crimes com pena máxima de até quatro anos, e o MP opina em três dias (CPPM, arts. 263 e 264, § 1º); o insubmisso tem o quartel por menagem independentemente de decisão judicial (art. 266); a periculosidade fundamenta a preventiva (art. 255)."
+ },
+ {
+  "hash": "81d79d3c9653155c59756f664bb6ce85",
+  "alternativas": [
+   "O transcurso do período de prova do sursis, estabelecido em audiência admonitória, cumpre o requisito exigível para a declaração de extinção da punibilidade pelo indulto.",
+   "O livramento condicional pode ser concedido mediante requerimento do sentenciado, de seu cônjuge ou de parente em linha reta ou colateral.",
+   "É requisito para obtenção do livramento condicional o cumprimento de 1/3 da pena, se o condenado for reincidente, ou de metade da pena, se ele for réu primário.",
+   "O Código de Processo Penal Militar autoriza que particular efetue a prisão de foragido da justiça militar.",
+   "O Conselho de Justiça, ou o presidente do Superior Tribunal Militar, se for o caso, decidirá os incidentes de execução."
+  ],
+  "correta": 3,
+  "explicacao": "Correta: o CPPM autoriza que particular prenda o foragido. Distratores: o sursis não se confunde com o indulto; o livramento pode ser requerido pelo sentenciado, cônjuge ou parente em linha reta, não colateral (art. 619); exige metade da pena se primário e dois terços se reincidente (art. 618); os incidentes de execução são decididos pelo juiz auditor ou pelo presidente do STM."
+ },
+ {
+  "hash": "93296df2255930fda611c25c9c97295f",
+  "alternativas": [
+   "o Especial julga apenas civis e o Permanente apenas oficiais-generais, invertendo-se por completo a lógica hierárquica que organiza o sistema.",
+   "o Especial é constituído para processo de oficial e se dissolve após o julgamento; o Permanente atua por período determinado para demais casos de sua competência.",
+   "ambos são permanentes e vitalícios, vedada dissolução após julgamento de qualquer processo submetido à sua apreciação.",
+   "o Especial é composto só por civis e o Permanente só por praças, sem participação de juiz togado em nenhum deles.",
+   "não há distinção funcional, sendo nomes alternativos para o mesmo órgão julgador da Justiça Militar da União."
+  ],
+  "correta": 1,
+  "explicacao": "O Conselho Especial é formado para o processo de oficial e se dissolve ao final. O Permanente atua por período determinado e julga as praças. Após a Lei nº 13.774/2018, o civil é julgado singularmente pelo juiz federal da Justiça Militar."
+ },
+ {
+  "hash": "3578068e1d1c13bb818b1eea5766a9d1",
+  "alternativas": [
+   "doze jurados civis sorteados da comunidade, como ocorre no Tribunal do Júri para crimes dolosos contra a vida, sem consideração pelas particularidades fáticas relevantes para o deslinde.",
+   "quatro praças sorteadas entre subordinados do acusado, para garantir julgamento por pares de mesma graduação.",
+   "representantes do Ministério Público Militar e da defesa, que votam juntamente com o juiz togado presidente.",
+   "quatro juízes militares sorteados, oficiais da ativa, observadas regras de hierarquia e impedimentos previstos em lei.",
+   "comandantes das unidades envolvidas, que decidem por maioria simples sem participação de juiz togado."
+  ],
+  "correta": 3,
+  "explicacao": "O Conselho é formado pelo juiz togado e por quatro juízes militares. O Especial julga oficiais e o Permanente, praças. Após a Lei nº 13.774/2018, civis são julgados singularmente pelo juiz federal da Justiça Militar."
+ },
+ {
+  "hash": "57bde498584bcbc2d4b0eeeb2d78a058",
+  "alternativas": [
+   "ao Conselho Especial de Justiça Militar.",
+   "ao Conselho Permanente de Justiça Militar.",
+   "à Corregedoria da Justiça Militar.",
+   "ao tribunal de justiça do estado.",
+   "ao Superior Tribunal Militar."
+  ],
+  "correta": 1,
+  "explicacao": "A praça denunciada por crime militar responde perante o Conselho Permanente de Justiça. O Conselho Especial julga oficiais, e os civis são julgados singularmente pelo juiz federal (Lei nº 13.774/2018)."
+ },
+ {
+  "hash": "1b97928d2b11a748b1a14858148eec85",
+  "alternativas": [
+   "a qualquer hora do dia ou da noite, sem necessidade de testemunhas, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "apenas no período noturno, para não perturbar o expediente militar, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "somente em dias úteis, entre nove e dezessete horas do expediente, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "durante o dia, entre seis e dezoito horas, e sempre que possível com duas testemunhas",
+   "somente no horário de expediente da Auditoria, dispensada em qualquer hipótese a presença de testemunhas"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "db93acbdda9583f817edfceec4e4e9a1",
+  "alternativas": [
+   "pode ser recusado livremente, sem qualquer justificativa ao juízo",
+   "só é obrigatório para oficiais da ativa das Forças Armadas",
+   "depende de aceitação prévia do comandante da unidade militar",
+   "pode ser recusado sempre que o nomeado não for oficial da ativa das Forças Armadas",
+   "não pode ser recusado, salvo motivo relevante justificado ao juiz"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "10110bd6aab8a885ff7b0e8e049c7e28",
+  "alternativas": [
+   "quem tiver prestado depoimento no processo ou opinado sobre o objeto da perícia",
+   "oficial da ativa com especialidade na matéria objeto do exame, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "profissional civil habilitado e idôneo para o desempenho da função, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "quem prestar compromisso de responder fielmente aos quesitos propostos, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "o militar da reserva remunerada que tenha habilitação na matéria objeto do exame pericial"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "6172b73cca5566142dfcf8efc9c487fe",
+  "alternativas": [
+   "desistir da ação penal depois de apresentada a denúncia ao juiz, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "opinar pela absolvição do acusado, havendo fundadas razões de fato ou de direito",
+   "julgar o acusado quando entender provada a sua inocência no feito, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "arquivar o processo sem manifestação do juiz da causa penal, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "aplicar diretamente sanção disciplinar ao acusado quando entender que o fato está provado nos autos"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8e5637263d7d36b5097d9c5dbd7fa394",
+  "alternativas": [
+   "à conveniência administrativa do comando da unidade do acusado, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "à opinião pública sobre o fato criminoso objeto do processo penal, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "ao resguardo das normas de hierarquia e disciplina, bases da organização das Forças Armadas",
+   "ao interesse patrimonial da União nos bens apreendidos no inquérito, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "à defesa dos interesses particulares do ofendido que se tenha habilitado como assistente no processo"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "95e6242307f4c77a7e079763d12beafb",
+  "alternativas": [
+   "tiver sido promovido recentemente na carreira do Ministério Público Militar, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "residir na mesma cidade da Auditoria Militar onde tramita o processo, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "conhecer pessoalmente o comandante da unidade militar do acusado, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "já houver desempenhado função de juiz, defensor, autoridade policial ou auxiliar no feito",
+   "tiver sido militar das Forças Armadas antes de ingressar na carreira do Ministério Público Militar"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "5969cbca14e5c7c57f68725e218da702",
+  "alternativas": [
+   "somente antes do oferecimento da denúncia pelo Ministério Público Militar, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "apenas até a audiência de instrução e julgamento do processo penal, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "exclusivamente após a sentença condenatória de primeira instância, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "somente com a concordância expressa do acusado e de seu defensor, colhida em audiência perante o juiz",
+   "enquanto não passar em julgado a sentença, recebendo a causa no estado em que se achar"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "249f928bfab3e607a8e306257c1b9c7b",
+  "alternativas": [
+   "arrolar testemunhas, salvo requerer o depoimento das referidas",
+   "propor meios de prova, com aquiescência do juiz e ouvido o MP",
+   "juntar documentos aos autos do processo penal militar em curso",
+   "participar do debate oral, observadas as condições legais previstas",
+   "requerer perguntas às testemunhas, fazendo-o depois do procurador"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "7e8a16568e3efa569d51f78acd539583",
+  "alternativas": [
+   "pode intervir como assistente desde o início do processo penal militar, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "não pode intervir como assistente, salvo se absolvido por sentença transitada em julgado",
+   "pode assistir apenas contra os corréus, sem qualquer restrição legal, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "deve ser admitido como assistente por decisão do Ministério Público, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "pode intervir como assistente desde que os demais acusados concordem expressamente com o pedido"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "d31bf210334595126de65b0f8c7aab06",
+  "alternativas": [
+   "impede o recebimento da denúncia pelo juiz da Auditoria Militar",
+   "determina o arquivamento do inquérito policial militar instaurado",
+   "não retarda o processo, se certa sua identidade física",
+   "suspende o processo até a identificação completa do acusado",
+   "autoriza, por si só, a prisão do acusado até que seja obtida a sua identificação completa"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "1ca72feb975b3533555cc620003d0a85",
+  "alternativas": [
+   "exceto se estiver ausente ou foragido da unidade militar",
+   "exceto nos crimes de menor gravidade previstos no Código Penal Militar",
+   "apenas se ele próprio requerer a nomeação ao juiz da causa",
+   "ainda que ausente ou foragido",
+   "salvo se já tiver confessado o crime em juízo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "809ab6bff690b7d35362b03543a77320",
+  "alternativas": [
+   "não perde as prerrogativas do posto ou graduação",
+   "perde automaticamente as prerrogativas do posto ao ser denunciado",
+   "só mantém prerrogativas se for absolvido ao final do processo",
+   "fica sujeito às mesmas regras de escolta de praça sem graduação",
+   "fica dispensado de comparecer aos atos do processo em razão do posto ou da graduação que ocupa"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "cfe4128ab873bb7dcab7d0b3c707a216",
+  "alternativas": [
+   "o acusado confessar o crime perante a autoridade policial militar, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "o Ministério Público dispuser de prova documental suficiente para oferecer a denúncia",
+   "o fato tiver ocorrido em local sujeito à administração militar, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "o ofendido não quiser depor perante o juízo militar competente, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "o ofendido requerer a dispensa do rol para preservar as testemunhas que servem na unidade"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "5ef1d688b5794d05a65b0a15e73ec453",
+  "alternativas": [
+   "cinco dias, contados da data do oferecimento da denúncia",
+   "quinze dias, contados da distribuição do processo na Auditoria",
+   "três dias, contados do recebimento dos autos",
+   "vinte dias, contados da conclusão do inquérito policial militar",
+   "dez dias, contados da intimação pessoal do procurador-geral"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "158100acd20ced0126a3d2c453ce9fd9",
+  "alternativas": [
+   "ao triplo em qualquer caso, mesmo com o acusado preso preventivamente, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "indefinidamente, enquanto durarem as diligências do inquérito policial, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "apenas uma vez, por no máximo cinco dias corridos de prorrogação, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "ao dobro, ou ao triplo em caso excepcional se o acusado não estiver preso",
+   "por igual prazo, mediante autorização do comandante da unidade a que pertença o acusado"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "ab337ee4e5aa86743a36c5e294f771bd",
+  "alternativas": [
+   "somente após a sentença condenatória transitada em julgado no processo, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "apenas a requerimento da defesa, nunca de ofício pelo juiz da causa, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "exclusivamente na fase de execução da pena privativa de liberdade, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "apenas pelo Superior Tribunal Militar, quando o processo lá chegar em grau de recurso",
+   "em qualquer fase do processo, de ofício ou a requerimento das partes, ouvido o MP"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "2ae95812796d736a8f555835540d0194",
+  "alternativas": [
+   "um deles tiver antecedido os outros na prática de ato do processo ou medida relativa",
+   "o acusado escolher o juízo de sua preferência entre os competentes, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "o Ministério Público indicar a Auditoria mais próxima da unidade, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "o comandante da unidade requerer a remessa dos autos do inquérito, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "o juiz mais antigo no cargo requisitar os autos, ainda que não tenha praticado ato algum"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "180fcd99058b72316929abbb0549130c",
+  "alternativas": [
+   "da Circunscrição onde está sediada a unidade aérea do acusado, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "da Circunscrição em cujo território se verificar o pouso após o crime",
+   "da Capital da União, em qualquer hipótese de crime a bordo, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "do domicílio do acusado, independentemente do local do pouso, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "da Circunscrição de onde a aeronave decolou antes do crime, em qualquer caso"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "061ca85c6f28d29288364f16791f7bf7",
+  "alternativas": [
+   "duas ou mais pessoas forem acusadas exatamente da mesma infração penal, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "uma única pessoa praticar várias infrações em concurso material, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "a prova de uma infração ou de suas circunstâncias elementares influir na prova de outra",
+   "o acusado tiver mais de uma residência em Circunscrições distintas, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "os acusados pertencerem à mesma unidade militar, ainda que os fatos imputados sejam distintos"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "f7a65c9ed7250c70d161695c8280d15f",
+  "alternativas": [
+   "Procuradoria-Geral da República, que decide sozinha, em caráter terminativo, sobre a concessão da anistia.",
+   "Comissão Nacional da Verdade, que expede certidões com valor de título executivo contra a União.",
+   "Corte Interamericana de Direitos Humanos, que julga os requerimentos em grau de recurso obrigatório.",
+   "Comissão de Anistia, órgão colegiado que assessora o Ministro de Estado na análise dos pedidos.",
+   "Câmara dos Deputados, que aprecia cada requerimento individual por meio de decreto legislativo específico."
+  ],
+  "correta": 3,
+  "explicacao": "A Lei nº 10.559/2002 criou a Comissão de Anistia (art. 12), que examina os requerimentos e assessora o Ministro de Estado na decisão. Criada no âmbito do Ministério da Justiça, ela passou depois à pasta de Direitos Humanos (Lei nº 13.844/2019). A Corte IDH, a CNV, a PGR e o Congresso não julgam esses requerimentos."
+ },
+ {
+  "hash": "d190a749a6fa52a8342f90ab1468df18",
+  "alternativas": [
+   "jornalistas e defensores de direitos humanos ameaçados, em caráter exclusivo.",
+   "policiais ameaçados em razão de operações de repressão ao crime organizado, exclusivamente, cuja proteção seria disciplinada por regulamento interno de cada corporação.",
+   "vítimas e testemunhas ameaçadas, além de dispor sobre a proteção de acusados ou condenados que tenham colaborado com a investigação criminal.",
+   "testemunhas arroladas apenas pela defesa em processos de competência do Tribunal do Júri.",
+   "presos em regime fechado que sofram ameaças de outros detentos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "004a31f30b655cfd53fed93d75b8b8af",
+  "alternativas": [
+   "qualquer medida de proteção aplicada por autoridade competente, ainda que destinada a afastar situação de risco ou de ameaça aos seus direitos.",
+   "acompanhamento pelo Conselho Tutelar sem o consentimento prévio e expresso dos pais ou do responsável legal.",
+   "negligência, discriminação, exploração, violência, crueldade e opressão, sendo punido qualquer atentado, por ação ou omissão, aos seus direitos fundamentais.",
+   "oitiva em processo judicial, ainda que realizada por equipe especializada e em ambiente apropriado à escuta protegida.",
+   "medida socioeducativa, mesmo quando se tratar de adolescente e estiver comprovada a prática de ato infracional."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "79acdd9e4f5ae6ca5d5633be4359f192",
+  "alternativas": [
+   "transportar qualquer paciente, ainda que em deslocamento programado e sem urgência",
+   "estiver em efetiva prestação de serviço de urgência, com os dispositivos de alarme acionados",
+   "retornar vazia à base após o atendimento, para chegar mais rápido ao próximo plantão em qualquer hipótese",
+   "circular em horário de pico, independentemente da natureza do atendimento realizado",
+   "for conduzida por motorista uniformizado, mesmo em deslocamento administrativo comum"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "11b40ebc50ce58cb6478cd23ef955cf7",
+  "alternativas": [
+   "cinco metros, junto ao para-choque traseiro, para não ocupar a faixa de rolamento",
+   "cem metros, obrigatoriamente, em qualquer tipo de via, urbana ou rural do país",
+   "trinta metros, de forma visível aos condutores que se aproximam pelo mesmo sentido",
+   "dois metros, apenas para indicar que o veículo está parado naquele local da via",
+   "quinhentos metros, para alertar condutores ainda distantes do local da pane"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b66e2be6cd5e0d10e96794d4fca771a8",
+  "alternativas": [
+   "válida se confirmar culpa do acusado, pois verdade real prevalece sobre garantias constitucionais do investigado.",
+   "admissível apenas contra praças, vedada sua utilização em processos contra oficiais das Forças Armadas.",
+   "lícita se autorizada verbalmente pelo comandante da unidade, dispensada ordem judicial fundamentada prévia.",
+   "ilícita e inadmissível no processo, devendo ser desentranhada, ressalvadas hipóteses legais de prova derivada com fonte independente.",
+   "irregularidade sanável pela juntada posterior de autorização judicial retroativa à interceptação realizada."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "6764ed78d1655695e0a23cb1e5f4ddc6",
+  "alternativas": [
+   "apenas reclamação disciplinar ao comandante da unidade onde o militar está preso",
+   "somente recurso de apelação após a sentença final do Conselho de Justiça competente",
+   "mandado de segurança perante a Justiça Federal comum, em qualquer hipótese de prisão militar",
+   "habeas corpus perante o Superior Tribunal Militar, sem prejuízo da competência originária prevista em lei",
+   "nenhum remédio judicial, pois prisões militares são atos de comando insuscetíveis de controle"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "abfbae078bf36f8e29919096254eaca3",
+  "alternativas": [
+   "é dispensável sempre que houver confissão detalhada do acusado, prestada perante a autoridade policial militar encarregada",
+   "é indispensável, não podendo ser suprido pela confissão do acusado, conforme regra aplicável também ao processo penal militar",
+   "só é exigido em crimes contra a vida, sendo facultativo nos demais crimes que deixam vestígios",
+   "pode ser realizado por qualquer militar, ainda que sem conhecimento técnico ou nomeação formal",
+   "deve ser feito apenas após a sentença, para confirmar a condenação proferida pelo Conselho"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "227670eae113dd4b718409946aa55550",
+  "alternativas": [
+   "limpeza imediata do local para restabelecer rotina da unidade, dispensada perícia em crimes com vestígios materiais.",
+   "apenas oitiva do investigado, vedada produção de prova pericial antes do oferecimento da denúncia pelo MPM.",
+   "substituição do exame de corpo de delito por confissão do acusado, ainda que disponíveis vestígios do fato.",
+   "preservação do local, exame de corpo de delito e demais perícias necessárias, além de oitiva de testemunhas e juntada de documentos.",
+   "destruição de objetos apreendidos após fotografia simples, sem cadeia de custódia nem exame técnico especializado."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "90d31899834c7d1cf0d518b09bafdf87",
+  "alternativas": [
+   "é decidido exclusivamente pela autoridade policial militar que presidiu o inquérito, que ordena o arquivamento por conta própria, sem qualquer controle do Ministério Público ou do juiz",
+   "pode ser decretado pelo comandante da unidade, com efeito de coisa julgada material definitiva",
+   "depende de autorização do indiciado e da vítima, por se tratar de direito disponível das partes",
+   "é vedado no processo penal militar, devendo o Ministério Público denunciar mesmo sem indícios mínimos",
+   "é requerido pelo Ministério Público Militar e decidido pela autoridade judiciária militar; discordando o juiz, remete os autos à instância superior do Ministério Público, na forma legal"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "e24e9c40772ef36bdd7264e06801aca5",
+  "alternativas": [
+   "do Código de Processo Civil, em qualquer hipótese, prevalecendo sobre o CPPM em matéria probatória",
+   "apenas dos regulamentos disciplinares de cada Força, sem qualquer norma processual geral aplicável",
+   "exclusivamente da jurisprudência do Superior Tribunal Militar, vedada a analogia em processo penal",
+   "do Código de Processo Penal comum, desde que não haja prejuízo para a índole do processo penal militar",
+   "do Código Penal comum, que regula prazos, recursos e atos de instrução no processo militar"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "9f5d174537cad771eb6da054108ad06d",
+  "alternativas": [
+   "julgar crimes militares de menor potencial ofensivo, aplicando diretamente penas restritivas de direitos",
+   "apurar crimes militares e sua autoria, por meio de inquérito policial militar, cumprindo requisições da Justiça Militar e do Ministério Público",
+   "promover a ação penal militar, oferecendo denúncia perante o Conselho de Justiça competente e sustentando a acusação em juízo até a sentença",
+   "decretar prisão preventiva de militar, sem necessidade de decisão da autoridade judiciária militar",
+   "arquivar definitivamente o inquérito, sem controle do Ministério Público ou do juiz competente"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "d9182a633c352300a2afdd5fd0603153",
+  "alternativas": [
+   "apurar a existência de crime militar e sua autoria, reunindo elementos para a propositura da ação penal",
+   "condenar o indiciado, substituindo o processo penal militar perante o Conselho de Justiça",
+   "aplicar sanção disciplinar definitiva, dispensando processo administrativo disciplinar próprio",
+   "fixar indenização civil à vítima, com força de título executivo judicial definitivo",
+   "substituir a denúncia do Ministério Público Militar em qualquer crime de ação pública"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "c90db9cd12b9aa2b2f3ae234778beb5b",
+  "alternativas": [
+   "comunicar imediatamente a prisão à autoridade judiciária militar competente e ao Ministério Público, com remessa do auto no prazo legal",
+   "aguardar a conclusão do inquérito policial militar para só então comunicar a prisão à autoridade judiciária competente para o caso",
+   "manter o preso incomunicável por até dez dias, para preservar o sigilo das investigações militares",
+   "solicitar autorização do comandante para comunicar a prisão ao juiz e ao Ministério Público",
+   "soltar o preso após 24 horas em qualquer hipótese, ainda que presentes requisitos de prisão preventiva"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "542fef8241b86e6f352a76158d4cda17",
+  "alternativas": [
+   "pena acessória de reforma compulsória aplicada a oficial condenado por crime militar grave",
+   "perdão judicial concedido pelo Conselho de Justiça após o cumprimento de metade da pena",
+   "transferência do militar preso preventivamente para unidade prisional comum, onde aguarda o julgamento junto aos demais presos, sem qualquer restrição adicional",
+   "medida que permite ao acusado aguardar o processo em liberdade restrita, no lugar que lhe for designado, sob compromisso e fiscalização, nos casos previstos em lei",
+   "autorização para o acusado exercer comércio fora da unidade enquanto responde ao processo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e09ff6314f26c2f5df594b89a5923343",
+  "alternativas": [
+   "julgamento imediato e oral pelo comandante da unidade, sem denúncia, sem defesa técnica e sem qualquer intervenção do Ministério Público Militar",
+   "arquivamento automático se o militar se apresentar espontaneamente após oito dias de ausência",
+   "lavratura de termo de deserção, exame/inspeção e instrução sumária, com prazos próprios e julgamento pelo órgão competente, assegurada a defesa",
+   "conversão automática em transgressão disciplinar, sem possibilidade de pena privativa de liberdade",
+   "suspensão do processo até que o militar complete o tempo de serviço militar obrigatório"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "76afc63ee43f2cde0e1c76765fdb2d11",
+  "alternativas": [
+   "apenas dispositivo condenatório, dispensada fundamentação quando decisão for proferida por conselho de justiça.",
+   "somente relatório dos fatos, vedada análise de teses defensivas para preservar imparcialidade do julgador.",
+   "relatório, fundamentação com análise das provas e do direito, e dispositivo com absolvição ou condenação e pena aplicada.",
+   "autorização do comando para execução da pena, sem a qual sentença judicial não produz qualquer efeito jurídico.",
+   "fixação de sanção disciplinar substitutiva, ainda que o fato constitua crime militar devidamente comprovado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "87426a19330831bd029de81d2436deed",
+  "alternativas": [
+   "mérito de sentença condenatória, substituindo apelação cabível contra decisão final do conselho de justiça.",
+   "sanção disciplinar aplicada por comandante, matéria administrativa estranha ao processo penal militar em curso.",
+   "interpretação de lei pelo juiz em decisão fundamentada, ainda que haja recurso próprio previsto na legislação.",
+   "conduta de testemunha que faltou à audiência, mediante aplicação direta de pena privativa de liberdade.",
+   "erro ou abuso que importe inversão tumultuária dos atos e fórmulas legais do processo, quando não houver recurso específico."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "62ce0363065d5f8611db440ebc244c25",
+  "alternativas": [
+   "defender acusados militares carentes, substituindo a Defensoria Pública da União nos processos perante a JMU.",
+   "julgar recursos contra sentenças de conselhos de justiça, atuando como órgão jurisdicional de segunda instância.",
+   "promover, privativamente, a ação penal militar pública e exercer controle externo da atividade de polícia judiciária militar.",
+   "comandar inquéritos policiais militares como autoridade militar hierarquicamente superior aos encarregados designados.",
+   "aplicar sanções disciplinares a militares, em substituição aos comandantes das respectivas organizações militares."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "07fc32e0b10ad5dfac45733a47f98b89",
+  "alternativas": [
+   "julgar todos os crimes militares de oficiais generais, com exclusão do Superior Tribunal Militar",
+   "presidir o Conselho de Justiça sem direito a voto, cabendo a sentença apenas aos juízes militares",
+   "julgar recursos de apelação contra sentenças dos Conselhos de Justiça das Auditorias Militares",
+   "processar e julgar civis nos casos previstos em lei, bem como ações judiciais contra atos disciplinares militares",
+   "decretar estado de defesa e autorizar emprego das Forças Armadas em garantia da lei e da ordem"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "b348cb0f7c4743a5d57886791200b720",
+  "alternativas": [
+   "compressão externa do pescoço por laço acionado pelo peso do próprio corpo.",
+   "obstrução dos orifícios respiratórios por objeto ou mão do agressor sobre a face.",
+   "redução progressiva do oxigênio e acúmulo de dióxido de carbono no ambiente confinado.",
+   "imersão das vias aéreas em meio líquido, com aspiração de água para os pulmões.",
+   "compressão torácica que impede os movimentos respiratórios da vítima imobilizada."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "96c485ae2f480b93b86aa6da5593436a",
+  "alternativas": [
+   "o estado mental atual dos herdeiros, cuja concordância valida ou invalida o testamento deixado pelo falecido.",
+   "apenas a idade do testador, pois maiores de oitenta anos são presumidos incapazes de dispor de seus bens.",
+   "a complexidade do patrimônio envolvido, sendo nulo o testamento que disponha de bens de grande valor econômico.",
+   "a existência de diagnóstico de demência posterior ao testamento, que invalida retroativamente o ato praticado.",
+   "o estado mental do testador ao tempo da lavratura do testamento, a partir de documentos e testemunhos da época."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "0c876ca4750a5d07ff0f901b7f65c565",
+  "alternativas": [
+   "pode ser dispensado se o acusado confessar espontaneamente, perante o juiz, a prática do crime e descrever o modo de execução.",
+   "é indispensável, não podendo ser suprido pela confissão; se os vestígios desaparecerem, admite-se prova testemunhal supletiva.",
+   "só é exigido em crimes hediondos, sendo facultativo nos demais delitos com vestígios materiais.",
+   "deve ser realizado exclusivamente por perito oficial, vedada a nomeação de perito ad hoc.",
+   "é suprido pelo boletim de ocorrência lavrado pela autoridade policial que atendeu ao fato."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ed6bdd12e74aa0476988dc834bb11296",
+  "alternativas": [
+   "autorizar a destruição imediata de vestígios após a coleta, para evitar contaminação do local.",
+   "transferir ao perito a propriedade dos objetos apreendidos durante a investigação criminal.",
+   "dispensar o exame pericial quando o vestígio for fotografado pela equipe policial no local.",
+   "permitir que qualquer agente manipule o vestígio sem registro, desde que use luvas descartáveis e o devolva à mesma embalagem.",
+   "documentar e preservar a história cronológica do vestígio, do reconhecimento à destinação final, garantindo sua integridade."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "886272d2bd7f105030a3daff6e863387",
+  "alternativas": [
+   "substitui o perito oficial quando este é declarado suspeito ou impedido pela autoridade.",
+   "assina o laudo pericial em conjunto com o perito oficial, com igual valor probatório.",
+   "pode acompanhar a perícia e apresentar parecer, mas não substitui o perito oficial, autor do laudo.",
+   "só pode atuar na fase de inquérito, sendo vedada sua participação durante a instrução judicial.",
+   "é nomeado pelo juiz dentre servidores públicos com formação técnica na área examinada."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "d37688fa8cf2193ef11ed34ddfeb6a35",
+  "alternativas": [
+   "imputabilidade plena, pois demência é doença neurológica, e não transtorno mental ou desenvolvimento retardado para fins penais.",
+   "semi-imputabilidade automática, independentemente do grau de comprometimento cognitivo do agente.",
+   "exclusão da tipicidade, pois o fato praticado por demente não se amolda a nenhum tipo penal.",
+   "inimputabilidade, se abolida a capacidade de entender o caráter ilícito do fato ou de se determinar conforme esse entendimento.",
+   "presunção absoluta de periculosidade, dispensando exame pericial de insanidade mental."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "2874570a9a402e6291576f0230da59a8",
+  "alternativas": [
+   "exclusivamente ao exercício da profissão declarada pela vítima no exame de corpo de delito.",
+   "apenas às atividades esportivas e de lazer habituais praticadas pela vítima antes da lesão.",
+   "ao período de internação hospitalar, que deve superar trinta dias consecutivos de leito.",
+   "ao afastamento previdenciário concedido pelo INSS, documento indispensável à qualificação.",
+   "às atividades cotidianas da vítima em geral, e não apenas ao seu trabalho profissional remunerado."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1932e9710725caa14daff547be7269f6",
+  "alternativas": [
+   "risco concreto e efetivo de morte decorrente da lesão, e não mera possibilidade abstrata ou teórica.",
+   "que a vítima permaneceu internada em unidade de terapia intensiva por mais de trinta dias, em qualquer circunstância.",
+   "que o instrumento utilizado era capaz, em tese, de produzir a morte de qualquer pessoa.",
+   "que a vítima relatou ter temido pela própria vida durante a agressão sofrida.",
+   "que houve necessidade de cirurgia de emergência, ainda que sem risco vital documentado."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "04d1e944658256222aa102ecbc247916",
+  "alternativas": [
+   "foi querida pelo agente, configurando homicídio doloso qualificado pelo meio empregado.",
+   "é resultado preterdoloso: o agente quis lesionar, mas não quis nem assumiu o risco de matar, respondendo pela forma qualificada.",
+   "decorreu de caso fortuito totalmente estranho à lesão, sem nexo causal com ela, e ainda assim se imputa ao autor o resultado.",
+   "só qualifica o crime se ocorrer dentro de vinte e quatro horas após a agressão sofrida.",
+   "exige que a lesão seja, por si, de natureza gravíssima, nos termos do § 2º do art. 129."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "552f37308dc3a58f2a53f422473bfcdd",
+  "alternativas": [
+   "efetivamente transmita a doença à vítima, com comprovação laboratorial do contágio ocorrido.",
+   "exponha alguém, por meio de relações sexuais ou ato libidinoso, a contágio de moléstia venérea de que sabe ou deve saber estar contaminado.",
+   "mantenha relação sexual sem preservativo com parceiro eventual, ainda que não seja portador de qualquer moléstia venérea transmissível.",
+   "seja profissional de saúde que omita o diagnóstico de doença venérea ao paciente atendido.",
+   "divulgue publicamente a condição de saúde de terceiro portador de moléstia venérea."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "4c34c373e5bd8938563b55f7af5b9fe0",
+  "alternativas": [
+   "não responde penalmente, pois o dever de socorrer é exclusivamente moral e sem sanção prevista em lei.",
+   "pode responder pelo crime de omissão de socorro, além de infração ética perante o conselho de medicina.",
+   "responde por homicídio doloso, uma vez que sua omissão equivale, para todos os fins, à ação de matar.",
+   "só responde se houver relação prévia de atendimento com a vítima, como médico assistente do paciente.",
+   "está isento de responsabilidade se alegar cansaço após plantão prolongado em serviço de emergência."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "5ea082b3c51ec4f6b9eb678022c9401b",
+  "alternativas": [
+   "o exame é facultativo se o acusado confessar detalhadamente perante a autoridade policial",
+   "o exame só é exigido se a vítima requerer expressamente no prazo de dez dias do fato",
+   "será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado",
+   "a confissão qualificada dispensa qualquer perícia, ainda que existam vestígios materiais",
+   "o exame deve ser feito apenas por perito não oficial, sem diploma de curso superior"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "27f4236a72c97a59fc44d4dfc42ab338",
+  "alternativas": [
+   "coleta sem identificação do coletor, para preservar sigilo absoluto sobre origem e manipulação do vestígio biológico.",
+   "armazenamento em temperatura ambiente por tempo indeterminado, ainda que material úmido possa degradar e contaminar amostra.",
+   "abertura de lacres sem registro, desde que analista confie na integridade do material recebido para exame genético.",
+   "identificação, acondicionamento adequado, lacre, registro de coleta, transporte, recebimento e armazenamento até análise e descarte.",
+   "descarte imediato após primeira análise, vedada contraprova ainda que haja material suficiente preservado em laboratório."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "455c1c3d53f2b033d51cf8d56f2de938",
+  "alternativas": [
+   "o conjunto de procedimentos para manter e documentar a história cronológica do vestígio, desde o reconhecimento até o descarte, garantindo rastreabilidade e integridade",
+   "apenas o transporte do vestígio do local do crime até o laboratório oficial, sem necessidade de registrar quem o coletou, recebeu ou armazenou nas demais etapas",
+   "somente a guarda em depósito após o laudo, dispensando lacre, identificação e registro de acesso",
+   "a destruição imediata do vestígio após o exame, para evitar contaminação de outros materiais coletados",
+   "procedimento facultativo, sem qualquer consequência para a confiabilidade da prova pericial produzida"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "656b5db2d2dc84b79958ac239744e2cb",
+  "alternativas": [
+   "mera alegação do trabalhador, dispensada qualquer prova da exposição ou da existência da doença incapacitante.",
+   "exclusivamente na comunicação de acidente de trabalho emitida pelo empregador, sem a qual não há nexo possível.",
+   "história ocupacional, exposição a agentes nocivos, dados epidemiológicos e, quando cabível, nexo técnico epidemiológico.",
+   "apenas em exames laboratoriais, sendo irrelevante conhecer as condições e a organização do trabalho exercido.",
+   "presunção absoluta de que toda doença do empregado decorre do trabalho, independentemente de sua natureza."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b4b74edfc880859b16ec1853aff10e95",
+  "alternativas": [
+   "autorização judicial prévia em todos os casos, sem exceção, mesmo diante de risco iminente ao paciente.",
+   "consentimento escrito do paciente, sem o qual nenhuma internação pode ser realizada em hipótese alguma.",
+   "prazo máximo de internação de quinze dias, após o qual o paciente deve ser obrigatoriamente liberado.",
+   "comunicação ao Ministério Público no prazo de setenta e duas horas, por parte da direção do estabelecimento.",
+   "aprovação do conselho regional de medicina, que fiscaliza individualmente cada internação realizada no País."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "eafdfa1f59d23a813c3dc4c8b58102c6",
+  "alternativas": [
+   "substitui o depoimento da vítima, dispensando sua oitiva em juízo em qualquer hipótese.",
+   "autoriza o perito a decretar medidas protetivas de urgência em favor da vítima examinada.",
+   "registra objetivamente naturezas, localizações e idades prováveis das lesões, subsidiando medidas protetivas e a persecução penal.",
+   "só tem valor probatório se a vítima apresentar boletim de ocorrência lavrado pela autoridade policial antes de se submeter ao exame pericial.",
+   "deve limitar-se às lesões visíveis, vedada a descrição de queixas e sintomas relatados."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "39ac13d7b9ba119cf893eb5eab3fb171",
+  "alternativas": [
+   "a causa exata da morte em todos os casos, com certeza absoluta e sem qualquer falso resultado",
+   "se a mãe estava sob influência do estado puerperal no momento do fato, elemento típico do crime de infanticídio no Código Penal",
+   "a idade gestacional exata em dias, apenas pela flutuação pulmonar em recipiente com água",
+   "se houve respiração extrauterina, pela flutuação de fragmentos pulmonares, devendo ser interpretada com outras provas e cautelas",
+   "se houve conjunção carnal recente, pela análise de material coletado nas vias aéreas do neonato"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "0159f6d9f36c513cfe33b06f7c8b49cf",
+  "alternativas": [
+   "apenas o diagnóstico atual do examinado, sem relação temporal com o fato imputado no processo",
+   "se, ao tempo da ação, o agente tinha capacidade de entender o caráter ilícito e de determinar-se de acordo com esse entendimento",
+   "exclusivamente a gravidade do crime, presumindo inimputabilidade nos delitos mais violentos",
+   "somente o histórico disciplinar, funcional ou profissional do acusado, dispensando o exame mental direto e presencial do periciando",
+   "a opinião da vítima e de testemunhas sobre a sanidade mental do acusado no momento do fato"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "a9d3c2963c4bdbaa574e0918c04ce0e0",
+  "alternativas": [
+   "apenas diagnóstico psiquiátrico isolado, suficiente para declarar incapacidade absoluta sem análise funcional do examinado.",
+   "somente inteligência medida por teste de QI, vedada avaliação de autonomia, vulnerabilidade e contexto social da pessoa.",
+   "discernimento e capacidade de expressar vontade para atos da vida civil, indicando necessidade e extensão de curatela quando cabível.",
+   "exclusivamente idade cronológica, pois maiores de 18 anos nunca podem ser curatelados por transtorno mental grave.",
+   "unicamente existência de internação psiquiátrica anterior, que impõe interdição automática e definitiva do paciente."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "ac86deb4abfdf580784e9ab6545ff0c3",
+  "alternativas": [
+   "exigir boletim de ocorrência como condição para atendimento emergencial e profilaxia de infecções sexualmente transmissíveis.",
+   "realizar exame invasivo sem consentimento, ainda que vítima recuse coleta de material para fins periciais criminais.",
+   "descrever lesões, coletar material biológico para DNA e exames toxicológicos quando indicados, preservando cadeia de custódia.",
+   "afirmar ocorrência de estupro apenas pela presença ou ausência de lesões genitais, dispensando demais elementos do caso.",
+   "divulgar identidade da vítima em laudo público, sem sigilo, para facilitar identificação de agressor desconhecido."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "87d9d8dd5e632a7cb8b00c624a442f68",
+  "alternativas": [
+   "só se firma após investigação completa — necropsia, exame do local e história clínica — sem causa explicada para a morte.",
+   "se confirma pela simples ausência de lesões externas no corpo do lactente encontrado morto, em qualquer circunstância.",
+   "dispensa necropsia, bastando o relato dos pais sobre o sono da criança na noite anterior.",
+   "corresponde a qualquer morte de criança menor de cinco anos ocorrida durante o sono.",
+   "é sinônimo de sufocação acidental por compartilhamento de cama com os pais ou cuidadores."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "dc7108443359b2151cb57fdb2d60bd14",
+  "alternativas": [
+   "é achado banal e esperado em lactentes, que se machucam com frequência ao rolar no berço",
+   "só tem relevância se houver fratura associada, devendo ser ignorado isoladamente pelo médico",
+   "é sinal de alerta importante para maus-tratos, pois hematomas nessa idade e localização são incomuns acidentais",
+   "indica doença hematológica com certeza, dispensando qualquer comunicação aos órgãos de proteção em qualquer hipótese",
+   "ocorre tipicamente por pressão do travesseiro durante o sono prolongado do lactente"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "e7382627d2e937547b32e94362fe788a",
+  "alternativas": [
+   "reflete apenas as últimas horas antes do parto, como o sangue do cordão umbilical",
+   "é formado exclusivamente após o nascimento, a partir da primeira mamada do recém-nascido",
+   "acumula substâncias a partir do segundo trimestre, refletindo exposição fetal mais prolongada",
+   "não sofre interferência de medicamentos administrados à mãe durante o trabalho de parto",
+   "permite datar com precisão o dia gestacional de cada episódio de uso materno de drogas"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8dfcedaeafd86898ffc2da78f24efe49",
+  "alternativas": [
+   "alta imediata após a primeira correção, pois a hipoglicemia por sulfonilureia nunca recidiva",
+   "administração de insulina regular, para neutralizar o efeito hipoglicemiante do comprimido ingerido",
+   "uso de flumazenil, antagonista específico dos receptores de sulfonilureia nas células beta",
+   "observação prolongada e octreotida podem ser necessárias, pois a sulfonilureia estimula secreção insulínica duradoura",
+   "restrição completa de glicose, para evitar hiperglicemia de rebote nas horas seguintes ao evento"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "a6b84066b41bca48d79f4f9e4a30468c",
+  "alternativas": [
+   "a profundidade da queimadura, classificando-a em graus conforme as camadas da pele lesadas.",
+   "o tempo de exposição ao agente térmico necessário para produzir a lesão observada.",
+   "a percentagem da superfície corporal atingida, dividindo o corpo em regiões com valores múltiplos de nove.",
+   "a temperatura exata alcançada pelo agente causador da queimadura no local do fato.",
+   "o prognóstico vital com base exclusiva na idade e no peso corporal da vítima."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "2adee79ba9810eeb21a90260833430ab",
+  "alternativas": [
+   "fratura de Jefferson, típica da compressão axial do atlas em mergulho em água rasa",
+   "fratura de Chance, associada ao mecanismo de flexão sobre o cinto e a lesões abdominais concomitantes",
+   "fratura de Hangman, própria da hiperextensão cervical com fratura dos pedículos do áxis",
+   "fratura de Colles, decorrente da queda com apoio sobre a mão espalmada em extensão",
+   "fratura de Le Fort, que envolve a separação dos ossos da face em trauma craniofacial"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c471399888ce7e34e320b3229ce24d01",
+  "alternativas": [
+   "obrigar acusado a confessar e encenar crime, sob pena de presunção de culpa pela recusa em participar do ato investigativo.",
+   "respeitar direitos do investigado, não compeli-lo a participar contra si e documentar condições, medições e divergências observadas.",
+   "substituir exame de local e perícias técnicas, dispensando coleta de vestígios ainda presentes na cena do crime examinada.",
+   "realizar-se sem registro fotográfico ou audiovisual, bastando memória de policiais presentes para posterior relato em juízo.",
+   "expor vítima e acusado a risco desnecessário, ainda que simulação possa ser feita com figurantes e medidas de segurança."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "29049dfda776bcf62cfc24bd04782c2f",
+  "alternativas": [
+   "o perito examina diretamente o corpo da vítima viva, logo após a prática da infração penal",
+   "os vestígios desapareceram, sendo a materialidade demonstrada por outros meios, como prontuários, fotografias e depoimentos, conforme o caso",
+   "o acusado confessa o crime, dispensando qualquer outra prova da materialidade do fato imputado",
+   "a vítima se recusa a exame, ficando proibida qualquer prova da materialidade por outros meios",
+   "o laudo é assinado por dois peritos não oficiais, portadores de diploma superior, na falta de perito oficial na comarca em que ocorreu o fato"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "cac91869404d7fc3418deabe41f19549",
+  "alternativas": [
+   "julgar admissibilidade de provas e determinar arquivamento de inquéritos sem elementos suficientes para denúncia.",
+   "armazenar armas e drogas apreendidas sem registro, para uso operacional imediato por equipes policiais em serviço.",
+   "guardar e controlar vestígios, com registro de entrada, saída e responsáveis, em espaço seguro e adequado à natureza do material.",
+   "substituir laboratórios forenses na análise de vestígios, dispensando exames periciais especializados sobre material coletado.",
+   "receber apenas documentos em papel, vedado armazenamento de vestígios biológicos, balísticos ou digitais apreendidos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "9485062fbd7aa3946297d291216a5beb",
+  "alternativas": [
+   "realizar perícia oficial em lugar do perito do Estado, ainda sem nomeação judicial ou compromisso legal prestado no processo.",
+   "acessar vestígios sem registro ou autorização, retirando amostras para análise privada sem controle de cadeia de custódia.",
+   "impedir realização de exame oficial sempre que discordar de metodologia adotada por laboratório forense responsável.",
+   "acompanhar exame, formular quesitos e apresentar parecer, sem substituir perito oficial nem comprometer cadeia de custódia dos vestígios.",
+   "decidir admissibilidade da prova pericial, função jurisdicional reservada ao juiz competente para julgamento da causa."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "7220cdf8f759428adbd5d8fd259b4c97",
+  "alternativas": [
+   "omitir a violação, para não enfraquecer a prova e prejudicar a acusação no processo penal",
+   "declarar automaticamente nulo todo o processo, sem exame dos vestígios ainda preservados no local",
+   "reconstruir o local por suposições, apresentando como fato o que não foi observado diretamente",
+   "registrar as alterações constatadas e suas possíveis consequências para a interpretação dos vestígios, sem omitir a violação no laudo",
+   "recusar-se a examinar qualquer vestígio, ainda que íntegro e relevante, devolvendo a requisição à autoridade sem elaborar laudo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "10bb1c44f520dde54d7f2cda063133ef",
+  "alternativas": [
+   "recolher imediatamente todos os objetos, sem registro fotográfico ou descrição da posição original",
+   "preservar e isolar o local, impedindo alteração dos vestígios até a chegada dos peritos, ressalvado socorro à vítima",
+   "permitir a entrada de curiosos e imprensa, para garantir transparência da investigação policial",
+   "limpar o local após fotografar com celular, dispensando exame pericial em crimes com vestígios",
+   "mover o cadáver para local mais iluminado, sem registrar posição, vestes e objetos ao redor"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8b02afe30e0b9eb374a301fb00b3508c",
+  "alternativas": [
+   "misturar amostras de diferentes locais em um único recipiente, para reduzir custos de transporte",
+   "usar luvas e material descartável, acondicionar separadamente, identificar, lacrar e registrar cada etapa da cadeia de custódia",
+   "coletar com as mãos sem luvas, desde que o perito lave as mãos após o procedimento realizado",
+   "guardar amostra úmida em saco plástico fechado por dias, sem secagem ou refrigeração adequada",
+   "identificar a amostra apenas com o nome do suspeito, sem indicar o local, a data, a hora ou o responsável pela coleta do material"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "38ef5c8c64041f390de20927fa1ca69e",
+  "alternativas": [
+   "guardado úmido em saco plástico hermético por semanas, para manter a umidade original da amostra",
+   "misturado a outros vestígios úmidos do mesmo local em um recipiente único, sem identificação individual, para reduzir o número de embalagens e agilizar o envio",
+   "exposto ao sol forte por horas, para acelerar secagem ainda que degrade material genético presente",
+   "seco ao ar em ambiente controlado quando aplicável, acondicionado em embalagem adequada (ex.: papel), identificado e lacrado, evitando mofo e degradação",
+   "transportado sem lacre no bolso do agente, desde que entregue no mesmo dia ao laboratório forense"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "34a113a6000b73599dd6b6d2750d4f4b",
+  "alternativas": [
+   "conclusão do perito vincule juiz em todos os casos, vedada valoração diversa ainda que laudo seja contraditório ou incompleto.",
+   "juiz e partes possam avaliar confiabilidade da prova técnica, sem que perito extrapole sua especialidade ou decida questão jurídica final.",
+   "perito possa omitir métodos e dados brutos, bastando afirmar conclusão com base em experiência pessoal não demonstrada.",
+   "quesitos das partes sejam ignorados sem justificativa, ainda que pertinentes e dentro da especialidade do perito nomeado.",
+   "laudo substitua sentença, determinando condenação ou absolvição conforme convicção técnica do especialista examinador."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "f28e1816f995e63c249947cc9cb84f52",
+  "alternativas": [
+   "identifica, por si só, nome, endereço e antecedentes criminais completos do doador do material biológico",
+   "pode ser usado para qualquer finalidade de interesse da investigação, inclusive a pesquisa de características físicas e de predisposição a doenças do suspeito",
+   "dispensa cadeia de custódia, pois o DNA é estável e não sofre contaminação ou degradação alguma",
+   "pode ser comparado a amostras de referência e, nas hipóteses legais, a bancos de perfis genéticos, com respeito a sigilo e finalidade prevista em lei",
+   "só tem valor se houver confissão do suspeito, sendo prova meramente complementar sem força probatória"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "d5e0b86decba911200f54cc270ac9237",
+  "alternativas": [
+   "sua presença prova, com certeza absoluta, que a pessoa efetuou o disparo com a arma apreendida na investigação do crime, sem outra explicação possível",
+   "sua ausência exclui definitivamente que a pessoa tenha disparado qualquer arma de fogo",
+   "só pode ser coletado após 72 horas do fato, pois antes disso o resíduo ainda não se formou",
+   "dispensa cadeia de custódia, por ser exame simples realizado apenas com fita adesiva comum",
+   "sua presença indica contato com ambiente de disparo ou manuseio de arma/munição, mas, isoladamente, não prova que a pessoa efetuou o disparo"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "5414813c35129dadeab43f64d3fe6aae",
+  "alternativas": [
+   "ao número de raias e cheios existentes na alma do cano da arma examinada",
+   "à profundidade dos sulcos escavados na superfície interna do cano da arma",
+   "ao ângulo de inclinação das raias em relação à boca do cano da arma de fogo",
+   "à largura de cada cheia medida na circunferência interna do cano examinado",
+   "à distância longitudinal necessária para o projétil completar uma volta em torno do eixo"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4fc0f0648ba6c6f38c77e794a8d3c8b0",
+  "alternativas": [
+   "é constante em exatamente 60 Hz em qualquer gravação, provando que ela não sofreu edição alguma",
+   "identifica a voz do falante por suas harmônicas, substituindo o exame de comparação de locutor",
+   "sua frequência varia levemente ao longo do tempo, podendo ser comparada a registros da rede no período",
+   "indica o modelo do gravador utilizado, pois cada aparelho gera zumbido de frequência exclusiva",
+   "desaparece quando a gravação é editada, de modo que sua presença prova integridade absoluta do arquivo"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "5492db5bcd720ece1a871b8e78abc72c",
+  "alternativas": [
+   "se a gelatina está livre de contaminação bacteriana que altere o resultado do ensaio",
+   "se a temperatura ambiente do laboratório está dentro da faixa exigida pela norma",
+   "se o projétil de ensaio possui massa e calibre compatíveis com o bloco utilizado",
+   "se sua consistência reproduz o padrão, pela profundidade de penetração da esfera a velocidade conhecida",
+   "se a câmera de alta velocidade está sincronizada com o momento do disparo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "8cda8cb27cbedc29a4a549b23e206086",
+  "alternativas": [
+   "congelar todas as larvas imediatamente, pois o frio conserva melhor os caracteres morfológicos",
+   "fixar todo o material em formol a 10%, reagente padrão para insetos imaturos coletados",
+   "coletar apenas os maiores exemplares, descartando os menores por serem irrelevantes ao cálculo",
+   "fotografar as larvas no local e dispensar a coleta, pois a imagem basta à identificação",
+   "preservar parte em etanol após morte em água quente e manter parte viva para criação até adulto"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "8e0d5e4a6e4b5cbe79c2c64f1608ec33",
+  "alternativas": [
+   "mistura de nitrato de amônio com óleo combustível, sensível e de uso industrial comum",
+   "pólvora negra prensada em blocos, empregada em cargas de demolição subaquática antiga",
+   "peróxido orgânico cristalino, extremamente sensível ao atrito e ao calor ambiente",
+   "alto explosivo cristalino (RDX) aglutinado com plastificante, moldável e estável ao manuseio",
+   "nitroglicerina líquida absorvida em terra diatomácea, como na dinamite original clássica"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "f9ce67adab1b53c91e36225d69480500",
+  "alternativas": [
+   "número provável de contribuintes, proporções, alelos compartilhados, drop-out/drop-in e cálculo estatístico de razão de verossimilhança.",
+   "apenas perfil majoritário, ignorando contribuintes minoritários ainda que possam corresponder a vítima ou suspeito investigado.",
+   "identificação automática de todos os contribuintes, sem necessidade de amostras de referência para comparação genética posterior.",
+   "probabilidade de 100% de autoria, pois presença de DNA no local comprova participação no crime sem outras explicações possíveis.",
+   "exclusão de suspeito sempre que houver alelo não explicado, ainda que fenômeno possa decorrer de artefato laboratorial conhecido."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "ad0fffc167d503eb5de6b9426202e6bd",
+  "alternativas": [
+   "a presença de cutícula, estrutura existente apenas nos pelos de origem humana adulta",
+   "a cor natural do pelo, invariavelmente mais escura nos animais de qualquer espécie",
+   "o comprimento total da haste, sempre superior a dez centímetros nos pelos humanos",
+   "o índice medular, geralmente maior nos animais, cuja medula ocupa fração maior do diâmetro",
+   "a ausência de pigmento no córtex, característica exclusiva dos pelos animais examinados"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "287d70a4a1908f7bdc7da461e00ca8ee",
+  "alternativas": [
+   "identificar individualmente o agressor, pois cada lote possui fórmula química única",
+   "datar com precisão de minutos o momento em que ocorreu o contato investigado",
+   "corroborar contato sexual com preservativo, mesmo na ausência de sêmen ou DNA do agressor",
+   "comprovar, por si só, a ausência de consentimento da vítima no ato examinado",
+   "substituir a coleta de material biológico, tornando desnecessário o exame de DNA"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "430796d77c0e657a6141ad4aa93a1b3f",
+  "alternativas": [
+   "impedir que a vítima receba socorro médico urgente, para não alterar a posição do corpo no local",
+   "impedir contaminação, destruição ou alteração de vestígios e controlar acesso de pessoas ao perímetro examinado",
+   "garantir exclusividade de imagens à imprensa, antes da chegada da equipe de perícia oficial",
+   "permitir limpeza rápida do local pela família, após liberação verbal da autoridade policial presente",
+   "substituir o exame pericial, pois local isolado dispensa coleta e análise de vestígios materiais"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8d53558b95ceb62c34c6d5992a91dfec",
+  "alternativas": [
+   "exclusivamente morte seguida de crime sexual, com laudo de conjunção carnal.",
+   "qualquer homicídio com vítima mulher, independentemente das circunstâncias do fato.",
+   "violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher.",
+   "somente crime cometido por cônjuge atual, excluídos ex-companheiro e outros parentes.",
+   "apenas a morte da mulher por arma de fogo, ocorrida em local público e à noite."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto."
  },
  {
   "hash": "c9f883af9f47da7873831fc1f399988a",
