@@ -14,7 +14,7 @@
 
 ## Fontes abertas nesta rodada
 Planalto: Decreto 11.016/2022; CF, arts. 100, § 5º, e 166-A; CPM, art. 151; CPPM, arts. 538 a 549; Leis 12.212/2010 e
-14.237/2021. Regimento Interno do STM, art. 127. Resoluções CONTRAN 241/2007 (quadro de cores) e 969/2022. Súmula 532
+14.237/2021. Regimento Interno do STM, art. 127. Resolução CONTRAN 969/2022 (revoga a 231/2007); o quadro de cores da Resolução 241/2007 veio de site não oficial (normasbrasil). Súmula 532
 do STJ: só pelo resultado de busca na web. Os demais fundamentos vieram dos relatórios anteriores.
 
 ## Ficou de fora
