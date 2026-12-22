@@ -57,7 +57,7 @@
   "id": "e13588",
   "alt": {
    "0": "15 dias",
-   "1": "90 dias, se emitido na mesma praça, e 180 dias nas demais, contados sempre da data da apresentação ao banco sacado"
+   "1": "90 dias, se emitido no lugar onde houver de ser pago, e 180 dias, se emitido em outro lugar do país ou no exterior"
   }
  },
  {
@@ -390,7 +390,7 @@
  {
   "id": "e16324",
   "alt": {
-   "0": "vinte e cinco por cento da receita resultante de impostos, e Estados, Distrito Federal e Municípios dezoito por cento, invertidos os percentuais constitucionais vigentes."
+   "0": "vinte e cinco por cento da receita resultante de impostos, enquanto Estados, Distrito Federal e Municípios aplicarão no mínimo dezoito por cento, conforme a capacidade de arrecadação de cada um."
   }
  },
  {
@@ -409,6 +409,13 @@
   "id": "e16361",
   "alt": {
    "0": "executar diretamente toda a atenção básica municipal, substituindo as secretarias municipais de saúde na contratação de equipes e na gestão das unidades básicas."
+  }
+ },
+ {
+  "id": "e16371",
+  "alt": {
+   "3": "percentuais livres, definidos a cada ano pelos conselhos de saúde conforme a arrecadação, sem mínimo legal para Estados e Municípios e com piso apenas para a União.",
+   "4": "15% para Estados e 12% para Municípios."
   }
  },
  {
@@ -536,6 +543,12 @@
   }
  },
  {
+  "id": "e17984",
+  "alt": {
+   "1": "10% da superfície do município, e pessoas da mesma nacionalidade não ultrapassem 25% dessa superfície."
+  }
+ },
+ {
   "id": "e18069",
   "alt": {
    "0": "é bolsa de estudos integral e não reembolsável concedida pelo governo federal, sem obrigação de pagamento posterior pelo estudante beneficiado."
@@ -640,6 +653,20 @@
   "id": "e19294",
   "alt": {
    "1": "ilegítima"
+  }
+ },
+ {
+  "id": "e19299",
+  "alt": {
+   "0": "21,5% ao Fundo de Participação dos Municípios e 24,5% ao Fundo de Participação dos Estados e do Distrito Federal.",
+   "4": "21,5% ao FPE e 22,5% ao FPM, mais os acréscimos de 1% (dezembro), 1% (julho) e 1% (setembro) ao FPM."
+  },
+  "explicacao": "CF, art. 159, I, a e b: do produto da arrecadação dos impostos sobre renda e IPI, a União entrega 50%, sendo 21,5% ao FPE e 22,5% ao FPM. O FPM recebe ainda 1% no primeiro decêndio de dezembro (EC 55/2007), 1% no primeiro decêndio de julho (EC 84/2014) e 1% no primeiro decêndio de setembro (EC 112/2021), chegando a 25,5% ao longo do ano. A base também inclui o imposto do art. 153, VIII (EC 132/2023)."
+ },
+ {
+  "id": "e19304",
+  "alt": {
+   "0": "12% da receita corrente líquida para a União, 15% para os Estados e 12% para os Municípios."
   }
  },
  {
@@ -820,6 +847,13 @@
   }
  },
  {
+  "id": "e20596",
+  "alt": {
+   "1": "julgamento imediato sem qualquer exame",
+   "2": "exclusão definitiva sem processo"
+  }
+ },
+ {
   "id": "e20603",
   "alt": {
    "0": "substituir o perito oficial na elaboração do laudo e fixar a conclusão que vinculará o juiz",
@@ -827,9 +861,23 @@
   }
  },
  {
+  "id": "e20604",
+  "alt": {
+   "0": "acelerar a condenação do suspeito, com a remessa direta dos objetos ao juiz da causa",
+   "1": "dispensar o exame pericial dos vestígios"
+  }
+ },
+ {
   "id": "e20611",
   "alt": {
    "2": "o sigilo do ato em relação à própria defesa técnica, até a sentença"
+  }
+ },
+ {
+  "id": "e20612",
+  "alt": {
+   "0": "prova plena e suficiente, equiparada à confissão feita em juízo",
+   "2": "confissão tácita do acusado"
   }
  },
  {
@@ -864,15 +912,43 @@
   }
  },
  {
+  "id": "e20833",
+  "alt": {
+   "0": "creche e pré-escola são ambas obrigatórias desde o nascimento, cabendo multa aos pais que não matricularem",
+   "1": "nem creche nem pré-escola integram a educação básica"
+  }
+ },
+ {
   "id": "e20840",
   "alt": {
    "2": "repete automaticamente todas as séries anteriores já cursadas com aproveitamento"
   }
  },
  {
+  "id": "e20841",
+  "alt": {
+   "0": "registrado em cartório de notas, com firma reconhecida do reitor da universidade",
+   "1": "traduzido por tradutor juramentado, apenas"
+  }
+ },
+ {
+  "id": "e20849",
+  "alt": {
+   "1": "cola em prova escolar com uso de telefone celular",
+   "2": "atraso reiterado às aulas"
+  }
+ },
+ {
   "id": "e20856",
   "alt": {
    "1": "somente cursos livres de curta duração, sem certificação nem vínculo com níveis de ensino"
+  }
+ },
+ {
+  "id": "e20865",
+  "alt": {
+   "0": "suspensão das atividades escolares durante a internação, com retomada após a liberação",
+   "2": "escolarização apenas após o fim da medida"
   }
  },
  {
@@ -1057,7 +1133,7 @@
  {
   "id": "e23493",
   "alt": {
-   "0": "moradia habitual e realização de obras produtivas, que reduzem o prazo para cinco anos"
+   "0": "moradia habitual e realização de obras produtivas, dispensados o justo título e a boa-fé"
   }
  },
  {

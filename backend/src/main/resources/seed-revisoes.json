@@ -6359,7 +6359,7 @@
  {
   "hash": "a51ce6354b9fa589686641509e76d83b",
   "alternativas": [
-   "21,5% ao Fundo de Participação dos Municípios e 24,5% ao Fundo de Participação dos Estados e do Distrito Federal, invertidos os percentuais constitucionais.",
+   "21,5% ao Fundo de Participação dos Municípios e 24,5% ao Fundo de Participação dos Estados e do Distrito Federal.",
    "20% ao Fundo de Participação dos Estados e 20% ao Fundo de Participação dos Municípios, reservado o restante aos fundos constitucionais regionais.",
    "25% ao Fundo de Participação dos Estados e 25% ao Fundo de Participação dos Municípios, totalizando metade da arrecadação do imposto de renda e do IPI.",
    "10% ao Fundo de Participação dos Estados e 10% ao Fundo de Participação dos Municípios, percentual idêntico ao do IPI sobre exportações de produtos industrializados.",
@@ -17996,7 +17996,7 @@
    "12% para Estados e Distrito Federal e 15% para Municípios e Distrito Federal, calculados sobre bases de receita definidas em lei; a União segue regra própria.",
    "25% para Municípios e 30% para Estados, percentuais idênticos aos da educação previstos na Constituição Federal.",
    "percentuais livres, definidos a cada ano pelos conselhos de saúde conforme a arrecadação, sem mínimo legal para Estados e Municípios e com piso apenas para a União.",
-   "15% para Estados e 12% para Municípios, invertidos os percentuais mínimos estabelecidos na lei complementar vigente."
+   "15% para Estados e 12% para Municípios."
   ],
   "correta": 1
  },
@@ -23524,7 +23524,7 @@
   "hash": "9df0207e05cef4ab03570a42ba917d42",
   "alternativas": [
    "inspeção de saúde e reinclusão, conforme o rito legal",
-   "julgamento imediato sem qualquer exame, de acordo com o procedimento previsto em lei para o caso",
+   "julgamento imediato sem qualquer exame",
    "exclusão definitiva sem processo",
    "liberdade automática sem reinclusão",
    "punição disciplinar em substituição ao processo"
@@ -23589,7 +23589,7 @@
  {
   "hash": "9e071180e181b17068d7988f341845ad",
   "alternativas": [
-   "acelerar a condenação do suspeito, de acordo com o procedimento previsto em lei para o caso",
+   "acelerar a condenação do suspeito, com a remessa direta dos objetos ao juiz da causa",
    "dispensar o exame pericial dos vestígios",
    "permitir o descarte imediato de vestígios",
    "preservar a integridade e a rastreabilidade da prova, do recolhimento ao exame",
@@ -23644,7 +23644,7 @@
  {
   "hash": "ef3922138b7cf9cfaead06d0eb938770",
   "alternativas": [
-   "prova plena e suficiente, em qualquer caso, de acordo com o procedimento previsto em lei para o caso",
+   "prova plena e suficiente, equiparada à confissão feita em juízo",
    "elemento indiciário que, isolado, é insuficiente para condenar",
    "confissão tácita do acusado",
    "perícia oficial de identificação",
@@ -24304,7 +24304,7 @@
  {
   "hash": "4dd9b5c7562c8a47103eb40a92b7f77f",
   "alternativas": [
-   "creche e pré-escola são ambas obrigatórias desde o nascimento, de acordo com o procedimento previsto em lei para o caso",
+   "creche e pré-escola são ambas obrigatórias desde o nascimento, cabendo multa aos pais que não matricularem",
    "nem creche nem pré-escola integram a educação básica",
    "a creche é obrigatória e a pré-escola é facultativa",
    "a educação infantil é obrigatória apenas em escolas privadas",
@@ -24348,7 +24348,7 @@
  {
   "hash": "e67c9cf511a74df8a1f89aa4398fadc0",
   "alternativas": [
-   "registrado em cartório de notas, apenas, de acordo com o procedimento previsto em lei para o caso",
+   "registrado em cartório de notas, com firma reconhecida do reitor da universidade",
    "traduzido por tradutor juramentado, apenas",
    "revalidado por universidade pública brasileira que tenha curso correspondente",
    "homologado pela escola de ensino médio do interessado",
@@ -24393,7 +24393,7 @@
   "hash": "3157ae789a331d8a34a62ef1ff19d204",
   "alternativas": [
    "intimidação sistemática virtual (cyberbullying)",
-   "cola em prova escolar, de acordo com o procedimento previsto em lei para o caso",
+   "cola em prova escolar com uso de telefone celular",
    "atraso reiterado às aulas",
    "uso de uniforme inadequado",
    "conversa em sala de aula"
@@ -24480,7 +24480,7 @@
  {
   "hash": "60a02035bc7cab5ac8c7411e86897afd",
   "alternativas": [
-   "suspensão de qualquer atividade escolar durante a internação, de acordo com o procedimento previsto em lei para o caso",
+   "suspensão das atividades escolares durante a internação, com retomada após a liberação",
    "acesso à escolarização e à profissionalização, conforme o plano individual de atendimento",
    "escolarização apenas após o fim da medida",
    "educação somente para adolescentes alfabetizados",
@@ -31616,7 +31616,7 @@
   "hash": "4827dadde445da7d238bb233efa55e48",
   "alternativas": [
    "15 dias",
-   "90 dias, se emitido na mesma praça, e 180 dias nas demais, contados sempre da data da apresentação ao banco sacado",
+   "90 dias, se emitido no lugar onde houver de ser pago, e 180 dias, se emitido em outro lugar do país ou no exterior",
    "6 meses, prorrogáveis por igual período",
    "1 ano, por ser título de crédito de longo prazo",
    "30 dias, se emitido no lugar onde houver de ser pago, e 60 dias, se emitido em outro lugar do país ou no exterior"
@@ -32132,7 +32132,7 @@
  {
   "hash": "d55f22f07604660506a594a0363be8a6",
   "alternativas": [
-   "vinte e cinco por cento da receita resultante de impostos, e Estados, Distrito Federal e Municípios dezoito por cento, invertidos os percentuais constitucionais vigentes.",
+   "vinte e cinco por cento da receita resultante de impostos, enquanto Estados, Distrito Federal e Municípios aplicarão no mínimo dezoito por cento, conforme a capacidade de arrecadação de cada um.",
    "dezoito por cento da receita resultante de impostos, enquanto Estados, Distrito Federal e Municípios aplicarão no mínimo vinte e cinco por cento, conforme a Constituição.",
    "cinco por cento do produto interno bruto para todos os entes, sem vinculação a receita resultante de impostos arrecadados.",
    "percentual livre definido por lei municipal, dispensado mínimo constitucional para União, Estados, Distrito Federal e Municípios.",
@@ -32383,6 +32383,17 @@
   "correta": 0
  },
  {
+  "hash": "894661f77868359c42272de2cbe3f23a",
+  "alternativas": [
+   "50% da superfície do município, e pessoas da mesma nacionalidade não ultrapassem 25% dessa superfície, sem assentimento prévio algum.",
+   "10% da superfície do município, e pessoas da mesma nacionalidade não ultrapassem 25% dessa superfície.",
+   "25% da superfície do estado, e pessoas da mesma nacionalidade não ultrapassem 10% da superfície estadual, sem controle municipal.",
+   "25% da superfície do município, e pessoas da mesma nacionalidade não ultrapassem 10% dessa superfície.",
+   "qualquer percentual, pois a Constituição veda apenas aquisição em faixa de fronteira, sem limites quantitativos para o restante do país."
+  ],
+  "correta": 3
+ },
+ {
   "hash": "3bc79958580ae1a7d232d5f3cef1d94f",
   "alternativas": [
    "é bolsa de estudos integral e não reembolsável concedida pelo governo federal, sem obrigação de pagamento posterior pelo estudante beneficiado.",
@@ -32568,6 +32579,17 @@
    "dependente de autorização do empregador demandado"
   ],
   "correta": 0
+ },
+ {
+  "hash": "38f72c8fd7759015785173d961b183c0",
+  "alternativas": [
+   "12% da receita corrente líquida para a União, 15% para os Estados e 12% para os Municípios.",
+   "18% para a União e 25% para Estados e Municípios, percentuais idênticos aos mínimos constitucionais de aplicação na manutenção e desenvolvimento do ensino.",
+   "10% para todos os entes da Federação, percentual uniforme estabelecido pela lei complementar para União, Estados, Distrito Federal e Municípios.",
+   "15% da receita corrente líquida para a União, 12% para os Estados e 15% para os Municípios, calculados sobre as bases definidas na lei complementar.",
+   "20% para a União, 15% para os Estados e 10% para os Municípios, em ordem decrescente conforme a capacidade financeira presumida de cada ente."
+  ],
+  "correta": 3
  },
  {
   "hash": "24f638c849b3d9f82998f1bf3924ca94",
@@ -33232,7 +33254,7 @@
  {
   "hash": "785ed37e6d7c76ec5f5118a42d670d69",
   "alternativas": [
-   "moradia habitual e realização de obras produtivas, que reduzem o prazo para cinco anos",
+   "moradia habitual e realização de obras produtivas, dispensados o justo título e a boa-fé",
    "justo título e boa-fé do possuidor, requisitos que a distinguem da usucapião extraordinária",
    "área máxima de cinquenta hectares e exploração familiar, nos moldes da usucapião especial rural",
    "ausência de oposição do proprietário registral, dispensados justo título e boa-fé do possuidor",
