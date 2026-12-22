@@ -5552,6 +5552,126 @@
   "explicacao": "O conflito envolveu a escravidão, a autonomia dos estados e a preservação da União. Os sulistas, agrários, eram favoráveis ao livre-comércio, e os nortistas, industriais, ao protecionismo, e não o contrário."
  },
  {
+  "hash": "4118491b1bb457295795f0641610ff97",
+  "alternativas": [
+   "a totalidade dos benefícios, por prazo indeterminado e sem revisão , observadas as exceções expressamente previstas na disciplina aplicável ao caso concreto.",
+   "cinquenta por cento do valor dos benefícios a que teria direito, pelo prazo e nas condições da regulamentação.",
+   "apenas o benefício primeira infância, por até seis meses.",
+   "nenhum benefício, com desligamento imediato e definitivo.",
+   "o dobro dos benefícios, como incentivo à elevação da renda."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 14.601/2023, art. 6º: a regra de proteção mantém a família com 50% dos benefícios por período limitado. O prazo, de até 24 meses na redação original, foi reduzido por regulamento para novos casos (Portaria MDS 1.084/2025)."
+ },
+ {
+  "hash": "bf64bdae589316150013df3b2b77d2e9",
+  "alternativas": [
+   "apenas quando a família solicitar novo benefício federal, dispensada atualização periódica obrigatória alguma",
+   "pelo menos a cada vinte e quatro meses, e sempre que houver alteração na situação da família cadastrada",
+   "a cada dez anos, salvo determinação judicial específica em processo de revisão de benefício assistencial",
+   "mensalmente, sob pena de cancelamento imediato de todos os benefícios sociais da família de baixa renda",
+   "somente em anos de censo demográfico, quando o instituto de estatística visita todos os domicílios do país"
+  ],
+  "correta": 1,
+  "explicacao": "O CadÚnico deve ser atualizado pelo menos a cada 24 meses e sempre que houver mudança na situação da família (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "52b199e89a84fdab5db106847cff8abd",
+  "alternativas": [
+   "Decreto nº 6.214, de 2007, que regulamenta exclusivamente o benefício de prestação continuada assistencial",
+   "Lei nº 8.742, de 1993, em capítulo próprio sobre centros de referência especializados para população de rua, de acordo com o regime jurídico previsto para casos semelhantes ao narrado",
+   "Decreto nº 11.016, de 2022, que disciplina o Cadastro Único de programas sociais do governo federal atual",
+   "Decreto nº 7.053, de 2009, que criou também comitê intersetorial de acompanhamento e monitoramento nacional",
+   "Lei nº 10.741, de 2003, que instituiu o estatuto da pessoa idosa e suas medidas de proteção integral"
+  ],
+  "correta": 3,
+  "explicacao": "A Política Nacional para a População em Situação de Rua foi instituída pelo Decreto 7.053/2009."
+ },
+ {
+  "hash": "3d72ada8e82acae2252f63f3770615e7",
+  "alternativas": [
+   "punir famílias pobres com cancelamento automático",
+   "substituir o acompanhamento socioassistencial",
+   "selecionar famílias por sorteio",
+   "transferir ao município a definição dos valores dos benefícios pagos pelo programa",
+   "verificar a permanência dos critérios e a fidedignidade das informações declaradas"
+  ],
+  "correta": 4,
+  "explicacao": "A revisão e a averiguação cadastrais verificam se a família continua atendendo aos critérios e se as informações são fidedignas, com oportunidade de atualização (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "dc2f0587c6ff3bd7d35de45a251157b9",
+  "alternativas": [
+   "CPF assistencial, documento criado exclusivamente para beneficiários do Bolsa Família e válido apenas para saque do benefício mensal do programa federal",
+   "título de eleitor social, exigido para acesso a serviços do CRAS e do CREAS em todo o território nacional pelos usuários da assistência social",
+   "NIS (Número de Identificação Social)",
+   "registro previdenciário obrigatório",
+   "cartão do SUS assistencial, que substitui documentos civis e comprova"
+  ],
+  "correta": 2,
+  "explicacao": "No CadÚnico, o responsável familiar presta as informações da família, e cada pessoa cadastrada recebe o NIS (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "4e67ceb1927b8fac37fc65e99d442a70",
+  "alternativas": [
+   "apenas servidores públicos de alta renda",
+   "exclusivamente famílias com residência fixa e documentação completa",
+   "somente beneficiários já incluídos em programas",
+   "quilombolas, indígenas, população em situação de rua e catadores de materiais recicláveis",
+   "apenas moradores de capitais, pois o Cadastro Único não alcança comunidades rurais"
+  ],
+  "correta": 3,
+  "explicacao": "O CadÚnico prevê cadastramento diferenciado de grupos populacionais específicos e tradicionais, com busca ativa (Decreto 11.016/2022)."
+ },
+ {
+  "hash": "8d503c7adf424356c32e200600396837",
+  "alternativas": [
+   "do acolhimento institucional prolongado de pessoas em situação de rua, com oferta de moradia, alimentação e acompanhamento psicossocial continuado, de acordo com as normas que regem a matéria e com a interpretação consolidada dos órgãos competentes para a fiscalização e o controle da atividade correspondente.",
+   "da concessão de benefícios continuados e eventuais que assegurem meios de subsistência a quem deles necessitar, como o BPC e os benefícios eventuais.",
+   "da reconstrução de vínculos familiares fragilizados por situações de violência, negligência ou abandono identificadas pela equipe do CREAS.",
+   "da oferta de espaços de convivência e fortalecimento de vínculos para crianças, adolescentes, jovens e idosos referenciados ao CRAS do território.",
+   "do desenvolvimento de potencialidades e da aquisição de autonomia por meio do trabalho social com famílias realizado no âmbito do PAIF."
+  ],
+  "correta": 1,
+  "explicacao": "A segurança de sobrevivência ou de renda, prevista na PNAS e na NOB/SUAS, opera por benefícios continuados e eventuais, como o BPC e os benefícios eventuais."
+ },
+ {
+  "hash": "a2615156ecefef05377f8b20d9f9ac9b",
+  "alternativas": [
+   "exclusivamente transferência monetária mensal",
+   "apenas orientação jurídica gratuita, sem provisão material",
+   "somente benefícios previdenciários contributivos",
+   "apenas cadastro em lista de espera para moradia definitiva em programa habitacional",
+   "serviços de acolhimento e provisão de necessidades básicas em situações de desabrigo"
+  ],
+  "correta": 4,
+  "explicacao": "PNAS e NOB/SUAS: as seguranças incluem renda, acolhida e convívio. O acolhimento provisório concretiza a segurança de acolhida; a assistência não se reduz à renda."
+ },
+ {
+  "hash": "320a052a47b7f749cab1e1b0f8246daa",
+  "alternativas": [
+   "substituir o pagamento do BPC por bolsas de estudo integrais em instituições privadas de ensino, para beneficiários em idade escolar obrigatória regularmente matriculados.",
+   "condicionar a manutenção do BPC de crianças e adolescentes à frequência escolar mínima de setenta e cinco por cento, com suspensão automática do benefício em caso de faltas, observadas as formalidades legais pertinentes e as orientações expedidas pelos órgãos responsáveis pela orientação, fiscalização e controle da matéria no âmbito correspondente.",
+   "financiar a construção de escolas especiais exclusivas para beneficiários do BPC, separando-os dos demais estudantes da rede pública regular de ensino do município.",
+   "conceder um benefício adicional mensal, equivalente a meio salário mínimo, às famílias de beneficiários do BPC matriculados na educação básica pública ou privada.",
+   "garantir o acesso e a permanência na escola de crianças e adolescentes com deficiência beneficiários do BPC, identificando e superando barreiras que impeçam sua escolarização."
+  ],
+  "correta": 4,
+  "explicacao": "O BPC na Escola (Portaria Normativa Interministerial 18/2007) busca o acesso e a permanência escolar de crianças e adolescentes com deficiência beneficiários do BPC."
+ },
+ {
+  "hash": "31b8743eefad527f5cbd718c88b20110",
+  "alternativas": [
+   "fiscalização tributária, arrecadação de contribuições e defesa do patrimônio público municipal e estadual, conforme entendimento consolidado sobre a matéria no ordenamento vigente",
+   "proteção social, vigilância socioassistencial e defesa de direitos, de forma articulada no âmbito do SUAS",
+   "policiamento comunitário, vigilância patrimonial e defesa civil em situações de calamidade pública local",
+   "concessão de aposentadorias, perícia médica previdenciária e defesa judicial da União em juízo federal",
+   "licenciamento ambiental, vigilância sanitária e defesa do consumidor em relações de consumo de massa"
+  ],
+  "correta": 1,
+  "explicacao": "São objetivos da assistência social a proteção social, a vigilância socioassistencial e a defesa de direitos (LOAS, art. 2º, I a III)."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

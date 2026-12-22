@@ -213,5 +213,57 @@
  {
   "id": "e28783",
   "explicacao": "O conflito envolveu a escravidão, a autonomia dos estados e a preservação da União. Os sulistas, agrários, eram favoráveis ao livre-comércio, e os nortistas, industriais, ao protecionismo, e não o contrário."
+ },
+ {
+  "id": "e14476",
+  "alt": {
+   "1": "cinquenta por cento do valor dos benefícios a que teria direito, pelo prazo e nas condições da regulamentação."
+  },
+  "explicacao": "Lei 14.601/2023, art. 6º: a regra de proteção mantém a família com 50% dos benefícios por período limitado. O prazo, de até 24 meses na redação original, foi reduzido por regulamento para novos casos (Portaria MDS 1.084/2025)."
+ },
+ {
+  "id": "e16887",
+  "explicacao": "O CadÚnico deve ser atualizado pelo menos a cada 24 meses e sempre que houver mudança na situação da família (Decreto 11.016/2022)."
+ },
+ {
+  "id": "e16904",
+  "explicacao": "A Política Nacional para a População em Situação de Rua foi instituída pelo Decreto 7.053/2009.",
+  "alt": {
+   "2": "Decreto nº 11.016, de 2022, que disciplina o Cadastro Único de programas sociais do governo federal atual"
+  }
+ },
+ {
+  "id": "e19162",
+  "explicacao": "A revisão e a averiguação cadastrais verificam se a família continua atendendo aos critérios e se as informações são fidedignas, com oportunidade de atualização (Decreto 11.016/2022).",
+  "alt": {
+   "3": "transferir ao município a definição dos valores dos benefícios pagos pelo programa"
+  }
+ },
+ {
+  "id": "e19163",
+  "explicacao": "No CadÚnico, o responsável familiar presta as informações da família, e cada pessoa cadastrada recebe o NIS (Decreto 11.016/2022)."
+ },
+ {
+  "id": "e19184",
+  "explicacao": "O CadÚnico prevê cadastramento diferenciado de grupos populacionais específicos e tradicionais, com busca ativa (Decreto 11.016/2022)."
+ },
+ {
+  "id": "e20279",
+  "explicacao": "A segurança de sobrevivência ou de renda, prevista na PNAS e na NOB/SUAS, opera por benefícios continuados e eventuais, como o BPC e os benefícios eventuais."
+ },
+ {
+  "id": "e18010",
+  "explicacao": "PNAS e NOB/SUAS: as seguranças incluem renda, acolhida e convívio. O acolhimento provisório concretiza a segurança de acolhida; a assistência não se reduz à renda.",
+  "alt": {
+   "3": "apenas cadastro em lista de espera para moradia definitiva em programa habitacional"
+  }
+ },
+ {
+  "id": "e20284",
+  "explicacao": "O BPC na Escola (Portaria Normativa Interministerial 18/2007) busca o acesso e a permanência escolar de crianças e adolescentes com deficiência beneficiários do BPC."
+ },
+ {
+  "id": "e16892",
+  "explicacao": "São objetivos da assistência social a proteção social, a vigilância socioassistencial e a defesa de direitos (LOAS, art. 2º, I a III)."
  }
 ]
