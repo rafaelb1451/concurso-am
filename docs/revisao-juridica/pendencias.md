@@ -21,3 +21,9 @@ do STJ: só pelo resultado de busca na web. Os demais fundamentos vieram dos rel
 - **Enchimento em outras matérias:** uma busca pelas mesmas frases ainda encontra cerca de 400 questões ativas
   (índice ≥ 13399), sobretudo Ética Profissional, Direitos Coletivos, Direito Coletivo, Assistencial, Processo Penal
   Militar, Medicina Legal e Agrário. É defeito de redação (entrega a resposta), não de gabarito.
+
+## Conferência dos 84 fundamentos (22/12/2026)
+Os 84 foram comparados com o texto da norma antes da publicação; nenhum precisou mudar. Duas explicações foram corrigidas:
+e13529 (saiu a frase sobre renovar o decreto após um ano, não confirmada) e e22857 (citava o inciso III em vez do IV).
+Sem fonte oficial aberta: quadro de cores de placas (e23116), Portaria Interministerial 18/2007 (e20284, só fontes secundárias)
+e PNAS/NOB-SUAS (e20279 e e18010).

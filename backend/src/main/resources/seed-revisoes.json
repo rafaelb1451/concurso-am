@@ -3108,7 +3108,7 @@
    "Apenas após aprovação do Congresso Nacional."
   ],
   "correta": 0,
-  "explicacao": "O prazo de dois anos não está na CF: o art. 184, § 2º, só diz que o decreto declaratório autoriza a União a propor a ação. O prazo decadencial de dois anos, contado da publicação do decreto, está na LC 76/1993, art. 3º. Passado esse prazo sem ajuizamento, o decreto caduca e só pode ser renovado após um ano.",
+  "explicacao": "O prazo de dois anos não está na CF: o art. 184, § 2º, só diz que o decreto declaratório autoriza a União a propor a ação. O prazo de dois anos, contado da publicação do decreto, está na LC 76/1993, art. 3º.",
   "fundamento": "LC nº 76/1993, art. 3º; CF, art. 184, § 2º"
  },
  {
@@ -10041,6 +10041,19 @@
    "revelar impressões digitais latentes depositadas sobre a superfície da fibra examinada"
   ],
   "correta": 1
+ },
+ {
+  "hash": "b169a15faa1b8cbb2527c05760c40ee5",
+  "alternativas": [
+   "opor resistência injustificada ao andamento de documento e processo ou execução de serviço.",
+   "atender com presteza ao público, prestando as informações requeridas pela população.",
+   "guardar sigilo sobre assuntos da repartição e zelar pela conservação do patrimônio público.",
+   "representar contra ilegalidade ou abuso de poder de que tiver ciência em razão do cargo.",
+   "cumprir ordens superiores, exceto quando manifestamente ilegais, no exercício do cargo."
+  ],
+  "correta": 0,
+  "explicacao": "O art. 117, IV, da Lei nº 8.112/1990 proíbe opor resistência injustificada ao andamento de documento e processo ou execução de serviço (o inciso III trata de recusar fé a documentos públicos). As demais alternativas são deveres do art. 116.",
+  "fundamento": "Lei nº 8.112/1990, art. 117, IV"
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
@@ -55559,10 +55572,6 @@
  {
   "hash": "44c2123ae0bd57e0433a5381720f81e9",
   "fundamento": "Lei nº 8.112/1990, art. 117, III e IV"
- },
- {
-  "hash": "b169a15faa1b8cbb2527c05760c40ee5",
-  "fundamento": "Lei nº 8.112/1990, art. 117, IV"
  },
  {
   "hash": "54e876714f3574bdb60f424a36ef5fdd",

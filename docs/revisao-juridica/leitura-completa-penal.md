@@ -24,7 +24,8 @@ Nenhum gabarito nem ordem de alternativas mudou. Alternativas e explicações: `
 - A leitura foi feita por agentes; quem integrou conferiu cada achado, mas não releu as questões sem achado.
 - Artigos de CPM, CPPM, CTB, CP, CPP e CF citados nas correções: texto compilado do Planalto.
 - Medicina legal e criminalística: correções apoiadas em conhecimento técnico, sem fonte externa, salvo indicação na tabela.
-- Não conferidos em fonte: Tema 934 do STJ (e20532); acórdão da ADC 51 (e14344, só o resumo do STF); normas do Exército
+- Tema 934 do STJ (e20532): tese conferida no site do TJDFT.
+- Não conferidos em fonte: acórdão da ADC 51 (e14344, só o resumo do STF); normas do Exército
   sobre blindagem (e18715); resoluções do CONTRAN e da ANTT citadas em questões sem achado.
 - Divergência deixada como está: a e19932 diz que a ferida incisa é mais funda no início; a e14031, no centro.
 
@@ -88,7 +89,7 @@ Nenhum gabarito nem ordem de alternativas mudou. Alternativas e explicações: `
 | e19404 | Direito Penal Militar | erro | O fundamento aponta o CPM, que não tem tipo de contrabando nem de descaminho. As condutas são dos arts. 334-A e 334 do Código Penal, militares só por extensão. | CPM (Planalto), art. 9º e Título VII; CP (Planalto), arts. 334 e 334-A |
 | e19423 | Direito Penal Militar | imprecisão | O enunciado descreve o tipo do art. 251 do Código Penal comum (arremesso ou colocação de engenho). O art. 269 do CPM pune causar ou tentar causar explosão em lugar sujeito à administração militar. | CPM (Planalto), art. 269 |
 | e19426 | Direito Penal Militar | erro | O fundamento aponta o CPM, crimes contra a incolumidade pública. O CPM não tem tipo de exercício ilegal da medicina: a conduta é a do art. 282 do Código Penal, militar só por extensão. | CPM (Planalto), arts. 290 a 297 e 9º; CP (Planalto), art. 282 |
-| e20532 | Direito Penal Militar | erro | A alternativa C exige 'posse tranquila', o que contradiz a teoria da amotio (inversão da posse), adotada na própria explicação. | STJ, Tema repetitivo 934 (furto): conhecimento técnico, não conferido em fonte |
+| e20532 | Direito Penal Militar | erro | A alternativa C exige 'posse tranquila', o que contradiz a teoria da amotio (inversão da posse), adotada na própria explicação. | STJ, Tema repetitivo 934 (furto), tese no site do TJDFT |
 | e20535 | Direito Penal Militar | erro | O gabarito afirma que a prática em presença da tropa ou em formatura agrava a pena, mas o rol de agravantes do art. 70 do CPM não traz essa circunstância. 'Diante da tropa' só aparece em tipos específicos (arts. 161 e 162, parágrafo único). O rótulo de assunto da questão também fala em presença da tropa. | CPM (Planalto), arts. 70, 161 e 162 |
 | e20545 | Direito Penal Militar | imprecisão | O enunciado fala em 'pessoa inabilitada', mas o art. 13 do Estatuto do Desarmamento só alcança menor de 18 anos ou pessoa com deficiência mental. | Planalto, Lei 10.826/2003, art. 13 |
 | e20546 | Direito Penal Militar | imprecisão | Alternativa E e explicação ignoram o § 5º do art. 290 do CPM (Lei 14.688/2023), que passou a punir o tráfico no próprio CPM com reclusão de 5 a 15 anos. A remissão à Lei de Drogas ficou desatualizada. | CPM (Planalto), art. 290, caput e § 5º |
