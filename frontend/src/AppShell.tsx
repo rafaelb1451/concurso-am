@@ -116,7 +116,7 @@ export const ABAS: AbaInfo[] = [
     id: 'discursiva',
     rotulo: 'Discursiva',
     rotuloCurto: 'Discursiva',
-    descricao: 'Treino de redação e situação-problema com espelho e autoavaliação.',
+    descricao: 'Treino de redação, questão discursiva e situação-problema, com espelho e autoavaliação.',
     Icon: PenLine,
     primaria: false,
   },

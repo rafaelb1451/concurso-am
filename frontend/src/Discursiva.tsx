@@ -94,7 +94,7 @@ export default function Discursiva({ onConhecerPlus }: { onConhecerPlus?: () => 
       <PageHeader
         eyebrow="Prova discursiva"
         title="Treino de discursiva"
-        description="Escreva redações e situações-problema no limite de linhas da prova, compare com o espelho e avalie o próprio texto por critério."
+        description="Escreva redações, questões discursivas e situações-problema no limite de linhas da prova, compare com o espelho e avalie o próprio texto por critério."
         actions={
           <button type="button" className="qb-btn-ghost" onClick={() => setTela({ nome: 'evolucao' })}>
             Minha evolução
