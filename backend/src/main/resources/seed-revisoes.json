@@ -7243,6 +7243,111 @@
   "explicacao": "Na ISO 31000, o processo de avaliação de riscos reúne identificação, análise e avaliação. O tratamento vem depois, e a comunicação e o monitoramento acompanham todo o processo."
  },
  {
+  "hash": "99364a460930d088a5f4348e38701f0d",
+  "alternativas": [
+   "demissão dos cargos ou empregos em acumulação ilegal, após o devido processo disciplinar.",
+   "licença sem remuneração, até que o servidor decida a qual dos cargos prefere se dedicar.",
+   "advertência escrita e manutenção de um dos cargos, à escolha da chefia.",
+   "suspensão por noventa dias, sem prejuízo da percepção de ambas as remunerações.",
+   "transferência compulsória, para que um dos cargos fique em outro município."
+  ],
+  "correta": 0,
+  "explicacao": "A Lei 8.112/1990, art. 133, § 6º, prevê que, caracterizada a acumulação ilegal e provada a má-fé, aplica-se a pena de demissão, destituição ou cassação de aposentadoria ou disponibilidade em relação aos cargos, empregos ou funções em acumulação ilegal. Já a opção feita até o último dia do prazo de defesa configura boa-fé (art. 133, § 5º)."
+ },
+ {
+  "hash": "56d366b09839bee192a48d64dcf4c5dc",
+  "alternativas": [
+   "viola a moralidade e a finalidade pública dos meios colocados à disposição do cargo",
+   "é prática administrativa aceita quando fora do horário de expediente — solução que prevaleceria mesmo diante de norma expressa em sentido contrário e de entendimento consolidado dos órgãos competentes sobre a matéria.",
+   "pode ser autorizado verbalmente pela chefia imediata do setor",
+   "só é vedado quando envolver valores superiores a um salário mínimo",
+   "é compensável com trabalho extraordinário não remunerado posterior"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 8.112/1990, art. 117, XVI: é proibido utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares."
+ },
+ {
+  "hash": "d74efe90bc1dbc0c1aeaa08114432a48",
+  "alternativas": [
+   "participarem de cursos de capacitação oferecidos pelo órgão",
+   "cumprirem metas de desempenho estabelecidas para o setor",
+   "apresentarem sugestões de melhoria dos serviços prestados",
+   "filiá-los a associação profissional ou sindical, ou a partido político",
+   "aderirem a campanhas internas de vacinação e saúde ocupacional"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 8.112/1990, art. 117, VII: é proibido coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político."
+ },
+ {
+  "hash": "1d092c538d82edc03624835880985f51",
+  "alternativas": [
+   "qualquer pessoa que possua vínculo de amizade com a autoridade",
+   "cônjuge, companheiro ou parente até o terceiro grau da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção",
+   "servidores concursados do próprio órgão para funções de chefia",
+   "profissionais com formação técnica na área do cargo comissionado",
+   "parentes de qualquer grau, ainda que para cargo efetivo por concurso — entendimento que se aplicaria de modo uniforme a todas as situações, sem admitir as exceções previstas em lei."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "d9adb06687e10098240aad3cabef01e1",
+  "alternativas": [
+   "pela execução da pena imposta na sentença condenatória, com competência para progressão de regime, indulto e livramento condicional, no caso concreto.",
+   "pelo controle administrativo das delegacias, com atribuição para aplicar sanções disciplinares aos delegados de polícia.",
+   "pelo controle da legalidade da investigação criminal e pela salvaguarda dos direitos do investigado, até o oferecimento da denúncia.",
+   "pelo julgamento do mérito da ação penal, atuando em todas as fases do processo, inclusive em plenário do júri e na execução da pena.",
+   "pela condução do inquérito policial, com poder para requisitar diligências, presidir os depoimentos e decidir sobre o indiciamento do suspeito."
+  ],
+  "correta": 2,
+  "explicacao": "O juiz das garantias controla a legalidade da investigação e protege os direitos do investigado (CPP, art. 3º-B). O texto da Lei 13.964/2019 fixava o fim de sua competência no recebimento da denúncia, mas o STF, nas ADIs 6.298, 6.299, 6.300 e 6.305 (2023), decidiu que ela cessa com o oferecimento da denúncia; o recebimento cabe ao juiz da instrução e julgamento."
+ },
+ {
+  "hash": "91b62e371a34922b0a64ee1b5d522d43",
+  "alternativas": [
+   "acessar sítios eletrônicos de órgãos públicos, utilizando redes de acesso compartilhado em locais abertos.",
+   "invadir dispositivo informático alheio, violando mecanismo de segurança, para obter ou destruir dados.",
+   "copiar programas de computador de uso doméstico, sem fins lucrativos, para uso em mais de uma máquina.",
+   "divulgar informações públicas de órgãos governamentais, sem autorização expressa de seus gestores nem registro.",
+   "enviar mensagens eletrônicas de conteúdo político em período eleitoral, sem autorização da Justiça Eleitoral."
+  ],
+  "correta": 1,
+  "explicacao": "A Lei 12.737/2012 introduziu o art. 154-A no Código Penal (invasão de dispositivo informático). Na redação original, exigia-se violação indevida de mecanismo de segurança; a Lei 14.155/2021 retirou essa exigência e aumentou a pena. A pergunta se refere ao texto de 2012. Mero acesso a sítio público não é crime."
+ },
+ {
+  "hash": "e1d6e0d5017a3d542c2eee05e6b9e7da",
+  "alternativas": [
+   "pirataria de programas de computador, com pena de reclusão para quem comercializa cópias não autorizadas.",
+   "estelionato eletrônico, praticado por meio de boletos falsificados ou links de cobrança enviados por mensagem ou por aplicativo.",
+   "divulgação de segredo profissional por servidor público, em qualquer meio de comunicação eletrônica ou de mensagens instantâneas.",
+   "invasão de dispositivo informático alheio, conectado ou não à rede, com violação de mecanismo de segurança.",
+   "calúnia em redes sociais, com pena agravada quando praticada por perfil anônimo, por mais de uma pessoa ou com uso de robôs."
+  ],
+  "correta": 3,
+  "explicacao": "A Lei 12.737/2012 acrescentou ao Código Penal o art. 154-A, que pune a invasão de dispositivo informático. Na redação de 2012, exigia-se violação indevida de mecanismo de segurança; a Lei 14.155/2021 retirou essa exigência, passou a falar em dispositivo de uso alheio e aumentou a pena."
+ },
+ {
+  "hash": "34358cbdfeeefa1d371474fbdee02044",
+  "alternativas": [
+   "a floresta protegida por tratados internacionais assinados pelo Brasil e pelos países vizinhos.",
+   "a região de fronteira com a Colômbia, o Peru e a Bolívia, onde há presença militar.",
+   "o conjunto das terras indígenas homologadas pela União na região Norte, e as unidades de conservação federais.",
+   "uma área definida em lei para planejamento regional, que abrange o Norte e partes de outras regiões.",
+   "a parte da floresta amazônica situada exclusivamente no território do Amazonas, incluindo as terras indígenas."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "80ca2ad2f9a5dd4b0967a7b277a220c0",
+  "alternativas": [
+   "trinta milhas náuticas, medidas a partir das ilhas.",
+   "duzentas milhas náuticas, contadas a partir da linha de base do Estado costeiro.",
+   "vinte e quatro milhas náuticas, contadas do continente.",
+   "três milhas náuticas, medidas a partir da maré cheia.",
+   "doze milhas náuticas, contadas a partir da linha de base."
+  ],
+  "correta": 4
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

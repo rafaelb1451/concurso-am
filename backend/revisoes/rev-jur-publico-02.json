@@ -272,5 +272,53 @@
    "0": "identificação, análise e avaliação dos riscos, que precedem o tratamento e contam com comunicação e monitoramento."
   },
   "explicacao": "Na ISO 31000, o processo de avaliação de riscos reúne identificação, análise e avaliação. O tratamento vem depois, e a comunicação e o monitoramento acompanham todo o processo."
+ },
+ {
+  "id": "e31031",
+  "alt": {
+   "0": "demissão dos cargos ou empregos em acumulação ilegal, após o devido processo disciplinar."
+  },
+  "explicacao": "A Lei 8.112/1990, art. 133, § 6º, prevê que, caracterizada a acumulação ilegal e provada a má-fé, aplica-se a pena de demissão, destituição ou cassação de aposentadoria ou disponibilidade em relação aos cargos, empregos ou funções em acumulação ilegal. Já a opção feita até o último dia do prazo de defesa configura boa-fé (art. 133, § 5º)."
+ },
+ {
+  "id": "e16120",
+  "explicacao": "Lei 8.112/1990, art. 117, XVI: é proibido utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares."
+ },
+ {
+  "id": "e16121",
+  "explicacao": "Lei 8.112/1990, art. 117, VII: é proibido coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político."
+ },
+ {
+  "id": "e16129",
+  "alt": {
+   "1": "cônjuge, companheiro ou parente até o terceiro grau da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção"
+  }
+ },
+ {
+  "id": "e30836",
+  "alt": {
+   "2": "pelo controle da legalidade da investigação criminal e pela salvaguarda dos direitos do investigado, até o oferecimento da denúncia."
+  },
+  "explicacao": "O juiz das garantias controla a legalidade da investigação e protege os direitos do investigado (CPP, art. 3º-B). O texto da Lei 13.964/2019 fixava o fim de sua competência no recebimento da denúncia, mas o STF, nas ADIs 6.298, 6.299, 6.300 e 6.305 (2023), decidiu que ela cessa com o oferecimento da denúncia; o recebimento cabe ao juiz da instrução e julgamento."
+ },
+ {
+  "id": "e30719",
+  "explicacao": "A Lei 12.737/2012 introduziu o art. 154-A no Código Penal (invasão de dispositivo informático). Na redação original, exigia-se violação indevida de mecanismo de segurança; a Lei 14.155/2021 retirou essa exigência e aumentou a pena. A pergunta se refere ao texto de 2012. Mero acesso a sítio público não é crime."
+ },
+ {
+  "id": "e30842",
+  "explicacao": "A Lei 12.737/2012 acrescentou ao Código Penal o art. 154-A, que pune a invasão de dispositivo informático. Na redação de 2012, exigia-se violação indevida de mecanismo de segurança; a Lei 14.155/2021 retirou essa exigência, passou a falar em dispositivo de uso alheio e aumentou a pena."
+ },
+ {
+  "id": "e30690",
+  "alt": {
+   "3": "uma área definida em lei para planejamento regional, que abrange o Norte e partes de outras regiões."
+  }
+ },
+ {
+  "id": "e30667",
+  "alt": {
+   "1": "duzentas milhas náuticas, contadas a partir da linha de base do Estado costeiro."
+  }
  }
 ]
