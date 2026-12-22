@@ -104,5 +104,24 @@
    "0": "até 10 anos, conforme prazo definido pela Anvisa segundo a natureza e o risco do produto."
   },
   "explicacao": "Lei 6.360/1976, art. 12, §1º, com a redação incluída pela Lei 13.097/2015: a Anvisa define por ato próprio o prazo para renovação do registro, não superior a 10 anos, considerando a natureza do produto e o risco sanitário. O prazo fixo de 5 anos da redação original foi superado. O registro não é indeterminado nem renovado automaticamente sem avaliação."
+ },
+ {
+  "id": "e31076",
+  "alt": {
+   "2": "dois de professor, um de professor com outro de qualquer natureza, e dois privativos de profissionais de saúde."
+  },
+  "explicacao": "O art. 37, XVI, da Constituição veda a acumulação remunerada de cargos públicos, salvo, havendo compatibilidade de horários: dois cargos de professor; um de professor com outro de qualquer natureza (alínea b, redação da EC 138/2025); e dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Aplica-se o teto do inciso XI."
+ },
+ {
+  "id": "e30931",
+  "explicacao": "A Comissão de Ética é integrada por três servidores ou empregados titulares de cargo efetivo ou emprego permanente (art. 2º do Decreto 1.171/1994, que aprovou o Código). O art. 5º do Decreto 6.029/2007 mantém três titulares e três suplentes do quadro permanente. Não há composição paritária com sindicato, livre escolha sem vínculo nem participação de estagiários."
+ },
+ {
+  "id": "e30934",
+  "explicacao": "O procedimento de apuração é mantido com a chancela de \"reservado\" até a sua conclusão (art. 13 do Decreto 6.029/2007, que revogou o rito antes previsto no inciso XIX do Código de Ética). Concluída a investigação e após a deliberação da comissão, os autos deixam de ser reservados. Não há transmissão pública nem dispensa de registro."
+ },
+ {
+  "id": "e20921",
+  "explicacao": "No Tema 6 o STF fixou que a falta do medicamento nas listas do SUS impede, como regra, o fornecimento por decisão judicial. Excepcionalmente, admite-se a concessão de fármaco registrado na Anvisa e não incorporado, se o autor provar requisitos cumulativos, como a negativa administrativa, a impossibilidade de substituição por remédio do SUS, evidência científica de alto nível, a imprescindibilidade clínica e a incapacidade financeira."
  }
 ]

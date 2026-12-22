@@ -4,7 +4,7 @@ Escopo: questões **ativas** e **novas** (id `e<índice>` com índice ≥ 13399,
 Total no escopo: **4.360** questões. Não existem questões novas de Direito Tributário, Constitucional e Administrativo
 no `seed-extra.json` (índice ≥ 13399); as de Atualidades foram olhadas só quando trazem norma.
 
-Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (16 questões revisadas),
+Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (20 questões revisadas),
 `backend/revisoes/desativar-jur-publico.json` (5 ids, para o coordenador unir ao `desativar.json`) e este relatório.
 `seed-revisoes.json` foi regenerado por `node tools/revisoes.mjs montar` (0 erros). Gabarito e ordem das alternativas
 nunca foram alterados.
@@ -56,16 +56,17 @@ Fonte oficial consultada (Planalto, texto compilado, em dezembro de 2026):
 O restante (Lei 8.212/8.213 fora dos artigos acima, Lei 9.717, LC 109, EC 103, LRF, Lei 4.320, Resoluções do Senado
 40 e 43/2001, Portaria 163/2001, LOAS, Lei 14.601, LC 141, Decreto 7.508, Lei 8.112, Lei 12.813, Lei 12.527, Lei 13.460,
 Lei 12.846 etc.) foi conferido **de memória/conhecimento** e a ausência de erro nesses itens não é verificação em
-fonte primária. Isso vale também para jurisprudência (SV 13, Tema 6, 500 e 793 do STF).
+fonte primária. Isso vale também para a SV 13 (os Temas 6, 500 e 793 foram conferidos depois, abaixo).
 
-**Conferido depois:** teses dos Temas 6, 500 e 793 (resumo de busca restrita a stf.jus.br, sem abrir o inteiro teor);
-e20921, e20922 e e19781 são compatíveis. Portaria 163: a modalidade 71 (consórcios, Portaria 688/2005) apareceu na busca;
-as modalidades 70 e 72 **não** foram confirmadas na fonte, então a e22243 segue na lista de desativação.
+**Conferido depois:** texto das teses dos Temas 6, 500 e 793 no portal do STF (compatíveis com e20921, e20922 e
+e19781); CF art. 37, XVI, com a EC 138/2025; Decreto 1.171/1994 (incisos da Comissão de Ética) e Decreto 6.029/2007,
+arts. 5º e 13. Portaria 163: a modalidade 71 (consórcios, Portaria 688/2005) apareceu na busca; as modalidades 70 e 72
+**não** foram confirmadas na fonte, então a e22243 segue na lista de desativação.
 
 **Pedido e não feito:** releitura, lei por lei, de todas as questões que citam Lei 8.212/8.213 (além dos arts. 24 e 27-A),
 EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 e 12.846; e o texto da SV 13 no STF.
 
-## 3. Correções (16 questões, em `rev-jur-publico-01.json`)
+## 3. Correções (20 questões, em `rev-jur-publico-01.json`)
 
 | id | Problema | Fonte |
 |---|---|---|
@@ -84,6 +85,10 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e22002 | Registro sanitário: prazo definido pela Anvisa, até 10 anos, não 5 fixos. | Lei 6.360, art. 12, § 1º (Lei 13.097/2015) |
 | e18589 | Faltas a notificar ao Conselho Tutelar: **30%**, não 50% (Lei 15.231/2025; antes Lei 13.803/2019). | LDB art. 12, VIII |
 | e21940 | Carga horária mínima: 800 h (fundamental) e **1.000 h** (médio), por causa da Lei 14.945/2024. | LDB art. 24, I |
+| e31076 | Acumulação: "professor com outro técnico ou científico" foi trocado por "outro de qualquer natureza". Alternativa correta e explicação atualizadas. O fundamento segue válido. Única ocorrência no `seed-extra.json` pela busca da expressão. | CF art. 37, XVI, b (EC 138/2025) |
+| e30934 | Explicação passa a citar o art. 13 do Decreto 6.029/2007. O enunciado ainda diz que a regra é do Código (o rito do inciso XIX foi revogado). | Decretos 1.171/1994 e 6.029/2007 |
+| e30931 | Explicação indica a base: art. 2º do Decreto 1.171 e art. 5º do Decreto 6.029. | idem |
+| e20921 | Explicação atribuía ao Tema 6 parâmetros de custeio; reescrita com a tese. | STF, Tema 6 |
 
 ## 4. Desativações propostas (`desativar-jur-publico.json`)
 
@@ -107,9 +112,9 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 
 ## 6. O que NÃO foi verificado
 
-- **2.477 questões** não foram lidas (sem número ou norma nos critérios de seleção): 262 de Direito Financeiro, 338 de
-  AFO, 372 de Assistencial, 266 de Educacional, 321 de SUS, 376 de Ética, 180 de Controle Interno e 362 de Atualidades.
-  Entre elas há questões conceituais que podem ter erro; não houve checagem de "uma única alternativa correta".
+- **1.921 questões** não foram lidas: 262 de Direito Financeiro, 338 de AFO, 372 de Assistencial, 266 de Educacional,
+  321 de SUS e 362 de Atualidades. Entre elas há questões conceituais que podem ter erro; não houve checagem de "uma
+  única alternativa correta".
 - A lista completa dos ids não lidos, por matéria, está em [publico-nao-verificadas.json](publico-nao-verificadas.json).
 - Em Atualidades, as questões sobre fatos (eventos, acordos, geopolítica) não foram checadas.
 - Normas infralegais e manuais (Portaria 163/2001 além da modalidade 71, MCASP, PNAB, Calendário de Vacinação,
