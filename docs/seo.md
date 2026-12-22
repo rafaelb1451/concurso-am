@@ -55,6 +55,12 @@ curl -s  https://qbconcurso.com.br/materiais/lei-4950a-1966 | grep -E "<title>|<
 - **JSON-LD inline.** É bloco de dados (`application/ld+json`), não script de
   execução; a CSP `script-src 'self'` não o bloqueia. Validar no Rich Results.
 
+- **JSON-LD: um array por página.** `/materiais/{slug}` leva `Article` + `BreadcrumbList` no mesmo bloco, dentro de `[...]`.
+  Até 21/12/2026 eram dois objetos soltos, JSON inválido que o Google descartava nas 127 páginas.
+  `SeoIntegrationTest` percorre o sitemap e exige 200, sem `noindex` e JSON-LD válido.
+- **Barra no fim** (`/materias/`) responde 301 para o endereço canônico (`BarraFinalConfig`).
+- **Matéria nova** entra sozinha no sitemap: escreva o texto dela em `seo-textos.json`, senão a página sai genérica.
+
 ## Pendências
 
 1. **`og:image`** — criar um PNG 1200×630 e referenciar em `index.html` e nas

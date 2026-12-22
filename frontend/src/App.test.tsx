@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from './App'
 import type { AssinaturaAtual } from './api'
+import { NOVIDADES } from './novidades'
 import {
   answer,
   bancas,
@@ -25,7 +26,7 @@ beforeEach(() => {
   localStorage.setItem('qb_token', 'token-teste')
   // avisos de cookies e novidades têm testes próprios; aqui só atrapalhariam os diálogos
   localStorage.setItem('qb_consentimento', JSON.stringify({ versao: 2, anuncios: false, em: Date.now() }))
-  localStorage.setItem('qb_novidades_visto', '2026-12-18')
+  localStorage.setItem('qb_novidades_visto', NOVIDADES.id)
 })
 
 function rotearApi(

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ComponentType } from 'react'
-import { BookOpen, Scale, Sparkles, X } from 'lucide-react'
+import { BookOpen, PenLine, Scale, Sparkles, X } from 'lucide-react'
 import type { Usuario } from './api'
 import { EVENTO_CONSENTIMENTO, lerConsentimento } from './consentimento'
 import { CHAVE_NOVIDADES, NOVIDADES } from './novidades'
@@ -7,6 +7,7 @@ import { CHAVE_NOVIDADES, NOVIDADES } from './novidades'
 const ICONES: Record<string, ComponentType<{ className?: string }>> = {
   jurisprudencia: Scale,
   questoes: BookOpen,
+  discursiva: PenLine,
 }
 
 function jaVisto(): boolean {
