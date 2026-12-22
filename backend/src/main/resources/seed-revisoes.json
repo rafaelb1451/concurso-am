@@ -5192,6 +5192,66 @@
   "explicacao": "CF, art. 100, §6º: o presidente do tribunal pode autorizar, a requerimento do credor, o sequestro da quantia, nos casos de preterição da preferência ou de falta de alocação orçamentária do valor."
  },
  {
+  "hash": "e66b039e30c90158a5da5b7859bc6eb0",
+  "alternativas": [
+   "fixar limites globais para a dívida consolidada",
+   "aprovar anualmente o orçamento fiscal da União",
+   "julgar as contas prestadas pelo Presidente da República",
+   "autorizar a abertura de créditos extraordinários urgentes",
+   "fixar os subsídios dos Ministros do Supremo Tribunal"
+  ],
+  "correta": 0,
+  "explicacao": "CF, art. 52, VI: compete privativamente ao Senado fixar, por proposta do Presidente, os limites globais da dívida consolidada da União, dos Estados, do DF e dos Municípios."
+ },
+ {
+  "hash": "5655ed3284df042bd689d0349eefb491",
+  "alternativas": [
+   "o ente apresentar resultado primário negativo no quadrimestre anterior, ainda que dentro das metas fiscais estabelecidas na LDO, nos termos das normas técnicas e dos procedimentos internos adotados",
+   "a operação for destinada ao refinanciamento da dívida mobiliária vencida, hipótese expressamente proibida pela lei complementar",
+   "o credor for instituição financeira pública federal, vedada qualquer operação de crédito com bancos oficiais de fomento",
+   "não houver prévia e expressa autorização para contratar e inclusão dos recursos no orçamento ou em créditos adicionais, salvo na ARO.",
+   "o prazo de amortização superar cinco anos, limite máximo admitido para operações de crédito internas dos entes subnacionais"
+  ],
+  "correta": 3,
+  "explicacao": "LRF, art. 32, §1º, I e II: exige prévia e expressa autorização na lei orçamentária, em créditos adicionais ou em lei específica, e inclusão dos recursos no orçamento, exceto na antecipação de receita."
+ },
+ {
+  "hash": "5f4a6ac069546f626820d27e738df5a2",
+  "alternativas": [
+   "a concessão de empréstimos para pagamento de folha de pessoal ativo e inativo do ente controlador da instituição financeira estatal",
+   "o refinanciamento de dívidas vencidas do ente controlador junto a credores privados, com garantia do Tesouro do próprio ente",
+   "a antecipação de receita orçamentária por prazo superior a doze meses, para cobertura de déficits correntes do ente controlador",
+   "a aquisição, no mercado, de títulos da dívida pública para investimento de clientes, ou de títulos da União para aplicar recursos próprios.",
+   "a assunção de obrigações de empresas privadas inadimplentes perante a instituição financeira controlada pelo ente da Federação"
+  ],
+  "correta": 3,
+  "explicacao": "LRF, art. 36, parágrafo único: a instituição financeira controlada pode adquirir, no mercado, títulos da dívida pública para investimento de seus clientes, ou títulos da União para aplicação de recursos próprios."
+ },
+ {
+  "hash": "1891156f0c518cf10fbcf51000bab5a9",
+  "alternativas": [
+   "proposta de limites para a despesa total com pessoal de todos os Poderes e órgãos autônomos",
+   "proposta de limites para o montante da dívida mobiliária federal",
+   "proposta de alíquotas máximas dos impostos estaduais e municipais de competência dos entes subnacionais",
+   "proposta de metas de inflação para os exercícios seguintes, a serem aprovadas por resolução senatorial",
+   "proposta de limites para as transferências voluntárias da União aos Estados, Distrito Federal e Municípios"
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 30: o Presidente envia ao Senado a proposta de limites da dívida consolidada dos entes (I) e ao Congresso Nacional o projeto de lei com limites da dívida mobiliária federal (II)."
+ },
+ {
+  "hash": "089d839b2a9a5071accc45b428e61b1b",
+  "alternativas": [
+   "a tabela mensal de vencimentos dos servidores públicos civis e militares da administração direta e indireta da União, conforme previsto nos instrumentos normativos que regem a atividade",
+   "o cronograma semanal de leilões de títulos públicos federais destinados ao refinanciamento da dívida mobiliária",
+   "a programação anual de férias dos dirigentes dos órgãos de controle interno e externo da administração pública",
+   "as metas bimestrais de arrecadação, especificando, quando cabível, as medidas de combate à evasão e à sonegação.",
+   "o calendário de audiências públicas de prestação de contas dos gestores dos fundos especiais de natureza contábil"
+  ],
+  "correta": 3,
+  "explicacao": "LRF, art. 13: no prazo do art. 8º, as receitas previstas são desdobradas em metas bimestrais de arrecadação, com especificação, quando cabível, das medidas de combate à evasão e à sonegação, das ações de cobrança da dívida ativa e dos créditos cobráveis administrativamente."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

@@ -51,5 +51,37 @@
    "1": "o sequestro da quantia necessária à satisfação do débito."
   },
   "explicacao": "CF, art. 100, §6º: o presidente do tribunal pode autorizar, a requerimento do credor, o sequestro da quantia, nos casos de preterição da preferência ou de falta de alocação orçamentária do valor."
+ },
+ {
+  "id": "e22649",
+  "explicacao": "CF, art. 52, VI: compete privativamente ao Senado fixar, por proposta do Presidente, os limites globais da dívida consolidada da União, dos Estados, do DF e dos Municípios.",
+  "alt": {
+   "0": "fixar limites globais para a dívida consolidada"
+  }
+ },
+ {
+  "id": "e23748",
+  "alt": {
+   "3": "não houver prévia e expressa autorização para contratar e inclusão dos recursos no orçamento ou em créditos adicionais, salvo na ARO."
+  },
+  "explicacao": "LRF, art. 32, §1º, I e II: exige prévia e expressa autorização na lei orçamentária, em créditos adicionais ou em lei específica, e inclusão dos recursos no orçamento, exceto na antecipação de receita."
+ },
+ {
+  "id": "e23752",
+  "alt": {
+   "3": "a aquisição, no mercado, de títulos da dívida pública para investimento de clientes, ou de títulos da União para aplicar recursos próprios."
+  },
+  "explicacao": "LRF, art. 36, parágrafo único: a instituição financeira controlada pode adquirir, no mercado, títulos da dívida pública para investimento de seus clientes, ou títulos da União para aplicação de recursos próprios."
+ },
+ {
+  "id": "e23746",
+  "explicacao": "LRF, art. 30: o Presidente envia ao Senado a proposta de limites da dívida consolidada dos entes (I) e ao Congresso Nacional o projeto de lei com limites da dívida mobiliária federal (II)."
+ },
+ {
+  "id": "e23731",
+  "alt": {
+   "3": "as metas bimestrais de arrecadação, especificando, quando cabível, as medidas de combate à evasão e à sonegação."
+  },
+  "explicacao": "LRF, art. 13: no prazo do art. 8º, as receitas previstas são desdobradas em metas bimestrais de arrecadação, com especificação, quando cabível, das medidas de combate à evasão e à sonegação, das ações de cobrança da dívida ativa e dos créditos cobráveis administrativamente."
  }
 ]

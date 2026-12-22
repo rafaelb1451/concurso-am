@@ -203,7 +203,7 @@ Foram olhados 717 suspeitos (enunciado, marcada e a concorrente, cortados) e 165
 incluída na desativação porque `rev-jur-penal-01.json` a revisa (mudou a alternativa 0 e a explicação, mas o gabarito
 continua na 1). Retirar essa revisão e desativar.
 
-**Desativações desta rodada (24):**
+**Desativações desta rodada (26):**
 - e31201, e31204, e31205, e31207, e31208, e31209, e31210, e31211, e31212, e31213, e31214, e31216, e31218, e31221, e31224, e31225: Bloco de conhecimentos pedagógicos com alternativas trocadas: a marcada responde a outra questão.
 - e31153: A alternativa marcada traz as finalidades da educação; a pergunta é a faixa etária da educação obrigatória (4 a 17), que não aparece certa em nenhuma.
 - e21943: A LDB, art. 47, § 3º, exige frequência na educação superior sem fixar percentual; o 75% atribuído ao dispositivo não existe.
@@ -213,8 +213,10 @@ continua na 1). Retirar essa revisão e desativar.
 - e20431: enunciado aplica o art. 167-A da CF à União; o dispositivo alcança só Estados, DF e Municípios
 - e20456: atribui à Lei 11.803/2008 a remuneração da Conta Única pela Selic, que essa lei não estabelece
 - e20475: gabarito sem base: o art. 218, §5º, da CF não fixa limite de 0,5%
+- e21576: pede a Súmula 545 do STF, cuja exigência de prévia autorização orçamentária está superada
+- e22659: enunciado sem pergunta compatível com as alternativas
 
-**Correções desta rodada (8, em `rev-jur-publico-02.json`):**
+**Correções desta rodada (13, em `rev-jur-publico-02.json`):**
 - e15885: a correta citava o limite de pessoal do art. 169, que não está entre as ressalvas do art. 160
 - e17052: a correta incluía o mínimo de educação, que o art. 160 não prevê
 - e19341: a correta afirmava que não houve prorrogação posterior
@@ -223,12 +225,17 @@ continua na 1). Retirar essa revisão e desativar.
 - e14602: faltava o adicional de setembro (EC 112/2021)
 - e15881: faltava o adicional de setembro (EC 112/2021)
 - e20441: a correta exigia audiência do Ministério Público, que o §6º não prevê
+- e22649: explicação citava o inciso errado
+- e23748: a correta exigia lei específica; a LRF admite a autorização na própria LOA
+- e23752: a correta incluía ressalva de despesas de capital, que o art. 36 não prevê
+- e23746: explicação dizia que os limites da dívida mobiliária iam ao Senado
+- e23731: a correta falava em receitas vinculadas, que o art. 13 não menciona
 
 **Leitura com todas as alternativas inteiras** (ativas do escopo, sem as desativadas):
 
 | Matéria | Ativas | Inteiras | Faltam |
 |---|---|---|---|
-| Direito Financeiro | 572 | 360 | 212 |
+| Direito Financeiro | 572 | 572 | 0 |
 | Administração Financeira e Orçamentária | 562 | 0 | 562 |
 | Legislação do SUS | 518 | 0 | 518 |
 | Direito Assistencial | 502 | 0 | 502 |
@@ -239,7 +246,7 @@ continua na 1). Retirar essa revisão e desativar.
 | Controle Interno e Auditoria | 239 | 0 | 239 |
 | Legislação Institucional | 146 | 146 | 0 |
 | Direito Eleitoral | 120 | 120 | 0 |
-| **Total** | **4314** | **904** | **3410** |
+| **Total** | **4314** | **1116** | **3198** |
 
 As que faltam foram lidas só com distratores cortados (primeira rodada). Ids em
 [publico-nao-verificadas.json](publico-nao-verificadas.json).
