@@ -3898,6 +3898,30 @@
   "correta": 3
  },
  {
+  "hash": "cbbe5bb1a0bf1a52ab08e84445970e3d",
+  "alternativas": [
+   "a assistência judiciária gratuita é prestada pelo sindicato da categoria profissional, ainda que o trabalhador não seja associado.",
+   "assistência judiciária trabalhista é atribuição exclusiva da Defensoria Pública da União.",
+   "o sindicato só presta assistência a dirigentes sindicais eleitos para mandato vigente.",
+   "a assistência depende de pagamento prévio de mensalidade extraordinária pelo trabalhador.",
+   "não são devidos honorários de sucumbência no processo do trabalho quando a parte é assistida pelo sindicato da categoria."
+  ],
+  "correta": 0,
+  "explicacao": "Na Justiça do Trabalho, a assistência judiciária é prestada pelo sindicato da categoria profissional (Lei nº 5.584/1970, art. 14), ainda que o trabalhador não seja associado (art. 18). Há honorários de sucumbência também quando a parte é assistida pelo sindicato (CLT, art. 791-A, § 1º). O art. 16 da Lei nº 5.584, que revertia os honorários ao sindicato, foi revogado pela Lei nº 13.725/2018."
+ },
+ {
+  "hash": "24663e2ed4659973cc7fa6ced55d47b5",
+  "alternativas": [
+   "é vedado, se a greve tiver sido deflagrada com aviso prévio de quarenta e oito horas ao empregador público.",
+   "é devido, mas só se a greve tiver sido declarada abusiva por todos os tribunais.",
+   "é vedado em qualquer caso, pois a greve é direito fundamental absoluto.",
+   "é devido, em regra, salvo se a paralisação for motivada por conduta ilícita do próprio Poder Público.",
+   "é devido apenas para servidores comissionados, e nunca para estatutários."
+  ],
+  "correta": 3,
+  "explicacao": "Tema 531 do STF: a Administração deve descontar os dias de paralisação, em virtude da suspensão do vínculo funcional, permitida a compensação em caso de acordo. O desconto é incabível se a greve foi provocada por conduta ilícita do Poder Público."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

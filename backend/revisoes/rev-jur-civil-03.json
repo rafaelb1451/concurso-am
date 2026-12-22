@@ -38,5 +38,17 @@
   "alt": {
    "3": "comete o crime de executar lavra de minérios sem a competente autorização."
   }
+ },
+ {
+  "id": "e23705",
+  "alt": {
+   "0": "a assistência judiciária gratuita é prestada pelo sindicato da categoria profissional, ainda que o trabalhador não seja associado.",
+   "4": "não são devidos honorários de sucumbência no processo do trabalho quando a parte é assistida pelo sindicato da categoria."
+  },
+  "explicacao": "Na Justiça do Trabalho, a assistência judiciária é prestada pelo sindicato da categoria profissional (Lei nº 5.584/1970, art. 14), ainda que o trabalhador não seja associado (art. 18). Há honorários de sucumbência também quando a parte é assistida pelo sindicato (CLT, art. 791-A, § 1º). O art. 16 da Lei nº 5.584, que revertia os honorários ao sindicato, foi revogado pela Lei nº 13.725/2018."
+ },
+ {
+  "id": "e30512",
+  "explicacao": "Tema 531 do STF: a Administração deve descontar os dias de paralisação, em virtude da suspensão do vínculo funcional, permitida a compensação em caso de acordo. O desconto é incabível se a greve foi provocada por conduta ilícita do Poder Público."
  }
 ]
