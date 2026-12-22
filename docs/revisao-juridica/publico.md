@@ -331,3 +331,5 @@ e foi nessa releitura que apareceram várias normas superadas em Previdenciário
 - `fundamento` errado, que revisão não altera: e16887, e18041, e19162 a e19164 e e19184 citam o Decreto 11.747.
 - Distratores com frase de enchimento (e14293 a e14300, e15501 a e15550, e18981 a e19005): defeito de redação não
   corrigido.
+
+- **e30867 (integração, 22/12/2026):** desativada. A pergunta trata do Estatuto do Torcedor (Lei 10.671/2003), revogado pela Lei 14.597/2023.

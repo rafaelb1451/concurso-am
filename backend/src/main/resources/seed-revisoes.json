@@ -6691,18 +6691,6 @@
   "explicacao": "A Lei 13.104/2015 incluiu o feminicídio como qualificadora do homicídio; desde a Lei 14.994/2024 ele é crime autônomo (CP, art. 121-A). A exigência continua: matar mulher por razões da condição do sexo feminino, como na violência doméstica e familiar ou no menosprezo ou discriminação à condição de mulher."
  },
  {
-  "hash": "9a4ac25366d36421cb17a162502523ae",
-  "alternativas": [
-   "proibir a presença de mulheres e crianças nos estádios, por razão de segurança, em jogos de maior risco e em clássicos regionais.",
-   "eximir-se de qualquer responsabilidade por danos sofridos por torcedores, caso o clube seja amador ou a partida seja beneficente.",
-   "vedar a transmissão de partidas pela internet, para proteger o direito de arena dos clubes.",
-   "fixar o preço dos ingressos conforme tabela do Ministério do Esporte, sem possibilidade de promoção, meia-entrada ou desconto.",
-   "garantir a segurança do torcedor, com informação clara sobre ingresso, acesso e saídas de emergência."
-  ],
-  "correta": 4,
-  "explicacao": "Atenção: a Lei 10.671/2003 foi revogada pela Lei Geral do Esporte (Lei 14.597/2023, art. 217), que passou a tratar da proteção do torcedor. A segurança e a informação clara ao torcedor continuam sendo deveres dos organizadores."
- },
- {
   "hash": "816fbcd372b8d1674e5253ad10013665",
   "alternativas": [
    "por mera conveniência de caixa do Tesouro Nacional, sempre que o governo federal considerar prioritárias suas próprias despesas discricionárias.",
@@ -12261,6 +12249,50 @@
  },
  {
   "hash": "51d1cc13622f541d708bf2bf3aa80113",
+  "ativa": false
+ },
+ {
+  "hash": "3a53a93083736bc46470059b0de595cb",
+  "ativa": false
+ },
+ {
+  "hash": "5b56e1b7e5d1219223063f47c585fa13",
+  "ativa": false
+ },
+ {
+  "hash": "36d04088be25ff990e9c3d3830f31387",
+  "ativa": false
+ },
+ {
+  "hash": "f9ec0b7e9293b24471e2d2e984c41afb",
+  "ativa": false
+ },
+ {
+  "hash": "4f83ffb53af96895b915c1ced50e17ad",
+  "ativa": false
+ },
+ {
+  "hash": "3a645767047037c012378bbbbdd93501",
+  "ativa": false
+ },
+ {
+  "hash": "d7fb8e1e1895fbb3231140e56cb2a67b",
+  "ativa": false
+ },
+ {
+  "hash": "d88168fd8475304fa775df263501f660",
+  "ativa": false
+ },
+ {
+  "hash": "c6d03167a42ab601717122e07e69457b",
+  "ativa": false
+ },
+ {
+  "hash": "7915b709d05df243ad781616d05abbe3",
+  "ativa": false
+ },
+ {
+  "hash": "9a4ac25366d36421cb17a162502523ae",
   "ativa": false
  },
  {
