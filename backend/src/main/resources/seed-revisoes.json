@@ -3484,6 +3484,18 @@
   "explicacao": "No contrato de seguro, a boa-fé rege a formação e a execução: os intervenientes devem agir com lealdade e boa-fé e prestar informações completas e verídicas (Lei 15.040/2024, arts. 37 e 56). A lei revogou os arts. 757 a 802 do Código Civil, cuja redação do art. 765 falava na \"mais estrita boa-fé e veracidade\"."
  },
  {
+  "hash": "2997057221875bbdeb46b037bf27922d",
+  "alternativas": [
+   "a usucapião especial individual, pois cada família deve identificar exatamente seu lote ocupado.",
+   "a desapropriação por interesse social, com indenização prévia em dinheiro ao proprietário.",
+   "a usucapião coletiva, pois há posse sem oposição há mais de cinco anos e menos de 250 m² por possuidor.",
+   "a concessão de direito real de uso, vedada qualquer aquisição de propriedade pela comunidade.",
+   "nenhum, porque ocupação coletiva de área urbana jamais gera aquisição de propriedade."
+  ],
+  "correta": 2,
+  "explicacao": "Lei 10.257/2001, art. 10, com a redação da Lei 13.465/2017: os núcleos urbanos informais existentes sem oposição há mais de cinco anos, cuja área total dividida pelo número de possuidores seja inferior a 250 m² por possuidor, podem ser usucapidos coletivamente, desde que os possuidores não sejam proprietários de outro imóvel urbano ou rural. A redação anterior falava em área superior a 250 m² ocupada por população de baixa renda."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
