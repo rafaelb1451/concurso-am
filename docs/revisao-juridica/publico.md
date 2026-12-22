@@ -18,13 +18,13 @@ nunca foram alterados.
 | Legislação Institucional (PM-AM) | 146 | 146 (todas) | 0 |
 | Direito Financeiro | 575 | 313 | 262 |
 | Administração Financeira e Orçamentária | 565 | 227 | 338 |
-| Direito Assistencial | 506 | 134 | 372 |
+| Direito Assistencial | 506 | 506 | 0 |
 | Legislação Educacional | 458 | 192 | 266 |
 | Legislação do SUS | 518 | 197 | 321 |
 | Ética Profissional | 497 | 497 | 0 |
 | Controle Interno e Auditoria | 239 | 239 | 0 |
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **2.439** | **1.921** |
+| **Total** | **4.360** | **2.811** | **1.549** |
 
 "Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
 alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
@@ -89,6 +89,10 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e30934 | Explicação passa a citar o art. 13 do Decreto 6.029/2007. O enunciado ainda diz que a regra é do Código (o rito do inciso XIX foi revogado). | Decretos 1.171/1994 e 6.029/2007 |
 | e30931 | Explicação indica a base: art. 2º do Decreto 1.171 e art. 5º do Decreto 6.029. | idem |
 | e20921 | Explicação atribuía ao Tema 6 parâmetros de custeio; reescrita com a tese. | STF, Tema 6 |
+| e14489 | Falava em descontos escalonados; hoje é 100% até 80 kWh e nada acima. | Lei 12.212, art. 1º (Lei 15.235/2025) |
+| e18042 | Afirmava pagamento bimestral, periodicidade que a lei não traz mais. | Lei 14.237 (Lei 15.348/2026) |
+| e22499 | Limite de 50 kWh para indígenas e quilombolas passou a 80 kWh. | Lei 12.212, art. 2º, § 4º (Lei 15.235/2025) |
+| e22501 | Desconto progressivo por faixas (até 220 kWh) deixou de existir. | Lei 12.212, art. 1º (Lei 15.235/2025) |
 
 ## 4. Desativações propostas (`desativar-jur-publico.json`)
 
@@ -99,6 +103,9 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e22243 | Gabarito "modalidade 70" é de instituições multigovernamentais; o enunciado não permite decidir entre 71 (contrato de rateio) e 72 (execução delegada), conferidas só de memória. |
 | e22502 | Trata do "Auxílio Gás dos Brasileiros" (Lei 14.237/2021), hoje "Auxílio Gás do Povo", com modalidade de gratuidade (MP 1.313/2025, Lei 15.348/2026). A alternativa tida como errada (botijão gratuito) passou a existir. |
 | e23058 | Atribui ao art. 26, § 5º, da LDB a "preferência pelo espanhol"; esse parágrafo só prevê a língua inglesa a partir do 6º ano. A preferência pelo espanhol é do ensino médio (art. 35-D, § 3º, outra premissa). |
+| e18043 | Enunciado afirma descontos progressivos por faixa de consumo na Tarifa Social. Desde a Lei 15.235/2025 são 100% até 80 kWh e 0% acima. |
+| e19186 | Pede a periodicidade do Auxílio Gás prevista em lei (gabarito bimestral). Após a Lei 15.348/2026 a Lei 14.237 não fixa periodicidade bimestral. |
+| e20290 | Enunciado pressupõe um segundo critério de baixa renda (renda familiar de até três salários mínimos). O Decreto 11.016/2022, art. 5º, II, só prevê meio salário mínimo per capita. |
 
 ## 5. Achados sem alteração (para o coordenador)
 

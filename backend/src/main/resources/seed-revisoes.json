@@ -3318,6 +3318,54 @@
   "explicacao": "No Tema 6 o STF fixou que a falta do medicamento nas listas do SUS impede, como regra, o fornecimento por decisão judicial. Excepcionalmente, admite-se a concessão de fármaco registrado na Anvisa e não incorporado, se o autor provar requisitos cumulativos, como a negativa administrativa, a impossibilidade de substituição por remédio do SUS, evidência científica de alto nível, a imprescindibilidade clínica e a incapacidade financeira."
  },
  {
+  "hash": "159ee83bf9c98d34a2326e91d7328e73",
+  "alternativas": [
+   "isenção total e ilimitada da conta de energia elétrica da família , ressalvadas as hipóteses excepcionais previstas na legislação vigente sobre a matéria.",
+   "desconto apenas sobre multas e juros de contas em atraso.",
+   "gratuidade de energia apenas para entidades de assistência social.",
+   "crédito em dinheiro equivalente ao valor da conta de luz mensal.",
+   "desconto sobre a tarifa de energia elétrica residencial para o consumo mensal dentro do limite fixado em lei."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para a parcela do consumo até 80 kWh/mês e sem desconto sobre o que a excede. Beneficia família do CadÚnico com renda per capita de até meio salário mínimo ou com beneficiário do BPC. Não é isenção ilimitada nem crédito em dinheiro."
+ },
+ {
+  "hash": "e55a0d79c62617feb9a42565208202da",
+  "alternativas": [
+   "mensal vitalício equivalente a um salário mínimo",
+   "em valor correspondente a percentual do preço médio do botijão de gás de cozinha, na modalidade monetária",
+   "anual em parcela única de cesta básica, substituindo integralmente o Bolsa Família das famílias contempladas pelo programa",
+   "exclusivo a famílias com idoso beneficiário do BPC, vedado o acesso de famílias apenas inscritas no Cadastro Único federal",
+   "mensal e vitalício no valor de um salário mínimo"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 14.237/2021, hoje Auxílio Gás do Povo (redação da Lei 15.348/2026): há pagamento em dinheiro, de no mínimo 50% do preço médio do botijão de 13 kg, e gratuidade da recarga, que passa a ter prioridade. A lei mantém prioridade para mulheres vítimas de violência doméstica sob medida protetiva."
+ },
+ {
+  "hash": "7a2fc582534afbe3c31d4145f510a14f",
+  "alternativas": [
+   "isenção integral da fatura de energia, sem limite de consumo, enquanto mantiverem o cadastro atualizado anualmente",
+   "desconto de cem por cento sobre o consumo mensal de até oitenta quilowatts-hora de energia elétrica",
+   "desconto de cinquenta por cento sobre o consumo total, idêntico ao das demais famílias de baixa renda do programa",
+   "crédito mensal em dinheiro equivalente ao consumo médio das famílias da comunidade indígena ou quilombola atendida",
+   "gratuidade apenas da taxa de iluminação pública, mantido o pagamento integral da energia consumida no domicílio"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 12.212/2010, art. 2º, § 4º, com a redação da Lei 15.235/2025: famílias indígenas e quilombolas inscritas no CadÚnico que atendam aos requisitos têm desconto de 100% até 80 kWh/mês. Não há isenção sem limite de consumo nem crédito em dinheiro."
+ },
+ {
+  "hash": "92610a7c9c037236dd99de2baeabe8ea",
+  "alternativas": [
+   "em percentual único de cinquenta por cento sobre o valor total da fatura, sem limite de consumo mensal da família, no caso examinado",
+   "apenas sobre a taxa de iluminação pública municipal, mantido integral o preço da energia consumida no domicílio",
+   "somente nos meses de verão, quando o consumo de energia das famílias de baixa renda tende a aumentar no país",
+   "sobre a parcela inicial do consumo mensal, até o limite fixado em lei, sem desconto sobre o que o excede",
+   "mediante reembolso anual em dinheiro, calculado sobre o consumo médio do ano anterior da unidade consumidora"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para o consumo até 80 kWh/mês e de 0% para a parcela superior. Não há percentual único sobre toda a fatura, sazonalidade nem reembolso."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },

@@ -123,5 +123,33 @@
  {
   "id": "e20921",
   "explicacao": "No Tema 6 o STF fixou que a falta do medicamento nas listas do SUS impede, como regra, o fornecimento por decisão judicial. Excepcionalmente, admite-se a concessão de fármaco registrado na Anvisa e não incorporado, se o autor provar requisitos cumulativos, como a negativa administrativa, a impossibilidade de substituição por remédio do SUS, evidência científica de alto nível, a imprescindibilidade clínica e a incapacidade financeira."
+ },
+ {
+  "id": "e14489",
+  "alt": {
+   "4": "desconto sobre a tarifa de energia elétrica residencial para o consumo mensal dentro do limite fixado em lei."
+  },
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para a parcela do consumo até 80 kWh/mês e sem desconto sobre o que a excede. Beneficia família do CadÚnico com renda per capita de até meio salário mínimo ou com beneficiário do BPC. Não é isenção ilimitada nem crédito em dinheiro."
+ },
+ {
+  "id": "e18042",
+  "alt": {
+   "1": "em valor correspondente a percentual do preço médio do botijão de gás de cozinha, na modalidade monetária"
+  },
+  "explicacao": "Lei 14.237/2021, hoje Auxílio Gás do Povo (redação da Lei 15.348/2026): há pagamento em dinheiro, de no mínimo 50% do preço médio do botijão de 13 kg, e gratuidade da recarga, que passa a ter prioridade. A lei mantém prioridade para mulheres vítimas de violência doméstica sob medida protetiva."
+ },
+ {
+  "id": "e22499",
+  "alt": {
+   "1": "desconto de cem por cento sobre o consumo mensal de até oitenta quilowatts-hora de energia elétrica"
+  },
+  "explicacao": "Lei 12.212/2010, art. 2º, § 4º, com a redação da Lei 15.235/2025: famílias indígenas e quilombolas inscritas no CadÚnico que atendam aos requisitos têm desconto de 100% até 80 kWh/mês. Não há isenção sem limite de consumo nem crédito em dinheiro."
+ },
+ {
+  "id": "e22501",
+  "alt": {
+   "3": "sobre a parcela inicial do consumo mensal, até o limite fixado em lei, sem desconto sobre o que o excede"
+  },
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para o consumo até 80 kWh/mês e de 0% para a parcela superior. Não há percentual único sobre toda a fatura, sazonalidade nem reembolso."
  }
 ]
