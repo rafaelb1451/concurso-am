@@ -81,7 +81,7 @@ if (comando === 'listar') {
     if (so && k !== so) continue
     lista.forEach((q, i) => {
       const id = `${k}${i}`
-      if (q.origem !== 'AUTORAL' || q.alternativas?.length !== 5 || feitos.has(id) || fora.has(id)) return
+      if (q.origem !== 'AUTORAL' || q.alternativas?.length !== 5 || feitos.get(id)?.alt || fora.has(id)) return
       const r = razao(q.alternativas, q.correta)
       if (r > 1) candidatos.push({ id, q, r })
     })
@@ -114,8 +114,9 @@ if (comando === 'listar') {
       erros++
     }
     const r = razao(alts, q.correta)
-    if (r > 1) aindaMaisLonga++
-    if (r >= 1.25) {
+    // revisão só de explicação não mexe nas alternativas: a proporção delas não é erro desta revisão
+    if (r > 1 && item.alt) aindaMaisLonga++
+    if (r >= 1.25 && item.alt) {
       console.log(`✗ ${item.arquivo} ${id}: correta ainda ${r.toFixed(2)}x maior que o maior distrator`)
       erros++
     }
