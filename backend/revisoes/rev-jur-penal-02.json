@@ -103,5 +103,112 @@
  {
   "id": "e27277",
   "explicacao": "ECA, art. 56: os dirigentes de estabelecimentos de educação básica comunicam ao Conselho Tutelar os maus-tratos envolvendo alunos, a reiteração de faltas injustificadas e a evasão escolar (esgotados os recursos escolares), os elevados níveis de repetência e, desde a Lei nº 15.240/2025, a negligência, o abuso ou o abandono."
+ },
+ {
+  "id": "e19829",
+  "alt": {
+   "2": "é infração gravíssima, com multa e suspensão do direito de dirigir."
+  }
+ },
+ {
+  "id": "e17564",
+  "alt": {
+   "3": "infração gravíssima, distinta da infração média de dirigir utilizando telefone celular sem segurá-lo ou manuseá-lo durante a condução."
+  },
+  "explicacao": "CTB, art. 252, parágrafo único: segurar ou manusear telefone celular ao dirigir é infração gravíssima. Utilizar o telefone sem segurá-lo ou manuseá-lo enquadra-se no inciso VI, infração média."
+ },
+ {
+  "id": "e27236",
+  "alt": {
+   "0": "reclusão, de dois a cinco anos, e suspensão ou proibição de se obter a habilitação.",
+   "1": "detenção, de dois a quatro anos, e suspensão ou proibição de se obter a habilitação.",
+   "3": "detenção, de um a três anos, multa e cassação definitiva da habilitação para dirigir."
+  }
+ },
+ {
+  "id": "e27255",
+  "alt": {
+   "1": "no banco dianteiro, com cinto de segurança de três pontos, qualquer que seja a idade, o peso ou a altura.",
+   "2": "no banco traseiro, no colo de adulto responsável, dispensado o uso de dispositivo de retenção.",
+   "3": "em qualquer banco, desde que acompanhadas de adulto habilitado, sem necessidade de dispositivo especial.",
+   "4": "no banco traseiro, sem dispositivo, quando tiverem mais de quatro anos, a critério dos responsáveis."
+  }
+ },
+ {
+  "id": "e27257",
+  "alt": {
+   "0": "manter a velocidade máxima da via, pois a redução só é exigida onde houver agente ou semáforo.",
+   "1": "buzinar de forma contínua para advertir os demais, prosseguindo sem necessidade de reduzir a velocidade.",
+   "2": "acelerar para concluir a travessia antes que os veículos da via transversal alcancem o cruzamento.",
+   "3": "ligar o pisca-alerta e atravessar, passando a ter preferência sobre os demais veículos da interseção."
+  }
+ },
+ {
+  "id": "e27261",
+  "alt": {
+   "1": "apenas aos veículos motorizados que trafegam pela via transversal, e não aos pedestres ou ciclistas.",
+   "2": "somente aos pedestres que estejam sobre faixa com semáforo próprio, e a mais ninguém na travessia.",
+   "3": "a nenhum usuário, quando tiver sinalizado a mudança de direção com antecedência e estiver em baixa velocidade.",
+   "4": "apenas aos veículos de transporte coletivo e de emergência que venham pela via transversal."
+  }
+ },
+ {
+  "id": "e18696",
+  "explicacao": "CTB, art. 181, XIV: estacionar nos viadutos, pontes e túneis é infração grave, com multa e remoção do veículo, haja ou não placa específica no local."
+ },
+ {
+  "id": "e20951",
+  "explicacao": "CTB, art. 181, XVI: é infração grave estacionar em aclive ou declive sem o veículo estar devidamente freado e sem calço de segurança, quando se tratar de veículo com peso bruto total superior a 3.500 kg."
+ },
+ {
+  "id": "e20959",
+  "explicacao": "Giroflex e sirene são privativos de veículos autorizados (CTB, art. 29, VII e VIII). Conduzir veículo com equipamento ou acessório proibido ou com o sistema de iluminação e sinalização alterado é infração grave (art. 230, XII e XIII)."
+ },
+ {
+  "id": "e22071",
+  "explicacao": "CTB, art. 252, III: dirigir com incapacidade física ou mental temporária que comprometa a segurança do trânsito é infração média, punida com multa."
+ },
+ {
+  "id": "e16439",
+  "explicacao": "CTB, art. 302, § 1º: a pena aumenta de um terço à metade se o agente não tem habilitação, pratica o crime em faixa de pedestres ou na calçada, deixa de prestar socorro ou, no exercício da profissão, conduz veículo de transporte de passageiros. A influência de álcool qualifica o crime (§ 3º)."
+ },
+ {
+  "id": "e13991",
+  "explicacao": "O homicídio culposo na direção de veículo tem tipo próprio no art. 302 do CTB, com detenção de dois a quatro anos e suspensão ou proibição de se obter a habilitação. Há causas de aumento (§ 1º), como não ser habilitado, e forma qualificada pela influência de álcool (§ 3º).",
+  "alt": {
+   "0": "apenas no Código Penal, como homicídio culposo comum, sem norma específica de trânsito"
+  }
+ },
+ {
+  "id": "e23126",
+  "explicacao": "CTB, art. 244, III e § 1º: fazer malabarismo ou equilibrar-se em uma roda é infração também para os ciclos. Não é conduta livre, não se limita à calçada e não é crime."
+ },
+ {
+  "id": "e18701",
+  "explicacao": "CTB, arts. 30 e 198: quem percebe que será ultrapassado deve facilitar a manobra, e deixar de dar passagem pela esquerda quando solicitado é infração média."
+ },
+ {
+  "id": "e17554",
+  "explicacao": "CTB, art. 123, § 1º: o novo proprietário tem trinta dias para providenciar o novo certificado de registro. Vencido esse prazo sem a transferência, o antigo proprietário deve encaminhar o comprovante da venda em 60 dias (art. 134), sob pena de responder solidariamente pelas penalidades."
+ },
+ {
+  "id": "e20967",
+  "explicacao": "CTB, art. 302, § 1º: aumentam a pena de um terço à metade a falta de habilitação, o crime em faixa de pedestres ou calçada, a omissão de socorro e a condução de veículo de transporte de passageiros no exercício da profissão."
+ },
+ {
+  "id": "e13990",
+  "explicacao": "CTB, art. 306, § 1º, I: 6 decigramas de álcool por litro de sangue ou 0,3 miligrama por litro de ar alveolar. A alteração da capacidade psicomotora também pode ser provada por sinais."
+ },
+ {
+  "id": "e16440",
+  "explicacao": "A infração do art. 165 não exige concentração mínima (há só a margem de erro do aparelho). O crime do art. 306 exige 6 dg/L de sangue ou 0,3 mg/L de ar alveolar, ou sinais de alteração da capacidade psicomotora."
+ },
+ {
+  "id": "e27209",
+  "explicacao": "CTB, art. 256: são penalidades a advertência por escrito, a multa, a suspensão do direito de dirigir, a cassação da CNH e da Permissão para Dirigir e a frequência obrigatória em curso de reciclagem. Prisão administrativa não é penalidade de trânsito."
+ },
+ {
+  "id": "e20971",
+  "explicacao": "Resolução CONTRAN nº 996/2023: a bicicleta elétrica tem motor auxiliar que só funciona com o pedalamento, sem acelerador, com velocidade máxima de assistência de 32 km/h."
  }
 ]
