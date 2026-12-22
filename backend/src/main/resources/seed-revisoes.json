@@ -3108,7 +3108,8 @@
    "Apenas após aprovação do Congresso Nacional."
   ],
   "correta": 0,
-  "explicacao": "O prazo de dois anos não está na CF: o art. 184, § 2º, só diz que o decreto declaratório autoriza a União a propor a ação. O prazo decadencial de dois anos, contado da publicação do decreto, está na LC 76/1993, art. 3º. Passado esse prazo sem ajuizamento, o decreto caduca e só pode ser renovado após um ano."
+  "explicacao": "O prazo de dois anos não está na CF: o art. 184, § 2º, só diz que o decreto declaratório autoriza a União a propor a ação. O prazo decadencial de dois anos, contado da publicação do decreto, está na LC 76/1993, art. 3º. Passado esse prazo sem ajuizamento, o decreto caduca e só pode ser renovado após um ano.",
+  "fundamento": "LC nº 76/1993, art. 3º; CF, art. 184, § 2º"
  },
  {
   "hash": "7e5a0b70dd4b02c899ab51649ffb5d47",
@@ -3120,7 +3121,8 @@
    "Transferíveis sem lei aos municípios."
   ],
   "correta": 0,
-  "explicacao": "Terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º; o art. 188 trata das terras públicas e da reforma agrária). Indisponíveis, não podem ser alienadas, nem usucapidas (art. 191, parágrafo único)."
+  "explicacao": "Terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º; o art. 188 trata das terras públicas e da reforma agrária). Indisponíveis, não podem ser alienadas, nem usucapidas (art. 191, parágrafo único).",
+  "fundamento": "CF, art. 225, § 5º"
  },
  {
   "hash": "70fb2580f793fcb7405208c89333aa48",
@@ -3168,7 +3170,8 @@
    "prazo indeterminado, pois decreto de interesse social para reforma agrária nunca perde eficácia pelo decurso do tempo."
   ],
   "correta": 0,
-  "explicacao": "A ação de desapropriação para reforma agrária deve ser proposta em até 2 anos contados da publicação do decreto declaratório (LC 76/1993, art. 3º); passado o prazo, o decreto caduca. Não se confunde com os prazos da desapropriação por utilidade pública nem com a inegociabilidade do título (10 anos, CF, art. 189)."
+  "explicacao": "A ação de desapropriação para reforma agrária deve ser proposta em até 2 anos contados da publicação do decreto declaratório (LC 76/1993, art. 3º); passado o prazo, o decreto caduca. Não se confunde com os prazos da desapropriação por utilidade pública nem com a inegociabilidade do título (10 anos, CF, art. 189).",
+  "fundamento": "LC nº 76/1993, art. 3º"
  },
  {
   "hash": "ed39561b194951dd2eafd3e6a552fe0d",
@@ -3192,7 +3195,8 @@
    "contrato de arrendamento rural com o INCRA, regido pelo Estatuto da Terra e com preço anual equivalente a percentual do valor do lote."
   ],
   "correta": 2,
-  "explicacao": "O assentado recebe inicialmente o contrato de concessão de uso (CCU) e, cumpridas as condições, o título de domínio ou a CDRU, inegociáveis por dez anos (Lei 8.629/1993, art. 18, § 1º; CF, art. 189)."
+  "explicacao": "O assentado recebe inicialmente o contrato de concessão de uso (CCU) e, cumpridas as condições, o título de domínio ou a CDRU, inegociáveis por dez anos (Lei 8.629/1993, art. 18, § 1º; CF, art. 189).",
+  "fundamento": "Lei nº 8.629/1993, art. 18, § 1º"
  },
  {
   "hash": "476e34c7d5dbe3203e59c8466579cdb2",
@@ -3204,7 +3208,8 @@
    "qualquer valor livremente pactuado, pois o Estatuto da Terra não impõe teto ao preço do arrendamento rural entre particulares."
   ],
   "correta": 2,
-  "explicacao": "A retribuição do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), salvo exceção legal para glebas de exploração intensiva de alto rendimento."
+  "explicacao": "A retribuição do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), salvo exceção legal para glebas de exploração intensiva de alto rendimento.",
+  "fundamento": "Lei nº 4.504/1964, art. 95, XII"
  },
  {
   "hash": "ab23b5f1e95226def8d8924f3ef205c0",
@@ -3239,7 +3244,8 @@
    "destinada a loteamentos privados de alto padrão"
   ],
   "correta": 1,
-  "explicacao": "As terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º), e a destinação das terras públicas e devolutas é compatibilizada com a política agrícola e o plano nacional de reforma agrária (art. 188, caput). Alienações acima de 2.500 ha dependem de aprovação do Congresso (art. 188, § 1º)."
+  "explicacao": "As terras devolutas ou arrecadadas pelos Estados por ações discriminatórias, necessárias à proteção dos ecossistemas naturais, são indisponíveis (CF, art. 225, § 5º), e a destinação das terras públicas e devolutas é compatibilizada com a política agrícola e o plano nacional de reforma agrária (art. 188, caput). Alienações acima de 2.500 ha dependem de aprovação do Congresso (art. 188, § 1º).",
+  "fundamento": "CF, arts. 225, § 5º, e 188"
  },
  {
   "hash": "8625243b045bb5c0a021475634feda9d",
@@ -3263,7 +3269,8 @@
    "dez por cento do valor da terra nua, vedada a inclusão de benfeitorias no cálculo do preço máximo"
   ],
   "correta": 3,
-  "explicacao": "O preço do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), com regras próprias para glebas selecionadas de exploração intensiva de alto rendimento."
+  "explicacao": "O preço do arrendamento não pode exceder 15% do valor cadastral do imóvel, incluídas as benfeitorias que entrarem na composição do contrato (Lei 4.504/1964, art. 95, XII; Decreto 59.566/1966), com regras próprias para glebas selecionadas de exploração intensiva de alto rendimento.",
+  "fundamento": "Lei nº 4.504/1964, art. 95, XII"
  },
  {
   "hash": "b11931db71ad6649df3e83de8bd7ac5b",
@@ -3287,7 +3294,8 @@
    "dez anos, prazo correspondente à prescrição geral prevista no Código Civil para pretensões sem prazo específico"
   ],
   "correta": 3,
-  "explicacao": "Lei 7.357/1985: a ação de execução do cheque prescreve em seis meses, contados da expiração do prazo de apresentação (art. 59); a ação de enriquecimento sem causa (locupletamento) prescreve em dois anos, contados do dia em que se consumar a prescrição da execução (art. 61). Os demais prazos não são os da Lei do Cheque."
+  "explicacao": "Lei 7.357/1985: a ação de execução do cheque prescreve em seis meses, contados da expiração do prazo de apresentação (art. 59); a ação de enriquecimento sem causa (locupletamento) prescreve em dois anos, contados do dia em que se consumar a prescrição da execução (art. 61). Os demais prazos não são os da Lei do Cheque.",
+  "fundamento": "Lei nº 7.357/1985, art. 61"
  },
  {
   "hash": "ba733471f384376b4b804d2d58229e2d",
@@ -3299,7 +3307,8 @@
    "dez anos, para garantir estabilidade às relações coletivas."
   ],
   "correta": 2,
-  "explicacao": "CLT, art. 868, parágrafo único: o tribunal fixa o prazo de vigência da sentença normativa, que não pode ser superior a quatro anos. O limite de dois anos é o da convenção e do acordo coletivo (art. 614, § 3º)."
+  "explicacao": "CLT, art. 868, parágrafo único: o tribunal fixa o prazo de vigência da sentença normativa, que não pode ser superior a quatro anos. O limite de dois anos é o da convenção e do acordo coletivo (art. 614, § 3º).",
+  "fundamento": "CLT, art. 868, parágrafo único"
  },
  {
   "hash": "c336636a7ea27d397cbbb1d2bd7002d4",
@@ -3311,7 +3320,8 @@
    "cinco anos após o mandato, como compensação pelos riscos assumidos na fiscalização das condições de segurança e saúde"
   ],
   "correta": 3,
-  "explicacao": "CF, ADCT, art. 10, II, a, e CLT, art. 165 (Súmula 339 do TST): o empregado eleito para cargo de direção da CIPA tem garantia contra dispensa arbitrária ou sem justa causa desde o registro da candidatura até um ano após o final do mandato. A finalidade da comissão é a prevenção de acidentes e doenças do trabalho."
+  "explicacao": "CF, ADCT, art. 10, II, a, e CLT, art. 165 (Súmula 339 do TST): o empregado eleito para cargo de direção da CIPA tem garantia contra dispensa arbitrária ou sem justa causa desde o registro da candidatura até um ano após o final do mandato. A finalidade da comissão é a prevenção de acidentes e doenças do trabalho.",
+  "fundamento": "ADCT, art. 10, II, a; CLT, art. 165; Súmula 339 do TST"
  },
  {
   "hash": "101a4af2dc1fdbb79f010a5ad44d5aaf",
@@ -3323,7 +3333,8 @@
    "pelas centrais sindicais de trabalhadores, que assumem, nessa hipótese, a representação legal da categoria para todos os fins de negociação coletiva e de celebração de normas coletivas."
   ],
   "correta": 1,
-  "explicacao": "CLT, art. 611, § 2º: as federações e, na falta delas, as confederações representativas de categorias econômicas ou profissionais podem celebrar convenções coletivas para as categorias a elas vinculadas e inorganizadas em sindicatos. O art. 617 trata do procedimento do acordo coletivo quando o sindicato se recusa a negociar. Empregados reunidos, MPT, Justiça do Trabalho e centrais não celebram convenção nesse caso."
+  "explicacao": "CLT, art. 611, § 2º: as federações e, na falta delas, as confederações representativas de categorias econômicas ou profissionais podem celebrar convenções coletivas para as categorias a elas vinculadas e inorganizadas em sindicatos. O art. 617 trata do procedimento do acordo coletivo quando o sindicato se recusa a negociar. Empregados reunidos, MPT, Justiça do Trabalho e centrais não celebram convenção nesse caso.",
+  "fundamento": "CLT, art. 611, § 2º"
  },
  {
   "hash": "81344a0afc50ddd288fa01a639c5c401",
@@ -3346,7 +3357,8 @@
    "pode ser mantida se a empresa conceder outro benefício compensatório às trabalhadoras."
   ],
   "correta": 2,
-  "explicacao": "CF, art. 7º, XXX, proíbe diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo. Por ser garantia constitucional, a norma coletiva não pode afastá-la; a CLT, art. 611-B, XXX, também veda suprimir a proteção do art. 373-A, que proíbe considerar o sexo como variável determinante de remuneração."
+  "explicacao": "CF, art. 7º, XXX, proíbe diferença de salários, de exercício de funções e de critério de admissão por motivo de sexo. Por ser garantia constitucional, a norma coletiva não pode afastá-la; a CLT, art. 611-B, XXX, também veda suprimir a proteção do art. 373-A, que proíbe considerar o sexo como variável determinante de remuneração.",
+  "fundamento": "CF, art. 7º, XXX"
  },
  {
   "hash": "7d3db93fe408464d9eaf8ac0a72b3a63",
@@ -3358,7 +3370,8 @@
    "só é válida após o sexto mês de vida da criança, quando cessa a proteção legal expressa."
   ],
   "correta": 1,
-  "explicacao": "CLT, art. 611-B, XXX: não pode ser suprimida ou reduzida por norma coletiva a proteção prevista nos arts. 373-A, 390, 392, 392-A, 394, 394-A, 395, 396 e 400 da CLT, entre elas os intervalos para amamentação do art. 396. O inciso XIII trata da licença-maternidade de 120 dias."
+  "explicacao": "CLT, art. 611-B, XXX: não pode ser suprimida ou reduzida por norma coletiva a proteção prevista nos arts. 373-A, 390, 392, 392-A, 394, 394-A, 395, 396 e 400 da CLT, entre elas os intervalos para amamentação do art. 396. O inciso XIII trata da licença-maternidade de 120 dias.",
+  "fundamento": "CLT, arts. 396 e 611-B, XXX"
  },
  {
   "hash": "3ff3dfb8dd1a1a78c8858bba98cf1e49",
@@ -3370,7 +3383,8 @@
    "só é nula se o salário ficar abaixo do salário mínimo nacional vigente no país."
   ],
   "correta": 0,
-  "explicacao": "CLT, art. 619: nenhuma disposição de contrato individual de trabalho que contrarie normas de convenção ou acordo coletivo pode prevalecer na execução do contrato, sendo nula de pleno direito (o art. 622 trata da multa pelas condições contrárias). A concordância do empregado não convalida a cláusula."
+  "explicacao": "CLT, art. 619: nenhuma disposição de contrato individual de trabalho que contrarie normas de convenção ou acordo coletivo pode prevalecer na execução do contrato, sendo nula de pleno direito (o art. 622 trata da multa pelas condições contrárias). A concordância do empregado não convalida a cláusula.",
+  "fundamento": "CLT, art. 619"
  },
  {
   "hash": "7a5514afaede67536f7eb122e54742bd",
@@ -3382,7 +3396,8 @@
    "embargos de declaração apenas, vedado qualquer recurso contra sentença normativa."
   ],
   "correta": 0,
-  "explicacao": "CLT, art. 895, II: cabe recurso ordinário ao TST, em oito dias, das decisões definitivas ou terminativas dos Tribunais Regionais em processos de sua competência originária, inclusive nos dissídios coletivos. Recurso de revista é para dissídios individuais; não há recurso extraordinário direto."
+  "explicacao": "CLT, art. 895, II: cabe recurso ordinário ao TST, em oito dias, das decisões definitivas ou terminativas dos Tribunais Regionais em processos de sua competência originária, inclusive nos dissídios coletivos. Recurso de revista é para dissídios individuais; não há recurso extraordinário direto.",
+  "fundamento": "CLT, art. 895, II"
  },
  {
   "hash": "02a088145976591c094ed991f96833fc",
@@ -3394,7 +3409,8 @@
    "a comissão de negociação é nomeada pelo empregador entre os empregados da empresa."
   ],
   "correta": 1,
-  "explicacao": "Lei 7.783/1989, art. 4º, § 2º: na falta de entidade sindical, a assembleia geral dos trabalhadores interessados deliberará sobre a paralisação, constituindo comissão de negociação (e o art. 5º atribui a essa comissão a representação nas negociações e perante a Justiça do Trabalho). O art. 3º, parágrafo único, trata do aviso de 48 horas ao empregador."
+  "explicacao": "Lei 7.783/1989, art. 4º, § 2º: na falta de entidade sindical, a assembleia geral dos trabalhadores interessados deliberará sobre a paralisação, constituindo comissão de negociação (e o art. 5º atribui a essa comissão a representação nas negociações e perante a Justiça do Trabalho). O art. 3º, parágrafo único, trata do aviso de 48 horas ao empregador.",
+  "fundamento": "Lei nº 7.783/1989, art. 4º, § 2º"
  },
  {
   "hash": "a89f61dce7006917d10d332a9c445e35",
@@ -3406,7 +3422,8 @@
    "a isenção de custas alcança apenas o Ministério Público, não as associações legitimadas"
   ],
   "correta": 2,
-  "explicacao": "Lei 7.347/1985, art. 18: na ação civil pública não há adiantamento de custas, emolumentos, honorários periciais e outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé (e, na litigância de má-fé, o art. 17 impõe à associação e aos diretores responsáveis honorários e o décuplo das custas, sem prejuízo da responsabilidade por perdas e danos). A isenção não se limita ao Ministério Público: alcança também a associação autora."
+  "explicacao": "Lei 7.347/1985, art. 18: na ação civil pública não há adiantamento de custas, emolumentos, honorários periciais e outras despesas, nem condenação da associação autora em honorários, custas e despesas processuais, salvo comprovada má-fé (e, na litigância de má-fé, o art. 17 impõe à associação e aos diretores responsáveis honorários e o décuplo das custas, sem prejuízo da responsabilidade por perdas e danos). A isenção não se limita ao Ministério Público: alcança também a associação autora.",
+  "fundamento": "Lei nº 7.347/1985, art. 18"
  },
  {
   "hash": "94a6b3342cc7690022b8ba6fc7fd39c2",
@@ -3429,7 +3446,8 @@
    "trabalho com carteira assinada."
   ],
   "correta": 1,
-  "explicacao": "STJ, Súmula 608: aplica-se o Código de Defesa do Consumidor aos contratos de plano de saúde, salvo os administrados por entidades de autogestão (a Súmula 469, que tinha redação mais ampla, foi cancelada em 2018)."
+  "explicacao": "STJ, Súmula 608: aplica-se o Código de Defesa do Consumidor aos contratos de plano de saúde, salvo os administrados por entidades de autogestão (a Súmula 469, que tinha redação mais ampla, foi cancelada em 2018).",
+  "fundamento": "Súmula 608 do STJ"
  },
  {
   "hash": "b846398177192d8dd164dfb80f97c4b9",
@@ -3441,7 +3459,8 @@
    "receba indenização superior ao prejuízo efetivamente sofrido e ao interesse segurado"
   ],
   "correta": 4,
-  "explicacao": "Princípio indenitário: nos seguros de dano, os valores da garantia e da indenização não podem superar o valor do interesse segurado, ressalvadas as exceções legais (Lei 15.040/2024, art. 89; o CC, arts. 757 a 802, foi revogado por essa lei)."
+  "explicacao": "Princípio indenitário: nos seguros de dano, os valores da garantia e da indenização não podem superar o valor do interesse segurado, ressalvadas as exceções legais (Lei 15.040/2024, art. 89; o CC, arts. 757 a 802, foi revogado por essa lei).",
+  "fundamento": "Lei nº 15.040/2024, art. 89"
  },
  {
   "hash": "dae378fa164b5276b4f375bac47c95df",
@@ -3453,7 +3472,8 @@
    "no direito de cancelar apólices de terceiros envolvidos no mesmo sinistro ocorrido"
   ],
   "correta": 1,
-  "explicacao": "Lei 15.040/2024, art. 94: a seguradora sub-roga-se nos direitos do segurado pelas indenizações pagas nos seguros de dano, sendo ineficaz ato do segurado que diminua ou extinga a sub-rogação. A lei revogou os dispositivos do Código Civil sobre seguro."
+  "explicacao": "Lei 15.040/2024, art. 94: a seguradora sub-roga-se nos direitos do segurado pelas indenizações pagas nos seguros de dano, sendo ineficaz ato do segurado que diminua ou extinga a sub-rogação. A lei revogou os dispositivos do Código Civil sobre seguro.",
+  "fundamento": "Lei nº 15.040/2024, art. 94"
  },
  {
   "hash": "b61e81188603b33ae83d428da657403b",
@@ -3465,7 +3485,8 @@
    "pode ser penhorado por credores do segurado ainda em vida, por ser direito patrimonial seu"
   ],
   "correta": 1,
-  "explicacao": "O capital segurado devido em razão de morte não é considerado herança para nenhum efeito (Lei 15.040/2024, art. 116, que sucedeu o art. 794 do CC) e é impenhorável (CPC, art. 833, VI)."
+  "explicacao": "O capital segurado devido em razão de morte não é considerado herança para nenhum efeito (Lei 15.040/2024, art. 116, que sucedeu o art. 794 do CC) e é impenhorável (CPC, art. 833, VI).",
+  "fundamento": "Lei nº 15.040/2024, art. 116; CPC, art. 833, VI"
  },
  {
   "hash": "2997057221875bbdeb46b037bf27922d",
@@ -3870,7 +3891,8 @@
    "não são devidos honorários de sucumbência no processo do trabalho quando a parte é assistida pelo sindicato da categoria."
   ],
   "correta": 0,
-  "explicacao": "Na Justiça do Trabalho, a assistência judiciária é prestada pelo sindicato da categoria profissional (Lei nº 5.584/1970, art. 14), ainda que o trabalhador não seja associado (art. 18). Há honorários de sucumbência também quando a parte é assistida pelo sindicato (CLT, art. 791-A, § 1º). O art. 16 da Lei nº 5.584, que revertia os honorários ao sindicato, foi revogado pela Lei nº 13.725/2018."
+  "explicacao": "Na Justiça do Trabalho, a assistência judiciária é prestada pelo sindicato da categoria profissional (Lei nº 5.584/1970, art. 14), ainda que o trabalhador não seja associado (art. 18). Há honorários de sucumbência também quando a parte é assistida pelo sindicato (CLT, art. 791-A, § 1º). O art. 16 da Lei nº 5.584, que revertia os honorários ao sindicato, foi revogado pela Lei nº 13.725/2018.",
+  "fundamento": "Lei nº 5.584/1970, arts. 14 e 18; CLT, art. 791-A, § 1º"
  },
  {
   "hash": "24663e2ed4659973cc7fa6ced55d47b5",
@@ -3894,7 +3916,8 @@
    "herda, mas perde apenas a administração dos bens."
   ],
   "correta": 1,
-  "explicacao": "São excluídos da sucessão por indignidade os herdeiros ou legatários autores, coautores ou partícipes de homicídio doloso, ou tentativa, contra o autor da herança (CC, art. 1.814, I). A exclusão é declarada por sentença (art. 1.815); havendo condenação penal transitada em julgado, ela é imediata, independentemente dessa sentença civil (art. 1.815-A, Lei nº 14.661/2023)."
+  "explicacao": "São excluídos da sucessão por indignidade os herdeiros ou legatários autores, coautores ou partícipes de homicídio doloso, ou tentativa, contra o autor da herança (CC, art. 1.814, I). A exclusão é declarada por sentença (art. 1.815); havendo condenação penal transitada em julgado, ela é imediata, independentemente dessa sentença civil (art. 1.815-A, Lei nº 14.661/2023).",
+  "fundamento": "Código Civil, arts. 1.814 e 1.815-A"
  },
  {
   "hash": "fd752d3fd008bb23fbe47b30ee18f154",
@@ -3942,7 +3965,8 @@
    "ficará apenas suspensa do exercício da graduação por trinta dias, retornando em seguida às funções anteriormente exercidas na unidade militar"
   ],
   "correta": 0,
-  "explicacao": "CPM, art. 102: a condenação da praça a pena privativa de liberdade superior a dois anos importa sua exclusão das Forças Armadas. A Constituição (art. 142, § 3º, VI e VII) trata do oficial, que só perde o posto e a patente se julgado indigno ou incompatível por tribunal militar; para a praça a exclusão decorre da lei penal militar. Não mantém direitos, não é promovida, não vai à reserva integral nem só suspende 30 dias."
+  "explicacao": "CPM, art. 102: a condenação da praça a pena privativa de liberdade superior a dois anos importa sua exclusão das Forças Armadas. A Constituição (art. 142, § 3º, VI e VII) trata do oficial, que só perde o posto e a patente se julgado indigno ou incompatível por tribunal militar; para a praça a exclusão decorre da lei penal militar. Não mantém direitos, não é promovida, não vai à reserva integral nem só suspende 30 dias.",
+  "fundamento": "CPM, art. 102; CF, art. 142, § 3º, VI e VII"
  },
  {
   "hash": "465ed7262db9c68621eeac1abfb8194c",
@@ -3990,7 +4014,8 @@
    "os crimes militares cometidos por civis"
   ],
   "correta": 4,
-  "explicacao": "Correta: na Justiça Militar da União, o juiz federal da Justiça Militar julga singularmente os civis acusados de crimes militares (art. 30, I-B, da Lei nº 8.457/1992, na redação da Lei nº 13.774/2018 — e não da Lei nº 13.491/2017, que ampliou o conceito de crime militar do art. 9º, II, do CPM), além das ações contra atos disciplinares. Os militares são julgados pelos Conselhos de Justiça, presididos pelo juiz federal. Os crimes dolosos contra a vida de civis cometidos por militares estaduais vão ao Tribunal do Júri."
+  "explicacao": "Correta: na Justiça Militar da União, o juiz federal da Justiça Militar julga singularmente os civis acusados de crimes militares (art. 30, I-B, da Lei nº 8.457/1992, na redação da Lei nº 13.774/2018 — e não da Lei nº 13.491/2017, que ampliou o conceito de crime militar do art. 9º, II, do CPM), além das ações contra atos disciplinares. Os militares são julgados pelos Conselhos de Justiça, presididos pelo juiz federal. Os crimes dolosos contra a vida de civis cometidos por militares estaduais vão ao Tribunal do Júri.",
+  "fundamento": "Lei nº 8.457/1992, art. 30, I-B (redação da Lei nº 13.774/2018)"
  },
  {
   "hash": "9c2d512399e34c0e8b98836e5b48cdfc",
@@ -4086,7 +4111,8 @@
    "obrigação apenas para motocicletas de alta cilindrada utilizadas em viagens longas."
   ],
   "correta": 3,
-  "explicacao": "CTB, art. 250, I, d (redação da Lei nº 14.071/2020): deixar de manter acesa a luz baixa de dia em motocicletas, motonetas e ciclomotores é infração média, com multa. O antigo art. 244, IV, que tratava a conduta como gravíssima, foi revogado."
+  "explicacao": "CTB, art. 250, I, d (redação da Lei nº 14.071/2020): deixar de manter acesa a luz baixa de dia em motocicletas, motonetas e ciclomotores é infração média, com multa. O antigo art. 244, IV, que tratava a conduta como gravíssima, foi revogado.",
+  "fundamento": "CTB, art. 250, I, d (redação da Lei nº 14.071/2020)"
  },
  {
   "hash": "61404483fc382331d5d30987df5b082b",
@@ -4110,7 +4136,8 @@
    "grave, punida com multa, conforme a regra específica incluída no Código."
   ],
   "correta": 4,
-  "explicacao": "CTB, art. 182, XI (incluído pela Lei nº 14.071/2020): parar sobre ciclovia ou ciclofaixa é infração grave, com multa. Estacionar sobre ciclovia ou ciclofaixa também é grave (art. 181, VIII), com remoção do veículo."
+  "explicacao": "CTB, art. 182, XI (incluído pela Lei nº 14.071/2020): parar sobre ciclovia ou ciclofaixa é infração grave, com multa. Estacionar sobre ciclovia ou ciclofaixa também é grave (art. 181, VIII), com remoção do veículo.",
+  "fundamento": "CTB, art. 182, XI"
  },
  {
   "hash": "d8ab9f8b425d42be4826b88d25899e29",
@@ -4134,7 +4161,8 @@
    "inexistente para motocicletas, que podem utilizar livremente áreas zebradas para ultrapassagem em congestionamentos urbanos de grande intensidade"
   ],
   "correta": 1,
-  "explicacao": "CTB, art. 193: transitar sobre marcas de canalização (entre outros locais, como calçadas, ciclovias e acostamentos) é infração gravíssima, com multa (três vezes). O art. 188 trata de outra conduta: transitar ao lado de outro veículo, perturbando o trânsito (infração média)."
+  "explicacao": "CTB, art. 193: transitar sobre marcas de canalização (entre outros locais, como calçadas, ciclovias e acostamentos) é infração gravíssima, com multa (três vezes). O art. 188 trata de outra conduta: transitar ao lado de outro veículo, perturbando o trânsito (infração média).",
+  "fundamento": "CTB, art. 193"
  },
  {
   "hash": "765db500223a76b66fd89d97ac1e6985",
@@ -4170,7 +4198,9 @@
    "grave, com retenção do veículo, observados os requisitos e limites previstos em lei"
   ],
   "correta": 4,
-  "explicacao": "CTB, art. 230, XVIII: conduzir veículo em mau estado de conservação, comprometendo a segurança (como freios, direção ou suspensão defeituosos), é infração grave, com retenção para regularização. Defeito no sistema de iluminação ou sinalização, ou lâmpadas queimadas, é o inciso XXII, infração média."
+  "explicacao": "CTB, art. 230, XVIII: conduzir veículo em mau estado de conservação, comprometendo a segurança (como freios, direção ou suspensão defeituosos), é infração grave, com retenção para regularização. Defeito no sistema de iluminação ou sinalização, ou lâmpadas queimadas, é o inciso XXII, infração média.",
+  "enunciado": "Conduzir o veículo com defeito no sistema de iluminação, de sinalização ou com lâmpadas queimadas é infração média; já conduzir com defeito no sistema de freios, direção ou suspensão, conforme o art. 230, XVIII, é infração:",
+  "fundamento": "CTB, art. 230, XVIII"
  },
  {
   "hash": "4cf9902d07854eb8d870ec5087146bfb",
@@ -4182,7 +4212,8 @@
    "inexistente, pois pane seca é fato imprevisível e fortuito, ainda que o condutor tenha ignorado indicador de combustível vazio por longo período de circulação"
   ],
   "correta": 2,
-  "explicacao": "CTB, art. 180: ter o veículo imobilizado na via por falta de combustível é infração média, com multa e remoção do veículo."
+  "explicacao": "CTB, art. 180: ter o veículo imobilizado na via por falta de combustível é infração média, com multa e remoção do veículo.",
+  "fundamento": "CTB, art. 180"
  },
  {
   "hash": "45f53475b9291a87446c19b28b1212ac",
@@ -4218,7 +4249,8 @@
    "inexistente, pois CTB aplica-se exclusivamente a veículos automotores, não alcançando tração animal, bicicletas ou pedestres em nenhuma hipótese legal prevista"
   ],
   "correta": 1,
-  "explicacao": "CTB, art. 247: deixar de conduzir pelo bordo da pista, em fila única, os veículos de tração animal, quando não houver acostamento ou faixa própria, é infração média, com multa. O CTB se aplica também aos veículos não motorizados."
+  "explicacao": "CTB, art. 247: deixar de conduzir pelo bordo da pista, em fila única, os veículos de tração animal, quando não houver acostamento ou faixa própria, é infração média, com multa. O CTB se aplica também aos veículos não motorizados.",
+  "fundamento": "CTB, art. 247"
  },
  {
   "hash": "f5db4035cb64fa08c38106428197891a",
@@ -4254,7 +4286,8 @@
    "conduta permitida, desde que haja capacete infantil."
   ],
   "correta": 1,
-  "explicacao": "CTB, art. 244, V (redação da Lei nº 14.071/2020): é infração gravíssima, com multa e suspensão do direito de dirigir, transportar em motocicleta criança menor de 10 anos ou que não tenha condições de cuidar da própria segurança. A criança menor de sete anos está abrangida (o limite anterior do Código era de sete anos)."
+  "explicacao": "CTB, art. 244, V (redação da Lei nº 14.071/2020): é infração gravíssima, com multa e suspensão do direito de dirigir, transportar em motocicleta criança menor de 10 anos ou que não tenha condições de cuidar da própria segurança. A criança menor de sete anos está abrangida (o limite anterior do Código era de sete anos).",
+  "enunciado": "Conduzir motocicleta transportando criança menor de dez anos ou que não tenha, nas circunstâncias, condições de cuidar da própria segurança é, no Código de Trânsito Brasileiro,"
  },
  {
   "hash": "af92c81d456e933cb82ab1284ac3f699",
@@ -4278,7 +4311,8 @@
    "conduta vedada ao condutor que está sendo ultrapassado, conforme o dever imposto pelo art. 30, II, do CTB."
   ],
   "correta": 4,
-  "explicacao": "CTB, art. 30, I e II: o condutor que percebe o propósito de outro de ultrapassá-lo não deve acelerar a marcha, esteja na faixa da esquerda (caso em que deve deslocar-se para a direita) ou nas demais. O art. 199 trata de outra conduta: ultrapassar pela direita."
+  "explicacao": "CTB, art. 30, I e II: o condutor que percebe o propósito de outro de ultrapassá-lo não deve acelerar a marcha, esteja na faixa da esquerda (caso em que deve deslocar-se para a direita) ou nas demais. O art. 199 trata de outra conduta: ultrapassar pela direita.",
+  "fundamento": "CTB, art. 30, II"
  },
  {
   "hash": "f6d57a3df1873214b13f4a2cf803ef0c",
@@ -4326,7 +4360,8 @@
    "declarou a reserva constitucional, mas vedou qualquer verificação da autodeclaração pela administração."
   ],
   "correta": 0,
-  "explicacao": "Na ADC 41, o STF julgou constitucional a reserva de vagas da Lei nº 12.990/2014 e admitiu a heteroidentificação como complemento da autodeclaração, com respeito à dignidade e ao contraditório. Atenção: a Lei nº 12.990/2014 foi revogada pela Lei nº 15.142/2025, que passou a reservar 30% das vagas a pessoas pretas e pardas, indígenas e quilombolas."
+  "explicacao": "Na ADC 41, o STF julgou constitucional a reserva de vagas da Lei nº 12.990/2014 e admitiu a heteroidentificação como complemento da autodeclaração, com respeito à dignidade e ao contraditório. Atenção: a Lei nº 12.990/2014 foi revogada pela Lei nº 15.142/2025, que passou a reservar 30% das vagas a pessoas pretas e pardas, indígenas e quilombolas.",
+  "enunciado": "A Lei nº 12.990/2014 reservava (até ser substituída pela Lei nº 15.142/2025) a candidatos negros 20% das vagas oferecidas nos concursos públicos da administração pública federal. Ao julgar a ADC 41, o STF"
  },
  {
   "hash": "557d8d39fa18d91a48b5ec6f0d841a5e",
@@ -4338,7 +4373,8 @@
    "crime apenas quando praticado por servidor público do órgão de trânsito, sendo atípica a conduta de particulares e oficinas mecânicas."
   ],
   "correta": 2,
-  "explicacao": "Código Penal, art. 311 (redação da Lei nº 14.562/2023): adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização, é crime punido com reclusão, de três a seis anos, e multa. O art. 311 do CTB trata de outra conduta: trafegar em velocidade incompatível com a segurança."
+  "explicacao": "Código Penal, art. 311 (redação da Lei nº 14.562/2023): adulterar, remarcar ou suprimir número de chassi, monobloco, motor, placa ou qualquer sinal identificador de veículo, sem autorização, é crime punido com reclusão, de três a seis anos, e multa. O art. 311 do CTB trata de outra conduta: trafegar em velocidade incompatível com a segurança.",
+  "fundamento": "Código Penal, art. 311 (redação da Lei nº 14.562/2023)"
  },
  {
   "hash": "a3264767ee2a06d77829a035a3224c03",
@@ -4458,7 +4494,8 @@
    "latrocínio, previsto no art. 242, § 3º, do CPM, com pena de reclusão."
   ],
   "correta": 4,
-  "explicacao": "CPM, art. 242, § 3º: se, para praticar o roubo ou assegurar a impunidade ou a detenção da coisa, o agente ocasiona dolosamente a morte de alguém, a pena é de reclusão de quinze a trinta anos, ainda que a lesão patrimonial não se consume. O próprio CPM prevê a figura."
+  "explicacao": "CPM, art. 242, § 3º: se, para praticar o roubo ou assegurar a impunidade ou a detenção da coisa, o agente ocasiona dolosamente a morte de alguém, a pena é de reclusão de quinze a trinta anos, ainda que a lesão patrimonial não se consume. O próprio CPM prevê a figura.",
+  "fundamento": "CPM, art. 242, § 3º, e art. 9º, II"
  },
  {
   "hash": "a873ac843c6f8a39383fc203465af246",
@@ -4470,7 +4507,8 @@
    "deserção, pois conduzir viatura embriagado equivale juridicamente a ausentar-se da unidade militar."
   ],
   "correta": 3,
-  "explicacao": "CPM, art. 279: dirigir veículo motorizado, sob administração militar, na via pública, em estado de embriaguez, com detenção de três meses a um ano. A norma militar especial alcança a viatura oficial, além da repercussão disciplinar."
+  "explicacao": "CPM, art. 279: dirigir veículo motorizado, sob administração militar, na via pública, em estado de embriaguez, com detenção de três meses a um ano. A norma militar especial alcança a viatura oficial, além da repercussão disciplinar.",
+  "fundamento": "CPM, art. 279"
  },
  {
   "hash": "8e160792775d2a3be751bdf73dc64b05",
@@ -4482,7 +4520,8 @@
    "nenhum crime, pois o sigilo médico impede absolutamente qualquer notificação compulsória prevista em lei."
   ],
   "correta": 1,
-  "explicacao": "CPM, art. 297: deixar o médico militar, no exercício da função, de denunciar à autoridade pública doença cuja notificação é compulsória, com detenção de seis meses a dois anos. O CPM tem tipo próprio, semelhante ao art. 269 do Código Penal."
+  "explicacao": "CPM, art. 297: deixar o médico militar, no exercício da função, de denunciar à autoridade pública doença cuja notificação é compulsória, com detenção de seis meses a dois anos. O CPM tem tipo próprio, semelhante ao art. 269 do Código Penal.",
+  "fundamento": "CPM, art. 297, e art. 9º"
  },
  {
   "hash": "def90ec1f66480ca9c79ad62be1e99b3",
@@ -4554,7 +4593,8 @@
    "fraude à execução, da lei penal comum, que pode ser militar por extensão"
   ],
   "correta": 4,
-  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude à execução. A figura é da lei penal comum (CP, art. 179) e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude à execução. A figura é da lei penal comum (CP, art. 179) e só é crime militar por extensão, nas hipóteses do art. 9º do CPM.",
+  "fundamento": "Código Penal, art. 179; CPM, art. 9º"
  },
  {
   "hash": "e15276a43ae6cf1cda0ad2ff254622df",
@@ -4566,7 +4606,8 @@
    "fraude processual, da lei penal comum, que pode ser militar por extensão"
   ],
   "correta": 4,
-  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude processual. A inovação artificiosa é prevista no CP, art. 347, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude processual. A inovação artificiosa é prevista no CP, art. 347, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM.",
+  "fundamento": "Código Penal, art. 347; CPM, art. 9º"
  },
  {
   "hash": "c930babf40bbe14d7216555478e9ec0d",
@@ -4578,7 +4619,8 @@
    "crime de abuso de autoridade em qualquer hipótese, mesmo sem uso da função"
   ],
   "correta": 3,
-  "explicacao": "Exercício arbitrário das próprias razões é crime do CP, art. 345, contra a administração da justiça. O Código Penal Militar não tem tipo próprio: a conduta só é militar por extensão, nas hipóteses do art. 9º do CPM."
+  "explicacao": "Exercício arbitrário das próprias razões é crime do CP, art. 345, contra a administração da justiça. O Código Penal Militar não tem tipo próprio: a conduta só é militar por extensão, nas hipóteses do art. 9º do CPM.",
+  "fundamento": "Código Penal, art. 345; CPM, art. 9º"
  },
  {
   "hash": "00a8708c3965fd8c146e98a28227f886",
@@ -4590,7 +4632,8 @@
    "exercício regular de direito de treinamento, dispensada autorização superior"
   ],
   "correta": 3,
-  "explicacao": "Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º)."
+  "explicacao": "Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º).",
+  "fundamento": "Lei nº 10.826/2003, art. 15; CPM, art. 9º"
  },
  {
   "hash": "abca8047b38bec528ba6c0c2a8ade9e9",
@@ -4937,7 +4980,8 @@
    "irregularidade sanável com simples ordem de retirada pelo agente, sem autuação, em qualquer hipótese, inclusive quando o condutor abandona o veículo sobre ponte por período prolongado e injustificado."
   ],
   "correta": 0,
-  "explicacao": "CTB, art. 181, XIV: estacionar nos viadutos, pontes e túneis é infração grave, com multa e remoção do veículo, haja ou não placa específica no local."
+  "explicacao": "CTB, art. 181, XIV: estacionar nos viadutos, pontes e túneis é infração grave, com multa e remoção do veículo, haja ou não placa específica no local.",
+  "fundamento": "CTB, art. 181, XIV"
  },
  {
   "hash": "5c5089e799d867a918fea7843e1b7730",
@@ -4961,7 +5005,8 @@
    "inexistente, sendo livre a instalação de giroflex em qualquer veículo, como acessório de segurança do condutor."
   ],
   "correta": 3,
-  "explicacao": "Giroflex e sirene são privativos de veículos autorizados (CTB, art. 29, VII e VIII). Conduzir veículo com equipamento ou acessório proibido ou com o sistema de iluminação e sinalização alterado é infração grave (art. 230, XII e XIII)."
+  "explicacao": "Giroflex e sirene são privativos de veículos autorizados (CTB, art. 29, VII e VIII). Conduzir veículo com equipamento ou acessório proibido ou com o sistema de iluminação e sinalização alterado é infração grave (art. 230, XII e XIII).",
+  "fundamento": "CTB, arts. 29, VII e VIII, e 230, XII e XIII"
  },
  {
   "hash": "3ffbe23a20c3a027420034acd5c258de",
@@ -5009,7 +5054,8 @@
    "medida administrativa de apreensão definitiva da bicicleta, sem lavratura de auto de infração"
   ],
   "correta": 0,
-  "explicacao": "CTB, art. 244, III e § 1º: fazer malabarismo ou equilibrar-se em uma roda é infração também para os ciclos. Não é conduta livre, não se limita à calçada e não é crime."
+  "explicacao": "CTB, art. 244, III e § 1º: fazer malabarismo ou equilibrar-se em uma roda é infração também para os ciclos. Não é conduta livre, não se limita à calçada e não é crime.",
+  "fundamento": "CTB, art. 244, III e § 1º"
  },
  {
   "hash": "6fea9680009dd09cd41036218af25b0d",
@@ -5021,7 +5067,8 @@
    "irregularidade de responsabilidade exclusiva do condutor que ultrapassa, que deve aguardar indefinidamente atrás do veículo lento sem que este tenha qualquer dever de colaboração com a manobra pretendida."
   ],
   "correta": 0,
-  "explicacao": "CTB, arts. 30 e 198: quem percebe que será ultrapassado deve facilitar a manobra, e deixar de dar passagem pela esquerda quando solicitado é infração média."
+  "explicacao": "CTB, arts. 30 e 198: quem percebe que será ultrapassado deve facilitar a manobra, e deixar de dar passagem pela esquerda quando solicitado é infração média.",
+  "fundamento": "CTB, arts. 30 e 198"
  },
  {
   "hash": "62c14dfd48102ef11a643985e4d4a204",
@@ -5117,7 +5164,8 @@
    "pela unidade de origem do acusado"
   ],
   "correta": 1,
-  "explicacao": "CPPM, art. 88: a competência é, de regra, determinada pelo lugar da infração, com regras subsidiárias. Domicílio do acusado e residência da vítima não são o critério geral."
+  "explicacao": "CPPM, art. 88: a competência é, de regra, determinada pelo lugar da infração, com regras subsidiárias. Domicílio do acusado e residência da vítima não são o critério geral.",
+  "fundamento": "CPPM, art. 88"
  },
  {
   "hash": "5de7f535b1f48b81485c4dd1b612ecba",
@@ -5129,7 +5177,8 @@
    "24 horas se preso e 5 dias se solto, como na comunicação do flagrante"
   ],
   "correta": 0,
-  "explicacao": "O art. 79 do CPPM fixa a denúncia em 5 dias (acusado preso) e 15 dias (solto), contados do recebimento dos autos pelo Ministério Público Militar para esse fim."
+  "explicacao": "O art. 79 do CPPM fixa a denúncia em 5 dias (acusado preso) e 15 dias (solto), contados do recebimento dos autos pelo Ministério Público Militar para esse fim.",
+  "fundamento": "CPPM, art. 79"
  },
  {
   "hash": "2a66b44882e25f3414e625a2c593b000",
@@ -5141,7 +5190,8 @@
    "apelação ao Superior Tribunal Militar, no prazo de 5 dias, conforme o CPPM"
   ],
   "correta": 4,
-  "explicacao": "O CPPM prevê apelação das sentenças definitivas de condenação ou absolvição (art. 526), no prazo de cinco dias (art. 529), dirigida ao STM no âmbito da Justiça Militar da União."
+  "explicacao": "O CPPM prevê apelação das sentenças definitivas de condenação ou absolvição (art. 526), no prazo de cinco dias (art. 529), dirigida ao STM no âmbito da Justiça Militar da União.",
+  "fundamento": "CPPM, arts. 526 e 529"
  },
  {
   "hash": "837e92135e16a17434e77b785373f0bc",
@@ -5682,11 +5732,12 @@
   "alternativas": [
    "substitui o perito oficial quando este é declarado suspeito ou impedido pela autoridade.",
    "assina o laudo pericial em conjunto com o perito oficial, com igual valor probatório.",
-   "pode acompanhar a perícia e apresentar parecer, mas não substitui o perito oficial, autor do laudo.",
+   "pode, depois de admitido pelo juiz, examinar o material e apresentar parecer, sem substituir o perito oficial.",
    "só pode atuar na fase de inquérito, sendo vedada sua participação durante a instrução judicial.",
    "é nomeado pelo juiz dentre servidores públicos com formação técnica na área examinada."
   ],
-  "correta": 2
+  "correta": 2,
+  "explicacao": "CPP, art. 159, §§ 3º a 6º: o laudo é do perito oficial (ou nomeado). O assistente técnico, indicado pela parte, atua a partir de sua admissão pelo juiz e após a conclusão dos exames, e pode apresentar parecer."
  },
  {
   "hash": "d37688fa8cf2193ef11ed34ddfeb6a35",
@@ -5969,10 +6020,11 @@
    "realizar perícia oficial em lugar do perito do Estado, ainda sem nomeação judicial ou compromisso legal prestado no processo.",
    "acessar vestígios sem registro ou autorização, retirando amostras para análise privada sem controle de cadeia de custódia.",
    "impedir realização de exame oficial sempre que discordar de metodologia adotada por laboratório forense responsável.",
-   "acompanhar exame, formular quesitos e apresentar parecer, sem substituir perito oficial nem comprometer cadeia de custódia dos vestígios.",
+   "atuar após admitido pelo juiz, examinar o material e apresentar parecer, sem substituir o perito oficial.",
    "decidir admissibilidade da prova pericial, função jurisdicional reservada ao juiz competente para julgamento da causa."
   ],
-  "correta": 3
+  "correta": 3,
+  "explicacao": "CPP, art. 159, §§ 3º a 6º: as partes podem formular quesitos e indicar assistente técnico, que atua a partir da admissão pelo juiz e da conclusão dos exames oficiais, pode apresentar parecer e examina o material no ambiente do órgão oficial. Ele não substitui o perito oficial nem acessa vestígios sem controle."
  },
  {
   "hash": "7220cdf8f759428adbd5d8fd259b4c97",
@@ -6256,7 +6308,8 @@
    "Só é permitida para fundos de pensão privados."
   ],
   "correta": 0,
-  "explicacao": "CF, art. 167, IX: é vedada a instituição de fundos de qualquer natureza sem prévia autorização legislativa. O inciso VIII trata de utilização de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos. Os fundos especiais são regulados também pela Lei 4.320/1964, arts. 71 a 74."
+  "explicacao": "CF, art. 167, IX: é vedada a instituição de fundos de qualquer natureza sem prévia autorização legislativa. O inciso VIII trata de utilização de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos. Os fundos especiais são regulados também pela Lei 4.320/1964, arts. 71 a 74.",
+  "fundamento": "CF, art. 167, IX; Lei nº 4.320/1964, arts. 71 a 74"
  },
  {
   "hash": "5b0afd83d644adc29eed51ed8ec81bbd",
@@ -6280,7 +6333,8 @@
    "o município descumprir o limite de despesa com pessoal da LRF, hipótese prevista no art. 35 da Constituição."
   ],
   "correta": 3,
-  "explicacao": "CF, art. 35, I: o estado intervém no município que deixar de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada. As demais hipóteses do art. 35 são: não prestação de contas devidas (II), não aplicação do mínimo exigido da receita municipal em ensino e em ações e serviços públicos de saúde (III), e necessidade de assegurar princípios constitucionais, observância de lei, ordem ou decisão judicial (IV). O descumprimento do limite de pessoal da LRF e a ausência de audiências públicas não estão entre elas."
+  "explicacao": "CF, art. 35, I: o estado intervém no município que deixar de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada. As demais hipóteses do art. 35 são: não prestação de contas devidas (II), não aplicação do mínimo exigido da receita municipal em ensino e em ações e serviços públicos de saúde (III), e necessidade de assegurar princípios constitucionais, observância de lei, ordem ou decisão judicial (IV). O descumprimento do limite de pessoal da LRF e a ausência de audiências públicas não estão entre elas.",
+  "fundamento": "CF, art. 35, I"
  },
  {
   "hash": "978d6c41a735a97d423d1fa1354c7dec",
@@ -6316,7 +6370,8 @@
    "20 salários mínimos para a Fazenda federal, 30 para as Fazendas estaduais e 40 para as Fazendas municipais, em ordem crescente de capacidade financeira."
   ],
   "correta": 3,
-  "explicacao": "ADCT, art. 87: até a edição de lei própria, consideram-se de pequeno valor os débitos de até 40 salários mínimos perante a Fazenda dos Estados e do DF e 30 salários mínimos perante a dos Municípios. O limite de 60 salários mínimos para a Fazenda federal vem da Lei 10.259/2001, art. 17, §1º, e não do ADCT."
+  "explicacao": "ADCT, art. 87: até a edição de lei própria, consideram-se de pequeno valor os débitos de até 40 salários mínimos perante a Fazenda dos Estados e do DF e 30 salários mínimos perante a dos Municípios. O limite de 60 salários mínimos para a Fazenda federal vem da Lei 10.259/2001, art. 17, §1º, e não do ADCT.",
+  "fundamento": "ADCT, art. 87; Lei nº 10.259/2001, art. 17, § 1º"
  },
  {
   "hash": "7bbf563574c1d88d1ed3b695a1ed7b0e",
@@ -6328,7 +6383,8 @@
    "o valor do maior benefício do regime geral de previdência social, critério adotado para todos os entes enquanto não editadas leis específicas próprias."
   ],
   "correta": 3,
-  "explicacao": "ADCT, art. 87: na ausência de lei própria, RPV de até 40 salários mínimos para Estados e DF (inciso I) e 30 para Municípios (inciso II). Para a União, o limite de 60 salários mínimos decorre da Lei 10.259/2001, art. 17, §1º."
+  "explicacao": "ADCT, art. 87: na ausência de lei própria, RPV de até 40 salários mínimos para Estados e DF (inciso I) e 30 para Municípios (inciso II). Para a União, o limite de 60 salários mínimos decorre da Lei 10.259/2001, art. 17, §1º.",
+  "fundamento": "CF, art. 100, § 3º; ADCT, art. 87; Lei nº 10.259/2001, art. 17, § 1º"
  },
  {
   "hash": "698dca6a9d1ac7f530da1251e7b5bb87",
@@ -6646,10 +6702,10 @@
   "hash": "6ec6a376319c00ea6e2db9fc25a29cbe",
   "alternativas": [
    "parcela dos recursos federais seja aplicada na compra direta de produtos da agricultura familiar, fortalecendo produtores locais e a qualidade das refeições",
-   "toda a merenda seja composta por produtos ultraprocessados importados — entendimento que se aplicaria de modo uniforme a todas as situações, sem admitir as exceções previstas em lei.",
-   "a alimentação escolar seja custeada exclusivamente pelas famílias",
-   "seja proibida a oferta de frutas e hortaliças nas escolas públicas",
-   "os cardápios dispensem acompanhamento de nutricionista responsável"
+   "a aquisição de alimentos seja centralizada pela União em pregão nacional único, vedada a compra local direta pelos estados e municípios.",
+   "os recursos federais sejam convertidos em vale-alimentação entregue às famílias, que escolhem livremente os produtos a serem consumidos.",
+   "a compra de agricultores familiares dependa de sobra orçamentária ao fim do exercício, sem percentual mínimo previsto em lei federal.",
+   "os cardápios priorizem produtos ultraprocessados de longa validade, para reduzir o custo de transporte e armazenamento nas escolas."
   ],
   "correta": 0,
   "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: o PNAE reserva ao menos 45% dos recursos do FNDE à agricultura familiar; a lei também exige cardápios elaborados por nutricionista."
@@ -6688,7 +6744,8 @@
    "apenas se o autor for companheiro ou ex-companheiro da vítima, em ambiente doméstico, e com coabitação comprovada no processo."
   ],
   "correta": 0,
-  "explicacao": "A Lei 13.104/2015 incluiu o feminicídio como qualificadora do homicídio; desde a Lei 14.994/2024 ele é crime autônomo (CP, art. 121-A). A exigência continua: matar mulher por razões da condição do sexo feminino, como na violência doméstica e familiar ou no menosprezo ou discriminação à condição de mulher."
+  "explicacao": "A Lei 13.104/2015 incluiu o feminicídio como qualificadora do homicídio; desde a Lei 14.994/2024 ele é crime autônomo (CP, art. 121-A). A exigência continua: matar mulher por razões da condição do sexo feminino, como na violência doméstica e familiar ou no menosprezo ou discriminação à condição de mulher.",
+  "enunciado": "O feminicídio, hoje crime autônomo (CP, art. 121-A), ocorre quando o crime é praticado contra a mulher"
  },
  {
   "hash": "816fbcd372b8d1674e5253ad10013665",
@@ -6748,7 +6805,8 @@
    "celebrar convênios com organizações sociais e entidades privadas sem fins lucrativos para a execução de serviços públicos de saúde e de assistência social."
   ],
   "correta": 0,
-  "explicacao": "LRF, art. 23, §3º: sem a redução no prazo, e enquanto perdurar o excesso, o ente não recebe transferências voluntárias, não obtém garantia de outro ente e não contrata operações de crédito, com as ressalvas legais. O art. 169, §2º, da CF suspende os repasses de verbas."
+  "explicacao": "LRF, art. 23, §3º: sem a redução no prazo, e enquanto perdurar o excesso, o ente não recebe transferências voluntárias, não obtém garantia de outro ente e não contrata operações de crédito, com as ressalvas legais. O art. 169, §2º, da CF suspende os repasses de verbas.",
+  "fundamento": "LRF, art. 23, § 3º"
  },
  {
   "hash": "308dd27bb596cbd2bd48bd0a140994a5",
@@ -6796,7 +6854,8 @@
    "fixar os subsídios dos Ministros do Supremo Tribunal"
   ],
   "correta": 0,
-  "explicacao": "CF, art. 52, VI: compete privativamente ao Senado fixar, por proposta do Presidente, os limites globais da dívida consolidada da União, dos Estados, do DF e dos Municípios."
+  "explicacao": "CF, art. 52, VI: compete privativamente ao Senado fixar, por proposta do Presidente, os limites globais da dívida consolidada da União, dos Estados, do DF e dos Municípios.",
+  "fundamento": "CF, art. 52, VI"
  },
  {
   "hash": "5655ed3284df042bd689d0349eefb491",
@@ -6856,7 +6915,8 @@
    "agências reguladoras de saúde e transporte, responsáveis por avaliar aprendizagem e financiamento educacional."
   ],
   "correta": 1,
-  "explicacao": "Lei 15.388/2026 (novo PNE), art. 8º, § 1º: o monitoramento e a avaliação contam com o MEC, o CNE, as comissões de educação da Câmara e do Senado e o Fórum Nacional de Educação."
+  "explicacao": "Lei 15.388/2026 (novo PNE), art. 8º, § 1º: o monitoramento e a avaliação contam com o MEC, o CNE, as comissões de educação da Câmara e do Senado e o Fórum Nacional de Educação.",
+  "fundamento": "Lei nº 15.388/2026, art. 8º, § 1º"
  },
  {
   "hash": "673976f1a60b97b5ec30c49b34cc715a",
@@ -6892,7 +6952,8 @@
    "apenas ao final do ensino médio completo"
   ],
   "correta": 2,
-  "explicacao": "LDB, art. 24, II: a classificação pode ser feita por promoção, por transferência ou por avaliação da própria escola, independentemente de escolarização anterior."
+  "explicacao": "LDB, art. 24, II: a classificação pode ser feita por promoção, por transferência ou por avaliação da própria escola, independentemente de escolarização anterior.",
+  "fundamento": "LDB, art. 24, II"
  },
  {
   "hash": "62f735e5c422c34b450e6360a558d30f",
@@ -6916,7 +6977,8 @@
    "somente escolas privadas são obrigadas a manter biblioteca, por disporem de recursos próprios para aquisição."
   ],
   "correta": 3,
-  "explicacao": "Lei 12.244/2010, art. 1º: as instituições de ensino públicas e privadas contam com bibliotecas. A Lei 14.837/2024 criou o Sistema Nacional de Bibliotecas Escolares, que define acervo mínimo com base no número de alunos matriculados (art. 2º-A, III)."
+  "explicacao": "Lei 12.244/2010, art. 1º: as instituições de ensino públicas e privadas contam com bibliotecas. A Lei 14.837/2024 criou o Sistema Nacional de Bibliotecas Escolares, que define acervo mínimo com base no número de alunos matriculados (art. 2º-A, III).",
+  "fundamento": "Lei nº 12.244/2010, art. 1º; Lei nº 14.837/2024"
  },
  {
   "hash": "a1f2f301ff14e193d26ddc0fec31bf34",
@@ -6940,7 +7002,8 @@
    "ciências humanas e sociais aplicadas"
   ],
   "correta": 4,
-  "explicacao": "LDB, art. 35-D, incluído pela Lei 14.945/2024: as áreas são linguagens e suas tecnologias, matemática e suas tecnologias, ciências da natureza e suas tecnologias e ciências humanas e sociais aplicadas."
+  "explicacao": "LDB, art. 35-D, incluído pela Lei 14.945/2024: as áreas são linguagens e suas tecnologias, matemática e suas tecnologias, ciências da natureza e suas tecnologias e ciências humanas e sociais aplicadas.",
+  "fundamento": "LDB, art. 35-D (Lei nº 14.945/2024)"
  },
  {
   "hash": "317d1ceff7dc12785a8d7ba366b608fd",
@@ -6952,7 +7015,8 @@
    "subsequente, destinada a quem já concluiu o ensino médio"
   ],
   "correta": 4,
-  "explicacao": "LDB, art. 36-B, II: a forma subsequente destina-se a quem já concluiu o ensino médio. A integrada e a concomitante são formas articuladas, para quem ainda cursa o ensino médio."
+  "explicacao": "LDB, art. 36-B, II: a forma subsequente destina-se a quem já concluiu o ensino médio. A integrada e a concomitante são formas articuladas, para quem ainda cursa o ensino médio.",
+  "fundamento": "LDB, art. 36-B"
  },
  {
   "hash": "74481ea1c8be0cb3e8b01e8ba796caba",
@@ -6976,7 +7040,8 @@
    "organizações sociais qualificadas, ainda que o repasse decorra de contrato de gestão celebrado com o poder público do ente federativo."
   ],
   "correta": 1,
-  "explicacao": "LRF, art. 28: salvo mediante lei específica, não podem ser usados recursos públicos, inclusive de operações de crédito, para socorrer instituições do Sistema Financeiro Nacional."
+  "explicacao": "LRF, art. 28: salvo mediante lei específica, não podem ser usados recursos públicos, inclusive de operações de crédito, para socorrer instituições do Sistema Financeiro Nacional.",
+  "fundamento": "LRF, art. 28"
  },
  {
   "hash": "0459fce5a42560104e7454a250f8f4ce",
@@ -7168,7 +7233,8 @@
    "somente em anos de censo demográfico, quando o instituto de estatística visita todos os domicílios do país"
   ],
   "correta": 1,
-  "explicacao": "O CadÚnico deve ser atualizado pelo menos a cada 24 meses e sempre que houver mudança na situação da família (Decreto 11.016/2022)."
+  "explicacao": "O CadÚnico deve ser atualizado pelo menos a cada 24 meses e sempre que houver mudança na situação da família (Decreto 11.016/2022).",
+  "fundamento": "Decreto nº 11.016/2022, art. 12"
  },
  {
   "hash": "52b199e89a84fdab5db106847cff8abd",
@@ -7192,7 +7258,8 @@
    "verificar a permanência dos critérios e a fidedignidade das informações declaradas"
   ],
   "correta": 4,
-  "explicacao": "A revisão e a averiguação cadastrais verificam se a família continua atendendo aos critérios e se as informações são fidedignas, com oportunidade de atualização (Decreto 11.016/2022)."
+  "explicacao": "A revisão e a averiguação cadastrais verificam se a família continua atendendo aos critérios e se as informações são fidedignas, com oportunidade de atualização (Decreto 11.016/2022).",
+  "fundamento": "Lei nº 14.601/2023; Decreto nº 11.016/2022, art. 12"
  },
  {
   "hash": "dc2f0587c6ff3bd7d35de45a251157b9",
@@ -7204,7 +7271,8 @@
    "cartão do SUS assistencial, que substitui documentos civis e comprova"
   ],
   "correta": 2,
-  "explicacao": "No CadÚnico, o responsável familiar presta as informações da família, e cada pessoa cadastrada recebe o NIS (Decreto 11.016/2022)."
+  "explicacao": "No CadÚnico, o responsável familiar presta as informações da família, e cada pessoa cadastrada recebe o NIS (Decreto 11.016/2022).",
+  "fundamento": "Decreto nº 11.016/2022, art. 5º, IV"
  },
  {
   "hash": "4e67ceb1927b8fac37fc65e99d442a70",
@@ -7216,7 +7284,8 @@
    "apenas moradores de capitais, pois o Cadastro Único não alcança comunidades rurais"
   ],
   "correta": 3,
-  "explicacao": "O CadÚnico prevê cadastramento diferenciado de grupos populacionais específicos e tradicionais, com busca ativa (Decreto 11.016/2022)."
+  "explicacao": "O CadÚnico prevê cadastramento diferenciado de grupos populacionais específicos e tradicionais, com busca ativa (Decreto 11.016/2022).",
+  "fundamento": "Decreto nº 11.016/2022, arts. 5º, V, e 7º, § 6º"
  },
  {
   "hash": "8d503c7adf424356c32e200600396837",
@@ -7228,7 +7297,8 @@
    "do desenvolvimento de potencialidades e da aquisição de autonomia por meio do trabalho social com famílias realizado no âmbito do PAIF."
   ],
   "correta": 1,
-  "explicacao": "A segurança de sobrevivência ou de renda, prevista na PNAS e na NOB/SUAS, opera por benefícios continuados e eventuais, como o BPC e os benefícios eventuais."
+  "explicacao": "A segurança de sobrevivência ou de renda, prevista na PNAS e na NOB/SUAS, opera por benefícios continuados e eventuais, como o BPC e os benefícios eventuais.",
+  "fundamento": "PNAS e NOB/SUAS"
  },
  {
   "hash": "a2615156ecefef05377f8b20d9f9ac9b",
@@ -7240,7 +7310,8 @@
    "serviços de acolhimento e provisão de necessidades básicas em situações de desabrigo"
   ],
   "correta": 4,
-  "explicacao": "PNAS e NOB/SUAS: as seguranças incluem renda, acolhida e convívio. O acolhimento provisório concretiza a segurança de acolhida; a assistência não se reduz à renda."
+  "explicacao": "PNAS e NOB/SUAS: as seguranças incluem renda, acolhida e convívio. O acolhimento provisório concretiza a segurança de acolhida; a assistência não se reduz à renda.",
+  "fundamento": "PNAS e NOB/SUAS"
  },
  {
   "hash": "320a052a47b7f749cab1e1b0f8246daa",
@@ -7252,7 +7323,8 @@
    "garantir o acesso e a permanência na escola de crianças e adolescentes com deficiência beneficiários do BPC, identificando e superando barreiras que impeçam sua escolarização."
   ],
   "correta": 4,
-  "explicacao": "O BPC na Escola (Portaria Normativa Interministerial 18/2007) busca o acesso e a permanência escolar de crianças e adolescentes com deficiência beneficiários do BPC."
+  "explicacao": "O BPC na Escola (Portaria Normativa Interministerial 18/2007) busca o acesso e a permanência escolar de crianças e adolescentes com deficiência beneficiários do BPC.",
+  "fundamento": "Portaria Normativa Interministerial nº 18/2007 (BPC na Escola)"
  },
  {
   "hash": "31b8743eefad527f5cbd718c88b20110",
@@ -7264,7 +7336,8 @@
    "licenciamento ambiental, vigilância sanitária e defesa do consumidor em relações de consumo de massa"
   ],
   "correta": 1,
-  "explicacao": "São objetivos da assistência social a proteção social, a vigilância socioassistencial e a defesa de direitos (LOAS, art. 2º, I a III)."
+  "explicacao": "São objetivos da assistência social a proteção social, a vigilância socioassistencial e a defesa de direitos (LOAS, art. 2º, I a III).",
+  "fundamento": "LOAS, art. 2º, I a III"
  },
  {
   "hash": "f50c6dc932ed0e44f94ec9fefd871c6b",
@@ -7300,7 +7373,8 @@
    "é compensável com trabalho extraordinário não remunerado posterior"
   ],
   "correta": 0,
-  "explicacao": "Lei 8.112/1990, art. 117, XVI: é proibido utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares."
+  "explicacao": "Lei 8.112/1990, art. 117, XVI: é proibido utilizar pessoal ou recursos materiais da repartição em serviços ou atividades particulares.",
+  "fundamento": "Lei nº 8.112/1990, art. 117, XVI"
  },
  {
   "hash": "d74efe90bc1dbc0c1aeaa08114432a48",
@@ -7312,7 +7386,8 @@
    "aderirem a campanhas internas de vacinação e saúde ocupacional"
   ],
   "correta": 3,
-  "explicacao": "Lei 8.112/1990, art. 117, VII: é proibido coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político."
+  "explicacao": "Lei 8.112/1990, art. 117, VII: é proibido coagir ou aliciar subordinados no sentido de filiarem-se a associação profissional ou sindical, ou a partido político.",
+  "fundamento": "Lei nº 8.112/1990, art. 117, VII"
  },
  {
   "hash": "1d092c538d82edc03624835880985f51",
@@ -7429,7 +7504,8 @@
    "aliança do partido, para a eleição seguinte, com o governo estadual."
   ],
   "correta": 1,
-  "explicacao": "Para o detentor de mandato proporcional, a Lei nº 9.096/1995, art. 22-A, considera justa causa somente a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido na janela de trinta dias anterior ao prazo de filiação. A Constituição admite ainda a anuência do partido (art. 17, § 6º)."
+  "explicacao": "Para o detentor de mandato proporcional, a Lei nº 9.096/1995, art. 22-A, considera justa causa somente a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido na janela de trinta dias anterior ao prazo de filiação. A Constituição admite ainda a anuência do partido (art. 17, § 6º).",
+  "fundamento": "Lei nº 9.096/1995, art. 22-A"
  },
  {
   "hash": "a7e9d6cc2d18f40142e35dc676dc7bb3",
@@ -7441,7 +7517,8 @@
    "a extinção automática do partido político, de pleno direito, por decisão do TSE."
   ],
   "correta": 0,
-  "explicacao": "A desaprovação das contas do partido implica exclusivamente a devolução da importância irregular, acrescida de multa de até 20% (Lei nº 9.096/1995, art. 37). A suspensão de cotas do Fundo Partidário decorre da falta de prestação de contas (art. 37-A)."
+  "explicacao": "A desaprovação das contas do partido implica exclusivamente a devolução da importância irregular, acrescida de multa de até 20% (Lei nº 9.096/1995, art. 37). A suspensão de cotas do Fundo Partidário decorre da falta de prestação de contas (art. 37-A).",
+  "fundamento": "Lei nº 9.096/1995, art. 37"
  },
  {
   "hash": "4adfbf1a98ddf64480977f025d4c2bae",
@@ -7514,6 +7591,1008 @@
   ],
   "correta": 1,
   "explicacao": "A Constituição restringe o auxílio-reclusão aos dependentes do segurado de baixa renda (art. 201, IV). A exigência de regime fechado vem da Lei nº 8.213/1991, art. 80, na redação da Lei nº 13.846/2019."
+ },
+ {
+  "hash": "ef28eb589e5292f8b266decece01beb2",
+  "alternativas": [
+   "defasagens de aprendizagem em leitura e matemática, evasão no ensino médio e desigualdades regionais e raciais de acesso e permanência, exigindo políticas de alfabetização, busca ativa e ensino em tempo integral.",
+   "queda contínua das matrículas no ensino superior privado, concentrada nos cursos a distância, exigindo ampliação do crédito estudantil e expansão das universidades federais.",
+   "excesso de professores com formação específica nas redes municipais, com turmas reduzidas e ociosas, exigindo planos de demissão voluntária e o fechamento de escolas.",
+   "desempenho em leitura e matemática já equivalente à média dos países ricos, restando como desafio a oferta de ensino bilíngue e de disciplinas eletivas no nível médio.",
+   "universalização concluída do ensino médio na idade certa, deslocando a prioridade da política educacional para a pós-graduação e para o financiamento da pesquisa aplicada."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "a953c42e9f3b681ce9258d5a8cd9bc52",
+  "alternativas": [
+   "qualidade e preço da conexão, disponibilidade de dispositivos, letramento digital e acessibilidade para pessoas com deficiência, idosos e populações rurais e tradicionais.",
+   "a transferência a provedores privados de todo o serviço público presencial, com o encerramento gradual do atendimento em balcão nos municípios já cobertos por rede móvel.",
+   "a unificação das operadoras em uma única empresa estatal, com tarifa nacional padronizada e a proibição de provedores regionais de pequeno porte em áreas de baixa renda.",
+   "a fixação de franquias reduzidas de dados para usuários residenciais, com o objetivo de reservar a capacidade das redes para os órgãos públicos e as grandes empresas.",
+   "a substituição do ensino presencial por plataformas em toda a educação básica, por dispensar a formação digital de professores, estudantes e famílias atendidas."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "b4dea4aee38b5c223457c8b581489d63",
+  "alternativas": [
+   "concentrar os recursos na reconstrução após cada evento, com repasses emergenciais e moradias provisórias, por serem os desastres imprevisíveis e impossíveis de mitigar.",
+   "canalizar e cobrir os cursos d'água urbanos, impermeabilizando as margens para escoar as chuvas mais depressa e liberar os terrenos de várzea para novos loteamentos.",
+   "prevenção e preparação, com mapeamento de áreas de risco, sistemas de alerta, obras de drenagem e contenção, planejamento urbano e retirada de famílias de áreas de risco iminente.",
+   "transferir aos próprios moradores a responsabilidade pela gestão do risco, dispensando mapeamento oficial, planos municipais de contingência e sistemas de alerta.",
+   "adiar obras de drenagem até que se confirme a tendência climática por várias décadas, priorizando enquanto isso o seguro privado das propriedades de maior valor."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "075f8f17100bebc741ebbbb681613af4",
+  "alternativas": [
+   "a dispensa de qualquer controle judicial sobre as imagens, já que a identificação automatizada teria precisão superior à do reconhecimento feito por testemunhas.",
+   "a transferência integral da segurança pública a empresas privadas fornecedoras dos sistemas, que passariam a decidir sozinhas sobre abordagens e prisões em flagrante.",
+   "a inaplicabilidade da proteção de dados a imagens captadas em vias públicas, o que permitiria o compartilhamento livre de registros biométricos com terceiros.",
+   "eficácia no combate ao crime, riscos de erros e vieses discriminatórios, proteção de dados pessoais e necessidade de regulação, transparência e controle do uso estatal dessas tecnologias.",
+   "a proibição constitucional expressa de qualquer câmera em espaço público, que tornaria ilícitas as imagens já utilizadas em investigações criminais no país."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "bd54760805ecee721a11bbf47eae7035",
+  "alternativas": [
+   "o endurecimento das penas como medida suficiente, dispensando casas de acolhimento, medidas protetivas e políticas voltadas à independência econômica das vítimas.",
+   "prevenção, proteção das vítimas com medidas protetivas e acolhimento, responsabilização dos agressores, autonomia econômica das mulheres e educação para igualdade de gênero.",
+   "a conciliação obrigatória entre vítima e agressor antes de qualquer registro policial, como forma de preservar o vínculo familiar e reduzir o volume de processos.",
+   "a exigência de representação formal e de testemunhas presenciais para a concessão de medidas protetivas de urgência, a fim de evitar pedidos infundados à Justiça.",
+   "a concentração do atendimento nas delegacias, desarticulando serviços de saúde e assistência social para evitar que a vítima precise repetir o relato dos fatos."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "df405c3406c597080b96053ad79bbeec",
+  "alternativas": [
+   "monoculturas mecanizadas de grãos em áreas recém-abertas, com alta produtividade por hectare e exportação do produto bruto pelos portos da própria região amazônica.",
+   "extração de madeira nobre em larga escala sem plano de manejo, convertendo depois as áreas exploradas em pastagens extensivas para gado de corte, com os lucros concentrados fora da região e sem reposição das espécies retiradas.",
+   "uso sustentável da biodiversidade, como produtos florestais não madeireiros, pesca manejada, agricultura familiar e conhecimento tradicional, mantendo a floresta em pé e repartindo benefícios com comunidades locais.",
+   "grandes projetos de mineração em unidades de proteção integral e terras indígenas, com royalties pagos ao governo federal para compensar a perda da cobertura florestal original e sem participação das populações locais nas decisões.",
+   "isolamento econômico da floresta, com remoção das comunidades tradicionais para centros urbanos e proibição de qualquer coleta, pesca ou cultivo nas áreas mantidas."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "c15fbe24a3fb4eff0a2713edf2023213",
+  "alternativas": [
+   "geração estável de empregos formais e arrecadação municipal elevada, com recuperação espontânea das margens dos rios após o encerramento de cada frente de lavra.",
+   "uso de técnicas certificadas que dispensam mercúrio, com licenciamento ambiental prévio, consulta às comunidades e rastreamento eletrônico de todo o ouro vendido.",
+   "impactos restritos ao solo das áreas escavadas, sem atingir a água, os peixes ou a saúde das populações que vivem rio abaixo das zonas de extração do minério.",
+   "atuação isolada de pequenos garimpeiros sem vínculo com redes de financiamento, transporte aéreo clandestino, comércio de ouro ou outras atividades ilícitas.",
+   "contaminação de rios e peixes por mercúrio, impactos à saúde de comunidades indígenas e ribeirinhas, desmatamento, violência e lavagem do ouro ilegal na cadeia formal de comercialização."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "51cf761ad347d026b6814416490955b4",
+  "alternativas": [
+   "maior risco de obesidade, diabetes, doenças cardiovasculares e outras doenças crônicas não transmissíveis, motivando políticas como rotulagem frontal, tributação e restrição de publicidade infantil.",
+   "melhora do perfil nutricional da população, por serem produtos fortificados com vitaminas, o que leva os guias oficiais a recomendá-los como base da alimentação.",
+   "redução da obesidade infantil, já que as porções padronizadas e os rótulos permitem controlar melhor as calorias do que no preparo caseiro das refeições diárias.",
+   "carências nutricionais típicas de populações rurais, sem relação comprovada com hipertensão, diabetes ou outras condições crônicas observadas nas cidades.",
+   "doenças transmissíveis por contaminação microbiana, motivo pelo qual a resposta recomendada se limita à fiscalização sanitária das fábricas e dos supermercados."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "822b3d2724a862b7d58115ff4eec1094",
+  "alternativas": [
+   "assumir a secretaria permanente da convenção do clima, transferida de Bonn para a Amazônia por decisão das partes, com financiamento integral do orçamento brasileiro.",
+   "assinar um novo tratado que substituiu o Acordo de Paris, encerrando as metas nacionais voluntárias em favor de cotas de emissão definidas pelo país anfitrião.",
+   "criar um tribunal internacional com sede em Belém para julgar países que descumprem metas climáticas, com poder de aplicar sanções comerciais obrigatórias.",
+   "sediar a conferência do clima da ONU na Amazônia, colocando florestas, povos da região e financiamento climático no centro da agenda global",
+   "declarar a Amazônia patrimônio sob gestão internacional compartilhada, com administração das unidades de conservação por um conselho das Nações Unidas."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "1cdb472827b66e36d4ac47015a77f935",
+  "alternativas": [
+   "a criação de uma moeda única para as transações entre os países-membros, administrada por um banco central do grupo instalado na cidade do Rio de Janeiro.",
+   "a substituição do Fundo Monetário Internacional e do Banco Mundial por um fundo do próprio grupo, com cotas de voto divididas igualmente entre os participantes.",
+   "a adoção de tarifa externa comum entre os membros, transformando o fórum em uma união aduaneira com poder de impor sanções comerciais a países de fora do bloco.",
+   "a formação de uma aliança de defesa para proteger rotas marítimas do Atlântico Sul, com comando rotativo e orçamento militar partilhado entre os integrantes.",
+   "o combate à fome e à pobreza, a transição energética e a reforma da governança global, com lançamento de aliança global contra a fome"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "45d7c86d2a3d5a4614094de35fa9209e",
+  "alternativas": [
+   "a constituição de uma aliança militar com cláusula de defesa mútua, destinada a fazer contraponto direto à OTAN sob um comando unificado dos países-membros.",
+   "a adoção imediata de moeda comum e de banco central único, que substituíram as moedas nacionais dos membros nas trocas comerciais e nas reservas cambiais.",
+   "a busca de maior representação de países do Sul Global em fóruns de governança econômica e política",
+   "o abandono coordenado do FMI, do Banco Mundial e da ONU pelos membros fundadores, que passaram a reconhecer unicamente os organismos criados pelo próprio grupo.",
+   "a conversão do grupo em área de livre comércio sem tarifas internas, com tribunal próprio cujas decisões prevalecem sobre a legislação de cada país-membro."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "6862ff86d68ec34c19a7daeceec5fa43",
+  "alternativas": [
+   "metas climáticas definidas por cada país, apresentadas à UNFCCC e sujeitas a transparência e revisão periódica",
+   "metas idênticas para todos os países, calculadas pela secretaria da convenção e impostas com base no volume histórico de emissões de cada região do planeta.",
+   "obrigações assumidas por empresas multinacionais, registradas diretamente na ONU e sem participação dos governos na definição ou na revisão dos compromissos.",
+   "limites de emissão com multas automáticas, aplicadas por um tribunal climático ao país que deixar de cumprir a redução prometida dentro do prazo estipulado.",
+   "compromissos definidos uma única vez, na assinatura do acordo, e que permanecem inalterados até 2050, sem relatórios periódicos nem revisão de ambição."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "e8cd2ff4e5ab14b54c2ae2f9fb84c50e",
+  "alternativas": [
+   "tratar do crescimento econômico como prioridade absoluta, deixando as dimensões social e ambiental para acordos posteriores negociados entre blocos regionais.",
+   "impor obrigações aos países desenvolvidos, que devem financiar o restante, ficando as nações de renda baixa e média dispensadas de perseguir as metas fixadas.",
+   "constituir um tratado vinculante, com sanções econômicas aplicadas pelo Conselho de Segurança aos Estados que não cumprirem as metas dentro do prazo previsto.",
+   "integrar dimensões social, econômica e ambiental do desenvolvimento, com metas a serem perseguidas por todos os países",
+   "concentrar-se na redução de gases de efeito estufa, substituindo os antigos objetivos ligados à pobreza, à saúde, à educação e à igualdade entre os gêneros."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "056fbc2d41600cd8316169f191b91847",
+  "alternativas": [
+   "rejuvenescimento da população, puxado pela retomada da fecundidade nas grandes cidades e pela queda na proporção de pessoas com sessenta anos ou mais de idade.",
+   "crescimento populacional mais lento e envelhecimento progressivo da população, com maior peso dos idosos",
+   "aceleração do crescimento populacional em relação à década anterior, com taxa anual recorde em todas as regiões e pressão maior sobre a oferta de creches.",
+   "redução absoluta do número de habitantes em comparação com 2010, causada sobretudo pela emigração, pela primeira vez desde o início dos censos no país.",
+   "retorno do predomínio rural, com a maior parte dos brasileiros voltando a viver no campo após o avanço do trabalho remoto e a expansão do agronegócio."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "3a4d1c87c2171283e9baa42e5b591fc9",
+  "alternativas": [
+   "extinguir a circulação de papel-moeda no país, que deixou de ser aceito no comércio a partir da implantação obrigatória do sistema pelos bancos participantes.",
+   "criar uma moeda paralela ao real, emitida pelo Banco Central, cuja cotação flutua diariamente e pode ser negociada como investimento por pessoas físicas.",
+   "reduzir custos e tempo das transferências e ampliar o acesso de pessoas e pequenos negócios a pagamentos digitais",
+   "concentrar os pagamentos eletrônicos nos bancos públicos, que passaram a ser os únicos autorizados a manter chaves e a liquidar transferências instantâneas.",
+   "ampliar o uso de boletos e de transferências agendadas em dias úteis, mantendo o horário bancário como limite para a compensação dos valores enviados."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "1cde842489ac29e55f878de32c702362",
+  "alternativas": [
+   "consentimento do cliente, que pode autorizar o uso de seus dados para obter produtos e serviços em outras instituições",
+   "autorização judicial específica para cada instituição receptora, sem a qual nenhuma informação cadastral ou transacional pode circular entre os bancos.",
+   "decisão da instituição de origem, que seleciona os parceiros comerciais aos quais repassará o histórico dos correntistas sem necessidade de aviso prévio.",
+   "registro dos dados em um cadastro público mantido pelo Banco Central, consultável por qualquer empresa interessada em oferecer crédito ao consumidor.",
+   "adesão automática de todo correntista, que somente pode pedir a exclusão após quitar as operações de crédito mantidas com o banco que detém os dados."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "c6ebafa347f43cbe384d274dea8bab63",
+  "alternativas": [
+   "substituição da fibra óptica residencial e das antenas anteriores já no primeiro ano, com o desligamento imediato das redes 3G e 4G em todo o território.",
+   "redução do número de antenas necessárias, porque as frequências altas do novo padrão alcançam distâncias muito maiores e atravessam paredes com facilidade.",
+   "restrição do tráfego a serviços de voz e mensagens nas áreas industriais, reservando a transmissão de dados em alta velocidade para os órgãos do governo.",
+   "maior velocidade e menor latência de conexão, com potencial para indústria, saúde, agro e cidades inteligentes",
+   "criação de uma operadora estatal com exclusividade sobre as novas faixas, que revende capacidade às empresas privadas de telefonia já em funcionamento."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "7377fda69472ba0571719adcc7cc9318",
+  "alternativas": [
+   "ficam estacionários sobre a linha do Equador, a cerca de 36 mil quilômetros, o que permite cobrir todo o território com um único equipamento em órbita.",
+   "dispensam antena e energia no local atendido, pois transmitem o sinal diretamente por cabos submarinos ligados às estações das capitais litorâneas.",
+   "operam fora do alcance da regulação nacional de telecomunicações, o que permite instalar o serviço sem homologação de equipamento ou autorização de uso.",
+   "oferecem conexão à internet onde a infraestrutura terrestre é escassa, com latência menor que a dos satélites geoestacionários tradicionais",
+   "têm cada unidade visível de forma permanente no mesmo ponto do céu, o que elimina a necessidade de formar constelações ou de repor satélites antigos."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "c16c2ef335cf4aca8f16de7c74f26f86",
+  "alternativas": [
+   "aumento persistente do número de filhos por mulher nas faixas de menor renda, que mantém a base da pirâmide etária alargada e a população muito jovem.",
+   "queda da expectativa de vida desde os anos 1990, compensada pelo crescimento da natalidade, o que reduz o peso dos idosos sobre os sistemas públicos.",
+   "crescimento populacional explosivo, com taxas de natalidade e mortalidade elevadas, típico da primeira fase do processo descrito pelos demógrafos.",
+   "estabilidade da estrutura etária desde 1980, com a mesma proporção entre crianças, adultos e idosos registrada nos sucessivos censos demográficos.",
+   "queda da fecundidade abaixo do nível de reposição e aumento da expectativa de vida, pressionando previdência e saúde"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "b64a4512bcfb58f9aec69dc9561288e9",
+  "alternativas": [
+   "o fim da necessidade de combater o mosquito, porque a imunização interrompe a transmissão do vírus assim que o primeiro grupo etário recebe as doses.",
+   "a vacinação imediata de toda a população, de todas as idades, em campanha de dose única repetida anualmente antes do início do período de chuvas.",
+   "a adoção de um medicamento antiviral distribuído nos postos, capaz de curar a infecção, em substituição à hidratação e ao acompanhamento clínico.",
+   "a introdução, de forma gradual e priorizada, de imunizante contra a dengue na rede pública, ao lado do combate ao mosquito transmissor",
+   "a restrição do imunizante à rede privada, ficando o SUS responsável pela notificação dos casos e pelo atendimento dos pacientes com sinais de alarme."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "95cbf7bc93c8bcfddce31a9de2dc1255",
+  "alternativas": [
+   "tratar lesões malignas avançadas já diagnosticadas, reduzindo a necessidade de quimioterapia, radioterapia ou cirurgia nas pacientes em acompanhamento.",
+   "substituir o exame preventivo do colo do útero, que deixa de ser indicado para as mulheres que completaram o esquema vacinal na adolescência.",
+   "proteger contra o HIV e as hepatites virais em uma única aplicação, dispensando o uso de preservativo entre os adolescentes e jovens imunizados.",
+   "reduzir a mortalidade por câncer de próstata em idosos, grupo prioritário escolhido para receber as doses nas campanhas anuais de imunização do país.",
+   "prevenir infecções pelo papilomavírus humano e reduzir, no longo prazo, cânceres associados, como o de colo do útero"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "701859b95a620466f6c7d96dec7800a3",
+  "alternativas": [
+   "foram erradicadas há décadas e por isso deixaram de constar das ações de vigilância, das notificações obrigatórias e dos programas de controle.",
+   "afetam sobretudo populações pobres e historicamente recebem menos investimento em pesquisa, diagnóstico e tratamento",
+   "atingem principalmente viajantes de alta renda, o que concentra a pesquisa em vacinas de elevado custo e deixa de lado o tratamento hospitalar.",
+   "têm transmissão sem qualquer ligação com moradia, saneamento, renda ou acesso a serviços, atingindo igualmente todas as camadas da sociedade.",
+   "possuem causa genética desconhecida, razão pela qual os laboratórios não conseguem desenvolver exames de diagnóstico ou esquemas de tratamento."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "f9b8374c59e077dd49a10b3afee86336",
+  "alternativas": [
+   "é permitido somente entre profissionais, para troca de segundas opiniões, sendo proibida qualquer consulta direta com o paciente à distância.",
+   "dispensa o prontuário e o consentimento, por se tratar de orientação informal que não gera responsabilidade ética para o profissional de saúde.",
+   "substitui obrigatoriamente a consulta presencial nas unidades básicas, cabendo ao paciente justificar o pedido de atendimento em consultório.",
+   "é modalidade legítima de prestação de serviços de saúde, com registro, consentimento e responsabilidade profissional, sem substituir todo atendimento presencial",
+   "ficou restrito aos planos privados e ao período da emergência sanitária, deixando de ser admitido no SUS após o encerramento daquele estado."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "11c3d92dc00b6a489f34f2cba8d75d70",
+  "alternativas": [
+   "reduzir o currículo a português e matemática, ampliando a carga dessas disciplinas e retirando artes, esporte e projetos da jornada escolar.",
+   "substituir parte das aulas por estágio remunerado obrigatório em empresas, a partir dos anos iniciais do ensino fundamental, no contraturno.",
+   "ampliar o tempo de permanência e as oportunidades de aprendizagem dos estudantes, com atividades além do turno regular",
+   "transferir às famílias as atividades do turno complementar, que passam a ser realizadas em casa e registradas como presença pela própria escola.",
+   "concentrar os alunos de melhor desempenho em unidades seletivas, com ingresso por prova, deixando a rede regular com jornada reduzida."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "bc816071f4adc484e906750d956da78b",
+  "alternativas": [
+   "extinguir a formação geral básica e distribuir toda a carga horária em itinerários escolhidos livremente pelo estudante desde o primeiro ano.",
+   "manter sem alteração o modelo de 2017, inclusive o limite reduzido para as disciplinas comuns e a ampla liberdade de oferta a distância.",
+   "ampliar a carga horária da formação geral básica e reorganizar os itinerários formativos, após críticas ao modelo anterior",
+   "transferir o ensino médio para a União, que passou a administrar as escolas estaduais e a definir um currículo único para todo o país.",
+   "tornar o ensino médio etapa optativa, permitindo o ingresso na universidade a quem concluiu o ensino fundamental e prestou exame nacional."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b09479c42e8aafa960e5f63ef3e47b97",
+  "alternativas": [
+   "conceder bolsa integral em faculdades privadas a egressos de escolas públicas, mediante a nota obtida no exame nacional ao fim do ensino médio.",
+   "substituir o Bolsa Família para as famílias com filhos no ensino médio, convertendo a transferência de renda em crédito para material escolar.",
+   "remunerar estudantes que trabalhem meio período em empresas conveniadas, com registro em carteira e jornada compatível com o turno escolar.",
+   "oferecer empréstimo estudantil reembolsável após a conclusão do curso, para custear transporte e alimentação durante os três anos do ensino médio.",
+   "estimular a permanência e a conclusão do ensino médio por estudantes de baixa renda, mediante incentivo financeiro-educacional"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "a5edf994d18819658a05c081c6b3c907",
+  "alternativas": [
+   "a aprovação nele é condição para receber o certificado de conclusão da graduação e para requerer registro profissional nos conselhos de classe.",
+   "cada universidade federal está obrigada a realizar prova própria, usando a nota do exame apenas como critério final de desempate entre candidatos.",
+   "suas notas são usadas em processos como Sisu e ProUni, ampliando a mobilidade de candidatos entre instituições e estados",
+   "as vagas são distribuídas conforme a região de residência, sendo vedado ao candidato disputar curso ofertado em estado diferente do seu.",
+   "a nota vale apenas no ano de conclusão do ensino médio e somente para instituições privadas, que não participam dos programas federais."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "a7177cdf6c0bba2fe2fad7e7daac518e",
+  "alternativas": [
+   "um imposto único federal sobre movimentação financeira, que substitui todos os tributos sobre consumo, renda, folha de salários e patrimônio.",
+   "um IVA dual, formado pela CBS federal e pelo IBS de estados e municípios, substituindo gradualmente tributos como PIS, Cofins, ICMS e ISS",
+   "a manutenção de PIS, Cofins, ICMS e ISS, com alíquotas unificadas por resolução do Senado e cobrança concentrada no estado de origem.",
+   "um imposto sobre vendas a varejo de competência dos municípios, com cumulatividade em cascata e alíquota livre fixada por cada prefeitura.",
+   "a federalização de ICMS e ISS em um só tributo arrecadado pela União, sem participação de estados e municípios na gestão ou na receita."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "3c97378c8e51292af41f81c5b1406680",
+  "alternativas": [
+   "todos os bens e serviços de consumo, com alíquota adicional uniforme destinada a compensar a perda de arrecadação durante o período de transição.",
+   "bens e serviços prejudiciais à saúde ou ao meio ambiente, com função também extrafiscal de desestimular seu consumo",
+   "os gêneros da cesta básica e os medicamentos de uso contínuo, com alíquota reduzida e finalidade exclusiva de financiar a seguridade social.",
+   "a renda das pessoas físicas de maior patrimônio, como adicional progressivo do imposto de renda, sem relação com o consumo de produtos.",
+   "as exportações de minérios e produtos agrícolas, com o objetivo de estimular a industrialização e de ampliar a oferta no mercado interno."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "b5e0d8e69f26c501039186722e2a63a4",
+  "alternativas": [
+   "conceder desconto de tributos a grandes varejistas que comprovarem repasse ao preço, sem devolução direta de valores às famílias consumidoras.",
+   "devolver parte dos tributos sobre o consumo a famílias de baixa renda, reduzindo a regressividade do sistema",
+   "restituir a todos os contribuintes, na mesma proporção, o imposto pago sobre o consumo, independentemente da renda ou de inscrição em cadastro.",
+   "oferecer pontos em programas de fidelidade a quem pedir nota fiscal, trocáveis por produtos nas lojas participantes credenciadas pelo fisco.",
+   "abater do imposto de renda das empresas parte dos salários pagos a trabalhadores de baixa renda, como estímulo à contratação formal no país."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "e6046be181fe20bc3f6340e4466ede47",
+  "alternativas": [
+   "seus dirigentes têm mandatos fixos e a instituição define a política monetária para cumprir a meta de inflação, sem subordinação direta ao governo",
+   "a instituição passou a ter orçamento monetário aprovado pelo Congresso a cada ano, que também fixa a taxa básica de juros por meio de decreto legislativo.",
+   "seus dirigentes podem ser exonerados a qualquer tempo por ato do presidente da República, desde que ouvido previamente o Ministério da Fazenda.",
+   "o Banco Central tornou-se empresa privada, controlada pelas instituições financeiras, que elegem a diretoria e definem a meta de inflação do país.",
+   "a instituição deixou de cumprir meta de inflação e passou a escolher livremente seus objetivos, sem prestar contas ao Senado ou à sociedade."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "4274ef7ab9333446e59a60295667db96",
+  "alternativas": [
+   "a variação da arrecadação federal do ano anterior, concedendo reajuste nulo sempre que houver déficit nas contas públicas do exercício.",
+   "o crescimento real do PIB de anos anteriores, buscando ganho real do piso nacional",
+   "a média dos acordos coletivos das categorias industriais, negociada anualmente entre centrais sindicais e confederações patronais.",
+   "a taxa básica de juros fixada pelo Banco Central, de modo que o piso acompanhe a remuneração das aplicações financeiras de baixo risco.",
+   "o custo da cesta básica calculado por capital, o que resulta em valores de salário mínimo nacional diferentes para cada estado da federação."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "123214279ca2b99e052178fe8e470d02",
+  "alternativas": [
+   "o perdão integral das dívidas bancárias de qualquer valor, com quitação pelo Tesouro Nacional diretamente às instituições financeiras credoras.",
+   "a oferta de crédito novo e sem análise de risco a consumidores negativados, mantendo inalterados os débitos antigos registrados nos cadastros.",
+   "a renegociação da dívida externa do país e dos estados com organismos multilaterais, mediante alongamento de prazos e redução dos juros.",
+   "a renegociação de dívidas de pessoas físicas inadimplentes, com descontos e condições facilitadas de pagamento",
+   "o parcelamento de tributos federais atrasados de grandes empresas, com anistia de multas para quem aderisse dentro do prazo de inscrição."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "2101aa4755a676f4968970952d3c4784",
+  "alternativas": [
+   "o financiamento de imóveis de luxo e de segunda residência, com recursos do FGTS e juros reduzidos para famílias de qualquer faixa de renda.",
+   "o subsídio à aquisição de moradia por famílias de baixa renda, com faixas de renda e condições diferenciadas de financiamento",
+   "a distribuição de lotes sem infraestrutura, cabendo às famílias construir por conta própria, sem subsídio, financiamento ou assistência técnica.",
+   "o aluguel social permanente como modalidade exclusiva, com o encerramento das linhas destinadas à compra ou à construção da casa própria.",
+   "a concessão de crédito sem subsídio e com juros de mercado, deixando de diferenciar as condições conforme a renda das famílias atendidas."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "3371339e8c92fd094a1ec40b1598a1e1",
+  "alternativas": [
+   "reunir investimentos custeados integralmente pelo Tesouro, vedada a participação de concessões, parcerias público-privadas e bancos públicos.",
+   "suspender obras paralisadas de gestões anteriores e redirecionar os recursos ao pagamento da dívida pública, como medida de ajuste fiscal.",
+   "concentrar recursos em estádios, arenas e equipamentos para grandes eventos esportivos, deixando transporte e saneamento a cargo dos municípios.",
+   "reunir investimentos públicos e privados em infraestrutura, com eixos como transporte, energia, saneamento e inclusão digital",
+   "transferir aos estados a totalidade dos recursos federais de investimento, sem carteira de projetos, eixos temáticos ou acompanhamento da União."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "f0144f1769ec3937d97b033a969dac05",
+  "alternativas": [
+   "o predomínio das ferrovias no transporte de cargas, que deixa as rodovias ociosas e encarece a distribuição de produtos nos centros urbanos.",
+   "o uso excessivo das hidrovias, que respondem pela maior parte das cargas e ficam paralisadas durante os períodos de cheia dos grandes rios.",
+   "a concentração das cargas no modal aéreo, de alto custo, por falta de regulamentação para caminhões em viagens interestaduais de longa distância.",
+   "a forte dependência do modal rodoviário para cargas de longa distância, com custos e emissões elevados, motivando expansão de ferrovias e hidrovias",
+   "o equilíbrio já alcançado entre os modais, restando como principal problema a ociosidade das malhas ferroviária e hidroviária recém-ampliadas."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "3b4f380644c2eb9ca1c5cec0aca18ee9",
+  "alternativas": [
+   "facilitar o afretamento de embarcações e ampliar a oferta de transporte marítimo entre portos brasileiros",
+   "reservar a navegação entre portos nacionais a embarcações construídas no país, vedando o afretamento de navios estrangeiros em qualquer hipótese.",
+   "criar uma companhia estatal de navegação com exclusividade sobre o transporte de contêineres entre os portos do litoral e os das vias fluviais.",
+   "elevar as taxas portuárias da cabotagem para financiar a duplicação de rodovias litorâneas paralelas às principais rotas marítimas do país.",
+   "liberar o transporte costeiro de qualquer autorização, registro ou fiscalização da agência reguladora, inclusive quanto às normas de segurança."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d72e925b3896ab06d22de645cef975a6",
+  "alternativas": [
+   "a restrição do financiamento aos grandes exportadores, com o encerramento das linhas voltadas à agricultura familiar e aos médios produtores.",
+   "a exigência de abertura de novas áreas de vegetação nativa como garantia de aumento da produção financiada no ciclo agrícola seguinte.",
+   "a substituição integral do crédito subsidiado por empréstimos a juros de mercado, sem diferenciação conforme o porte ou a prática adotada.",
+   "o fim do apoio ao seguro rural e à armazenagem, concentrando os recursos na compra de máquinas importadas e de defensivos químicos.",
+   "incentivos a práticas sustentáveis, como recuperação de pastagens e sistemas integrados, ao lado do financiamento tradicional da produção"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "b3f0e408921fa79d049ec5cb3e5380cb",
+  "alternativas": [
+   "dar segurança jurídica à produção e ao uso de insumos biológicos, inclusive para produção própria do agricultor, com regras de registro e fiscalização",
+   "restringir o uso de agentes biológicos a institutos públicos de pesquisa, proibindo a comercialização e a aplicação em lavouras comerciais.",
+   "equiparar os bioinsumos aos agrotóxicos químicos em todas as exigências, inclusive vedando que o agricultor produza para consumo próprio.",
+   "liberar a venda desses produtos sem registro, controle de qualidade ou fiscalização, por serem considerados naturais e isentos de risco.",
+   "conceder a empresas detentoras de patentes a exclusividade da produção, com cobrança de royalties sobre microrganismos nativos do país."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "507bb3e3b90b8082e36530cbf78b8dfa",
+  "alternativas": [
+   "o monitoramento por satélite, a fiscalização e o ordenamento territorial para prevenir e controlar o desmatamento",
+   "o estímulo à ocupação produtiva de florestas públicas não destinadas, com regularização de áreas abertas recentemente por grandes posseiros.",
+   "a substituição da fiscalização de campo por autodeclaração anual dos proprietários, sem uso de imagens de satélite ou de embargos de áreas.",
+   "a transferência integral da política florestal aos municípios, com o encerramento das operações do Ibama e do ICMBio no bioma amazônico.",
+   "o asfaltamento prioritário de rodovias em áreas preservadas como principal instrumento para levar o Estado e reduzir a derrubada ilegal."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "814ff537441b3669808f986912dc2ed5",
+  "alternativas": [
+   "converter as áreas em propriedade privada individual das famílias indígenas, que podem vendê-las ou arrendá-las a terceiros após o registro.",
+   "criar os direitos dos povos sobre a terra a partir do ato de homologação, sem efeito sobre a ocupação tradicional anterior ao procedimento.",
+   "reconhecer e proteger os direitos originários dos povos indígenas sobre as terras que tradicionalmente ocupam",
+   "transferir o domínio das terras aos estados, que autorizam o uso dos recursos naturais e definem o período de permanência das comunidades.",
+   "reservar temporariamente glebas para a futura integração dos indígenas à sociedade nacional, após a qual a área retorna ao mercado de terras."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "17576ecb66a44bfb74f9cdb4989a174c",
+  "alternativas": [
+   "no reconhecimento constitucional da propriedade definitiva das terras que ocupam, com emissão de título pelo Estado",
+   "na concessão de uso por prazo determinado, renovável a critério do município, sem emissão de título de domínio em favor das comunidades.",
+   "na compra das áreas pelas próprias comunidades, com financiamento bancário comum, cabendo ao Estado apenas registrar o contrato firmado.",
+   "na usucapião individual de cada morador, que exige processo judicial separado e não admite título coletivo em nome da associação local.",
+   "em programa assistencial de moradia urbana, que substitui o território tradicional por unidades habitacionais construídas pelo poder público."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "b6e0d2a021f3a85e12b2c99b6ab49247",
+  "alternativas": [
+   "catalisador essencial do refino de petróleo, do qual depende a produção de gasolina e diesel de baixo teor de enxofre em larga escala.",
+   "principal matéria-prima dos fertilizantes potássicos, sem a qual a produção de grãos em solos tropicais se tornaria economicamente inviável.",
+   "combustível dos reatores nucleares de nova geração, em substituição ao urânio enriquecido utilizado nas usinas atualmente em operação.",
+   "material estrutural das pás de turbinas eólicas e das barragens, por sua elevada resistência mecânica e pelo baixo custo de extração.",
+   "baterias recarregáveis usadas em veículos elétricos e armazenamento de energia"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "57cac52492544913378421dcab8a36d3",
+  "alternativas": [
+   "a construção de grandes usinas hidrelétricas com reservatório, por meio de leilões federais de concessão com contratos de longo prazo.",
+   "a venda obrigatória de toda a energia produzida em telhados a uma empresa estatal, sem qualquer compensação na conta do consumidor.",
+   "a proibição de conectar painéis residenciais à rede de distribuição, admitindo-se a geração própria somente em sistemas isolados com baterias.",
+   "a isenção permanente de todos os encargos e tarifas de uso da rede para qualquer usina solar, independentemente do porte ou da data.",
+   "a micro e minigeração de energia por consumidores, como painéis solares em telhados, e a compensação de excedentes injetados na rede"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "763409701344cfe7cc3fcb9456fb5ce2",
+  "alternativas": [
+   "proibir a instalação de aerogeradores na plataforma continental, restringindo a geração eólica aos parques já instalados em terra firme.",
+   "disciplinar a geração de energia a partir de ventos no mar, em áreas sob jurisdição brasileira, com regras de outorga e uso do espaço marinho",
+   "regulamentar a exploração de petróleo em águas profundas, com partilha da produção e destinação dos royalties a fontes renováveis.",
+   "transferir aos estados litorâneos a titularidade do mar territorial, para que outorguem livremente as áreas a empresas de geração.",
+   "criar uma empresa estatal com monopólio sobre parques eólicos marítimos, dispensados estudos de impacto e consulta a outros usuários."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "b7921fa0685143c7fd610391d9bd88c5",
+  "alternativas": [
+   "a retirada gradual da mistura obrigatória de etanol na gasolina e de biodiesel no diesel, em favor de combustíveis fósseis importados.",
+   "biocombustíveis avançados, como o combustível sustentável de aviação (SAF), o diesel verde e o biometano, com metas de mistura e programas setoriais",
+   "a proibição da venda de veículos a combustão a partir de prazo fixado, com substituição obrigatória de toda a frota por modelos elétricos.",
+   "o subsídio permanente ao querosene de aviação e ao óleo diesel de origem fóssil, com dispensa de metas de redução de emissões no setor.",
+   "a concentração da produção de biocombustíveis em empresa estatal, com exclusividade sobre etanol, biodiesel, biogás e hidrogênio."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "aa30053b9dfefc2f2eff58f15f96acd5",
+  "alternativas": [
+   "elevar o imposto de importação sobre peças como único instrumento, sem exigências ou incentivos ligados a emissões, pesquisa ou reciclagem.",
+   "subsidiar a compra de carros populares movidos a combustíveis fósseis, com redução das exigências de consumo, segurança e emissões.",
+   "estimular eficiência energética, descarbonização e inovação na indústria automotiva brasileira",
+   "encerrar os benefícios à indústria automotiva instalada no país e abrir o mercado sem qualquer contrapartida em investimento ou inovação.",
+   "financiar exclusivamente veículos elétricos importados, excluindo dos incentivos os modelos híbridos e os abastecidos com biocombustíveis."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "3a458b65f6d279488c4a191e1fc06dda",
+  "alternativas": [
+   "extinguir até 2024 todas as companhias estaduais de saneamento, transferindo os serviços diretamente aos municípios, sem licitação.",
+   "alcançar até 2050 a cobertura de água nas capitais, deixando a coleta e o tratamento de esgoto sem prazo ou percentual definido.",
+   "garantir até 2040 o fornecimento gratuito de água e esgoto a todos os domicílios, com custeio integral pelo orçamento da União.",
+   "universalizar até 2028 a coleta de resíduos sólidos, mantendo facultativas as metas de água potável e de esgotamento sanitário.",
+   "atender, até 2033, parcela majoritária da população com água potável e coleta e tratamento de esgoto"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "f63d420b90bdf2efba175474f7453545",
+  "alternativas": [
+   "responsabilidade pela coleta e destinação adequada de produtos e embalagens após o uso pelo consumidor",
+   "o direito de repassar ao consumidor o dever de dar destino final às embalagens, sem obrigação de estruturar pontos ou sistemas de coleta.",
+   "a obrigação de fabricar todos os produtos com material reciclado, ficando a coleta após o consumo a cargo exclusivo das prefeituras.",
+   "o pagamento de uma taxa única à União, que quita a responsabilidade pelo descarte e dispensa qualquer sistema próprio de retorno.",
+   "o dever de enviar a aterros sanitários os itens devolvidos, vedadas a reutilização e a reciclagem dos materiais recolhidos nas lojas."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "077ff4a5d1b41a31cca2c5b81edc5fd9",
+  "alternativas": [
+   "maior transparência das abordagens, produção de prova e potencial redução de abusos e de falsas acusações contra agentes",
+   "a possibilidade de o policial decidir o que gravar e apagar ao fim do turno, o que preserva a privacidade e dispensa custódia das imagens.",
+   "a substituição de testemunhas, perícias e outros meios de prova pela filmagem, que passaria a ter valor absoluto no processo penal.",
+   "a redução dos custos da segurança pública, já que o equipamento dispensa armazenamento, gestão de dados e treinamento das equipes.",
+   "o fim do controle externo pelo Ministério Público, pois a gravação automática tornaria desnecessária a apuração de eventuais abusos."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "ce4979ee66067e9fdaadd31ad266aa4f",
+  "alternativas": [
+   "a transformação do feminicídio em causa de diminuição de pena quando houver relação afetiva entre o autor e a vítima do crime.",
+   "a autonomização do feminicídio como crime próprio e o agravamento de sua pena, reforçando a proteção às mulheres",
+   "a manutenção do feminicídio como qualificadora do homicídio, com redução da pena máxima e ampliação das hipóteses de fiança.",
+   "a extensão do tipo a qualquer homicídio de vítima mulher, ainda que sem relação com violência doméstica, menosprezo ou discriminação.",
+   "o deslocamento do julgamento desses crimes do Tribunal do Júri para o juiz singular dos juizados de violência doméstica e familiar."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "011489cf7072646dff9531cec8253863",
+  "alternativas": [
+   "criar juizados especiais que resolvem agressões contra crianças por meio de acordo entre os pais, sem instauração de processo criminal.",
+   "permitir a aplicação de penas de cesta básica aos autores de violência doméstica contra crianças e adolescentes, em substituição à prisão.",
+   "prever medidas protetivas de urgência e mecanismos de prevenção e enfrentamento da violência doméstica e familiar contra esse público",
+   "condicionar qualquer medida de proteção à representação assinada pela própria vítima, vedada a iniciativa do Conselho Tutelar ou do MP.",
+   "restringir o dever de denunciar aos profissionais de saúde, eximindo vizinhos, familiares e professores que tenham conhecimento dos fatos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "36c35c29b7475b41257c8b4d804bc126",
+  "alternativas": [
+   "valorização institucional das pessoas mais velhas, com prioridade em contratações e reserva de cargos de chefia por tempo de experiência.",
+   "declínio cognitivo progressivo que surge após os sessenta anos e compromete a memória, a autonomia e a capacidade civil da pessoa idosa.",
+   "preconceito e discriminação baseados na idade, que afetam sobretudo pessoas idosas no trabalho, na saúde e na vida social",
+   "dependência econômica dos jovens em relação à renda dos avós, fenômeno ligado ao desemprego e à permanência prolongada na casa da família.",
+   "processo demográfico de aumento da proporção de idosos na população, decorrente da queda da natalidade e do ganho de expectativa de vida."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "88df85b26ea367537e9864e8473f63f9",
+  "alternativas": [
+   "o banimento de qualquer ferramenta de inteligência artificial nas campanhas, inclusive em tarefas internas de organização e de redação.",
+   "a liberação de deepfakes de adversários, desde que veiculados fora do horário eleitoral gratuito e pagos pelo próprio candidato autor.",
+   "identificação de conteúdo sintético gerado por IA na propaganda e vedação de deepfakes para prejudicar candidaturas",
+   "o registro prévio de cada peça na Justiça Eleitoral, que autoriza ou veta a publicação depois de examinar o teor político da mensagem.",
+   "a responsabilização restrita ao programador da ferramenta, ficando candidatos, partidos e plataformas isentos pelo conteúdo divulgado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "589e391ee8bbd410f542018c8070537a",
+  "alternativas": [
+   "devolver o esgoto bruto aos rios para que a diluição natural o torne novamente próprio ao consumo nos municípios localizados a jusante.",
+   "captar água de aquíferos profundos ainda não explorados, como reserva emergencial para abastecimento durante períodos de estiagem.",
+   "retirar o sal da água do mar por membranas, a fim de ampliar a oferta de água potável nas cidades litorâneas de clima mais seco.",
+   "armazenar em reservatórios a água das chuvas coletada em telhados, sem qualquer relação com efluentes domésticos ou industriais.",
+   "aproveitar efluentes tratados para fins como irrigação, indústria e limpeza urbana, reduzindo a pressão sobre mananciais de água potável"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1bee40ceea90a9658f1256661807e2ee",
+  "alternativas": [
+   "dispensa infraestrutura de recarga e reforço da rede elétrica, pois os veículos se abastecem sozinhos com a energia das frenagens.",
+   "tem custo de aquisição menor que o dos ônibus a diesel, o que permite renovar toda a frota sem investimento público ou financiamento.",
+   "elimina o congestionamento nas grandes cidades, já que cada veículo elétrico ocupa menos espaço viário que o modelo convencional.",
+   "garante emissão zero em toda a cadeia, inclusive na fabricação das baterias e na geração da eletricidade consumida durante a operação.",
+   "reduz emissões locais de poluentes e ruído e pode diminuir custos operacionais, embora exija investimento em veículos e recarga"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "aea8a84aaef7ae58166c9b93081ac6dd",
+  "alternativas": [
+   "a ampliação de leitos em hospitais psiquiátricos fechados, com internação prolongada como porta de entrada preferencial do tratamento.",
+   "a internação involuntária a pedido de qualquer familiar, dispensados o laudo médico e a comunicação ao Ministério Público no prazo legal.",
+   "a transferência integral do cuidado às famílias, com o fechamento dos serviços públicos de atenção e o fim do acompanhamento profissional.",
+   "o tratamento em liberdade e em serviços comunitários, como os CAPS, com internação como recurso excepcional e direitos garantidos ao paciente",
+   "o tratamento em instituições asilares afastadas das cidades, para preservar o convívio comunitário e a segurança dos demais moradores."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "6c37b5e1eeae516ad141b33ec3ee4dc9",
+  "alternativas": [
+   "reforma a vapor do gás natural, com liberação do dióxido de carbono na atmosfera e uso do gás resultante em refinarias e indústrias.",
+   "gaseificação do carvão mineral em altas temperaturas, com captura parcial do carbono emitido e armazenamento em reservatórios geológicos.",
+   "extração de jazidas subterrâneas de hidrogênio puro, por poços semelhantes aos do petróleo, seguida de compressão e transporte em dutos.",
+   "fermentação do caldo de cana em dornas industriais, nos mesmos moldes do etanol, com separação posterior do hidrogênio por destilação.",
+   "eletrólise da água utilizando eletricidade de fontes renováveis, sem emissão direta de carbono no processo."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "ea29a703f0e7303c3ba1e40348197808",
+  "alternativas": [
+   "substituir a floresta por monoculturas de alto rendimento, para exportar grãos e fibras e financiar com a receita a conservação em outros biomas.",
+   "vedar toda atividade econômica no bioma, inclusive o extrativismo de povos indígenas e ribeirinhos, mantendo a floresta sem presença humana.",
+   "gerar renda a partir de produtos e serviços da floresta em pé, como castanha, açaí e óleos, conciliando conservação e desenvolvimento local.",
+   "ampliar a retirada de madeira nobre sem plano de manejo, por ser a fonte de retorno mais rápido para a arrecadação dos municípios da região.",
+   "transferir a população do interior para as capitais, concentrando ali a indústria e deixando a floresta como reserva para exploração futura."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "40f17d079fa3dd020de5bc3ff6506cb9",
+  "alternativas": [
+   "mantém a maior parte de sua cobertura original, por se situar em áreas pouco povoadas e distantes dos principais centros econômicos do país.",
+   "ocorre em uma faixa restrita ao litoral do Nordeste, sem presença nas regiões Sul e Sudeste nem em áreas do interior do território nacional.",
+   "restam apenas frações de sua cobertura original, concentradas sobretudo em áreas serranas, e sua restauração é estratégica para água e biodiversidade.",
+   "é formada por campos abertos e vegetação rasteira de clima seco, sem florestas densas, epífitas ou elevado número de espécies endêmicas.",
+   "recobre a bacia do rio Amazonas, sendo o maior bioma do país em extensão e o principal responsável pelos chamados rios voadores da região."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "728a0f0310be378a973f10f0ac4fc071",
+  "alternativas": [
+   "a atividade é feita com anzol e linha por comunidades tradicionais, independentemente do volume capturado ou do estado dos estoques.",
+   "a frota respeita o período de defeso e o tamanho mínimo, retirando das águas um volume inferior ao que as espécies conseguem repor.",
+   "a produção da aquicultura em cativeiro ultrapassa a da pesca extrativa, reduzindo o interesse comercial pelos peixes de ambiente natural.",
+   "o consumo interno de pescado cresce mais que a importação, o que eleva os preços sem alterar o tamanho das populações nos rios e mares.",
+   "a captura de pescado supera a capacidade de reposição natural dos estoques, levando ao declínio das populações de peixes."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "cbccd2335203e29e9186692c62fe6cff",
+  "alternativas": [
+   "a manutenção dos lixões municipais como destinação definitiva, desde que distantes das áreas urbanas e dos mananciais de abastecimento.",
+   "a extinção dos lixões a céu aberto, com destinação dos rejeitos a aterros sanitários e incentivo à coleta seletiva e à reciclagem.",
+   "a incineração obrigatória de todo resíduo domiciliar, sem etapa prévia de separação, reutilização ou reciclagem dos materiais recolhidos.",
+   "a importação de rejeitos perigosos para abastecer a indústria de reciclagem e reduzir a ociosidade dos aterros já licenciados no país.",
+   "a atribuição aos catadores da responsabilidade legal pelo destino final, eximindo o poder público, os fabricantes e os consumidores."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "24f626be9b0763229874baff7ddfa207",
+  "alternativas": [
+   "essas áreas concentram os imóveis mais valorizados, onde a alta densidade de edifícios de luxo sobrecarrega a drenagem e a encosta.",
+   "a vegetação original removida não exerce influência sobre a estabilidade do solo, de modo que o risco decorre unicamente do tipo de rocha.",
+   "as margens de rios são naturalmente protegidas contra cheias, e o perigo surge apenas quando há barragens rompidas nas proximidades.",
+   "o poder público costuma dotar esses locais de infraestrutura completa, o que atrai mais moradores e aumenta o peso sobre o terreno.",
+   "expõe famílias de baixa renda a deslizamentos e enchentes, agravados por chuvas intensas e pela falta de infraestrutura."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "6ef619316819924d549fb256666fae54",
+  "alternativas": [
+   "preocupação com a falta futura de dinheiro para comprar comida, sem redução atual da quantidade ou da qualidade dos alimentos consumidos.",
+   "queda na qualidade da dieta dos adultos, com preservação da quantidade habitual de comida para todos os moradores do mesmo domicílio.",
+   "excesso de consumo calórico com ganho de peso, decorrente da preferência por produtos industrializados de baixo valor nutricional.",
+   "redução quantitativa de alimentos e experiência de fome entre adultos e, nos casos mais severos, também entre crianças do domicílio.",
+   "dificuldade de acesso a feiras e mercados próximos, ainda que a família tenha renda para adquirir alimentos em quantidade suficiente."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "d85aba0113ae6edb7874a87fb7c6b7e3",
+  "alternativas": [
+   "são formulações industriais com excesso de açúcar, sal, gorduras e aditivos, associadas a obesidade e doenças crônicas.",
+   "passam por processos simples, como secagem, moagem ou pasteurização, que retiram das matérias-primas quase todos os nutrientes originais.",
+   "são óleos, sal e açúcar usados no preparo caseiro, cuja presença em qualquer quantidade torna a refeição inadequada para adultos.",
+   "costumam estragar rapidamente por não conter conservantes, o que eleva o risco de intoxicação quando armazenados fora da geladeira.",
+   "resultam da produção em pequena escala sem controle sanitário, com composição variável e ausência de informações nutricionais no rótulo."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "4e5f5cbf6115b8936463feb02b3478d4",
+  "alternativas": [
+   "medo intenso e persistente de situações sociais fora do trabalho, que leva ao isolamento da pessoa mesmo em períodos de férias ou folga.",
+   "exaustão emocional, distanciamento/cinismo em relação ao trabalho e sensação de ineficácia, decorrentes de estresse crônico laboral.",
+   "disposição elevada e satisfação crescente com jornadas longas, sem cansaço, afastamento afetivo ou queda no desempenho profissional.",
+   "perda súbita de memória provocada por traumatismo craniano no local de trabalho, com recuperação completa após poucos dias de repouso.",
+   "reação alérgica a agentes químicos presentes no ambiente laboral, com lesões na pele e nas vias respiratórias que cessam com o afastamento."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "86a3e1ed34ac993e86ccf30479d09e90",
+  "alternativas": [
+   "o organismo humano passa a rejeitar qualquer antibiótico depois do primeiro uso, o que impede novos tratamentos na mesma pessoa.",
+   "os vírus se tornaram sensíveis a antibióticos, o que aumentou o consumo desses remédios contra gripes e resfriados no mundo todo.",
+   "as vacinas perderam a eficácia contra infecções bacterianas, obrigando os países a suspender os calendários de imunização infantil.",
+   "bactérias e outros microrganismos tornam-se resistentes aos medicamentos, dificultando o tratamento de infecções comuns.",
+   "o fenômeno se limita a laboratórios de pesquisa, mas encarece o desenvolvimento de novos medicamentos pela indústria farmacêutica."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "3528d397909129837177fab77a3392b3",
+  "alternativas": [
+   "a capacidade de aprender se forma a partir dos sete anos, cabendo ao período anterior apenas os cuidados com alimentação e higiene.",
+   "o potencial intelectual é definido pela herança genética, de modo que o ambiente e os vínculos afetivos pouco alteram a trajetória.",
+   "as vacinas aplicadas nessa fase são a única intervenção com efeito duradouro, dispensando creche, estímulo e apoio às famílias.",
+   "a escolarização formal antecipada, com alfabetização intensiva já no berçário, é a condição indispensável ao sucesso na vida adulta.",
+   "o cérebro se desenvolve rapidamente nesse período, e estímulos, nutrição e vínculos afetivos influenciam aprendizagem e saúde futuras."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "9da7ed128d85d743c57101a834f87f57",
+  "alternativas": [
+   "filhos de servidores públicos federais transferidos de ofício, como compensação pelas mudanças de cidade exigidas pela carreira.",
+   "estudantes egressos de escolas públicas, com recortes de renda e para pretos, pardos, indígenas, quilombolas e pessoas com deficiência.",
+   "os candidatos de maior nota em escolas particulares, desde que comprovem bolsa de estudo parcial durante parte do ensino médio.",
+   "moradores do município onde está o campus, qualquer que seja a escola de origem, como forma de fixar profissionais na própria região.",
+   "atletas, artistas e medalhistas de olimpíadas científicas, mediante comprovação de desempenho, sem critério de renda ou de origem."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "d8817cc3154f77182c2ffeeffb1e961c",
+  "alternativas": [
+   "mulheres dedicam, em média, muito mais horas que homens ao trabalho doméstico e de cuidado não remunerado, o que afeta renda e carreira.",
+   "homens e mulheres dividem em partes iguais o trabalho doméstico, restando como desigualdade apenas a diferença de salário entre eles.",
+   "o cuidado não remunerado já integra o cálculo oficial do PIB, o que garante renda e contagem previdenciária a quem o realiza em casa.",
+   "a entrada feminina no mercado de trabalho eliminou a dupla jornada, pois as tarefas do lar passaram a ser contratadas pelas famílias.",
+   "o envelhecimento da população reduz a demanda por cuidado, o que libera tempo das mulheres para o trabalho remunerado e o estudo."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "d4514b4bc86cd1d7d226b3c302b7d69f",
+  "alternativas": [
+   "os eventos extremos atingem todos os grupos com igual intensidade, por serem fenômenos naturais alheios à renda, à cor ou ao território.",
+   "os países mais pobres são os maiores emissores por habitante e, por isso, devem arcar com a maior parte dos custos de adaptação.",
+   "populações pobres, negras e indígenas são desproporcionalmente expostas a enchentes, calor extremo e poluição, embora contribuam menos para as emissões.",
+   "as áreas industriais poluentes costumam ser instaladas em bairros de alta renda, que têm mais poder para negociar compensações.",
+   "a proteção ambiental prejudica sobretudo as populações vulneráveis, que devem ser removidas dos territórios destinados à conservação."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "f1c4412eccf541e2d6fae55526b82efe",
+  "alternativas": [
+   "deixa seu país por fundado temor de perseguição ou por grave e generalizada violação de direitos humanos, e busca proteção em outro país.",
+   "deixa o seu país em busca de melhores salários e oportunidades, conservando a proteção do governo de origem e a liberdade de retornar.",
+   "muda de estado dentro do próprio país por causa de enchentes ou secas, sem atravessar fronteira internacional nem sofrer perseguição.",
+   "sai do país para escapar de condenação regular por crime comum grave e pede abrigo para não cumprir a pena imposta pela Justiça.",
+   "perdeu a nacionalidade de origem e não é reconhecida por nenhum Estado, ainda que nunca tenha deixado o território em que nasceu."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "819154ceed3e70d6ed884fd2af5ad3cf",
+  "alternativas": [
+   "a ampliação do número de membros e a revisão do poder de veto, para refletir melhor a distribuição atual de poder no mundo.",
+   "a extinção do poder de veto já aprovada pela Assembleia Geral, restando apenas definir a data em que a mudança entrará em vigor.",
+   "a redução do número de membros aos cinco permanentes, para acelerar decisões e encerrar os mandatos rotativos dos demais países.",
+   "a transferência das competências sobre paz e segurança à Corte Internacional de Justiça, que passaria a autorizar o uso da força.",
+   "a criação de assentos permanentes reservados a empresas e organizações não governamentais, com os mesmos poderes dos Estados."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "b35f27c177df4a6a18d8fa8ba9754cf9",
+  "alternativas": [
+   "reafirmaram a neutralidade militar histórica, recusando o convite da OTAN e limitando a cooperação à ajuda humanitária aos ucranianos.",
+   "ingressaram na União Europeia, da qual não participavam, como alternativa à adesão a alianças militares consideradas arriscadas.",
+   "abandonaram a tradicional neutralidade militar e ingressaram na OTAN, a Finlândia em 2023 e a Suécia em 2024.",
+   "assinaram com a Rússia um tratado de não agressão que prevê a desmilitarização das fronteiras e a suspensão das sanções econômicas.",
+   "criaram uma aliança nórdica própria, fora da OTAN, com comando conjunto e compromisso de defesa mútua restrito ao Mar Báltico."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "0ae37e69beb684450862dcfa9385e239",
+  "alternativas": [
+   "são a principal fonte de energia das fábricas modernas, e quem controla a produção determina o preço internacional da eletricidade.",
+   "são componentes essenciais de eletrônicos, veículos, armas e inteligência artificial, com produção concentrada em poucos países.",
+   "são minerais raros encontrados em poucas jazidas, cuja extração depende de acordos diplomáticos com os países africanos produtores.",
+   "têm fabricação simples e barata, o que permite a qualquer país produzi-los e ameaça os lucros das potências que hoje os exportam.",
+   "são usados quase somente em telefones e jogos, de modo que a disputa envolve o mercado de consumo, sem implicações militares."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "09474d7507b37e276edc5d4ece9a59c4",
+  "alternativas": [
+   "substituir o material didático impresso por aplicativos, tornando obrigatório que cada estudante leve o próprio aparelho para a aula.",
+   "vigiar o conteúdo dos aparelhos dos alunos, permitindo à direção acessar mensagens e redes sociais para prevenir a indisciplina.",
+   "banir das escolas qualquer tecnologia digital, inclusive computadores de laboratório e recursos de acessibilidade para estudantes.",
+   "restringir o uso de telefones por professores e servidores, mantendo livre a utilização pelos alunos durante as aulas e os intervalos.",
+   "proteger a aprendizagem, a atenção em sala e a saúde mental dos estudantes, admitindo exceções pedagógicas e de acessibilidade."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "62d7d92fef3a045d727396f7c5d6059b",
+  "alternativas": [
+   "autorizar e fiscalizar operadoras, tributar a atividade e adotar medidas de jogo responsável e de prevenção ao vício.",
+   "proibir as apostas de quota fixa em todo o território nacional, bloqueando os sites e punindo os apostadores que mantiverem contas.",
+   "atribuir à Caixa a exclusividade da exploração, encerrando a autorização de empresas privadas nacionais e estrangeiras no setor.",
+   "liberar a atividade sem licença nem tributação, deixando a proteção do apostador a cargo de códigos voluntários das plataformas.",
+   "permitir a participação de adolescentes a partir de dezesseis anos, com limite de gastos fixado pelos responsáveis no cadastro."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "523abf03edb97f76bd986fc40078795b",
+  "alternativas": [
+   "recuperação da fertilidade do solo e aumento da biodiversidade nos rios, favorecidos pela movimentação de sedimentos durante a lavra.",
+   "criação de empregos formais estáveis, melhoria dos serviços de saúde locais e redução dos conflitos fundiários nas áreas exploradas.",
+   "poluição restrita à fumaça das máquinas, sem contaminação da água ou dos peixes consumidos pelas populações que vivem na região.",
+   "contaminação de rios por mercúrio, desmatamento, violência e doenças em comunidades indígenas e ribeirinhas.",
+   "fortalecimento das economias indígenas, com repartição dos lucros prevista em licenças regularmente emitidas para as suas terras."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "71e35b5bb664e9859c690157beb70ac3",
+  "alternativas": [
+   "são metais preciosos usados como reserva de valor pelos bancos centrais, o que os torna decisivos para a estabilidade das moedas.",
+   "são combustíveis de alta densidade energética, capazes de substituir o petróleo e o gás natural em usinas térmicas e em veículos.",
+   "são insumos básicos de fertilizantes agrícolas, sem os quais a produção mundial de alimentos cairia já no primeiro ciclo de safra.",
+   "são essenciais a ímãs de motores elétricos, turbinas eólicas e eletrônicos, com oferta e processamento concentrados em poucos países.",
+   "são elementos artificiais produzidos em reatores, cuja fabricação é controlada por tratados de não proliferação de armas nucleares."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "cd72a1479c228658cf15cbb89f5a7842",
+  "alternativas": [
+   "estiagem severa que esvaziou rios e reservatórios, interrompeu a navegação e levou ao racionamento de água na capital e no interior.",
+   "rompimento de barragem de rejeitos de mineração, que soterrou bairros da serra e contaminou o abastecimento de municípios próximos.",
+   "chuvas extremas e prolongadas que inundaram cidades inteiras, incluindo Porto Alegre, com dezenas de mortes e centenas de milhares de desabrigados.",
+   "ressaca marítima associada a um furacão, que atingiu o litoral por um dia sem provocar cheias nos rios da região metropolitana.",
+   "enxurradas localizadas em poucos bairros da fronteira oeste, escoadas em horas, sem vítimas fatais nem necessidade de abrigos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "de469db8c0aab90ca46b27a7c52179c3",
+  "alternativas": [
+   "financiar metas de corte de emissões em países ricos, por meio da compra de créditos de carbono gerados por florestas plantadas.",
+   "apoiar países vulneráveis a enfrentar impactos climáticos já inevitáveis, como destruição por enchentes, secas e elevação do nível do mar.",
+   "substituir a ajuda humanitária da ONU em guerras e conflitos armados, custeando a reconstrução de cidades bombardeadas.",
+   "indenizar produtores de combustíveis fósseis pelos ativos que perderem valor com a transição para fontes renováveis de energia.",
+   "emprestar recursos a juros de mercado a grandes economias emergentes para a construção de novas usinas de geração a gás natural."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "f183611dbd4044f4a105fdd1b9ff478f",
+  "alternativas": [
+   "pagamento de valor idêntico a todos os cidadãos, sem critério de renda, cadastro ou compromisso nas áreas de saúde e de educação.",
+   "crédito com desconto em folha para famílias inscritas no cadastro, a ser devolvido quando o responsável obtiver emprego formal.",
+   "distribuição mensal de cestas de alimentos nos centros de assistência social, sem repasse de dinheiro e sem acompanhamento escolar.",
+   "transferência de renda a famílias em pobreza, com condicionalidades de saúde e educação e benefício adicional por criança e gestante.",
+   "benefício reservado a desempregados que contribuíram para a previdência, pago por período limitado após a demissão sem justa causa."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "6df8020819d2db005325fc1715ad8cc8",
+  "alternativas": [
+   "quatrocentas horas.",
+   "seiscentas horas.",
+   "mil e duzentas horas.",
+   "oitocentas horas.",
+   "duzentas horas."
+  ],
+  "correta": 3,
+  "explicacao": "LDB, art. 24, I, com a redação da Lei nº 14.945/2024: a carga horária mínima anual do ensino fundamental é de 800 horas, em no mínimo 200 dias de efetivo trabalho escolar, excluído o tempo dos exames finais. No ensino médio, o mínimo passou a 1.000 horas."
+ },
+ {
+  "hash": "438181b3decd5c1d05004cd85858a651",
+  "alternativas": [
+   "cento e oitenta dias de efetivo trabalho escolar, incluído o tempo reservado aos exames finais e às recuperações.",
+   "duzentos e vinte dias de efetivo trabalho escolar, excluídas as atividades de recuperação paralela e os conselhos de classe.",
+   "duzentos dias letivos, incluídos sábados e domingos, quando a escola adotar o regime semestral.",
+   "cento e noventa dias de aula ministrada em sala, vedado o cômputo de atividades extraclasse.",
+   "duzentos dias de efetivo trabalho escolar, excluído o tempo dos exames finais, quando houver."
+  ],
+  "correta": 4,
+  "explicacao": "LDB, art. 24, I: no ensino fundamental, a carga horária mínima de 800 horas anuais é distribuída por, no mínimo, 200 dias de efetivo trabalho escolar, excluído o tempo reservado aos exames finais. No ensino médio, o mínimo é de 1.000 horas (Lei nº 14.945/2024).",
+  "enunciado": "No ensino fundamental, a carga horária mínima anual é de oitocentas horas, distribuída por, no mínimo,"
+ },
+ {
+  "hash": "7803768c93c5ce18ed7ae94b0942d333",
+  "alternativas": [
+   "na ordem de valor decrescente dos créditos inscritos",
+   "na ordem cronológica de apresentação dos precatórios",
+   "conforme a disponibilidade discricionária do ordenador",
+   "com preferência para credores residentes no ente devedor",
+   "após autorização individual do tribunal de contas"
+  ],
+  "correta": 1,
+  "explicacao": "CF, art. 100: os pagamentos seguem a ordem cronológica de apresentação dos precatórios. Pelo § 5º, na redação da EC nº 136/2025, os precatórios apresentados até 1º de fevereiro são pagos até o fim do exercício seguinte."
+ },
+ {
+  "hash": "564458c8106f6541927ddb9e4dde4694",
+  "alternativas": [
+   "dez contribuições mensais.",
+   "vinte e quatro contribuições mensais.",
+   "doze contribuições mensais.",
+   "cento e oitenta contribuições mensais.",
+   "seis contribuições mensais."
+  ],
+  "correta": 2,
+  "explicacao": "Lei nº 8.213/1991, art. 25, I: a carência do auxílio por incapacidade temporária e da aposentadoria por incapacidade permanente é, em regra, de doze contribuições mensais. Cento e oitenta contribuições é a carência das aposentadorias por idade e especial."
+ },
+ {
+  "hash": "fb6a7187c26d84ede2715be238bd5419",
+  "alternativas": [
+   "são repassados sem qualquer vinculação temática, podendo custear inclusive despesas correntes de manutenção predial ordinária",
+   "pertencem automaticamente à União até a aprovação final das contas pelo Tribunal de Contas do ente federado beneficiado",
+   "são vinculados à programação estabelecida na emenda parlamentar e aplicados nas áreas de competência constitucional da União",
+   "só podem financiar obras de infraestrutura viária federal executadas diretamente pelo Departamento Nacional de Infraestrutura",
+   "devem ser aplicados exclusivamente no pagamento de precatórios judiciais vencidos e não pagos pelo ente federado beneficiado"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 166-A, § 4º: na transferência com finalidade definida, os recursos são vinculados à programação estabelecida na emenda parlamentar (I) e aplicados nas áreas de competência constitucional da União (II). A transferência especial (§ 2º) segue regras diferentes.",
+  "fundamento": "CF, art. 166-A, § 4º"
+ },
+ {
+  "hash": "7370512749417ab9f89b3ac998233c0d",
+  "alternativas": [
+   "apenas individualmente, vedada qualquer forma de tutela coletiva de dados.",
+   "individual ou coletivamente, na forma da legislação pertinente.",
+   "somente por processo administrativo perante a autoridade nacional de dados.",
+   "exclusivamente por ação penal pública incondicionada do Ministério Público.",
+   "apenas por reclamação individual perante o controlador dos dados pessoais."
+  ],
+  "correta": 1,
+  "explicacao": "LGPD, art. 22: a defesa dos interesses e dos direitos dos titulares de dados poderá ser exercida em juízo, individual ou coletivamente, na forma da legislação pertinente sobre os instrumentos de tutela individual e coletiva.",
+  "fundamento": "Lei nº 13.709/2018, art. 22"
+ },
+ {
+  "hash": "daf89f6012a3864d6d5df2957ac86c2e",
+  "alternativas": [
+   "fixar preços de produtos bancários de varejo, como tarifas de conta corrente e anuidade de cartão de crédito.",
+   "autorizar funcionamento de instituições financeiras e aplicar sanções administrativas a dirigentes de bancos.",
+   "definir meta de inflação anual, atribuição que cabe ao Conselho Monetário Nacional no regime brasileiro vigente.",
+   "emitir títulos públicos federais para financiamento do Tesouro Nacional, substituindo Secretaria do Tesouro Nacional, independentemente do regime jurídico especificamente aplicável à hipótese.",
+   "definir a meta para a taxa Selic, como instrumento de política monetária para cumprimento da meta de inflação."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "49a20ad25653daf588649a2e6ae5fdaf",
+  "alternativas": [
+   "apenas a cortesia entre colegas de farda, sem dever jurídico de comunicação de irregularidades ao comando.",
+   "exclusivamente a liberdade de expressão do militar, que pode silenciar sobre crimes graves de que saiba.",
+   "somente o sigilo profissional absoluto, vedada comunicação de crimes a superiores em qualquer hipótese.",
+   "unicamente a economia de recursos, por evitar instauração de procedimentos administrativos na unidade.",
+   "a lealdade, a disciplina e o dever de comunicação hierárquica de fatos relevantes à instituição militar."
+  ],
+  "correta": 4,
+  "explicacao": "CPM, art. 151 (omissão de lealdade militar): é crime deixar o militar de levar ao conhecimento do superior o motim ou a revolta de cuja preparação teve notícia ou, presenciando o ato, não usar de todos os meios ao seu alcance para impedi-lo. Protegem-se a lealdade, a disciplina e o dever de comunicação; não há aqui sigilo profissional nem mera descortesia.",
+  "enunciado": "Deixar o militar de levar ao conhecimento do superior o motim ou a revolta de cuja preparação teve notícia configura omissão de lealdade militar, porque o CPM tutela:",
+  "fundamento": "CPM, art. 151"
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
@@ -52963,5 +54042,21 @@
   "hash": "46b98685c1d56503b9560d6fc6052de4",
   "materia": "Administração Geral",
   "assunto": "Gestão de pessoas"
+ },
+ {
+  "hash": "a5c0c5651cba92c6d30d386eecc347d1",
+  "fundamento": "Decreto nº 11.016/2022, arts. 2º e 12"
+ },
+ {
+  "hash": "f2f30ee864f65d0965df0fa6fb73985c",
+  "fundamento": "Decreto nº 11.016/2022, art. 5º, VI e VII; Lei nº 14.601/2023"
+ },
+ {
+  "hash": "b169a15faa1b8cbb2527c05760c40ee5",
+  "fundamento": "Lei nº 8.112/1990, art. 117, IV"
+ },
+ {
+  "hash": "44c2123ae0bd57e0433a5381720f81e9",
+  "fundamento": "Lei nº 8.112/1990, art. 117, III e IV"
  }
 ]

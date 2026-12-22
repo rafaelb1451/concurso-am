@@ -151,6 +151,8 @@ frontend/src/  App.tsx, Auth.tsx, GoogleBotao.tsx, ContaSeguranca.tsx, Evolucao.
   (alternativa correta mais longa, gabarito desequilibrado). Lote novo é reprovado acima de 25%.
   Em 30/11 o `seed-completo` estava com 53% de "correta mais longa" (esperado ao acaso: ~20%);
   depois das revisões, 29%. Sem argumentos, o relatório mede o banco **com as revisões aplicadas**.
+- **Corrigir o `fundamento`** (artigo ou norma errada): `backend/revisoes/fundamentos.json` (`{ "e123": "texto" }`),
+  sem tocar em alternativas; o enunciado se corrige em `enunciados-manuais.json` + `node tools/limpar-enunciados.mjs gravar`.
 - **Revisar questão que já existe** (os seeds só inserem): `backend/revisoes/rev-NN.json` traz só
   as alternativas alteradas (`{"id": "c123", "alt": {"2": "..."}}`, `c` = seed-completo,
   `e` = seed-extra) e, opcionalmente, `explicacao`. `node tools/revisoes.mjs listar 30 0 c` mostra as
