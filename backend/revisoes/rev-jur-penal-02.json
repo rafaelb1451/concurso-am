@@ -210,5 +210,158 @@
  {
   "id": "e20971",
   "explicacao": "Resolução CONTRAN nº 996/2023: a bicicleta elétrica tem motor auxiliar que só funciona com o pedalamento, sem acelerador, com velocidade máxima de assistência de 32 km/h."
+ },
+ {
+  "id": "e13707",
+  "explicacao": "CF, art. 125, § 4º: a Justiça Militar estadual julga os militares dos Estados nos crimes militares e as ações contra atos disciplinares, ressalvada a competência do júri quando a vítima for civil. Civil não é julgado pela Justiça Militar estadual."
+ },
+ {
+  "id": "e17197",
+  "explicacao": "CPPM, art. 88: a competência é, de regra, determinada pelo lugar da infração, com regras subsidiárias. Domicílio do acusado e residência da vítima não são o critério geral."
+ },
+ {
+  "id": "e13705",
+  "explicacao": "O art. 79 do CPPM fixa a denúncia em 5 dias (acusado preso) e 15 dias (solto), contados do recebimento dos autos pelo Ministério Público Militar para esse fim."
+ },
+ {
+  "id": "e13719",
+  "explicacao": "O CPPM prevê apelação das sentenças definitivas de condenação ou absolvição (art. 526), no prazo de cinco dias (art. 529), dirigida ao STM no âmbito da Justiça Militar da União."
+ },
+ {
+  "id": "e14129",
+  "explicacao": "Segundo o STM, a menagem é espécie de prisão cautelar e, salvo quando concedida em residência ou cidade, computa-se na pena. Distratores: a menagem cabe em crimes com pena máxima de até quatro anos, e o MP opina em três dias (CPPM, arts. 263 e 264, § 1º); o insubmisso tem o quartel por menagem independentemente de decisão judicial (art. 266); a periculosidade fundamenta a preventiva (art. 255)."
+ },
+ {
+  "id": "e14131",
+  "explicacao": "Correta: o CPPM autoriza que particular prenda o foragido. Distratores: o sursis não se confunde com o indulto; o livramento pode ser requerido pelo sentenciado, cônjuge ou parente em linha reta, não colateral (art. 619); exige metade da pena se primário e dois terços se reincidente (art. 618); os incidentes de execução são decididos pelo juiz auditor ou pelo presidente do STM."
+ },
+ {
+  "id": "e14768",
+  "explicacao": "O Conselho Especial é formado para o processo de oficial e se dissolve ao final. O Permanente atua por período determinado e julga as praças. Após a Lei nº 13.774/2018, o civil é julgado singularmente pelo juiz federal da Justiça Militar.",
+  "alt": {
+   "0": "o Especial julga apenas civis e o Permanente apenas oficiais-generais, invertendo-se por completo a lógica hierárquica que organiza o sistema."
+  }
+ },
+ {
+  "id": "e14767",
+  "explicacao": "O Conselho é formado pelo juiz togado e por quatro juízes militares. O Especial julga oficiais e o Permanente, praças. Após a Lei nº 13.774/2018, civis são julgados singularmente pelo juiz federal da Justiça Militar."
+ },
+ {
+  "id": "e14118",
+  "explicacao": "A praça denunciada por crime militar responde perante o Conselho Permanente de Justiça. O Conselho Especial julga oficiais, e os civis são julgados singularmente pelo juiz federal (Lei nº 13.774/2018)."
+ },
+ {
+  "id": "e18329",
+  "alt": {
+   "4": "somente no horário de expediente da Auditoria, dispensada em qualquer hipótese a presença de testemunhas"
+  }
+ },
+ {
+  "id": "e18330",
+  "alt": {
+   "3": "pode ser recusado sempre que o nomeado não for oficial da ativa das Forças Armadas"
+  }
+ },
+ {
+  "id": "e18331",
+  "alt": {
+   "4": "o militar da reserva remunerada que tenha habilitação na matéria objeto do exame pericial"
+  }
+ },
+ {
+  "id": "e18332",
+  "alt": {
+   "4": "aplicar diretamente sanção disciplinar ao acusado quando entender que o fato está provado nos autos"
+  }
+ },
+ {
+  "id": "e18333",
+  "alt": {
+   "4": "à defesa dos interesses particulares do ofendido que se tenha habilitado como assistente no processo"
+  }
+ },
+ {
+  "id": "e18334",
+  "alt": {
+   "4": "tiver sido militar das Forças Armadas antes de ingressar na carreira do Ministério Público Militar"
+  }
+ },
+ {
+  "id": "e18335",
+  "alt": {
+   "3": "somente com a concordância expressa do acusado e de seu defensor, colhida em audiência perante o juiz"
+  }
+ },
+ {
+  "id": "e18336",
+  "alt": {
+   "4": "requerer perguntas às testemunhas, fazendo-o depois do procurador"
+  }
+ },
+ {
+  "id": "e18337",
+  "alt": {
+   "4": "pode intervir como assistente desde que os demais acusados concordem expressamente com o pedido"
+  }
+ },
+ {
+  "id": "e18338",
+  "alt": {
+   "4": "autoriza, por si só, a prisão do acusado até que seja obtida a sua identificação completa"
+  }
+ },
+ {
+  "id": "e18339",
+  "alt": {
+   "4": "salvo se já tiver confessado o crime em juízo"
+  }
+ },
+ {
+  "id": "e18341",
+  "alt": {
+   "4": "fica dispensado de comparecer aos atos do processo em razão do posto ou da graduação que ocupa"
+  }
+ },
+ {
+  "id": "e18342",
+  "alt": {
+   "4": "o ofendido requerer a dispensa do rol para preservar as testemunhas que servem na unidade"
+  }
+ },
+ {
+  "id": "e18343",
+  "alt": {
+   "4": "dez dias, contados da intimação pessoal do procurador-geral"
+  }
+ },
+ {
+  "id": "e18344",
+  "alt": {
+   "4": "por igual prazo, mediante autorização do comandante da unidade a que pertença o acusado"
+  }
+ },
+ {
+  "id": "e18345",
+  "alt": {
+   "3": "apenas pelo Superior Tribunal Militar, quando o processo lá chegar em grau de recurso"
+  }
+ },
+ {
+  "id": "e18346",
+  "alt": {
+   "4": "o juiz mais antigo no cargo requisitar os autos, ainda que não tenha praticado ato algum"
+  }
+ },
+ {
+  "id": "e18347",
+  "alt": {
+   "4": "da Circunscrição de onde a aeronave decolou antes do crime, em qualquer caso"
+  }
+ },
+ {
+  "id": "e18348",
+  "alt": {
+   "4": "os acusados pertencerem à mesma unidade militar, ainda que os fatos imputados sejam distintos"
+  }
  }
 ]
