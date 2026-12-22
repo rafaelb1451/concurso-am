@@ -3468,18 +3468,6 @@
   "explicacao": "O capital segurado devido em razão de morte não é considerado herança para nenhum efeito (Lei 15.040/2024, art. 116, que sucedeu o art. 794 do CC) e é impenhorável (CPC, art. 833, VI)."
  },
  {
-  "hash": "7ca1fda54e5d3e048954ba76ffbaa199",
-  "alternativas": [
-   "a absoluta paridade de informações, vedada a contratação com base em declarações unilaterais.",
-   "a máxima reserva sobre o objeto, sendo lícito ao segurado ocultar fatos relevantes ao risco coberto, ainda que isso influa na aceitação da proposta ou na taxa do prêmio.",
-   "a mera observância das cláusulas gerais, dispensados os deveres de informação entre as partes.",
-   "a boa-fé apenas na fase de execução, ficando livre a conduta das partes na fase de formação.",
-   "a mais estrita boa-fé e veracidade, tanto a respeito do objeto como das circunstâncias e declarações a ele concernentes."
-  ],
-  "correta": 4,
-  "explicacao": "No contrato de seguro, a boa-fé rege a formação e a execução: os intervenientes devem agir com lealdade e boa-fé e prestar informações completas e verídicas (Lei 15.040/2024, arts. 37 e 56). A lei revogou os arts. 757 a 802 do Código Civil, cuja redação do art. 765 falava na \"mais estrita boa-fé e veracidade\"."
- },
- {
   "hash": "2997057221875bbdeb46b037bf27922d",
   "alternativas": [
    "a usucapião especial individual, pois cada família deve identificar exatamente seu lote ocupado.",
@@ -3534,17 +3522,6 @@
    "estabilidade definitiva no emprego, equiparada à do servidor público estável"
   ],
   "correta": 2
- },
- {
-  "hash": "1087484a450b8fa4e14b7867bb8ddc00",
-  "alternativas": [
-   "substituto mensal do salário devido ao empregado pela prestação de serviços",
-   "forma de premiar resultados coletivos apurados no exercício",
-   "benefício condicionado a metas e resultados, elemento essencial à sua caracterização como participação nos lucros ou resultados da empresa",
-   "verba de natureza salarial para todos os fins, integrando remuneração para cálculo de FGTS, férias e décimo terceiro salário de empregado beneficiado por participação nos lucros ou resultados negociada com comissão paritária ou sindicato da categoria",
-   "instrumento de negociação coletiva, pois PLR deve ser fixada unilateralmente pelo empregador"
-  ],
-  "correta": 0
  },
  {
   "hash": "d3783d0f0400d2afa88e0b606106d62b",
@@ -10579,7 +10556,15 @@
   "ativa": false
  },
  {
+  "hash": "1087484a450b8fa4e14b7867bb8ddc00",
+  "ativa": false
+ },
+ {
   "hash": "93c4531a349adcc4e3cb41f6c2982916",
+  "ativa": false
+ },
+ {
+  "hash": "7ca1fda54e5d3e048954ba76ffbaa199",
   "ativa": false
  },
  {
