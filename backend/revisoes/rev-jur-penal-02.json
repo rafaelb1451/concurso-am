@@ -687,6 +687,131 @@
   }
  },
  {
+  "id": "e14348",
+  "alt": {
+   "3": "realizar-se sem registro fotográfico ou audiovisual, bastando memória de policiais presentes para posterior relato em juízo."
+  }
+ },
+ {
+  "id": "e13496",
+  "alt": {
+   "3": "a vítima se recusa a exame, ficando proibida qualquer prova da materialidade por outros meios",
+   "4": "o laudo é assinado por dois peritos não oficiais, portadores de diploma superior, na falta de perito oficial na comarca em que ocorreu o fato"
+  }
+ },
+ {
+  "id": "e14303",
+  "alt": {
+   "3": "substituir laboratórios forenses na análise de vestígios, dispensando exames periciais especializados sobre material coletado."
+  }
+ },
+ {
+  "id": "e14346",
+  "alt": {
+   "0": "realizar perícia oficial em lugar do perito do Estado, ainda sem nomeação judicial ou compromisso legal prestado no processo."
+  }
+ },
+ {
+  "id": "e13492",
+  "alt": {
+   "2": "reconstruir o local por suposições, apresentando como fato o que não foi observado diretamente",
+   "4": "recusar-se a examinar qualquer vestígio, ainda que íntegro e relevante, devolvendo a requisição à autoridade sem elaborar laudo"
+  }
+ },
+ {
+  "id": "e13474",
+  "alt": {
+   "0": "recolher imediatamente todos os objetos, sem registro fotográfico ou descrição da posição original"
+  }
+ },
+ {
+  "id": "e13475",
+  "alt": {
+   "2": "coletar com as mãos sem luvas, desde que o perito lave as mãos após o procedimento realizado",
+   "4": "identificar a amostra apenas com o nome do suspeito, sem indicar o local, a data, a hora ou o responsável pela coleta do material"
+  }
+ },
+ {
+  "id": "e13488",
+  "alt": {
+   "1": "misturado a outros vestígios úmidos do mesmo local em um recipiente único, sem identificação individual, para reduzir o número de embalagens e agilizar o envio",
+   "2": "exposto ao sol forte por horas, para acelerar secagem ainda que degrade material genético presente"
+  }
+ },
+ {
+  "id": "e14345",
+  "alt": {
+   "0": "conclusão do perito vincule juiz em todos os casos, vedada valoração diversa ainda que laudo seja contraditório ou incompleto."
+  }
+ },
+ {
+  "id": "e13482",
+  "alt": {
+   "0": "identifica, por si só, nome, endereço e antecedentes criminais completos do doador do material biológico",
+   "1": "pode ser usado para qualquer finalidade de interesse da investigação, inclusive a pesquisa de características físicas e de predisposição a doenças do suspeito"
+  }
+ },
+ {
+  "id": "e13478",
+  "alt": {
+   "0": "sua presença prova, com certeza absoluta, que a pessoa efetuou o disparo com a arma apreendida na investigação do crime, sem outra explicação possível"
+  }
+ },
+ {
+  "id": "e22355",
+  "alt": {
+   "2": "ao ângulo de inclinação das raias em relação à boca do cano da arma de fogo"
+  }
+ },
+ {
+  "id": "e23458",
+  "alt": {
+   "4": "desaparece quando a gravação é editada, de modo que sua presença prova integridade absoluta do arquivo"
+  }
+ },
+ {
+  "id": "e22349",
+  "alt": {
+   "0": "se a gelatina está livre de contaminação bacteriana que altere o resultado do ensaio"
+  }
+ },
+ {
+  "id": "e22385",
+  "alt": {
+   "0": "congelar todas as larvas imediatamente, pois o frio conserva melhor os caracteres morfológicos"
+  }
+ },
+ {
+  "id": "e22389",
+  "alt": {
+   "4": "nitroglicerina líquida absorvida em terra diatomácea, como na dinamite original clássica"
+  }
+ },
+ {
+  "id": "e14321",
+  "alt": {
+   "2": "identificação automática de todos os contribuintes, sem necessidade de amostras de referência para comparação genética posterior."
+  }
+ },
+ {
+  "id": "e22384",
+  "alt": {
+   "4": "a ausência de pigmento no córtex, característica exclusiva dos pelos animais examinados"
+  }
+ },
+ {
+  "id": "e22383",
+  "alt": {
+   "0": "identificar individualmente o agressor, pois cada lote possui fórmula química única"
+  }
+ },
+ {
+  "id": "e13498",
+  "alt": {
+   "0": "impedir que a vítima receba socorro médico urgente, para não alterar a posição do corpo no local"
+  }
+ },
+ {
   "id": "e29273",
   "explicacao": "O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto."
  }

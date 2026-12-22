@@ -5835,6 +5835,226 @@
   "correta": 1
  },
  {
+  "hash": "c471399888ce7e34e320b3229ce24d01",
+  "alternativas": [
+   "obrigar acusado a confessar e encenar crime, sob pena de presunção de culpa pela recusa em participar do ato investigativo.",
+   "respeitar direitos do investigado, não compeli-lo a participar contra si e documentar condições, medições e divergências observadas.",
+   "substituir exame de local e perícias técnicas, dispensando coleta de vestígios ainda presentes na cena do crime examinada.",
+   "realizar-se sem registro fotográfico ou audiovisual, bastando memória de policiais presentes para posterior relato em juízo.",
+   "expor vítima e acusado a risco desnecessário, ainda que simulação possa ser feita com figurantes e medidas de segurança."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "29049dfda776bcf62cfc24bd04782c2f",
+  "alternativas": [
+   "o perito examina diretamente o corpo da vítima viva, logo após a prática da infração penal",
+   "os vestígios desapareceram, sendo a materialidade demonstrada por outros meios, como prontuários, fotografias e depoimentos, conforme o caso",
+   "o acusado confessa o crime, dispensando qualquer outra prova da materialidade do fato imputado",
+   "a vítima se recusa a exame, ficando proibida qualquer prova da materialidade por outros meios",
+   "o laudo é assinado por dois peritos não oficiais, portadores de diploma superior, na falta de perito oficial na comarca em que ocorreu o fato"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "cac91869404d7fc3418deabe41f19549",
+  "alternativas": [
+   "julgar admissibilidade de provas e determinar arquivamento de inquéritos sem elementos suficientes para denúncia.",
+   "armazenar armas e drogas apreendidas sem registro, para uso operacional imediato por equipes policiais em serviço.",
+   "guardar e controlar vestígios, com registro de entrada, saída e responsáveis, em espaço seguro e adequado à natureza do material.",
+   "substituir laboratórios forenses na análise de vestígios, dispensando exames periciais especializados sobre material coletado.",
+   "receber apenas documentos em papel, vedado armazenamento de vestígios biológicos, balísticos ou digitais apreendidos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "9485062fbd7aa3946297d291216a5beb",
+  "alternativas": [
+   "realizar perícia oficial em lugar do perito do Estado, ainda sem nomeação judicial ou compromisso legal prestado no processo.",
+   "acessar vestígios sem registro ou autorização, retirando amostras para análise privada sem controle de cadeia de custódia.",
+   "impedir realização de exame oficial sempre que discordar de metodologia adotada por laboratório forense responsável.",
+   "acompanhar exame, formular quesitos e apresentar parecer, sem substituir perito oficial nem comprometer cadeia de custódia dos vestígios.",
+   "decidir admissibilidade da prova pericial, função jurisdicional reservada ao juiz competente para julgamento da causa."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "7220cdf8f759428adbd5d8fd259b4c97",
+  "alternativas": [
+   "omitir a violação, para não enfraquecer a prova e prejudicar a acusação no processo penal",
+   "declarar automaticamente nulo todo o processo, sem exame dos vestígios ainda preservados no local",
+   "reconstruir o local por suposições, apresentando como fato o que não foi observado diretamente",
+   "registrar as alterações constatadas e suas possíveis consequências para a interpretação dos vestígios, sem omitir a violação no laudo",
+   "recusar-se a examinar qualquer vestígio, ainda que íntegro e relevante, devolvendo a requisição à autoridade sem elaborar laudo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "10bb1c44f520dde54d7f2cda063133ef",
+  "alternativas": [
+   "recolher imediatamente todos os objetos, sem registro fotográfico ou descrição da posição original",
+   "preservar e isolar o local, impedindo alteração dos vestígios até a chegada dos peritos, ressalvado socorro à vítima",
+   "permitir a entrada de curiosos e imprensa, para garantir transparência da investigação policial",
+   "limpar o local após fotografar com celular, dispensando exame pericial em crimes com vestígios",
+   "mover o cadáver para local mais iluminado, sem registrar posição, vestes e objetos ao redor"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8b02afe30e0b9eb374a301fb00b3508c",
+  "alternativas": [
+   "misturar amostras de diferentes locais em um único recipiente, para reduzir custos de transporte",
+   "usar luvas e material descartável, acondicionar separadamente, identificar, lacrar e registrar cada etapa da cadeia de custódia",
+   "coletar com as mãos sem luvas, desde que o perito lave as mãos após o procedimento realizado",
+   "guardar amostra úmida em saco plástico fechado por dias, sem secagem ou refrigeração adequada",
+   "identificar a amostra apenas com o nome do suspeito, sem indicar o local, a data, a hora ou o responsável pela coleta do material"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "38ef5c8c64041f390de20927fa1ca69e",
+  "alternativas": [
+   "guardado úmido em saco plástico hermético por semanas, para manter a umidade original da amostra",
+   "misturado a outros vestígios úmidos do mesmo local em um recipiente único, sem identificação individual, para reduzir o número de embalagens e agilizar o envio",
+   "exposto ao sol forte por horas, para acelerar secagem ainda que degrade material genético presente",
+   "seco ao ar em ambiente controlado quando aplicável, acondicionado em embalagem adequada (ex.: papel), identificado e lacrado, evitando mofo e degradação",
+   "transportado sem lacre no bolso do agente, desde que entregue no mesmo dia ao laboratório forense"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "34a113a6000b73599dd6b6d2750d4f4b",
+  "alternativas": [
+   "conclusão do perito vincule juiz em todos os casos, vedada valoração diversa ainda que laudo seja contraditório ou incompleto.",
+   "juiz e partes possam avaliar confiabilidade da prova técnica, sem que perito extrapole sua especialidade ou decida questão jurídica final.",
+   "perito possa omitir métodos e dados brutos, bastando afirmar conclusão com base em experiência pessoal não demonstrada.",
+   "quesitos das partes sejam ignorados sem justificativa, ainda que pertinentes e dentro da especialidade do perito nomeado.",
+   "laudo substitua sentença, determinando condenação ou absolvição conforme convicção técnica do especialista examinador."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "f28e1816f995e63c249947cc9cb84f52",
+  "alternativas": [
+   "identifica, por si só, nome, endereço e antecedentes criminais completos do doador do material biológico",
+   "pode ser usado para qualquer finalidade de interesse da investigação, inclusive a pesquisa de características físicas e de predisposição a doenças do suspeito",
+   "dispensa cadeia de custódia, pois o DNA é estável e não sofre contaminação ou degradação alguma",
+   "pode ser comparado a amostras de referência e, nas hipóteses legais, a bancos de perfis genéticos, com respeito a sigilo e finalidade prevista em lei",
+   "só tem valor se houver confissão do suspeito, sendo prova meramente complementar sem força probatória"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "d5e0b86decba911200f54cc270ac9237",
+  "alternativas": [
+   "sua presença prova, com certeza absoluta, que a pessoa efetuou o disparo com a arma apreendida na investigação do crime, sem outra explicação possível",
+   "sua ausência exclui definitivamente que a pessoa tenha disparado qualquer arma de fogo",
+   "só pode ser coletado após 72 horas do fato, pois antes disso o resíduo ainda não se formou",
+   "dispensa cadeia de custódia, por ser exame simples realizado apenas com fita adesiva comum",
+   "sua presença indica contato com ambiente de disparo ou manuseio de arma/munição, mas, isoladamente, não prova que a pessoa efetuou o disparo"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "5414813c35129dadeab43f64d3fe6aae",
+  "alternativas": [
+   "ao número de raias e cheios existentes na alma do cano da arma examinada",
+   "à profundidade dos sulcos escavados na superfície interna do cano da arma",
+   "ao ângulo de inclinação das raias em relação à boca do cano da arma de fogo",
+   "à largura de cada cheia medida na circunferência interna do cano examinado",
+   "à distância longitudinal necessária para o projétil completar uma volta em torno do eixo"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "4fc0f0648ba6c6f38c77e794a8d3c8b0",
+  "alternativas": [
+   "é constante em exatamente 60 Hz em qualquer gravação, provando que ela não sofreu edição alguma",
+   "identifica a voz do falante por suas harmônicas, substituindo o exame de comparação de locutor",
+   "sua frequência varia levemente ao longo do tempo, podendo ser comparada a registros da rede no período",
+   "indica o modelo do gravador utilizado, pois cada aparelho gera zumbido de frequência exclusiva",
+   "desaparece quando a gravação é editada, de modo que sua presença prova integridade absoluta do arquivo"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "5492db5bcd720ece1a871b8e78abc72c",
+  "alternativas": [
+   "se a gelatina está livre de contaminação bacteriana que altere o resultado do ensaio",
+   "se a temperatura ambiente do laboratório está dentro da faixa exigida pela norma",
+   "se o projétil de ensaio possui massa e calibre compatíveis com o bloco utilizado",
+   "se sua consistência reproduz o padrão, pela profundidade de penetração da esfera a velocidade conhecida",
+   "se a câmera de alta velocidade está sincronizada com o momento do disparo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "8cda8cb27cbedc29a4a549b23e206086",
+  "alternativas": [
+   "congelar todas as larvas imediatamente, pois o frio conserva melhor os caracteres morfológicos",
+   "fixar todo o material em formol a 10%, reagente padrão para insetos imaturos coletados",
+   "coletar apenas os maiores exemplares, descartando os menores por serem irrelevantes ao cálculo",
+   "fotografar as larvas no local e dispensar a coleta, pois a imagem basta à identificação",
+   "preservar parte em etanol após morte em água quente e manter parte viva para criação até adulto"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "8e0d5e4a6e4b5cbe79c2c64f1608ec33",
+  "alternativas": [
+   "mistura de nitrato de amônio com óleo combustível, sensível e de uso industrial comum",
+   "pólvora negra prensada em blocos, empregada em cargas de demolição subaquática antiga",
+   "peróxido orgânico cristalino, extremamente sensível ao atrito e ao calor ambiente",
+   "alto explosivo cristalino (RDX) aglutinado com plastificante, moldável e estável ao manuseio",
+   "nitroglicerina líquida absorvida em terra diatomácea, como na dinamite original clássica"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "f9ce67adab1b53c91e36225d69480500",
+  "alternativas": [
+   "número provável de contribuintes, proporções, alelos compartilhados, drop-out/drop-in e cálculo estatístico de razão de verossimilhança.",
+   "apenas perfil majoritário, ignorando contribuintes minoritários ainda que possam corresponder a vítima ou suspeito investigado.",
+   "identificação automática de todos os contribuintes, sem necessidade de amostras de referência para comparação genética posterior.",
+   "probabilidade de 100% de autoria, pois presença de DNA no local comprova participação no crime sem outras explicações possíveis.",
+   "exclusão de suspeito sempre que houver alelo não explicado, ainda que fenômeno possa decorrer de artefato laboratorial conhecido."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "ad0fffc167d503eb5de6b9426202e6bd",
+  "alternativas": [
+   "a presença de cutícula, estrutura existente apenas nos pelos de origem humana adulta",
+   "a cor natural do pelo, invariavelmente mais escura nos animais de qualquer espécie",
+   "o comprimento total da haste, sempre superior a dez centímetros nos pelos humanos",
+   "o índice medular, geralmente maior nos animais, cuja medula ocupa fração maior do diâmetro",
+   "a ausência de pigmento no córtex, característica exclusiva dos pelos animais examinados"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "287d70a4a1908f7bdc7da461e00ca8ee",
+  "alternativas": [
+   "identificar individualmente o agressor, pois cada lote possui fórmula química única",
+   "datar com precisão de minutos o momento em que ocorreu o contato investigado",
+   "corroborar contato sexual com preservativo, mesmo na ausência de sêmen ou DNA do agressor",
+   "comprovar, por si só, a ausência de consentimento da vítima no ato examinado",
+   "substituir a coleta de material biológico, tornando desnecessário o exame de DNA"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "430796d77c0e657a6141ad4aa93a1b3f",
+  "alternativas": [
+   "impedir que a vítima receba socorro médico urgente, para não alterar a posição do corpo no local",
+   "impedir contaminação, destruição ou alteração de vestígios e controlar acesso de pessoas ao perímetro examinado",
+   "garantir exclusividade de imagens à imprensa, antes da chegada da equipe de perícia oficial",
+   "permitir limpeza rápida do local pela família, após liberação verbal da autoridade policial presente",
+   "substituir o exame pericial, pois local isolado dispensa coleta e análise de vestígios materiais"
+  ],
+  "correta": 1
+ },
+ {
   "hash": "8d53558b95ceb62c34c6d5992a91dfec",
   "alternativas": [
    "exclusivamente morte seguida de crime sexual, com laudo de conjunção carnal.",
