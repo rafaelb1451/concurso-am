@@ -4639,6 +4639,450 @@
   "explicacao": "A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição."
  },
  {
+  "hash": "c9f883af9f47da7873831fc1f399988a",
+  "alternativas": [
+   "data do pedido de registro de candidatura do interessado.",
+   "data do primeiro turno da eleição, em qualquer hipótese.",
+   "data da posse, salvo quando lei fixar data diversa.",
+   "data da realização da convenção partidária que o escolheu.",
+   "data da diplomação pela Justiça Eleitoral competente."
+  ],
+  "correta": 2,
+  "explicacao": "Lei 9.504/1997, art. 11, §2º: a idade mínima exigida como condição de elegibilidade é verificada tendo por referência a data da posse, salvo quando fixada data diversa na Constituição ou em lei. Atenção: a Lei 15.230/2025 alterou esse parágrafo, de modo que, para vereadores, a idade é aferida na data-limite para o pedido de registro, e, para os demais cargos legislativos, considera-se a posse presumida. O gabarito continua válido: a regra geral é a data da posse, salvo lei que fixe data diversa."
+ },
+ {
+  "hash": "a8567c27d584dd2c94b463cb7b5e2b36",
+  "alternativas": [
+   "o sorteio entre os partidos, realizado pela emissora de rádio.",
+   "a representação dos partidos na Câmara dos Deputados, na forma da lei.",
+   "a ordem alfabética do nome das legendas registradas no TSE.",
+   "a quantidade de recursos que cada partido arrecadou em doações.",
+   "o número de filiados de cada partido, apurado em cada Estado."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 9.504/1997, art. 47, §2º: o tempo do horário eleitoral gratuito é distribuído 90% proporcionalmente ao número de representantes na Câmara dos Deputados (para coligações, soma dos seis maiores partidos) e 10% igualitariamente. O critério é a representação na Câmara, e não o número de filiados, a arrecadação ou sorteio."
+ },
+ {
+  "hash": "4b6cf9338769a2a3c066187ea651a385",
+  "alternativas": [
+   "Depende de prévia autorização legislativa (CF, art. 167, IX).",
+   "Pode ser feita por decreto, sem lei, considerada a hipótese ordinária prevista para a situação",
+   "É livre para o Executivo em caso de urgência.",
+   "Depende apenas de registro no Tribunal de Contas.",
+   "Só é permitida para fundos de pensão privados."
+  ],
+  "correta": 0,
+  "explicacao": "CF, art. 167, IX: é vedada a instituição de fundos de qualquer natureza sem prévia autorização legislativa. O inciso VIII trata de utilização de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos. Os fundos especiais são regulados também pela Lei 4.320/1964, arts. 71 a 74."
+ },
+ {
+  "hash": "5b0afd83d644adc29eed51ed8ec81bbd",
+  "alternativas": [
+   "a totalidade é distribuída igualmente entre todos os municípios do estado, independentemente do valor adicionado gerado em seus respectivos territórios municipais.",
+   "pelo menos metade é distribuída na proporção da população municipal, e o restante conforme critérios livremente definidos pelo governador do estado interessado.",
+   "pelo menos três quartos são distribuídos conforme lei estadual, e até um quarto na proporção do valor adicionado das operações realizadas nos territórios municipais.",
+   "a totalidade é distribuída na proporção do valor adicionado, vedada qualquer parcela vinculada a critérios de desempenho educacional dos municípios beneficiários.",
+   "pelo menos 65% na proporção do valor adicionado das operações em seus territórios, e até 35% conforme lei estadual, com ao menos 10 pontos percentuais por indicadores de educação."
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 158, IV e parágrafo único, com redação da EC 108/2020: 25% do ICMS pertencem aos municípios. Desse total, I) pelo menos 65% na proporção do valor adicionado nas operações realizadas em seus territórios; II) até 35% conforme lei estadual, assegurado que pelo menos 10 pontos percentuais sejam distribuídos com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos. A divisão antiga em 3/4 e 1/4 foi superada pela EC 108/2020."
+ },
+ {
+  "hash": "fe24dcf3fbc23b9748be4d437f99dd8c",
+  "alternativas": [
+   "a despesa com pessoal ultrapassar o limite prudencial previsto na Lei de Responsabilidade Fiscal por um único quadrimestre de apuração.",
+   "o município deixar de realizar audiências públicas durante a elaboração do projeto de lei orçamentária anual do exercício financeiro seguinte.",
+   "não forem prestadas contas devidas na forma da lei, hipótese que, isoladamente, não autoriza intervenção estadual no município inadimplente.",
+   "não for paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada municipal devidamente reconhecida.",
+   "o município descumprir o limite de despesa com pessoal da LRF, hipótese prevista no art. 35 da Constituição."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 35, I: o estado intervém no município que deixar de pagar, sem motivo de força maior, por dois anos consecutivos, a dívida fundada. As demais hipóteses do art. 35 são: não prestação de contas devidas (II), não aplicação do mínimo exigido da receita municipal em ensino e em ações e serviços públicos de saúde (III), e necessidade de assegurar princípios constitucionais, observância de lei, ordem ou decisão judicial (IV). O descumprimento do limite de pessoal da LRF e a ausência de audiências públicas não estão entre elas."
+ },
+ {
+  "hash": "978d6c41a735a97d423d1fa1354c7dec",
+  "alternativas": [
+   "serão computadas integralmente na receita corrente líquida desses entes, elevando proporcionalmente seus limites de despesa com pessoal e de endividamento.",
+   "serão computadas apenas para o cálculo do limite de endividamento, mas não para o limite de despesa com pessoal dos entes federativos beneficiários.",
+   "serão computadas apenas para o cálculo do limite de despesa com pessoal, mas não para o limite de endividamento dos entes federativos beneficiários.",
+   "não serão computadas na receita corrente líquida desses entes para fins de cálculo dos limites de despesa com pessoal e de endividamento.",
+   "substituirão as transferências constitucionais devidas aos entes beneficiários, que deixarão de recebê-las no exercício da execução da emenda parlamentar."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 166, §16: as transferências obrigatórias da União para execução de emendas individuais destinadas a estados, DF e municípios não integram a receita corrente líquida do ente para fins de cálculo dos limites de despesa com pessoal (art. 166, §16) e de endividamento (art. 166-A, §1º, para as transferências especiais), e a execução não depende de convênio nas transferências especiais. As alternativas que as computam, em parte ou no todo, estão erradas."
+ },
+ {
+  "hash": "a51ce6354b9fa589686641509e76d83b",
+  "alternativas": [
+   "21,5% ao Fundo de Participação dos Municípios e 24,5% ao Fundo de Participação dos Estados e do Distrito Federal, invertidos os percentuais constitucionais.",
+   "20% ao Fundo de Participação dos Estados e 20% ao Fundo de Participação dos Municípios, reservado o restante aos fundos constitucionais regionais.",
+   "25% ao Fundo de Participação dos Estados e 25% ao Fundo de Participação dos Municípios, totalizando metade da arrecadação do imposto de renda e do IPI.",
+   "10% ao Fundo de Participação dos Estados e 10% ao Fundo de Participação dos Municípios, percentual idêntico ao do IPI sobre exportações de produtos industrializados.",
+   "21,5% ao FPE e 22,5% ao FPM, mais os acréscimos de 1% (dezembro), 1% (julho) e 1% (setembro) ao FPM."
+  ],
+  "correta": 4,
+  "explicacao": "CF, art. 159, I, a e b: do produto da arrecadação dos impostos sobre renda e IPI, a União entrega 50%, sendo 21,5% ao FPE e 22,5% ao FPM. O FPM recebe ainda 1% no primeiro decêndio de dezembro (EC 55/2007), 1% no primeiro decêndio de julho (EC 84/2014) e 1% no primeiro decêndio de setembro (EC 112/2021), chegando a 25,5% ao longo do ano. A base também inclui o imposto do art. 153, VIII (EC 132/2023)."
+ },
+ {
+  "hash": "6f2f0bc1b46648924a9442791029be9c",
+  "alternativas": [
+   "30 salários mínimos para a Fazenda federal, 40 para as Fazendas estaduais e distrital e 60 para as Fazendas municipais, invertidos os limites do ADCT.",
+   "60 salários mínimos para todas as Fazendas Públicas, independentemente da capacidade financeira do ente federativo devedor condenado judicialmente.",
+   "100 salários mínimos para a Fazenda federal, 60 para as Fazendas estaduais e 40 para as Fazendas municipais, conforme valores atualizados por lei ordinária.",
+   "60 salários mínimos para a Fazenda federal (Lei 10.259/2001), 40 para as Fazendas estaduais e distrital e 30 para as municipais (ADCT, art. 87).",
+   "20 salários mínimos para a Fazenda federal, 30 para as Fazendas estaduais e 40 para as Fazendas municipais, em ordem crescente de capacidade financeira."
+  ],
+  "correta": 3,
+  "explicacao": "ADCT, art. 87: até a edição de lei própria, consideram-se de pequeno valor os débitos de até 40 salários mínimos perante a Fazenda dos Estados e do DF e 30 salários mínimos perante a dos Municípios. O limite de 60 salários mínimos para a Fazenda federal vem da Lei 10.259/2001, art. 17, §1º, e não do ADCT."
+ },
+ {
+  "hash": "7bbf563574c1d88d1ed3b695a1ed7b0e",
+  "alternativas": [
+   "30 salários mínimos para todos os entes federativos, limite uniforme fixado pelo Ato das Disposições Constitucionais Transitórias da Constituição Federal.",
+   "60 salários mínimos para estados e municípios e 40 para a União, em razão da maior capacidade financeira dos entes subnacionais brasileiros atuais.",
+   "100 salários mínimos para a Fazenda federal e 60 para as fazendas estaduais e municipais, valores atualizados anualmente por resolução do Senado Federal.",
+   "60 salários mínimos para a Fazenda federal (Lei 10.259/2001), 40 para a estadual e do DF e 30 para a municipal (ADCT, art. 87).",
+   "o valor do maior benefício do regime geral de previdência social, critério adotado para todos os entes enquanto não editadas leis específicas próprias."
+  ],
+  "correta": 3,
+  "explicacao": "ADCT, art. 87: na ausência de lei própria, RPV de até 40 salários mínimos para Estados e DF (inciso I) e 30 para Municípios (inciso II). Para a União, o limite de 60 salários mínimos decorre da Lei 10.259/2001, art. 17, §1º."
+ },
+ {
+  "hash": "698dca6a9d1ac7f530da1251e7b5bb87",
+  "alternativas": [
+   "a fixação anual das alíquotas do imposto de renda",
+   "a organização interna de cada tribunal de contas estadual",
+   "finanças públicas e dívida pública externa e interna.",
+   "o valor nominal dos salários dos servidores municipais",
+   "a criação de cargos na administração direta federal"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 163: lei complementar disporá sobre finanças públicas; dívida pública externa e interna, incluída a das autarquias, fundações e demais entidades controladas pelo Poder Público; concessão de garantias pelas entidades públicas; emissão e resgate de títulos da dívida pública; fiscalização financeira da administração pública; operações de câmbio; e compatibilização das funções das instituições oficiais de crédito da União."
+ },
+ {
+  "hash": "1219adfd536833dc20b3fecf9c060219",
+  "alternativas": [
+   "2% da receita corrente líquida prevista para o exercício de execução da emenda parlamentar",
+   "1% da receita corrente líquida realizada no exercício anterior, incluídas as emendas de bancada",
+   "2% da receita corrente líquida realizada no exercício anterior.",
+   "0,5% do produto interno bruto apurado pelo Instituto Brasileiro de Geografia e Estatística",
+   "2,5% da receita tributária líquida arrecadada pela União no exercício financeiro anterior"
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 166, §11, com redação da EC 126/2022: é obrigatória a execução das programações das emendas individuais em montante correspondente ao limite de que trata o §9º, ou seja, 2% da receita corrente líquida realizada no exercício anterior ao do encaminhamento do projeto (desse limite, 1,55% cabe às emendas de Deputados e 0,45% às de Senadores, §9º-A). A alternativa que fala em receita prevista para o exercício de execução está errada. As emendas de bancada têm limite próprio de 1% da RCL (§12)."
+ },
+ {
+  "hash": "0d6e9066035e5eda0c5500258cce7007",
+  "alternativas": [
+   "a totalidade dos três por cento, por ser a região mais populosa .",
+   "zero vírgula seis por cento, o mesmo que cabe ao Norte.",
+   "um vírgula oito por cento do total, metade ao semiárido.",
+   "apenas o que for definido em lei ordinária a cada exercício.",
+   "somente recursos de operações de crédito externas vinculadas."
+  ],
+  "correta": 2,
+  "explicacao": "CF, art. 159, I, c: 3% do IR e do IPI são destinados a programas de financiamento do setor produtivo das regiões Norte, Nordeste e Centro-Oeste. A divisão entre as regiões é feita pela Lei 7.827/1989, art. 6º, parágrafo único: 0,6% ao Norte (FNO), 1,8% ao Nordeste (FNE) e 0,6% ao Centro-Oeste (FCO). A Constituição assegura ao semiárido nordestino a metade dos recursos destinados ao Nordeste."
+ },
+ {
+  "hash": "783515a1609bdf1be0d5e608560a0ea5",
+  "alternativas": [
+   "todas as notas abaixo da média obtidas pelos alunos da escola pública",
+   "a lista de professores faltosos no mês anterior ao da notificação feita",
+   "os nomes dos alunos aprovados com distinção ao final do ano letivo",
+   "a relação dos alunos com faltas acima de 30% do percentual legal.",
+   "a relação de alunos aprovados por média ao final do ano letivo"
+  ],
+  "correta": 3,
+  "explicacao": "LDB, art. 12, VIII, a, com redação da Lei 15.231/2025 (antes, Lei 13.803/2019): os estabelecimentos de ensino notificam ao Conselho Tutelar a relação dos alunos com quantidade de faltas acima de 30% do percentual permitido em lei, além (alínea b) das ocorrências e dados sobre casos de violência que envolvam os alunos, especialmente automutilação, tentativas de suicídio e suicídios consumados. O percentual antigo de 50% foi superado."
+ },
+ {
+  "hash": "4246f691837d33045c22852664ea5afb",
+  "alternativas": [
+   "600 horas, distribuídas por 180 dias letivos, excluído o tempo reservado aos exames finais do ano escolar regular",
+   "1.000 horas obrigatórias para todas as escolas, independentemente de oferta de educação em tempo integral no sistema",
+   "800 horas no ensino fundamental e 1.000 horas no ensino médio.",
+   "720 horas, com mínimo de 160 dias letivos, podendo a diferença ser compensada apenas com atividades a distância",
+   "1.400 horas anuais como regra geral, carga correspondente à progressiva ampliação do tempo integral no ensino médio"
+  ],
+  "correta": 2,
+  "explicacao": "LDB, art. 24, I, com redação da Lei 14.945/2024: carga horária mínima anual de 800 horas para o ensino fundamental e de 1.000 horas para o ensino médio, distribuídas por no mínimo 200 dias de efetivo trabalho escolar, excluído o tempo de exames finais. A ampliação para 1.400 horas é progressiva (art. 24, §1º) e não regra geral."
+ },
+ {
+  "hash": "d9d45a974ee3f5a4a16b310c6813c303",
+  "alternativas": [
+   "50% no exercício seguinte, sem necessidade de crédito adicional ou de qualquer controle sobre a aplicação dos recursos recebidos",
+   "10% no primeiro quadrimestre do exercício seguinte, mediante abertura de crédito adicional.",
+   "100% dos recursos em exercícios futuros, vedada a obrigação de aplicação no ano do crédito à conta específica do fundo",
+   "5% apenas, exclusivamente para pagamento de pessoal, proibida sua utilização em manutenção e desenvolvimento do ensino",
+   "nenhum percentual pode ser utilizado no exercício seguinte, devendo saldo não aplicado ser devolvido integralmente à União"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 14.113/2020, art. 25, §3º: até 10% dos recursos recebidos à conta dos Fundos, inclusive os da complementação da União, podem ser utilizados no primeiro quadrimestre do exercício imediatamente subsequente, mediante abertura de crédito adicional. A regra geral é a aplicação no próprio exercício em que os recursos são creditados."
+ },
+ {
+  "hash": "554032feac4b36d69bee4e1fe1388475",
+  "alternativas": [
+   "até 10 anos, conforme prazo definido pela Anvisa segundo a natureza e o risco do produto.",
+   "1 ano, improrrogável, devendo o produto ser retirado do mercado ao fim desse prazo sem nova análise completa",
+   "10 anos, renovável automaticamente sem qualquer avaliação sanitária, ainda que alteradas fórmula ou indicações",
+   "validade indeterminada desde a concessão inicial, dispensadas renovações, reavaliações ou comunicações à Anvisa",
+   "2 anos, renovável uma única vez, após o que o medicamento deve ser substituído por produto de outro fabricante"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 6.360/1976, art. 12, §1º, com a redação incluída pela Lei 13.097/2015: a Anvisa define por ato próprio o prazo para renovação do registro, não superior a 10 anos, considerando a natureza do produto e o risco sanitário. O prazo fixo de 5 anos da redação original foi superado. O registro não é indeterminado nem renovado automaticamente sem avaliação."
+ },
+ {
+  "hash": "1ffd840993c769a9b47849837fac4d4e",
+  "alternativas": [
+   "qualquer cargo efetivo com cargo em comissão de outra esfera de governo, desde que haja compatibilidade de horários.",
+   "um cargo policial com qualquer outro cargo público de nível superior, mediante autorização do comandante da unidade.",
+   "dois de professor, um de professor com outro de qualquer natureza, e dois privativos de profissionais de saúde.",
+   "dois cargos de direção, desde que em unidades da federação diferentes e com horários compatíveis entre si.",
+   "dois cargos técnicos de nível médio quaisquer, em órgãos de esferas diferentes, havendo compatibilidade de horários."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 37, XVI, da Constituição veda a acumulação remunerada de cargos públicos, salvo, havendo compatibilidade de horários: dois cargos de professor; um de professor com outro de qualquer natureza (alínea b, redação da EC 138/2025); e dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. Aplica-se o teto do inciso XI."
+ },
+ {
+  "hash": "961a2be3fa70846c94bdd5ecc2c172be",
+  "alternativas": [
+   "três servidores ou empregados titulares de cargo efetivo ou emprego permanente.",
+   "dois representantes da chefia e dois do sindicato da categoria, em composição paritária e com mandato fixo.",
+   "cinco membros indicados pelo chefe do Poder Executivo, de livre escolha, sem exigência de vínculo efetivo.",
+   "um servidor titular de cargo em comissão e dois estagiários.",
+   "um único servidor designado pela autoridade máxima, com mandato de dois anos."
+  ],
+  "correta": 0,
+  "explicacao": "A Comissão de Ética é integrada por três servidores ou empregados titulares de cargo efetivo ou emprego permanente (art. 2º do Decreto 1.171/1994, que aprovou o Código). O art. 5º do Decreto 6.029/2007 mantém três titulares e três suplentes do quadro permanente. Não há composição paritária com sindicato, livre escolha sem vínculo nem participação de estagiários."
+ },
+ {
+  "hash": "e698e323cfb1423f36dda2a1e884743c",
+  "alternativas": [
+   "público, com transmissão obrigatória.",
+   "estritamente verbal, sem registro.",
+   "sigiloso até para a Comissão.",
+   "exclusivo dos superiores hierárquicos.",
+   "reservado."
+  ],
+  "correta": 4,
+  "explicacao": "O procedimento de apuração é mantido com a chancela de \"reservado\" até a sua conclusão (art. 13 do Decreto 6.029/2007, que revogou o rito antes previsto no inciso XIX do Código de Ética). Concluída a investigação e após a deliberação da comissão, os autos deixam de ser reservados. Não há transmissão pública nem dispensa de registro."
+ },
+ {
+  "hash": "963ed6121c1c01c65b0fa50cc57562e1",
+  "alternativas": [
+   "da proibição absoluta de qualquer demanda judicial por medicamentos contra entes públicos no contexto descrito, em regra geral na situação analisada.",
+   "do dever estatal de fornecer medicamento de alto custo não incorporado ao SUS, fixando critérios excepcionais para sua concessão judicial.",
+   "da obrigatoriedade de planos privados cobrirem tratamentos experimentais no exterior.",
+   "do piso salarial nacional de profissionais de enfermagem empregados em hospitais privados.",
+   "da competência exclusiva dos municípios para incorporar tecnologias ao sistema público."
+  ],
+  "correta": 1,
+  "explicacao": "No Tema 6 o STF fixou que a falta do medicamento nas listas do SUS impede, como regra, o fornecimento por decisão judicial. Excepcionalmente, admite-se a concessão de fármaco registrado na Anvisa e não incorporado, se o autor provar requisitos cumulativos, como a negativa administrativa, a impossibilidade de substituição por remédio do SUS, evidência científica de alto nível, a imprescindibilidade clínica e a incapacidade financeira."
+ },
+ {
+  "hash": "159ee83bf9c98d34a2326e91d7328e73",
+  "alternativas": [
+   "isenção total e ilimitada da conta de energia elétrica da família , ressalvadas as hipóteses excepcionais previstas na legislação vigente sobre a matéria.",
+   "desconto apenas sobre multas e juros de contas em atraso.",
+   "gratuidade de energia apenas para entidades de assistência social.",
+   "crédito em dinheiro equivalente ao valor da conta de luz mensal.",
+   "desconto sobre a tarifa de energia elétrica residencial para o consumo mensal dentro do limite fixado em lei."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para a parcela do consumo até 80 kWh/mês e sem desconto sobre o que a excede. Beneficia família do CadÚnico com renda per capita de até meio salário mínimo ou com beneficiário do BPC. Não é isenção ilimitada nem crédito em dinheiro."
+ },
+ {
+  "hash": "e55a0d79c62617feb9a42565208202da",
+  "alternativas": [
+   "mensal vitalício equivalente a um salário mínimo",
+   "em valor correspondente a percentual do preço médio do botijão de gás de cozinha, na modalidade monetária",
+   "anual em parcela única de cesta básica, substituindo integralmente o Bolsa Família das famílias contempladas pelo programa",
+   "exclusivo a famílias com idoso beneficiário do BPC, vedado o acesso de famílias apenas inscritas no Cadastro Único federal",
+   "mensal e vitalício no valor de um salário mínimo"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 14.237/2021, hoje Auxílio Gás do Povo (redação da Lei 15.348/2026): há pagamento em dinheiro, de no mínimo 50% do preço médio do botijão de 13 kg, e gratuidade da recarga, que passa a ter prioridade. A lei mantém prioridade para mulheres vítimas de violência doméstica sob medida protetiva."
+ },
+ {
+  "hash": "7a2fc582534afbe3c31d4145f510a14f",
+  "alternativas": [
+   "isenção integral da fatura de energia, sem limite de consumo, enquanto mantiverem o cadastro atualizado anualmente",
+   "desconto de cem por cento sobre o consumo mensal de até oitenta quilowatts-hora de energia elétrica",
+   "desconto de cinquenta por cento sobre o consumo total, idêntico ao das demais famílias de baixa renda do programa",
+   "crédito mensal em dinheiro equivalente ao consumo médio das famílias da comunidade indígena ou quilombola atendida",
+   "gratuidade apenas da taxa de iluminação pública, mantido o pagamento integral da energia consumida no domicílio"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 12.212/2010, art. 2º, § 4º, com a redação da Lei 15.235/2025: famílias indígenas e quilombolas inscritas no CadÚnico que atendam aos requisitos têm desconto de 100% até 80 kWh/mês. Não há isenção sem limite de consumo nem crédito em dinheiro."
+ },
+ {
+  "hash": "92610a7c9c037236dd99de2baeabe8ea",
+  "alternativas": [
+   "em percentual único de cinquenta por cento sobre o valor total da fatura, sem limite de consumo mensal da família, no caso examinado",
+   "apenas sobre a taxa de iluminação pública municipal, mantido integral o preço da energia consumida no domicílio",
+   "somente nos meses de verão, quando o consumo de energia das famílias de baixa renda tende a aumentar no país",
+   "sobre a parcela inicial do consumo mensal, até o limite fixado em lei, sem desconto sobre o que o excede",
+   "mediante reembolso anual em dinheiro, calculado sobre o consumo médio do ano anterior da unidade consumidora"
+  ],
+  "correta": 3,
+  "explicacao": "Lei 12.212/2010, art. 1º, com a redação da Lei 15.235/2025: desconto de 100% para o consumo até 80 kWh/mês e de 0% para a parcela superior. Não há percentual único sobre toda a fatura, sazonalidade nem reembolso."
+ },
+ {
+  "hash": "ab578345eda5c52406d539ca4688fcbd",
+  "alternativas": [
+   "a concessão de empréstimos para custeio da folha de pessoal do ente controlador em situação de dificuldade fiscal",
+   "a abertura de crédito para pagamento de precatórios vencidos do ente controlador da instituição financeira estatal",
+   "a antecipação de receita orçamentária do ente controlador, por se tratar de operação de curto prazo no exercício",
+   "a concessão de garantias pela instituição estatal a operações de crédito contratadas pelo ente que a controla",
+   "a aquisição de títulos da dívida de emissão da União para aplicação de recursos próprios da instituição financeira"
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único não impede a instituição de adquirir, no mercado, títulos da dívida pública para atender investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "f2e5323d11e1a370f7f8b66c3dc828c0",
+  "alternativas": [
+   "apenas os gastos com pessoal ativo e inativo do Poder Executivo, incluídos os encargos sociais e as contribuições recolhidas às entidades de previdência.",
+   "os valores transferidos a Estados e Municípios por determinação constitucional ou legal e as contribuições do art. 195, I, a, e II, e do art. 239 da Constituição.",
+   "o montante da dívida consolidada líquida do ente federado.",
+   "as receitas de capital oriundas de operações de crédito interno.",
+   "os restos a pagar processados inscritos no exercício anterior."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 2º, IV: a RCL soma as receitas correntes do mês e dos onze anteriores, excluídas as duplicidades. Na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Dívida e restos a pagar não são deduções."
+ },
+ {
+  "hash": "2761aafec81156f3b29785b7baa97cf4",
+  "alternativas": [
+   "pagamento de pessoal ativo e inativo da administração federal direta, autárquica e fundacional, como dedução principal da receita corrente líquida da União calculada",
+   "amortização da dívida pública mobiliária federal, deduzida integralmente da receita corrente para apuração de limites de pessoal e endividamento previstos na LRF",
+   "despesas com saúde e educação vinculadas constitucionalmente, excluídas da receita corrente líquida para cálculo de limites fiscais estabelecidos pela lei complementar",
+   "investimentos em infraestrutura de transportes e energia, deduzidos da receita corrente líquida em razão de sua natureza de despesa de capital do orçamento federal",
+   "financiamento da previdência (art. 195, I, a, e II, da Constituição) e para o PIS/PASEP (art. 239)"
+  ],
+  "correta": 4,
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a (do empregador sobre a folha), e II (do trabalhador), além das do art. 239 (PIS/PASEP). COFINS e CSLL não são deduzidas."
+ },
+ {
+  "hash": "2889253135faf631df53d80f5b93f06d",
+  "alternativas": [
+   "todas as despesas de pessoal e custeio, de modo que a RCL corresponda ao superávit financeiro apurado no balanço patrimonial anual.",
+   "receitas de operações de crédito e alienação de bens, que são receitas de capital e não integram a base de cálculo da RCL.",
+   "apenas multas de trânsito e receitas patrimoniais, mantendo-se integralmente impostos e contribuições arrecadados pela União Federal.",
+   "transferências constitucionais a estados e municípios, contribuições previdenciárias do art. 195, I, a, e II, e PIS/PASEP.",
+   "transferências voluntárias recebidas de outros entes, ainda que destinadas ao custeio de programas de saúde e educação pública."
+  ],
+  "correta": 3,
+  "explicacao": "LRF, art. 2º, IV, a: na União, deduzem-se as transferências constitucionais ou legais a Estados e Municípios e as contribuições do art. 195, I, a, e II, e do art. 239 da CF. Operações de crédito e alienação de bens são receitas de capital e nem entram na base."
+ },
+ {
+  "hash": "b9a5ff366d65cc565445f16e25ba19b8",
+  "alternativas": [
+   "a concessão de empréstimos destinados ao pagamento de despesas correntes de custeio, desde que autorizada na lei orçamentária anual do ente controlador.",
+   "a realização de operações de antecipação de receita orçamentária, desde que liquidadas até o dia dez de dezembro do exercício de sua contratação.",
+   "a aquisição, no mercado, de títulos da dívida pública para investimento de clientes, ou de títulos da União para aplicação de recursos próprios.",
+   "a concessão de garantias a operações de crédito do ente controlador destinadas a investimentos em infraestrutura urbana e saneamento básico.",
+   "a aquisição de títulos da dívida pública de outros entes da Federação, para composição da carteira de investimentos da instituição financeira estatal."
+  ],
+  "correta": 2,
+  "explicacao": "LRF, art. 33: a operação irregular é nula, com devolução do principal sem juros. Art. 36: instituição financeira estatal não empresta ao ente que a controla; o parágrafo único permite adquirir, no mercado, títulos da dívida pública para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "db6953c3c13895ef965dfbd585f02fd1",
+  "alternativas": [
+   "a qualquer pessoa jurídica de direito privado nacional, ainda que sem nenhum vínculo societário ou contratual com o ente que controla a instituição financeira.",
+   "ao ente controlador, o que não a impede de adquirir títulos da dívida de emissão da União para aplicação de recursos próprios.",
+   "a outros entes da Federação, em qualquer hipótese e sem exceção, inclusive quando a operação não se destine a despesas correntes nem a refinanciar dívidas.",
+   "apenas a empresas estatais dependentes do mesmo ente.",
+   "somente a partidos políticos e organizações religiosas."
+  ],
+  "correta": 1,
+  "explicacao": "LRF, art. 36: é proibida a operação de crédito entre instituição financeira estatal e o ente que a controla, como beneficiário. O parágrafo único permite adquirir, no mercado, títulos para investimento de clientes, ou títulos da União para aplicar recursos próprios."
+ },
+ {
+  "hash": "1e87213a6bad3de500f6e3005996b058",
+  "alternativas": [
+   "30 de abril do exercício seguinte, em publicação no Diário Oficial da União e em meio eletrônico de acesso público.",
+   "31 de março do exercício seguinte, juntamente com a prestação de contas anual do Presidente da República ao Congresso Nacional.",
+   "30 de junho do exercício seguinte, por meio eletrônico de acesso público.",
+   "30 de setembro do exercício seguinte, após o julgamento das contas dos chefes do Poder Executivo pelos tribunais de contas.",
+   "31 de dezembro do exercício seguinte, como parte integrante do balanço geral da União publicado pelo Tesouro Nacional."
+  ],
+  "correta": 2,
+  "explicacao": "LRF, art. 51: a União promove a consolidação até 30 de junho, relativa ao exercício anterior. Pelo § 1º, na redação da LC 178/2021, Estados e Municípios encaminham suas contas à União até 30 de abril."
+ },
+ {
+  "hash": "0dd1408f2d923ee6f54c12978618665b",
+  "alternativas": [
+   "a propriedade exclusiva de todas as jazidas minerais e dos potenciais de energia hidráulica situados em seus respectivos territórios.",
+   "o direito de instituir imposto sobre a extração de petróleo e gás natural.",
+   "a totalidade dos royalties, sem qualquer parcela da União.",
+   "participação no resultado da exploração de petróleo, gás natural, recursos hídricos para energia e outros minerais, ou compensação financeira.",
+   "isenção de todos os tributos federais incidentes sobre a exploração."
+  ],
+  "correta": 3,
+  "explicacao": "CF, art. 20, § 1º: participação no resultado ou compensação financeira pela exploração desses recursos. O enunciado usa a redação anterior à EC 102/2019, que passou a assegurar o direito à União, aos Estados, ao Distrito Federal e aos Municípios, no lugar de órgãos da administração direta da União."
+ },
+ {
+  "hash": "acc844e58f229c79129f63f4bebd546b",
+  "alternativas": [
+   "tributária vinculada ao imposto de renda, repartida pelos percentuais do Fundo de Participação dos Estados e do Distrito Federal.",
+   "originária/patrimonial decorrente da exploração de bens públicos, distinta de tributo repartido por fundos de participação.",
+   "de operação de crédito contratada com empresas exploradoras, sujeita a limites do Senado e registro como dívida consolidada do ente.",
+   "decorrente de multa administrativa aplicada a concessionárias, sempre classificada como receita de capital para fins orçamentários do ente.",
+   "transferência voluntária da União, concedida discricionariamente por convênio e suspensa sempre que o ente descumprir limites da LRF."
+  ],
+  "correta": 1,
+  "explicacao": "CF, art. 20, § 1º: royalties e compensação financeira são receita originária, pela exploração de bens públicos. O enunciado usa a redação anterior à EC 102/2019; o texto atual assegura o direito à União, aos Estados, ao Distrito Federal e aos Municípios."
+ },
+ {
+  "hash": "33e3c99e20ef216a6b0555d61c9bb2bf",
+  "alternativas": [
+   "70% dos recursos à compra de produtos ultraprocessados de grandes distribuidores nacionais do setor alimentício.",
+   "10% dos recursos à agricultura familiar, percentual máximo permitido para compras diretas de pequenos produtores, sem necessidade de observância dos requisitos legais pertinentes.",
+   "100% dos recursos a importação de alimentos, vedada aquisição de produção local ou regional pelo programa.",
+   "nenhum percentual mínimo, cabendo ao gestor adquirir livremente sem critérios nutricionais ou de origem.",
+   "45% dos recursos à compra direta de produtos da agricultura familiar e do empreendedor familiar rural ou suas organizações."
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: no mínimo 45% dos recursos do FNDE no PNAE vão para a agricultura familiar e o empreendedor familiar rural, desde 1º de janeiro de 2026."
+ },
+ {
+  "hash": "f69379582798f30b56943c30ddf79c45",
+  "alternativas": [
+   "10% dos recursos repassados, hipótese incompatível com a disciplina legal aplicável",
+   "50% dos recursos repassados",
+   "5% dos recursos repassados",
+   "90% dos recursos repassados",
+   "45% dos recursos repassados"
+  ],
+  "correta": 4,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: mínimo de 45% para a agricultura familiar e o empreendedor familiar rural ou suas organizações, desde 1º de janeiro de 2026."
+ },
+ {
+  "hash": "6ec6a376319c00ea6e2db9fc25a29cbe",
+  "alternativas": [
+   "parcela dos recursos federais seja aplicada na compra direta de produtos da agricultura familiar, fortalecendo produtores locais e a qualidade das refeições",
+   "toda a merenda seja composta por produtos ultraprocessados importados — entendimento que se aplicaria de modo uniforme a todas as situações, sem admitir as exceções previstas em lei.",
+   "a alimentação escolar seja custeada exclusivamente pelas famílias",
+   "seja proibida a oferta de frutas e hortaliças nas escolas públicas",
+   "os cardápios dispensem acompanhamento de nutricionista responsável"
+  ],
+  "correta": 0,
+  "explicacao": "Lei 11.947/2009, art. 14, na redação da Lei 15.226/2025: o PNAE reserva ao menos 45% dos recursos do FNDE à agricultura familiar; a lei também exige cardápios elaborados por nutricionista."
+ },
+ {
+  "hash": "67f674d93ba18537a3e167a884ece1ed",
+  "alternativas": [
+   "por cada município, conforme sua arrecadação de impostos locais",
+   "por ato do MEC, pela soma do INPC e de parte do ganho real do Fundeb",
+   "pelo Congresso Nacional, mediante lei aprovada a cada ano letivo",
+   "pelos sindicatos da categoria, em convenção coletiva nacional",
+   "pelo STF, no julgamento de ações sobre remuneração de professores"
+  ],
+  "correta": 1,
+  "explicacao": "Lei 11.738/2008, art. 5º, na redação da Lei 15.437/2026: o MEC edita o ato até o último dia útil de janeiro; o percentual soma o INPC do ano anterior a 50% da média, em cinco anos, da variação real da contribuição de Estados, DF e Municípios ao Fundeb, observados os limites do § 4º."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
