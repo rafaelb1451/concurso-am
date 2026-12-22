@@ -3302,18 +3302,6 @@
   "explicacao": "CLT, art. 868, parágrafo único: o tribunal fixa o prazo de vigência da sentença normativa, que não pode ser superior a quatro anos. O limite de dois anos é o da convenção e do acordo coletivo (art. 614, § 3º)."
  },
  {
-  "hash": "7449e8f3f4761d57c7743da63412a898",
-  "alternativas": [
-   "criação automática de sindicato onde não há organização dos trabalhadores da categoria",
-   "aplicação de norma coletiva de categoria totalmente diversa",
-   "dispensa de publicação e depósito da norma estendida",
-   "extensão a empregados de outro país sem vínculo com categoria inorganizada brasileira, ainda que sem identidade de condições de trabalho com os trabalhadores abrangidos pela convenção coletiva originária",
-   "prevalência de norma estendida sobre lei federal imperativa"
-  ],
-  "correta": 0,
-  "explicacao": "A CLT admite que federação (e, na falta, confederação) celebre convenção para categoria inorganizada em sindicato (art. 611, § 2º), e prevê o procedimento do acordo coletivo quando o sindicato se recusa a negociar (art. 617); a extensão da norma coletiva exige requisitos formais. Nada disso cria sindicato automaticamente, afasta a publicidade/depósito (art. 614) ou permite norma abaixo dos direitos indisponíveis (art. 611-B)."
- },
- {
   "hash": "c336636a7ea27d397cbbb1d2bd7002d4",
   "alternativas": [
    "a aposentadoria, transformando mandato temporário em estabilidade definitiva e vitalícia no emprego ocupado pelo trabalhador eleito",
@@ -3656,17 +3644,6 @@
    "necessidade de autorização individual de todos os titulares, requisito indispensável a qualquer ação coletiva ajuizada por associação civil regularmente constituída para defesa de interesses difusos"
   ],
   "correta": 0
- },
- {
-  "hash": "da4cc8757023ccd6899ca182428f11fe",
-  "alternativas": [
-   "extinção de qualquer fiscalização futura sobre a atividade",
-   "impossibilidade de execução judicial em caso de descumprimento",
-   "quitação integral do dano, ainda que não reparado",
-   "dispensa de cumprimento de normas ambientais posteriores mais protetivas, congelando padrão de conduta de empresa no momento da assinatura de compromisso de ajustamento de conduta celebrado com órgão público legitimado para defesa de interesses difusos lesados",
-   "confissão de culpa penal ou renúncia ao direito de defesa em outras esferas de responsabilização"
-  ],
-  "correta": 4
  },
  {
   "hash": "624170c6667755706d4500c6a734e7fc",
@@ -9308,6 +9285,194 @@
  },
  {
   "hash": "a7b40e76ebe2a01ca52593f485c458c0",
+  "ativa": false
+ },
+ {
+  "hash": "4e4f059c753502e1a2b61c3860a3d006",
+  "ativa": false
+ },
+ {
+  "hash": "aac3f798a7f30d73509119c109a26490",
+  "ativa": false
+ },
+ {
+  "hash": "dc0ae5b1aa80ed3e43fb4424b8794cba",
+  "ativa": false
+ },
+ {
+  "hash": "7449e8f3f4761d57c7743da63412a898",
+  "ativa": false
+ },
+ {
+  "hash": "aff92df78925609e322968195a06434a",
+  "ativa": false
+ },
+ {
+  "hash": "da4cc8757023ccd6899ca182428f11fe",
+  "ativa": false
+ },
+ {
+  "hash": "c48d296cfc0d90691043fef07c9cec1c",
+  "ativa": false
+ },
+ {
+  "hash": "d5981a152813d3a64f50769f679a35c3",
+  "ativa": false
+ },
+ {
+  "hash": "f263273180e01b645fefa29db9124ead",
+  "ativa": false
+ },
+ {
+  "hash": "9610b79353a197ba9717177fb6d9b962",
+  "ativa": false
+ },
+ {
+  "hash": "7d3f46ef7f83794e583e7836c7d65af5",
+  "ativa": false
+ },
+ {
+  "hash": "615b2f05c846371b5427f33a4053fb38",
+  "ativa": false
+ },
+ {
+  "hash": "b72c58d9a8df991f0fec85d195533fed",
+  "ativa": false
+ },
+ {
+  "hash": "09faf8f0f0ea5f2b3f0bda387a825fff",
+  "ativa": false
+ },
+ {
+  "hash": "26dcade6657a105292d2001b3f87804f",
+  "ativa": false
+ },
+ {
+  "hash": "c010454da72e57a4a923a2755ac4066c",
+  "ativa": false
+ },
+ {
+  "hash": "2581f1067c6aa0a280258de40031644f",
+  "ativa": false
+ },
+ {
+  "hash": "c519f7e053eb5d43370eb98fb6dd8276",
+  "ativa": false
+ },
+ {
+  "hash": "afe1b061594be9797cf748a3235ae589",
+  "ativa": false
+ },
+ {
+  "hash": "472702a653c6cf9876bc848e438f1d0d",
+  "ativa": false
+ },
+ {
+  "hash": "1966394158e70a189e320d17f9b8d32e",
+  "ativa": false
+ },
+ {
+  "hash": "2bd20b0d3d0ab7693fd8bc854d462f46",
+  "ativa": false
+ },
+ {
+  "hash": "0fc047f61af661cb6c7ca04c073dc4bd",
+  "ativa": false
+ },
+ {
+  "hash": "252ee58ea6f053a004222aeff64b598a",
+  "ativa": false
+ },
+ {
+  "hash": "f4d0932a18b70c3865685b7ad9fa157c",
+  "ativa": false
+ },
+ {
+  "hash": "51b4c311f1e4e48128551d3e90046076",
+  "ativa": false
+ },
+ {
+  "hash": "73f4f1342826f32d115a15f87f36c680",
+  "ativa": false
+ },
+ {
+  "hash": "72a080241a1b0880045d3c4d15780ede",
+  "ativa": false
+ },
+ {
+  "hash": "61a2280c6f9cf11138682a716449417f",
+  "ativa": false
+ },
+ {
+  "hash": "e2f5158558077c6c354fe077859033aa",
+  "ativa": false
+ },
+ {
+  "hash": "bbe524187b3cf740fc870aed0ae72124",
+  "ativa": false
+ },
+ {
+  "hash": "2c7fff804995ca584b2927df43be3ca9",
+  "ativa": false
+ },
+ {
+  "hash": "2fb8ce0e04ae50409d6d5a29ad123979",
+  "ativa": false
+ },
+ {
+  "hash": "081b6405bd3da93b0428b266daeb8eae",
+  "ativa": false
+ },
+ {
+  "hash": "c42bf32148279681fd1a82368da75b89",
+  "ativa": false
+ },
+ {
+  "hash": "85ea116dbb6197a4feb13d36e315d75f",
+  "ativa": false
+ },
+ {
+  "hash": "8ead3d4d67ec72eea92549ab14039fd0",
+  "ativa": false
+ },
+ {
+  "hash": "7e0853537704f7d63cfe8aeb5b0e6850",
+  "ativa": false
+ },
+ {
+  "hash": "07c3787937a650c9f06db8046b7e67fe",
+  "ativa": false
+ },
+ {
+  "hash": "70034f481a68868aea463ec16e4c9654",
+  "ativa": false
+ },
+ {
+  "hash": "54d0beeabd2faf4613a73cd40952f94c",
+  "ativa": false
+ },
+ {
+  "hash": "5716c263a5eed926d430d9ffd49782e0",
+  "ativa": false
+ },
+ {
+  "hash": "bbcc7eb86cbe1cbb09650b1079d64cdd",
+  "ativa": false
+ },
+ {
+  "hash": "00936e4ad382246d3971b505f1152d89",
+  "ativa": false
+ },
+ {
+  "hash": "66607ff92111f29e509a0c6f10d4f62c",
+  "ativa": false
+ },
+ {
+  "hash": "e76c88d259e29eb04ec42708adf83a57",
+  "ativa": false
+ },
+ {
+  "hash": "ae42b96aa8992f03f9726f41de4372b9",
   "ativa": false
  },
  {
