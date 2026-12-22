@@ -4452,7 +4452,7 @@
   "hash": "0499a5b2a75e6f08f0d7e22461115594",
   "alternativas": [
    "condena o acusado a pena privativa de liberdade, hipótese típica de apelação contra sentença de mérito proferida.",
-   "absolve o acusado por insuficiência de provas, decisão impugnável apenas por revisão criminal após trânsito em julgado, sem que caiba interpretação conforme a legislação vigente sobre o assunto.",
+   "absolve o acusado por insuficiência de provas, decisão impugnável apenas por revisão criminal após trânsito em julgado.",
    "determina simples juntada de documento aos autos, ato ordinatório sem conteúdo decisório relevante para as partes.",
    "não recebe a denúncia, decide sobre prisão preventiva ou concede ou nega a menagem, nos casos legais.",
    "homologa acordo disciplinar interno da unidade, matéria estranha à jurisdição da Justiça Militar competente."
@@ -4527,7 +4527,7 @@
    "apresentar recurso contra sentença, exercício de direito que automaticamente revoga benefício concedido ao réu.",
    "descumprir a sentença, for condenado por crime doloso ou não reparar o dano sem motivo.",
    "receber promoção por antiguidade, fato administrativo incompatível com manutenção da suspensão condicional.",
-   "solicitar assistência jurídica gratuita, conduta que demonstra descumprimento das condições do período de prova, ainda que haja disciplina normativa específica sobre a matéria."
+   "solicitar assistência jurídica gratuita, conduta que demonstra descumprimento das condições do período de prova."
   ],
   "correta": 2,
   "explicacao": "CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave."
@@ -5038,10 +5038,10 @@
  {
   "hash": "5a653ec93d5d709dbfc5246cfcea460c",
   "alternativas": [
-   "civis que pratiquem crime militar contra a administração militar estadual, em qualquer hipótese prevista em lei, sem necessidade de fundamentação específica nem de análise das particularidades do fato",
+   "civis que pratiquem crime militar contra a administração militar estadual, em qualquer hipótese prevista em lei",
    "militares das Forças Armadas por crimes militares praticados no território do respectivo Estado",
    "apenas ações disciplinares, sem competência para julgar crimes militares de policiais militares",
-   "todos os crimes dolosos contra a vida praticados por policiais militares, inclusive contra civil, sem exceção",
+   "todos os crimes dolosos contra a vida praticados por policiais militares, inclusive quando a vítima for civil, afastada em qualquer caso a competência do Tribunal do Júri, e as respectivas ações disciplinares",
    "os militares dos Estados nos crimes militares definidos em lei e nas ações judiciais contra atos disciplinares militares, ressalvada a competência do júri nos crimes dolosos contra a vida de civil"
   ],
   "correta": 4,
@@ -5407,6 +5407,171 @@
    "quinhentos metros, para alertar condutores ainda distantes do local da pane"
   ],
   "correta": 2
+ },
+ {
+  "hash": "b66e2be6cd5e0d10e96794d4fca771a8",
+  "alternativas": [
+   "válida se confirmar culpa do acusado, pois verdade real prevalece sobre garantias constitucionais do investigado.",
+   "admissível apenas contra praças, vedada sua utilização em processos contra oficiais das Forças Armadas.",
+   "lícita se autorizada verbalmente pelo comandante da unidade, dispensada ordem judicial fundamentada prévia.",
+   "ilícita e inadmissível no processo, devendo ser desentranhada, ressalvadas hipóteses legais de prova derivada com fonte independente.",
+   "irregularidade sanável pela juntada posterior de autorização judicial retroativa à interceptação realizada."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "6764ed78d1655695e0a23cb1e5f4ddc6",
+  "alternativas": [
+   "apenas reclamação disciplinar ao comandante da unidade onde o militar está preso",
+   "somente recurso de apelação após a sentença final do Conselho de Justiça competente",
+   "mandado de segurança perante a Justiça Federal comum, em qualquer hipótese de prisão militar",
+   "habeas corpus perante o Superior Tribunal Militar, sem prejuízo da competência originária prevista em lei",
+   "nenhum remédio judicial, pois prisões militares são atos de comando insuscetíveis de controle"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "abfbae078bf36f8e29919096254eaca3",
+  "alternativas": [
+   "é dispensável sempre que houver confissão detalhada do acusado, prestada perante a autoridade policial militar encarregada",
+   "é indispensável, não podendo ser suprido pela confissão do acusado, conforme regra aplicável também ao processo penal militar",
+   "só é exigido em crimes contra a vida, sendo facultativo nos demais crimes que deixam vestígios",
+   "pode ser realizado por qualquer militar, ainda que sem conhecimento técnico ou nomeação formal",
+   "deve ser feito apenas após a sentença, para confirmar a condenação proferida pelo Conselho"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "227670eae113dd4b718409946aa55550",
+  "alternativas": [
+   "limpeza imediata do local para restabelecer rotina da unidade, dispensada perícia em crimes com vestígios materiais.",
+   "apenas oitiva do investigado, vedada produção de prova pericial antes do oferecimento da denúncia pelo MPM.",
+   "substituição do exame de corpo de delito por confissão do acusado, ainda que disponíveis vestígios do fato.",
+   "preservação do local, exame de corpo de delito e demais perícias necessárias, além de oitiva de testemunhas e juntada de documentos.",
+   "destruição de objetos apreendidos após fotografia simples, sem cadeia de custódia nem exame técnico especializado."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "90d31899834c7d1cf0d518b09bafdf87",
+  "alternativas": [
+   "é decidido exclusivamente pela autoridade policial militar que presidiu o inquérito, que ordena o arquivamento por conta própria, sem qualquer controle do Ministério Público ou do juiz",
+   "pode ser decretado pelo comandante da unidade, com efeito de coisa julgada material definitiva",
+   "depende de autorização do indiciado e da vítima, por se tratar de direito disponível das partes",
+   "é vedado no processo penal militar, devendo o Ministério Público denunciar mesmo sem indícios mínimos",
+   "é requerido pelo Ministério Público Militar e decidido pela autoridade judiciária militar; discordando o juiz, remete os autos à instância superior do Ministério Público, na forma legal"
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "e24e9c40772ef36bdd7264e06801aca5",
+  "alternativas": [
+   "do Código de Processo Civil, em qualquer hipótese, prevalecendo sobre o CPPM em matéria probatória",
+   "apenas dos regulamentos disciplinares de cada Força, sem qualquer norma processual geral aplicável",
+   "exclusivamente da jurisprudência do Superior Tribunal Militar, vedada a analogia em processo penal",
+   "do Código de Processo Penal comum, desde que não haja prejuízo para a índole do processo penal militar",
+   "do Código Penal comum, que regula prazos, recursos e atos de instrução no processo militar"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "9f5d174537cad771eb6da054108ad06d",
+  "alternativas": [
+   "julgar crimes militares de menor potencial ofensivo, aplicando diretamente penas restritivas de direitos",
+   "apurar crimes militares e sua autoria, por meio de inquérito policial militar, cumprindo requisições da Justiça Militar e do Ministério Público",
+   "promover a ação penal militar, oferecendo denúncia perante o Conselho de Justiça competente e sustentando a acusação em juízo até a sentença",
+   "decretar prisão preventiva de militar, sem necessidade de decisão da autoridade judiciária militar",
+   "arquivar definitivamente o inquérito, sem controle do Ministério Público ou do juiz competente"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "d9182a633c352300a2afdd5fd0603153",
+  "alternativas": [
+   "apurar a existência de crime militar e sua autoria, reunindo elementos para a propositura da ação penal",
+   "condenar o indiciado, substituindo o processo penal militar perante o Conselho de Justiça",
+   "aplicar sanção disciplinar definitiva, dispensando processo administrativo disciplinar próprio",
+   "fixar indenização civil à vítima, com força de título executivo judicial definitivo",
+   "substituir a denúncia do Ministério Público Militar em qualquer crime de ação pública"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "c90db9cd12b9aa2b2f3ae234778beb5b",
+  "alternativas": [
+   "comunicar imediatamente a prisão à autoridade judiciária militar competente e ao Ministério Público, com remessa do auto no prazo legal",
+   "aguardar a conclusão do inquérito policial militar para só então comunicar a prisão à autoridade judiciária competente para o caso",
+   "manter o preso incomunicável por até dez dias, para preservar o sigilo das investigações militares",
+   "solicitar autorização do comandante para comunicar a prisão ao juiz e ao Ministério Público",
+   "soltar o preso após 24 horas em qualquer hipótese, ainda que presentes requisitos de prisão preventiva"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "542fef8241b86e6f352a76158d4cda17",
+  "alternativas": [
+   "pena acessória de reforma compulsória aplicada a oficial condenado por crime militar grave",
+   "perdão judicial concedido pelo Conselho de Justiça após o cumprimento de metade da pena",
+   "transferência do militar preso preventivamente para unidade prisional comum, onde aguarda o julgamento junto aos demais presos, sem qualquer restrição adicional",
+   "medida que permite ao acusado aguardar o processo em liberdade restrita, no lugar que lhe for designado, sob compromisso e fiscalização, nos casos previstos em lei",
+   "autorização para o acusado exercer comércio fora da unidade enquanto responde ao processo"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e09ff6314f26c2f5df594b89a5923343",
+  "alternativas": [
+   "julgamento imediato e oral pelo comandante da unidade, sem denúncia, sem defesa técnica e sem qualquer intervenção do Ministério Público Militar",
+   "arquivamento automático se o militar se apresentar espontaneamente após oito dias de ausência",
+   "lavratura de termo de deserção, exame/inspeção e instrução sumária, com prazos próprios e julgamento pelo órgão competente, assegurada a defesa",
+   "conversão automática em transgressão disciplinar, sem possibilidade de pena privativa de liberdade",
+   "suspensão do processo até que o militar complete o tempo de serviço militar obrigatório"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "76afc63ee43f2cde0e1c76765fdb2d11",
+  "alternativas": [
+   "apenas dispositivo condenatório, dispensada fundamentação quando decisão for proferida por conselho de justiça.",
+   "somente relatório dos fatos, vedada análise de teses defensivas para preservar imparcialidade do julgador.",
+   "relatório, fundamentação com análise das provas e do direito, e dispositivo com absolvição ou condenação e pena aplicada.",
+   "autorização do comando para execução da pena, sem a qual sentença judicial não produz qualquer efeito jurídico.",
+   "fixação de sanção disciplinar substitutiva, ainda que o fato constitua crime militar devidamente comprovado."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "87426a19330831bd029de81d2436deed",
+  "alternativas": [
+   "mérito de sentença condenatória, substituindo apelação cabível contra decisão final do conselho de justiça.",
+   "sanção disciplinar aplicada por comandante, matéria administrativa estranha ao processo penal militar em curso.",
+   "interpretação de lei pelo juiz em decisão fundamentada, ainda que haja recurso próprio previsto na legislação.",
+   "conduta de testemunha que faltou à audiência, mediante aplicação direta de pena privativa de liberdade.",
+   "erro ou abuso que importe inversão tumultuária dos atos e fórmulas legais do processo, quando não houver recurso específico."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "62ce0363065d5f8611db440ebc244c25",
+  "alternativas": [
+   "defender acusados militares carentes, substituindo a Defensoria Pública da União nos processos perante a JMU.",
+   "julgar recursos contra sentenças de conselhos de justiça, atuando como órgão jurisdicional de segunda instância.",
+   "promover, privativamente, a ação penal militar pública e exercer controle externo da atividade de polícia judiciária militar.",
+   "comandar inquéritos policiais militares como autoridade militar hierarquicamente superior aos encarregados designados.",
+   "aplicar sanções disciplinares a militares, em substituição aos comandantes das respectivas organizações militares."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "07fc32e0b10ad5dfac45733a47f98b89",
+  "alternativas": [
+   "julgar todos os crimes militares de oficiais generais, com exclusão do Superior Tribunal Militar",
+   "presidir o Conselho de Justiça sem direito a voto, cabendo a sentença apenas aos juízes militares",
+   "julgar recursos de apelação contra sentenças dos Conselhos de Justiça das Auditorias Militares",
+   "processar e julgar civis nos casos previstos em lei, bem como ações judiciais contra atos disciplinares militares",
+   "decretar estado de defesa e autorizar emprego das Forças Armadas em garantia da lei e da ordem"
+  ],
+  "correta": 3
  },
  {
   "hash": "c9f883af9f47da7873831fc1f399988a",

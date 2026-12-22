@@ -213,7 +213,11 @@
  },
  {
   "id": "e13707",
-  "explicacao": "CF, art. 125, § 4º: a Justiça Militar estadual julga os militares dos Estados nos crimes militares e as ações contra atos disciplinares, ressalvada a competência do júri quando a vítima for civil. Civil não é julgado pela Justiça Militar estadual."
+  "explicacao": "CF, art. 125, § 4º: a Justiça Militar estadual julga os militares dos Estados nos crimes militares e as ações contra atos disciplinares, ressalvada a competência do júri quando a vítima for civil. Civil não é julgado pela Justiça Militar estadual.",
+  "alt": {
+   "0": "civis que pratiquem crime militar contra a administração militar estadual, em qualquer hipótese prevista em lei",
+   "3": "todos os crimes dolosos contra a vida praticados por policiais militares, inclusive quando a vítima for civil, afastada em qualquer caso a competência do Tribunal do Júri, e as respectivas ações disciplinares"
+  }
  },
  {
   "id": "e17197",
@@ -396,6 +400,116 @@
   "id": "e24008",
   "alt": {
    "0": "cinco metros, junto ao para-choque traseiro, para não ocupar a faixa de rolamento"
+  }
+ },
+ {
+  "id": "e14777",
+  "alt": {
+   "0": "válida se confirmar culpa do acusado, pois verdade real prevalece sobre garantias constitucionais do investigado."
+  }
+ },
+ {
+  "id": "e13720",
+  "alt": {
+   "1": "somente recurso de apelação após a sentença final do Conselho de Justiça competente"
+  }
+ },
+ {
+  "id": "e14793",
+  "alt": {
+   "2": "descumprir a sentença, for condenado por crime doloso ou não reparar o dano sem motivo.",
+   "4": "solicitar assistência jurídica gratuita, conduta que demonstra descumprimento das condições do período de prova."
+  },
+  "explicacao": "CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave."
+ },
+ {
+  "id": "e13713",
+  "alt": {
+   "0": "é dispensável sempre que houver confissão detalhada do acusado, prestada perante a autoridade policial militar encarregada",
+   "3": "pode ser realizado por qualquer militar, ainda que sem conhecimento técnico ou nomeação formal"
+  }
+ },
+ {
+  "id": "e14757",
+  "alt": {
+   "0": "limpeza imediata do local para restabelecer rotina da unidade, dispensada perícia em crimes com vestígios materiais."
+  }
+ },
+ {
+  "id": "e13703",
+  "alt": {
+   "0": "é decidido exclusivamente pela autoridade policial militar que presidiu o inquérito, que ordena o arquivamento por conta própria, sem qualquer controle do Ministério Público ou do juiz"
+  }
+ },
+ {
+  "id": "e13699",
+  "alt": {
+   "0": "do Código de Processo Civil, em qualquer hipótese, prevalecendo sobre o CPPM em matéria probatória"
+  }
+ },
+ {
+  "id": "e13700",
+  "alt": {
+   "2": "promover a ação penal militar, oferecendo denúncia perante o Conselho de Justiça competente e sustentando a acusação em juízo até a sentença"
+  }
+ },
+ {
+  "id": "e13701",
+  "alt": {
+   "3": "fixar indenização civil à vítima, com força de título executivo judicial definitivo"
+  }
+ },
+ {
+  "id": "e13709",
+  "alt": {
+   "1": "aguardar a conclusão do inquérito policial militar para só então comunicar a prisão à autoridade judiciária competente para o caso",
+   "3": "solicitar autorização do comandante para comunicar a prisão ao juiz e ao Ministério Público"
+  }
+ },
+ {
+  "id": "e13711",
+  "alt": {
+   "0": "pena acessória de reforma compulsória aplicada a oficial condenado por crime militar grave",
+   "2": "transferência do militar preso preventivamente para unidade prisional comum, onde aguarda o julgamento junto aos demais presos, sem qualquer restrição adicional"
+  }
+ },
+ {
+  "id": "e13717",
+  "alt": {
+   "0": "julgamento imediato e oral pelo comandante da unidade, sem denúncia, sem defesa técnica e sem qualquer intervenção do Ministério Público Militar",
+   "3": "conversão automática em transgressão disciplinar, sem possibilidade de pena privativa de liberdade"
+  }
+ },
+ {
+  "id": "e14786",
+  "alt": {
+   "1": "absolve o acusado por insuficiência de provas, decisão impugnável apenas por revisão criminal após trânsito em julgado.",
+   "3": "não recebe a denúncia, decide sobre prisão preventiva ou concede ou nega a menagem, nos casos legais."
+  },
+  "explicacao": "CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação."
+ },
+ {
+  "id": "e14783",
+  "alt": {
+   "0": "apenas dispositivo condenatório, dispensada fundamentação quando decisão for proferida por conselho de justiça."
+  }
+ },
+ {
+  "id": "e14789",
+  "alt": {
+   "1": "sanção disciplinar aplicada por comandante, matéria administrativa estranha ao processo penal militar em curso."
+  }
+ },
+ {
+  "id": "e14770",
+  "alt": {
+   "3": "comandar inquéritos policiais militares como autoridade militar hierarquicamente superior aos encarregados designados."
+  }
+ },
+ {
+  "id": "e13708",
+  "alt": {
+   "1": "presidir o Conselho de Justiça sem direito a voto, cabendo a sentença apenas aos juízes militares"
   }
  }
 ]
