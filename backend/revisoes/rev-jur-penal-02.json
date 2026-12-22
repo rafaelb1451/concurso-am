@@ -363,5 +363,27 @@
   "alt": {
    "4": "os acusados pertencerem à mesma unidade militar, ainda que os fatos imputados sejam distintos"
   }
+ },
+ {
+  "id": "e29751",
+  "alt": {
+   "3": "Comissão de Anistia, órgão colegiado que assessora o Ministro de Estado na análise dos pedidos."
+  },
+  "explicacao": "A Lei nº 10.559/2002 criou a Comissão de Anistia (art. 12), que examina os requerimentos e assessora o Ministro de Estado na decisão. Criada no âmbito do Ministério da Justiça, ela passou depois à pasta de Direitos Humanos (Lei nº 13.844/2019). A Corte IDH, a CNV, a PGR e o Congresso não julgam esses requerimentos."
+ },
+ {
+  "id": "e29646",
+  "alt": {
+   "2": "vítimas e testemunhas ameaçadas, além de dispor sobre a proteção de acusados ou condenados que tenham colaborado com a investigação criminal."
+  }
+ },
+ {
+  "id": "e26470",
+  "alt": {
+   "0": "qualquer medida de proteção aplicada por autoridade competente, ainda que destinada a afastar situação de risco ou de ameaça aos seus direitos.",
+   "1": "acompanhamento pelo Conselho Tutelar sem o consentimento prévio e expresso dos pais ou do responsável legal.",
+   "3": "oitiva em processo judicial, ainda que realizada por equipe especializada e em ambiente apropriado à escuta protegida.",
+   "4": "medida socioeducativa, mesmo quando se tratar de adolescente e estiver comprovada a prática de ato infracional."
+  }
  }
 ]

@@ -5353,6 +5353,40 @@
   "correta": 2
  },
  {
+  "hash": "f7a65c9ed7250c70d161695c8280d15f",
+  "alternativas": [
+   "Procuradoria-Geral da República, que decide sozinha, em caráter terminativo, sobre a concessão da anistia.",
+   "Comissão Nacional da Verdade, que expede certidões com valor de título executivo contra a União.",
+   "Corte Interamericana de Direitos Humanos, que julga os requerimentos em grau de recurso obrigatório.",
+   "Comissão de Anistia, órgão colegiado que assessora o Ministro de Estado na análise dos pedidos.",
+   "Câmara dos Deputados, que aprecia cada requerimento individual por meio de decreto legislativo específico."
+  ],
+  "correta": 3,
+  "explicacao": "A Lei nº 10.559/2002 criou a Comissão de Anistia (art. 12), que examina os requerimentos e assessora o Ministro de Estado na decisão. Criada no âmbito do Ministério da Justiça, ela passou depois à pasta de Direitos Humanos (Lei nº 13.844/2019). A Corte IDH, a CNV, a PGR e o Congresso não julgam esses requerimentos."
+ },
+ {
+  "hash": "d190a749a6fa52a8342f90ab1468df18",
+  "alternativas": [
+   "jornalistas e defensores de direitos humanos ameaçados, em caráter exclusivo.",
+   "policiais ameaçados em razão de operações de repressão ao crime organizado, exclusivamente, cuja proteção seria disciplinada por regulamento interno de cada corporação.",
+   "vítimas e testemunhas ameaçadas, além de dispor sobre a proteção de acusados ou condenados que tenham colaborado com a investigação criminal.",
+   "testemunhas arroladas apenas pela defesa em processos de competência do Tribunal do Júri.",
+   "presos em regime fechado que sofram ameaças de outros detentos."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "004a31f30b655cfd53fed93d75b8b8af",
+  "alternativas": [
+   "qualquer medida de proteção aplicada por autoridade competente, ainda que destinada a afastar situação de risco ou de ameaça aos seus direitos.",
+   "acompanhamento pelo Conselho Tutelar sem o consentimento prévio e expresso dos pais ou do responsável legal.",
+   "negligência, discriminação, exploração, violência, crueldade e opressão, sendo punido qualquer atentado, por ação ou omissão, aos seus direitos fundamentais.",
+   "oitiva em processo judicial, ainda que realizada por equipe especializada e em ambiente apropriado à escuta protegida.",
+   "medida socioeducativa, mesmo quando se tratar de adolescente e estiver comprovada a prática de ato infracional."
+  ],
+  "correta": 2
+ },
+ {
   "hash": "c9f883af9f47da7873831fc1f399988a",
   "alternativas": [
    "data do pedido de registro de candidatura do interessado.",
