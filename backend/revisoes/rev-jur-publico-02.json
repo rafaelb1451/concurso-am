@@ -265,5 +265,12 @@
  {
   "id": "e16892",
   "explicacao": "São objetivos da assistência social a proteção social, a vigilância socioassistencial e a defesa de direitos (LOAS, art. 2º, I a III)."
+ },
+ {
+  "id": "e29046",
+  "alt": {
+   "0": "identificação, análise e avaliação dos riscos, que precedem o tratamento e contam com comunicação e monitoramento."
+  },
+  "explicacao": "Na ISO 31000, o processo de avaliação de riscos reúne identificação, análise e avaliação. O tratamento vem depois, e a comunicação e o monitoramento acompanham todo o processo."
  }
 ]
