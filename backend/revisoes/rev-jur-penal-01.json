@@ -369,6 +369,43 @@
   "alt": {
    "0": "ter o limite de velocidade sinalizado na via e o medidor visível, sem ocultação."
   },
-  "explicacao": "A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e não admite equipamento escondido. Não é preciso placa avisando que há radar. O medidor passa por aferição metrológica."
+  "explicacao": "A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e veda instalá-lo de modo velado ou não ostensivo. Ela não exige placa informando que há radar. O medidor passa por verificação metrológica."
+ },
+ {
+  "id": "e19408",
+  "alt": {
+   "4": "fraude à execução, da lei penal comum, que pode ser militar por extensão"
+  },
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude à execução. A figura é da lei penal comum (CP, art. 179) e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "id": "e19420",
+  "alt": {
+   "4": "fraude processual, da lei penal comum, que pode ser militar por extensão"
+  },
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude processual. A inovação artificiosa é prevista no CP, art. 347, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "id": "e17159",
+  "explicacao": "Exercício arbitrário das próprias razões é crime do CP, art. 345, contra a administração da justiça. O Código Penal Militar não tem tipo próprio: a conduta só é militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "id": "e17154",
+  "explicacao": "Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º)."
+ },
+ {
+  "id": "e17155",
+  "explicacao": "A alternativa descreve a sabotagem contra a defesa nacional. O Código Penal Militar não tem crime com esse nome. No CP, art. 359-R, a sabotagem exige o fim de abolir o Estado Democrático de Direito."
+ },
+ {
+  "id": "e14793",
+  "alt": {
+   "2": "descumprir a sentença, for condenado por crime doloso ou não reparar o dano sem motivo."
+  },
+  "explicacao": "CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave."
+ },
+ {
+  "id": "e15222",
+  "explicacao": "CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas."
  }
 ]

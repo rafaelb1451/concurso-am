@@ -3771,7 +3771,91 @@
    "ser realizada somente por agentes uniformizados posicionados na pista"
   ],
   "correta": 0,
-  "explicacao": "A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e não admite equipamento escondido. Não é preciso placa avisando que há radar. O medidor passa por aferição metrológica."
+  "explicacao": "A Resolução CONTRAN nº 798/2020 exige que o medidor fixo seja precedido da placa de velocidade máxima (R-19) e veda instalá-lo de modo velado ou não ostensivo. Ela não exige placa informando que há radar. O medidor passa por verificação metrológica."
+ },
+ {
+  "hash": "1eb9717eb747ee29329e9dad55d6ff2e",
+  "alternativas": [
+   "exercício regular do direito de propriedade sobre bem ainda não vendido em leilão",
+   "conduta atípica, pois bens penhorados permanecem livres para alienação pelo devedor",
+   "apenas inadimplemento civil, sem qualquer relevância penal em hipótese alguma",
+   "crime apenas se o bem pertencer à União e estiver em depósito de quartel militar",
+   "fraude à execução, da lei penal comum, que pode ser militar por extensão"
+  ],
+  "correta": 4,
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude à execução. A figura é da lei penal comum (CP, art. 179) e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "hash": "e15276a43ae6cf1cda0ad2ff254622df",
+  "alternativas": [
+   "estratégia legítima de defesa, protegida pelo contraditório e pela ampla defesa",
+   "apenas falta ética do advogado, sem repercussão penal para quem altera a cena",
+   "conduta atípica se a inovação ocorrer antes da chegada da perícia ao local do fato",
+   "crime apenas quando praticado pelo próprio juiz da causa em benefício de uma parte",
+   "fraude processual, da lei penal comum, que pode ser militar por extensão"
+  ],
+  "correta": 4,
+  "explicacao": "O Código Penal Militar não tem tipo próprio de fraude processual. A inovação artificiosa é prevista no CP, art. 347, e só é crime militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "hash": "c930babf40bbe14d7216555478e9ec0d",
+  "alternativas": [
+   "exercício regular de direito sempre que a pretensão do agente for legítima",
+   "legítima defesa necessariamente, ainda que não haja agressão injusta atual",
+   "conduta atípica quando praticada por superior hierárquico contra subordinado",
+   "exercício arbitrário das próprias razões, crime contra a administração da justiça",
+   "crime de abuso de autoridade em qualquer hipótese, mesmo sem uso da função"
+  ],
+  "correta": 3,
+  "explicacao": "Exercício arbitrário das próprias razões é crime do CP, art. 345, contra a administração da justiça. O Código Penal Militar não tem tipo próprio: a conduta só é militar por extensão, nas hipóteses do art. 9º do CPM."
+ },
+ {
+  "hash": "00a8708c3965fd8c146e98a28227f886",
+  "alternativas": [
+   "conduta sempre lícita para militar armado, em qualquer local e circunstância",
+   "crime de homicídio tentado necessariamente, mesmo sem intenção de atingir alguém",
+   "simples transgressão disciplinar, ainda que haja risco concreto a terceiros",
+   "crime de disparo de arma de fogo, pelo perigo gerado à incolumidade pública",
+   "exercício regular de direito de treinamento, dispensada autorização superior"
+  ],
+  "correta": 3,
+  "explicacao": "Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º)."
+ },
+ {
+  "hash": "61a2280c6f9cf11138682a716449417f",
+  "alternativas": [
+   "danificar acidentalmente equipamento durante instrução regular devidamente autorizada, segundo o entendimento predominante",
+   "descumprir horário de expediente por atraso injustificado do militar de serviço",
+   "criticar publicamente decisão administrativa do comandante da organização militar",
+   "extraviar documento comum de expediente sem relevância para a defesa nacional",
+   "destruir ou inutilizar instalações, materiais ou serviços com fim de prejudicar a defesa ou a segurança nacional"
+  ],
+  "correta": 4,
+  "explicacao": "A alternativa descreve a sabotagem contra a defesa nacional. O Código Penal Militar não tem crime com esse nome. No CP, art. 359-R, a sabotagem exige o fim de abolir o Estado Democrático de Direito."
+ },
+ {
+  "hash": "abca8047b38bec528ba6c0c2a8ade9e9",
+  "alternativas": [
+   "for transferido de unidade por interesse do serviço, ainda que cumpra todas as condições judiciais impostas.",
+   "apresentar recurso contra sentença, exercício de direito que automaticamente revoga benefício concedido ao réu.",
+   "descumprir a sentença, for condenado por crime doloso ou não reparar o dano sem motivo.",
+   "receber promoção por antiguidade, fato administrativo incompatível com manutenção da suspensão condicional.",
+   "solicitar assistência jurídica gratuita, conduta que demonstra descumprimento das condições do período de prova, ainda que haja disciplina normativa específica sobre a matéria."
+  ],
+  "correta": 2,
+  "explicacao": "CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave."
+ },
+ {
+  "hash": "2fd66d0e0074579c5b57faefca97803d",
+  "alternativas": [
+   "A e B apenas, destinadas a motocicletas e automóveis de passeio",
+   "C, D e E, destinadas a veículos de carga e de transporte de passageiros",
+   "somente ACC, destinada à condução de ciclomotores de baixa potência",
+   "todas as categorias, sem qualquer exceção prevista na legislação vigente",
+   "nenhuma categoria, tendo sido abolido do processo de habilitação"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas."
  },
  {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
