@@ -4616,6 +4616,119 @@
   "explicacao": "A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição."
  },
  {
+  "hash": "221de73a686064b8ee29d7416cc025e3",
+  "alternativas": [
+   "pública incondicionada, independentemente de representação da vítima.",
+   "pública condicionada à representação do ofendido, no prazo de seis meses.",
+   "privada, promovida por queixa do ofendido ou de seu representante legal.",
+   "pública condicionada à requisição do Ministro da Justiça, como regra legal.",
+   "privada subsidiária, atuando o Ministério Público somente depois da queixa."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "8bee3c40a07903f77c9f203132f7c10d",
+  "alternativas": [
+   "o crime de lesão corporal leve, ainda que não haja qualquer lesão.",
+   "o crime de ameaça, por envolver agressão física contra a pessoa.",
+   "o crime de constrangimento ilegal, por ter havido violência.",
+   "fato atípico, por não ter havido lesão corporal na vítima.",
+   "a contravenção penal de vias de fato."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "abcb738e4737d1ff8e4e68503d2c2638",
+  "alternativas": [
+   "ainda que de forma discreta, sem perturbar nem expor ninguém a risco.",
+   "somente quando o agente estiver na direção de veículo automotor.",
+   "apenas se for reincidente e estiver dentro de estabelecimento comercial.",
+   "somente se houver agressão física ou dano ao patrimônio de terceiros.",
+   "de modo que cause escândalo ou ponha em perigo a segurança própria ou alheia."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "8a2c84b0f3daacf32e764216e493c390",
+  "alternativas": [
+   "um dia de pena a cada três dias de frequência escolar, sem remição alguma pelo trabalho do condenado.",
+   "um dia de pena a cada doze horas de frequência escolar, divididas em no mínimo três dias, e um dia de pena a cada três dias de trabalho.",
+   "um dia de pena a cada dia de trabalho, sendo vedada a remição pela frequência a curso ou estudo.",
+   "um dia de pena a cada seis horas de frequência escolar, em um único dia, e um dia de pena a cada dia de trabalho efetivamente prestado.",
+   "um dia de pena a cada dezoito horas de estudo e um dia de pena a cada cinco dias de trabalho."
+  ],
+  "correta": 1,
+  "explicacao": "LEP, art. 126, § 1º: um dia de pena a cada doze horas de frequência escolar, divididas em no mínimo três dias, e um dia de pena a cada três dias de trabalho."
+ },
+ {
+  "hash": "a630fd0d163e73efae2ecc20c3d01a38",
+  "alternativas": [
+   "com a finalidade de obter vantagem econômica para os autores ou para a organização de que fazem parte.",
+   "por organização formada por no mínimo quatro integrantes, com divisão de tarefas e com atuação internacional.",
+   "por organização criminosa, ainda que sem a finalidade de provocar terror social ou generalizado.",
+   "com o propósito de reivindicar direitos em manifestação promovida por movimento social ou sindical.",
+   "com a finalidade de provocar terror social ou generalizado, expondo a perigo pessoa, patrimônio, paz pública ou incolumidade pública."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "82ff199541ac8cf16d7e06f3b2b483de",
+  "alternativas": [
+   "configura terrorismo, pois a paralisação de via pública expõe a perigo a paz pública, ainda que sem violência.",
+   "configura o crime de integrar organização terrorista, pois há reunião estável de pessoas em protesto.",
+   "configura terrorismo, desde que haja prévio aviso à autoridade e a manifestação tenha sido proibida pelo órgão local.",
+   "não configura terrorismo, pois a lei não se aplica às manifestações políticas e de movimentos sociais com propósito reivindicatório.",
+   "configura ato preparatório de terrorismo, punível ainda que não haja início de execução de outro crime."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "e0a20db4c6458f13038c605a9e2717fa",
+  "alternativas": [
+   "à Polícia Civil a investigação, e à Justiça Estadual o processo e o julgamento.",
+   "à Polícia Federal a investigação, em inquérito policial, e à Justiça Federal o processo e o julgamento.",
+   "à Polícia Federal a investigação, e à Justiça Militar o processo e o julgamento.",
+   "ao Ministério Público Federal a investigação exclusiva, e à Justiça Eleitoral o julgamento.",
+   "à Polícia Militar a investigação, e ao Tribunal do Júri o processo e o julgamento."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "c8fc6e87f918ff1e47640e240ebe4635",
+  "alternativas": [
+   "responde pelas penas do tráfico, por consentir que outrem utilize local de que tem a propriedade para o tráfico.",
+   "não pratica crime se não obtiver lucro com o uso do estabelecimento pelos traficantes.",
+   "responde por contravenção penal, punida com prisão simples e multa, apenas se houver lucro.",
+   "responde apenas por favorecimento pessoal, por ajudar os traficantes a se ocultarem.",
+   "responde apenas por porte para consumo, se não tiver vendido pessoalmente a substância."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "f414f0860a335ef365e2cdd12b9b0882",
+  "alternativas": [
+   "reclusão de um a três anos, em regime aberto, e multa de cem a duzentos dias-multa para o infrator, cumulativamente com a medida educativa.",
+   "advertência sobre os efeitos das drogas, prestação de serviços à comunidade e medida educativa de comparecimento a programa ou curso.",
+   "detenção de seis meses a um ano, substituível por multa e por prestação pecuniária em favor da vítima, a critério do juiz competente.",
+   "internação compulsória em clínica especializada pelo prazo mínimo de seis meses, a critério do delegado.",
+   "prisão simples de quinze dias a três meses, aplicável também a quem fizer uso em lugar público."
+  ],
+  "correta": 1,
+  "explicacao": "A posse de droga para consumo pessoal não admite pena privativa de liberdade: as sanções do art. 28 são advertência, prestação de serviços à comunidade e medida educativa. Quanto à cannabis, o STF (Tema 506) afastou o caráter penal: cabem só a advertência e a medida educativa, em procedimento não penal."
+ },
+ {
+  "hash": "364425998b17ca38bb1a5d06babc4479",
+  "alternativas": [
+   "já tiver sido condenado antes por outro crime, desde que prestou efetiva colaboração.",
+   "pagar fiança arbitrada pelo juiz e se comprometer a comparecer a todos os atos.",
+   "não for o líder da organização e for o primeiro a prestar efetiva colaboração.",
+   "for funcionário público e devolver os valores desviados em favor da administração.",
+   "for o líder da organização e prestar colaboração, em qualquer ordem cronológica."
+  ],
+  "correta": 2,
+  "explicacao": "Pela Lei nº 12.850/2013, art. 4º, § 4º, o Ministério Público pode deixar de oferecer denúncia se o colaborador não for o líder da organização e for o primeiro a prestar efetiva colaboração. Desde a Lei nº 13.964/2019, exige-se ainda que o acordo trate de infração de cuja existência não se tinha prévio conhecimento."
+ },
+ {
   "hash": "c9f883af9f47da7873831fc1f399988a",
   "alternativas": [
    "data do pedido de registro de candidatura do interessado.",

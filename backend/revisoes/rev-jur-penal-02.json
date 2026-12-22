@@ -1,0 +1,79 @@
+[
+ {
+  "id": "e26547",
+  "alt": {
+   "1": "pública condicionada à representação do ofendido, no prazo de seis meses.",
+   "2": "privada, promovida por queixa do ofendido ou de seu representante legal.",
+   "3": "pública condicionada à requisição do Ministro da Justiça, como regra legal.",
+   "4": "privada subsidiária, atuando o Ministério Público somente depois da queixa."
+  }
+ },
+ {
+  "id": "e26548",
+  "alt": {
+   "0": "o crime de lesão corporal leve, ainda que não haja qualquer lesão.",
+   "1": "o crime de ameaça, por envolver agressão física contra a pessoa.",
+   "2": "o crime de constrangimento ilegal, por ter havido violência.",
+   "3": "fato atípico, por não ter havido lesão corporal na vítima."
+  }
+ },
+ {
+  "id": "e26549",
+  "alt": {
+   "0": "ainda que de forma discreta, sem perturbar nem expor ninguém a risco.",
+   "1": "somente quando o agente estiver na direção de veículo automotor.",
+   "2": "apenas se for reincidente e estiver dentro de estabelecimento comercial.",
+   "3": "somente se houver agressão física ou dano ao patrimônio de terceiros."
+  }
+ },
+ {
+  "id": "e26574",
+  "alt": {
+   "0": "um dia de pena a cada três dias de frequência escolar, sem remição alguma pelo trabalho do condenado.",
+   "2": "um dia de pena a cada dia de trabalho, sendo vedada a remição pela frequência a curso ou estudo.",
+   "3": "um dia de pena a cada seis horas de frequência escolar, em um único dia, e um dia de pena a cada dia de trabalho efetivamente prestado.",
+   "4": "um dia de pena a cada dezoito horas de estudo e um dia de pena a cada cinco dias de trabalho."
+  },
+  "explicacao": "LEP, art. 126, § 1º: um dia de pena a cada doze horas de frequência escolar, divididas em no mínimo três dias, e um dia de pena a cada três dias de trabalho."
+ },
+ {
+  "id": "e26579",
+  "alt": {
+   "0": "com a finalidade de obter vantagem econômica para os autores ou para a organização de que fazem parte.",
+   "2": "por organização criminosa, ainda que sem a finalidade de provocar terror social ou generalizado.",
+   "3": "com o propósito de reivindicar direitos em manifestação promovida por movimento social ou sindical."
+  }
+ },
+ {
+  "id": "e26581",
+  "alt": {
+   "0": "configura terrorismo, pois a paralisação de via pública expõe a perigo a paz pública, ainda que sem violência.",
+   "1": "configura o crime de integrar organização terrorista, pois há reunião estável de pessoas em protesto.",
+   "4": "configura ato preparatório de terrorismo, punível ainda que não haja início de execução de outro crime."
+  }
+ },
+ {
+  "id": "e26582",
+  "alt": {
+   "0": "à Polícia Civil a investigação, e à Justiça Estadual o processo e o julgamento.",
+   "2": "à Polícia Federal a investigação, e à Justiça Militar o processo e o julgamento.",
+   "4": "à Polícia Militar a investigação, e ao Tribunal do Júri o processo e o julgamento."
+  }
+ },
+ {
+  "id": "e26586",
+  "alt": {
+   "1": "não pratica crime se não obtiver lucro com o uso do estabelecimento pelos traficantes.",
+   "3": "responde apenas por favorecimento pessoal, por ajudar os traficantes a se ocultarem.",
+   "4": "responde apenas por porte para consumo, se não tiver vendido pessoalmente a substância."
+  }
+ },
+ {
+  "id": "e26471",
+  "explicacao": "A posse de droga para consumo pessoal não admite pena privativa de liberdade: as sanções do art. 28 são advertência, prestação de serviços à comunidade e medida educativa. Quanto à cannabis, o STF (Tema 506) afastou o caráter penal: cabem só a advertência e a medida educativa, em procedimento não penal."
+ },
+ {
+  "id": "e26540",
+  "explicacao": "Pela Lei nº 12.850/2013, art. 4º, § 4º, o Ministério Público pode deixar de oferecer denúncia se o colaborador não for o líder da organização e for o primeiro a prestar efetiva colaboração. Desde a Lei nº 13.964/2019, exige-se ainda que o acordo trate de infração de cuja existência não se tinha prévio conhecimento."
+ }
+]
