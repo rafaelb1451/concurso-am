@@ -2,7 +2,7 @@
 //
 // Ex.: questão FGV de Direito Penal da PC-RJ também serve para quem estuda para a PC-AM. Os
 // seeds só inserem, então a etiqueta extra vai para backend/src/main/resources/seed-certames.json,
-// aplicado em todo boot pelo CertameLoader (só acrescenta, nunca remove).
+// aplicado em todo boot pelo CertameLoader (acrescenta `concursos` e tira o que estiver em `remover`).
 //
 //   node tools/mapear-certames.mjs          -> grava o arquivo e mostra a contagem por certame
 //   node tools/mapear-certames.mjs --seco   -> só mostra a contagem
@@ -143,11 +143,31 @@ const banco = [...questoesDoBanco().entries()]
 const { reclassificacoes } = await import('./reclassificar.mjs')
 const extra = JSON.parse(readFileSync(join(raiz, 'backend/src/main/resources/seed-extra.json'), 'utf8'))
 const reclassificadas = new Set(reclassificacoes(extra).map((r) => hashDe(extra[r.i].enunciado)))
+// Lotes de ampliação (índice >= 13399 do seed-extra): lista vazia não quer dizer "PM-AM e PC-AM", embora o
+// importador use esse padrão. Física ou Direito Agrário contavam como matéria da PM-AM. Nesses lotes, PM-AM e PC-AM
+// só ficam em matéria que já era do certame; o que não serve a nenhum certame leva BANCO-GERAL.
+const INICIO_AMPLIACAO = 13399
+const ampliacao = new Set(extra.slice(INICIO_AMPLIACAO).map((q) => hashDe(q.enunciado)))
+const PROPRIOS = ['PM-AM', 'PC-AM']
+const MINIMO_POR_MATERIA = 10 // o mesmo do EditalTopicosSync: abaixo disso é ruído de etiqueta
+const contagem = {}
+for (const [hash, q] of banco) {
+  if (ampliacao.has(hash)) continue
+  for (const c of q.concursos && q.concursos.length ? q.concursos : PROPRIOS) {
+    if (PROPRIOS.includes(c)) contagem[`${c}|${q.materia}`] = (contagem[`${c}|${q.materia}`] || 0) + 1
+  }
+}
+const ehDoCertame = (c, materia) => EDITAIS[c].materias.includes(materia) || contagem[`${c}|${materia}`] >= MINIMO_POR_MATERIA
+
 const etiquetas = []
 const antes = {}
 const depois = {}
 for (const [hash, q] of banco) {
-  const atuais = q.concursos && q.concursos.length ? q.concursos : ['PM-AM', 'PC-AM']
+  const vazia = !(q.concursos && q.concursos.length)
+  const importados = vazia ? PROPRIOS : q.concursos
+  const nova = ampliacao.has(hash)
+  const atuais = !nova ? importados : vazia ? []
+    : importados.filter((c) => !PROPRIOS.includes(c) || ehDoCertame(c, q.materia))
   for (const c of atuais) antes[c] = (antes[c] || 0) + 1
   const novos = []
   for (const [cert, ed] of Object.entries(EDITAIS)) {
@@ -158,9 +178,11 @@ for (const [hash, q] of banco) {
     if (ed.soComentadas && !q.explicacao && !comentadas.has(hash)) continue
     novos.push(cert)
   }
+  if (nova && !atuais.length && !novos.length) novos.push('BANCO-GERAL')
   for (const c of [...atuais, ...novos]) depois[c] = (depois[c] || 0) + 1
   const remover = reclassificadas.has(hash)
-    ? Object.keys(EDITAIS).filter((c) => !atuais.includes(c) && !novos.includes(c)) : []
+    ? Object.keys(EDITAIS).filter((c) => !atuais.includes(c) && !novos.includes(c))
+    : nova ? PROPRIOS.filter((c) => importados.includes(c) && !atuais.includes(c) && !novos.includes(c)) : []
   if (novos.length || remover.length) etiquetas.push({ hash, concursos: novos, ...(remover.length ? { remover } : {}) })
 }
 
