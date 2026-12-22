@@ -4556,18 +4556,6 @@
   "explicacao": "CPPM, art. 516, d, h e i: cabe recurso em sentido estrito da decisão que não receber a denúncia, que decretar ou não a prisão preventiva ou a revogar, e que conceder ou negar a menagem. O habeas corpus não está no rol. Sentença de mérito é atacada por apelação."
  },
  {
-  "hash": "a89557e7520a94c9e02f4bfebf42e02f",
-  "alternativas": [
-   "infração grave, sujeita a multa e remoção do veículo.",
-   "infração gravíssima, por ocupar área destinada à separação dos fluxos e à segurança viária",
-   "infração leve, punida apenas com advertência por escrito na primeira ocorrência registrada",
-   "parada regulamentar, equivalente ao estacionamento junto à guia da calçada da avenida",
-   "conduta permitida em fins de semana, quando o fluxo de veículos na avenida é menor"
-  ],
-  "correta": 1,
-  "explicacao": "CTB, art. 181, VIII: estacionar ao lado ou sobre canteiro central é infração grave, punida com multa, com a medida administrativa de remoção do veículo. Não é infração gravíssima nem leve, e não há exceção para fins de semana."
- },
- {
   "hash": "1ea03c096f8143fa83476a06bda265d8",
   "alternativas": [
    "ter o limite de velocidade sinalizado na via e o medidor visível, sem ocultação.",
@@ -4906,6 +4894,241 @@
   ],
   "correta": 2,
   "explicacao": "ECA, art. 56: os dirigentes de estabelecimentos de educação básica comunicam ao Conselho Tutelar os maus-tratos envolvendo alunos, a reiteração de faltas injustificadas e a evasão escolar (esgotados os recursos escolares), os elevados níveis de repetência e, desde a Lei nº 15.240/2025, a negligência, o abuso ou o abandono."
+ },
+ {
+  "hash": "8898088dcc3a11d3cd3ce9b30ec8281f",
+  "alternativas": [
+   "infração leve, punível com multa simples e três pontos na carteira de habilitação.",
+   "conduta permitida para apressar pedestres que demoram a concluir a travessia da via.",
+   "é infração gravíssima, com multa e suspensão do direito de dirigir.",
+   "infração apenas se houver contato físico entre o veículo e o pedestre ameaçado.",
+   "mera falta de educação no trânsito, sem previsão de penalidade no Código de Trânsito."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "01952ecf6551ed3ba47dbb81095c685c",
+  "alternativas": [
+   "infração leve, punida apenas com advertência por escrito na primeira ocorrência, por se tratar de conduta de baixo risco para a segurança do trânsito urbano e rodoviário nacional.",
+   "crime de trânsito punido com detenção e suspensão da habilitação, equiparado à embriaguez ao volante pela gravidade do risco criado aos demais usuários da via pública brasileira.",
+   "conduta permitida em vias locais e coletoras de baixa velocidade, sendo proibida apenas em rodovias e vias de trânsito rápido com limite superior a oitenta quilômetros por hora.",
+   "infração gravíssima, distinta da infração média de dirigir utilizando telefone celular sem segurá-lo ou manuseá-lo durante a condução.",
+   "infração média, idêntica à de dirigir com apenas uma das mãos no volante, sem qualquer distinção legal entre utilizar, segurar ou manusear o aparelho celular durante a condução veicular."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 252, parágrafo único: segurar ou manusear telefone celular ao dirigir é infração gravíssima. Utilizar o telefone sem segurá-lo ou manuseá-lo enquadra-se no inciso VI, infração média."
+ },
+ {
+  "hash": "ca040b1054241c36b1dc22bba4676ab8",
+  "alternativas": [
+   "reclusão, de dois a cinco anos, e suspensão ou proibição de se obter a habilitação.",
+   "detenção, de dois a quatro anos, e suspensão ou proibição de se obter a habilitação.",
+   "detenção, de seis meses a dois anos, e suspensão ou proibição de se obter a habilitação.",
+   "detenção, de um a três anos, multa e cassação definitiva da habilitação para dirigir.",
+   "detenção, de um mês a seis meses, apenas com a prestação de serviços à comunidade."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "6544296af2ad409ec4529aabc3d1014e",
+  "alternativas": [
+   "nos bancos traseiros, em dispositivo de retenção adequado ao peso e à altura, salvo exceções previstas em lei.",
+   "no banco dianteiro, com cinto de segurança de três pontos, qualquer que seja a idade, o peso ou a altura.",
+   "no banco traseiro, no colo de adulto responsável, dispensado o uso de dispositivo de retenção.",
+   "em qualquer banco, desde que acompanhadas de adulto habilitado, sem necessidade de dispositivo especial.",
+   "no banco traseiro, sem dispositivo, quando tiverem mais de quatro anos, a critério dos responsáveis."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "41e91866c413ab5688a83d3a3782bacc",
+  "alternativas": [
+   "manter a velocidade máxima da via, pois a redução só é exigida onde houver agente ou semáforo.",
+   "buzinar de forma contínua para advertir os demais, prosseguindo sem necessidade de reduzir a velocidade.",
+   "acelerar para concluir a travessia antes que os veículos da via transversal alcancem o cruzamento.",
+   "ligar o pisca-alerta e atravessar, passando a ter preferência sobre os demais veículos da interseção.",
+   "demonstrar prudência especial, em velocidade moderada, para poder deter o veículo e dar passagem a quem tenha preferência."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "6e539514145442a0b2375db21e4856a7",
+  "alternativas": [
+   "aos pedestres e ciclistas que estejam atravessando a via transversal para onde se dirige.",
+   "apenas aos veículos motorizados que trafegam pela via transversal, e não aos pedestres ou ciclistas.",
+   "somente aos pedestres que estejam sobre faixa com semáforo próprio, e a mais ninguém na travessia.",
+   "a nenhum usuário, quando tiver sinalizado a mudança de direção com antecedência e estiver em baixa velocidade.",
+   "apenas aos veículos de transporte coletivo e de emergência que venham pela via transversal."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "cd94df7c040077f9e3cf843456ffae79",
+  "alternativas": [
+   "infração grave, com multa e remoção do veículo, em razão dos riscos à circulação e à segurança nesses locais de passagem obrigatória.",
+   "conduta permitida para contemplação da paisagem ou fotografia, desde que o condutor mantenha pisca-alerta ligado e permaneça no interior do veículo durante todo o período de parada realizado.",
+   "infração leve quando não houver sinalização proibitiva específica no local, pois o CTB só veda estacionamento em ponte, viaduto ou túnel mediante placa de regulamentação instalada pelo órgão viário.",
+   "crime de perigo comum punido com reclusão, ainda que o veículo esteja em acostamento largo de viaduto sem obstruir qualquer faixa de circulação de veículos ou passagem de pedestres no local.",
+   "irregularidade sanável com simples ordem de retirada pelo agente, sem autuação, em qualquer hipótese, inclusive quando o condutor abandona o veículo sobre ponte por período prolongado e injustificado."
+  ],
+  "correta": 0,
+  "explicacao": "CTB, art. 181, XIV: estacionar nos viadutos, pontes e túneis é infração grave, com multa e remoção do veículo, haja ou não placa específica no local."
+ },
+ {
+  "hash": "5c5089e799d867a918fea7843e1b7730",
+  "alternativas": [
+   "leve, aplicável igualmente a automóveis de passeio estacionados em qualquer via com inclinação acentuada.",
+   "grave, em razão do risco de deslocamento descontrolado do veículo estacionado em via inclinada.",
+   "inexistente, pois o freio de estacionamento dispensa qualquer outra providência de segurança do condutor.",
+   "média, convertível em advertência por escrito, desde que nenhum acidente decorra do estacionamento irregular.",
+   "gravíssima, com cassação da habilitação, por equiparação ao estacionamento sobre a calçada ou o passeio."
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 181, XVI: é infração grave estacionar em aclive ou declive sem o veículo estar devidamente freado e sem calço de segurança, quando se tratar de veículo com peso bruto total superior a 3.500 kg."
+ },
+ {
+  "hash": "54207a8eef3637bdb310ae367f041dc2",
+  "alternativas": [
+   "leve, desde que as luzes sejam de cor diferente do vermelho, reservado aos veículos de socorro e emergência.",
+   "média, punida apenas com a retirada do equipamento, sem multa nem pontos na habilitação do condutor infrator.",
+   "gravíssima, com cassação da habilitação, equiparada à condução de veículo com placas adulteradas ou clonadas.",
+   "grave, pois esses dispositivos são reservados a veículos de emergência e de fiscalização devidamente autorizados.",
+   "inexistente, sendo livre a instalação de giroflex em qualquer veículo, como acessório de segurança do condutor."
+  ],
+  "correta": 3,
+  "explicacao": "Giroflex e sirene são privativos de veículos autorizados (CTB, art. 29, VII e VIII). Conduzir veículo com equipamento ou acessório proibido ou com o sistema de iluminação e sinalização alterado é infração grave (art. 230, XII e XIII)."
+ },
+ {
+  "hash": "3ffbe23a20c3a027420034acd5c258de",
+  "alternativas": [
+   "leve, pois incapacidade temporária é questão de saúde pessoal, sem infração de trânsito prevista para condução nessas condições pelo Código vigente brasileiro",
+   "grave apenas se houver acidente, inexistindo autuação preventiva de condutor que dirige com braço imobilizado ou sob efeito de medicamento sedativo forte",
+   "média, segundo a disciplina legal aplicável ao caso concreto",
+   "gravíssima, com cassação da habilitação, equiparada a dirigir sob influência de álcool ainda que a incapacidade decorra de lesão ortopédica temporária comprovada",
+   "inexistente quando o deslocamento é urgente e curto, podendo o condutor dirigir mesmo sem condições físicas de controlar adequadamente o veículo automotor"
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 252, III: dirigir com incapacidade física ou mental temporária que comprometa a segurança do trânsito é infração média, punida com multa."
+ },
+ {
+  "hash": "cc5b0366f867dce780c9973d5bc03d5d",
+  "alternativas": [
+   "praticá-lo em via local de baixa velocidade, circunstância que por si só eleva a pena independentemente da conduta do condutor.",
+   "ser o condutor proprietário do veículo envolvido, fato que demonstra maior responsabilidade civil e penal pelo acidente fatal.",
+   "praticá-lo sem habilitação, em faixa de pedestres ou omitindo socorro à vítima.",
+   "ocorrer o acidente durante o dia, período em que a visibilidade ampla torna qualquer colisão necessariamente mais reprovável.",
+   "haver seguro do veículo vigente, pois a cobertura securitária agrava a culpa do condutor no acidente com resultado morte."
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 302, § 1º: a pena aumenta de um terço à metade se o agente não tem habilitação, pratica o crime em faixa de pedestres ou na calçada, deixa de prestar socorro ou, no exercício da profissão, conduz veículo de transporte de passageiros. A influência de álcool qualifica o crime (§ 3º)."
+ },
+ {
+  "hash": "6b47ac355d8f7c073cf9dec8b36fd2b4",
+  "alternativas": [
+   "apenas no Código Penal, como homicídio culposo comum, sem norma específica de trânsito",
+   "como contravenção penal punida com multa",
+   "no art. 302 do CTB, com pena de detenção e suspensão ou proibição de obter habilitação",
+   "somente se o condutor estiver embriagado",
+   "como infração administrativa gravíssima"
+  ],
+  "correta": 2,
+  "explicacao": "O homicídio culposo na direção de veículo tem tipo próprio no art. 302 do CTB, com detenção de dois a quatro anos e suspensão ou proibição de se obter a habilitação. Há causas de aumento (§ 1º), como não ser habilitado, e forma qualificada pela influência de álcool (§ 3º)."
+ },
+ {
+  "hash": "8116dcc640811247381f5464d5dcf9c0",
+  "alternativas": [
+   "infração de trânsito, punida com multa, pela exposição do ciclista e de terceiros ao risco",
+   "conduta permitida, por não haver norma de trânsito aplicável a ciclistas em vias públicas",
+   "infração apenas se praticada sobre calçada, entre pedestres, em área central da cidade",
+   "crime de trânsito, punido com detenção e suspensão do direito de dirigir veículos motorizados",
+   "medida administrativa de apreensão definitiva da bicicleta, sem lavratura de auto de infração"
+  ],
+  "correta": 0,
+  "explicacao": "CTB, art. 244, III e § 1º: fazer malabarismo ou equilibrar-se em uma roda é infração também para os ciclos. Não é conduta livre, não se limita à calçada e não é crime."
+ },
+ {
+  "hash": "6fea9680009dd09cd41036218af25b0d",
+  "alternativas": [
+   "infração média prevista no CTB, por embaraçar a circulação e aumentar o risco da ultrapassagem realizada pelo outro veículo na via.",
+   "conduta lícita de defesa de sua posição na via, pois nenhum condutor é obrigado a facilitar ultrapassagem de veículo mais rápido que se aproxima por trás em pista simples de mão dupla.",
+   "crime de obstrução de via pública punido com detenção, ainda que a pista possua várias faixas livres e a ultrapassagem possa ser concluída sem qualquer risco pelos demais condutores presentes.",
+   "infração gravíssima com cassação da habilitação na primeira ocorrência, penalidade prevista para quem não colabora com ultrapassagens em rodovias federais de pista simples e alto fluxo de veículos.",
+   "irregularidade de responsabilidade exclusiva do condutor que ultrapassa, que deve aguardar indefinidamente atrás do veículo lento sem que este tenha qualquer dever de colaboração com a manobra pretendida."
+  ],
+  "correta": 0,
+  "explicacao": "CTB, arts. 30 e 198: quem percebe que será ultrapassado deve facilitar a manobra, e deixar de dar passagem pela esquerda quando solicitado é infração média."
+ },
+ {
+  "hash": "62c14dfd48102ef11a643985e4d4a204",
+  "alternativas": [
+   "noventa dias, período em que o veículo pode circular com o certificado em nome do antigo proprietário sem qualquer consequência administrativa para comprador ou vendedor.",
+   "cento e oitenta dias, prazo idêntico ao de validade da permissão para dirigir, contado da assinatura do documento de transferência pelas partes envolvidas na compra e venda.",
+   "um ano, coincidindo com o licenciamento anual seguinte, momento em que a transferência é registrada automaticamente pelo sistema nacional de registro de veículos automotores.",
+   "trinta dias, e o antigo proprietário deve comunicar a venda ao órgão executivo de trânsito para não responder solidariamente por penalidades posteriores.",
+   "cinco dias úteis, sob pena de apreensão imediata do veículo e de cassação da habilitação do comprador que descumprir o prazo legal de transferência de propriedade veicular."
+  ],
+  "correta": 3,
+  "explicacao": "CTB, art. 123, § 1º: o novo proprietário tem trinta dias para providenciar o novo certificado de registro. Vencido esse prazo sem a transferência, o antigo proprietário deve encaminhar o comprovante da venda em 60 dias (art. 134), sob pena de responder solidariamente pelas penalidades."
+ },
+ {
+  "hash": "3a24b63a1982ac43af8eb44ad1a7159d",
+  "alternativas": [
+   "for condutor profissional em horário de folga, dirigindo veículo particular de passeio de sua propriedade.",
+   "tiver mais de sessenta anos de idade e longa experiência comprovada na condução de veículos automotores.",
+   "não possuir Permissão para Dirigir ou Carteira de Habilitação, ou praticar o crime em faixa de pedestres.",
+   "prestar socorro imediato à vítima e permanecer no local do acidente aguardando a chegada da autoridade policial.",
+   "conduzir veículo com licenciamento vencido há menos de trinta dias na data da ocorrência do acidente fatal."
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 302, § 1º: aumentam a pena de um terço à metade a falta de habilitação, o crime em faixa de pedestres ou calçada, a omissão de socorro e a condução de veículo de transporte de passageiros no exercício da profissão."
+ },
+ {
+  "hash": "78d0b23c9a32501e84fdb9525a360256",
+  "alternativas": [
+   "2 decigramas por litro de sangue",
+   "6 decigramas por litro de sangue",
+   "1 grama por litro de sangue",
+   "qualquer quantidade detectável, sem limite legal",
+   "12 decigramas por litro de sangue"
+  ],
+  "correta": 1,
+  "explicacao": "CTB, art. 306, § 1º, I: 6 decigramas de álcool por litro de sangue ou 0,3 miligrama por litro de ar alveolar. A alteração da capacidade psicomotora também pode ser provada por sinais."
+ },
+ {
+  "hash": "2d9440f7848a44f3e703ab539638c81c",
+  "alternativas": [
+   "qualquer quantidade detectável de álcool, ainda que mínima, pois a tolerância zero administrativa equivale ao crime do art. 306.",
+   "acidente com vítima, sem o qual a condução sob efeito de álcool constitui apenas infração administrativa de natureza gravíssima.",
+   "concentração de álcool igual ou superior a 0,6 g/L no sangue (ou equivalente) ou sinais de alteração psicomotora.",
+   "recusa ao teste do etilômetro, conduta que por si só configura crime de embriaguez ainda que não haja sinais de alteração.",
+   "habilitação cassada anteriormente, requisito indispensável para que a embriaguez ao volante seja considerada crime de trânsito."
+  ],
+  "correta": 2,
+  "explicacao": "A infração do art. 165 não exige concentração mínima (há só a margem de erro do aparelho). O crime do art. 306 exige 6 dg/L de sangue ou 0,3 mg/L de ar alveolar, ou sinais de alteração da capacidade psicomotora."
+ },
+ {
+  "hash": "54e4fcead91676049260bba5729f9f1a",
+  "alternativas": [
+   "a suspensão do direito de dirigir, aplicada pelo órgão de trânsito em processo administrativo com ampla defesa ao infrator.",
+   "a cassação da Carteira Nacional de Habilitação, aplicada em hipóteses legais como a de condução durante a suspensão do direito de dirigir.",
+   "a prisão administrativa do infrator por até trinta dias.",
+   "a advertência por escrito, aplicável às infrações de natureza leve ou média, cometidas por condutor sem reincidência.",
+   "a frequência obrigatória em curso de reciclagem, aplicável ao condutor que cometer infração gravíssima ou for reincidente."
+  ],
+  "correta": 2,
+  "explicacao": "CTB, art. 256: são penalidades a advertência por escrito, a multa, a suspensão do direito de dirigir, a cassação da CNH e da Permissão para Dirigir e a frequência obrigatória em curso de reciclagem. Prisão administrativa não é penalidade de trânsito."
+ },
+ {
+  "hash": "c8cf264afb66862303384861f4c6e71d",
+  "alternativas": [
+   "acelerador manual que dispense o pedalamento, permitindo atingir velocidades superiores às do trânsito urbano comum.",
+   "motor de combustão de até cinquenta cilindradas, acoplado ao quadro, com escapamento e tanque de combustível próprios.",
+   "placa de identificação e licenciamento anual, embora dispensada a habilitação do condutor para sua condução em via pública.",
+   "potência ilimitada, desde que o condutor utilize capacete e circule exclusivamente por ciclovias e ciclofaixas sinalizadas.",
+   "motor auxiliar que só funciona com o pedalamento, com velocidade máxima de assistência limitada regulamentarmente."
+  ],
+  "correta": 4,
+  "explicacao": "Resolução CONTRAN nº 996/2023: a bicicleta elétrica tem motor auxiliar que só funciona com o pedalamento, sem acelerador, com velocidade máxima de assistência de 32 km/h."
  },
  {
   "hash": "c9f883af9f47da7873831fc1f399988a",
