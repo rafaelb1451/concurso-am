@@ -35,7 +35,7 @@ cronômetro opcional → salva rascunho → envia → vê o **espelho** (critér
 fundamento) → autoavalia nota por critério (inteiros de 0 ao peso) → acompanha a evolução. No Plus, pode pedir
 correção assistida por IA.
 
-## Dados (migration `V23__treino_discursiva.sql`)
+## Dados (migrations `V23__treino_discursiva.sql` e `V24__discursiva_linhas_minimas.sql`)
 - `discursiva_temas` (conteúdo autoral; `codigo` único; `tipo` REDACAO|QUESTAO|SITUACAO_PROBLEMA; `linhas_minimas` opcional; `formacao` DIREITO, TI,
   DADOS_REGULACAO ou QUALQUER nas situações), `discursiva_criterios` (peso por critério; a soma tem de fechar a
   `pontuacao_maxima`).
@@ -92,7 +92,7 @@ da discursiva.
 - Corrida teórica no limite FREE (duas requisições simultâneas podem passar em 3 envios).
 
 ## Validação
-V23 (com `linhas_minimas`) conferida em PostgreSQL 16 (perfil prod, `FLYWAY_ENABLED=true`, `DDL_AUTO=validate`, banco vazio): 23 migrations
+V23 e V24 (`linhas_minimas`) conferidas em PostgreSQL 16 (perfil prod, `FLYWAY_ENABLED=true`, `DDL_AUTO=validate`, banco vazio): 23 migrations
 aplicadas, boot com validação do Hibernate e os 28 temas carregados. A correção por IA só foi testada com o provedor
 simulado. A suíte do frontend, com a máquina carregada, precisou de `--testTimeout=30000`.
 

@@ -1,8 +1,9 @@
-import { render, screen, waitFor } from '@testing-library/react'
+import { act, render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import type { FiltrosJurisprudencia, Jurisprudencia as Item, PaginaJurisprudencias } from './api'
 import Jurisprudencia, { referenciaJurisprudencia, rotuloSituacao } from './Jurisprudencia'
+import { INTERVALO_VITRINE } from './JurisprudenciaVitrine'
 import { jsonResponse, mockFetch } from './test/fixtures'
 
 afterEach(() => vi.unstubAllGlobals())
@@ -92,11 +93,22 @@ const paginaInicial: PaginaJurisprudencias = {
   totalPaginas: 3,
 }
 
+let vitrine: Item[] = []
+
+afterEach(() => {
+  vitrine = []
+  vi.useRealTimers()
+})
+
 function montar() {
   const chamadas: string[] = []
   mockFetch((url) => {
     chamadas.push(url)
     if (url === '/api/jurisprudencias/filtros') return jsonResponse(filtros)
+    if (url.startsWith('/api/jurisprudencias/vitrine')) return jsonResponse(vitrine)
+    if (url.startsWith('/api/jurisprudencias?') && url.includes('tamanho=6')) {
+      return jsonResponse({ ...paginaInicial, itens: [] })
+    }
     if (url.startsWith('/api/jurisprudencias?')) {
       const params = new URLSearchParams(url.split('?')[1])
       if (params.get('q') === 'nada-aqui') {
@@ -205,6 +217,55 @@ describe('Jurisprudencia', () => {
     await user.click(screen.getByRole('button', { name: 'Anterior' }))
     expect(await screen.findByText('Enunciado da súmula vinculante quatorze.')).toBeInTheDocument()
     expect(screen.getByText('Página 1 de 3')).toBeInTheDocument()
+  })
+})
+
+describe('vitrine de flashcards', () => {
+  const cards = [
+    item({ id: 101, numeroTema: '11', enunciado: 'Texto do primeiro card.' }),
+    item({ id: 102, numeroTema: '12', enunciado: 'Texto do segundo card.' }),
+  ]
+
+  it('abre o estudo ao clicar, testa a memória, passa ao próximo e volta', async () => {
+    vitrine = cards
+    const user = userEvent.setup()
+    montar()
+
+    await user.click(await screen.findByRole('button', { name: /Súmula 11 — STF/ }))
+    expect(screen.getByRole('heading', { level: 1, name: 'Súmula 11 — STF' })).toHaveFocus()
+
+    await user.click(screen.getByRole('button', { name: 'Testar a memória' }))
+    expect(screen.getByText(/O que diz este enunciado/)).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Próximo card' }))
+    expect(screen.getByRole('heading', { level: 1, name: 'Súmula 12 — STF' })).toBeInTheDocument()
+    expect(screen.getByText(/O que diz este enunciado/)).toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Voltar aos cards' }))
+    await waitFor(() =>
+      expect(screen.queryByRole('button', { name: 'Voltar aos cards' })).not.toBeInTheDocument(),
+    )
+    expect(screen.getByRole('button', { name: /Súmula 11 — STF/ })).toBeVisible()
+  })
+
+  it('avança sozinha e para quando pausada', async () => {
+    vitrine = cards
+    const rolar = vi.fn()
+    Element.prototype.scrollTo = rolar
+    vi.useFakeTimers({ shouldAdvanceTime: true })
+    const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime })
+    montar()
+    await screen.findByRole('button', { name: /Súmula 11 — STF/ })
+
+    rolar.mockClear()
+    await act(() => vi.advanceTimersByTimeAsync(INTERVALO_VITRINE))
+    expect(rolar).toHaveBeenCalledWith({ left: 0, behavior: 'smooth' })
+
+    await user.click(screen.getByRole('button', { name: 'Pausar a vitrine' }))
+    rolar.mockClear()
+    await act(() => vi.advanceTimersByTimeAsync(INTERVALO_VITRINE * 3))
+    expect(rolar).not.toHaveBeenCalled()
+    Reflect.deleteProperty(Element.prototype, 'scrollTo')
   })
 })
 

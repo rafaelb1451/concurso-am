@@ -8,8 +8,14 @@ import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
+import java.util.Objects;
+import java.util.function.Function;
+import java.util.stream.Collectors;
 
 /** Consulta (somente leitura) a jurisprudencia dos tribunais superiores. */
 @Service
@@ -18,6 +24,9 @@ public class JurisprudenciaService {
     /** Tamanho de pagina padrao e teto, para a lista nao virar despejo da tabela. */
     static final int TAMANHO_PADRAO = 20;
     static final int TAMANHO_MAXIMO = 100;
+
+    /** Teto de cartoes da vitrine. */
+    static final int VITRINE_MAXIMO = 30;
 
     private final JurisprudenciaRepository jurisprudencias;
 
@@ -45,6 +54,23 @@ public class JurisprudenciaService {
                 paginaSegura,
                 tamanhoSeguro,
                 resultado.getTotalPages());
+    }
+
+    /** Amostra aleatoria das mais cobradas; quantidade fora de 1..30 e' ajustada. */
+    @Transactional(readOnly = true)
+    public List<Dtos.JurisprudenciaView> vitrine(int quantidade) {
+        int limite = Math.max(1, Math.min(quantidade, VITRINE_MAXIMO));
+        List<Long> ids = new ArrayList<>(jurisprudencias.idsMaisCobradas());
+        Collections.shuffle(ids);
+        List<Long> sorteados = ids.subList(0, Math.min(limite, ids.size()));
+        // findAllById nao garante ordem: remonta na ordem do sorteio
+        Map<Long, Jurisprudencia> porId = jurisprudencias.findAllById(sorteados).stream()
+                .collect(Collectors.toMap(Jurisprudencia::getId, Function.identity()));
+        return sorteados.stream()
+                .map(porId::get)
+                .filter(Objects::nonNull)
+                .map(JurisprudenciaService::view)
+                .toList();
     }
 
     /** Valores dos filtros com contagens (so' nao vazios) e o total geral de registros. */

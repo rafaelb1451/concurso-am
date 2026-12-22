@@ -81,7 +81,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Abas do app',
     pergunta: 'O que é a aba Jurisprudência?',
     resposta:
-      'É a consulta aos enunciados vigentes dos tribunais superiores que mais caem em concursos: súmulas e súmulas vinculantes (STF, STJ, TST, TSE e STM) e as teses de repercussão geral e de recursos repetitivos dos assuntos de maior incidência (penal, processual penal, constitucional, administrativo, ECA e consumidor). Vêm das fontes oficiais, separados por ano de aprovação, com link para a fonte de cada enunciado. Dá para filtrar por tribunal, tipo, matéria e ano e buscar no texto. Enunciados cancelados, revogados ou superados não aparecem.',
+      'A aba abre com uma vitrine de flashcards sorteados, que passa sozinha (dá para pausar): toque num card para estudar o enunciado completo, testar a memória e ver outros da mesma matéria. Alguns cards também aparecem nas outras abas, como lembrete: tocar neles abre o enunciado aqui, e o X esconde os cards até você recarregar o app. Abaixo fica o acervo dos enunciados vigentes dos tribunais superiores que mais caem em concursos: súmulas e súmulas vinculantes (STF, STJ, TST, TSE e STM) e as teses de repercussão geral e de recursos repetitivos dos assuntos de maior incidência (penal, processual penal, constitucional, administrativo, ECA e consumidor). Vêm das fontes oficiais, separados por ano de aprovação, com link para a fonte de cada enunciado. Dá para filtrar por tribunal, tipo, matéria e ano e buscar no texto. Enunciados cancelados, revogados ou superados não aparecem.',
   },
   {
     tema: 'Plano de estudos',
@@ -99,7 +99,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Planos e pagamento',
     pergunta: 'Qual a diferença entre Básico e Plus?',
     resposta:
-      'Os dois liberam questões ilimitadas. O Básico vale para 1 certame; o Plus, para até 3 certames e inclui o tutor de IA com cota diária. Os valores atualizados estão na aba Planos.',
+      'Os dois liberam questões ilimitadas. O Básico vale para 1 certame; o Plus, para até 3 certames e inclui o tutor de IA com cota diária e a correção de discursiva por IA. Os valores atualizados estão na aba Planos.',
   },
   {
     tema: 'Planos e pagamento',
@@ -129,7 +129,7 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Questões',
     pergunta: 'Qual a diferença entre questão de prova e autoral?',
     resposta:
-      'Questão de prova vem de caderno oficial (a maior parte da FGV), com banca, ano, órgão e cargo. Questão autoral foi escrita no estilo da banca e sempre traz o fundamento (artigo de lei, súmula ou item do edital). A procedência aparece em todas as questões.',
+      'Questão de prova vem de caderno oficial, com banca, ano, órgão e cargo. Questão autoral, hoje a maior parte do banco, foi escrita no estilo da banca e sempre traz o fundamento (artigo de lei, súmula ou item do edital). A procedência aparece em todas as questões.',
   },
   {
     tema: 'Conta',

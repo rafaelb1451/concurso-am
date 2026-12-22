@@ -91,7 +91,7 @@ export default function Inicio({
             </h1>
             <p className="mt-5 max-w-lg text-[16px] leading-relaxed text-ink-600 sm:text-[17px]">
               Edital verticalizado, cronograma do seu tamanho com revisões programadas e questões de
-              provas oficiais comentadas com o artigo de lei que resolve. Simulados no formato da
+              provas oficiais e autorais, comentadas com o artigo de lei que resolve. Simulados no formato da
               banca e um modo de revisão para refazer o que você errou.
             </p>
             <div className="mt-7 flex flex-col gap-2.5 sm:flex-row sm:gap-3">
@@ -197,6 +197,8 @@ export default function Inicio({
             ano e órgão) ou <strong>autoral</strong>, e depois da resposta traz o comentário com o fundamento: o
             artigo, o parágrafo ou o inciso que resolve o problema. O erro vira informação: as questões que você errou
             voltam no modo de revisão, e o cronograma encaixa revisões de 1, 7 e 30 dias para o que foi estudado.
+            Quem tem conta também treina <strong>prova discursiva</strong>, com espelho de correção, e estuda
+            <strong>jurisprudência</strong> por súmulas e teses dos tribunais superiores.
           </p>
           <p>
             Antes de praticar, você pode ler o conteúdo de cada disciplina. Os{' '}
@@ -238,7 +240,7 @@ export default function Inicio({
           <PlanoCard
             nome="Gratuito"
             preco="R$ 0"
-            itens={['10 questões por dia com comentário', 'Edital verticalizado e cronograma', 'Modo de revisão e evolução']}
+            itens={['10 questões por dia com comentário', 'Edital verticalizado e cronograma', 'Modo de revisão e evolução', 'Jurisprudência e 2 discursivas por semana']}
             acao="Criar conta grátis"
             onAcao={onCriarConta}
           />
@@ -247,7 +249,7 @@ export default function Inicio({
               nome={basico.nome}
               preco={`R$ ${reais(basico.valorCentavos)}`}
               periodo="/mês"
-              itens={['Questões sem limite', '1 certame com material e simulados', 'PDF e mapa mental dos materiais']}
+              itens={['Questões sem limite', '1 certame com material e simulados', 'PDF e mapa mental dos materiais', 'Discursivas sem limite de envios']}
               acao="Assinar o Básico"
               onAcao={onCriarConta}
             />
@@ -258,7 +260,7 @@ export default function Inicio({
               nome={plus.nome}
               preco={`R$ ${reais(plus.valorCentavos)}`}
               periodo="/mês"
-              itens={['Tudo do Básico', 'Até 3 certames', 'Tutor de IA com cota diária']}
+              itens={['Tudo do Básico', 'Até 3 certames', 'Tutor de IA com cota diária', 'Correção de discursiva por IA']}
               acao="Assinar o Plus"
               onAcao={onCriarConta}
             />
@@ -276,8 +278,9 @@ export default function Inicio({
           <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">Dúvidas frequentes</h2>
           <div className="divide-y divide-ink-200 border-y border-ink-200">
             <Pergunta pergunta="As questões são de provas reais?">
-              A maior parte vem de cadernos oficiais, com banca, ano, órgão e cargo identificados. As
-              questões autorais aparecem marcadas como “Autoral” e sempre trazem o fundamento legal.
+              Há dos dois tipos. As de prova vêm de cadernos oficiais, com banca, ano, órgão e cargo
+              identificados. As autorais, que hoje são a maior parte do banco, são escritas no estilo da banca,
+              aparecem marcadas como “Autoral” e trazem o fundamento.
             </Pergunta>
             <Pergunta pergunta="O que o plano gratuito inclui?">
               10 questões por dia com gabarito e comentário, em qualquer certame, e o acompanhamento

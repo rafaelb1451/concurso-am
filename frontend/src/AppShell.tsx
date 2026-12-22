@@ -124,7 +124,7 @@ export const ABAS: AbaInfo[] = [
     id: 'jurisprudencia',
     rotulo: 'Jurisprudência',
     rotuloCurto: 'Jurisprudência',
-    descricao: 'Súmulas, teses e orientações dos tribunais superiores, com a fonte oficial.',
+    descricao: 'Flashcards de súmulas e teses dos tribunais superiores para estudar, com a fonte oficial.',
     Icon: Scale,
     primaria: false,
   },

@@ -245,6 +245,18 @@ def crit_limite(limite, minimo):
     return (f"Texto {faixa}, no gênero pedido e sem identificação do autor. Nota cheia se respeitou; "
             "parcial se houve pequena falha; zero se ficou muito fora da faixa ou fugiu do gênero.")
 
+# Base legal das questões e situações-problema sem fundamento próprio na chamada (redação não leva).
+FUNDAMENTOS = {
+    'PC-AM': 'CPP, arts. 4º a 23 (inquérito policial) e art. 39, § 5º (dispensa do inquérito). Lei 12.830/2013, art. 2º, § 1º (condução pelo delegado). Súmula Vinculante 14 (acesso do defensor às provas já documentadas).',
+    'PC-PA': 'Constituição Federal, art. 5º, LXI. CPP, arts. 301, 302, 306 e 310 (flagrante e audiência de custódia) e arts. 311 e 312 (prisão preventiva).',
+    'SEFAZ-AC': 'CTN, art. 142 (lançamento), art. 149 (lançamento de ofício), art. 150, § 4º, art. 173 (decadência) e art. 174 (prescrição).',
+    'IPAM-PORTO-VELHO': 'Constituição Federal, art. 40, caput (equilíbrio financeiro e atuarial). Lei 9.717/1998, art. 1º (avaliação atuarial e regras gerais dos regimes próprios).',
+    'SEDUC-AM': 'Lei 9.394/1996 (LDB), art. 13, III e IV (zelar pela aprendizagem e estabelecer estratégias de recuperação).',
+    'SEDUC-PA': 'Lei 8.069/1990 (ECA), art. 56, II (comunicação ao Conselho Tutelar de faltas reiteradas e evasão). Lei 9.394/1996 (LDB), art. 12, VIII (notificação das faltas).',
+    'CREA-AM': 'Lei 5.194/1966, art. 6º (exercício ilegal) e art. 16 (placa na obra). Lei 6.496/1977, arts. 1º e 2º (ART).',
+    'POLITEC-RO': 'CPP, art. 6º, I (preservação do local), arts. 158-A a 158-F (cadeia de custódia) e art. 169 (exame do local).',
+}
+
 def montar(codigo, certame, tipo, materia, assunto, titulo, enunciado, formato, limite, minimo, pontos, modelo, erros, dominio, segundo, terceiro=None, fundamento=None):
     if tipo == "REDACAO":
         v = pesos(pontos, [.35, .2, .2, .15, .1])
@@ -268,7 +280,8 @@ def montar(codigo, certame, tipo, materia, assunto, titulo, enunciado, formato, 
               "materia": materia, "assunto": assunto, "titulo": titulo,
               "enunciado": enunciado + "\n\n" + formato + " Tema autoral de treino: o próximo edital pode mudar o formato.",
               "limiteLinhas": limite, "linhasMinimas": minimo, "pontuacaoMaxima": pontos,
-              "respostaModelo": "\n".join(modelo), "errosComuns": erros, "fundamento": fundamento,
+              "respostaModelo": "\n".join(modelo), "errosComuns": erros,
+              "fundamento": fundamento or (None if tipo == "REDACAO" else FUNDAMENTOS.get(certame)),
               "ordem": ordem,
               "criterios": [{"nome": n, "pontosMax": q, "descricao": d} for (n, d), q in zip(criterios, v)]})
 

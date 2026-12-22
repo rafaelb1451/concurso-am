@@ -17,7 +17,9 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -52,6 +54,7 @@ class JurisprudenciaIntegrationTest {
     void semSessaoResponde401() throws Exception {
         assertEquals(401, chamar("/api/jurisprudencias", null).statusCode());
         assertEquals(401, chamar("/api/jurisprudencias/filtros", null).statusCode());
+        assertEquals(401, chamar("/api/jurisprudencias/vitrine", null).statusCode());
     }
 
     @Test
@@ -115,6 +118,22 @@ class JurisprudenciaIntegrationTest {
         JsonNode teto = json("/api/jurisprudencias?tamanho=500", token);
         assertEquals(100, teto.get("tamanho").asInt(), "tamanho maximo e' 100");
         assertEquals(5, teto.get("itens").size());
+    }
+
+    @Test
+    void vitrineRespeitaLimiteESoTrazMaisCobradas() throws Exception {
+        String token = login();
+        Set<String> cobradas = new HashSet<>(textos(json("/api/jurisprudencias", token).get("itens"), "id"));
+
+        assertEquals(cobradas.size(), json("/api/jurisprudencias/vitrine", token).size(), "padrao 18");
+        JsonNode tres = json("/api/jurisprudencias/vitrine?quantidade=3", token);
+        assertEquals(3, new HashSet<>(textos(tres, "id")).size(), "sem repetidos");
+        assertTrue(cobradas.containsAll(textos(tres, "id")));
+        assertTrue(tres.get(0).has("enunciado"));
+        assertEquals(1, json("/api/jurisprudencias/vitrine?quantidade=0", token).size());
+        List<String> todas = textos(json("/api/jurisprudencias/vitrine?quantidade=500", token), "id");
+        assertEquals(cobradas, new HashSet<>(todas));
+        assertEquals(cobradas.size(), todas.size());
     }
 
     @Test

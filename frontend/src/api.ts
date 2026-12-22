@@ -635,6 +635,8 @@ export const api = {
   // jurisprudência dos tribunais superiores (súmulas, teses e orientações)
   jurisprudencias: (filtro: FiltroJurisprudencia = {}) =>
     get<PaginaJurisprudencias>(`/jurisprudencias${qs({ ...filtro })}`),
+  vitrineJurisprudencia: (quantidade = 18) =>
+    get<Jurisprudencia[]>(`/jurisprudencias/vitrine${qs({ quantidade })}`),
   filtrosJurisprudencia: () => get<FiltrosJurisprudencia>('/jurisprudencias/filtros'),
 
   // treino de discursiva

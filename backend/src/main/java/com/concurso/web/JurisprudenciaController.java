@@ -8,6 +8,8 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.util.List;
+
 /**
  * Jurisprudencia dos tribunais superiores: <b>somente leitura e autenticada</b>
  * (cai no padrao {@code /api/**} do AuthInterceptor, sem excecao publica).
@@ -43,6 +45,14 @@ public class JurisprudenciaController {
             @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
         limiter.exigir("jurisprudencias:" + usuarioId, CONSULTAS_POR_MINUTO);
         return jurisprudencias.listar(tribunal, tipo, materia, situacao, q, ano, pagina, tamanho);
+    }
+
+    @GetMapping("/vitrine")
+    public List<Dtos.JurisprudenciaView> vitrine(
+            @RequestParam(defaultValue = "18") int quantidade,
+            @RequestAttribute(AuthInterceptor.ATTR_USUARIO_ID) Long usuarioId) {
+        limiter.exigir("jurisprudencias:" + usuarioId, CONSULTAS_POR_MINUTO);
+        return jurisprudencias.vitrine(quantidade);
     }
 
     @GetMapping("/filtros")

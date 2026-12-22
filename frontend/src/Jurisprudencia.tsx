@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useId, useState } from 'react'
+import { Fragment, useEffect, useId, useRef, useState } from 'react'
 import { ChevronDown, ExternalLink, Scale, Search } from 'lucide-react'
 import {
   api,
@@ -7,149 +7,43 @@ import {
   type OpcaoFiltro,
   type PaginaJurisprudencias,
 } from './api'
+import {
+  CLASSES_TOM,
+  dataFormatada,
+  referenciaJurisprudencia,
+  rotuloSituacao,
+  rotuloTipo,
+} from './jurisprudenciaFormato'
+import JurisprudenciaEstudo from './JurisprudenciaEstudo'
+import JurisprudenciaVitrine from './JurisprudenciaVitrine'
 import { Card, EmptyState, ErrorBanner, LoadingState, PageHeader } from './ui'
+
+export { referenciaJurisprudencia, rotuloSituacao, rotuloTipo }
 
 const TAMANHO = 20
 /** Observação mais longa que isso entra recolhível, para não empurrar a lista. */
 const OBSERVACAO_LONGA = 280
-
-const ROTULOS_TIPO: Record<string, string> = {
-  sumula_vinculante: 'Súmula vinculante',
-  sumula: 'Súmula',
-  tese_repercussao_geral: 'Tese de repercussão geral',
-  tese_repetitivo: 'Tese em recurso repetitivo',
-  orientacao_jurisprudencial: 'Orientação jurisprudencial',
-  tese_irr: 'Tese de IRR',
-}
-
-/** Rótulo amigável do tipo; tipo desconhecido aparece como veio da API. */
-export function rotuloTipo(tipo: string): string {
-  return ROTULOS_TIPO[tipo] ?? tipo
-}
-
-/** "1234" vira "1.234"; o que não é só número (ex.: "SDI-1-123") fica como está. */
-function numeroFormatado(numeroTema: string | null): string | null {
-  if (!numeroTema) return null
-  const limpo = numeroTema.trim()
-  if (!limpo) return null
-  return /^\d+$/.test(limpo) ? Number(limpo).toLocaleString('pt-BR') : limpo
-}
-
-/**
- * Referência legível do enunciado, do jeito que a banca cita:
- * "Súmula Vinculante 14 — STF", "Tema 1.234 — STJ (recurso repetitivo)",
- * "OJ SDI-1 123 — TST" (de numeroTema "SDI-1-123"), "Tema 45 — TST (IRR)".
- */
-export function referenciaJurisprudencia(item: ItemJurisprudencia): string {
-  const numero = numeroFormatado(item.numeroTema)
-  const comNumero = (base: string) => (numero ? `${base} ${numero}` : base)
-  let base: string
-  let sufixo = ''
-  switch (item.tipo) {
-    case 'sumula_vinculante':
-      base = comNumero('Súmula Vinculante')
-      break
-    case 'sumula':
-      base = comNumero('Súmula')
-      break
-    case 'tese_repercussao_geral':
-      base = comNumero('Tema')
-      sufixo = ' (repercussão geral)'
-      break
-    case 'tese_repetitivo':
-      base = comNumero('Tema')
-      sufixo = ' (recurso repetitivo)'
-      break
-    case 'tese_irr':
-      base = comNumero('Tema')
-      sufixo = ' (IRR)'
-      break
-    case 'orientacao_jurisprudencial': {
-      // numeroTema vem como "SDI-1-123": órgão julgador + número da OJ.
-      const partes = item.numeroTema?.trim().match(/^(.+)-(\d+)$/)
-      base = partes
-        ? `OJ ${partes[1]} ${Number(partes[2]).toLocaleString('pt-BR')}`
-        : comNumero('OJ')
-      break
-    }
-    default:
-      base = comNumero(item.tipo)
-  }
-  return item.tribunal ? `${base} — ${item.tribunal}${sufixo}` : `${base}${sufixo}`
-}
-
-type TomSituacao = 'positivo' | 'negativo' | 'atencao' | 'neutro'
-
-const CLASSES_TOM: Record<TomSituacao, string> = {
-  positivo: 'bg-ok-50 text-ok-700 ring-1 ring-inset ring-ok-200',
-  negativo: 'bg-err-50 text-err-700 ring-1 ring-inset ring-err-200',
-  atencao: 'bg-accent-100 text-accent-800 ring-1 ring-inset ring-accent-200',
-  neutro: 'bg-ink-100 text-ink-700 ring-1 ring-inset ring-ink-200',
-}
-
-/**
- * Rótulo amigável da situação, sem inventar: valor não mapeado aparece como
- * veio da fonte. `null` quando não há situação para mostrar.
- */
-export function rotuloSituacao(situacao: string | null): { rotulo: string; tom: TomSituacao } | null {
-  const valor = situacao?.trim()
-  if (!valor) return null
-  const chave = valor.toLowerCase()
-  switch (chave) {
-    case 'vigente':
-      return { rotulo: 'Vigente', tom: 'positivo' }
-    case 'tese_firmada':
-      return { rotulo: 'Tese firmada', tom: 'positivo' }
-    case 'cancelada':
-      return { rotulo: 'Cancelada', tom: 'negativo' }
-    case 'revogada':
-      return { rotulo: 'Revogada', tom: 'negativo' }
-    case 'superada':
-    case 'tese_superada':
-      return { rotulo: 'Superada', tom: 'negativo' }
-    case 'alterada':
-      return { rotulo: 'Alterada', tom: 'atencao' }
-    case 'tese_firmada_aguardando_publicacao':
-      return { rotulo: 'Tese firmada (aguarda publicação)', tom: 'atencao' }
-    case 'desafetado_sem_tese':
-      return { rotulo: 'Desafetado, sem tese', tom: 'neutro' }
-    case 'pendente de publicação':
-      return { rotulo: 'Pendente de publicação', tom: 'atencao' }
-    case 'revisada':
-      return { rotulo: 'Revisada', tom: 'atencao' }
-    case 'pendente_questao_juridica':
-      return { rotulo: 'Pendente', tom: 'atencao' }
-    default:
-      break
-  }
-  // Temas do STF: "Há; Trânsito em Julgado" / "Não há (questão infraconstitucional); …".
-  if (chave.endsWith('cancelado')) return { rotulo: 'Cancelado', tom: 'negativo' }
-  if (chave.startsWith('não há')) return { rotulo: 'Sem repercussão geral', tom: 'neutro' }
-  if (chave.startsWith('há')) return { rotulo: 'Com repercussão geral', tom: 'positivo' }
-  return { rotulo: valor, tom: 'neutro' }
-}
-
-function dataFormatada(valor: string | null): string | null {
-  if (!valor) return null
-  // Data pura (AAAA-MM-DD) é montada no fuso local para não voltar um dia.
-  const partes = valor.match(/^(\d{4})-(\d{2})-(\d{2})/)
-  const data = partes
-    ? new Date(Number(partes[1]), Number(partes[2]) - 1, Number(partes[3]))
-    : new Date(valor)
-  if (Number.isNaN(data.getTime())) return valor
-  return data.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric' })
-}
 
 function contagem(total: number): string {
   return total.toLocaleString('pt-BR')
 }
 
 /**
- * Aba Jurisprudência: súmulas, teses e orientações dos tribunais superiores,
- * com filtro por tribunal, tipo, matéria e situação, busca no enunciado e
+ * Aba Jurisprudência: vitrine de flashcards no topo (clicar abre a tela de estudo do
+ * enunciado) e, abaixo, o acervo completo com filtro por tribunal, tipo, matéria e situação, busca no enunciado e
  * link para a fonte oficial de cada enunciado.
  */
-export default function Jurisprudencia() {
+export interface EstudoJurisprudencia {
+  item: ItemJurisprudencia
+  baralho: ItemJurisprudencia[]
+}
+
+export default function Jurisprudencia({
+  estudoInicial = null,
+}: {
+  /** Card tocado em outra aba: a tela já abre no enunciado. */
+  estudoInicial?: EstudoJurisprudencia | null
+} = {}) {
   const [opcoes, setOpcoes] = useState<FiltrosJurisprudencia | null>(null)
   const [opcoesIndisponiveis, setOpcoesIndisponiveis] = useState(false)
   const [tribunal, setTribunal] = useState('')
@@ -164,6 +58,43 @@ export default function Jurisprudencia() {
   const [erro, setErro] = useState<string | null>(null)
   const [tentativa, setTentativa] = useState(0)
   const idBase = useId()
+  const [estudo, setEstudo] = useState<EstudoJurisprudencia | null>(null)
+  const origem = useRef<{ elemento: HTMLElement | null; scrollY: number }>({ elemento: null, scrollY: 0 })
+  const estudando = estudo !== null
+
+  // A tela de estudo é uma entrada no histórico: o "voltar" do navegador fecha o card.
+  function abrirEstudo(item: ItemJurisprudencia, baralho: ItemJurisprudencia[]) {
+    origem.current = { elemento: document.activeElement as HTMLElement | null, scrollY: window.scrollY }
+    window.history.pushState({ t: 'aba', a: 'jurisprudencia', estudo: true }, '')
+    setEstudo({ item, baralho })
+  }
+
+  const abriuInicial = useRef<EstudoJurisprudencia | null>(null)
+  useEffect(() => {
+    if (!estudoInicial || abriuInicial.current === estudoInicial) return
+    abriuInicial.current = estudoInicial
+    abrirEstudo(estudoInicial.item, estudoInicial.baralho)
+    window.scrollTo({ top: 0 })
+  }, [estudoInicial])
+
+  useEffect(() => {
+    if (!estudando) return
+    function aoVoltar(evento: PopStateEvent) {
+      if (!(evento.state as { estudo?: boolean } | null)?.estudo) setEstudo(null)
+    }
+    window.addEventListener('popstate', aoVoltar)
+    return () => window.removeEventListener('popstate', aoVoltar)
+  }, [estudando])
+
+  // Na volta, a pessoa cai no mesmo ponto da página e no card que abriu.
+  const estudava = useRef(false)
+  useEffect(() => {
+    if (estudava.current && !estudando) {
+      origem.current.elemento?.focus({ preventScroll: true })
+      if (window.scrollY !== origem.current.scrollY) window.scrollTo({ top: origem.current.scrollY })
+    }
+    estudava.current = estudando
+  }, [estudando])
 
   useEffect(() => {
     let ativo = true
@@ -178,12 +109,14 @@ export default function Jurisprudencia() {
 
   // Busca com debounce: só consulta quando a pessoa para de digitar.
   useEffect(() => {
+    // Sem mudança no termo não há o que fazer (senão o timer da montagem voltava à página 1).
+    if (busca.trim() === q) return
     const timer = window.setTimeout(() => {
       setQ(busca.trim())
       setPagina(0)
     }, 400)
     return () => window.clearTimeout(timer)
-  }, [busca])
+  }, [busca, q])
 
   useEffect(() => {
     let ativo = true
@@ -226,12 +159,31 @@ export default function Jurisprudencia() {
     : 1
 
   return (
-    <div className="space-y-5">
+    <>
+      {estudo ? (
+        <JurisprudenciaEstudo
+          item={estudo.item}
+          baralho={estudo.baralho}
+          onTrocar={(item, baralho) => setEstudo({ item, baralho })}
+          onVoltar={() => window.history.back()}
+        />
+      ) : null}
+      {/* Continua montado durante o estudo: filtros, página e posição da vitrine não se perdem. */}
+      <div className="space-y-5" hidden={estudando}>
       <PageHeader
         eyebrow="Jurisprudência"
         title="Súmulas e teses dos tribunais superiores"
-        description="Só o que está vigente e é mais cobrado em concursos: súmulas e súmulas vinculantes do STF, STJ, TST, TSE e STM e as teses de repercussão geral e de recursos repetitivos dos assuntos de maior incidência. Organizado por ano de aprovação, com link para a fonte oficial."
+        description="Só o que está vigente e é mais cobrado em concursos: súmulas e súmulas vinculantes do STF, STJ, TST, TSE e STM e as teses de repercussão geral e de recursos repetitivos dos assuntos de maior incidência. Toque num card para estudar o enunciado."
       />
+
+      <JurisprudenciaVitrine ativa={!estudando} onAbrir={abrirEstudo} />
+
+      <div className="pt-3">
+        <h2 className="qb-section-title">Acervo completo</h2>
+        <p className="mt-1 text-sm text-ink-600">
+          Busque, filtre e percorra todos os enunciados, organizados por ano de aprovação.
+        </p>
+      </div>
 
       <Card padded>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -358,7 +310,7 @@ export default function Jurisprudencia() {
                     {item.ano ?? 'Sem data'}
                   </li>
                 ) : null}
-                <Item item={item} />
+                <Item item={item} onEstudar={() => abrirEstudo(item, dados.itens)} />
               </Fragment>
             ))}
           </ul>
@@ -387,7 +339,8 @@ export default function Jurisprudencia() {
           ) : null}
         </>
       ) : null}
-    </div>
+      </div>
+    </>
   )
 }
 
@@ -425,7 +378,7 @@ function FiltroSelect({
   )
 }
 
-function Item({ item }: { item: ItemJurisprudencia }) {
+function Item({ item, onEstudar }: { item: ItemJurisprudencia; onEstudar: () => void }) {
   const situacao = rotuloSituacao(item.situacao)
   const data = dataFormatada(item.dataAprovacaoPublicacao)
   const observacoes = item.observacoes?.trim()
@@ -473,8 +426,11 @@ function Item({ item }: { item: ItemJurisprudencia }) {
         )
       ) : null}
 
-      {item.fonteUrl ? (
-        <p className="mt-3">
+      <p className="mt-3 flex flex-wrap items-center gap-x-5">
+        <button type="button" className="qb-link inline-flex min-h-11 items-center text-sm" onClick={onEstudar}>
+          Estudar
+        </button>
+        {item.fonteUrl ? (
           <a
             href={item.fonteUrl}
             target="_blank"
@@ -484,8 +440,8 @@ function Item({ item }: { item: ItemJurisprudencia }) {
             Fonte oficial
             <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
           </a>
-        </p>
-      ) : null}
+        ) : null}
+      </p>
     </li>
   )
 }

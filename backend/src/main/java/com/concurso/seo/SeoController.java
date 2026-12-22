@@ -585,7 +585,7 @@ public class SeoController {
                 new String[]{"O que é o QB Concurso?",
                         "É uma plataforma de estudo para concursos públicos: edital verticalizado, "
                                 + "cronograma com revisões programadas, questões comentadas por banca e "
-                                + "assunto, simulados e modo de revisão do que você errou."},
+                                + "assunto, simulados, treino de discursiva, jurisprudência e modo de revisão do que você errou."},
                 new String[]{"Quais concursos são atendidos?",
                         "Concursos policiais (PM, PC, PF, PRF, Politec), tribunais e defensoria, "
                                 + "fiscais (SEFAZ), saúde, educação e conselhos da Região Norte e federais. "
@@ -598,11 +598,13 @@ public class SeoController {
                         "A conta gratuita permite responder até 10 questões por dia, com comentário "
                                 + "e fundamento, além da prática aberta sem cadastro."},
                 new String[]{"O QB Concurso tem área de jurisprudência?",
-                        "Sim, para quem tem conta: a aba Jurisprudência reúne os enunciados "
+                        "Sim, para quem tem conta: a aba Jurisprudência abre com uma vitrine de "
+                                + "flashcards sorteados (é só clicar para estudar o enunciado completo) "
+                                + "e mantém a lista com busca e filtros. Ela reúne os enunciados "
                                 + "vigentes que mais caem em concursos (súmulas e súmulas vinculantes e "
                                 + "teses de repercussão geral e de recursos repetitivos dos tribunais "
                                 + "superiores), coletados das fontes oficiais, separados por ano, com "
-                                + "filtro por tribunal, tipo e matéria e link para a fonte oficial de "
+                                + "filtro por tribunal, tipo, matéria e ano e link para a fonte oficial de "
                                 + "cada enunciado."},
                 new String[]{"O QB Concurso tem treino de prova discursiva?",
                         "Sim, para quem tem conta: a aba Discursiva traz temas de redação, questão "
@@ -661,7 +663,8 @@ public class SeoController {
                 <li><a href="/editais">Editais verticalizados</a>, com o conteúdo matéria a matéria;</li>
                 <li><a href="/materiais">materiais de estudo</a> por disciplina;</li>
                 <li>questões por <a href="/materias">matéria</a>, com comentário e fundamento;</li>
-                <li>cronograma com revisões programadas e simulados, para quem cria conta.</li>
+                <li>cronograma com revisões programadas, simulados, treino de prova discursiva e jurisprudência dos
+                tribunais superiores, para quem cria conta.</li>
                 </ul>
                 <h2>Quem responde pelo conteúdo</h2>
                 <div class="caixa">
@@ -886,7 +889,8 @@ public class SeoController {
         if (Plano.PLUS.equals(p.getCodigo())) {
             return "Para quem presta mais de um concurso: questões ilimitadas com comentário e fundamento, "
                     + "até " + p.getCertamesMaximos() + " certames ao mesmo tempo, material de estudo e simulados "
-                    + "de cada um, e o tutor de IA para tirar dúvidas sobre a questão em estudo, com cota diária.";
+                    + "de cada um, o tutor de IA para tirar dúvidas sobre a questão em estudo e a correção de "
+                    + "discursiva por IA, com cota diária.";
         }
         if (Plano.BASICO.equals(p.getCodigo())) {
             return "Para quem foca um único concurso: questões ilimitadas com comentário e fundamento, "

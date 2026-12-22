@@ -18,6 +18,8 @@ import {
   TOKEN_LEGADO,
 } from './api'
 import { ABAS, AppHeader, MaisSheet, MobileTabBar, type Aba } from './AppShell'
+import JurisprudenciaCards, { useCardsJurisprudencia } from './JurisprudenciaCards'
+import type { EstudoJurisprudencia } from './Jurisprudencia'
 import { EstudoQuestao, FimSessao, TreinoInicio } from './Treino'
 import AuthScreen from './Auth'
 import ContaSeguranca from './ContaSeguranca'
@@ -39,6 +41,9 @@ const Editais = lazy(() => import('./planejamento/Editais'))
 const RevisaoQuestoes = lazy(() => import('./RevisaoQuestoes'))
 const Jurisprudencia = lazy(() => import('./Jurisprudencia'))
 const Discursiva = lazy(() => import('./Discursiva'))
+
+/** Fora de questão em andamento, prova, escrita e pagamento, onde o card só atrapalharia. */
+const ABAS_COM_CARDS: Aba[] = ['hoje', 'revisao', 'evolucao', 'certames', 'editais']
 
 type Fase = 'inicio' | 'estudando' | 'fim'
 
@@ -202,6 +207,7 @@ export default function App() {
       const estado = evento.state as { t?: string; a?: Aba; p?: PaginaPublica } | null
       if (estado?.t === 'aba' && estado.a) {
         setAba(estado.a)
+        setEstudoInicial(null)
         setMostrarAuth(false)
         setIntentAuth(null)
         return
@@ -253,8 +259,32 @@ export default function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [usuario?.id])
 
+  // Cards de jurisprudência nas outras abas: tocar num deles abre o enunciado na aba Jurisprudência.
+  const cardsJurisprudencia = useCardsJurisprudencia(usuario?.id)
+  const [cardsFechados, setCardsFechados] = useState(false)
+  const [giroCards, setGiroCards] = useState(0)
+  const [estudoInicial, setEstudoInicial] = useState<EstudoJurisprudencia | null>(null)
+
+  function faixaJurisprudencia(className: string) {
+    if (cardsFechados) return null
+    return (
+      <JurisprudenciaCards
+        cards={cardsJurisprudencia}
+        giro={giroCards}
+        className={className}
+        onFechar={() => setCardsFechados(true)}
+        onAbrir={(item, baralho) => {
+          trocarAba('jurisprudencia')
+          setEstudoInicial({ item, baralho })
+        }}
+      />
+    )
+  }
+
   function trocarAba(nova: Aba) {
     setAba(nova)
+    setEstudoInicial(null)
+    setGiroCards((n) => n + 1)
     window.history.pushState({ t: 'aba', a: nova }, '')
   }
 
@@ -674,6 +704,8 @@ export default function App() {
           </div>
         ) : null}
 
+        {ABAS_COM_CARDS.includes(aba) ? faixaJurisprudencia('mb-5') : null}
+
         <Suspense fallback={<LoadingState label="Abrindo seção…" />}>
           {aba === 'fixacao' ? (
             <Fixacao
@@ -726,7 +758,7 @@ export default function App() {
             <RevisaoQuestoes concursos={concursosVisiveis} onRefazer={refazerQuestoes} />
           ) : null}
 
-          {aba === 'jurisprudencia' ? <Jurisprudencia /> : null}
+          {aba === 'jurisprudencia' ? <Jurisprudencia estudoInicial={estudoInicial} /> : null}
 
           {aba === 'discursiva' ? <Discursiva onConhecerPlus={() => trocarAba('planos')} /> : null}
 
@@ -794,6 +826,8 @@ export default function App() {
               totalQuestoes={topico.reduce((soma, t) => soma + t.total, 0)}
             />
           ) : null}
+
+          {aba === 'treino' && fase !== 'estudando' ? faixaJurisprudencia('mt-6') : null}
 
           {aba === 'treino' && fase === 'estudando' ? (
             <AvisoLimiteFree

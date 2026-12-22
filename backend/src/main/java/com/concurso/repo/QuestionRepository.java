@@ -121,17 +121,17 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
 
     /** Bancas distintas do banco, da mais cobrada para a menos cobrada. */
     @Query(value = """
-            SELECT TRIM(q.banca) AS banca, COUNT(*) AS questoes
+            SELECT MIN(TRIM(q.banca)) AS banca, COUNT(*) AS questoes
             FROM questions q
             WHERE q.ativa = TRUE AND q.banca IS NOT NULL AND TRIM(q.banca) <> ''
-            GROUP BY TRIM(q.banca)
-            ORDER BY COUNT(*) DESC, TRIM(q.banca)
+            GROUP BY UPPER(TRIM(q.banca))
+            ORDER BY COUNT(*) DESC, UPPER(TRIM(q.banca))
             """, nativeQuery = true)
     List<BancaCount> findBancaCounts();
 
     /** Como {@link #findBancaCounts()}, mas restrito aos certames do plano. */
     @Query(value = """
-            SELECT TRIM(q.banca) AS banca, COUNT(*) AS questoes
+            SELECT MIN(TRIM(q.banca)) AS banca, COUNT(*) AS questoes
             FROM questions q
             WHERE q.ativa = TRUE AND q.banca IS NOT NULL AND TRIM(q.banca) <> ''
               AND EXISTS (
@@ -139,8 +139,8 @@ public interface QuestionRepository extends JpaRepository<Question, Long> {
                   FROM question_concursos qc
                   WHERE qc.question_id = q.id AND qc.concurso IN (:escopos)
               )
-            GROUP BY TRIM(q.banca)
-            ORDER BY COUNT(*) DESC, TRIM(q.banca)
+            GROUP BY UPPER(TRIM(q.banca))
+            ORDER BY COUNT(*) DESC, UPPER(TRIM(q.banca))
             """, nativeQuery = true)
     List<BancaCount> findBancaCountsPorEscopo(@Param("escopos") Collection<String> escopos);
 

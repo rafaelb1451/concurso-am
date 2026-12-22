@@ -10,7 +10,7 @@ export const NOVIDADES = {
       icone: 'discursiva',
       titulo: 'Nova aba: Discursiva',
       texto:
-        'Treine redação e situação-problema com limite de linhas, compare com o espelho e avalie seu texto por critério. Começa com 9 temas da ANPD.',
+        'Treine redação e situação-problema com limite de linhas, compare com o espelho e avalie seu texto por critério. Há temas para ANPD, PM-AM, PC-AM, PF, PRF e outros certames.',
     },
     {
       icone: 'questoes',

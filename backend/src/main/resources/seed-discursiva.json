@@ -589,7 +589,7 @@
    "Confundir inquérito (investigação) com processo (julgamento).",
    "Citar menos de três características ou apenas nomeá-las sem explicar."
   ],
-  "fundamento": null,
+  "fundamento": "CPP, arts. 4º a 23 (inquérito policial) e art. 39, § 5º (dispensa do inquérito). Lei 12.830/2013, art. 2º, § 1º (condução pelo delegado). Súmula Vinculante 14 (acesso do defensor às provas já documentadas).",
   "ordem": 1,
   "criterios": [
    {
@@ -643,7 +643,7 @@
    "Afirmar percentuais de alíquota sem certeza.",
    "Esquecer a avaliação atuarial."
   ],
-  "fundamento": null,
+  "fundamento": "Constituição Federal, art. 40, caput (equilíbrio financeiro e atuarial). Lei 9.717/1998, art. 1º (avaliação atuarial e regras gerais dos regimes próprios).",
   "ordem": 1,
   "criterios": [
    {
@@ -1138,7 +1138,7 @@
    "Embalar vestígios diferentes no mesmo recipiente.",
    "Falar em cadeia de custódia sem explicar para que serve."
   ],
-  "fundamento": null,
+  "fundamento": "CPP, art. 6º, I (preservação do local), arts. 158-A a 158-F (cadeia de custódia) e art. 169 (exame do local).",
   "ordem": 2,
   "criterios": [
    {
@@ -1192,7 +1192,7 @@
    "Justificar a preventiva só pela gravidade do crime.",
    "Esquecer a audiência de custódia."
   ],
-  "fundamento": null,
+  "fundamento": "Constituição Federal, art. 5º, LXI. CPP, arts. 301, 302, 306 e 310 (flagrante e audiência de custódia) e arts. 311 e 312 (prisão preventiva).",
   "ordem": 1,
   "criterios": [
    {
@@ -1246,7 +1246,7 @@
    "Esquecer o direito de impugnação.",
    "Afirmar prazos ou marcos iniciais sem certeza."
   ],
-  "fundamento": null,
+  "fundamento": "CTN, art. 142 (lançamento), art. 149 (lançamento de ofício), art. 150, § 4º, art. 173 (decadência) e art. 174 (prescrição).",
   "ordem": 1,
   "criterios": [
    {
@@ -1300,7 +1300,7 @@
    "Propor reforço genérico, sem diagnóstico nem acompanhamento.",
    "Ignorar o apoio da coordenação e do atendimento especializado."
   ],
-  "fundamento": null,
+  "fundamento": "Lei 9.394/1996 (LDB), art. 13, III e IV (zelar pela aprendizagem e estabelecer estratégias de recuperação).",
   "ordem": 1,
   "criterios": [
    {
@@ -1354,7 +1354,7 @@
    "Agir sozinho, sem coordenação, família e rede de proteção.",
    "Não dizer como o caso será acompanhado."
   ],
-  "fundamento": null,
+  "fundamento": "Lei 8.069/1990 (ECA), art. 56, II (comunicação ao Conselho Tutelar de faltas reiteradas e evasão). Lei 9.394/1996 (LDB), art. 12, VIII (notificação das faltas).",
   "ordem": 1,
   "criterios": [
    {
@@ -1408,7 +1408,7 @@
    "Esquecer o direito de defesa e a motivação.",
    "Citar número de resolução ou artigo sem certeza."
   ],
-  "fundamento": null,
+  "fundamento": "Lei 5.194/1966, art. 6º (exercício ilegal) e art. 16 (placa na obra). Lei 6.496/1977, arts. 1º e 2º (ART).",
   "ordem": 2,
   "criterios": [
    {

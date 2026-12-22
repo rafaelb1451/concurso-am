@@ -102,4 +102,8 @@ public interface JurisprudenciaRepository extends JpaRepository<Jurisprudencia, 
     List<Object[]> contarPorAno();
 
     long countByMaisCobradaTrue();
+
+    /** So' os ids: a vitrine sorteia em Java, sem depender do random() de cada banco. */
+    @Query("select j.id from Jurisprudencia j where j.maisCobrada = true")
+    List<Long> idsMaisCobradas();
 }
