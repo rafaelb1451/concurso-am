@@ -21,10 +21,10 @@ nunca foram alterados.
 | Direito Assistencial | 506 | 134 | 372 |
 | Legislação Educacional | 458 | 192 | 266 |
 | Legislação do SUS | 518 | 197 | 321 |
-| Ética Profissional | 497 | 121 | 376 |
+| Ética Profissional | 497 | 497 | 0 |
 | Controle Interno e Auditoria | 239 | 239 | 0 |
 | Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **2.063** | **2.297** |
+| **Total** | **4.360** | **2.439** | **1.921** |
 
 "Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
 alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
@@ -36,7 +36,8 @@ número de lei/EC/decreto/resolução. Também foram checados à parte os pontos
 LC 187/2021, Lei 15.230/2025).
 
 **Segunda passada ("só lido"):** Controle Interno e Auditoria foi completada com enunciado, alternativa correta e o começo
-de cada distrator (40–55 caracteres), contra conhecimento próprio, sem fonte: 180 questões, nenhum erro encontrado.
+de cada distrator (40–55 caracteres), contra conhecimento próprio, sem fonte: 180 questões, nenhum erro encontrado. O mesmo foi feito em Ética Profissional (376, com cerca de 35 caracteres por
+distrator): nenhum erro encontrado. O truncamento dos distratores não permite garantir que nenhum deles também seja correto.
 
 ## 2. O que foi conferido contra fonte
 
@@ -56,6 +57,13 @@ O restante (Lei 8.212/8.213 fora dos artigos acima, Lei 9.717, LC 109, EC 103, L
 40 e 43/2001, Portaria 163/2001, LOAS, Lei 14.601, LC 141, Decreto 7.508, Lei 8.112, Lei 12.813, Lei 12.527, Lei 13.460,
 Lei 12.846 etc.) foi conferido **de memória/conhecimento** e a ausência de erro nesses itens não é verificação em
 fonte primária. Isso vale também para jurisprudência (SV 13, Tema 6, 500 e 793 do STF).
+
+**Conferido depois:** teses dos Temas 6, 500 e 793 (resumo de busca restrita a stf.jus.br, sem abrir o inteiro teor);
+e20921, e20922 e e19781 são compatíveis. Portaria 163: a modalidade 71 (consórcios, Portaria 688/2005) apareceu na busca;
+as modalidades 70 e 72 **não** foram confirmadas na fonte, então a e22243 segue na lista de desativação.
+
+**Pedido e não feito:** releitura, lei por lei, de todas as questões que citam Lei 8.212/8.213 (além dos arts. 24 e 27-A),
+EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 e 12.846; e o texto da SV 13 no STF.
 
 ## 3. Correções (16 questões, em `rev-jur-publico-01.json`)
 
