@@ -73,18 +73,21 @@ public class DiscursivaService {
     private final DiscursivaCriterioRepository criterios;
     private final DiscursivaRespostaRepository respostas;
     private final DiscursivaNotaRepository notas;
+    private final com.concurso.repo.UsuarioRepository usuarios;
     private final AcessoService acesso;
     private final DeepSeekService ia;
     private final int freePorSemana;
 
     public DiscursivaService(DiscursivaTemaRepository temas, DiscursivaCriterioRepository criterios,
                              DiscursivaRespostaRepository respostas, DiscursivaNotaRepository notas,
+                             com.concurso.repo.UsuarioRepository usuarios,
                              AcessoService acesso, DeepSeekService ia,
                              @Value("${concurso.discursiva.free-por-semana:2}") int freePorSemana) {
         this.temas = temas;
         this.criterios = criterios;
         this.respostas = respostas;
         this.notas = notas;
+        this.usuarios = usuarios;
         this.acesso = acesso;
         this.ia = ia;
         this.freePorSemana = freePorSemana;
@@ -181,6 +184,8 @@ public class DiscursivaService {
             throw new IllegalArgumentException("Escreva um pouco mais antes de enviar (mínimo de "
                     + MIN_CARACTERES_ENVIO + " caracteres).");
         }
+        // Sem a trava, envios simultâneos passavam todos pela contagem antes de o primeiro gravar.
+        usuarios.travar(usuarioId);
         exigirDireitoDeEnviar(usuarioId, tema, ip);
         DiscursivaResposta r = respostas.findFirstByUsuarioIdAndTemaIdAndStatusOrderByIdDesc(
                 usuarioId, temaId, DiscursivaResposta.RASCUNHO).orElseGet(() -> nova(usuarioId, temaId));

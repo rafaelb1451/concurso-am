@@ -257,6 +257,28 @@ class DiscursivaIntegrationTest {
     }
 
     @Test
+    void enviosSimultaneosNaoFuramOLimiteSemanal() throws Exception {
+        Aluno a = novoAluno();
+        Long temaId = primeiroTema(a, "REDACAO");
+        var executor = java.util.concurrent.Executors.newFixedThreadPool(6);
+        try {
+            List<java.util.concurrent.Callable<Integer>> envios = new java.util.ArrayList<>();
+            for (int i = 0; i < 6; i++) {
+                String texto = TEXTO + " simultaneo " + i;
+                envios.add(() -> chamar(a, "POST", "/api/discursiva/temas/" + temaId + "/respostas",
+                        corpo(texto, 10)).statusCode());
+            }
+            int aceitos = 0;
+            for (var f : executor.invokeAll(envios)) {
+                aceitos += f.get() == 200 ? 1 : 0;
+            }
+            assertEquals(2, aceitos);
+        } finally {
+            executor.shutdownNow();
+        }
+    }
+
+    @Test
     void planoPagoSoAbreOsCertamesContratadosESemLimiteDeEnvios() throws Exception {
         Aluno basico = novoAluno();
         assinar(basico, Plano.BASICO, "PM-AM");

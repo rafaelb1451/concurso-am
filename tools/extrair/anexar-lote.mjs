@@ -18,6 +18,8 @@ for (const lote of process.argv.slice(2)) {
   for (const q of JSON.parse(readFileSync(lote, 'utf8'))) {
     const h = hashDe(q.enunciado)
     if (ja.has(h)) { dup++; continue }
+    // Lista vazia vira PM-AM e PC-AM no importador: Física e Direito Agrário já contaram como PM-AM assim.
+    if (!q.concursos?.length) q.concursos = ['BANCO-GERAL']
     ja.add(h); extra.push(q); novas++
   }
   console.log(`${lote.split('/').pop()}: +${novas} (duplicadas: ${dup})`)

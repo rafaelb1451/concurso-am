@@ -152,7 +152,7 @@ class QuestaoServiceTest {
     }
 
     @Test
-    void catalogoEscondeCertameSemMaterialESemBancoProprio() {
+    void catalogoEscondeCertameSemMaterialMesmoComMuitasQuestoes() {
         when(questions.findConcursoCounts()).thenReturn(List.of(
                 concursoCount("CREA-AM", 40L),
                 concursoCount("PC-RJ", 900L),
@@ -166,7 +166,7 @@ class QuestaoServiceTest {
         List<String> ids = service.concursos().stream().map(Dtos.ConcursoView::id).toList();
 
         // CREA-AM tem material; PC-RJ tem banco proprio (>= 800); PM-SP (57, sem material) sai
-        assertEquals(List.of("CREA-AM", "PC-RJ", "TODOS"), ids);
+        assertEquals(List.of("CREA-AM", "TODOS"), ids);
     }
 
     @Test

@@ -25,9 +25,9 @@ export function anoDe(registro) {
 
 /**
  * Vigentes no tribunal, mas com regra que a lei atual já mudou: fora da consulta e dos cards do aluno.
- * STJ 39: prescrição de 20 anos, prazo do Código Civil de 1916.
+ * STJ 39, 119 e 194 e STF 494: prescrição de 20 anos, prazo do Código Civil de 1916.
  */
-const DEFASADAS = new Set(['STJ|sumula|39'])
+const DEFASADAS = new Set(['STJ|sumula|39', 'STJ|sumula|119', 'STJ|sumula|194', 'STF|sumula|494'])
 
 export function maisCobrada(registro) {
   if (!vigente(registro)) return false

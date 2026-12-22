@@ -83,6 +83,8 @@ public class SeoService {
             Map.entry("direito-tributario-regionalidades-norte-ambiental", "direito-tributario"),
             Map.entry("matematica", "raciocinio-logico-matematico"),
             Map.entry("processo-penal", "direito-processual-penal"),
+            Map.entry("educacao-processo-legislativo-e-questao-agraria", "legislacao-educacional"),
+            Map.entry("educacao-processo-legislativo-questao-agraria", "legislacao-educacional"),
             Map.entry("raciocinio-logico-ti-administracao-publica-e-regionalidade", "raciocinio-logico-matematico"),
             Map.entry("raciocinio-logico-ti-administracao-regionalidades", "raciocinio-logico-matematico"),
             Map.entry("saude-publica-sus-e-epidemiologia", "legislacao-do-sus"),

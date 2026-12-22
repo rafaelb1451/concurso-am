@@ -123,7 +123,7 @@ export default function Inicio({
           </h2>
           <p className="mt-2 text-[15px] leading-relaxed text-ink-600">
             Cada certame tem as matérias do edital, questões no estilo da banca e material de estudo.
-            Os números abaixo são os do banco hoje.
+            Os números abaixo são os do banco hoje; a mesma questão pode servir a mais de um certame.
           </p>
         </div>
 
@@ -177,8 +177,8 @@ export default function Inicio({
 
       {/* ------------------------------------------------------------ o que é (conteúdo editorial aberto) */}
       <section id="sobre-o-qb" className="qb-container py-14 sm:py-16">
-        <div className="max-w-3xl space-y-4 text-[15.5px] leading-relaxed text-ink-700">
-          <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px]">
+        <div className="mx-auto max-w-3xl space-y-4 text-[15.5px] leading-relaxed text-ink-700">
+          <h2 className="qb-display text-[28px] leading-tight text-brand-900 sm:text-[34px] text-center">
             O que é o QB Concurso
           </h2>
           <p>
@@ -190,14 +190,14 @@ export default function Inicio({
             e também carreiras federais, como PF e PRF, tribunais, defensorias, fazendas estaduais e secretarias de
             saúde e educação.
           </p>
-          <h3 className="pt-2 text-[19px] font-bold text-ink-900">Como funciona o estudo por questões comentadas</h3>
+          <h3 className="pt-2 text-center text-[19px] font-bold text-ink-900">Como funciona o estudo por questões comentadas</h3>
           <p>
             Estudar só lendo resumos dá a sensação de progresso, mas é resolvendo questões que você descobre o que
             realmente fixou. No QB, cada questão vem identificada como de <strong>prova oficial</strong> (com banca,
             ano e órgão) ou <strong>autoral</strong>, e depois da resposta traz o comentário com o fundamento: o
             artigo, o parágrafo ou o inciso que resolve o problema. O erro vira informação: as questões que você errou
             voltam no modo de revisão, e o cronograma encaixa revisões de 1, 7 e 30 dias para o que foi estudado.
-            Quem tem conta também treina <strong>prova discursiva</strong>, com espelho de correção, e estuda
+            Quem tem conta também treina <strong>prova discursiva</strong>, com espelho de correção, e estuda{' '}
             <strong>jurisprudência</strong> por súmulas e teses dos tribunais superiores.
           </p>
           <p>
@@ -209,7 +209,7 @@ export default function Inicio({
             <a className="qb-link" href="/materias">matérias</a> explicam o que cada disciplina cobra, como a banca
             costuma perguntar e uma sugestão de como estudar.
           </p>
-          <h3 className="pt-2 text-[19px] font-bold text-ink-900">Quem responde pelo conteúdo</h3>
+          <h3 className="pt-2 text-center text-[19px] font-bold text-ink-900">Quem responde pelo conteúdo</h3>
           <p>
             O conteúdo é redigido com apoio de ferramentas de inteligência artificial e conferido pela equipe, com
             responsável editorial e revisão jurídica identificados na página <a className="qb-link" href="/sobre">Sobre</a>.

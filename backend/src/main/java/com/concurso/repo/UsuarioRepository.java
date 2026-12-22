@@ -13,6 +13,12 @@ import java.util.Optional;
 
 public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
 
+    /** Trava a linha do aluno até o fim da transação: serializa ações que contam uso antes de gravar. */
+    @org.springframework.data.jpa.repository.Lock(jakarta.persistence.LockModeType.PESSIMISTIC_WRITE)
+    @Query("SELECT u FROM Usuario u WHERE u.id = :id")
+    Optional<Usuario> travar(@Param("id") Long id);
+
+
     long countByCriadaEmAfter(Instant desde);
 
     Optional<Usuario> findByEmail(String email);

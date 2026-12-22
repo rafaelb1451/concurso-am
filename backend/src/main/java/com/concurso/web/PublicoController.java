@@ -80,7 +80,7 @@ public class PublicoController {
 
     /** "Guia de estudo — PC-PA (banca CEBRASPE)" -> "CEBRASPE". */
     private static final java.util.regex.Pattern BANCA_NO_GUIA =
-            java.util.regex.Pattern.compile("\\((?:banca|refer[eê]ncia)\\s+([^)]+)\\)", java.util.regex.Pattern.CASE_INSENSITIVE);
+            java.util.regex.Pattern.compile("\\((?:banca|refer[eê]ncia)\\s+([^),]+)[^)]*\\)", java.util.regex.Pattern.CASE_INSENSITIVE);
 
     /**
      * Certames prontos (os mesmos do catálogo de venda), com total de questões, de materiais e a

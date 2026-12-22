@@ -7238,7 +7238,7 @@
     "fonteUrl": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=3099",
     "observacoes": "Vide Súmula 152.",
     "ano": 1969,
-    "maisCobrada": true
+    "maisCobrada": false
   },
   {
     "tribunal": "STF",
@@ -29078,7 +29078,7 @@
     "fonteUrl": "https://processo.stj.jus.br/SCON/pesquisar.jsp?b=SUMU&p=true&t=&l=100&i=501",
     "observacoes": "Assunto: Desapropriação; PRIMEIRA SEÇÃO, julgado em 08/11/1994, DJ 16/11/1994, p. 31143",
     "ano": 1994,
-    "maisCobrada": true
+    "maisCobrada": false
   },
   {
     "tribunal": "STJ",
@@ -30053,7 +30053,7 @@
     "fonteUrl": "https://processo.stj.jus.br/SCON/pesquisar.jsp?b=SUMU&p=true&t=&l=100&i=401",
     "observacoes": "Assunto: Contrato de Construção; SEGUNDA SEÇÃO, julgado em 24/09/1997, DJ 03/10/1997, p. 49345",
     "ano": 1997,
-    "maisCobrada": true
+    "maisCobrada": false
   },
   {
     "tribunal": "STJ",
