@@ -159,6 +159,9 @@ for (const [hash, q] of banco) {
 }
 const ehDoCertame = (c, materia) => EDITAIS[c].materias.includes(materia) || contagem[`${c}|${materia}`] >= MINIMO_POR_MATERIA
 
+// Prova do próprio órgão para outro cargo: as questões de SUS da PM-AM 2022 são do quadro de saúde, e o certame é o de
+// Soldado. Elas continuam nos certames de saúde.
+const FORA_DO_CARGO = { 'PM-AM': ['Legislação do SUS'] }
 const etiquetas = []
 const antes = {}
 const depois = {}
@@ -166,12 +169,13 @@ for (const [hash, q] of banco) {
   const vazia = !(q.concursos && q.concursos.length)
   const importados = vazia ? PROPRIOS : q.concursos
   const nova = ampliacao.has(hash)
-  const atuais = !nova ? importados : vazia ? []
-    : importados.filter((c) => !PROPRIOS.includes(c) || ehDoCertame(c, q.materia))
+  const doCargo = (c) => !FORA_DO_CARGO[c]?.includes(q.materia)
+  const atuais = !nova ? importados.filter(doCargo) : vazia ? []
+    : importados.filter((c) => doCargo(c) && (!PROPRIOS.includes(c) || ehDoCertame(c, q.materia)))
   for (const c of atuais) antes[c] = (antes[c] || 0) + 1
   const novos = []
   for (const [cert, ed] of Object.entries(EDITAIS)) {
-    if (atuais.includes(cert)) continue
+    if (atuais.includes(cert) || FORA_DO_CARGO[cert]?.includes(q.materia)) continue
     if (ed.bancas && !ed.bancas.includes(q.banca)) continue
     if (!ed.materias.includes(q.materia)) continue
     if (ed.uf && citaOutroEstado(q, ed.uf)) continue
@@ -182,7 +186,7 @@ for (const [hash, q] of banco) {
   for (const c of [...atuais, ...novos]) depois[c] = (depois[c] || 0) + 1
   const remover = reclassificadas.has(hash)
     ? Object.keys(EDITAIS).filter((c) => !atuais.includes(c) && !novos.includes(c))
-    : nova ? PROPRIOS.filter((c) => importados.includes(c) && !atuais.includes(c) && !novos.includes(c)) : []
+    : importados.filter((c) => !atuais.includes(c) && !novos.includes(c))
   if (novos.length || remover.length) etiquetas.push({ hash, concursos: novos, ...(remover.length ? { remover } : {}) })
 }
 
