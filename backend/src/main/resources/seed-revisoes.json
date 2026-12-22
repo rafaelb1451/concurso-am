@@ -5252,6 +5252,114 @@
   "explicacao": "LRF, art. 13: no prazo do art. 8º, as receitas previstas são desdobradas em metas bimestrais de arrecadação, com especificação, quando cabível, das medidas de combate à evasão e à sonegação, das ações de cobrança da dívida ativa e dos créditos cobráveis administrativamente."
  },
  {
+  "hash": "e4df7e30833c13160f29d3f71f2a7087",
+  "alternativas": [
+   "apenas prefeitos municipais, vedada participação de órgãos federais e da sociedade civil no acompanhamento das metas, independentemente dos limites e condições impostos pela disciplina aplicável.",
+   "Ministério da Educação, comissões de educação do Congresso Nacional, Conselho Nacional de Educação e Fórum Nacional de Educação.",
+   "exclusivamente tribunais de contas, que definem conteúdo curricular e metas pedagógicas para todas as redes.",
+   "somente sindicatos de professores, sem participação de gestores, estudantes, famílias ou conselhos de educação.",
+   "agências reguladoras de saúde e transporte, responsáveis por avaliar aprendizagem e financiamento educacional."
+  ],
+  "correta": 1,
+  "explicacao": "Lei 15.388/2026 (novo PNE), art. 8º, § 1º: o monitoramento e a avaliação contam com o MEC, o CNE, as comissões de educação da Câmara e do Senado e o Fórum Nacional de Educação."
+ },
+ {
+  "hash": "673976f1a60b97b5ec30c49b34cc715a",
+  "alternativas": [
+   "certificação automática de conclusão do ensino médio para qualquer participante, independentemente de idade ou escolaridade.",
+   "substituição de concursos públicos para cargos de nível médio em órgãos federais, estaduais e municipais do país.",
+   "avaliação de professores da rede pública para fins de progressão funcional e pagamento de bônus por desempenho.",
+   "seleção de estudantes para educação infantil e anos iniciais do ensino fundamental das redes municipais.",
+   "avaliação do desempenho escolar ao término da educação básica e seleção para ingresso em educação superior por programas como SISU, PROUNI e FIES."
+  ],
+  "correta": 4,
+  "explicacao": "O Enem avalia o desempenho ao fim da educação básica e serve de acesso ao ensino superior (Sisu, Prouni, Fies). A certificação do ensino médio não é automática para qualquer participante: exige os requisitos fixados em norma."
+ },
+ {
+  "hash": "d2596377fa282e94610931241b640681",
+  "alternativas": [
+   "seiscentas horas em cento e cinquenta dias letivos, podendo exames finais substituir integralmente aulas regulares previstas, ainda que a situação envolva direitos fundamentais, recursos públicos significativos e impacto direto sobre a coletividade atendida.",
+   "oitocentas horas no fundamental e mil no ensino médio, em no mínimo duzentos dias de efetivo trabalho escolar, fora os exames finais.",
+   "mil horas em duzentos e cinquenta dias para todas as etapas, sem distinção legal entre educação básica e ensino superior.",
+   "carga horária livre definida por cada escola, sem mínimo nacional de horas ou dias de efetivo trabalho escolar obrigatório.",
+   "oitocentas horas apenas para ensino médio, sendo ensino fundamental dispensado de mínimo anual de dias letivos no país."
+  ],
+  "correta": 1,
+  "explicacao": "LDB, art. 24, I, com a Lei 14.945/2024: mínimo anual de 800 horas no ensino fundamental e 1.000 horas no médio, em pelo menos 200 dias, excluído o tempo dos exames finais."
+ },
+ {
+  "hash": "c30a80cb07cb8d48fac0c202fb5596bc",
+  "alternativas": [
+   "apenas por idade cronológica do aluno",
+   "somente mediante exame nacional padronizado",
+   "por promoção, transferência ou avaliação da escola",
+   "exclusivamente por decisão dos pais ou responsáveis",
+   "apenas ao final do ensino médio completo"
+  ],
+  "correta": 2,
+  "explicacao": "LDB, art. 24, II: a classificação pode ser feita por promoção, por transferência ou por avaliação da própria escola, independentemente de escolarização anterior."
+ },
+ {
+  "hash": "62f735e5c422c34b450e6360a558d30f",
+  "alternativas": [
+   "apenas arquivar os balanços anuais sem divulgação de qualquer informação, ainda que estejam presentes os requisitos legais exigidos para a hipótese concreta examinada",
+   "examinar, prioritariamente, na prestação de contas de recursos públicos, o cumprimento do art. 212 da Constituição e da legislação concernente",
+   "transferir a fiscalização exclusivamente aos conselhos escolares locais, sem que a legislação aplicável preveja qualquer ressalva ou exceção para esse caso específico",
+   "dispensar a prestação de contas dos entes federativos beneficiados, independentemente das condições e dos limites expressamente estabelecidos na norma de regência",
+   "transferir a fiscalização aos conselhos municipais de educação locais, mesmo quando a situação descrita não se enquadra nas hipóteses previstas pelo legislador"
+  ],
+  "correta": 1,
+  "explicacao": "LDB, art. 73: os órgãos fiscalizadores examinam, prioritariamente, na prestação de contas de recursos públicos, o cumprimento do art. 212 da CF e da legislação concernente."
+ },
+ {
+  "hash": "5b0368d5e0f7160e9fe0b3586e22efd5",
+  "alternativas": [
+   "apenas universidades federais devem manter biblioteca, dispensadas escolas de educação básica dessa obrigação legal, ainda que haja orientação técnica ou jurisprudencial em sentido oposto.",
+   "biblioteca escolar pode ser substituída por sala de informática, vedada manutenção de acervo físico de livros.",
+   "acervo deve conter exclusivamente livros didáticos adotados, proibidas obras literárias e de referência geral.",
+   "todas as instituições de ensino públicas e privadas devem contar com biblioteca, com acervo mínimo conforme número de alunos.",
+   "somente escolas privadas são obrigadas a manter biblioteca, por disporem de recursos próprios para aquisição."
+  ],
+  "correta": 3,
+  "explicacao": "Lei 12.244/2010, art. 1º: as instituições de ensino públicas e privadas contam com bibliotecas. A Lei 14.837/2024 criou o Sistema Nacional de Bibliotecas Escolares, que define acervo mínimo com base no número de alunos matriculados (art. 2º-A, III)."
+ },
+ {
+  "hash": "a1f2f301ff14e193d26ddc0fec31bf34",
+  "alternativas": [
+   "31 de dezembro de 2024, sem prorrogação",
+   "31 de dezembro de 2030",
+   "31 de dezembro de 2025",
+   "31 de dezembro de 2020",
+   "data indeterminada, sem prazo final"
+  ],
+  "correta": 2,
+  "explicacao": "A Lei 14.934/2024 prorrogou a vigência do PNE 2014-2024 até 31 de dezembro de 2025. O plano seguinte foi aprovado pela Lei 15.388/2026."
+ },
+ {
+  "hash": "0d80d72542711fe178f2c7d5e0537441",
+  "alternativas": [
+   "ciências militares e suas tecnologias, voltadas à formação de quadros para as forças armadas brasileiras",
+   "ciências agrárias e suas tecnologias, destinadas exclusivamente aos estudantes das escolas do campo brasileiras",
+   "ciências da saúde e suas tecnologias, como área obrigatória da formação geral básica de todos os estudantes",
+   "ciências jurídicas e suas tecnologias, incluído o estudo obrigatório do direito constitucional e administrativo",
+   "ciências humanas e sociais aplicadas"
+  ],
+  "correta": 4,
+  "explicacao": "LDB, art. 35-D, incluído pela Lei 14.945/2024: as áreas são linguagens e suas tecnologias, matemática e suas tecnologias, ciências da natureza e suas tecnologias e ciências humanas e sociais aplicadas."
+ },
+ {
+  "hash": "317d1ceff7dc12785a8d7ba366b608fd",
+  "alternativas": [
+   "integrada, com matrícula única no mesmo curso",
+   "concomitante, com matrículas distintas simultâneas",
+   "articulada na modalidade de educação de jovens e adultos",
+   "especial, restrita a alunos com deficiência",
+   "subsequente, destinada a quem já concluiu o ensino médio"
+  ],
+  "correta": 4,
+  "explicacao": "LDB, art. 36-B, II: a forma subsequente destina-se a quem já concluiu o ensino médio. A integrada e a concomitante são formas articuladas, para quem ainda cursa o ensino médio."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
