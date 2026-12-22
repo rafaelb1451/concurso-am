@@ -511,5 +511,183 @@
   "alt": {
    "1": "presidir o Conselho de Justiça sem direito a voto, cabendo a sentença apenas aos juízes militares"
   }
+ },
+ {
+  "id": "e19939",
+  "alt": {
+   "1": "obstrução dos orifícios respiratórios por objeto ou mão do agressor sobre a face.",
+   "4": "compressão torácica que impede os movimentos respiratórios da vítima imobilizada."
+  }
+ },
+ {
+  "id": "e21059",
+  "alt": {
+   "2": "a complexidade do patrimônio envolvido, sendo nulo o testamento que disponha de bens de grande valor econômico."
+  }
+ },
+ {
+  "id": "e19953",
+  "alt": {
+   "0": "pode ser dispensado se o acusado confessar espontaneamente, perante o juiz, a prática do crime e descrever o modo de execução.",
+   "2": "só é exigido em crimes hediondos, sendo facultativo nos demais delitos com vestígios materiais."
+  }
+ },
+ {
+  "id": "e19955",
+  "alt": {
+   "0": "autorizar a destruição imediata de vestígios após a coleta, para evitar contaminação do local.",
+   "3": "permitir que qualquer agente manipule o vestígio sem registro, desde que use luvas descartáveis e o devolva à mesma embalagem."
+  }
+ },
+ {
+  "id": "e19954",
+  "alt": {
+   "3": "só pode atuar na fase de inquérito, sendo vedada sua participação durante a instrução judicial."
+  }
+ },
+ {
+  "id": "e19949",
+  "alt": {
+   "0": "imputabilidade plena, pois demência é doença neurológica, e não transtorno mental ou desenvolvimento retardado para fins penais.",
+   "1": "semi-imputabilidade automática, independentemente do grau de comprometimento cognitivo do agente."
+  }
+ },
+ {
+  "id": "e19948",
+  "alt": {
+   "0": "exclusivamente ao exercício da profissão declarada pela vítima no exame de corpo de delito.",
+   "1": "apenas às atividades esportivas e de lazer habituais praticadas pela vítima antes da lesão."
+  }
+ },
+ {
+  "id": "e19966",
+  "alt": {
+   "1": "que a vítima permaneceu internada em unidade de terapia intensiva por mais de trinta dias, em qualquer circunstância.",
+   "2": "que o instrumento utilizado era capaz, em tese, de produzir a morte de qualquer pessoa."
+  }
+ },
+ {
+  "id": "e19965",
+  "alt": {
+   "2": "decorreu de caso fortuito totalmente estranho à lesão, sem nexo causal com ela, e ainda assim se imputa ao autor o resultado."
+  }
+ },
+ {
+  "id": "e19947",
+  "alt": {
+   "0": "efetivamente transmita a doença à vítima, com comprovação laboratorial do contágio ocorrido.",
+   "2": "mantenha relação sexual sem preservativo com parceiro eventual, ainda que não seja portador de qualquer moléstia venérea transmissível."
+  }
+ },
+ {
+  "id": "e21053",
+  "alt": {
+   "0": "não responde penalmente, pois o dever de socorrer é exclusivamente moral e sem sanção prevista em lei."
+  }
+ },
+ {
+  "id": "e14046",
+  "alt": {
+   "3": "a confissão qualificada dispensa qualquer perícia, ainda que existam vestígios materiais"
+  }
+ },
+ {
+  "id": "e15345",
+  "alt": {
+   "1": "armazenamento em temperatura ambiente por tempo indeterminado, ainda que material úmido possa degradar e contaminar amostra."
+  }
+ },
+ {
+  "id": "e14048",
+  "alt": {
+   "1": "apenas o transporte do vestígio do local do crime até o laboratório oficial, sem necessidade de registrar quem o coletou, recebeu ou armazenou nas demais etapas"
+  }
+ },
+ {
+  "id": "e21061",
+  "alt": {
+   "1": "exclusivamente na comunicação de acidente de trabalho emitida pelo empregador, sem a qual não há nexo possível."
+  }
+ },
+ {
+  "id": "e21058",
+  "alt": {
+   "4": "aprovação do conselho regional de medicina, que fiscaliza individualmente cada internação realizada no País."
+  }
+ },
+ {
+  "id": "e19968",
+  "alt": {
+   "1": "autoriza o perito a decretar medidas protetivas de urgência em favor da vítima examinada.",
+   "3": "só tem valor probatório se a vítima apresentar boletim de ocorrência lavrado pela autoridade policial antes de se submeter ao exame pericial."
+  }
+ },
+ {
+  "id": "e14044",
+  "alt": {
+   "0": "a causa exata da morte em todos os casos, com certeza absoluta e sem qualquer falso resultado",
+   "1": "se a mãe estava sob influência do estado puerperal no momento do fato, elemento típico do crime de infanticídio no Código Penal"
+  }
+ },
+ {
+  "id": "e14045",
+  "alt": {
+   "2": "exclusivamente a gravidade do crime, presumindo inimputabilidade nos delitos mais violentos",
+   "3": "somente o histórico disciplinar, funcional ou profissional do acusado, dispensando o exame mental direto e presencial do periciando"
+  }
+ },
+ {
+  "id": "e15329",
+  "alt": {
+   "0": "apenas diagnóstico psiquiátrico isolado, suficiente para declarar incapacidade absoluta sem análise funcional do examinado."
+  }
+ },
+ {
+  "id": "e15319",
+  "alt": {
+   "0": "exigir boletim de ocorrência como condição para atendimento emergencial e profilaxia de infecções sexualmente transmissíveis."
+  }
+ },
+ {
+  "id": "e19956",
+  "alt": {
+   "1": "se confirma pela simples ausência de lesões externas no corpo do lactente encontrado morto, em qualquer circunstância.",
+   "2": "dispensa necropsia, bastando o relato dos pais sobre o sono da criança na noite anterior."
+  }
+ },
+ {
+  "id": "e24095",
+  "alt": {
+   "3": "indica doença hematológica com certeza, dispensando qualquer comunicação aos órgãos de proteção em qualquer hipótese"
+  }
+ },
+ {
+  "id": "e24093",
+  "alt": {
+   "1": "é formado exclusivamente após o nascimento, a partir da primeira mamada do recém-nascido"
+  }
+ },
+ {
+  "id": "e24085",
+  "alt": {
+   "1": "administração de insulina regular, para neutralizar o efeito hipoglicemiante do comprimido ingerido"
+  }
+ },
+ {
+  "id": "e19936",
+  "alt": {
+   "0": "a profundidade da queimadura, classificando-a em graus conforme as camadas da pele lesadas.",
+   "1": "o tempo de exposição ao agente térmico necessário para produzir a lesão observada."
+  }
+ },
+ {
+  "id": "e24072",
+  "alt": {
+   "2": "fratura de Hangman, própria da hiperextensão cervical com fratura dos pedículos do áxis"
+  }
+ },
+ {
+  "id": "e29273",
+  "explicacao": "O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto."
  }
 ]

@@ -4209,18 +4209,6 @@
   "explicacao": "LEP, art. 9º-A, na redação da Lei nº 15.295/2025: a coleta é obrigatória para o condenado à pena de reclusão em regime inicial fechado, por ocasião do ingresso no estabelecimento prisional. Não alcança contravenções nem infrações administrativas, que não geram pena de reclusão."
  },
  {
-  "hash": "d9e097261f22ac39b93e5b3ab74bb8d7",
-  "alternativas": [
-   "identificação do perfil genético, mediante extração de DNA por técnica adequada e indolor.",
-   "identificação por tatuagem, para marcar o condenado e facilitar a sua localização.",
-   "lobotomia, como medida terapêutica e de segurança de caráter obrigatório e permanente.",
-   "esterilização cirúrgica, como medida de prevenção da reincidência delitiva no futuro.",
-   "monitoração por radiofrequência, sempre aplicada ao regime fechado, em substituição ao DNA."
-  ],
-  "correta": 0,
-  "explicacao": "LEP, art. 9º-A: a identificação do perfil genético se faz por extração de DNA, por técnica adequada e indolor. Desde a Lei nº 15.295/2025 ela alcança todo condenado à pena de reclusão em regime inicial fechado (antes, apenas os condenados por crimes violentos graves e certos hediondos)."
- },
- {
   "hash": "9f5547c5ed721042ea5dc82ff6a4b2ac",
   "alternativas": [
    "declarou a política constitucional e admitiu a heteroidentificação complementar à autodeclaração.",
@@ -4566,18 +4554,6 @@
   ],
   "correta": 3,
   "explicacao": "O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda."
- },
- {
-  "hash": "82388ae66850ad21eb06ee175ab1f669",
-  "alternativas": [
-   "infrações administrativas, independentemente de processo judicial e de condenação.",
-   "qualquer contravenção, mesmo que de menor potencial ofensivo e sem pena de prisão, após o trânsito em julgado.",
-   "crimes dolosos praticados com violência grave contra a pessoa, ou por crimes hediondos.",
-   "apenas crimes contra o patrimônio, sem violência ou grave ameaça à pessoa.",
-   "crimes culposos de trânsito, ainda que sem lesão corporal à vítima ou a terceiro."
-  ],
-  "correta": 2,
-  "explicacao": "A Lei nº 12.654/2012 previu a coleta para condenados por crime doloso com violência grave contra a pessoa ou por crime hediondo. Atenção: desde a Lei nº 15.295/2025, o art. 9º-A da LEP a impõe ao condenado à pena de reclusão em regime inicial fechado."
  },
  {
   "hash": "de73a8e41981480aea8650728c8b5a10",
@@ -5560,6 +5536,315 @@
    "decretar estado de defesa e autorizar emprego das Forças Armadas em garantia da lei e da ordem"
   ],
   "correta": 3
+ },
+ {
+  "hash": "b348cb0f7c4743a5d57886791200b720",
+  "alternativas": [
+   "compressão externa do pescoço por laço acionado pelo peso do próprio corpo.",
+   "obstrução dos orifícios respiratórios por objeto ou mão do agressor sobre a face.",
+   "redução progressiva do oxigênio e acúmulo de dióxido de carbono no ambiente confinado.",
+   "imersão das vias aéreas em meio líquido, com aspiração de água para os pulmões.",
+   "compressão torácica que impede os movimentos respiratórios da vítima imobilizada."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "96c485ae2f480b93b86aa6da5593436a",
+  "alternativas": [
+   "o estado mental atual dos herdeiros, cuja concordância valida ou invalida o testamento deixado pelo falecido.",
+   "apenas a idade do testador, pois maiores de oitenta anos são presumidos incapazes de dispor de seus bens.",
+   "a complexidade do patrimônio envolvido, sendo nulo o testamento que disponha de bens de grande valor econômico.",
+   "a existência de diagnóstico de demência posterior ao testamento, que invalida retroativamente o ato praticado.",
+   "o estado mental do testador ao tempo da lavratura do testamento, a partir de documentos e testemunhos da época."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "0c876ca4750a5d07ff0f901b7f65c565",
+  "alternativas": [
+   "pode ser dispensado se o acusado confessar espontaneamente, perante o juiz, a prática do crime e descrever o modo de execução.",
+   "é indispensável, não podendo ser suprido pela confissão; se os vestígios desaparecerem, admite-se prova testemunhal supletiva.",
+   "só é exigido em crimes hediondos, sendo facultativo nos demais delitos com vestígios materiais.",
+   "deve ser realizado exclusivamente por perito oficial, vedada a nomeação de perito ad hoc.",
+   "é suprido pelo boletim de ocorrência lavrado pela autoridade policial que atendeu ao fato."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "ed6bdd12e74aa0476988dc834bb11296",
+  "alternativas": [
+   "autorizar a destruição imediata de vestígios após a coleta, para evitar contaminação do local.",
+   "transferir ao perito a propriedade dos objetos apreendidos durante a investigação criminal.",
+   "dispensar o exame pericial quando o vestígio for fotografado pela equipe policial no local.",
+   "permitir que qualquer agente manipule o vestígio sem registro, desde que use luvas descartáveis e o devolva à mesma embalagem.",
+   "documentar e preservar a história cronológica do vestígio, do reconhecimento à destinação final, garantindo sua integridade."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "886272d2bd7f105030a3daff6e863387",
+  "alternativas": [
+   "substitui o perito oficial quando este é declarado suspeito ou impedido pela autoridade.",
+   "assina o laudo pericial em conjunto com o perito oficial, com igual valor probatório.",
+   "pode acompanhar a perícia e apresentar parecer, mas não substitui o perito oficial, autor do laudo.",
+   "só pode atuar na fase de inquérito, sendo vedada sua participação durante a instrução judicial.",
+   "é nomeado pelo juiz dentre servidores públicos com formação técnica na área examinada."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "d37688fa8cf2193ef11ed34ddfeb6a35",
+  "alternativas": [
+   "imputabilidade plena, pois demência é doença neurológica, e não transtorno mental ou desenvolvimento retardado para fins penais.",
+   "semi-imputabilidade automática, independentemente do grau de comprometimento cognitivo do agente.",
+   "exclusão da tipicidade, pois o fato praticado por demente não se amolda a nenhum tipo penal.",
+   "inimputabilidade, se abolida a capacidade de entender o caráter ilícito do fato ou de se determinar conforme esse entendimento.",
+   "presunção absoluta de periculosidade, dispensando exame pericial de insanidade mental."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "2874570a9a402e6291576f0230da59a8",
+  "alternativas": [
+   "exclusivamente ao exercício da profissão declarada pela vítima no exame de corpo de delito.",
+   "apenas às atividades esportivas e de lazer habituais praticadas pela vítima antes da lesão.",
+   "ao período de internação hospitalar, que deve superar trinta dias consecutivos de leito.",
+   "ao afastamento previdenciário concedido pelo INSS, documento indispensável à qualificação.",
+   "às atividades cotidianas da vítima em geral, e não apenas ao seu trabalho profissional remunerado."
+  ],
+  "correta": 4
+ },
+ {
+  "hash": "1932e9710725caa14daff547be7269f6",
+  "alternativas": [
+   "risco concreto e efetivo de morte decorrente da lesão, e não mera possibilidade abstrata ou teórica.",
+   "que a vítima permaneceu internada em unidade de terapia intensiva por mais de trinta dias, em qualquer circunstância.",
+   "que o instrumento utilizado era capaz, em tese, de produzir a morte de qualquer pessoa.",
+   "que a vítima relatou ter temido pela própria vida durante a agressão sofrida.",
+   "que houve necessidade de cirurgia de emergência, ainda que sem risco vital documentado."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "04d1e944658256222aa102ecbc247916",
+  "alternativas": [
+   "foi querida pelo agente, configurando homicídio doloso qualificado pelo meio empregado.",
+   "é resultado preterdoloso: o agente quis lesionar, mas não quis nem assumiu o risco de matar, respondendo pela forma qualificada.",
+   "decorreu de caso fortuito totalmente estranho à lesão, sem nexo causal com ela, e ainda assim se imputa ao autor o resultado.",
+   "só qualifica o crime se ocorrer dentro de vinte e quatro horas após a agressão sofrida.",
+   "exige que a lesão seja, por si, de natureza gravíssima, nos termos do § 2º do art. 129."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "552f37308dc3a58f2a53f422473bfcdd",
+  "alternativas": [
+   "efetivamente transmita a doença à vítima, com comprovação laboratorial do contágio ocorrido.",
+   "exponha alguém, por meio de relações sexuais ou ato libidinoso, a contágio de moléstia venérea de que sabe ou deve saber estar contaminado.",
+   "mantenha relação sexual sem preservativo com parceiro eventual, ainda que não seja portador de qualquer moléstia venérea transmissível.",
+   "seja profissional de saúde que omita o diagnóstico de doença venérea ao paciente atendido.",
+   "divulgue publicamente a condição de saúde de terceiro portador de moléstia venérea."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "4c34c373e5bd8938563b55f7af5b9fe0",
+  "alternativas": [
+   "não responde penalmente, pois o dever de socorrer é exclusivamente moral e sem sanção prevista em lei.",
+   "pode responder pelo crime de omissão de socorro, além de infração ética perante o conselho de medicina.",
+   "responde por homicídio doloso, uma vez que sua omissão equivale, para todos os fins, à ação de matar.",
+   "só responde se houver relação prévia de atendimento com a vítima, como médico assistente do paciente.",
+   "está isento de responsabilidade se alegar cansaço após plantão prolongado em serviço de emergência."
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "5ea082b3c51ec4f6b9eb678022c9401b",
+  "alternativas": [
+   "o exame é facultativo se o acusado confessar detalhadamente perante a autoridade policial",
+   "o exame só é exigido se a vítima requerer expressamente no prazo de dez dias do fato",
+   "será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado",
+   "a confissão qualificada dispensa qualquer perícia, ainda que existam vestígios materiais",
+   "o exame deve ser feito apenas por perito não oficial, sem diploma de curso superior"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "27f4236a72c97a59fc44d4dfc42ab338",
+  "alternativas": [
+   "coleta sem identificação do coletor, para preservar sigilo absoluto sobre origem e manipulação do vestígio biológico.",
+   "armazenamento em temperatura ambiente por tempo indeterminado, ainda que material úmido possa degradar e contaminar amostra.",
+   "abertura de lacres sem registro, desde que analista confie na integridade do material recebido para exame genético.",
+   "identificação, acondicionamento adequado, lacre, registro de coleta, transporte, recebimento e armazenamento até análise e descarte.",
+   "descarte imediato após primeira análise, vedada contraprova ainda que haja material suficiente preservado em laboratório."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "455c1c3d53f2b033d51cf8d56f2de938",
+  "alternativas": [
+   "o conjunto de procedimentos para manter e documentar a história cronológica do vestígio, desde o reconhecimento até o descarte, garantindo rastreabilidade e integridade",
+   "apenas o transporte do vestígio do local do crime até o laboratório oficial, sem necessidade de registrar quem o coletou, recebeu ou armazenou nas demais etapas",
+   "somente a guarda em depósito após o laudo, dispensando lacre, identificação e registro de acesso",
+   "a destruição imediata do vestígio após o exame, para evitar contaminação de outros materiais coletados",
+   "procedimento facultativo, sem qualquer consequência para a confiabilidade da prova pericial produzida"
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "656b5db2d2dc84b79958ac239744e2cb",
+  "alternativas": [
+   "mera alegação do trabalhador, dispensada qualquer prova da exposição ou da existência da doença incapacitante.",
+   "exclusivamente na comunicação de acidente de trabalho emitida pelo empregador, sem a qual não há nexo possível.",
+   "história ocupacional, exposição a agentes nocivos, dados epidemiológicos e, quando cabível, nexo técnico epidemiológico.",
+   "apenas em exames laboratoriais, sendo irrelevante conhecer as condições e a organização do trabalho exercido.",
+   "presunção absoluta de que toda doença do empregado decorre do trabalho, independentemente de sua natureza."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "b4b74edfc880859b16ec1853aff10e95",
+  "alternativas": [
+   "autorização judicial prévia em todos os casos, sem exceção, mesmo diante de risco iminente ao paciente.",
+   "consentimento escrito do paciente, sem o qual nenhuma internação pode ser realizada em hipótese alguma.",
+   "prazo máximo de internação de quinze dias, após o qual o paciente deve ser obrigatoriamente liberado.",
+   "comunicação ao Ministério Público no prazo de setenta e duas horas, por parte da direção do estabelecimento.",
+   "aprovação do conselho regional de medicina, que fiscaliza individualmente cada internação realizada no País."
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "eafdfa1f59d23a813c3dc4c8b58102c6",
+  "alternativas": [
+   "substitui o depoimento da vítima, dispensando sua oitiva em juízo em qualquer hipótese.",
+   "autoriza o perito a decretar medidas protetivas de urgência em favor da vítima examinada.",
+   "registra objetivamente naturezas, localizações e idades prováveis das lesões, subsidiando medidas protetivas e a persecução penal.",
+   "só tem valor probatório se a vítima apresentar boletim de ocorrência lavrado pela autoridade policial antes de se submeter ao exame pericial.",
+   "deve limitar-se às lesões visíveis, vedada a descrição de queixas e sintomas relatados."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "39ac13d7b9ba119cf893eb5eab3fb171",
+  "alternativas": [
+   "a causa exata da morte em todos os casos, com certeza absoluta e sem qualquer falso resultado",
+   "se a mãe estava sob influência do estado puerperal no momento do fato, elemento típico do crime de infanticídio no Código Penal",
+   "a idade gestacional exata em dias, apenas pela flutuação pulmonar em recipiente com água",
+   "se houve respiração extrauterina, pela flutuação de fragmentos pulmonares, devendo ser interpretada com outras provas e cautelas",
+   "se houve conjunção carnal recente, pela análise de material coletado nas vias aéreas do neonato"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "0159f6d9f36c513cfe33b06f7c8b49cf",
+  "alternativas": [
+   "apenas o diagnóstico atual do examinado, sem relação temporal com o fato imputado no processo",
+   "se, ao tempo da ação, o agente tinha capacidade de entender o caráter ilícito e de determinar-se de acordo com esse entendimento",
+   "exclusivamente a gravidade do crime, presumindo inimputabilidade nos delitos mais violentos",
+   "somente o histórico disciplinar, funcional ou profissional do acusado, dispensando o exame mental direto e presencial do periciando",
+   "a opinião da vítima e de testemunhas sobre a sanidade mental do acusado no momento do fato"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "a9d3c2963c4bdbaa574e0918c04ce0e0",
+  "alternativas": [
+   "apenas diagnóstico psiquiátrico isolado, suficiente para declarar incapacidade absoluta sem análise funcional do examinado.",
+   "somente inteligência medida por teste de QI, vedada avaliação de autonomia, vulnerabilidade e contexto social da pessoa.",
+   "discernimento e capacidade de expressar vontade para atos da vida civil, indicando necessidade e extensão de curatela quando cabível.",
+   "exclusivamente idade cronológica, pois maiores de 18 anos nunca podem ser curatelados por transtorno mental grave.",
+   "unicamente existência de internação psiquiátrica anterior, que impõe interdição automática e definitiva do paciente."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "ac86deb4abfdf580784e9ab6545ff0c3",
+  "alternativas": [
+   "exigir boletim de ocorrência como condição para atendimento emergencial e profilaxia de infecções sexualmente transmissíveis.",
+   "realizar exame invasivo sem consentimento, ainda que vítima recuse coleta de material para fins periciais criminais.",
+   "descrever lesões, coletar material biológico para DNA e exames toxicológicos quando indicados, preservando cadeia de custódia.",
+   "afirmar ocorrência de estupro apenas pela presença ou ausência de lesões genitais, dispensando demais elementos do caso.",
+   "divulgar identidade da vítima em laudo público, sem sigilo, para facilitar identificação de agressor desconhecido."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "87d9d8dd5e632a7cb8b00c624a442f68",
+  "alternativas": [
+   "só se firma após investigação completa — necropsia, exame do local e história clínica — sem causa explicada para a morte.",
+   "se confirma pela simples ausência de lesões externas no corpo do lactente encontrado morto, em qualquer circunstância.",
+   "dispensa necropsia, bastando o relato dos pais sobre o sono da criança na noite anterior.",
+   "corresponde a qualquer morte de criança menor de cinco anos ocorrida durante o sono.",
+   "é sinônimo de sufocação acidental por compartilhamento de cama com os pais ou cuidadores."
+  ],
+  "correta": 0
+ },
+ {
+  "hash": "dc7108443359b2151cb57fdb2d60bd14",
+  "alternativas": [
+   "é achado banal e esperado em lactentes, que se machucam com frequência ao rolar no berço",
+   "só tem relevância se houver fratura associada, devendo ser ignorado isoladamente pelo médico",
+   "é sinal de alerta importante para maus-tratos, pois hematomas nessa idade e localização são incomuns acidentais",
+   "indica doença hematológica com certeza, dispensando qualquer comunicação aos órgãos de proteção em qualquer hipótese",
+   "ocorre tipicamente por pressão do travesseiro durante o sono prolongado do lactente"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "e7382627d2e937547b32e94362fe788a",
+  "alternativas": [
+   "reflete apenas as últimas horas antes do parto, como o sangue do cordão umbilical",
+   "é formado exclusivamente após o nascimento, a partir da primeira mamada do recém-nascido",
+   "acumula substâncias a partir do segundo trimestre, refletindo exposição fetal mais prolongada",
+   "não sofre interferência de medicamentos administrados à mãe durante o trabalho de parto",
+   "permite datar com precisão o dia gestacional de cada episódio de uso materno de drogas"
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "8dfcedaeafd86898ffc2da78f24efe49",
+  "alternativas": [
+   "alta imediata após a primeira correção, pois a hipoglicemia por sulfonilureia nunca recidiva",
+   "administração de insulina regular, para neutralizar o efeito hipoglicemiante do comprimido ingerido",
+   "uso de flumazenil, antagonista específico dos receptores de sulfonilureia nas células beta",
+   "observação prolongada e octreotida podem ser necessárias, pois a sulfonilureia estimula secreção insulínica duradoura",
+   "restrição completa de glicose, para evitar hiperglicemia de rebote nas horas seguintes ao evento"
+  ],
+  "correta": 3
+ },
+ {
+  "hash": "a6b84066b41bca48d79f4f9e4a30468c",
+  "alternativas": [
+   "a profundidade da queimadura, classificando-a em graus conforme as camadas da pele lesadas.",
+   "o tempo de exposição ao agente térmico necessário para produzir a lesão observada.",
+   "a percentagem da superfície corporal atingida, dividindo o corpo em regiões com valores múltiplos de nove.",
+   "a temperatura exata alcançada pelo agente causador da queimadura no local do fato.",
+   "o prognóstico vital com base exclusiva na idade e no peso corporal da vítima."
+  ],
+  "correta": 2
+ },
+ {
+  "hash": "2adee79ba9810eeb21a90260833430ab",
+  "alternativas": [
+   "fratura de Jefferson, típica da compressão axial do atlas em mergulho em água rasa",
+   "fratura de Chance, associada ao mecanismo de flexão sobre o cinto e a lesões abdominais concomitantes",
+   "fratura de Hangman, própria da hiperextensão cervical com fratura dos pedículos do áxis",
+   "fratura de Colles, decorrente da queda com apoio sobre a mão espalmada em extensão",
+   "fratura de Le Fort, que envolve a separação dos ossos da face em trauma craniofacial"
+  ],
+  "correta": 1
+ },
+ {
+  "hash": "8d53558b95ceb62c34c6d5992a91dfec",
+  "alternativas": [
+   "exclusivamente morte seguida de crime sexual, com laudo de conjunção carnal.",
+   "qualquer homicídio com vítima mulher, independentemente das circunstâncias do fato.",
+   "violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher.",
+   "somente crime cometido por cônjuge atual, excluídos ex-companheiro e outros parentes.",
+   "apenas a morte da mulher por arma de fogo, ocorrida em local público e à noite."
+  ],
+  "correta": 2,
+  "explicacao": "O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto."
  },
  {
   "hash": "c9f883af9f47da7873831fc1f399988a",
