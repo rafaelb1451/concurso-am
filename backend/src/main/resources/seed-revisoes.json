@@ -3884,6 +3884,42 @@
   "correta": 3
  },
  {
+  "hash": "cbbe5bb1a0bf1a52ab08e84445970e3d",
+  "alternativas": [
+   "a assistência gratuita é prestada pelo sindicato da categoria, ainda que ele não seja associado.",
+   "assistência judiciária trabalhista é atribuição exclusiva da Defensoria Pública da União.",
+   "o sindicato só presta assistência a dirigentes sindicais eleitos para mandato vigente.",
+   "a assistência depende de pagamento prévio de mensalidade extraordinária pelo trabalhador.",
+   "não são devidos honorários de sucumbência no processo do trabalho quando a parte é assistida pelo sindicato da categoria."
+  ],
+  "correta": 0,
+  "explicacao": "Na Justiça do Trabalho, a assistência judiciária é prestada pelo sindicato da categoria profissional (Lei nº 5.584/1970, art. 14), ainda que o trabalhador não seja associado (art. 18). Há honorários de sucumbência também quando a parte é assistida pelo sindicato (CLT, art. 791-A, § 1º). O art. 16 da Lei nº 5.584, que revertia os honorários ao sindicato, foi revogado pela Lei nº 13.725/2018."
+ },
+ {
+  "hash": "24663e2ed4659973cc7fa6ced55d47b5",
+  "alternativas": [
+   "é vedado, se a greve tiver sido deflagrada com aviso prévio de quarenta e oito horas ao empregador público.",
+   "é devido, mas só se a greve tiver sido declarada abusiva por todos os tribunais.",
+   "é vedado em qualquer caso, pois a greve é direito fundamental absoluto.",
+   "é devido, em regra, salvo se a paralisação for motivada por conduta ilícita do próprio Poder Público.",
+   "é devido apenas para servidores comissionados, e nunca para estatutários."
+  ],
+  "correta": 3,
+  "explicacao": "Tema 531 do STF: a Administração deve descontar os dias de paralisação, em virtude da suspensão do vínculo funcional, permitida a compensação em caso de acordo. O desconto é incabível se a greve foi provocada por conduta ilícita do Poder Público."
+ },
+ {
+  "hash": "f54187c768c3fd0eb05609bf21a8fe01",
+  "alternativas": [
+   "herda normalmente, pois a lei civil não trata de crimes contra o autor da herança.",
+   "será excluído da sucessão, por indignidade, por sentença.",
+   "é excluído automaticamente, sem necessidade de sentença.",
+   "herda metade do que lhe caberia.",
+   "herda, mas perde apenas a administração dos bens."
+  ],
+  "correta": 1,
+  "explicacao": "São excluídos da sucessão por indignidade os herdeiros ou legatários autores, coautores ou partícipes de homicídio doloso, ou tentativa, contra o autor da herança (CC, art. 1.814, I). A exclusão é declarada por sentença (art. 1.815); havendo condenação penal transitada em julgado, ela é imediata, independentemente dessa sentença civil (art. 1.815-A, Lei nº 14.661/2023)."
+ },
+ {
   "hash": "fd752d3fd008bb23fbe47b30ee18f154",
   "alternativas": [
    "morte, reclusão, detenção, prisão e impedimento",
@@ -10496,6 +10532,66 @@
  },
  {
   "hash": "a2768b115bdf8d4facdfdfd140d4c5c4",
+  "ativa": false
+ },
+ {
+  "hash": "1cb52e16a6450875ce2dbc583b2852db",
+  "ativa": false
+ },
+ {
+  "hash": "7b8b59cf311d9b521bfbac190889253e",
+  "ativa": false
+ },
+ {
+  "hash": "2ae9fc367235959187f13f16b9d79a17",
+  "ativa": false
+ },
+ {
+  "hash": "f02e5f4b53fc8585372c979ff9f03d0a",
+  "ativa": false
+ },
+ {
+  "hash": "be797535d950c7bcf9961648b1a9a61b",
+  "ativa": false
+ },
+ {
+  "hash": "c09b95b1af1107374dcfe4b51bd35b44",
+  "ativa": false
+ },
+ {
+  "hash": "f2f00906e5f7e1f9e24f7498c92d7251",
+  "ativa": false
+ },
+ {
+  "hash": "1323722d3c36f33a28b74c8b4ed3939f",
+  "ativa": false
+ },
+ {
+  "hash": "c389fc1235f0db35ccc1acd34485adae",
+  "ativa": false
+ },
+ {
+  "hash": "c899b5e78ed075d14fbcd6534b7f8586",
+  "ativa": false
+ },
+ {
+  "hash": "feb3c282df34678e0d1887907f6f6386",
+  "ativa": false
+ },
+ {
+  "hash": "93c4531a349adcc4e3cb41f6c2982916",
+  "ativa": false
+ },
+ {
+  "hash": "edc715bcb319909dc042708089d4accd",
+  "ativa": false
+ },
+ {
+  "hash": "a89557e7520a94c9e02f4bfebf42e02f",
+  "ativa": false
+ },
+ {
+  "hash": "b82ab2b3767d5412ec9e57656aee6426",
   "ativa": false
  },
  {
