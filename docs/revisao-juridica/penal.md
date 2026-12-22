@@ -30,11 +30,13 @@ Datas: 21 e 22/12/2026. Escopo: questões autorais novas do `seed-extra.json` (�
 - Direito Penal Militar: enunciado e as cinco alternativas cortados em cerca de 70 a 200 caracteres; explicação só nas suspeitas.
 - Conceituais (sem número nem artigo) das demais matérias: enunciado e alternativas erradas cortados. Pode haver distrator também certo.
 
+**Cobertura:** fora de DPM, nenhuma questão ativa com número ou artigo no enunciado, nas alternativas, na explicação ou no fundamento ficou sem leitura de texto inteiro.
+
 **Enchimento nos distratores:** várias alternativas terminam com frases genéricas que só alongam o texto ("sem que a legislação aplicável preveja qualquer ressalva", "conforme o regime jurídico previsto para a hipótese" etc.). Parte foi limpa no commit desta rodada; **outras continuam** no banco. Não mudam o gabarito.
 
 **Súmulas do STJ 38, 536, 542, 588 e 589:** teor conferido em fonte oficial do STJ (38, 536, 588 e 589 em arquivocidadao.stj.jus.br; 542 na notícia de 01/09/2015 em www.stj.jus.br).
 
-**Outras conferências na fonte:** CPM após a Lei 14.688/2023; CPPM (arts. 79, 88, 91, 263, 264, 270, 516, 618, 619); CTB (arts. 181, 284 a 286); LC 75/1993, art. 121; STF, Temas 506 e 1.200; ECA com as Leis 15.240, 15.487 e 15.555; LEP com as Leis 15.295/2025 e 15.402/2026; Lei 10.559/2002, art. 12; alterações de 2025 e 2026 das Leis 11.343, 10.826, 12.850, 9.455, 9.099, 9.296, 11.340 e 8.072.
+**Outras conferências na fonte:** CPM após a Lei 14.688/2023; CPPM (arts. 79, 88, 91, 263, 264, 270, 516, 618, 619); CTB (arts. 181, 284 a 286); LC 75/1993, art. 121; STF, Temas 506 e 1.200; ECA com as Leis 15.240, 15.487 e 15.555; LEP com as Leis 14.843/2024, 15.295/2025 e 15.402/2026; Lei 11.340 com a Lei 15.384/2026 (violência vicária); Súmula 527 do STJ; Lei 10.559/2002, art. 12; alterações de 2025 e 2026 das Leis 11.343, 10.826, 12.850, 9.455, 9.099, 9.296, 11.340 e 8.072.
 
 **Não conferido:** Res. CONTRAN 798/2020 só em normasbrasil.com.br. Questões de prova foram tratadas como de gabarito oficial, salvo o e14104. A suíte do Maven não foi rodada nesta rodada.
 
@@ -104,18 +106,18 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e17154 | Direito Penal Militar | só explicação | Disparo de arma de fogo em lugar habitado é crime da Lei nº 10.826/2003, art. 15. O Código Penal Militar não tem tipo próprio: a conduta pode ser crime militar por extensão (CPM, art. 9º). | CPM sem tipo próprio; Lei 10.826, art. 15 de memória |
 | e14793 | Direito Processual Penal Militar | alternativa C, E e explicação | CPM, art. 86: a suspensão é revogada por condenação irrecorrível por crime doloso ou pela falta injustificada de reparação do dano. Pode ser revogada se o condenado descumprir obrigação da sentença ou, sendo militar, for punido por infração disciplinar grave. | CPM art. 86 |
 | e15222 | Legislação de Trânsito | só explicação | CTB, art. 148-A: o exame é exigido dos condutores das categorias C, D e E para obter e renovar a habilitação. Desde a Lei nº 15.153/2025 (§ 10), também é exigido na primeira habilitação (permissão para dirigir) nas categorias A e B, mas não na renovação delas. | CTB art. 148-A, § 10 |
-| e21274 | Criminalística | alternativa D e explicação |  | só leitura (digitação) |
+| e21274 | Criminalística | alternativa D |  | só leitura (digitação) |
 | e19937 | Medicina Legal | alternativa D e explicação | Na distinção mais usada, eletroplessão é o conjunto dos efeitos da eletricidade artificial, fatais ou não, e eletrocussão designa a morte por ela causada (ou a execução em cadeira elétrica). Fulminação e fulguração referem-se à eletricidade natural (raio). | só leitura (doutrina, sem fonte aberta) |
 | e21033 | Medicina Legal | alternativa D e explicação | O índice medular é o critério clássico: no pelo humano a medula é fina, fragmentada ou ausente; no animal costuma ser larga e contínua. O padrão das escamas cuticulares também ajuda. | só leitura (doutrina, sem fonte aberta) |
 | e29276 | Medicina Legal | alternativa E e explicação | A perícia antropológica informa a cultura, os costumes e a compreensão da ilicitude pelo acusado indígena, sem vincular o juiz (Resolução CNJ nº 287/2019). A antiga classificação por grau de integração, do Estatuto do Índio, é criticada como incompatível com o art. 231 da Constituição. | Res. CNJ 287/2019 e CF art. 231, de memória |
-| e26547 | Legislação Penal Especial | alternativa B, C, D, E e explicação |  | leitura |
-| e26548 | Legislação Penal Especial | alternativa A, B, C, D e explicação |  | leitura |
-| e26549 | Legislação Penal Especial | alternativa A, B, C, D e explicação |  | leitura |
+| e26547 | Legislação Penal Especial | alternativa B, C, D, E |  | leitura |
+| e26548 | Legislação Penal Especial | alternativa A, B, C, D |  | leitura |
+| e26549 | Legislação Penal Especial | alternativa A, B, C, D |  | leitura |
 | e26574 | Legislação Penal Especial | alternativa A, C, D, E e explicação | LEP, art. 126, § 1º: um dia de pena a cada doze horas de frequência escolar, divididas em no mínimo três dias, e um dia de pena a cada três dias de trabalho. | leitura |
-| e26579 | Legislação Penal Especial | alternativa A, C, D e explicação |  | leitura |
-| e26581 | Legislação Penal Especial | alternativa A, B, E e explicação |  | leitura |
-| e26582 | Legislação Penal Especial | alternativa A, C, E e explicação |  | leitura |
-| e26586 | Legislação Penal Especial | alternativa B, D, E e explicação |  | leitura |
+| e26579 | Legislação Penal Especial | alternativa A, C, D |  | leitura |
+| e26581 | Legislação Penal Especial | alternativa A, B, E |  | leitura |
+| e26582 | Legislação Penal Especial | alternativa A, C, E |  | leitura |
+| e26586 | Legislação Penal Especial | alternativa B, D, E |  | leitura |
 | e26471 | Legislação Penal Especial | só explicação | A posse de droga para consumo pessoal não admite pena privativa de liberdade: as sanções do art. 28 são advertência, prestação de serviços à comunidade e medida educativa. Quanto à cannabis, o STF (Tema 506) afastou o caráter penal: cabem só a advertência e a medida educativa, em procedimento não penal. | leitura |
 | e26540 | Legislação Penal Especial | só explicação | Pela Lei nº 12.850/2013, art. 4º, § 4º, o Ministério Público pode deixar de oferecer denúncia se o colaborador não for o líder da organização e for o primeiro a prestar efetiva colaboração. Desde a Lei nº 13.964/2019, exige-se ainda que o acordo trate de infração de cuja existência não se tinha prévio conhecimento. | leitura |
 | e30246 | Legislação Penal Especial | só explicação | ECA, art. 241-D: é crime aliciar, assediar, convidar, instigar ou constranger, por qualquer meio, menor de 14 anos, com o fim de praticar ato libidinoso (redação da Lei nº 15.487/2026, que antes falava em criança e exigia meio de comunicação). Não depende de o encontro acontecer. | leitura |
@@ -125,12 +127,12 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e30249 | Legislação Penal Especial | só explicação | O art. 244-A do ECA pune submeter criança ou adolescente à exploração sexual, se o fato não constituir crime mais grave, e estende as mesmas penas ao proprietário, gerente ou responsável pelo local em que se verifique a submissão. A cassação da licença do estabelecimento é efeito obrigatório da condenação. | leitura |
 | e30250 | Legislação Penal Especial | só explicação | O art. 241-C do ECA pune simular a participação de criança ou adolescente em conteúdo de violência sexual por adulteração, montagem ou modificação de imagem, inclusive com inteligência artificial (redação da Lei nº 15.487/2026). Incorre nas mesmas penas quem vende, disponibiliza, divulga, adquire, possui ou armazena o material. | leitura |
 | e27277 | Direito da Criança e do Adolescente | só explicação | ECA, art. 56: os dirigentes de estabelecimentos de educação básica comunicam ao Conselho Tutelar os maus-tratos envolvendo alunos, a reiteração de faltas injustificadas e a evasão escolar (esgotados os recursos escolares), os elevados níveis de repetência e, desde a Lei nº 15.240/2025, a negligência, o abuso ou o abandono. | leitura |
-| e19829 | Legislação de Trânsito | alternativa C e explicação |  | leitura |
+| e19829 | Legislação de Trânsito | alternativa C |  | leitura |
 | e17564 | Legislação de Trânsito | alternativa D e explicação | CTB, art. 252, parágrafo único: segurar ou manusear telefone celular ao dirigir é infração gravíssima. Utilizar o telefone sem segurá-lo ou manuseá-lo enquadra-se no inciso VI, infração média. | leitura |
-| e27236 | Legislação de Trânsito | alternativa A, B, D e explicação |  | leitura |
-| e27255 | Legislação de Trânsito | alternativa B, C, D, E e explicação |  | leitura |
-| e27257 | Legislação de Trânsito | alternativa A, B, C, D e explicação |  | leitura |
-| e27261 | Legislação de Trânsito | alternativa B, C, D, E e explicação |  | leitura |
+| e27236 | Legislação de Trânsito | alternativa A, B, D |  | leitura |
+| e27255 | Legislação de Trânsito | alternativa B, C, D, E |  | leitura |
+| e27257 | Legislação de Trânsito | alternativa A, B, C, D |  | leitura |
+| e27261 | Legislação de Trânsito | alternativa B, C, D, E |  | leitura |
 | e18696 | Legislação de Trânsito | só explicação | CTB, art. 181, XIV: estacionar nos viadutos, pontes e túneis é infração grave, com multa e remoção do veículo, haja ou não placa específica no local. | leitura |
 | e20951 | Legislação de Trânsito | só explicação | CTB, art. 181, XVI: é infração grave estacionar em aclive ou declive sem o veículo estar devidamente freado e sem calço de segurança, quando se tratar de veículo com peso bruto total superior a 3.500 kg. | leitura |
 | e20959 | Legislação de Trânsito | só explicação | Giroflex e sirene são privativos de veículos autorizados (CTB, art. 29, VII e VIII). Conduzir veículo com equipamento ou acessório proibido ou com o sistema de iluminação e sinalização alterado é infração grave (art. 230, XII e XIII). | leitura |
@@ -145,107 +147,107 @@ Nenhum gabarito nem ordem de alternativas mudou.
 | e16440 | Legislação de Trânsito | só explicação | A infração do art. 165 não exige concentração mínima (há só a margem de erro do aparelho). O crime do art. 306 exige 6 dg/L de sangue ou 0,3 mg/L de ar alveolar, ou sinais de alteração da capacidade psicomotora. | leitura |
 | e27209 | Legislação de Trânsito | só explicação | CTB, art. 256: são penalidades a advertência por escrito, a multa, a suspensão do direito de dirigir, a cassação da CNH e da Permissão para Dirigir e a frequência obrigatória em curso de reciclagem. Prisão administrativa não é penalidade de trânsito. | leitura |
 | e20971 | Legislação de Trânsito | só explicação | Resolução CONTRAN nº 996/2023: a bicicleta elétrica tem motor auxiliar que só funciona com o pedalamento, sem acelerador, com velocidade máxima de assistência de 32 km/h. | leitura |
-| e13707 | Direito Processual Penal Militar | alternativa A, D e explicação | CF, art. 125, § 4º: a Justiça Militar estadual julga os militares dos Estados nos crimes militares e as ações contra atos disciplinares, ressalvada a competência do júri quando a vítima for civil. Civil não é julgado pela Justiça Militar estadual. | leitura |
+| e13707 | Direito Processual Penal Militar | alternativa A, D e explicação | CF, art. 125, § 4º: a Justiça Militar estadual julga os militares dos Estados nos crimes militares e as ações contra atos disciplinares, ressalvada a competência do júri quando a vítima for civil. Civil não é julgado pela Justiça Militar estadual. | CPPM (Planalto) |
 | e17197 | Direito Processual Penal Militar | só explicação | CPPM, art. 88: a competência é, de regra, determinada pelo lugar da infração, com regras subsidiárias. Domicílio do acusado e residência da vítima não são o critério geral. | leitura |
-| e13705 | Direito Processual Penal Militar | só explicação | O art. 79 do CPPM fixa a denúncia em 5 dias (acusado preso) e 15 dias (solto), contados do recebimento dos autos pelo Ministério Público Militar para esse fim. | leitura |
-| e13719 | Direito Processual Penal Militar | só explicação | O CPPM prevê apelação das sentenças definitivas de condenação ou absolvição (art. 526), no prazo de cinco dias (art. 529), dirigida ao STM no âmbito da Justiça Militar da União. | leitura |
-| e14129 | Direito Processual Penal Militar | só explicação | Segundo o STM, a menagem é espécie de prisão cautelar e, salvo quando concedida em residência ou cidade, computa-se na pena. Distratores: a menagem cabe em crimes com pena máxima de até quatro anos, e o MP opina em três dias (CPPM, arts. 263 e 264, § 1º); o insubmisso tem o quartel por menagem independentemente de decisão judicial (art. 266); a periculosidade fundamenta a preventiva (art. 255). | leitura |
-| e14131 | Direito Processual Penal Militar | só explicação | Correta: o CPPM autoriza que particular prenda o foragido. Distratores: o sursis não se confunde com o indulto; o livramento pode ser requerido pelo sentenciado, cônjuge ou parente em linha reta, não colateral (art. 619); exige metade da pena se primário e dois terços se reincidente (art. 618); os incidentes de execução são decididos pelo juiz auditor ou pelo presidente do STM. | leitura |
+| e13705 | Direito Processual Penal Militar | só explicação | O art. 79 do CPPM fixa a denúncia em 5 dias (acusado preso) e 15 dias (solto), contados do recebimento dos autos pelo Ministério Público Militar para esse fim. | CPPM (Planalto) |
+| e13719 | Direito Processual Penal Militar | só explicação | O CPPM prevê apelação das sentenças definitivas de condenação ou absolvição (art. 526), no prazo de cinco dias (art. 529), dirigida ao STM no âmbito da Justiça Militar da União. | CPPM (Planalto) |
+| e14129 | Direito Processual Penal Militar | só explicação | Segundo o STM, a menagem é espécie de prisão cautelar e, salvo quando concedida em residência ou cidade, computa-se na pena. Distratores: a menagem cabe em crimes com pena máxima de até quatro anos, e o MP opina em três dias (CPPM, arts. 263 e 264, § 1º); o insubmisso tem o quartel por menagem independentemente de decisão judicial (art. 266); a periculosidade fundamenta a preventiva (art. 255). | CPPM (Planalto) |
+| e14131 | Direito Processual Penal Militar | só explicação | Correta: o CPPM autoriza que particular prenda o foragido. Distratores: o sursis não se confunde com o indulto; o livramento pode ser requerido pelo sentenciado, cônjuge ou parente em linha reta, não colateral (art. 619); exige metade da pena se primário e dois terços se reincidente (art. 618); os incidentes de execução são decididos pelo juiz auditor ou pelo presidente do STM. | CPPM (Planalto) |
 | e14768 | Direito Processual Penal Militar | alternativa A e explicação | O Conselho Especial é formado para o processo de oficial e se dissolve ao final. O Permanente atua por período determinado e julga as praças. Após a Lei nº 13.774/2018, o civil é julgado singularmente pelo juiz federal da Justiça Militar. | leitura |
 | e14767 | Direito Processual Penal Militar | só explicação | O Conselho é formado pelo juiz togado e por quatro juízes militares. O Especial julga oficiais e o Permanente, praças. Após a Lei nº 13.774/2018, civis são julgados singularmente pelo juiz federal da Justiça Militar. | leitura |
-| e14118 | Direito Processual Penal Militar | só explicação | A praça denunciada por crime militar responde perante o Conselho Permanente de Justiça. O Conselho Especial julga oficiais, e os civis são julgados singularmente pelo juiz federal (Lei nº 13.774/2018). | leitura |
-| e18329 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18330 | Direito Processual Penal Militar | alternativa D e explicação |  | leitura |
-| e18331 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18332 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18333 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18334 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18335 | Direito Processual Penal Militar | alternativa D e explicação |  | leitura |
-| e18336 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18337 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18338 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18339 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18341 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18342 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18343 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18344 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18345 | Direito Processual Penal Militar | alternativa D e explicação |  | leitura |
-| e18346 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18347 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e18348 | Direito Processual Penal Militar | alternativa E e explicação |  | leitura |
-| e29751 | Direitos Humanos | alternativa D e explicação | A Lei nº 10.559/2002 criou a Comissão de Anistia (art. 12), que examina os requerimentos e assessora o Ministro de Estado na decisão. Criada no âmbito do Ministério da Justiça, ela passou depois à pasta de Direitos Humanos (Lei nº 13.844/2019). A Corte IDH, a CNV, a PGR e o Congresso não julgam esses requerimentos. | leitura |
-| e29646 | Direitos Humanos | alternativa C e explicação |  | leitura |
-| e26470 | Direitos Humanos | alternativa A, B, D, E e explicação |  | leitura |
-| e23991 | Legislação de Trânsito | alternativa C e explicação |  | leitura |
-| e24008 | Legislação de Trânsito | alternativa A e explicação |  | leitura |
-| e14777 | Direito Processual Penal Militar | alternativa A e explicação |  | leitura |
-| e13720 | Direito Processual Penal Militar | alternativa B e explicação |  | leitura |
-| e13713 | Direito Processual Penal Militar | alternativa A, D e explicação |  | leitura |
-| e14757 | Direito Processual Penal Militar | alternativa A e explicação |  | leitura |
-| e13703 | Direito Processual Penal Militar | alternativa A e explicação |  | leitura |
-| e13699 | Direito Processual Penal Militar | alternativa A e explicação |  | leitura |
-| e13700 | Direito Processual Penal Militar | alternativa C e explicação |  | leitura |
-| e13701 | Direito Processual Penal Militar | alternativa D e explicação |  | leitura |
-| e13709 | Direito Processual Penal Militar | alternativa B, D e explicação |  | leitura |
-| e13711 | Direito Processual Penal Militar | alternativa A, C e explicação |  | leitura |
-| e13717 | Direito Processual Penal Militar | alternativa A, D e explicação |  | leitura |
-| e14783 | Direito Processual Penal Militar | alternativa A e explicação |  | leitura |
-| e14789 | Direito Processual Penal Militar | alternativa B e explicação |  | leitura |
-| e14770 | Direito Processual Penal Militar | alternativa D e explicação |  | leitura |
-| e13708 | Direito Processual Penal Militar | alternativa B e explicação |  | leitura |
-| e19939 | Medicina Legal | alternativa B, E e explicação |  | leitura |
-| e21059 | Medicina Legal | alternativa C e explicação |  | leitura |
-| e19953 | Medicina Legal | alternativa A, C e explicação |  | leitura |
-| e19955 | Medicina Legal | alternativa A, D e explicação |  | leitura |
-| e19954 | Medicina Legal | alternativa D e explicação |  | leitura |
-| e19949 | Medicina Legal | alternativa A, B e explicação |  | leitura |
-| e19948 | Medicina Legal | alternativa A, B e explicação |  | leitura |
-| e19966 | Medicina Legal | alternativa B, C e explicação |  | leitura |
-| e19965 | Medicina Legal | alternativa C e explicação |  | leitura |
-| e19947 | Medicina Legal | alternativa A, C e explicação |  | leitura |
-| e21053 | Medicina Legal | alternativa A e explicação |  | leitura |
-| e14046 | Medicina Legal | alternativa D e explicação |  | leitura |
-| e15345 | Medicina Legal | alternativa B e explicação |  | leitura |
-| e14048 | Medicina Legal | alternativa B e explicação |  | leitura |
-| e21061 | Medicina Legal | alternativa B e explicação |  | leitura |
-| e21058 | Medicina Legal | alternativa E e explicação |  | leitura |
-| e19968 | Medicina Legal | alternativa B, D e explicação |  | leitura |
-| e14044 | Medicina Legal | alternativa A, B e explicação |  | leitura |
-| e14045 | Medicina Legal | alternativa C, D e explicação |  | leitura |
-| e15329 | Medicina Legal | alternativa A e explicação |  | leitura |
-| e15319 | Medicina Legal | alternativa A e explicação |  | leitura |
-| e19956 | Medicina Legal | alternativa B, C e explicação |  | leitura |
-| e24095 | Medicina Legal | alternativa D e explicação |  | leitura |
-| e24093 | Medicina Legal | alternativa B e explicação |  | leitura |
-| e24085 | Medicina Legal | alternativa B e explicação |  | leitura |
-| e19936 | Medicina Legal | alternativa A, B e explicação |  | leitura |
-| e24072 | Medicina Legal | alternativa C e explicação |  | leitura |
-| e14348 | Criminalística | alternativa D e explicação |  | leitura |
-| e13496 | Criminalística | alternativa D, E e explicação |  | leitura |
-| e14303 | Criminalística | alternativa D e explicação |  | leitura |
-| e14346 | Criminalística | alternativa A e explicação |  | leitura |
-| e13492 | Criminalística | alternativa C, E e explicação |  | leitura |
-| e13474 | Criminalística | alternativa A e explicação |  | leitura |
-| e13475 | Criminalística | alternativa C, E e explicação |  | leitura |
-| e13488 | Criminalística | alternativa B, C e explicação |  | leitura |
-| e14345 | Criminalística | alternativa A e explicação |  | leitura |
-| e13482 | Criminalística | alternativa A, B e explicação |  | leitura |
-| e13478 | Criminalística | alternativa A e explicação |  | leitura |
-| e22355 | Criminalística | alternativa C e explicação |  | leitura |
-| e23458 | Criminalística | alternativa E e explicação |  | leitura |
-| e22349 | Criminalística | alternativa A e explicação |  | leitura |
-| e22385 | Criminalística | alternativa A e explicação |  | leitura |
-| e22389 | Criminalística | alternativa E e explicação |  | leitura |
-| e14321 | Criminalística | alternativa C e explicação |  | leitura |
-| e22384 | Criminalística | alternativa E e explicação |  | leitura |
-| e22383 | Criminalística | alternativa A e explicação |  | leitura |
-| e13498 | Criminalística | alternativa A e explicação |  | leitura |
-| e29273 | Medicina Legal | só explicação | O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto. | leitura |
-| e29712 | Direitos Humanos | só explicação | O art. 7º da Lei Maria da Penha lista, entre outras, as violências física, psicológica, sexual, patrimonial e moral, e desde a Lei nº 15.384/2026 também a violência vicária (inciso VI), praticada contra filhos, parentes ou pessoas próximas para atingir a mulher. O rol não se restringe às formas que deixam vestígios nem às praticadas por estranhos. | leitura |
-| e29211 | Medicina Legal | só explicação | O art. 7º da Lei Maria da Penha enumera, entre outras, as violências física, psicológica, sexual, patrimonial, moral e, desde a Lei nº 15.384/2026, vicária. O laudo médico-legal registra sobretudo a violência física e a sexual, mas as outras formas também geram medidas protetivas. | leitura |
-| e15331 | Medicina Legal | só explicação | O exame criminológico é avaliação multidisciplinar de prognóstico, e o juiz decide de forma fundamentada, sem ficar vinculado a ele. Atenção: desde a Lei nº 14.843/2024, o art. 112, § 1º, da LEP exige o exame para a progressão de regime. | leitura |
-| e15330 | Medicina Legal | só explicação | A medida de segurança (internação ou tratamento ambulatorial) se funda na periculosidade, verificada por perícia periódica. Pelo art. 97, § 1º, do CP, o prazo é indeterminado até cessar a periculosidade, mas a Súmula 527 do STJ limita a duração ao máximo da pena cominada ao delito. | leitura |
-| e29208 | Medicina Legal | só explicação | O art. 97 do CP prevê a internação se o fato é punível com reclusão e permite o tratamento ambulatorial se é punível com detenção. O prazo mínimo é de um a três anos e a medida dura até cessar a periculosidade, observado o teto da Súmula 527 do STJ (máximo da pena cominada). | leitura |
+| e14118 | Direito Processual Penal Militar | só explicação | A praça denunciada por crime militar responde perante o Conselho Permanente de Justiça. O Conselho Especial julga oficiais, e os civis são julgados singularmente pelo juiz federal (Lei nº 13.774/2018). | CPPM (Planalto) |
+| e18329 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18330 | Direito Processual Penal Militar | alternativa D |  | leitura |
+| e18331 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18332 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18333 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18334 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18335 | Direito Processual Penal Militar | alternativa D |  | leitura |
+| e18336 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18337 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18338 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18339 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18341 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18342 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18343 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18344 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18345 | Direito Processual Penal Militar | alternativa D |  | leitura |
+| e18346 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18347 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e18348 | Direito Processual Penal Militar | alternativa E |  | leitura |
+| e29751 | Direitos Humanos | alternativa D e explicação | A Lei nº 10.559/2002 criou a Comissão de Anistia (art. 12), que examina os requerimentos e assessora o Ministro de Estado na decisão. Criada no âmbito do Ministério da Justiça, ela passou depois à pasta de Direitos Humanos (Lei nº 13.844/2019). A Corte IDH, a CNV, a PGR e o Congresso não julgam esses requerimentos. | Lei 10.559/2002, art. 12 (Planalto) |
+| e29646 | Direitos Humanos | alternativa C |  | leitura |
+| e26470 | Direitos Humanos | alternativa A, B, D, E |  | leitura |
+| e23991 | Legislação de Trânsito | alternativa C |  | leitura |
+| e24008 | Legislação de Trânsito | alternativa A |  | leitura |
+| e14777 | Direito Processual Penal Militar | alternativa A |  | leitura |
+| e13720 | Direito Processual Penal Militar | alternativa B |  | leitura |
+| e13713 | Direito Processual Penal Militar | alternativa A, D |  | leitura |
+| e14757 | Direito Processual Penal Militar | alternativa A |  | leitura |
+| e13703 | Direito Processual Penal Militar | alternativa A |  | leitura |
+| e13699 | Direito Processual Penal Militar | alternativa A |  | leitura |
+| e13700 | Direito Processual Penal Militar | alternativa C |  | leitura |
+| e13701 | Direito Processual Penal Militar | alternativa D |  | leitura |
+| e13709 | Direito Processual Penal Militar | alternativa B, D |  | leitura |
+| e13711 | Direito Processual Penal Militar | alternativa A, C |  | leitura |
+| e13717 | Direito Processual Penal Militar | alternativa A, D |  | leitura |
+| e14783 | Direito Processual Penal Militar | alternativa A |  | leitura |
+| e14789 | Direito Processual Penal Militar | alternativa B |  | leitura |
+| e14770 | Direito Processual Penal Militar | alternativa D |  | leitura |
+| e13708 | Direito Processual Penal Militar | alternativa B |  | leitura |
+| e19939 | Medicina Legal | alternativa B, E |  | leitura |
+| e21059 | Medicina Legal | alternativa C |  | leitura |
+| e19953 | Medicina Legal | alternativa A, C |  | leitura |
+| e19955 | Medicina Legal | alternativa A, D |  | leitura |
+| e19954 | Medicina Legal | alternativa D |  | leitura |
+| e19949 | Medicina Legal | alternativa A, B |  | leitura |
+| e19948 | Medicina Legal | alternativa A, B |  | leitura |
+| e19966 | Medicina Legal | alternativa B, C |  | leitura |
+| e19965 | Medicina Legal | alternativa C |  | leitura |
+| e19947 | Medicina Legal | alternativa A, C |  | leitura |
+| e21053 | Medicina Legal | alternativa A |  | leitura |
+| e14046 | Medicina Legal | alternativa D |  | leitura |
+| e15345 | Medicina Legal | alternativa B |  | leitura |
+| e14048 | Medicina Legal | alternativa B |  | leitura |
+| e21061 | Medicina Legal | alternativa B |  | leitura |
+| e21058 | Medicina Legal | alternativa E |  | leitura |
+| e19968 | Medicina Legal | alternativa B, D |  | leitura |
+| e14044 | Medicina Legal | alternativa A, B |  | leitura |
+| e14045 | Medicina Legal | alternativa C, D |  | leitura |
+| e15329 | Medicina Legal | alternativa A |  | leitura |
+| e15319 | Medicina Legal | alternativa A |  | leitura |
+| e19956 | Medicina Legal | alternativa B, C |  | leitura |
+| e24095 | Medicina Legal | alternativa D |  | leitura |
+| e24093 | Medicina Legal | alternativa B |  | leitura |
+| e24085 | Medicina Legal | alternativa B |  | leitura |
+| e19936 | Medicina Legal | alternativa A, B |  | leitura |
+| e24072 | Medicina Legal | alternativa C |  | leitura |
+| e14348 | Criminalística | alternativa D |  | leitura |
+| e13496 | Criminalística | alternativa D, E |  | leitura |
+| e14303 | Criminalística | alternativa D |  | leitura |
+| e14346 | Criminalística | alternativa A |  | leitura |
+| e13492 | Criminalística | alternativa C, E |  | leitura |
+| e13474 | Criminalística | alternativa A |  | leitura |
+| e13475 | Criminalística | alternativa C, E |  | leitura |
+| e13488 | Criminalística | alternativa B, C |  | leitura |
+| e14345 | Criminalística | alternativa A |  | leitura |
+| e13482 | Criminalística | alternativa A, B |  | leitura |
+| e13478 | Criminalística | alternativa A |  | leitura |
+| e22355 | Criminalística | alternativa C |  | leitura |
+| e23458 | Criminalística | alternativa E |  | leitura |
+| e22349 | Criminalística | alternativa A |  | leitura |
+| e22385 | Criminalística | alternativa A |  | leitura |
+| e22389 | Criminalística | alternativa E |  | leitura |
+| e14321 | Criminalística | alternativa C |  | leitura |
+| e22384 | Criminalística | alternativa E |  | leitura |
+| e22383 | Criminalística | alternativa A |  | leitura |
+| e13498 | Criminalística | alternativa A |  | leitura |
+| e29273 | Medicina Legal | só explicação | O art. 121-A, § 1º, do CP (Lei nº 14.994/2024) define as razões da condição do sexo feminino: violência doméstica e familiar, ou menosprezo ou discriminação à condição de mulher. Não basta que a vítima seja mulher, e o laudo de necropsia contribui para a análise do contexto. | CP art. 121-A (Lei 14.994/2024) |
+| e29712 | Direitos Humanos | só explicação | O art. 7º da Lei Maria da Penha lista, entre outras, as violências física, psicológica, sexual, patrimonial e moral, e desde a Lei nº 15.384/2026 também a violência vicária (inciso VI), praticada contra filhos, parentes ou pessoas próximas para atingir a mulher. O rol não se restringe às formas que deixam vestígios nem às praticadas por estranhos. | Lei 11.340, art. 7º (Planalto) |
+| e29211 | Medicina Legal | só explicação | O art. 7º da Lei Maria da Penha enumera, entre outras, as violências física, psicológica, sexual, patrimonial, moral e, desde a Lei nº 15.384/2026, vicária. O laudo médico-legal registra sobretudo a violência física e a sexual, mas as outras formas também geram medidas protetivas. | Lei 11.340, art. 7º (Planalto) |
+| e15331 | Medicina Legal | só explicação | O exame criminológico é avaliação multidisciplinar de prognóstico, e o juiz decide de forma fundamentada, sem ficar vinculado a ele. Atenção: desde a Lei nº 14.843/2024, o art. 112, § 1º, da LEP exige o exame para a progressão de regime. | LEP art. 112, § 1º (Planalto) |
+| e15330 | Medicina Legal | só explicação | A medida de segurança (internação ou tratamento ambulatorial) se funda na periculosidade, verificada por perícia periódica. Pelo art. 97, § 1º, do CP, o prazo é indeterminado até cessar a periculosidade, mas a Súmula 527 do STJ limita a duração ao máximo da pena cominada ao delito. | Súmula 527 do STJ (arquivocidadao.stj.jus.br) |
+| e29208 | Medicina Legal | só explicação | O art. 97 do CP prevê a internação se o fato é punível com reclusão e permite o tratamento ambulatorial se é punível com detenção. O prazo mínimo é de um a três anos e a medida dura até cessar a periculosidade, observado o teto da Súmula 527 do STJ (máximo da pena cominada). | Súmula 527 do STJ (arquivocidadao.stj.jus.br) |
 
 ## A desativar (`backend/revisoes/desativar-jur-penal.json`)
 
@@ -284,6 +286,6 @@ Nenhum gabarito nem ordem de alternativas mudou.
 O arquivo de revisão não altera `fundamento` nem enunciado.
 
 - **Fundamento que continua citando artigo errado:** e16437 (CTB 311; é CP 311), e18705 (CTB 199), e19852 (244, IV, revogado), e22039 (182, VI; é XI), e22043 (188; é 193), e22059 (230, X; é XVIII), e22060 (230, XX; é 180), e22073 (251; é 247), e21632 (CTB 306; é CPM 279), e21663 (CP 157; é CPM 242), e21675 (CP 269; é CPM 297), e19408, e19420, e17159, e17154 (citam o CPM, que não tem o tipo).
-- **Enunciado com premissa desatualizada (gabarito segue identificável):** e29711 (cita a Lei 12.990, revogada), e30220 (perfil genético pelo critério antigo), e27218 (criança menor de sete anos). A explicação de e29711, e30220 e e27218 já informa a regra vigente.
+- **Enunciado com premissa desatualizada (gabarito segue identificável):** e29711 (cita a Lei 12.990, revogada) e e27218 (criança menor de sete anos). A explicação de e29711 e e27218 já informa a regra vigente.
 - **Imprecisão mantida:** e14346 e e19954 dizem que o assistente técnico acompanha o exame; pelo CPP, art. 159, § 4º, ele atua após a admissão pelo juiz e a conclusão dos exames.
 - **Não verificado, mantido:** e20622 (efeito dos embargos de declaração sobre o prazo no STM), e14749 (enunciado amplia o tipo do art. 151 do CPM), e21669 (o CPM tem tipo próprio no art. 333, restrito a repartição ou estabelecimento militar), e23116 (placa azul é do modelo antigo).
