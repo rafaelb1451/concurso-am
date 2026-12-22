@@ -237,5 +237,20 @@
    "1": "por ato do MEC, pela soma do INPC e de parte do ganho real do Fundeb"
   },
   "explicacao": "Lei 11.738/2008, art. 5º, na redação da Lei 15.437/2026: o MEC edita o ato até o último dia útil de janeiro; o percentual soma o INPC do ano anterior a 50% da média, em cinco anos, da variação real da contribuição de Estados, DF e Municípios ao Fundeb, observados os limites do § 4º."
+ },
+ {
+  "id": "e30766",
+  "alt": {
+   "0": "as contribuições de melhoria, nos termos do art. 5º do próprio Código."
+  },
+  "explicacao": "CTN, art. 5º: os tributos são impostos, taxas e contribuições de melhoria. As contribuições especiais e os empréstimos compulsórios também são tributos pela Constituição e pela jurisprudência do STF, mas não constam do art. 5º."
+ },
+ {
+  "id": "e30801",
+  "explicacao": "A Lei 13.104/2015 incluiu o feminicídio como qualificadora do homicídio; desde a Lei 14.994/2024 ele é crime autônomo (CP, art. 121-A). A exigência continua: matar mulher por razões da condição do sexo feminino, como na violência doméstica e familiar ou no menosprezo ou discriminação à condição de mulher."
+ },
+ {
+  "id": "e30867",
+  "explicacao": "Atenção: a Lei 10.671/2003 foi revogada pela Lei Geral do Esporte (Lei 14.597/2023, art. 217), que passou a tratar da proteção do torcedor. A segurança e a informação clara ao torcedor continuam sendo deveres dos organizadores."
  }
 ]

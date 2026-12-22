@@ -2,10 +2,10 @@
 
 Escopo: questões **ativas** e **novas** (id `e<índice>` com índice ≥ 13399, fora de `desativar.json`) das matérias abaixo.
 Total no escopo: **4.360** questões. Não existem questões novas de Direito Tributário, Constitucional e Administrativo
-no `seed-extra.json` (índice ≥ 13399); as de Atualidades foram olhadas só quando trazem norma.
+no `seed-extra.json` (índice ≥ 13399); as de Atualidades também foram todas lidas.
 
-Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (20 questões revisadas),
-`backend/revisoes/desativar-jur-publico.json` (5 ids, para o coordenador unir ao `desativar.json`) e este relatório.
+Arquivos entregues: `backend/revisoes/rev-jur-publico-01.json` (40 questões revisadas),
+`backend/revisoes/desativar-jur-publico.json` (45 ids, para o coordenador unir ao `desativar.json`) e este relatório.
 `seed-revisoes.json` foi regenerado por `node tools/revisoes.mjs montar` (0 erros). Gabarito e ordem das alternativas
 nunca foram alterados.
 
@@ -23,21 +23,14 @@ nunca foram alterados.
 | Legislação do SUS | 518 | 518 | 0 |
 | Ética Profissional | 497 | 497 | 0 |
 | Controle Interno e Auditoria | 239 | 239 | 0 |
-| Atualidades | 457 | 95 (só as que citam norma) | 362 |
-| **Total** | **4.360** | **3.998** | **362** |
+| Atualidades | 457 | 457 | 0 |
+| **Total** | **4.360** | **4.360** | **0** |
 
-"Lidas" tem profundidade diferente. Previdenciário, Eleitoral e Institucional foram lidas inteiras (enunciado e
-alternativas), mas as duas primeiras contra conhecimento próprio, salvo os artigos da seção 2 (a e29873 mostra que
-isso deixa passar erro). Nas demais, **só o enunciado e a alternativa correta, ambos truncados na listagem**, foram
-vistos; os distratores não foram conferidos, salvo nas questões corrigidas. Nas matérias parciais, a seleção foi por heurística:
-questões cujo enunciado ou alternativa correta traz número, prazo, percentual, valor, artigo, súmula, tema ou
-número de lei/EC/decreto/resolução. Também foram checados à parte os pontos de maior risco de desatualização
-(EC 103/2019, EC 108/2020, EC 112/2021, EC 126/2022, EC 132/2023, LC 200/2023, Lei 14.230/2021, Lei 14.945/2024,
-LC 187/2021, Lei 15.230/2025).
-
-**Segunda passada ("só lido"):** Controle Interno e Auditoria foi completada com enunciado, alternativa correta e o começo
-de cada distrator (40–55 caracteres), contra conhecimento próprio, sem fonte: 180 questões, nenhum erro encontrado. O mesmo foi feito em Ética Profissional (376, com cerca de 35 caracteres por
-distrator): nenhum erro encontrado. O truncamento dos distratores não permite garantir que nenhum deles também seja correto.
+"Lidas" tem profundidade diferente. **Só Previdenciário, Eleitoral e Institucional tiveram as alternativas lidas
+inteiras.** Nas demais, o enunciado e a alternativa correta foram lidos (cortados na listagem em parte delas) e os
+distratores só pelo começo (cerca de 35 a 55 caracteres), ou nem isso na primeira passada, que escolheu por heurística
+(número, prazo, artigo, lei) o que ler primeiro. Por isso **não há garantia de "uma única alternativa correta"** nessas
+matérias. A maior parte foi julgada com conhecimento próprio, sem fonte; a seção 2 diz o que foi conferido.
 
 ## 2. O que foi conferido contra fonte
 
@@ -63,10 +56,14 @@ e19781); CF art. 37, XVI, com a EC 138/2025; Decreto 1.171/1994 (incisos da Comi
 arts. 5º e 13. Portaria 163: a modalidade 71 (consórcios, Portaria 688/2005) apareceu na busca; as modalidades 70 e 72
 **não** foram confirmadas na fonte, então a e22243 segue na lista de desativação.
 
+Também no Planalto, nas últimas leituras: LRF, arts. 36, 44, 51, 56 e 72; CF, art. 20, § 1º (EC 102/2019); Lei
+11.738, art. 5º (Lei 15.437/2026); Lei 11.947, art. 14, e Lei 15.226/2025; Lei 10.671 (revogada pela Lei 14.597/2023).
+O acórdão da ADI 2324 (art. 56, caput, da LRF) foi conferido no portal de legislação do Senado.
+
 **Pedido e não feito:** releitura, lei por lei, de todas as questões que citam Lei 8.212/8.213 (além dos arts. 24 e 27-A),
 EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 e 12.846; e o texto da SV 13 no STF.
 
-## 3. Correções (20 questões, em `rev-jur-publico-01.json`)
+## 3. Correções (40 questões, em `rev-jur-publico-01.json`)
 
 | id | Problema | Fonte |
 |---|---|---|
@@ -106,6 +103,9 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e17485 | Correta com o percentual antigo (30%). | Lei 11.947, art. 14 (Lei 15.226/2025) |
 | e15549 | Explicação com o percentual antigo (30%). | Lei 11.947, art. 14 (Lei 15.226/2025) |
 | e19727 | Critério de atualização do piso revogado. | Lei 11.738, art. 5º (Lei 15.437/2026) |
+| e30766 | Atribuía ao CTN as contribuições especiais e os empréstimos compulsórios. | CTN, art. 5º |
+| e30801 | Enunciado histórico (qualificadora); aviso de que hoje é crime autônomo. | Lei 14.994/2024 (não reaberta nesta sessão) |
+| e30867 | Lei citada no enunciado está revogada; aviso na explicação. | Lei 14.597/2023, conferido no Planalto |
 
 ## 4. Desativações propostas (`desativar-jur-publico.json`)
 
@@ -129,6 +129,33 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
 | e17474 | **Gabarito errado**: marca "apenas regulamentos internos sem lei alguma"; o certo, pela própria explicação, é "lei específica, admitida a equivalência de estudos conforme normas dos sistemas". |
 | e17482 | **Gabarito errado**: marca "cursaram o ensino médio em escolas privadas com bolsa"; o certo, pela própria explicação, é "cursaram integralmente o ensino médio em escolas públicas". |
 | e17479 | **Gabarito errado**: diz que a LBI veda a matrícula em escola regular pública; a vedação é a cobrança de valores adicionais (art. 28, § 1º). |
+| e30723 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30724 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30726 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30727 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30728 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30729 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30730 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30731 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30732 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30733 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30734 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30735 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30736 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30737 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30738 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30739 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30740 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30741 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30742 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30743 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30744 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30745 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30746 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30747 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30748 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30749 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
+| e30750 | Bloco corrompido: a alternativa marcada como correta é o texto da resposta de outra questão (ou de distrator alheio); a explicação descreve outra resposta. |
 
 ## 5. Achados sem alteração (para o coordenador)
 
@@ -139,16 +166,22 @@ EC 103, LRF, Lei 4.320, LOAS, LC 141, Decreto 7.508, Leis 8.112, 12.813, 12.527 
   processo" é o inciso **IV**. Sem efeito sobre o gabarito.
 - e15409 (ADCT art. 35 § 2º): "respectivamente" com três projetos e duas datas. Resposta correta, redação ambígua.
 - Campo `fundamento` não pode ser alterado por revisão; os itens acima ficam registrados aqui.
+- **Bloco corrompido em Atualidades (e30723, e30724, e30726 a e30750):** 27 questões com alternativas trocadas
+  entre si. Parece erro de geração do lote; vale refazê-las na origem e procurar o mesmo defeito nos outros grupos
+  (comparar a explicação com a alternativa marcada). Foram para desativação.
+- **e17441–e17490 (Educacional):** 6 das 50 com gabarito errado. A explicação de 5 delas aponta a resposta certa.
+- Vários distratores trazem frases de enchimento ("alternativa afastada diante...", "hipótese incompatível com a
+  disciplina legal aplicável") que entregam a resposta. Não foram reescritos: é forma, não direito.
 
 ## 6. O que NÃO foi verificado
 
-- **1.921 questões** não foram lidas: 262 de Direito Financeiro, 338 de AFO, 372 de Assistencial, 266 de Educacional,
-  321 de SUS e 362 de Atualidades. Entre elas há questões conceituais que podem ter erro; não houve checagem de "uma
-  única alternativa correta".
-- A lista completa dos ids não lidos, por matéria, está em [publico-nao-verificadas.json](publico-nao-verificadas.json).
-- Em Atualidades, as questões sobre fatos (eventos, acordos, geopolítica) não foram checadas.
+- Nenhuma questão do escopo ficou sem leitura, com as ressalvas de profundidade da seção 1 (distratores cortados).
+- Fatos de Atualidades (eventos, acordos, geopolítica, datas, premiações) foram julgados só de memória.
+- A releitura lei por lei pedida (seção 2) não foi feita.
 - Normas infralegais e manuais (Portaria 163/2001 além da modalidade 71, MCASP, PNAB, Calendário de Vacinação,
   Protocolos do MS, NOB/SUAS, Tipificação Nacional, ISO 31000, COSO) foram conferidos só de memória.
+- Lei 14.994/2024 (feminicídio, aviso na e30801) não foi aberta na fonte.
 - Valores de 2026 do Direito Previdenciário (teto, salário mínimo, alíquotas) não foram recalculados: as questões
   novas dessa matéria não citam valores em reais que dependam do ano.
 - O ponto do Cebraspe (e14085–e14087) é de prova real; o gabarito oficial não foi reaberto.
+- A suíte completa (`mvn test`, front) não foi rodada depois das últimas correções; só `revisoes.mjs montar` (0 erros).

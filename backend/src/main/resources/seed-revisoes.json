@@ -3522,6 +3522,42 @@
   "explicacao": "Lei 11.738/2008, art. 5º, na redação da Lei 15.437/2026: o MEC edita o ato até o último dia útil de janeiro; o percentual soma o INPC do ano anterior a 50% da média, em cinco anos, da variação real da contribuição de Estados, DF e Municípios ao Fundeb, observados os limites do § 4º."
  },
  {
+  "hash": "cdb3ceaec9500158f099a1ff8ebd5a60",
+  "alternativas": [
+   "as contribuições de melhoria, nos termos do art. 5º do próprio Código.",
+   "os preços públicos e as indenizações por danos ambientais, cobrados em ações judiciais pelo Ministério Público.",
+   "as doações e as heranças, que têm natureza tributária autônoma e dispensam lei específica para sua cobrança.",
+   "as contribuições de melhoria, além das contribuições especiais e dos empréstimos compulsórios.",
+   "as multas e os juros de mora, que também têm natureza de tributo e podem ser lançados de ofício pela autoridade."
+  ],
+  "correta": 3,
+  "explicacao": "CTN, art. 5º: os tributos são impostos, taxas e contribuições de melhoria. As contribuições especiais e os empréstimos compulsórios também são tributos pela Constituição e pela jurisprudência do STF, mas não constam do art. 5º."
+ },
+ {
+  "hash": "c036cc922464b31c567da07db80c71ad",
+  "alternativas": [
+   "por razões da condição de sexo feminino, como a violência doméstica e familiar ou o menosprezo à condição de mulher.",
+   "em qualquer circunstância, desde que a vítima seja do sexo feminino, ainda que sem relação com a condição de mulher, em ambiente público.",
+   "somente se a vítima for gestante, em qualquer fase da gravidez.",
+   "apenas se houver premeditação comprovada e uso de arma de fogo, com o registro formal da ocorrência em delegacia especializada.",
+   "apenas se o autor for companheiro ou ex-companheiro da vítima, em ambiente doméstico, e com coabitação comprovada no processo."
+  ],
+  "correta": 0,
+  "explicacao": "A Lei 13.104/2015 incluiu o feminicídio como qualificadora do homicídio; desde a Lei 14.994/2024 ele é crime autônomo (CP, art. 121-A). A exigência continua: matar mulher por razões da condição do sexo feminino, como na violência doméstica e familiar ou no menosprezo ou discriminação à condição de mulher."
+ },
+ {
+  "hash": "9a4ac25366d36421cb17a162502523ae",
+  "alternativas": [
+   "proibir a presença de mulheres e crianças nos estádios, por razão de segurança, em jogos de maior risco e em clássicos regionais.",
+   "eximir-se de qualquer responsabilidade por danos sofridos por torcedores, caso o clube seja amador ou a partida seja beneficente.",
+   "vedar a transmissão de partidas pela internet, para proteger o direito de arena dos clubes.",
+   "fixar o preço dos ingressos conforme tabela do Ministério do Esporte, sem possibilidade de promoção, meia-entrada ou desconto.",
+   "garantir a segurança do torcedor, com informação clara sobre ingresso, acesso e saídas de emergência."
+  ],
+  "correta": 4,
+  "explicacao": "Atenção: a Lei 10.671/2003 foi revogada pela Lei Geral do Esporte (Lei 14.597/2023, art. 217), que passou a tratar da proteção do torcedor. A segurança e a informação clara ao torcedor continuam sendo deveres dos organizadores."
+ },
+ {
   "hash": "613480b76bb49cd097a05bc19a4b72cf",
   "ativa": false
  },
