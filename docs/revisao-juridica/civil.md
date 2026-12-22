@@ -140,8 +140,8 @@ Direito Coletivo e Civil). Agrário, Consumidor e Empresarial não tiveram achad
 
 | id | Motivo |
 |---|---|
-| e14681 | Internacional: desativada nesta passada. |
-| e20372 | Bancário: desativada nesta passada. |
+| e14681 | Duas corretas: a sucessão de imóveis situados no Brasil também segue a lei do domicílio do falecido (LINDB, art. 10). |
+| e20372 | O enunciado se baseia na Lei 7.102/1983, revogada pela Lei 14.967/2024 (art. 70). |
 | e18131, e19290 | O enunciado diz que a PLR não pode ser paga em periodicidade inferior a um semestre; a Lei 10.101, art. 3º, § 2º (Lei 12.832/2013), fala em trimestre civil. |
 
 **`rev-jur-civil-03.json` (11):**
