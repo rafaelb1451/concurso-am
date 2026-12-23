@@ -68,13 +68,13 @@ uma *renovação* pode não vir com a nossa referência; nesse caso revogue o ac
 
 ## O que ainda falta confirmar no sandbox
 
-Já confirmado em 23/12/2026: o sandbox cria checkout Pix e cartão recorrente (201), com parcela única, e devolve
-`recurrence_plan.id`. Falta pagar um checkout de teste para confirmar o resto. A documentação não descreve estes pontos; o código cobre as alternativas, mas só o teste real confirma:
+Confirmado com pagamentos de teste em 23/12/2026: Pix e cartão recorrente (parcela única) ficam `PAID`; o pedido
+(`ORDE_`) traz o `reference_id` do checkout; a assinatura nasce `ACTIVE` ligada ao `recurrence_plan.id`; e
+`PUT /subscriptions/{id}/cancel` cancela assinatura aberta pelo checkout (repetir devolve 409, que o código tolera).
+O pedido foi lido pela API, não recebido por webhook. Falta, com um servidor que receba os avisos:
 
-- [ ] o pedido (`ORDE_`) do webhook traz o `reference_id` que mandamos no checkout;
 - [ ] qual das duas assinaturas de webhook cada API envia;
-- [ ] `subscription.recurrence` chega na renovação, com `status` `ACTIVE` e `updated_at` da cobrança;
-- [ ] o cancelamento funciona para assinatura aberta pelo checkout (a documentação só cita o painel).
+- [ ] `subscription.recurrence` chega na renovação, com `status` `ACTIVE` e `updated_at` da cobrança.
 
 ## Homologação
 
