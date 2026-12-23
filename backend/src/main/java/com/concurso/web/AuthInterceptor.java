@@ -78,7 +78,7 @@ public class AuthInterceptor implements HandlerInterceptor {
             return true;
         }
         // webhook do gateway: publico, protegido pelo token no header
-        if ("POST".equalsIgnoreCase(metodo) && "/api/webhooks/asaas".equals(caminho)) {
+        if ("POST".equalsIgnoreCase(metodo) && "/api/webhooks/pagbank".equals(caminho)) {
             return true;
         }
         // catalogo de planos: publico para a pagina de precos

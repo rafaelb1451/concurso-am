@@ -62,7 +62,7 @@ public class AdminResumoService {
 
     /**
      * Receita mensal estimada = soma do valor dos planos das assinaturas pagas (nao manuais) ATIVAS
-     * e EM_ATRASO; plano anual entra dividido por 12. E' uma estimativa, nao conciliacao do Asaas.
+     * e EM_ATRASO; plano anual entra dividido por 12. E' uma estimativa, nao conciliacao do PagBank.
      */
     @Transactional(readOnly = true)
     public Resumo resumo() {

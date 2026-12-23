@@ -5,16 +5,16 @@ import com.concurso.integration.payment.PaymentGateway;
 /**
  * Valida e normaliza os dados de cobrança ANTES de chamar o gateway.
  *
- * <p>O checkout hospedado do Asaas recusa a sessão inteira se faltar telefone, CEP ou endereço,
- * ou se o CPF/CNPJ for inválido — e devolvia ao aluno só "Operação temporariamente
- * indisponível". Conferindo aqui, o aluno recebe a mensagem do campo que precisa corrigir.</p>
+ * <p>O gateway recusa a sessão inteira se o CPF/CNPJ ou o telefone for inválido. Conferindo aqui, o
+ * aluno recebe a mensagem do campo que precisa corrigir. Endereço não é pedido: o PagBank não o usa
+ * no checkout sem entrega.</p>
  */
 public final class DadosClienteCheckout {
 
     private DadosClienteCheckout() {
     }
 
-    /** @return os dados com CPF/CNPJ, telefone e CEP só com dígitos e textos aparados */
+    /** @return os dados com CPF/CNPJ e telefone só com dígitos */
     public static PaymentGateway.DadosCliente validar(PaymentGateway.DadosCliente c) {
         if (c == null) {
             throw new IllegalArgumentException("Preencha os dados de cobrança.");
@@ -40,28 +40,7 @@ public final class DadosClienteCheckout {
             throw new IllegalArgumentException("Informe o telefone com DDD (10 ou 11 dígitos).");
         }
 
-        String cep = digitos(c.cep());
-        if (cep.length() != 8) {
-            throw new IllegalArgumentException("Informe o CEP com 8 dígitos.");
-        }
-
-        String endereco = obrigatorio(c.endereco(), "Informe o endereço (rua).");
-        String numero = obrigatorio(c.numero(), "Informe o número do endereço (use S/N se não houver).");
-        String bairro = obrigatorio(c.bairro(), "Informe o bairro.");
-
-        return new PaymentGateway.DadosCliente(
-                c.nome(), c.email(), doc, telefone, cep, endereco, numero, bairro);
-    }
-
-    private static String obrigatorio(String valor, String mensagem) {
-        String v = valor == null ? "" : valor.trim();
-        if (v.isEmpty()) {
-            throw new IllegalArgumentException(mensagem);
-        }
-        if (v.length() > 120) {
-            v = v.substring(0, 120);
-        }
-        return v;
+        return new PaymentGateway.DadosCliente(c.nome(), c.email(), doc, telefone);
     }
 
     static String digitos(String valor) {

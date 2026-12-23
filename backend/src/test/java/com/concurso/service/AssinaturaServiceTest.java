@@ -224,18 +224,17 @@ class AssinaturaServiceTest {
     @Test
     @DisplayName("iniciar checkout devolve a url hospedada do gateway")
     void checkoutDevolveUrl() {
-        gateway.url = "https://sandbox.asaas.com/checkout/abc";
+        gateway.url = "https://pagamento.test/checkout/abc";
 
         when(assinaturas.save(any(Assinatura.class))).thenAnswer(inv -> inv.getArgument(0));
         when(certames.save(any())).thenAnswer(inv -> inv.getArgument(0));
 
         String url = service.iniciarCheckout(7L, 1L, java.util.List.of("PM-AM"),
                 new PaymentGateway.DadosCliente(
-                "Aluno", "aluno@teste.com", "24971563792", "11987654321",
-                "01001000", "Rua Teste", "100", "Centro"),
+                "Aluno", "aluno@teste.com", "24971563792", "11987654321"),
                 "CARTAO");
 
-        assertThat(url).isEqualTo("https://sandbox.asaas.com/checkout/abc");
+        assertThat(url).isEqualTo("https://pagamento.test/checkout/abc");
         verify(assinaturas).save(any(Assinatura.class));
         verify(certames).save(any(com.concurso.domain.AssinaturaCertame.class));
     }
@@ -267,7 +266,7 @@ class AssinaturaServiceTest {
     }
 
     @Test
-    @DisplayName("primeira cobranca grava o id da assinatura recorrente (senao cancelar nao chega ao Asaas)")
+    @DisplayName("primeira cobranca grava o id da assinatura recorrente (senao cancelar nao chega ao gateway)")
     void gravaIdDaAssinaturaDoGateway() {
         Assinatura assinatura = assinaturaAtiva();
         assinatura.setStatus(StatusAssinatura.PENDENTE);
@@ -326,11 +325,98 @@ class AssinaturaServiceTest {
         assertThat(service.assinaturaAtual(7L)).contains(nova);
     }
 
+    @Test
+    @DisplayName("gateway nao confirmou o cancelamento: a assinatura continua ativa e o aluno e' avisado")
+    void cancelamentoNaoConfirmadoNaoFinge() {
+        Assinatura assinatura = assinaturaAtiva();
+        gateway.falhaAoCancelar = true;
+        when(assinaturas.findByUsuarioIdOrderByCriadaEmDesc(7L)).thenReturn(java.util.List.of(assinatura));
+
+        assertThatThrownBy(() -> service.cancelar(7L)).isInstanceOf(AuthException.class)
+                .hasMessageContaining("renovação continua ativa");
+
+        assertThat(assinatura.getStatus()).isEqualTo(StatusAssinatura.ATIVA);
+    }
+
+    @Test
+    @DisplayName("assinatura do gateway antigo cancela so' do nosso lado")
+    void cancelarGatewayAntigoNaoChamaOAtual() {
+        Assinatura assinatura = assinaturaAtiva();
+        assinatura.setGateway("asaas");
+        when(assinaturas.findByUsuarioIdOrderByCriadaEmDesc(7L)).thenReturn(java.util.List.of(assinatura));
+
+        service.cancelar(7L);
+
+        assertThat(assinatura.getStatus()).isEqualTo(StatusAssinatura.CANCELADA);
+        assertThat(gateway.canceladas).isEmpty();
+    }
+
+    @Test
+    @DisplayName("excluir a conta para a cobranca das assinaturas que renovam")
+    void exclusaoEncerraRenovacao() {
+        when(assinaturas.findByUsuarioIdOrderByCriadaEmDesc(7L)).thenReturn(java.util.List.of(assinaturaAtiva()));
+
+        service.encerrarRenovacoes(7L);
+
+        assertThat(gateway.canceladas).containsExactly("sub_1");
+    }
+
+    @Test
+    @DisplayName("evento de renovacao casa pelo plano do checkout e guarda o id da assinatura")
+    void casaPeloPlanoDeRecorrencia() {
+        Assinatura assinatura = assinaturaAtiva();
+        assinatura.setGatewaySubscriptionId(null);
+        gateway.planoId = "plano_1";
+        gateway.tipo = "subscription.initial";
+        gateway.pago = false;
+        when(eventos.findByGatewayAndGatewayEventId("fake", "evt-1")).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewaySubscriptionId("fake", "sub_1")).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewayPlanoId("fake", "plano_1")).thenReturn(Optional.of(assinatura));
+
+        service.processarWebhook("ok", "{}");
+
+        assertThat(assinatura.getGatewaySubscriptionId()).isEqualTo("sub_1");
+        assertThat(assinatura.getStatus()).isEqualTo(StatusAssinatura.ATIVA);
+    }
+
+    @Test
+    @DisplayName("assinatura nunca paga e cancelada no gateway nao libera acesso")
+    void canceladaSemPagamentoNaoLibera() {
+        Assinatura assinatura = assinaturaAtiva();
+        assinatura.setStatus(StatusAssinatura.PENDENTE);
+        assinatura.setPeriodoFim(null);
+        gateway.tipo = "SUBSCRIPTION_DELETED";
+        gateway.pago = false;
+        when(eventos.findByGatewayAndGatewayEventId("fake", "evt-1")).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewaySubscriptionId("fake", "sub_1"))
+                .thenReturn(Optional.of(assinatura));
+
+        service.processarWebhook("ok", "{}");
+
+        assertThat(assinatura.liberaPro()).isFalse();
+    }
+
+    @Test
+    @DisplayName("referencia com assinatura de outro aluno ou gateway nao ativa nada")
+    void referenciaDeOutroAlunoNaoAtiva() {
+        Assinatura alheia = assinaturaAtiva();
+        alheia.setUsuarioId(8L);
+        gateway.assinaturaId = "";
+        gateway.referencia = "usuario:7:plano:BASICO:assinatura:55";
+        when(eventos.findByGatewayAndGatewayEventId("fake", "evt-1")).thenReturn(Optional.empty());
+        when(assinaturas.findByGatewayAndGatewayCheckoutId("fake", "checkout_1")).thenReturn(Optional.empty());
+        when(assinaturas.findById(55L)).thenReturn(Optional.of(alheia));
+
+        assertThat(service.processarWebhook("ok", "{}")).isEqualTo(AssinaturaService.ResultadoWebhook.IGNORADO);
+    }
+
     /** Dublê do gateway: permite forçar respostas sem rede. */
     private static final class GatewayFake implements PaymentGateway {
 
         boolean tokenValido = true;
         boolean cancelamentoPedido = false;
+        boolean falhaAoCancelar = false;
+        String planoId = "";
         String tipo = "PAYMENT_CONFIRMED";
         boolean pago = true;
         String assinaturaId = "sub_1";
@@ -353,13 +439,16 @@ class AssinaturaServiceTest {
 
         @Override
         public CheckoutCriado criarCheckout(DadosCheckout dados) {
-            return new CheckoutCriado("checkout_1", url);
+            return new CheckoutCriado("checkout_1", url, "plano_1");
         }
 
         @Override
-        public void cancelarAssinatura(String gatewaySubscriptionId) {
+        public void cancelarAssinatura(RecorrenciaGateway r) {
+            if (falhaAoCancelar) {
+                throw new IllegalStateException("fora do ar");
+            }
             cancelamentoPedido = true;
-            canceladas.add(gatewaySubscriptionId);
+            canceladas.add(r.assinaturaId());
         }
 
         @Override
@@ -370,7 +459,7 @@ class AssinaturaServiceTest {
         @Override
         public EventoWebhook traduzir(String corpoBruto) {
             return new EventoWebhook(eventId, tipo, assinaturaId,
-                    "checkout_1", referencia, vencimento, pago, valorCentavos, "BRL");
+                    "checkout_1", referencia, vencimento, pago, valorCentavos, "BRL", planoId);
         }
     }
 }

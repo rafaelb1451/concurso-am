@@ -105,13 +105,13 @@ export const PERGUNTAS: Pergunta[] = [
     tema: 'Planos e pagamento',
     pergunta: 'Como pago? É seguro?',
     resposta:
-      'O pagamento é feito na página do Asaas (checkout hospedado): o QB Concurso nunca vê o número do seu cartão. Aceitamos Pix (cobrança avulsa) e cartão de crédito (recorrente). O plano é liberado assim que o Asaas confirma o pagamento; no Pix isso costuma levar poucos minutos.',
+      'O pagamento é feito na página do PagBank (checkout hospedado): o QB Concurso nunca vê o número do seu cartão. Aceitamos Pix (cobrança avulsa) e cartão de crédito (recorrente). O plano é liberado assim que o PagBank confirma o pagamento; no Pix isso costuma levar poucos minutos.',
   },
   {
     tema: 'Planos e pagamento',
     pergunta: 'Paguei e o plano não mudou. E agora?',
     resposta:
-      'Aguarde alguns minutos e recarregue a página: a liberação depende da confirmação do Asaas. Se continuar como Free, fale com o suporte por aqui informando a data e a forma de pagamento.',
+      'Aguarde alguns minutos e recarregue a página: a liberação depende da confirmação do PagBank. Se continuar como Free, fale com o suporte por aqui informando a data e a forma de pagamento.',
   },
   {
     tema: 'Planos e pagamento',

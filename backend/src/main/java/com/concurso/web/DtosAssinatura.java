@@ -29,14 +29,10 @@ public final class DtosAssinatura {
             String plano,
             @jakarta.validation.constraints.NotEmpty(message = "escolha ao menos 1 certame")
             List<String> certames,
-            // Opcionais: o Asaas exige os dados do cliente (cartão/Pix).
+            // Dados do titular; validados no servidor (DadosClienteCheckout).
             String cpfCnpj,
             String telefone,
-            String cep,
-            String endereco,
-            String numero,
-            String bairro,
-            // Nome completo do titular da cobrança (o Asaas recusa nome de uma palavra só).
+            // Nome completo do titular da cobrança (o PagBank recusa nome de uma palavra só).
             String nome,
             // "CARTAO" (renovação automática) ou "PIX" (cobrança avulsa). Default CARTAO.
             String metodo

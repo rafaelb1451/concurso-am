@@ -60,6 +60,12 @@ public class ExclusaoContaService {
         this.discursivas = discursivas;
     }
     private ComentarioService comentarios;
+    private AssinaturaService cobranca;
+
+    @org.springframework.beans.factory.annotation.Autowired
+    void setCobranca(AssinaturaService cobranca) {
+        this.cobranca = cobranca;
+    }
 
     @org.springframework.beans.factory.annotation.Autowired
     void setComentarios(ComentarioService comentarios) {
@@ -103,6 +109,12 @@ public class ExclusaoContaService {
     public void excluir(Long usuarioId) {
         Usuario usuario = usuarios.findById(usuarioId)
                 .orElseThrow(() -> new IllegalStateException("Usuário não encontrado."));
+
+        // Antes de apagar o elo com o gateway: sem isto o cartao seguiria sendo cobrado por uma
+        // conta que nao existe mais.
+        if (cobranca != null) {
+            cobranca.encerrarRenovacoes(usuarioId);
+        }
 
         // Assinaturas e seus certames (cascata explícita, antes de apagar a assinatura).
         List<Assinatura> doUsuario = assinaturas.findByUsuarioIdOrderByCriadaEmDesc(usuarioId);

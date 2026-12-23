@@ -12,7 +12,7 @@ Java 21 + Spring Boot 4.0.9 · React 19 + TypeScript + Vite 8 + Tailwind v4 · H
 PostgreSQL 16 + Flyway em produção · Docker Compose + Caddy na Oracle Cloud. O Spring serve o SPA e a API.
 
 - `backend/src/main/java/com/concurso`: `domain`, `repo`, `service` (e `service/planejamento`), `web`, `seed`,
-  `seo` (páginas públicas em HTML, sitemap, AdSense), `integration/payment` (Asaas).
+  `seo` (páginas públicas em HTML, sitemap, AdSense), `integration/payment` (PagBank).
 - `frontend/src`: telas em `.tsx`, chamadas em `api.ts`, tipos e testes ao lado. Páginas legais em `frontend/public`.
 - `tools/`: scripts de conteúdo. `scripts/`: operação da VM. `backend/revisoes`, `backend/lotes`: fontes dos seeds.
 
@@ -37,7 +37,7 @@ cd frontend && npx tsc -b && npx vitest run --pool=threads && npx vite build
 - Questão de prova vem de caderno oficial, com banca, ano e órgão. Autoral exige `fundamento`, 5 alternativas e
   distratores plausíveis.
 - Planos: FREE (10 questões/dia), BASICO R$ 29,90 (1 certame), PLUS R$ 59,90 (3 certames + tutor de IA).
-- Pagamento só pelo **Asaas**, checkout hospedado. Só o webhook muda o estado da assinatura.
+- Pagamento só pelo **PagBank**, checkout hospedado. Só o webhook muda o estado da assinatura.
 - Gabarito e comentário não aparecem nas páginas públicas de SEO.
 - No site, cada disciplina tem uma página só (`materiais-unificados.json`); material novo por certame entra em `reune`.
 - Meta de conteúdo: 1.000 questões por matéria geral; as de um estado ou município ficam de fora.
@@ -68,7 +68,7 @@ artigo, súmula ou tema sem certeza, usar súmula superada ou doutrina como lei.
 ## Backend e segurança
 
 - Mudança de schema = migration nova em `db/migration` (Flyway só no perfil prod, com `validate`).
-- `/api/**` exige sessão, exceto `/api/publico/**`, login/cadastro/recuperação e o webhook do Asaas.
+- `/api/**` exige sessão, exceto `/api/publico/**`, login/cadastro/recuperação e o webhook do PagBank.
 - Sessão em cookie HttpOnly `qb_sessao`; mutação pelo cookie exige o cabeçalho `X-QB`. Bearer ainda é aceito.
 - Conta Google se liga por `(provider, sub)`, **nunca por e-mail**. Excluir conta e trocar e-mail pedem senha ou ID token novo.
 - Limites (FREE diário, prática grátis) são impostos no servidor. Erro de provedor externo vai para o log, nunca ao cliente.
@@ -101,7 +101,7 @@ artigo, súmula ou tema sem certeza, usar súmula superada ou doutrina como lei.
 | Operação da VM, alertas, backup, deploy | `docs/runbook.md`, `DEPLOY.md` |
 | Editais, cronograma e revisão espaçada | `docs/planejamento-estudos.md` |
 | Acesso por plano e certame | `docs/access-control.md` |
-| Asaas | `docs/integracao-asaas.md` |
+| PagBank | `docs/integracao-pagbank.md` |
 | Treino de discursiva | `docs/discursiva.md` |
 | LGPD · SEO · AdSense | `docs/lgpd.md` · `docs/seo.md` · `AUDITORIA_ADSENSE.md` |
 | Escrever lote autoral | `docs/guia-lote-autoral.md` |

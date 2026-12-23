@@ -62,7 +62,7 @@ export default function App() {
   const [checandoSessao, setChecandoSessao] = useState(true)
   const [assinatura, setAssinatura] = useState<AssinaturaAtual | null>(null)
   /**
-   * Retorno do checkout do Asaas (`/?assinatura=sucesso|cancelado`). Quem libera o plano é o
+   * Retorno do checkout do PagBank (`/?assinatura=sucesso|cancelado`). Quem libera o plano é o
    * webhook, que pode chegar alguns segundos depois do redirecionamento: por isso o app
    * consulta a assinatura de novo até ela liberar (ou desistir com uma mensagem clara).
    */
@@ -685,11 +685,11 @@ export default function App() {
           >
             <p>
               {retornoPagamento === 'aguardando'
-                ? 'Pagamento recebido pelo Asaas. Estamos aguardando a confirmação para liberar seu plano — isso costuma levar poucos segundos.'
+                ? 'Pagamento recebido pelo PagBank. Estamos aguardando a confirmação para liberar seu plano — isso costuma levar poucos segundos.'
                 : retornoPagamento === 'liberado'
                   ? `Plano ${assinatura?.plano.nome ?? ''} liberado. Bons estudos!`
                   : retornoPagamento === 'demorando'
-                    ? 'A confirmação do pagamento ainda não chegou. Pix e cartão podem levar alguns minutos; o plano é liberado automaticamente assim que o Asaas confirmar. Se passar de 1 hora, fale com o suporte.'
+                    ? 'A confirmação do pagamento ainda não chegou. Pix e cartão podem levar alguns minutos; o plano é liberado automaticamente assim que o PagBank confirmar. Se passar de 1 hora, fale com o suporte.'
                     : 'O pagamento foi cancelado e nada foi cobrado. Você pode tentar de novo na aba Planos.'}
             </p>
             {retornoPagamento !== 'aguardando' ? (

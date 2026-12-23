@@ -616,7 +616,7 @@ public class SeoController {
                         "Sim. O tutor responde dúvidas sobre a questão em estudo, com foco na letra "
                                 + "da lei. Ele faz parte do plano Plus e fica na área de fixação."},
                 new String[]{"Como funciona o pagamento?",
-                        "O pagamento é processado pelo Asaas (Pix ou cartão de crédito). O plano é "
+                        "O pagamento é processado pelo PagBank (Pix ou cartão de crédito). O plano é "
                                 + "liberado automaticamente após a confirmação do pagamento."});
 
         StringBuilder corpo = new StringBuilder();

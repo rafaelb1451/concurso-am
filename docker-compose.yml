@@ -51,9 +51,8 @@ services:
       CADASTRO_SEM_VERIFICACAO: ${CADASTRO_SEM_VERIFICACAO:-false}
       # Desligue em emergencia para reverter ao comportamento antigo (sem escopo).
       ACESSO_ESCOPO_POR_CERTAME: ${ACESSO_ESCOPO_POR_CERTAME:-true}
-      ASAAS_API_KEY: ${ASAAS_API_KEY:-}
-      ASAAS_BASE_URL: ${ASAAS_BASE_URL:-https://api.asaas.com/v3}
-      ASAAS_WEBHOOK_TOKEN: ${ASAAS_WEBHOOK_TOKEN:-}
+      PAGBANK_TOKEN: ${PAGBANK_TOKEN:-}
+      PAGBANK_BASE_URL: ${PAGBANK_BASE_URL:-https://api.pagseguro.com}
       SMTP_HOST: ${SMTP_HOST:-}
       SMTP_PORT: ${SMTP_PORT:-587}
       SMTP_USERNAME: ${SMTP_USERNAME:-}

@@ -267,7 +267,7 @@ export default function Inicio({
           ) : null}
         </div>
         <p className="mt-4 text-[13px] text-ink-500">
-          Pagamento por Pix ou cartão, processado pelo Asaas. Arrependimento em até 7 dias com
+          Pagamento por Pix ou cartão, processado pelo PagBank. Arrependimento em até 7 dias com
           reembolso integral.
         </p>
       </section>

@@ -84,16 +84,16 @@ class CheckoutAbandonadoServiceTest {
     @Test
     void avisaUmaVezSoQuemAbandonouNaJanela() throws Exception {
         Usuario abandonou = aluno("Abandonou", true);
-        Assinatura alvo = assinatura(abandonou, "asaas", StatusAssinatura.PENDENTE, 30);
-        assinatura(abandonou, "asaas", StatusAssinatura.PENDENTE, 40); // segunda tentativa: 1 e-mail só
+        Assinatura alvo = assinatura(abandonou, "pagbank", StatusAssinatura.PENDENTE, 30);
+        assinatura(abandonou, "pagbank", StatusAssinatura.PENDENTE, 40); // segunda tentativa: 1 e-mail só
 
-        assinatura(aluno("Recente", true), "asaas", StatusAssinatura.PENDENTE, 2);        // < 24 h
-        assinatura(aluno("Antigo", true), "asaas", StatusAssinatura.PENDENTE, 100);       // > 72 h
+        assinatura(aluno("Recente", true), "pagbank", StatusAssinatura.PENDENTE, 2);        // < 24 h
+        assinatura(aluno("Antigo", true), "pagbank", StatusAssinatura.PENDENTE, 100);       // > 72 h
         assinatura(aluno("Manual", true), "manual", StatusAssinatura.PENDENTE, 30);       // concessão
-        assinatura(aluno("NaoVerificado", false), "asaas", StatusAssinatura.PENDENTE, 30);
+        assinatura(aluno("NaoVerificado", false), "pagbank", StatusAssinatura.PENDENTE, 30);
         Usuario pagou = aluno("Pagou", true);
-        assinatura(pagou, "asaas", StatusAssinatura.PENDENTE, 30);
-        Assinatura ativa = assinatura(pagou, "asaas", StatusAssinatura.ATIVA, 20);
+        assinatura(pagou, "pagbank", StatusAssinatura.PENDENTE, 30);
+        Assinatura ativa = assinatura(pagou, "pagbank", StatusAssinatura.ATIVA, 20);
         ativa.setPeriodoFim(Instant.now().plus(Duration.ofDays(20)));
         assinaturas.save(ativa);
 
@@ -110,7 +110,7 @@ class CheckoutAbandonadoServiceTest {
         verify(mail, times(1)).send(org.mockito.ArgumentMatchers.any(MimeMessage.class));
 
         // novo checkout abandonado do mesmo aluno dentro de 30 dias também não gera outro e-mail
-        Assinatura nova = assinatura(abandonou, "asaas", StatusAssinatura.PENDENTE, 25);
+        Assinatura nova = assinatura(abandonou, "pagbank", StatusAssinatura.PENDENTE, 25);
         assertEquals(0, servico.enviarLembretes());
         assertNull(assinaturas.findById(nova.getId()).orElseThrow().getLembreteCheckoutEm());
     }

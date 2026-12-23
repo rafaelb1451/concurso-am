@@ -67,11 +67,6 @@ public class AssinaturaService {
         return gateway.webhookValido(requisicao);
     }
 
-    /** Variante por token (usada pelo gateway Asaas). */
-    public boolean webhookValido(String token) {
-        return gateway.webhookValido(token);
-    }
-
     /** Plano atual do aluno: o pago, se estiver liberado; senão FREE. */
     @Transactional(readOnly = true)
     public Plano planoEfetivo(Long usuarioId) {
@@ -132,14 +127,25 @@ public class AssinaturaService {
         }
         // Validacao server-side ANTES de criar a cobranca: quantidade e formato dos certames.
         java.util.List<String> escolhidos = RegrasCertame.validar(plano, certamesPedidos);
-        // Dados de cobrança completos: o Asaas recusa o checkout sem eles.
+        // Dados de cobrança completos: conferir aqui dá ao aluno a mensagem do campo certo.
         PaymentGateway.DadosCliente clienteValido = DadosClienteCheckout.validar(cliente);
         String forma = metodo == null || metodo.isBlank() ? "CARTAO" : metodo.trim().toUpperCase(java.util.Locale.ROOT);
         if (!forma.equals("CARTAO") && !forma.equals("PIX")) {
             throw new IllegalArgumentException("Forma de pagamento inválida. Escolha cartão ou Pix.");
         }
 
-        String referencia = "usuario:" + usuarioId + ":plano:" + plano.getCodigo();
+        // Uma linha por checkout: reutilizar a PENDENTE fazia o webhook aplicar o plano
+        // do checkout mais recente, nao o plano efetivamente pago (ver auditoria A-01).
+        // Nasce antes da chamada porque o id vai na referencia; se o gateway falhar, a transacao desfaz.
+        Assinatura assinatura = new Assinatura();
+        assinatura.setUsuarioId(usuarioId);
+        assinatura.setPlanoId(plano.getId());
+        assinatura.setGateway(gateway.id());
+        assinatura.setStatus(StatusAssinatura.PENDENTE);
+        assinatura = assinaturas.save(assinatura);
+
+        String referencia = "usuario:" + usuarioId + ":plano:" + plano.getCodigo()
+                + ":assinatura:" + assinatura.getId();
         PaymentGateway.CheckoutCriado checkout = gateway.criarCheckout(new PaymentGateway.DadosCheckout(
                 clienteValido,
                 plano.getCodigo(),
@@ -151,15 +157,8 @@ public class AssinaturaService {
                 urlApp + "/?assinatura=cancelado",
                 forma));
 
-        // Uma linha por checkout: reutilizar a PENDENTE fazia o webhook aplicar o plano
-        // do checkout mais recente, nao o plano efetivamente pago (ver auditoria A-01).
-        Assinatura assinatura = new Assinatura();
-        assinatura.setUsuarioId(usuarioId);
-        assinatura.setPlanoId(plano.getId());
-        assinatura.setGateway(gateway.id());
         assinatura.setGatewayCheckoutId(checkout.id());
-        assinatura.setStatus(StatusAssinatura.PENDENTE);
-        assinaturas.save(assinatura);
+        assinatura.setGatewayPlanoId(checkout.planoId());
 
         // A PENDENTE ja herda a escolha: quando o webhook ativar, o escopo ja esta definido.
         for (String concurso : escolhidos) {
@@ -196,6 +195,10 @@ public class AssinaturaService {
         Assinatura assinatura = localizar(evento);
         if (assinatura == null) {
             // evento de algo que nao e' nosso: registra para auditoria e nao aplica nada
+            if (evento.pago() || evento.tipo().contains("REFUNDED")) {
+                log.warn("Webhook {} ({}) sem assinatura correspondente: confira no painel do gateway.",
+                        evento.tipo(), evento.id());
+            }
             registrarEvento(evento, corpoBruto, null);
             return ResultadoWebhook.IGNORADO;
         }
@@ -219,6 +222,13 @@ public class AssinaturaService {
                 return porId.get();
             }
         }
+        if (!evento.planoId().isBlank()) {
+            Optional<Assinatura> porPlano = assinaturas
+                    .findByGatewayAndGatewayPlanoId(gateway.id(), evento.planoId());
+            if (porPlano.isPresent()) {
+                return porPlano.get();
+            }
+        }
         if (!evento.checkoutId().isBlank()) {
             Optional<Assinatura> porCheckout = assinaturas
                     .findByGatewayAndGatewayCheckoutId(gateway.id(), evento.checkoutId());
@@ -231,11 +241,18 @@ public class AssinaturaService {
         if (ref == null) {
             return null;
         }
+        if (ref.assinaturaId() != null) {
+            // a referencia aponta o checkout exato; nunca cai em outra linha do aluno
+            return assinaturas.findById(ref.assinaturaId())
+                    .filter(a -> gateway.id().equals(a.getGateway()) && ref.usuarioId().equals(a.getUsuarioId()))
+                    .orElse(null);
+        }
         // Casa usuario E plano pagos: um pagamento de PRO_MENSAL nunca ativa PRO_ANUAL.
         Assinatura mesmaFamilia = null;
         for (Assinatura candidata : assinaturas.findByUsuarioIdOrderByCriadaEmDesc(ref.usuarioId())) {
             Plano plano = planos.findById(candidata.getPlanoId()).orElse(null);
-            if (plano == null || !plano.getCodigo().equalsIgnoreCase(ref.planoCodigo())) {
+            if (!gateway.id().equals(candidata.getGateway())
+                    || plano == null || !plano.getCodigo().equalsIgnoreCase(ref.planoCodigo())) {
                 continue;
             }
             if (candidata.getStatus() == StatusAssinatura.PENDENTE) {
@@ -276,7 +293,7 @@ public class AssinaturaService {
     private void aplicar(Assinatura assinatura, PaymentGateway.EventoWebhook evento) {
         String tipo = evento.tipo();
         // O id da assinatura recorrente so' existe depois que o cartao e' cobrado. Sem guarda-lo,
-        // "cancelar" nunca chegava ao Asaas e o cartao do aluno continuava sendo cobrado.
+        // "cancelar" nunca chegava ao gateway e o cartao do aluno continuava sendo cobrado.
         if (!evento.assinaturaId().isBlank()
                 && (assinatura.getGatewaySubscriptionId() == null
                     || assinatura.getGatewaySubscriptionId().isBlank())) {
@@ -286,8 +303,8 @@ public class AssinaturaService {
             Instant agora = Instant.now();
             boolean jaLiberava = assinatura.liberaPro() && assinatura.getPeriodoFim() != null;
             // O periodo e' contado a partir do vencimento da cobranca, nao do instante do webhook:
-            // o Asaas manda PAYMENT_CONFIRMED, PAYMENT_RECEIVED (cartao: ~30 dias depois) e
-            // CHECKOUT_PAID para a MESMA cobranca. Contar de "agora" em cada um dava meses gratis.
+            // o gateway pode avisar a MESMA cobranca mais de uma vez (no PagBank, o pedido e a
+            // assinatura recorrente). Contar de "agora" em cada aviso dava meses gratis.
             Instant base = evento.vencimento();
             if (base == null || base.isBefore(agora.minus(40, ChronoUnit.DAYS))
                     || base.isAfter(agora.plus(40, ChronoUnit.DAYS))) {
@@ -333,6 +350,11 @@ public class AssinaturaService {
                 assinatura.setPeriodoFim(Instant.now());
             }
             case "SUBSCRIPTION_DELETED", "SUBSCRIPTION_INACTIVATED" -> {
+                if (assinatura.getPeriodoFim() == null) {
+                    // nunca foi paga: CANCELADA sem fim de periodo liberaria acesso para sempre
+                    assinatura.setStatus(StatusAssinatura.EXPIRADA);
+                    return;
+                }
                 assinatura.setStatus(StatusAssinatura.CANCELADA);
                 assinatura.setCancelaNoFim(true);
             }
@@ -366,12 +388,28 @@ public class AssinaturaService {
                     && antiga.getStatus() != StatusAssinatura.EM_ATRASO) {
                 continue;
             }
-            gateway.cancelarAssinatura(antiga.getGatewaySubscriptionId());
+            try {
+                cancelarNoGateway(antiga);
+            } catch (RuntimeException e) {
+                // nao derruba a ativacao do plano que acabou de ser pago, mas alguem precisa agir:
+                // o cartao segue sendo cobrado pelo plano antigo
+                log.error("COBRANCA DUPLA: nao cancelei no gateway a assinatura {} do usuario {} (plano {}). "
+                        + "Cancele pelo painel do gateway.", antiga.getId(), nova.getUsuarioId(),
+                        antiga.getGatewayPlanoId());
+            }
             antiga.setStatus(StatusAssinatura.CANCELADA);
             antiga.setCancelaNoFim(true);
             assinaturas.save(antiga);
             log.info("Assinatura {} substituida pela {} do usuario {}.",
                     antiga.getId(), nova.getId(), nova.getUsuarioId());
+        }
+    }
+
+    /** Assinatura de um gateway antigo (Asaas, manual) não tem renovação para cancelar no atual. */
+    private void cancelarNoGateway(Assinatura a) {
+        if (gateway.id().equals(a.getGateway())) {
+            gateway.cancelarAssinatura(new PaymentGateway.RecorrenciaGateway(
+                    a.getGatewaySubscriptionId(), a.getGatewayPlanoId(), a.getCriadaEm()));
         }
     }
 
@@ -399,10 +437,10 @@ public class AssinaturaService {
         }
     }
 
-    private record Referencia(Long usuarioId, String planoCodigo) {
+    private record Referencia(Long usuarioId, String planoCodigo, Long assinaturaId) {
     }
 
-    /** Formato combinado com o checkout: {@code usuario:<id>:plano:<codigo>}. */
+    /** Formato combinado com o checkout: {@code usuario:<id>:plano:<codigo>:assinatura:<id>}. */
     private static Referencia referencia(String valor) {
         if (valor == null || !valor.startsWith("usuario:")) {
             return null;
@@ -412,9 +450,32 @@ public class AssinaturaService {
             return null;
         }
         try {
-            return new Referencia(Long.parseLong(partes[1]), partes[3]);
+            Long assinaturaId = partes.length >= 6 && "assinatura".equals(partes[4])
+                    ? Long.valueOf(partes[5]) : null;
+            return new Referencia(Long.parseLong(partes[1]), partes[3], assinaturaId);
         } catch (NumberFormatException e) {
             return null;
+        }
+    }
+
+    /** Para a cobrança recorrente de quem está excluindo a conta. Lança se o gateway não confirmar. */
+    @Transactional
+    public void encerrarRenovacoes(Long usuarioId) {
+        for (Assinatura a : assinaturas.findByUsuarioIdOrderByCriadaEmDesc(usuarioId)) {
+            if (a.getStatus() == StatusAssinatura.ATIVA || a.getStatus() == StatusAssinatura.EM_ATRASO) {
+                cancelarOuAvisar(a);
+            }
+        }
+    }
+
+    private void cancelarOuAvisar(Assinatura assinatura) {
+        try {
+            cancelarNoGateway(assinatura);
+        } catch (RuntimeException e) {
+            log.error("Cancelamento da assinatura {} nao confirmado pelo gateway.", assinatura.getId(), e);
+            throw new AuthException(HttpStatus.BAD_GATEWAY,
+                    "Não conseguimos confirmar o cancelamento com o PagBank, então a renovação continua ativa. "
+                            + "Tente de novo em alguns minutos ou fale com o suporte.");
         }
     }
 
@@ -427,7 +488,7 @@ public class AssinaturaService {
                 && assinatura.getStatus() != StatusAssinatura.EM_ATRASO) {
             throw new IllegalArgumentException("A assinatura nao esta ativa.");
         }
-        gateway.cancelarAssinatura(assinatura.getGatewaySubscriptionId());
+        cancelarOuAvisar(assinatura);
         assinatura.setStatus(StatusAssinatura.CANCELADA);
         assinatura.setCancelaNoFim(true);
         assinaturas.save(assinatura);

@@ -150,10 +150,6 @@ describe('Planos — Básico × Plus', () => {
     await user.type(screen.getByLabelText('Nome completo (como no CPF)'), 'Maria Souza')
     await user.type(screen.getByLabelText('CPF/CNPJ'), '249.715.637-92')
     await user.type(screen.getByLabelText('Telefone (com DDD)'), '(92) 98765-4321')
-    await user.type(screen.getByLabelText('CEP'), '69000-000')
-    await user.type(screen.getByLabelText('Endereço'), 'Rua A')
-    await user.type(screen.getByLabelText('Número'), '10')
-    await user.type(screen.getByLabelText('Bairro'), 'Centro')
     await user.click(screen.getByRole('button', { name: 'Assinar' }))
 
     await waitFor(() => expect(onCheckoutUrl).toHaveBeenCalledWith('https://mp.exemplo/checkout'))
@@ -161,7 +157,7 @@ describe('Planos — Básico × Plus', () => {
       '/api/assinatura/checkout',
       expect.objectContaining({
         method: 'POST',
-        body: JSON.stringify({ plano: 'PLUS', certames: ['PM-AM', 'PC-AM'], metodo: 'CARTAO', nome: 'Maria Souza', cpfCnpj: '249.715.637-92', telefone: '(92) 98765-4321', cep: '69000-000', endereco: 'Rua A', numero: '10', bairro: 'Centro' }),
+        body: JSON.stringify({ plano: 'PLUS', certames: ['PM-AM', 'PC-AM'], metodo: 'CARTAO', nome: 'Maria Souza', cpfCnpj: '249.715.637-92', telefone: '(92) 98765-4321' }),
       }),
     )
   })
@@ -197,7 +193,7 @@ describe('Planos — Básico × Plus', () => {
     expect(fetchMock).not.toHaveBeenCalledWith('/api/assinatura/checkout', expect.anything())
   })
 
-  it('pede nome e sobrenome antes de chamar o Asaas', async () => {
+  it('pede nome e sobrenome antes de chamar o PagBank', async () => {
     const user = userEvent.setup()
     const fetchMock = rotear()
     render(<Planos onCheckoutUrl={vi.fn()} />)

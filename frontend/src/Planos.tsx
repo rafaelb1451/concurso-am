@@ -55,15 +55,11 @@ function rotuloCiclo(ciclo: string | null): string {
 }
 
 /** Só aceita redirecionar para uma URL https devolvida pelo gateway. */
-/** Mesmas regras do servidor: o Asaas recusa o checkout sem esses dados. */
+/** Mesmas regras do servidor (DadosClienteCheckout). */
 export function validarCliente(c: {
   nome: string
   cpfCnpj: string
   telefone: string
-  cep: string
-  endereco: string
-  numero: string
-  bairro: string
 }): string | null {
   const so = (v: string) => v.replace(/\D/g, '')
   const partes = c.nome.trim().split(/\s+/).filter(Boolean)
@@ -73,10 +69,6 @@ export function validarCliente(c: {
   let tel = so(c.telefone)
   if (tel.startsWith('55') && tel.length > 11) tel = tel.slice(2)
   if (tel.length < 10 || tel.length > 11) return 'Informe o telefone com DDD (10 ou 11 dígitos).'
-  if (so(c.cep).length !== 8) return 'Informe o CEP com 8 dígitos.'
-  if (!c.endereco.trim()) return 'Informe o endereço (rua).'
-  if (!c.numero.trim()) return 'Informe o número do endereço (use S/N se não houver).'
-  if (!c.bairro.trim()) return 'Informe o bairro.'
   return null
 }
 
@@ -161,7 +153,7 @@ export default function Planos({
   const [validacao, setValidacao] = useState<string | null>(null)
   const [tentativa, setTentativa] = useState(0)
   const [metodo, setMetodo] = useState<'CARTAO' | 'PIX'>('CARTAO')
-  const [cliente, setCliente] = useState({ nome: '', cpfCnpj: '', telefone: '', cep: '', endereco: '', numero: '', bairro: '' })
+  const [cliente, setCliente] = useState({ nome: '', cpfCnpj: '', telefone: '' })
 
   useEffect(() => registrarEvento('planos_visto'), [])
 
@@ -373,7 +365,7 @@ export default function Planos({
             ? 'Comece no Gratuito e passe para o Básico ou o Plus quando quiser responder sem limite.'
             : 'Compare Básico e Plus, veja seu escopo atual e escolha os certames do seu plano.'
         }
-        actions={<span className="qb-chip bg-ink-100 text-ink-700">Asaas</span>}
+        actions={<span className="qb-chip bg-ink-100 text-ink-700">PagBank</span>}
       />
 
       {erro ? (
@@ -733,7 +725,7 @@ export default function Planos({
             </div>
 
             <p className="mt-3 text-[11px] leading-relaxed text-ink-500">
-              Dados de cobrança exigidos pelo Asaas: preencha todos os campos.
+              Dados de cobrança exigidos pelo PagBank: preencha todos os campos.
             </p>
             <div className="mt-2 grid gap-3 sm:grid-cols-2">
               <div className="sm:col-span-2">
@@ -750,26 +742,6 @@ export default function Planos({
                 <label htmlFor="ck-tel" className="qb-label">Telefone (com DDD)</label>
                 <input id="ck-tel" className="qb-input" required aria-required="true" autoComplete="tel" inputMode="tel" value={cliente.telefone}
                   onChange={(e) => setCliente((c) => ({ ...c, telefone: e.target.value }))} placeholder="11987654321" />
-              </div>
-              <div>
-                <label htmlFor="ck-cep" className="qb-label">CEP</label>
-                <input id="ck-cep" className="qb-input" required aria-required="true" autoComplete="postal-code" inputMode="numeric" value={cliente.cep}
-                  onChange={(e) => setCliente((c) => ({ ...c, cep: e.target.value }))} placeholder="01001000" />
-              </div>
-              <div>
-                <label htmlFor="ck-end" className="qb-label">Endereço</label>
-                <input id="ck-end" className="qb-input" required aria-required="true" autoComplete="address-line1" value={cliente.endereco}
-                  onChange={(e) => setCliente((c) => ({ ...c, endereco: e.target.value }))} placeholder="Rua Exemplo" />
-              </div>
-              <div>
-                <label htmlFor="ck-num" className="qb-label">Número</label>
-                <input id="ck-num" className="qb-input" required aria-required="true" value={cliente.numero}
-                  onChange={(e) => setCliente((c) => ({ ...c, numero: e.target.value }))} placeholder="100 ou S/N" />
-              </div>
-              <div>
-                <label htmlFor="ck-bai" className="qb-label">Bairro</label>
-                <input id="ck-bai" className="qb-input" required aria-required="true" value={cliente.bairro}
-                  onChange={(e) => setCliente((c) => ({ ...c, bairro: e.target.value }))} placeholder="Centro" />
               </div>
             </div>
           </div>
@@ -807,7 +779,7 @@ export default function Planos({
             </button>
           </div>
           <p id="checkout-ajuda" className="mt-2 text-[11px] leading-relaxed text-ink-500">
-            Pagamento processado pelo Asaas. O acesso é liberado quando o pagamento é
+            Pagamento processado pelo PagBank. O acesso é liberado quando o pagamento é
             confirmado — pode levar alguns segundos.
           </p>
           {anonimo ? (
@@ -822,7 +794,7 @@ export default function Planos({
       {!anonimo && pagamentoConfigurado ? (
         <Card className="flex flex-col items-start gap-3 p-4 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs leading-relaxed text-ink-600">
-            Já pagou? A liberação acontece pelo webhook do Asaas — às vezes leva alguns
+            Já pagou? A liberação acontece quando o PagBank confirma o pagamento — às vezes leva alguns
             segundos.
           </p>
           <button
@@ -840,7 +812,7 @@ export default function Planos({
         <p className="inline-flex items-start gap-1.5 text-left">
           <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" />
           <span>
-            Pagamento processado pelo Asaas. A liberação do plano acontece quando o pagamento
+            Pagamento processado pelo PagBank. A liberação do plano acontece quando o pagamento
             é confirmado — pode levar alguns segundos depois de você pagar.
           </span>
         </p>

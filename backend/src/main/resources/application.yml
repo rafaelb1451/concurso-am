@@ -41,15 +41,15 @@ concurso:
   suporte:
     email: ${SUPORTE_EMAIL:}
   app:
-    # URL publica usada nos callbacks do checkout (o Asaas exige https)
+    # URL publica usada nos callbacks e no webhook do checkout (precisa ser https)
     url: ${CONCURSO_APP_URL:http://localhost:5173}
-  asaas:
-    api-key: ${ASAAS_API_KEY:}
-    # no dev a chave fica em backend/segredos/asaas.key (gitignored)
-    chave-arquivo: ${ASAAS_CHAVE_ARQUIVO:segredos/asaas.key}
-    base-url: ${ASAAS_BASE_URL:https://api-sandbox.asaas.com/v3}
-    # token que o Asaas envia no header asaas-access-token; sem ele o webhook recusa tudo
-    webhook-token: ${ASAAS_WEBHOOK_TOKEN:}
+  pagbank:
+    # no dev o token fica em backend/segredos/pagbank.token (gitignored)
+    token: ${PAGBANK_TOKEN:}
+    token-arquivo: ${PAGBANK_TOKEN_ARQUIVO:segredos/pagbank.token}
+    base-url: ${PAGBANK_BASE_URL:https://sandbox.api.pagseguro.com}
+    # vazio = API de assinaturas do mesmo ambiente do base-url
+    assinaturas-base-url: ${PAGBANK_ASSINATURAS_BASE_URL:}
   google:
     client-id: ${GOOGLE_CLIENT_ID:}
   # Seeds opcionais: sem o arquivo, o boot segue normalmente.

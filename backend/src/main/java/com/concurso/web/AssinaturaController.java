@@ -18,10 +18,11 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestAttribute;
 import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.nio.charset.StandardCharsets;
+import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 
@@ -105,17 +106,13 @@ public class AssinaturaController {
                         nomeCobranca,
                         usuario.getEmail(),
                         request.cpfCnpj(),
-                        request.telefone(),
-                        request.cep(),
-                        request.endereco(),
-                        request.numero(),
-                        request.bairro()),
+                        request.telefone()),
                 request.metodo());
         return new DtosAssinatura.CheckoutView(url);
     }
 
     /**
-     * O Asaas recusa o checkout quando o nome do titular tem uma palavra só ("O campo name é inválido").
+     * O PagBank exige nome e sobrenome do titular.
      * Valida antes de chamar o gateway, com uma mensagem que o aluno entende.
      */
     static String nomeCompleto(String nome) {
@@ -155,21 +152,24 @@ public class AssinaturaController {
     }
 
     /**
-     * Webhook do gateway. Rota pública (não tem sessão de aluno), protegida pelo token que o
-     * gateway envia no header.
+     * Webhook do gateway. Rota pública (não tem sessão de aluno), protegida pela
+     * assinatura que o PagBank calcula sobre o corpo. O corpo entra em bytes: a assinatura só confere
+     * com o conteúdo exato que chegou.
      */
-    @PostMapping("/webhooks/asaas")
-    public Map<String, Object> webhook(
-            @RequestHeader(value = "asaas-access-token", required = false) String token,
-            @RequestBody String corpo,
-            jakarta.servlet.http.HttpServletRequest requisicao) {
+    @PostMapping("/webhooks/pagbank")
+    public Map<String, Object> webhook(@RequestBody byte[] corpo, HttpServletRequest requisicao) {
+        PaymentGateway.WebhookRequest webhook = new PaymentGateway.WebhookRequest(
+                requisicao.getHeader("x-authenticity-token"),
+                String.join(",", Collections.list(requisicao.getHeaders("x-payload-signature"))),
+                null,
+                new String(corpo, StandardCharsets.UTF_8));
         // Autentica antes de contar no limitador: trafego anonimo nao consome o balde.
-        if (!assinaturas.webhookValido(token)) {
+        if (!assinaturas.webhookValido(webhook)) {
             throw new AuthException(org.springframework.http.HttpStatus.UNAUTHORIZED,
-                    "Token de webhook invalido.");
+                    "Assinatura do webhook invalida.");
         }
-        limiter.exigir("webhook-asaas:" + ClienteIp.de(requisicao), 600);
-        AssinaturaService.ResultadoWebhook resultado = assinaturas.processarWebhook(token, corpo);
+        limiter.exigir("webhook-pagbank:" + ClienteIp.de(requisicao), 600);
+        AssinaturaService.ResultadoWebhook resultado = assinaturas.processarWebhook(webhook);
         return Map.of("ok", true, "resultado", resultado.name());
     }
 }

@@ -53,7 +53,7 @@ else
   falta=()
   [ "$(j .emailConfigurado)" = "true" ]       || falta+=("e-mail")
   [ "$(j .pagamentoConfigurado)" = "true" ]   || falta+=("pagamento")
-  [ "$(j .chavePagamentoPresente)" = "true" ] || falta+=("chave Asaas")
+  [ "$(j .chavePagamentoPresente)" = "true" ] || falta+=("token do PagBank")
   [ "$(j .tokenWebhookPresente)" = "true" ]   || falta+=("token do webhook")
   [ "$(j .loginGoogleConfigurado)" = "true" ] || falta+=("login Google")
   resumo="banco ok, $(j .questoes) questões, pagamento $(j .ambientePagamento)"

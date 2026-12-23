@@ -90,7 +90,7 @@ public class FunilService {
         etapas.add(new Etapa("planos_visto", "Viram os planos", porTipo.getOrDefault("planos_visto", 0L)));
         etapas.add(new Etapa("cadastro", "Criaram conta", eventos.cadastrosDesde(desde)));
         etapas.add(new Etapa("checkout_iniciado", "Abriram o checkout", porTipo.getOrDefault("checkout_iniciado", 0L)));
-        etapas.add(new Etapa("checkout", "Checkouts criados no Asaas", eventos.checkoutsDesde(desde)));
+        etapas.add(new Etapa("checkout", "Checkouts criados no PagBank", eventos.checkoutsDesde(desde)));
         etapas.add(new Etapa("pagamento", "Pagaram", eventos.pagantesDesde(desde, PAGAMENTO_CONFIRMADO)));
 
         return new Resumo(d, etapas, origens(desde));

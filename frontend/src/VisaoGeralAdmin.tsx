@@ -60,7 +60,7 @@ export default function VisaoGeralAdmin() {
       </div>
       <p className="text-xs text-ink-500">
         Banco: {r.questoesAtivas} questões ativas, {r.questoesInativas} fora de circulação. A receita é uma estimativa
-        pelo preço dos planos, não uma conciliação com o Asaas.
+        pelo preço dos planos, não uma conciliação com o PagBank.
       </p>
     </section>
   )

@@ -69,9 +69,8 @@ cd backend && JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64 mvn test
 | `SMTP_HOST` / `SMTP_PORT` / `SMTP_USERNAME` / `SMTP_PASSWORD` / `SMTP_FROM` | backend | e-mail transacional (UOL). Sem SMTP completo a conta nasce verificada |
 | `SUPORTE_EMAIL` | backend | caixa que recebe o "Falar com o suporte" da central de ajuda (padrão: `SMTP_FROM`) |
 | `CONCURSO_APP_URL` | backend | URL pública (links de e-mail e callbacks do checkout; precisa ser https) |
-| `ASAAS_API_KEY` / `ASAAS_CHAVE_ARQUIVO` | backend | chave da API do Asaas (dev: `backend/segredos/asaas.key`) |
-| `ASAAS_BASE_URL` | backend | sandbox `https://api-sandbox.asaas.com/v3` ou produção `https://api.asaas.com/v3` |
-| `ASAAS_WEBHOOK_TOKEN` | backend | token que o Asaas manda no header `asaas-access-token`; sem ele o webhook recusa tudo |
+| `PAGBANK_TOKEN` / `PAGBANK_TOKEN_ARQUIVO` | backend | token da conta PagBank; autentica a API e os webhooks (dev: `backend/segredos/pagbank.token`) |
+| `PAGBANK_BASE_URL` | backend | sandbox `https://sandbox.api.pagseguro.com` ou produção `https://api.pagseguro.com` |
 | `POSTGRES_*`, `DB_POOL_SIZE`, `DDL_AUTO`, `FLYWAY_ENABLED` | compose | banco de produção |
 | `ALERTA_EMAIL` (opcional) | `.env` da VM | destino dos alertas de monitoramento (padrão: `SUPORTE_EMAIL`, depois `SMTP_FROM`) |
 | `BACKUP_EXT_TIPO` / `_ID` / `_CHAVE` / `_BUCKET` / `_SENHA` | `.env` da VM | cópia externa criptografada dos backups (B2); a senha do GPG também fica fora da VM |
@@ -402,8 +401,8 @@ Erro do provedor externo **nunca** volta para o cliente (vai para o log).
   FGV: texto-base curto, 5 alternativas, distratores plausíveis, pegadinha de absolutismo.
 - **Procedência sempre visível** (`PROVA` vs `AUTORAL`).
 - Questões de prova real devem vir de caderno oficial, com banca/ano/órgão atribuídos.
-- **Gateway de pagamento: Asaas** (checkout hospedado, webhook com token). O Mercado Pago foi
-  **removido** do projeto: só existe `AsaasGateway`, bean `@Primary`. Formas de pagamento:
+- **Gateway de pagamento: PagBank** (checkout hospedado, webhook assinado). Mercado Pago e Asaas foram
+  **removidos** do projeto: só existe `PagBankGateway`. Formas de pagamento:
   **Pix** (cobrança avulsa) e **cartão de crédito** (recorrente).
 - Planos: **FREE** (10 questões/dia) · **BASICO** R$ 29,90/mês (ilimitado, 1 certame) ·
   **PLUS** R$ 59,90/mês (3 certames + tutor de IA com cota diária).
@@ -412,36 +411,29 @@ Erro do provedor externo **nunca** volta para o cliente (vai para o log).
 
 ## Pagamento e assinatura (Fase 2)
 
-Gateway ativo: **Asaas**, checkout hospedado (o app nunca vê número de cartão). O Mercado Pago
-foi removido — a implementação que sobrou é `AsaasGateway` (`@Component @Primary`).
+Gateway ativo: **PagBank**, checkout hospedado (o app nunca vê número de cartão). Fluxo, eventos,
+cancelamento e pendências: `docs/integracao-pagbank.md`.
 
-- `POST /api/assinatura/checkout` cria a sessão de checkout e devolve a **URL hospedada** no
-  campo `url` (o Asaas manda em `link`; o gateway traduz). A assinatura nasce **PENDENTE**.
-- Só o **webhook** muda o estado: `PAYMENT_CONFIRMED`/`PAYMENT_RECEIVED` → `ATIVA`;
-  `PAYMENT_OVERDUE` → `EM_ATRASO` com carência; `SUBSCRIPTION_DELETED`/`PAYMENT_REFUNDED` →
-  `CANCELADA` (o acesso continua até o fim do período pago).
+- `POST /api/assinatura/checkout` cria a sessão e devolve a **URL hospedada** em `url`. A assinatura nasce **PENDENTE**.
+- Só o **webhook** (`POST /api/webhooks/pagbank`) muda o estado. Sem assinatura válida do corpo, responde 401.
 - Idempotência por `(gateway, gateway_event_id)` único + consulta prévia.
-- Webhook: `POST /api/webhooks/asaas`, autenticado pelo header `asaas-access-token`
-  (comparação em tempo constante; sem token válido responde 401).
-- Formas de pagamento no código: **Pix** (`billingTypes: PIX`, `chargeTypes: DETACHED`) e
-  **cartão** (`RECURRENT` com `subscription`). Regras do Asaas que mordem: `RECURRENT` só aceita
-  cartão, Pix exige chave Pix na conta e o `callback` do checkout precisa ser HTTPS público.
+- **Pix** é avulso; **cartão** é recorrente.
 
 Endpoints: `GET /api/planos` (público) · `GET /api/assinatura` · `GET /api/assinatura/uso`
-· `POST /api/assinatura/checkout` · `POST /api/assinatura/cancelar` · `POST /api/webhooks/asaas`.
+· `POST /api/assinatura/checkout` · `POST /api/assinatura/cancelar` · `POST /api/webhooks/pagbank`.
 
-Config: `ASAAS_API_KEY` (ou `backend/segredos/asaas.key`), `ASAAS_BASE_URL`,
-`ASAAS_WEBHOOK_TOKEN`, `CONCURSO_APP_URL` (https, usado nos callbacks).
+Config: `PAGBANK_TOKEN` (ou `backend/segredos/pagbank.token`), `PAGBANK_BASE_URL`,
+`CONCURSO_APP_URL` (https, usado no retorno e no webhook).
 
 Smoke test: `python tools/teste-pagamento.py`.
 
 **Diagnóstico de prontidão** (foi criado para o incidente de 30/11, quando a VM subiu com
-`ASAAS_API_KEY` vazia e ninguém percebeu):
+a chave do gateway vazia e ninguém percebeu):
 
 - `GET /api/publico/status` — público, sem segredo: informa `ok` (banco), `questoes`,
   `emailConfigurado`, `pagamentoConfigurado`, `ambientePagamento` (sandbox/producao),
   `chavePagamentoPresente`, `tokenWebhookPresente`, `loginGoogleConfigurado` e um campo
-  `alerta` explicando a incoerência (ex.: chave de sandbox com base de produção).
+  `alerta` explicando a incoerência (ex.: site público cobrando no sandbox).
 - No boot, uma linha `DIAGNOSTICO banco=… email=… pagamento=… webhookToken=…` vai para o log.
 - Testes: `StatusPublicoIntegrationTest` garante que responde sem login e **não vaza segredo**.
 
@@ -464,7 +456,7 @@ prioridades P0/P1/P2).
   `concurso.checkout.lembrete.habilitado=false`.
 - Tela `frontend/src/Planos.tsx` (aba **Planos**): plano atual, medidor de uso do FREE, cards de
   PRO mensal/anual com economia, formulário de dados exigidos pelo checkout e redirecionamento
-  para a página hospedada do Asaas. Se `pagamentoConfigurado` for false, o botão fica desabilitado.
+  para a página hospedada do PagBank. Se `pagamentoConfigurado` for false, o botão fica desabilitado.
 - Smoke test do limite: `python tools/teste-limite-plano.py` (responde 10, espera 429 na 11ª e
   faz o checkout + webhook para confirmar a liberação do PRO).
 
@@ -536,7 +528,7 @@ node node_modules\vitest\vitest.mjs run --pool=threads
 # smoke test das contas (backend no ar em :8080)
 python concurso-am\tools\teste-contas.py
 
-# smoke test do pagamento (backend no ar com ASAAS_WEBHOOK_TOKEN e CONCURSO_APP_URL https)
+# smoke test do pagamento (backend no ar com PAGBANK_TOKEN de sandbox e CONCURSO_APP_URL https)
 python concurso-am\tools\teste-pagamento.py
 ```
 
@@ -578,7 +570,7 @@ python concurso-am\tools\teste-pagamento.py
 | Login com Google (ID token + identidade externa) | ✅ concluído, incluindo reautenticação para excluir conta e trocar e-mail (falta testar com token real no navegador) |
 | Postgres + Flyway | ✅ **validado localmente** (migration aplicada + Hibernate validate + seed); falta só o deploy |
 | Deploy Oracle | ✅ **no ar** em https://qbconcurso.com.br (domínio próprio, HTTPS, Postgres + Flyway) |
-| Fase 2: planos, assinatura, webhook Asaas | ✅ backend + tela de Planos + textos alinhados ao Asaas; falta validar o webhook no servidor (token/URL no painel) |
+| Fase 2: planos, assinatura, webhook PagBank | ✅ código e testes; falta homologar e validar no sandbox (`docs/integracao-pagbank.md`) |
 | Área pública (landing + prática grátis sem conta) | ✅ 1 matéria / 10 questões, teto imposto no servidor |
 | Auditoria e diagnóstico | ✅ `docs/auditoria.md` + `/api/publico/status` + validação do `.env` no deploy (30/11) |
 | Fase 3: limite FREE e cota de IA | 🔶 **limite FREE aplicado no responder (429)**; falta cota de IA por plano e rate limit por usuário |

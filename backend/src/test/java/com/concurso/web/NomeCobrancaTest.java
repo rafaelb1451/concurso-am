@@ -5,7 +5,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import org.junit.jupiter.api.Test;
 
-/** O Asaas recusa o checkout com nome de uma palavra só; o servidor valida antes de chamá-lo. */
+/** O PagBank exige nome e sobrenome; o servidor valida antes de chamá-lo. */
 class NomeCobrancaTest {
 
     @Test

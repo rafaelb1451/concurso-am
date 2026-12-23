@@ -114,7 +114,7 @@ class AcessoPorCertameIntegrationTest {
         when(gateway.configurado()).thenReturn(true);
         when(gateway.id()).thenReturn("fake");
         when(gateway.criarCheckout(any())).thenReturn(
-                new PaymentGateway.CheckoutCriado("chk-1", "https://pagamento.test/checkout/1"));
+                new PaymentGateway.CheckoutCriado("chk-1", "https://pagamento.test/checkout/1", ""));
         when(tutor.conversar(any(), any())).thenReturn("Resposta do tutor.");
 
         String email = "acesso-" + System.nanoTime() + "@qb.test";

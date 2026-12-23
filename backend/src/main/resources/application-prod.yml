@@ -76,11 +76,11 @@ concurso:
     # Em produção a conta NUNCA nasce verificada sem envio real de e-mail (evita tomada de
     # conta pelo vínculo Google). Para teste isolado, defina CADASTRO_SEM_VERIFICACAO=true.
     cadastro-sem-verificacao: ${CADASTRO_SEM_VERIFICACAO:false}
-  asaas:
-    api-key: ${ASAAS_API_KEY:}
-    chave-arquivo: ${ASAAS_CHAVE_ARQUIVO:}
-    base-url: ${ASAAS_BASE_URL:https://api.asaas.com/v3}
-    webhook-token: ${ASAAS_WEBHOOK_TOKEN:}
+  pagbank:
+    token: ${PAGBANK_TOKEN:}
+    token-arquivo: ${PAGBANK_TOKEN_ARQUIVO:}
+    base-url: ${PAGBANK_BASE_URL:https://api.pagseguro.com}
+    assinaturas-base-url: ${PAGBANK_ASSINATURAS_BASE_URL:}
   google:
     client-id: ${GOOGLE_CLIENT_ID:}
   seed:

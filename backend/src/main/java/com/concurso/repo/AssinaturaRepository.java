@@ -16,6 +16,8 @@ public interface AssinaturaRepository extends JpaRepository<Assinatura, Long> {
 
     Optional<Assinatura> findByGatewayAndGatewayCheckoutId(String gateway, String gatewayCheckoutId);
 
+    Optional<Assinatura> findByGatewayAndGatewayPlanoId(String gateway, String gatewayPlanoId);
+
     /** Checkouts pagos (não manuais) que ficaram pendentes na janela e ainda não foram lembrados. */
     @org.springframework.data.jpa.repository.Query("select a from Assinatura a where a.status = "
             + "com.concurso.domain.StatusAssinatura.PENDENTE and a.gateway <> 'manual' "

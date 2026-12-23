@@ -1,11 +1,39 @@
-"""Testa o limite diario do plano FREE no endpoint de responder."""
+"""Testa o limite diario do plano FREE no endpoint de responder.
+
+Precisa de PAGBANK_TOKEN (sandbox), o mesmo do backend.
+"""
+import hashlib
 import json
+import os
 import random
 import urllib.error
 import urllib.request
+from datetime import datetime, timezone
 
 BASE = "http://localhost:8080"
 LIMITE_ESPERADO = 10
+PAGBANK_TOKEN = os.environ["PAGBANK_TOKEN"]
+
+
+def assinar(corpo: bytes) -> str:
+    """x-authenticity-token do PagBank: SHA-256 de "{token}-{corpo}"."""
+    return hashlib.sha256(PAGBANK_TOKEN.encode() + b"-" + corpo).hexdigest()
+
+
+def pedido_pago(usuario_id, plano, centavos):
+    """Webhook de pagamento aprovado, no formato do PagBank."""
+    n = random.randint(100000, 999999)
+    return {
+        "id": f"ORDE_TESTE_{n}",
+        "reference_id": f"usuario:{usuario_id}:plano:{plano}",
+        "charges": [{
+            "id": f"CHAR_TESTE_{n}", "status": "PAID",
+            "paid_at": datetime.now(timezone.utc).isoformat(),
+            "amount": {"value": centavos, "currency": "BRL",
+                       "summary": {"total": centavos, "paid": centavos, "refunded": 0}},
+        }],
+    }
+
 
 
 def chamar(metodo, caminho, corpo=None, token=None):
@@ -61,24 +89,20 @@ print(f"  [{marca}] uso agora: {uso['respondidasHoje']}/{uso['limiteDiarioQuesto
 
 # fluxo real: o checkout cria a assinatura PENDENTE; depois o webhook a ativa
 st, checkout = chamar("POST", "/api/assinatura/checkout", {
-    "plano": "PRO_MENSAL",
+    "plano": "BASICO",
+    "certames": ["PM-AM"],
+    "metodo": "PIX",
+    "nome": "Aluno Teste",
     "cpfCnpj": "24971563792",
     "telefone": "11987654321",
-    "cep": "01001000",
-    "endereco": "Rua de Teste",
-    "numero": "100",
-    "bairro": "Centro",
 }, token=token)
 print(f"\n  checkout -> HTTP {st} " + (checkout.get("url", "")[:60] if isinstance(checkout, dict) else ""))
 
-evento = {
-    "id": f"evt_limite_{random.randint(1000, 9999)}",
-    "event": "PAYMENT_CONFIRMED",
-    "payment": {"id": "pay_x", "externalReference": f"usuario:{auth['usuario']['id']}:plano:PRO_MENSAL"},
-}
-req = urllib.request.Request(BASE + "/api/webhooks/asaas", data=json.dumps(evento).encode(), method="POST")
+basico = next(p for p in chamar("GET", "/api/planos")[1] if p["codigo"] == "BASICO")
+corpo_evento = json.dumps(pedido_pago(auth["usuario"]["id"], "BASICO", basico["valorCentavos"])).encode()
+req = urllib.request.Request(BASE + "/api/webhooks/pagbank", data=corpo_evento, method="POST")
 req.add_header("Content-Type", "application/json")
-req.add_header("asaas-access-token", "token-webhook-teste-123")
+req.add_header("x-authenticity-token", assinar(corpo_evento))
 try:
     with urllib.request.urlopen(req, timeout=20) as r:
         resultado = json.loads(r.read().decode())
@@ -87,7 +111,7 @@ except urllib.error.HTTPError as e:
 print(f"  webhook -> {json.dumps(resultado, ensure_ascii=False)}")
 
 st, uso = chamar("GET", "/api/assinatura/uso", token=token)
-marca = "OK " if uso["plano"]["codigo"] == "PRO_MENSAL" else "FALHOU"
+marca = "OK " if uso["plano"]["codigo"] == "BASICO" else "FALHOU"
 print(f"\n  [{marca}] apos webhook de pagamento: plano={uso['plano']['codigo']} ilimitado={uso['ilimitado']}")
 
 st, corpo = chamar("POST", f"/api/questoes/{qid}/responder", {"alternativa": 0}, token=token)

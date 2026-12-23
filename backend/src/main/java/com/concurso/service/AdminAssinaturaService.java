@@ -118,8 +118,10 @@ public class AdminAssinaturaService {
         }
         Instant agora = Instant.now();
         for (Assinatura a : alvo) {
-            if (gateway != null && gateway.id().equals(a.getGateway())) {
-                gateway.cancelarAssinatura(a.getGatewaySubscriptionId());
+            boolean renova = a.getStatus() == StatusAssinatura.ATIVA || a.getStatus() == StatusAssinatura.EM_ATRASO;
+            if (renova && gateway != null && gateway.id().equals(a.getGateway())) {
+                gateway.cancelarAssinatura(new PaymentGateway.RecorrenciaGateway(
+                        a.getGatewaySubscriptionId(), a.getGatewayPlanoId(), a.getCriadaEm()));
             }
             a.setStatus(StatusAssinatura.EXPIRADA);
             a.setCancelaNoFim(true);

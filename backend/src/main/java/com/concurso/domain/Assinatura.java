@@ -48,6 +48,10 @@ public class Assinatura {
     @Column(name = "gateway_subscription_id", length = 80)
     private String gatewaySubscriptionId;
 
+    /** Plano de recorrência criado junto com o checkout: casa o webhook de renovação com esta linha. */
+    @Column(name = "gateway_plano_id", length = 80)
+    private String gatewayPlanoId;
+
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 20)
     private StatusAssinatura status = StatusAssinatura.PENDENTE;
@@ -107,6 +111,14 @@ public class Assinatura {
 
     public void setUsuarioId(Long usuarioId) {
         this.usuarioId = usuarioId;
+    }
+
+    public String getGatewayPlanoId() {
+        return gatewayPlanoId;
+    }
+
+    public void setGatewayPlanoId(String gatewayPlanoId) {
+        this.gatewayPlanoId = gatewayPlanoId;
     }
 
     public Long getPlanoId() {

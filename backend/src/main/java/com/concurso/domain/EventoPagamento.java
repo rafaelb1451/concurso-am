@@ -14,7 +14,7 @@ import java.time.Instant;
  * Registro de evento de pagamento recebido do gateway (tabela {@code payment_events} da spec).
  *
  * <p>O {@code gatewayEventId} tem restrição única: é o que torna o webhook idempotente. Se o
- * gateway reenviar o mesmo evento (o Asaas reenvia quando não recebe 200), a segunda tentativa
+ * gateway reenviar o mesmo evento (por exemplo, porque não recebeu 200), a segunda tentativa
  * bate na unicidade e não aplica efeito nenhum de novo.</p>
  */
 @Entity

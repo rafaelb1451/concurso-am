@@ -1,11 +1,38 @@
-"""E2E da Fase 2: planos, checkout real no sandbox do Asaas e webhook idempotente."""
+"""E2E da Fase 2: planos, checkout real no sandbox do PagBank e webhook idempotente.
+
+Precisa de PAGBANK_TOKEN (sandbox), o mesmo do backend.
+"""
+import hashlib
 import json
+import os
 import random
 import urllib.error
 import urllib.request
+from datetime import datetime, timezone
 
 BASE = "http://localhost:8080"
-TOKEN_WEBHOOK = "token-webhook-teste-123"
+PAGBANK_TOKEN = os.environ["PAGBANK_TOKEN"]
+
+
+def assinar(corpo: bytes) -> str:
+    """x-authenticity-token do PagBank: SHA-256 de "{token}-{corpo}"."""
+    return hashlib.sha256(PAGBANK_TOKEN.encode() + b"-" + corpo).hexdigest()
+
+
+def pedido_pago(usuario_id, plano, centavos):
+    """Webhook de pagamento aprovado, no formato do PagBank."""
+    n = random.randint(100000, 999999)
+    return {
+        "id": f"ORDE_TESTE_{n}",
+        "reference_id": f"usuario:{usuario_id}:plano:{plano}",
+        "charges": [{
+            "id": f"CHAR_TESTE_{n}", "status": "PAID",
+            "paid_at": datetime.now(timezone.utc).isoformat(),
+            "amount": {"value": centavos, "currency": "BRL",
+                       "summary": {"total": centavos, "paid": centavos, "refunded": 0}},
+        }],
+    }
+
 
 
 def chamar(metodo, caminho, corpo=None, token=None, headers=None):
@@ -55,15 +82,14 @@ if isinstance(assinatura, dict):
     print(f"     plano={assinatura['plano']['codigo']} status={assinatura['status']} "
           f"liberaPro={assinatura['liberaPro']} gateway={assinatura['pagamentoConfigurado']}")
 
-print("\n=== 3. checkout real no sandbox do Asaas ===")
+print("\n=== 3. checkout real no sandbox do PagBank ===")
 st, checkout = chamar("POST", "/api/assinatura/checkout", token=token, corpo={
-    "plano": "PRO_MENSAL",
+    "plano": "BASICO",
+    "certames": ["PM-AM"],
+    "metodo": "CARTAO",
+    "nome": "Aluno Pagante",
     "cpfCnpj": "24971563792",
     "telefone": "11987654321",
-    "cep": "01001000",
-    "endereco": "Rua de Teste",
-    "numero": "100",
-    "bairro": "Centro",
 })
 mostrar("POST /api/assinatura/checkout", st, checkout, 200)
 url_pagamento = checkout.get("url") if isinstance(checkout, dict) else None
@@ -75,26 +101,20 @@ if isinstance(assinatura, dict):
     print(f"     apos checkout: status={assinatura['status']} liberaPro={assinatura['liberaPro']}")
 
 print("\n=== 4. webhook: token invalido ===")
-evento = {
-    "id": f"evt_teste_{random.randint(1000,9999)}",
-    "event": "PAYMENT_CONFIRMED",
-    "payment": {
-        "id": "pay_teste",
-        "externalReference": f"usuario:1:plano:PRO_MENSAL",
-        "dueDate": "2026-12-01",
-    },
-}
-st, corpo = chamar("POST", "/api/webhooks/asaas", evento, headers={"asaas-access-token": "errado"})
+basico = next(p for p in planos if p["codigo"] == "BASICO")
+evento = pedido_pago(auth["usuario"]["id"], "BASICO", basico["valorCentavos"])
+assinatura_webhook = {"x-authenticity-token": assinar(json.dumps(evento).encode())}
+st, corpo = chamar("POST", "/api/webhooks/pagbank", evento, headers={"x-authenticity-token": "errado"})
 mostrar("token errado (espera 401)", st, corpo, 401)
 
-st, corpo = chamar("POST", "/api/webhooks/asaas", evento)
+st, corpo = chamar("POST", "/api/webhooks/pagbank", evento)
 mostrar("sem token (espera 401)", st, corpo, 401)
 
 print("\n=== 5. webhook valido + idempotencia ===")
-st, corpo = chamar("POST", "/api/webhooks/asaas", evento, headers={"asaas-access-token": TOKEN_WEBHOOK})
+st, corpo = chamar("POST", "/api/webhooks/pagbank", evento, headers=assinatura_webhook)
 mostrar("primeira entrega (espera 200)", st, corpo, 200)
 
-st, corpo = chamar("POST", "/api/webhooks/asaas", evento, headers={"asaas-access-token": TOKEN_WEBHOOK})
+st, corpo = chamar("POST", "/api/webhooks/pagbank", evento, headers=assinatura_webhook)
 mostrar("mesma entrega de novo (DUPLICADO)", st, corpo, 200)
 if isinstance(corpo, dict):
     print(f"     resultado: {corpo.get('resultado')}")

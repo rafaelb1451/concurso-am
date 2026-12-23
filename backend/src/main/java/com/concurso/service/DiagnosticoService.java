@@ -16,7 +16,7 @@ import java.util.Map;
 /**
  * Diagnóstico de prontidão da aplicação, sem expor segredo nenhum.
  *
- * <p>Nasceu de um problema real: o deploy gravou `ASAAS_API_KEY` vazia e o site subiu
+ * <p>Nasceu de um problema real: o deploy gravou a chave do gateway vazia e o site subiu
  * "funcionando", só que sem checkout e com o webhook recusando tudo. Um resumo no boot e um
  * endpoint público de status teriam mostrado isso em segundos.</p>
  *
@@ -32,14 +32,8 @@ public class DiagnosticoService implements ApplicationRunner {
     private final EmailService email;
     private final PaymentGateway gateway;
 
-    @Value("${concurso.asaas.api-key:}")
-    private String chaveConfigurada;
-
-    @Value("${concurso.asaas.base-url:}")
+    @Value("${concurso.pagbank.base-url:}")
     private String urlBasePagamento;
-
-    @Value("${concurso.asaas.webhook-token:}")
-    private String tokenWebhook;
 
     @Value("${concurso.google.client-id:}")
     private String googleClientId;
@@ -90,8 +84,9 @@ public class DiagnosticoService implements ApplicationRunner {
                 pagamento,
                 gateway == null ? "nenhum" : gateway.id(),
                 ambiente(),
-                !chaveConfigurada.isBlank(),
-                !tokenWebhook.isBlank(),
+                pagamento,
+                // no PagBank e' o proprio token da conta que autentica o webhook
+                pagamento,
                 !googleClientId.isBlank(),
                 urlApp == null ? "" : urlApp,
                 urlSeo == null ? "" : urlSeo,
@@ -108,24 +103,19 @@ public class DiagnosticoService implements ApplicationRunner {
     }
 
     /**
-     * Alertas de configuração incoerente. A chave do Asaas de homologação tem "hmlg" no valor;
-     * usá-la contra a base de produção (ou o contrário) devolve `invalid_environment` em toda
-     * chamada, então vale avisar no boot em vez de descobrir no checkout.
+     * Alertas de configuração incoerente. O token do PagBank não diz de que ambiente é, então o
+     * sinal é outro: site público (https) cobrando no sandbox vende sem receber.
      */
     private String alerta(boolean pagamento) {
-        String ambiente = ambiente();
-        boolean chaveHmlg = chaveConfigurada != null && chaveConfigurada.contains("hmlg");
         if (!pagamento) {
-            return "Pagamento desabilitado: ASAAS_API_KEY vazia (o botao de assinatura fica inativo).";
+            return "Pagamento desabilitado: PAGBANK_TOKEN vazio (o botao de assinatura fica inativo).";
         }
-        if (chaveHmlg && "producao".equals(ambiente)) {
-            return "Chave do Asaas parece de sandbox, mas ASAAS_BASE_URL aponta para producao.";
+        boolean publico = urlApp != null && urlApp.startsWith("https://");
+        if (!publico) {
+            return "CONCURSO_APP_URL nao e' https: o PagBank nao tem para onde mandar o webhook e o pagamento nao libera acesso.";
         }
-        if (!chaveHmlg && "sandbox".equals(ambiente)) {
-            return "Chave do Asaas nao parece de sandbox, mas ASAAS_BASE_URL aponta para sandbox.";
-        }
-        if (tokenWebhook == null || tokenWebhook.isBlank()) {
-            return "ASAAS_WEBHOOK_TOKEN vazio: o webhook responde 401 e o pagamento nao libera acesso.";
+        if ("sandbox".equals(ambiente())) {
+            return "PAGBANK_BASE_URL aponta para o sandbox: os pagamentos sao de teste.";
         }
         if (email == null || !email.configurado()) {
             return "SMTP incompleto: contas novas nascem verificadas (envio de e-mail pausado).";

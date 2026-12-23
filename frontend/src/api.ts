@@ -302,15 +302,11 @@ export interface AdminAssinatura {
   liberaPro: boolean
 }
 
-/** Dados do comprador exigidos pelo Asaas (cartão e Pix). */
+/** Dados do comprador exigidos pelo PagBank (cartão e Pix). */
 export interface CheckoutCliente {
   nome?: string
   cpfCnpj?: string
   telefone?: string
-  cep?: string
-  endereco?: string
-  numero?: string
-  bairro?: string
 }
 
 export interface MateriaResumo {

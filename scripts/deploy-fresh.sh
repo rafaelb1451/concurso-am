@@ -28,9 +28,8 @@ if [ -f .env ] && [ "${FORCE_ENV:-0}" != "1" ]; then
 else
   DOMINIO="${DOMINIO:?defina DOMINIO}"
   POSTGRES_PASSWORD="${POSTGRES_PASSWORD:?defina POSTGRES_PASSWORD}"
-  ASAAS_API_KEY="${ASAAS_API_KEY:?defina ASAAS_API_KEY (sem ela o checkout fica desabilitado)}"
-  ASAAS_BASE_URL="${ASAAS_BASE_URL:-https://api.asaas.com/v3}"
-  ASAAS_WEBHOOK_TOKEN="${ASAAS_WEBHOOK_TOKEN:-}"
+  PAGBANK_TOKEN="${PAGBANK_TOKEN:?defina PAGBANK_TOKEN (sem ele o checkout fica desabilitado)}"
+  PAGBANK_BASE_URL="${PAGBANK_BASE_URL:-https://api.pagseguro.com}"
   SMTP_HOST="${SMTP_HOST:-smtp.suite.uol}"
   SMTP_USERNAME="${SMTP_USERNAME:-}"
   SMTP_PASSWORD="${SMTP_PASSWORD:-}"
@@ -57,9 +56,8 @@ POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
 DB_POOL_SIZE=12
 DDL_AUTO=validate
 FLYWAY_ENABLED=true
-ASAAS_API_KEY=${ASAAS_API_KEY}
-ASAAS_BASE_URL=${ASAAS_BASE_URL}
-ASAAS_WEBHOOK_TOKEN=${ASAAS_WEBHOOK_TOKEN}
+PAGBANK_TOKEN=${PAGBANK_TOKEN}
+PAGBANK_BASE_URL=${PAGBANK_BASE_URL}
 SMTP_HOST=${SMTP_HOST}
 SMTP_PORT=587
 SMTP_USERNAME=${SMTP_USERNAME}
@@ -78,52 +76,39 @@ fi
 
 
 # ------------------------------------------------------------------ validacao do .env
-# O bug que zerou o Asaas uma vez: a mesma chave escrita duas vezes no heredoc e a
+# Um bug que zerou a chave do gateway uma vez: a mesma chave escrita duas vezes no heredoc e a
 # ultima ocorrencia (vazia) vencia. Aqui a gente falha antes de subir.
-for chave in DOMINIO POSTGRES_PASSWORD ASAAS_API_KEY; do
+for chave in DOMINIO POSTGRES_PASSWORD PAGBANK_TOKEN; do
   grep -q "^$chave=." .env || { echo "ERRO: $chave vazio no .env" >&2; exit 1; }
 done
 
-duplicadas=$(grep -c -E '^(ASAAS_API_KEY|ASAAS_BASE_URL|ASAAS_WEBHOOK_TOKEN)=' .env || true)
-if [ "${duplicadas:-0}" -gt 3 ]; then
-  echo "ERRO: variaveis ASAAS_* aparecem duplicadas no .env (a ultima ocorrencia vence)." >&2
+duplicadas=$(grep -c -E '^(PAGBANK_TOKEN|PAGBANK_BASE_URL)=' .env || true)
+if [ "${duplicadas:-0}" -gt 2 ]; then
+  echo "ERRO: variaveis PAGBANK_* aparecem duplicadas no .env (a ultima ocorrencia vence)." >&2
   echo "      Deixe apenas uma ocorrencia de cada e rode de novo." >&2
   exit 1
 fi
 
-base=$(grep -E '^ASAAS_BASE_URL=' .env | tail -1 | cut -d= -f2-)
-chave=$(grep -E '^ASAAS_API_KEY=' .env | tail -1 | cut -d= -f2-)
-token=$(grep -E '^ASAAS_WEBHOOK_TOKEN=' .env | tail -1 | cut -d= -f2-)
-
+base=$(grep -E '^PAGBANK_BASE_URL=' .env | tail -1 | cut -d= -f2-)
 case "$base" in
-  *sandbox*)
-    case "$chave" in
-      *hmlg*) : ;;
-      *) echo "AVISO: base de sandbox com chave que nao parece de sandbox (nao tem 'hmlg')." ;;
-    esac ;;
-  *)
-    case "$chave" in
-      *hmlg*)
-        echo "ERRO: chave de sandbox com ASAAS_BASE_URL de producao (vai dar invalid_environment)." >&2
-        echo "      Use ASAAS_BASE_URL=https://api-sandbox.asaas.com/v3 ou troque a chave." >&2
-        exit 1 ;;
-    esac ;;
+  *sandbox*) echo "AVISO: PAGBANK_BASE_URL aponta para o sandbox - nenhum pagamento sera' real." ;;
 esac
-
-[ -n "$token" ] || echo "AVISO: ASAAS_WEBHOOK_TOKEN vazio - o webhook vai responder 401 e nao libera acesso."
 
 if [ -n "$(grep -E '^SMTP_USERNAME=.' .env | cut -d= -f2-)" ] \
    && [ -z "$(grep -E '^SMTP_PASSWORD=.' .env | cut -d= -f2-)" ]; then
   echo "AVISO: SMTP_USERNAME sem SMTP_PASSWORD - o cadastro vai falhar no envio (503)."
 fi
 
-echo "== .env validado (asaas base: ${base:-vazio}, chave: $([ -n "$chave" ] && echo presente || echo VAZIA), token webhook: $([ -n "$token" ] && echo presente || echo VAZIO))"
+echo "== .env validado (pagbank base: ${base:-vazio})"
 
 docker compose up -d --build
 echo "=== DEPLOY CONCLUIDO ==="
 docker compose ps
 
 echo
+echo "Falta cadastrar o webhook das assinaturas (sem ele o cartao nao renova o acesso):"
+echo "  ./scripts/trocar-credenciais-pagbank.sh"
+echo
 echo "Valide:"
 echo "  curl -fsS https://\$(grep -E '^DOMINIO=' .env | cut -d= -f2-)/api/publico/materias >/dev/null && echo OK"
-echo "  docker compose logs --tail=40 app | grep -iE 'smtp|asaas|started'"
+echo "  docker compose logs --tail=40 app | grep -iE 'smtp|pagbank|started'"

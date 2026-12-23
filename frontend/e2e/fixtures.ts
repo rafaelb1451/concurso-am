@@ -332,7 +332,7 @@ export async function instalarApiFake(page: Page, opcoes: { admin?: boolean } = 
       })
     }
     if (path === '/api/assinatura/checkout' && metodo === 'POST') {
-      return responderJson(route, { url: 'https://sandbox.asaas.com/000/checkoutSession/show/00000000-0000-0000-0000-000000000000' })
+      return responderJson(route, { url: 'https://pagamento.pagbank.com.br/pagamento?code=teste' })
     }
     if (path === '/api/assinatura/cancelar' && metodo === 'POST') {
       return responderJson(route, { ok: true })

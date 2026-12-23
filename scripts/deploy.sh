@@ -47,8 +47,8 @@ for chave in "${obrigatorias[@]}"; do
     || falhar "$chave vazio no .env. O deploy abortou para não subir com pagamento/cadastro quebrados."
 done
 
-if [ -z "$(valor ASAAS_API_KEY)" ]; then
-  echo "AVISO: sem ASAAS_API_KEY — o checkout ficará indisponível."
+if [ -z "$(valor PAGBANK_TOKEN)" ]; then
+  echo "AVISO: sem PAGBANK_TOKEN — o checkout ficará indisponível."
 fi
 
 if [ -n "$(valor SMTP_USERNAME)" ] && [ -z "$(valor SMTP_PASSWORD)" ]; then
@@ -58,7 +58,7 @@ fi
 url="$(valor CONCURSO_APP_URL)"
 case "$url" in
   https://*) : ;;
-  *) echo "AVISO: CONCURSO_APP_URL não é https ('$url') — o Asaas recusa callbacks http." ;;
+  *) echo "AVISO: CONCURSO_APP_URL não é https ('$url') — o PagBank não terá para onde mandar o webhook." ;;
 esac
 
 # ------------------------------------------------------------------ backup
